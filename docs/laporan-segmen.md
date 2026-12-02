@@ -4,6 +4,120 @@ Pembagian jawaban tiap bagian menjadi segmen (komponen) dan temuan, mengikuti at
 
 Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, perubahan dari pembagian lama dicatat di bawah kasusnya.
 
+## Ringkasan
+
+33 kasus, 1589 segmen, 116 baris dipindah ke temuan (termasuk temuanBagian). Angka termasuk bagian tambahan privat bila ada di mesin penyusun.
+
+Aturan tambahan yang diputuskan saat menyusun:
+- Bila sumber hanya mencatat hasil tanpa teks kunci (mis. "TD 140/90", "JVP 5+2"), segmen dibuat **tanpa teks kunci**: labelnya adalah yang harus diminta, dan hasilnya jadi temuan. Belajar menampilkan "Sumber hanya mencatat hasilnya; kuncinya adalah meminta …". Segmen seperti ini tidak dibuat jadi kartu Hafalan.
+- Baris yang mencampur kunci dan jawaban pasien dalam satu kalimat tetap kunci (teks tidak boleh diubah) dan ditandai ⚠.
+- Angka pasien di alasan diagnosis, hitungan yang diminta pertanyaan ("hitung kebutuhan…"), dan pembacaan EKG/deskripsi luka yang diminta pertanyaan tetap kunci.
+- Pertanyaan berbentuk "sebutkan N prinsip/langkah" memakai label bernomor ("Prinsip 1–2", "Langkah 3–5") supaya nama prinsip tidak bocor.
+- Baris yang hanya judul tebal boleh tidak dipakai; judul yang berisi kunci (mis. nama diagnosis, "Hindari alergen") tetap dimasukkan ke segmen.
+
+| Kasus | Segmen | Baris temuan |
+|---|---:|---:|
+| k01 | 70 | 0 |
+| k02 | 64 | 16 |
+| k03 | 59 | 14 |
+| k04 | 76 | 3 |
+| k05 | 45 | 1 |
+| k06 | 50 | 3 |
+| k07 | 55 | 1 |
+| k08 | 50 | 7 |
+| k09 | 48 | 4 |
+| k10 | 37 | 0 |
+| k11 | 47 | 6 |
+| k12 | 35 | 1 |
+| k13 | 53 | 10 |
+| k14 | 43 | 2 |
+| k15 | 37 | 11 |
+| k16 | 60 | 1 |
+| k17 | 43 | 3 |
+| k18 | 42 | 6 |
+| k19 | 44 | 1 |
+| k20 | 38 | 0 |
+| k21 | 49 | 1 |
+| k22 | 40 | 0 |
+| k23 | 54 | 0 |
+| k24 | 55 | 2 |
+| k25 | 55 | 4 |
+| k26 | 42 | 1 |
+| k27 | 46 | 6 |
+| k28 | 49 | 0 |
+| k29 | 36 | 1 |
+| k30 | 38 | 5 |
+| k31 | 33 | 0 |
+| k32 | 43 | 6 |
+| k33 | 53 | 0 |
+| **Total** | **1589** | **116** |
+
+## Daftar ⚠
+
+- **k01**: ⚠ Id komponen k01 berubah arti; kartu Hafalan komponen k01 yang sudah pernah dinilai mulai dari jadwal yang tidak sesuai isi baru.
+- **k01**: ⚠ Label golongan obat (Sulfonilurea, Penghambat glukosidase alfa) memberi tahu golongan yang ada di kunci; dibiarkan karena penguji biasa bertanya per golongan.
+- **k01**: ⚠ Kalimat pengantar "Kerangka jawaban…" ikut di segmen Aspek personal karena bukan data pasien dan bukan judul.
+- **k02**: ⚠ Id komponen k02 berubah arti; kartu Hafalan komponen k02 yang sudah pernah dinilai mulai dari jadwal yang tidak sesuai isi baru.
+- **k02**: ⚠ Baris "RPSos: pekerjaan, stressor di pekerjaan? BPJS" ada di blok hasil tetapi berbentuk pertanyaan; dijadikan kunci segmen Riwayat sosial dan pembiayaan. "Merokok? Iya, berapa banyak, sejak kapan" dan "Usia berapa? Ada jantung juga kah?" campuran hasil dan pertanyaan; dijadikan temuan.
+- **k02**: ⚠ Sumber tidak punya kunci "ukur BB/TB/IMT"; BB/TB dan IMT pasien ditempel ke segmen Antropometri (kuncinya lingkar perut).
+- **k02**: ⚠ Angka pasien di alasan diagnosis (TG 250, GDP 125, IMT 24,8, LP 92) tetap di kunci karena pertanyaannya "beserta alasannya".
+- **k03**: ⚠ Label "Kriteria mayor dan minor" dipilih supaya nama kriteria (yang menyebut gagal jantung) tidak bocor.
+- **k03**: ⚠ Baris 0–11 hanya berisi hasil (KU, TTV, antropometri, JVP, jantung, paru) tanpa teks kunci; jadi segmen tanpa teks kunci (labelnya = yang harus diminta) dengan hasilnya sebagai temuan.
+- **k03**: ⚠ BNP 35 / NT-proBNP 125 pg/mL dibaca sebagai nilai batas, bukan hasil pasien; tetap kunci.
+- **k04**: ⚠ Baris hasil "Gejala yang sudah sangat spesifik ke TB. Diare kronik 2 bulan…" mencampur TB dan diare; ditempel ke segmen Diare.
+- **k04**: ⚠ "Paru: normal di kasus" dan "nyeri tekan/lepas … (di kasus tidak)" memuat hasil pasien di dalam baris kunci; tidak bisa dipisah tanpa mengubah teks, jadi tetap kunci.
+- **k05**: ⚠ Data pasien yang memenuhi kriteria (kaku 20 menit, LED 25, RF 1:80) tetap kunci karena pertanyaannya "kriteria yang dipenuhi".
+- **k06**: ⚠ Baris Mata–Ekstremitas tetap kunci karena pertanyaannya "temuan apa yang diharapkan".
+- **k07**: ⚠ Pembacaan EKG pasien (irama, ST elevasi, kesimpulan) tetap kunci karena pertanyaannya "laporkan interpretasinya"; gambar EKG-nya adalah temuan dari penguji.
+- **k08**: ⚠ "(jarang)", "(sering)", dan "(1, buruh)" adalah jawaban pasien di dalam baris kunci; tidak bisa dipisah tanpa mengubah teks, jadi tetap kunci.
+- **k08**: ⚠ "Cek HELLP syndrome: hepatomegali tidak ada, edema tidak ada" mencampur kunci dan hasil; tetap kunci.
+- **k08**: ⚠ "dipstick negatif" pada baris urin tetap kunci (satu baris dengan nama pemeriksaan).
+- **k09**: ⚠ "serviks terbuka (terbuka); jaringan konsepsi (ada)" memuat hasil di dalam baris kunci; tetap kunci.
+- **k10**: ⚠ Hitungan dengan angka pasien (28 − 2 = 26 minggu) satu baris dengan rumus TFU; tetap kunci karena pertanyaannya meminta interpretasi TFU.
+- **k11**: ⚠ "Keluhan lain (semua −)" dan "HT/DM tidak tahu … tidak pernah ANC" memuat jawaban pasien di dalam baris kunci; tetap kunci.
+- **k13**: ⚠ Pertanyaan sumber berbunyi "Apa temuannya?", tetapi mengikuti aturan, hasil PF tetap temuan, bukan kunci.
+- **k15**: ⚠ Baris sosial mencampur yang harus ditanyakan (ras, alkohol, ikan asin, asap, pembiayaan) dengan jawaban pasien (rokok 1 bungkus/hari, buruh, tukang kayu, rumah padat); tetap kunci.
+- **k17**: ⚠ Baris faktor risiko memuat jawaban pasien ("minum 2 gelas/hari"); tetap kunci.
+- **k18**: ⚠ Baris-baris itu berpola SOCRATES (site/karakter/waktu/severity) sehingga bisa juga dibaca sebagai kunci; dipilih temuan karena isinya jawaban pasien.
+- **k20**: ⚠ Hampir tiap baris anamnesis memuat jawaban keluarga dalam kurung (ibu 17 tahun, ibu malu, sumbing di keluarga ayah, ANC 2x, USG 16 minggu, ASI tidak keluar); tidak bisa dipisah tanpa mengubah teks, jadi tetap kunci.
+- **k21**: ⚠ Pertanyaannya "sebutkan 5 prinsip", jadi label memakai nomor prinsip supaya nama prinsip tidak bocor.
+- **k22**: ⚠ Interpretasi z-skor dengan angka pasien tetap kunci karena pertanyaannya meminta temuan antropometri (mahasiswa yang menghitung, bukan penguji yang memberi).
+- **k22**: ⚠ Hitungan dengan angka pasien tetap kunci karena pertanyaannya "hitung kebutuhan energi dan cairan".
+- **k23**: ⚠ Pertanyaannya meminta langkah-langkah, jadi label memakai nomor langkah supaya nama langkah tidak bocor.
+- **k25**: ⚠ Baris RPK memuat jawaban keluarga "(ayah TB +, ibu dan kakak tidak diketahui)"; tetap kunci.
+- **k27**: ⚠ Baris pungsi lumbal memuat hasil "(hasil normal)"; tetap kunci.
+- **k29**: ⚠ Pertanyaan sumber "Data apa yang diperoleh?", tetapi mengikuti aturan, jawaban pasien tetap temuan.
+- **k29**: ⚠ Baris visus–gerak bola mata dan kornea–lensa diakhiri hasil "normal"; tidak bisa dipisah tanpa mengubah teks, jadi tetap kunci.
+- **k31**: ⚠ Baris kronologis dan keluhan setelah kejadian mencampur yang harus ditanyakan dengan jawaban pasien (dipukul 1x di mata kiri, tidak berdarah, perdarahan tidak ada); tetap kunci.
+- **k31**: ⚠ Contoh deskripsi memar pasien tetap kunci karena pertanyaannya "bagaimana mendeskripsikan lukanya".
+- **k32**: ⚠ Deskripsi luka pasien tetap kunci karena pertanyaannya meminta mendeskripsikan luka secara forensik.
+
+## Per kasus
+
+<!-- k01 -->
+### k01: Perempuan 55 tahun, lemas sejak 3 bulan
+
+70 segmen, 0 baris temuan.
+
+- ⚠ Id komponen k01 berubah arti; kartu Hafalan komponen k01 yang sudah pernah dinilai mulai dari jadwal yang tidak sesuai isi baru.
+- Dibagi ulang. Sumber k01 tidak memuat hasil pemeriksaan pasien, jadi tidak ada temuan. Label lama "Tabel klasifikasi", "Alur dengan gejala", "Penyerta dan kelengkapan", "Fungsi organ dan profil lain", "Komplikasi lain", "Kebiasaan" diganti label spesifik; "Onset keluhan" digabung ke gejala klasik; komplikasi kronik dipisah jadi makro- dan mikrovaskular.
+- **anamnesis**: Onset dan gejala klasik · Gejala tambahan · Komplikasi akut hiperglikemia · Komplikasi makrovaskular · Komplikasi mikrovaskular · Gejala hipoglikemia · Pola makan dan aktivitas · Riwayat penyakit dahulu · Riwayat obstetri · Riwayat keluarga · Sosial ekonomi · Riwayat pengobatan
+- **pf**: Keadaan umum dan tanda vital · Mata · Leher · Paru dan jantung · Abdomen · Ekstremitas
+- **pp**: Hematologi · Profil gula darah · Fungsi ginjal dan hati · Profil lipid · Urin · Pemeriksaan mata · Jantung dan radiologi · Vaskular dan saraf tepi
+- **diagnosis**: Alur dengan gejala klasik · Alur tanpa gejala klasik · Rumusan diagnosis lengkap · Sindrom metabolik · Kriteria diagnosis · Klasifikasi nilai glukosa
+- **tata-nonfarmako**: Komposisi makanan · Kebutuhan kalori dasar · Penyesuaian kalori · Aktivitas fisik dan lama modifikasi gaya hidup
+  - "Modifikasi gaya hidup 3 bulan" (satu baris) digabung ke aktivitas fisik.
+- **tata-farmako**: Lini pertama · Sulfonilurea · Penghambat glukosidase alfa · Obat lipid · Algoritme menurut HbA1c · Obat oral lain: dosis dan efek samping · Jenis insulin
+  - ⚠ Label golongan obat (Sulfonilurea, Penghambat glukosidase alfa) memberi tahu golongan yang ada di kunci; dibiarkan karena penguji biasa bertanya per golongan.
+- **tata-target**: Target berat badan dan tekanan darah · Target glikemik · Target lipid
+- **hipoglikemia**: Pasien sadar · Pemantauan dan cari penyebab · Pasien tidak sadar: langkah awal · Bolus ulang menurut GDS · Pemantauan lanjutan dan penghentian
+- **edukasi**: Perjalanan penyakit · Edukasi komplikasi · Efek samping obat · Pola hidup sehat · Kepatuhan minum obat dan kontrol · Perawatan kaki · Cara minum obat
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+  - ⚠ Kalimat pengantar "Kerangka jawaban…" ikut di segmen Aspek personal karena bukan data pasien dan bukan judul.
+- **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
+- **skdi** (tambahan, privat): Penyakit utama · Hipoglikemia
+<!-- /k01 -->
+
 <!-- k02 -->
 ### k02: Laki-laki 47 tahun, tekanan darah tinggi saat cek kesehatan rutin
 
@@ -29,30 +143,6 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **edukasi**: Edukasi keluarga · Diet dan berat badan · Kebiasaan merokok · Aktivitas fisik · Edukasi komplikasi
 - **skdi** (tambahan, privat): Tekanan darah · Lipid · Nyeri kepala · Status gizi
 <!-- /k02 -->
-
-<!-- k01 -->
-### k01: Perempuan 55 tahun, lemas sejak 3 bulan
-
-70 segmen, 0 baris temuan.
-
-- ⚠ Id komponen k01 berubah arti; kartu Hafalan komponen k01 yang sudah pernah dinilai mulai dari jadwal yang tidak sesuai isi baru.
-- Dibagi ulang. Sumber k01 tidak memuat hasil pemeriksaan pasien, jadi tidak ada temuan. Label lama "Tabel klasifikasi", "Alur dengan gejala", "Penyerta dan kelengkapan", "Fungsi organ dan profil lain", "Komplikasi lain", "Kebiasaan" diganti label spesifik; "Onset keluhan" digabung ke gejala klasik; komplikasi kronik dipisah jadi makro- dan mikrovaskular.
-- **anamnesis**: Onset dan gejala klasik · Gejala tambahan · Komplikasi akut hiperglikemia · Komplikasi makrovaskular · Komplikasi mikrovaskular · Gejala hipoglikemia · Pola makan dan aktivitas · Riwayat penyakit dahulu · Riwayat obstetri · Riwayat keluarga · Sosial ekonomi · Riwayat pengobatan
-- **pf**: Keadaan umum dan tanda vital · Mata · Leher · Paru dan jantung · Abdomen · Ekstremitas
-- **pp**: Hematologi · Profil gula darah · Fungsi ginjal dan hati · Profil lipid · Urin · Pemeriksaan mata · Jantung dan radiologi · Vaskular dan saraf tepi
-- **diagnosis**: Alur dengan gejala klasik · Alur tanpa gejala klasik · Rumusan diagnosis lengkap · Sindrom metabolik · Kriteria diagnosis · Klasifikasi nilai glukosa
-- **tata-nonfarmako**: Komposisi makanan · Kebutuhan kalori dasar · Penyesuaian kalori · Aktivitas fisik dan lama modifikasi gaya hidup
-  - "Modifikasi gaya hidup 3 bulan" (satu baris) digabung ke aktivitas fisik.
-- **tata-farmako**: Lini pertama · Sulfonilurea · Penghambat glukosidase alfa · Obat lipid · Algoritme menurut HbA1c · Obat oral lain: dosis dan efek samping · Jenis insulin
-  - ⚠ Label golongan obat (Sulfonilurea, Penghambat glukosidase alfa) memberi tahu golongan yang ada di kunci; dibiarkan karena penguji biasa bertanya per golongan.
-- **tata-target**: Target berat badan dan tekanan darah · Target glikemik · Target lipid
-- **hipoglikemia**: Pasien sadar · Pemantauan dan cari penyebab · Pasien tidak sadar: langkah awal · Bolus ulang menurut GDS · Pemantauan lanjutan dan penghentian
-- **edukasi**: Perjalanan penyakit · Edukasi komplikasi · Efek samping obat · Pola hidup sehat · Kepatuhan minum obat dan kontrol · Perawatan kaki · Cara minum obat
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-  - ⚠ Kalimat pengantar "Kerangka jawaban…" ikut di segmen Aspek personal karena bukan data pasien dan bukan judul.
-- **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
-- **skdi** (tambahan, privat): Penyakit utama · Hipoglikemia
-<!-- /k01 -->
 
 <!-- k03 -->
 ### k03: Perempuan 54 tahun, mudah lelah dan susah tidur
