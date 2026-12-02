@@ -119,3 +119,23 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
 - **skdi** (tambahan, privat): Penyakit sendi
 <!-- /k05 -->
+
+<!-- k06 -->
+### k06: Laki-laki 75 tahun, sesak napas mendadak sejak 2 hari
+
+50 segmen, 3 baris temuan.
+
+- **anamnesis**: Pembukaan dan karakteristik sesak · Gejala penyerta dan penyingkir DD · Pencetus · Faktor pemberat dan peringan · Derajat keterbatasan · Riwayat penyakit dahulu dan keluarga · Sosial ekonomi
+  - "Intro" (satu kata) digabung ke segmen pertama.
+- **pf**: Keadaan umum dan kesadaran (+temuan) · Antropometri (+temuan) · Tanda vital (+temuan) · Mata dan mulut · Leher · Inspeksi dada · Paru · Jantung · Abdomen · Ekstremitas
+  - KU, BB/TB, dan TTV pasien dipindah ke temuan (segmen tanpa teks kunci).
+  - ⚠ Baris Mata–Ekstremitas tetap kunci karena pertanyaannya "temuan apa yang diharapkan".
+- **pp**: Rekam jantung · Panel laboratorium · Radiologi dada · Pencitraan dan uji jantung lanjutan · Evolusi perubahan EKG
+- **diagnosis**: Diagnosis utama dan kelas fungsional · Diagnosis banding
+- **tata-akut**: Oksigen dan akses IV · Pemantauan urin · Diuretik · Vasodilator · Antibiotik bila infeksi · Algoritma lini pertama · Lini kedua dan lanjutan
+- **tata-lanjut**: Obat setelah stabil · Gaya hidup dan rujukan · Obat pulang
+- **edukasi**: Gaya hidup sehat · Edukasi stroke · Hindari pencetus · Konferensi keluarga
+- **pencegahan**: Early diagnosis and prompt treatment · Disability limitation · Rehabilitation · Health promotion · Specific protection
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Penyebab dasar · Kondisi akut utama
+<!-- /k06 -->

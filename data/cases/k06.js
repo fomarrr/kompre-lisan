@@ -84,7 +84,69 @@
      "ket": "Kriteria Framingham dan kelas NYHA"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Pembukaan dan karakteristik sesak",
+     "isi": `1. Intro
+2. RPS (SOCRATES)
+- Onset; karakteristik
+- Waktu: mendadak/tidak, progresi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Gejala penyerta dan penyingkir DD",
+     "isi": `- Gejala penyerta: kriteria Framingham; singkirkan DD (demam, nyeri dada, dll.)`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Pencetus",
+     "isi": `- Pencetus awal. Cepat: takiaritmia, ACS, emboli paru, krisis HT. Lambat: infeksi, eksaserbasi PPOK/asma, gagal jantung tidak patuh berobat`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Faktor pemberat dan peringan",
+     "isi": `- Pemberat/peringan: ortopnea, PND, DOE`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat keterbatasan",
+     "isi": `- Severity: kelas fungsional`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Riwayat penyakit dahulu dan keluarga",
+     "isi": `3. RPD dan RPK: keluhan serupa, pasang ring, operasi; demam, batuk (infeksi); HT/DM; penyakit jantung, ginjal, asma, liver`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Sosial ekonomi",
+     "isi": `4. RSosEk: aktivitas fisik, merokok, pekerjaan, keluarga, yang merawat, BPJS`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -140,7 +202,93 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keadaan umum dan kesadaran",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- KU tampak sakit berat; kesadaran somnolen"
+    },
+    {
+     "id": "c2",
+     "label": "Antropometri",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- BB 104 kg, TB 150 cm"
+    },
+    {
+     "id": "c3",
+     "label": "Tanda vital",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- TD 158/112 mmHg, suhu 36,7 °C, HR 118 x/menit, RR 26 x/menit"
+    },
+    {
+     "id": "c4",
+     "label": "Mata dan mulut",
+     "isi": `- Mata: konjungtiva pucat
+- Mulut: oral hygiene`,
+     "poin": [
+      "p8"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Leher",
+     "isi": `- Leher: JVP naik`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Inspeksi dada",
+     "isi": `- Dada: retraksi sela iga/substernal/epigastrik, napas cuping hidung`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Paru",
+     "isi": `- Paru: ronki basah halus bilateral, redup di basal bilateral`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c8",
+     "label": "Jantung",
+     "isi": `- Jantung: S3 gallop, batas jantung melebar`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c9",
+     "label": "Abdomen",
+     "isi": `- Abdomen: hepatomegali, asites`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c10",
+     "label": "Ekstremitas",
+     "isi": `- Ekstremitas: edema, akral dingin`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -214,7 +362,52 @@
      "ket": "Foto toraks berlabel tanda gagal jantung"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Rekam jantung",
+     "isi": `- EKG: Q patologis, LVH, blok, aritmia`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Panel laboratorium",
+     "isi": `- Lab: DPL, elektrolit, AGD, gula darah, albumin, OT/PT, Ur/Cr, BNP, profil lipid, troponin dan CKMB (bila nyeri dada)`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Radiologi dada",
+     "isi": `- Rontgen toraks: kardiomegali, LVH, garis Kerley B, infiltrat, efusi`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pencitraan dan uji jantung lanjutan",
+     "isi": `- CT angiografi, ekokardiografi, stress test`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Evolusi perubahan EKG",
+     "isi": `**Evolusi EKG STEMI (gambar)**: normal → T hiperakut (menit–jam) → ST elevasi (0–12 jam) → gelombang Q (1–12 jam) → ST elevasi dengan inversi T (2–5 hari) → pemulihan T (minggu–bulan) → STE persisten (aneurisma LV)`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -249,7 +442,29 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama dan kelas fungsional",
+     "isi": `- Diagnosis: ADHF ec ACS dengan kelas fungsional NYHA III`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Diagnosis banding",
+     "isi": `- DD: ACS, eksaserbasi PPOK atau asma, pneumonia, AKI, emboli paru`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "tata-akut",
@@ -319,7 +534,70 @@
      "ket": "Algoritma syok, hipoperfusi, dan edema paru akut"
     }
    ],
-   "catatan": "Teks menulis nitrogliserin dalam mg/menit; satuan ini janggal (lazimnya mcg/menit). Pada diagram, dobutamin dikaitkan dengan TD 70–100 tanpa syok, sedangkan ringkasan menulis TD > 100."
+   "catatan": "Teks menulis nitrogliserin dalam mg/menit; satuan ini janggal (lazimnya mcg/menit). Pada diagram, dobutamin dikaitkan dengan TD 70–100 tanpa syok, sedangkan ringkasan menulis TD > 100.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Oksigen dan akses IV",
+     "isi": `- Sesak → O2
+- IV line maintenance → RL 500 cc/8 jam`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Pemantauan urin",
+     "isi": `- Pantau urine output → kateterisasi`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Diuretik",
+     "isi": `- Gejala kongesti → furosemide 2 x 40 mg IV`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Vasodilator",
+     "isi": `- Vasodilator → nitrogliserin 10–20 mg/menit (maks 200 mg/menit), HANYA JIKA TD > 110 mmHg`,
+     "poin": [
+      "p5"
+     ],
+     "catatan": "Teks menulis nitrogliserin dalam mg/menit; satuan ini janggal (lazimnya mcg/menit)."
+    },
+    {
+     "id": "c5",
+     "label": "Antibiotik bila infeksi",
+     "isi": `- Bila ada infeksi → ceftriaxone 2 g/hari`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Algoritma lini pertama",
+     "isi": `- Lini 1: furosemide IV 0,5–1 mg/kg, morfin IV 2–4 mg, nitrogliserin SL, oksigen/intubasi`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Lini kedua dan lanjutan",
+     "isi": `- Lini 2: nitrogliserin/nitroprusside bila TD sistolik > 100; dopamin bila 70–100 dengan tanda syok; dobutamin bila > 100 tanpa tanda syok
+- Lanjutan: kateter arteri pulmonal, intra-aortic balloon pump, angiografi`,
+     "poin": [
+      "p8"
+     ],
+     "catatan": "Pada diagram, dobutamin dikaitkan dengan TD 70–100 tanpa syok, sedangkan ringkasan menulis TD > 100."
+    }
+   ]
   },
   {
    "id": "tata-lanjut",
@@ -371,7 +649,44 @@
     }
    ],
    "gambar": [],
-   "catatan": "Furosemide oral pulang ditulis 2 x 40 mg."
+   "catatan": "Furosemide oral pulang ditulis 2 x 40 mg.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Obat setelah stabil",
+     "isi": `- ACEI: captopril 3 x 6,25 mg
+- Beta blocker: bisoprolol 1 x 10 mg`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Gaya hidup dan rujukan",
+     "isi": `- Edukasi gaya hidup sehat; nutrisi
+- Rujuk untuk monitor gagal jantung`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Obat pulang",
+     "isi": `- Captopril 3 x 6,25 mg
+- Bisoprolol 1 x 10 mg
+- Furosemide 2 x 40 mg
+- Spironolactone 1 x 25 mg`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+     ],
+     "catatan": "Furosemide oral pulang ditulis 2 x 40 mg."
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -406,7 +721,41 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Gaya hidup sehat",
+     "isi": `- Gaya hidup sehat, nutrisi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Edukasi stroke",
+     "isi": `- Edukasi stroke`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Hindari pencetus",
+     "isi": `- Hindari pencetus: berhenti obat, infeksi, ACS`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Konferensi keluarga",
+     "isi": `- Konferensi keluarga: faktor pendukung/penghambat tata laksana dan peran keluarga`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "pencegahan",
@@ -446,7 +795,50 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: tata laksana akut`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation (setelah stabil): captopril, bisoprolol, edukasi gaya hidup, nutrisi, rujuk monitoring`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: belum ada komplikasi`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Health promotion",
+     "isi": `- Health promotion: PHBS`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Specific protection",
+     "isi": `- Specific protection: edukasi stroke, vaksin pneumonia, hindari pencetus (putus obat, infeksi, ACS), konferensi keluarga`,
+     "poin": [
+      "p2",
+      "p6"
+     ]
+    }
+   ]
   }
  ]
 });
