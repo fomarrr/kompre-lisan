@@ -16,11 +16,6 @@
   "Diagnosis?"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "pencegahan",
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "hamil",
@@ -652,6 +647,189 @@
       "p2",
       "p3",
       "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Health promotion: PHBS, edukasi kesehatan reproduksi
+- Specific protection: higiene genital, setia pada pasangan, kondom
+- Early diagnosis and prompt treatment: periksa duh, obati, skrining IMS
+- Disability limitation: cegah komplikasi kehamilan
+- Rehabilitation: kontrol ulang dan lanjutkan ANC`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Health promotion"
+    },
+    {
+     "id": "p2",
+     "t": "Specific protection"
+    },
+    {
+     "id": "p3",
+     "t": "Early diagnosis and prompt treatment"
+    },
+    {
+     "id": "p4",
+     "t": "Disability limitation"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitation"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: PHBS, edukasi kesehatan reproduksi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: higiene genital, setia pada pasangan, kondom`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: periksa duh, obati, skrining IMS`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: cegah komplikasi kehamilan`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: kontrol ulang dan lanjutkan ANC`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: keluhan keputihan gatal, kekhawatiran terhadap janin
+- Aspek klinis: sesuai diagnosis kerja pada kehamilan
+- Aspek risiko internal: kehamilan, higiene, perilaku seksual
+- Aspek eksternal/psikososial: pekerjaan, pasangan, pakaian ketat
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: keluhan keputihan gatal, kekhawatiran terhadap janin`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja pada kehamilan`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: kehamilan, higiene, perilaku seksual`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: pekerjaan, pasangan, pakaian ketat`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa?",
+   "isi": `- Vulvovaginitis kandida: 4A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Kandidosis vulvovaginitis 4A",
+     "q": "SKDI kasus ini?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyakit utama",
+     "isi": `- Vulvovaginitis kandida: 4A`,
+     "poin": [
+      "p1"
      ]
     }
    ]

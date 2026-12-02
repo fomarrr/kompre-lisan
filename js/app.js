@@ -33,10 +33,17 @@
     if (w) w.hidden = store.ok;
   }
 
+  // One-time migrations plus removal of progress whose ids no longer exist in the data
+  function rapikan(st) {
+    const a = KL.jalankanMigrasi(st), n = KL.bersihkanProgres(st, CASES);
+    return a || n > 0;
+  }
+
   // ----- data -----
-  let CASES = [], BYID = new Map(), LENGKAP = false, CARDS = [];
+  let CASES = [], BYID = new Map(), CARDS = [];
   const SLIDES = true; // original slides are published in slides/
-  const tambahanOn = () => LENGKAP && S.set.tambahan !== false;
+  // AI additions are shown by default; Settings can hide them everywhere
+  const tambahanOn = () => S.set.tambahan !== false;
   const JENIS = { anamnesis: "Anamnesis", pf: "Pemeriksaan fisik", pp: "Pemeriksaan penunjang", diagnosis: "Diagnosis", holistik: "Diagnosis holistik",
     tatalaksana: "Tata laksana", edukasi: "Edukasi", pencegahan: "Pencegahan", skdi: "SKDI", lain: "Pertanyaan lain" };
   const JENIS_POIN = { dosis: "Dosis", kriteria: "Kriteria", algoritma: "Algoritma" };
@@ -54,25 +61,12 @@
     window.KASUS = [];
     const ids = Array.isArray(window.CASE_FILES) ? window.CASE_FILES : [];
     await Promise.all(ids.map((id) => loadScript(`data/cases/${encodeURIComponent(id)}.js?v=${APP_VERSION}`)));
-    let cases = KL.usableCases(window.KASUS);
-    // Full mode: private additions exist next to the site (local server or private deploy). One probe decides it.
-    const withPrivat = cases.filter((c) => Array.isArray(c.bagianPrivat) && c.bagianPrivat.length);
-    if (isHttp && withPrivat.length) {
-      const probe = await fetchJson(`data-private/tambahan/${withPrivat[0].id}.json`);
-      if (probe) {
-        LENGKAP = true;
-        const priv = { [withPrivat[0].id]: probe };
-        await Promise.all(withPrivat.slice(1).map(async (c) => { priv[c.id] = await fetchJson(`data-private/tambahan/${c.id}.json`); }));
-        cases = cases.map((c) => (priv[c.id] ? KL.gabungTambahan(c, priv[c.id]) : c));
-      }
-    }
+    const cases = KL.usableCases(window.KASUS);
     CASES = cases;
     BYID = new Map(cases.map((c) => [c.id, c]));
     CARDS = KL.cardsFromCases(cases);
   }
-  async function fetchJson(url) {
-    try { const r = await fetch(url + "?v=" + APP_VERSION, { cache: "no-store" }); return r.ok ? await r.json() : null; } catch (e) { return null; }
-  }
+
 
   // ----- small helpers -----
   const ICON = {
@@ -89,7 +83,7 @@
   };
   const short = (t, n = 48) => (t && t.length > n ? t.slice(0, n - 1) + "…" : t || "");
   const dupJenis = (k, b) => b.jenis === "lain" || k.bagian.filter((x) => x.jenis === b.jenis).length > 1;
-  const badgeTambahan = (b) => (b.tambahan ? `<span class="chip chip-amber">${b.ditinjau ? "Tambahan, bukan dari sumber" : "Tambahan, belum ditinjau"}</span>` : "");
+  const badgeTambahan = (b) => (b.tambahan ? `<span class="chip chip-amber">${b.ditinjau ? "Tambahan, bukan dari sumber" : "Tambahan AI, belum diverifikasi"}</span>` : "");
   const fmtTgl = (t) => new Date(t).toLocaleString("id-ID", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
   const fmtDur = (ms) => { const m = Math.round(ms / 60000); return m < 1 ? "< 1 menit" : m + " menit"; };
   const scoreColor = (p) => (p >= 80 ? "#10b981" : p >= 60 ? "#0ea5e9" : p >= 40 ? "#f59e0b" : "#ef4444");
@@ -145,14 +139,17 @@
     return out;
   }
 
-  function renderFigs(b) {
-    const g = b.gambar || [];
+  // Figures marked `stimulus` (patient photo, EKG, X-ray to be read) are shown before answering, the rest after.
+  // o.stimulus: true = only stimulus figures, false = only the others; o.tanpaKet hides captions (exam).
+  function renderFigs(b, o = { stimulus: false }) {
+    const g = (b.gambar || []).map((x, i) => [x, i]).filter(([x]) => !!x.stimulus === !!o.stimulus);
     if (!g.length) return "";
-    return `<div class="figs">${g.map((x, i) => `<figure><button type="button" data-fig="${i}" aria-label="Perbesar gambar"><img src="${esc(x.src)}" alt="${esc(x.ket)}" loading="lazy" onerror="this.closest('figure').remove()"></button><figcaption>${esc(x.ket)}</figcaption></figure>`).join("")}</div>`;
+    const ket = (x) => (o.tanpaKet ? "Gambar dari penguji" : x.ket);
+    return `<div class="figs${o.stimulus ? " stimulus" : ""}">${g.map(([x, i]) => `<figure><button type="button" data-fig="${i}" aria-label="Perbesar gambar"><img src="${esc(x.src)}" alt="${esc(ket(x))}" loading="lazy" onerror="this.closest('figure').remove()"></button><figcaption>${esc(ket(x))}</figcaption></figure>`).join("")}</div>`;
   }
-  function bindFigs(el, b) {
+  function bindFigs(el, b, tanpaKet) {
     const g = b.gambar || [];
-    $$("[data-fig]", el).forEach((btn) => btn.addEventListener("click", () => openViewer(g.map((x) => ({ src: x.src, label: x.ket })), Number(btn.dataset.fig))));
+    $$("[data-fig]", el).forEach((btn) => btn.addEventListener("click", () => openViewer(g.map((x) => ({ src: x.src, label: tanpaKet ? "Gambar dari penguji" : x.ket })), Number(btn.dataset.fig))));
   }
   const renderCatatan = (b) => (b.catatan ? `<div class="warn">${ICON.warn}<div><b>Catatan:</b> ${esc(b.catatan)}</div></div>` : "");
   const renderSumberHal = (b) => (b.sumberHal && b.sumberHal.length ? `<p class="tiny muted">Disusun ulang dari slide hlm. ${b.sumberHal.join(", ")}.</p>` : "");
@@ -251,7 +248,7 @@
     const exam = route.view === "ujian";
     $("#hdr").hidden = exam;
     $$("[data-nav]").forEach((a) => a.setAttribute("aria-current", a.dataset.nav === route.view || (route.view === "hasil" && a.dataset.nav === "simulasi") ? "page" : "false"));
-    const v = { home: vHome, belajar: vBelajar, simulasi: vSimulasi, ujian: vUjian, hasil: vHasil, hafalan: vHafalan, tinjau: vTinjau }[route.view] || vHome;
+    const v = { home: vHome, belajar: vBelajar, simulasi: vSimulasi, ujian: vUjian, hasil: vHasil, hafalan: vHafalan }[route.view] || vHome;
     app.innerHTML = "";
     const wrap = document.createElement("div");
     wrap.className = "view";
@@ -262,13 +259,13 @@
   }
 
   const DISC = "Kunci jawaban berasal dari catatan kasus angkatan sebelumnya. Isinya bisa berbeda dengan penguji atau guideline terbaru.";
-  const DISC_AI = " Bagian berlabel “Tambahan” dibuat AI dan belum diverifikasi.";
+  const DISC_AI = " Bagian berlabel “Tambahan AI” dibuat AI dan belum diverifikasi; bisa disembunyikan di Pengaturan.";
   function miniDisclaimer() {
     const ditutup = lsGet("kompre_disc") === "1";
     const full = !ditutup && route.view === "home";
     return `<div id="storeWarn" class="err" style="margin-bottom:10px" ${store.ok ? "hidden" : ""}>Penyimpanan browser diblokir atau penuh. Progres hanya bertahan selama tab ini terbuka.</div>` +
       (full
-        ? `<div class="card disc" style="margin-bottom:14px"><span style="color:rgb(var(--y-500));width:18px;flex:none;margin-top:2px">${ICON.warn}</span><div class="grow small">${esc(DISC)}${LENGKAP ? esc(DISC_AI) : ""}</div><button type="button" class="btn btn-ghost btn-icon btn-sm" data-disc="tutup" aria-label="Tutup disclaimer">${ICON.x}</button></div>`
+        ? `<div class="card disc" style="margin-bottom:14px"><span style="color:rgb(var(--y-500));width:18px;flex:none;margin-top:2px">${ICON.warn}</span><div class="grow small">${esc(DISC)}${tambahanOn() ? esc(DISC_AI) : ""}</div><button type="button" class="btn btn-ghost btn-icon btn-sm" data-disc="tutup" aria-label="Tutup disclaimer">${ICON.x}</button></div>`
         : `<div class="disc-mini"><span style="width:13px;display:inline-flex;color:rgb(var(--y-500))">${ICON.warn}</span><span>Kunci dari catatan angkatan sebelumnya, bisa berbeda dengan penguji atau guideline terbaru.</span>${ditutup && route.view === "home" ? '<button type="button" data-disc="buka">Baca</button>' : ""}</div>`);
   }
   function bindDisclaimer(wrap) {
@@ -281,7 +278,7 @@
     const dipelajari = CASES.filter((c) => S.belajar[c.id] && S.belajar[c.id].selesai).length;
     const r = S.riwayat;
     const rata = r.length ? Math.round(r.reduce((a, e) => a + ((e.skor && e.skor.sumber && e.skor.sumber.persen) || 0), 0) / r.length) : 0;
-    const cards = CARDS.filter((c) => S.set.kartuTambahan || !c.tambahan);
+    const cards = CARDS.filter((c) => tambahanOn() || !c.tambahan);
     const due = cards.filter((c) => S.srs[c.id] && S.srs[c.id].due <= t).length;
     const dihafal = cards.filter((c) => S.srs[c.id]).length;
     return { dipelajari, ujian: r.length, rata, due, dihafal, totalKartu: cards.length };
@@ -306,8 +303,7 @@
           <div class="stat"><div class="v num">${p.dihafal}<span class="muted" style="font-size:.9rem">/${p.totalKartu}</span></div><div class="small muted">kartu pernah diulang</div></div>
         </div>
         <div class="bar" style="margin-top:12px"><i style="width:${CASES.length ? (p.dipelajari / CASES.length) * 100 : 0}%"></i></div>
-      </div>
-      ${LENGKAP ? `<div class="card row" style="margin-top:12px"><div class="grow"><b>Mode lengkap</b><p class="small muted">Bagian tambahan yang belum ditinjau tersedia di perangkat ini.</p></div><a class="btn btn-soft btn-sm" href="#/tinjau">Mode tinjau</a></div>` : ""}`);
+      </div>`);
   }
 
   // ----- Belajar -----
@@ -400,7 +396,8 @@
     if (KL.punyaKomponen(b)) {
       card.innerHTML = `
         <div class="sec-h"><span class="label">${esc(JENIS[b.jenis] || b.jenis)}</span>${badgeTambahan(b)}</div>
-        <p class="sec-tanya">${esc(b.tanya)}</p><div data-komp></div>`;
+        <p class="sec-tanya">${esc(b.tanya)}</p>${renderFigs(b, { stimulus: true })}<div data-komp></div>`;
+      bindFigs(card, b);
       const key = (id) => `${b.id}/${id}`;
       drawKomponen($("[data-komp]", card), b, {
         shown: (id) => !!belajarOf(kasus.id).buka[key(id)],
@@ -442,8 +439,12 @@
   }
   function saveSesi() { lsSet(SESI_KEY, ses ? JSON.stringify(ses) : null); }
   let simOpt = null;
+  const ANTREAN_KEY = "kompre_antrean"; // per-stase shuffled queue of case ids (this device only)
+  const JENIS_URUT = Object.keys(JENIS);
   function vSimulasi(el) {
-    simOpt = simOpt || { stase: "", caseId: "", timer: S.set.timer || 0, tambahan: tambahanOn() };
+    const jenisAda = JENIS_URUT.filter((j) => kasusSim().some((c) => KL.bagianUjian(c, tambahanOn()).some((b) => b.jenis === j)));
+    const pilihJenis = () => (S.set.simJenis ? jenisAda.filter((j) => S.set.simJenis.includes(j)) : jenisAda);
+    simOpt = simOpt || { stase: "", caseId: "", timer: S.set.timer || 0 };
     const siap = kasusSim(), staseSim = [...new Set(siap.map((c) => c.stase))].sort((a, b) => a.localeCompare(b, "id"));
     const pending = loadSesi();
     const riw = S.riwayat.slice(0, 30);
@@ -453,7 +454,7 @@
       <div class="card">
         <button type="button" class="btn btn-primary btn-lg btn-block" id="mulai">Mulai ujian</button>
         <p class="tiny muted" style="margin-top:8px;text-align:center" id="mulaiInfo"></p>
-        <details style="margin-top:12px" ${simOpt.stase || simOpt.caseId ? "open" : ""}>
+        <details style="margin-top:12px" ${simOpt.stase || simOpt.caseId || S.set.simJenis || S.set.simAcak ? "open" : ""}>
           <summary class="small" style="cursor:pointer;font-weight:600">Atur ujian (opsional)</summary>
           <div class="stack" style="margin-top:12px">
             <div class="filters" style="grid-template-columns:1fr 1fr">
@@ -461,7 +462,8 @@
               <label class="small">Timer per bagian<select id="sTimer">${[[0, "Mati"], [60, "60 detik"], [120, "120 detik"], [180, "180 detik"]].map(([v, l]) => `<option value="${v}" ${v === simOpt.timer ? "selected" : ""}>${l}</option>`).join("")}</select></label>
             </div>
             <label class="switch"><input type="checkbox" id="sSulit" ${S.set.sulit ? "checked" : ""}/> <span>Mode sulit: label segmen disembunyikan<span class="tiny muted" style="display:block">Tulis dulu kategorinya, baru isinya.</span></span></label>
-            ${LENGKAP ? `<label class="switch"><input type="checkbox" id="sTamb" ${simOpt.tambahan ? "checked" : ""}/> Ikutkan bagian tambahan (skor terpisah)</label>` : ""}
+            <div><div class="label">Pilih bagian</div><p class="tiny muted" style="margin:2px 0 6px">Skor dan debrief hanya untuk bagian yang dicentang.</p><div class="jenis-pick" id="jPick">${jenisAda.map((j) => `<label class="switch"><input type="checkbox" value="${j}" ${pilihJenis().includes(j) ? "checked" : ""}/> ${esc(JENIS[j] || j)}</label>`).join("")}</div></div>
+            <label class="switch"><input type="checkbox" id="sAcak" ${S.set.simAcak ? "checked" : ""}/> <span>Acak urutan kasus per stase<span class="tiny muted" style="display:block">Semua kasus satu stase keluar sekali dalam urutan acak sebelum ada yang terulang.</span></span></label>
             <div><div class="label">Pilih kasus</div><div class="pick" id="pick"></div></div>
           </div>
         </details>
@@ -472,31 +474,49 @@
           return `<a class="item row" style="display:flex;flex-wrap:nowrap" href="#/hasil/${esc(e.id)}"><span class="num" style="font-weight:700;width:46px;color:${scoreColor(p)}">${p}%</span><span class="grow"><span class="t" style="display:block">${esc(c ? c.judul : e.caseId)}</span><span class="m">${esc(fmtTgl(e.t))}${c ? " · " + esc(c.stase) : ""}</span></span></a>`;
         }).join("")}</div>` : '<p class="small muted">Belum ada ujian.</p>'}
       </div>`);
-    const pool = () => siap.filter((c) => !simOpt.stase || c.stase === simOpt.stase);
+    const pool = () => siap.filter((c) => (!simOpt.stase || c.stase === simOpt.stase) && KL.bagianUjian(c, tambahanOn(), pilihJenis()).length);
     const drawPick = () => {
-      $("#pick", el).innerHTML = `<label><input type="radio" name="pk" value="" ${!simOpt.caseId ? "checked" : ""}/><span><b>Acak</b> <span class="muted">(belum pernah dulu, lalu yang paling lama)</span></span></label>` +
+      $("#pick", el).innerHTML = `<label><input type="radio" name="pk" value="" ${!simOpt.caseId ? "checked" : ""}/><span><b>Acak</b> <span class="muted">${S.set.simAcak ? "(antrean acak per stase)" : "(belum pernah dulu, lalu yang paling lama)"}</span></span></label>` +
         pool().map((c) => `<label><input type="radio" name="pk" value="${c.id}" ${simOpt.caseId === c.id ? "checked" : ""}/><span><span class="chip" style="margin-bottom:3px">${esc(c.stase)}</span><br>${esc(short(c.vignetteSimulasi || c.vignette, 150))}</span></label>`).join("");
       $$('input[name="pk"]', el).forEach((r) => r.addEventListener("change", () => { simOpt.caseId = r.value; info(); }));
       info();
     };
-    const info = () => { $("#mulaiInfo", el).textContent = simOpt.caseId ? "Kasus pilihan" : `Kasus acak dari ${pool().length} kasus${simOpt.stase ? " stase " + simOpt.stase : ""}`; };
+    const info = () => {
+      const n = pilihJenis().length;
+      $("#mulai", el).disabled = !n || !pool().length;
+      $("#mulaiInfo", el).textContent = !n ? "Centang minimal satu bagian." : simOpt.caseId ? "Kasus pilihan" : `Kasus acak dari ${pool().length} kasus${simOpt.stase ? " stase " + simOpt.stase : ""}${n < jenisAda.length ? ` · ${n} jenis bagian` : ""}`;
+    };
     drawPick();
     $("#sStase", el).addEventListener("change", (e) => { simOpt.stase = e.target.value; if (simOpt.caseId && !pool().some((c) => c.id === simOpt.caseId)) simOpt.caseId = ""; drawPick(); });
     $("#sTimer", el).addEventListener("change", (e) => { simOpt.timer = Number(e.target.value); S.set.timer = simOpt.timer; S.setT = now(); save(); });
     $("#sSulit", el).addEventListener("change", (e) => { S.set.sulit = e.target.checked; S.setT = now(); save(); });
-    if (LENGKAP) $("#sTamb", el).addEventListener("change", (e) => (simOpt.tambahan = e.target.checked));
+    $$("#jPick input", el).forEach((x) => x.addEventListener("change", () => {
+      const v = $$("#jPick input", el).filter((y) => y.checked).map((y) => y.value);
+      S.set.simJenis = v.length === jenisAda.length ? null : v; S.setT = now(); save();
+      if (simOpt.caseId && !pool().some((c) => c.id === simOpt.caseId)) simOpt.caseId = "";
+      drawPick();
+    }));
+    $("#sAcak", el).addEventListener("change", (e) => { S.set.simAcak = e.target.checked; S.setT = now(); save(); drawPick(); });
     if (pending) $("#buang", el).addEventListener("click", async () => { if (await confirmBox("Buang ujian yang belum selesai?", "Nilai dan jawaban di sesi itu hilang.", "Buang", true)) { lsSet(SESI_KEY, null); render(); } });
     $("#mulai", el).addEventListener("click", async () => {
       if (pending && !(await confirmBox("Mulai ujian baru?", "Ujian yang belum selesai akan dibuang.", "Mulai baru", true))) return;
-      const kasus = simOpt.caseId ? BYID.get(simOpt.caseId) : KL.pickCase(pool(), S.riwayat, Math.random);
+      let kasus;
+      if (simOpt.caseId) kasus = BYID.get(simOpt.caseId);
+      else if (S.set.simAcak) {
+        let semua = {};
+        try { semua = JSON.parse(lsGet(ANTREAN_KEY) || "{}") || {}; } catch (e) { semua = {}; }
+        const key = simOpt.stase || "*", r = KL.ambilAntrean(semua[key], pool(), Math.random);
+        semua[key] = r.sisa; lsSet(ANTREAN_KEY, JSON.stringify(semua));
+        kasus = r.id && BYID.get(r.id);
+      } else kasus = KL.pickCase(pool(), S.riwayat, Math.random);
       if (!kasus) { toast("Tidak ada kasus untuk filter ini."); return; }
-      startUjian(kasus, { timer: simOpt.timer, tambahan: !!(LENGKAP && simOpt.tambahan), sulit: !!S.set.sulit });
+      startUjian(kasus, { timer: simOpt.timer, tambahan: tambahanOn(), sulit: !!S.set.sulit, jenis: pilihJenis() });
       simOpt.caseId = "";
     });
   }
 
   function startUjian(kasus, opsi) {
-    const bagianIds = KL.bagianUjian(kasus, opsi.tambahan).map((b) => b.id);
+    const bagianIds = KL.bagianUjian(kasus, opsi.tambahan, opsi.jenis).map((b) => b.id);
     ses = { id: "u" + now().toString(36) + Math.random().toString(36).slice(2, 6), caseId: kasus.id, bagianIds, idx: 0, tahap: "tanya",
       centang: {}, buka: {}, cek: {}, nilai: {}, jawab: {}, kategori: {}, waktu: {}, aktif: "", sorot: "", lipat: false, lanjutan: [], mulai: now(), opsi };
     saveSesi();
@@ -563,6 +583,7 @@
         <div class="card">
           <div class="sec-h"><span class="label">Penguji</span>${lanjut ? '<span class="tiny muted">tidak masuk skor</span>' : badgeTambahan(b)}</div>
           <p class="sec-tanya" style="font-size:16px">${esc(lanjut ? "Beberapa pertanyaan lagi. Satu pertanyaan satu segmen." : b.tanyaSimulasi || b.tanya)}</p>
+          ${lanjut ? "" : renderFigs(b, { stimulus: true, tanpaKet: true })}
           <p class="small muted" style="margin-top:6px" data-hit></p>
           <div class="segs" id="segs"></div>
           <div id="ekor"></div>
@@ -575,6 +596,7 @@
       $("#vigBtn", el).addEventListener("click", () => { ses.lipat = !ses.lipat; saveSesi(); gambarVig(); $("#vigBtn", el).focus({ preventScroll: true }); });
     };
     gambarVig();
+    if (!dalamLanjut()) bindFigs(el.querySelector(".figs.stimulus") || el, curBagian(), true);
     drawSegmen(el);
     $("#keluar", el).addEventListener("click", async () => {
       if (await confirmBox("Keluar dari ujian?", "Ujian ini tidak disimpan ke riwayat.", "Keluar", true)) { ses = null; saveSesi(); go("#/simulasi"); }
@@ -782,15 +804,15 @@
 
   // ----- Hafalan -----
   let hafOpt = { caseId: "", stase: "", jenis: "", tipe: "" }, hafalCustom = null, hq = [], hShow = false, hDone = 0;
-  const hafCards = () => CARDS.filter((c) => S.set.kartuTambahan || !c.tambahan);
+  const hafCards = () => CARDS.filter((c) => tambahanOn() || !c.tambahan);
   function hafQueue() {
-    return KL.queue(CARDS, S.srs, now(), { ...hafOpt, tambahan: !!(LENGKAP && S.set.kartuTambahan), baruPerHari: S.set.baruPerHari, baruHariIni: S.baru[KL.dayKey(now())] || 0 });
+    return KL.queue(CARDS, S.srs, now(), { ...hafOpt, tambahan: tambahanOn(), baruPerHari: S.set.baruPerHari, baruHariIni: S.baru[KL.dayKey(now())] || 0 });
   }
   function vHafalan(el, arg) {
     if (arg === "sesi") return vHafalSesi(el);
     const q = hafQueue();
     const nDue = q.filter((c) => S.srs[c.id]).length, nBaru = q.length - nDue;
-    const filtered = KL.queue(CARDS, {}, now(), { ...hafOpt, tambahan: !!(LENGKAP && S.set.kartuTambahan), baruPerHari: 1e9 }).length;
+    const filtered = KL.queue(CARDS, {}, now(), { ...hafOpt, tambahan: tambahanOn(), baruPerHari: 1e9 }).length;
     el.insertAdjacentHTML("beforeend", `
       <div style="margin:6px 0 14px"><h1>Hafalan</h1><p class="muted" style="margin-top:4px">Kartu poin, plus kartu per komponen jawaban (label di depan, isi di belakang). Nilai: Lagi, Sulit, Bisa.</p></div>
       <div class="card">
@@ -809,7 +831,6 @@
               <label class="small">Jenis poin<select id="hJenis"><option value="">Semua</option>${Object.entries(JENIS_POIN).map(([k, v]) => `<option value="${k}" ${k === hafOpt.jenis ? "selected" : ""}>${v}</option>`).join("")}</select></label>
             </div>
             <label class="small">Tipe kartu<select id="hTipe">${[["", "Semua"], ["poin", "Poin"], ["komponen", "Komponen"]].map(([v, l]) => `<option value="${v}" ${v === hafOpt.tipe ? "selected" : ""}>${l}</option>`).join("")}</select></label>
-            ${LENGKAP ? `<label class="switch"><input type="checkbox" id="hTamb" ${S.set.kartuTambahan ? "checked" : ""}/> Ikutkan kartu dari bagian tambahan</label>` : ""}
             <p class="tiny muted">Kartu baru per hari: ${S.set.baruPerHari} (ubah di Pengaturan).</p>
           </div>
         </details>
@@ -819,7 +840,6 @@
     $("#hStase", el).addEventListener("change", upd("stase"));
     $("#hJenis", el).addEventListener("change", upd("jenis"));
     $("#hTipe", el).addEventListener("change", upd("tipe"));
-    if (LENGKAP) $("#hTamb", el).addEventListener("change", (e) => { S.set.kartuTambahan = e.target.checked; S.setT = now(); save(); render(); });
     $("#mulaiH", el).addEventListener("click", () => { hafalCustom = null; hq = q.slice(); hShow = false; hDone = 0; go("#/hafalan/sesi"); });
   }
   function vHafalSesi(el) {
@@ -881,57 +901,6 @@
     return d + " hari";
   }
 
-  // ----- Mode tinjau (full mode only) -----
-  function vTinjau(el) {
-    if (!LENGKAP) { el.insertAdjacentHTML("beforeend", '<div class="card"><h2>Mode tinjau</h2><p class="small muted" style="margin-top:6px">Hanya tersedia di mode lengkap (folder data-private ada di samping situs).</p></div>'); return; }
-    const groups = CASES.map((c) => ({ c, b: c.bagian.filter(KL.isTambahanBaru) })).filter((g) => g.b.length);
-    const total = groups.reduce((a, g) => a + g.b.length, 0);
-    const done = () => groups.reduce((a, g) => a + g.b.filter((b) => S.tinjau[`${g.c.id}/${b.id}`]).length, 0);
-    el.insertAdjacentHTML("beforeend", `
-      <div style="margin:6px 0 14px"><h1>Mode tinjau</h1><p class="muted" style="margin-top:4px">Bagian tambahan yang belum ditinjau. Setujui atau tandai perlu diubah, lalu ekspor <span class="mono">tinjauan.json</span> dan jalankan <span class="mono">node tools/terapkan-tinjauan.mjs tinjauan.json</span>.</p></div>
-      <div class="card row"><span class="grow small"><b class="num" id="tDone">${done()}</b> dari <b class="num">${total}</b> bagian sudah diputuskan</span><button type="button" class="btn btn-primary btn-sm" id="ekspor">Ekspor tinjauan.json</button></div>
-      <div id="tList"></div>`);
-    const list = $("#tList", el);
-    groups.forEach((g) => {
-      list.insertAdjacentHTML("beforeend", `<h2 style="margin:20px 2px 8px">${esc(g.c.judul)} <span class="tiny muted mono">${g.c.id}</span></h2>`);
-      g.b.forEach((b) => {
-        const key = `${g.c.id}/${b.id}`;
-        const card = document.createElement("div");
-        card.className = "card";
-        list.appendChild(card);
-        const draw = () => {
-          const d = S.tinjau[key];
-          card.innerHTML = `
-            <div class="sec-h"><span class="label">${esc(JENIS[b.jenis] || b.jenis)}</span>${badgeTambahan(b)}${d ? `<span class="chip ${d.status === "setuju" ? "chip-green" : "chip-amber"}">${d.status === "setuju" ? "Disetujui" : "Perlu diubah"}</span>` : ""}</div>
-            <p class="sec-tanya">${esc(b.tanya)}</p>
-            <div class="isi" style="margin-top:8px">${renderIsi(b.isi)}</div>
-            <ul class="poin" style="margin-top:8px">${(b.poin || []).map((p) => `<li><span class="bullet"></span><span>${esc(p.t)}${p.q ? `<span class="q">${esc(p.q)}</span>` : ""}</span></li>`).join("")}</ul>
-            ${renderCatatan(b)}
-            <textarea data-c placeholder="Catatan (opsional)" style="min-height:64px;margin-top:10px">${esc((d && d.catatan) || "")}</textarea>
-            <div class="row" style="margin-top:8px"><button type="button" class="btn ${d && d.status === "setuju" ? "btn-green" : "btn-soft"} btn-sm" data-s="setuju">Setujui</button><button type="button" class="btn ${d && d.status === "ubah" ? "btn-red" : "btn-soft"} btn-sm" data-s="ubah">Tandai perlu diubah</button>${d ? '<button type="button" class="btn btn-ghost btn-sm" data-s="">Batal</button>' : ""}</div>`;
-          const ta = $("[data-c]", card);
-          $$("[data-s]", card).forEach((x) => x.addEventListener("click", () => {
-            if (x.dataset.s) S.tinjau[key] = { status: x.dataset.s, catatan: ta.value.trim(), t: now() };
-            else delete S.tinjau[key];
-            save(); draw(); $("#tDone", el).textContent = done();
-          }));
-          ta.addEventListener("change", () => { if (S.tinjau[key]) { S.tinjau[key] = { ...S.tinjau[key], catatan: ta.value.trim(), t: now() }; save(); } });
-        };
-        draw();
-      });
-    });
-    $("#ekspor", el).addEventListener("click", () => {
-      const out = KL.buildTinjauan(CASES, S.tinjau, now());
-      if (!out.items.length) { toast("Belum ada keputusan untuk diekspor."); return; }
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: "application/json" }));
-      a.download = "tinjauan.json";
-      document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-      toast(`${out.items.length} keputusan diekspor.`);
-    });
-  }
-
   // ===== Modals =====
   function openModal(html, { onClose } = {}) {
     const m = document.createElement("div");
@@ -977,23 +946,17 @@
     const m = openModal(`${modalHead("Pengaturan")}
       <div class="stack">
         <div class="row"><span class="grow small"><b>Tema</b></span><button type="button" class="btn btn-soft btn-sm" id="setTheme">${document.documentElement.classList.contains("dark") ? "Gelap" : "Terang"}</button></div>
-        ${LENGKAP ? `<label class="switch"><input type="checkbox" id="setTamb" ${tambahanOn() ? "checked" : ""}/> <span>Tampilkan bagian tambahan <span class="tiny muted">(belum ditinjau)</span></span></label>
-          <label class="switch"><input type="checkbox" id="setKartuTamb" ${S.set.kartuTambahan ? "checked" : ""}/> <span>Kartu hafalan dari bagian tambahan</span></label>` : ""}
+        <label class="switch"><input type="checkbox" id="setTamb" ${tambahanOn() ? "checked" : ""}/> <span>Tampilkan bagian tambahan AI <span class="tiny muted">(belum diverifikasi; di Belajar, Simulasi, dan Hafalan)</span></span></label>
         <label class="row small"><span class="grow"><b>Kartu baru per hari</b></span><input type="number" id="setBaru" min="0" max="500" value="${S.set.baruPerHari}" style="width:96px" /></label>
-        ${LENGKAP ? `<a class="btn btn-soft btn-block" href="#/tinjau" id="setTinjau">Mode tinjau bagian tambahan</a>` : ""}
-        <div class="soft small"><b>Mode:</b> ${LENGKAP ? "lengkap (data privat tersedia)" : "publik"}<br><b>Penyimpanan:</b> ${store.ok ? "browser ini" : "diblokir, progres tidak tersimpan"}${psyncCfg ? `<br><b>Sync pribadi:</b> ${esc(psyncStatus.text)}` : ""}<br><span class="tiny muted mono">Versi ${APP_VERSION}</span></div>
+        <div class="soft small"><b>Penyimpanan:</b> ${store.ok ? "browser ini" : "diblokir, progres tidak tersimpan"}${psyncCfg ? `<br><b>Sync pribadi:</b> ${esc(psyncStatus.text)}` : ""}<br><span class="tiny muted mono">Versi ${APP_VERSION}</span></div>
         <div id="resetBox"><button type="button" class="btn btn-ghost btn-sm" id="reset1" style="color:rgb(var(--r-600))">Reset progres…</button></div>
       </div>`);
     const el = m.el;
     $("#setTheme", el).addEventListener("click", (e) => { toggleTheme(); e.target.textContent = document.documentElement.classList.contains("dark") ? "Gelap" : "Terang"; });
-    if (LENGKAP) {
-      $("#setTamb", el).addEventListener("change", (e) => { S.set.tambahan = e.target.checked; S.setT = now(); save(); render(); });
-      $("#setKartuTamb", el).addEventListener("change", (e) => { S.set.kartuTambahan = e.target.checked; S.setT = now(); save(); render(); });
-      $("#setTinjau", el).addEventListener("click", () => m.close());
-    }
+    $("#setTamb", el).addEventListener("change", (e) => { S.set.tambahan = e.target.checked; S.setT = now(); save(); render(); });
     $("#setBaru", el).addEventListener("change", (e) => { const v = Math.max(0, Math.min(500, Math.round(Number(e.target.value) || 0))); e.target.value = v; S.set.baruPerHari = v; S.setT = now(); save(); render(); });
     $("#reset1", el).addEventListener("click", () => {
-      $("#resetBox", el).innerHTML = `<div class="err"><p><b>Hapus semua progres?</b> Kasus dipelajari, kartu hafalan, riwayat ujian, dan keputusan tinjau di perangkat ini dihapus. Perangkat lain yang tersinkron juga ikut tereset.</p><div class="row" style="margin-top:10px"><button type="button" class="btn btn-soft btn-sm" id="reset0">Batal</button><button type="button" class="btn btn-red btn-sm" id="reset2">Ya, hapus semua progres</button></div></div>`;
+      $("#resetBox", el).innerHTML = `<div class="err"><p><b>Hapus semua progres?</b> Kasus dipelajari, kartu hafalan, dan riwayat ujian di perangkat ini dihapus. Perangkat lain yang tersinkron juga ikut tereset.</p><div class="row" style="margin-top:10px"><button type="button" class="btn btn-soft btn-sm" id="reset0">Batal</button><button type="button" class="btn btn-red btn-sm" id="reset2">Ya, hapus semua progres</button></div></div>`;
       $("#reset0", el).addEventListener("click", () => { m.close(); });
       $("#reset2", el).addEventListener("click", () => {
         const set = S.set, setT = S.setT;
@@ -1124,6 +1087,7 @@
     const ok = await confirmBox("Gabungkan progres?", `Progres masuk: ${Object.values(inc.belajar).filter((b) => b.selesai).length} kasus dipelajari, ${n(inc.srs)} kartu, ${inc.riwayat.length} riwayat ujian. Progres di perangkat ini tetap ada; yang terbaru menang.`, "Gabungkan");
     if (!ok) throw new Error("batal");
     S = KL.mergeState(S, inc);
+    rapikan(S);
     save(); render();
     toast("Progres digabung.");
   }
@@ -1176,6 +1140,7 @@
       }
       const local = KL.normState(S);
       let merged = KL.mergeState(local, remote || local);
+      rapikan(merged);
       // Only real progress decides whether a write is needed; the write counters themselves do not.
       const needPut = !remote || canon(noSync(merged)) !== canon(noSync(KL.normState(remote)));
       let blocked = null;
@@ -1400,6 +1365,7 @@
     });
     await loadCases();
     if (!CASES.length) { app.innerHTML = '<div class="err">Data kasus tidak dapat dimuat.</div>'; return; }
+    if (rapikan(S)) save();
     window.addEventListener("hashchange", () => { if (/^#[sp]=/.test(location.hash)) handleImportHash(); else render(); });
     if (/^#[sp]=/.test(location.hash)) handleImportHash();
     else render();

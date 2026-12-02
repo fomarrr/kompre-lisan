@@ -21,12 +21,6 @@
   "Tata laksana"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "edukasi",
-  "pencegahan",
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -822,6 +816,273 @@
      "isi": `**ARIA**: intermiten ringan: antihistamin H1 oral/intranasal ± dekongestan atau LTRA; intermiten sedang-berat dan persisten ringan: tambah opsi steroid intranasal; persisten sedang-berat: steroid intranasal, evaluasi 2–4 minggu; hindari alergen; cek asma`,
      "poin": [
       "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edukasi",
+   "jenis": "edukasi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Edukasi apa yang Anda berikan kepada orang tua?",
+   "isi": `- Habiskan antibiotik, kontrol; jangan memasukkan air atau benda ke telinga
+- Hindari alergen: debu, AC kotor; cara pakai obat hidung
+- Etika batuk dan isolasi dari saudara yang sakit
+- Tanda bahaya: cairan keluar, bengkak belakang telinga, demam menetap, sesak saat tidur`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Kepatuhan antibiotik dan kontrol"
+    },
+    {
+     "id": "p2",
+     "t": "Jaga telinga tetap kering"
+    },
+    {
+     "id": "p3",
+     "t": "Hindari alergen"
+    },
+    {
+     "id": "p4",
+     "t": "Cegah penularan ISPA"
+    },
+    {
+     "id": "p5",
+     "t": "Tanda bahaya"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Telinga dan antibiotik",
+     "isi": `- Habiskan antibiotik, kontrol; jangan memasukkan air atau benda ke telinga`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Alergen dan obat hidung",
+     "isi": `- Hindari alergen: debu, AC kotor; cara pakai obat hidung`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Cegah penularan",
+     "isi": `- Etika batuk dan isolasi dari saudara yang sakit`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Tanda bahaya",
+     "isi": `- Tanda bahaya: cairan keluar, bengkak belakang telinga, demam menetap, sesak saat tidur`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Health promotion: PHBS, gizi
+- Specific protection: imunisasi, hindari asap rokok dan alergen
+- Early diagnosis and prompt treatment: obati ISPA dan OMA segera
+- Disability limitation: miringotomi, cegah mastoiditis dan OMSK
+- Rehabilitation: evaluasi pendengaran dan membran timpani`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Health promotion"
+    },
+    {
+     "id": "p2",
+     "t": "Specific protection"
+    },
+    {
+     "id": "p3",
+     "t": "Early diagnosis and prompt treatment"
+    },
+    {
+     "id": "p4",
+     "t": "Disability limitation"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitation"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: PHBS, gizi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: imunisasi, hindari asap rokok dan alergen`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: obati ISPA dan OMA segera`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: miringotomi, cegah mastoiditis dan OMSK`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: evaluasi pendengaran dan membran timpani`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: demam, nyeri telinga; kekhawatiran orang tua
+- Aspek klinis: sesuai diagnosis kerja
+- Aspek risiko internal: atopi, hipertrofi adenoid, usia anak
+- Aspek eksternal/psikososial: saudara sakit ISPA, rumah dengan 4 anak, ibu sibuk, debu dan AC
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: demam, nyeri telinga; kekhawatiran orang tua`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: atopi, hipertrofi adenoid, usia anak`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: saudara sakit ISPA, rumah dengan 4 anak, ibu sibuk, debu dan AC`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa?",
+   "isi": `- Otitis media akut: 4A
+- Rinitis alergi: 4A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "OMA 4A",
+     "q": "SKDI otitis media akut?"
+    },
+    {
+     "id": "p2",
+     "t": "Rinitis alergi 4A",
+     "q": "SKDI rinitis alergi?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Masalah telinga",
+     "isi": `- Otitis media akut: 4A`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Masalah hidung",
+     "isi": `- Rinitis alergi: 4A`,
+     "poin": [
+      "p2"
      ]
     }
    ]

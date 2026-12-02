@@ -80,28 +80,28 @@ function akar() {
   return r;
 }
 
-test("tulisKasus memisahkan tambahan ke data-private dan menyalin gambar", () => {
+test("tulisKasus menyimpan tambahan di data publik dan menyalin gambar", () => {
   const r = akar();
   tulisKasus(r, parseSpec(SPEC));
   const [c] = muatKasus(r).cases;
-  assert.deepEqual(c.bagian.map((b) => b.id), ["anamnesis", "tata"]);
-  assert.deepEqual(c.bagianPrivat, ["holistik"]);
+  assert.deepEqual(c.bagian.map((b) => b.id), ["anamnesis", "holistik", "tata"]);
+  assert.equal(c.bagianPrivat, undefined);
+  assert.equal(c.bagian[1].tambahan, true);
+  assert.equal(c.bagian[1].ditinjau, false);
   assert.equal(c.bagian[0].isi, "- butir `kode` ${x}\n# bukan bagian");
   assert.equal(c.laporan, undefined);
-  const p = JSON.parse(fs.readFileSync(path.join(r, "data-private/tambahan/k03.json")));
-  assert.equal(p.bagian[0].setelah, "anamnesis");
+  assert.ok(!fs.existsSync(path.join(r, "data-private")));
   assert.ok(fs.existsSync(path.join(r, "img/k03/p033.jpg")));
   assert.ok(fs.existsSync(path.join(r, "img/k03/p034.jpg")));
   assert.deepEqual(muatKasus(r).files, ["k03"]);
 });
 
-test("tulisKasus ulang membuang file privat dan gambar yang tidak dipakai lagi", () => {
+test("tulisKasus ulang membuang gambar yang tidak dipakai lagi", () => {
   const r = akar();
   tulisKasus(r, parseSpec(SPEC));
   const k = parseSpec(SPEC);
   k.bagian = [k.bagian[2]];
   tulisKasus(r, k);
-  assert.ok(!fs.existsSync(path.join(r, "data-private/tambahan/k03.json")));
   assert.ok(!fs.existsSync(path.join(r, "img/k03/p033.jpg")));
 });
 

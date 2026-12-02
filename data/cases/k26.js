@@ -17,12 +17,6 @@
   "Apa yang Anda lakukan?"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "anamnesis",
-  "pencegahan",
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "awal",
@@ -625,6 +619,268 @@
      "isi": `- IgE spesifik (mahal)`,
      "poin": [
       "p3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anamnesis",
+   "jenis": "anamnesis",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Anamnesis apa yang Anda gali setelah pasien stabil?",
+   "isi": `- Jenis dan waktu paparan, urutan gejala
+- Suara serak, sesak, pingsan, muntah, nyeri perut
+- Riwayat alergi, asma, anafilaksis sebelumnya
+- Obat yang diminum, riwayat keluarga atopi, tindakan sebelum ke RS`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Paparan dan waktu timbul gejala"
+    },
+    {
+     "id": "p2",
+     "t": "Gejala organ yang terlibat"
+    },
+    {
+     "id": "p3",
+     "t": "Riwayat alergi dan asma"
+    },
+    {
+     "id": "p4",
+     "t": "Obat dan riwayat keluarga"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Paparan dan urutan gejala",
+     "isi": `- Jenis dan waktu paparan, urutan gejala`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Gejala organ",
+     "isi": `- Suara serak, sesak, pingsan, muntah, nyeri perut`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Riwayat alergi",
+     "isi": `- Riwayat alergi, asma, anafilaksis sebelumnya`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Obat, keluarga, tindakan awal",
+     "isi": `- Obat yang diminum, riwayat keluarga atopi, tindakan sebelum ke RS`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Health promotion: edukasi keluarga dan sekolah tentang alergi
+- Specific protection: hindari pencetus, baca label makanan
+- Early diagnosis and prompt treatment: kenali gejala, epinefrin segera
+- Disability limitation: observasi reaksi bifasik
+- Rehabilitation: rencana aksi alergi dan kontrol`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Health promotion"
+    },
+    {
+     "id": "p2",
+     "t": "Specific protection"
+    },
+    {
+     "id": "p3",
+     "t": "Early diagnosis and prompt treatment"
+    },
+    {
+     "id": "p4",
+     "t": "Disability limitation"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitation"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: edukasi keluarga dan sekolah tentang alergi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: hindari pencetus, baca label makanan`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: kenali gejala, epinefrin segera`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: observasi reaksi bifasik`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: rencana aksi alergi dan kontrol`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: orang tua cemas, takut berulang
+- Aspek klinis: sesuai diagnosis kerja
+- Aspek risiko internal: kemungkinan atopi
+- Aspek eksternal/psikososial: paparan makanan di rumah dan sekolah
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: orang tua cemas, takut berulang`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: kemungkinan atopi`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: paparan makanan di rumah dan sekolah`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa?",
+   "isi": `- Reaksi anafilaktik: 4A
+- Syok anafilaktik: 3B`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Reaksi anafilaktik 4A",
+     "q": "SKDI reaksi anafilaktik?"
+    },
+    {
+     "id": "p2",
+     "t": "Syok anafilaktik 3B",
+     "q": "SKDI syok anafilaktik?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Reaksi tanpa syok",
+     "isi": `- Reaksi anafilaktik: 4A`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Reaksi dengan syok",
+     "isi": `- Syok anafilaktik: 3B`,
+     "poin": [
+      "p2"
      ]
     }
    ]

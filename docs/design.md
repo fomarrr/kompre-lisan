@@ -25,7 +25,7 @@ Latihan ujian lisan berbasis kasus: penguji memberi satu kasus, lalu bertanya an
 | Hosting | **[Kamu]** GitHub Pages publik (`fomarrr/`, nama repo usulan `kompre-lisan`). |
 | Slide gambar | **[Kamu]** Dosis, kriteria, dan langkah algoritma disalin jadi teks sehingga kasus utuh tanpa gambar. Gambar senior di `img/` (publik); gambar eksternal di `img-private/` (di-gitignore, hanya tampil bila filenya ada). **Diubah 2026-12-02 [Kamu]:** semua gambar di `img/` dan semua slide di `slides/`, publik. |
 | Checklist | **[Kamu]** 5–15 poin kunci per bagian; teks lengkap sumber tetap tampil. |
-| Bagian yang tidak ada di sumber | **[Kamu]** Claude melengkapi: `tambahan: true`, `ditinjau: false`, badge **"Tambahan, belum ditinjau"**, disimpan di `data-private/tambahan/kXX.json` (di-gitignore). |
+| Bagian yang tidak ada di sumber | **[Kamu]** Claude melengkapi: `tambahan: true`, `ditinjau: false`, badge **"Tambahan AI, belum diverifikasi"**. **Diubah 2026-12-03 [Kamu]:** disimpan di `data/cases` (publik) bersama data lain; `data-private/`, mode lengkap/publik, dan Mode tinjau dihapus. Default tampil; Pengaturan punya toggle untuk menyembunyikannya. |
 | Id kasus | **[Kamu]** urutan kemunculan di PDF (`k01`, `k02`, …); nomor asli di `noSumber` (`null` bila tidak ada). |
 | Footer | **[Kamu]** "Disusun dari catatan kasus angkatan sebelumnya", tanpa nama orang. |
 | Worker | **[Kamu]** Claude tidak mencari atau men-deploy; Task 17 menulis `docs/worker-patch.md` untuk ditempel sendiri. |
@@ -35,8 +35,8 @@ Latihan ujian lisan berbasis kasus: penguji memberi satu kasus, lalu bertanya an
 ### Aturan tambahan Claude **[Claude]**
 
 - Hanya bagian **yang sama sekali tidak ada** dari daftar baku (anamnesis, pf, pp, diagnosis, holistik, tatalaksana, edukasi, pencegahan, skdi) yang diisi. Bagian sumber yang tipis (mis. tatalaksana tanpa dosis) tidak ditambal; beri `catatan`.
-- Badge tampil di Belajar, Simulasi, dan Hafalan. Setelah pemilik mengubah `ditinjau: true`, badge menjadi "Tambahan, bukan dari sumber".
-- Loader menggabungkan `data-private/tambahan/kXX.json` hanya bila file itu ada (mode lokal lewat server HTTP; `file://` tidak bisa fetch). Kasus publik mencatat `bagianPrivat: [jenis]`; tiap bagian privat punya `setelah` (id bagian sebelumnya, `null` = paling depan). Setelah ditinjau pemilik, bagian dipindah ke `data/cases` dengan `ditinjau: true`.
+- Badge "Tambahan AI, belum diverifikasi" tampil di Belajar, Simulasi, dan Hafalan. Setelah pemilik mengubah `ditinjau: true`, badge menjadi "Tambahan, bukan dari sumber".
+- Bagian tambahan ada di file kasus yang sama (`data/cases/kNN.js`), urut di tempatnya. Toggle "Tampilkan bagian tambahan AI" di Pengaturan (default menyala) berlaku untuk Belajar, Simulasi, dan Hafalan. Skornya tetap terpisah dari skor sumber.
 - Bagian yang disusun ulang dari slide lain memberi `sumberHal: [halaman]`.
 - Gambar yang asalnya meragukan dianggap `eksternal`. Halaman yang memuat screenshot web, buku, guideline, atau jurnal = `eksternal`.
 - Skor total hanya dari bagian sumber; bagian tambahan dilaporkan terpisah.
@@ -56,7 +56,6 @@ index.html            UI + CSS inline
 js/core.js            logika murni (window.KL + module.exports)
 js/qr.js              pembuat QR (MIT, disalin dari pt-study)
 img/kNN/pNNN.jpg      semua gambar (senior dan eksternal), publik
-data-private/tambahan/kNN.json  bagian tambahan belum ditinjau, di-gitignore
 slides/pNNN.jpg                 semua slide asli, publik
 data/cases/index.js   window.CASE_FILES = ["k01", ...]
 data/cases/kNN.js     satu kasus per file
@@ -83,7 +82,7 @@ source/               di-gitignore
     id: "tatalaksana", jenis: "tatalaksana",
     tanya: "Bagaimana tatalaksananya, farmako dan nonfarmako?",
     // opsional: tanyaSimulasi: versi netral bila tanya menyebut diagnosis/topik (dipakai Simulasi saja)
-    // hanya pada bagian buatan Claude: tambahan: true, ditinjau: true (yang belum ditinjau ada di data-private)
+    // hanya pada bagian buatan Claude: tambahan: true, ditinjau: false (true setelah diverifikasi pemilik)
     // bagian susunan ulang: sumberHal: [27, 28]
     isi: "teks lengkap, markdown ringan (baris, '- ' bullet 2 tingkat, **tebal**, tabel pipa)",
     poin: [{ id: "p1", t: "Poin checklist", q: "Dosis amlodipin?", jenis: "dosis" }],

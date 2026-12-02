@@ -16,12 +16,6 @@
   "Lakukan ANP pada pasien ini!"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "edukasi",
-  "pencegahan",
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -101,6 +95,12 @@
     }
    ],
    "gambar": [
+    {
+     "src": "img/k22/p335-foto.jpg",
+     "asal": "eksternal",
+     "ket": "Foto klinis pasien",
+     "stimulus": true
+    },
     {
      "src": "img/k22/p335.jpg",
      "asal": "eksternal",
@@ -556,6 +556,246 @@ Fase stabilisasi jangan langsung 100% kebutuhan (cegah refeeding syndrome)`,
      "poin": [
       "p5",
       "p6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edukasi",
+   "jenis": "edukasi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Edukasi apa yang Anda berikan?",
+   "isi": `- Cara menyiapkan dan memberi formula serta makanan
+- Higiene dan oralit saat diare
+- Kontrol berat badan, imunisasi, stimulasi`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Cara pemberian makan"
+    },
+    {
+     "id": "p2",
+     "t": "Higiene"
+    },
+    {
+     "id": "p3",
+     "t": "Kontrol pertumbuhan"
+    },
+    {
+     "id": "p4",
+     "t": "Imunisasi dan stimulasi"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Pemberian makan",
+     "isi": `- Cara menyiapkan dan memberi formula serta makanan`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Higiene",
+     "isi": `- Higiene dan oralit saat diare`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kontrol, imunisasi, stimulasi",
+     "isi": `- Kontrol berat badan, imunisasi, stimulasi`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Health promotion: edukasi gizi dan PHBS
+- Specific protection: ASI, MPASI adekuat, imunisasi
+- Early diagnosis and prompt treatment: pantau KMS, tangani gizi kurang
+- Disability limitation: tata laksana gizi buruk dan komplikasi
+- Rehabilitation: tumbuh kejar dan stimulasi`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Health promotion"
+    },
+    {
+     "id": "p2",
+     "t": "Specific protection"
+    },
+    {
+     "id": "p3",
+     "t": "Early diagnosis and prompt treatment"
+    },
+    {
+     "id": "p4",
+     "t": "Disability limitation"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitation"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: edukasi gizi dan PHBS`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: ASI, MPASI adekuat, imunisasi`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: pantau KMS, tangani gizi kurang`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: tata laksana gizi buruk dan komplikasi`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: tumbuh kejar dan stimulasi`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: kekhawatiran orang tua atas diare dan kurus
+- Aspek klinis: gizi buruk dengan diare berulang
+- Aspek risiko internal: usia, penyakit dasar
+- Aspek eksternal/psikososial: asupan, ekonomi, pola asuh, sanitasi
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: kekhawatiran orang tua atas diare dan kurus`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: gizi buruk dengan diare berulang`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia, penyakit dasar`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: asupan, ekonomi, pola asuh, sanitasi`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa?",
+   "isi": `- Malnutrisi energi-protein: 4A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Malnutrisi energi-protein 4A",
+     "q": "SKDI gizi buruk?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Masalah utama",
+     "isi": `- Malnutrisi energi-protein: 4A`,
+     "poin": [
+      "p1"
      ]
     }
    ]

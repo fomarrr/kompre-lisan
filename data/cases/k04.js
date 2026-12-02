@@ -21,11 +21,6 @@
   "Edukasi"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "holistik",
-  "pencegahan",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -1247,6 +1242,216 @@ R/ Cotrimoxazole 480 mg tab No. XXVIII — S 1 dd tab 2`,
       "p6",
       "p7",
       "p8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: keluhan nyeri menelan; kekhawatiran dan harapan perlu digali, termasuk ketakutan akan stigma
+- Aspek klinis: sesuai daftar masalah
+- Aspek risiko internal: riwayat narkoba suntik, usia produktif
+- Aspek eksternal/psikososial: pengangguran, rumah kontrakan, tinggal dengan ibu dan istri, pergaulan pengguna
+- Derajat fungsional: dinilai dari kemampuan beraktivitas`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: keluhan nyeri menelan; kekhawatiran dan harapan perlu digali, termasuk ketakutan akan stigma`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai daftar masalah`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: riwayat narkoba suntik, usia produktif`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: pengangguran, rumah kontrakan, tinggal dengan ibu dan istri, pergaulan pengguna`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: dinilai dari kemampuan beraktivitas`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Promosi kesehatan: edukasi HIV, narkoba, perilaku seksual aman
+- Perlindungan khusus: kondom, tidak berbagi jarum, profilaksis infeksi oportunistik, PPIA
+- Diagnosis dini dan pengobatan segera: tes HIV pasangan dan kelompok berisiko, ARV dan OAT segera
+- Pembatasan disabilitas: kepatuhan ARV, monitoring, tangani infeksi oportunistik
+- Rehabilitasi: dukungan sebaya, psikososial, rehabilitasi napza, kembali produktif`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Promosi kesehatan"
+    },
+    {
+     "id": "p2",
+     "t": "Perlindungan khusus"
+    },
+    {
+     "id": "p3",
+     "t": "Diagnosis dini dan pengobatan segera"
+    },
+    {
+     "id": "p4",
+     "t": "Pembatasan disabilitas"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitasi"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Promosi kesehatan",
+     "isi": `- Promosi kesehatan: edukasi HIV, narkoba, perilaku seksual aman`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Perlindungan khusus",
+     "isi": `- Perlindungan khusus: kondom, tidak berbagi jarum, profilaksis infeksi oportunistik, PPIA`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Diagnosis dini dan pengobatan segera",
+     "isi": `- Diagnosis dini dan pengobatan segera: tes HIV pasangan dan kelompok berisiko, ARV dan OAT segera`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pembatasan disabilitas",
+     "isi": `- Pembatasan disabilitas: kepatuhan ARV, monitoring, tangani infeksi oportunistik`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitasi",
+     "isi": `- Rehabilitasi: dukungan sebaya, psikososial, rehabilitasi napza, kembali produktif`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa untuk diagnosis pada kasus ini?",
+   "isi": `- HIV/AIDS tanpa komplikasi: 4A
+- AIDS dengan komplikasi: 3A
+- Kandidiasis mulut: 4A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "HIV/AIDS tanpa komplikasi 4A",
+     "q": "SKDI HIV/AIDS tanpa komplikasi?"
+    },
+    {
+     "id": "p2",
+     "t": "AIDS dengan komplikasi 3A",
+     "q": "SKDI AIDS dengan komplikasi?"
+    },
+    {
+     "id": "p3",
+     "t": "Kandidiasis mulut 4A"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Infeksi utama tanpa komplikasi",
+     "isi": `- HIV/AIDS tanpa komplikasi: 4A`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Infeksi utama dengan komplikasi",
+     "isi": `- AIDS dengan komplikasi: 3A`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Infeksi mulut",
+     "isi": `- Kandidiasis mulut: 4A`,
+     "poin": [
+      "p3"
      ]
     }
    ]

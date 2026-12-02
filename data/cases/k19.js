@@ -21,11 +21,6 @@
   "Komplikasi dan prognosis"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "edukasi",
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -691,6 +686,190 @@
       "p4"
      ],
      "catatan": "Sumber hanya memuat pencegahan batu, tidak per lima tingkat."
+    }
+   ]
+  },
+  {
+   "id": "edukasi",
+   "jenis": "edukasi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Edukasi apa yang Anda berikan?",
+   "isi": `- Minum cukup sesuai anjuran, jangan menahan BAK
+- Saring urin untuk analisis batu
+- Tanda bahaya: demam, anuria, nyeri hebat, hematuria banyak
+- Kontrol fungsi ginjal dan pencitraan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Cukup minum"
+    },
+    {
+     "id": "p2",
+     "t": "Saring urin"
+    },
+    {
+     "id": "p3",
+     "t": "Tanda bahaya"
+    },
+    {
+     "id": "p4",
+     "t": "Kontrol berkala"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Asupan cairan dan berkemih",
+     "isi": `- Minum cukup sesuai anjuran, jangan menahan BAK`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Saring urin",
+     "isi": `- Saring urin untuk analisis batu`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Tanda bahaya",
+     "isi": `- Tanda bahaya: demam, anuria, nyeri hebat, hematuria banyak`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Kontrol berkala",
+     "isi": `- Kontrol fungsi ginjal dan pencitraan`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: nyeri pinggang memberat, kekhawatiran fungsi ginjal
+- Aspek klinis: sesuai diagnosis kerja
+- Aspek risiko internal: usia, jenis kelamin, kurang minum
+- Aspek eksternal/psikososial: pekerjaan, pola makan, pembiayaan
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: nyeri pinggang memberat, kekhawatiran fungsi ginjal`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia, jenis kelamin, kurang minum`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: pekerjaan, pola makan, pembiayaan`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa?",
+   "isi": `- Batu saluran kemih tanpa kolik: 3A
+- Kolik renal: 3A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Batu saluran kemih 3A",
+     "q": "SKDI batu saluran kemih?"
+    },
+    {
+     "id": "p2",
+     "t": "Kolik renal 3A",
+     "q": "SKDI kolik renal?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kondisi tanpa kolik",
+     "isi": `- Batu saluran kemih tanpa kolik: 3A`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kolik",
+     "isi": `- Kolik renal: 3A`,
+     "poin": [
+      "p2"
+     ]
     }
    ]
   }

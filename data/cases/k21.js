@@ -21,11 +21,6 @@
   "Tata laksana"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "pencegahan",
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -819,6 +814,189 @@
      "label": "Imunisasi dasar",
      "isi": `- Imunisasi dasar: hepatitis B, polio, BCG, DTP, campak`,
      "poin": []
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Health promotion: PHBS, ASI dan MPASI higienis
+- Specific protection: imunisasi (rotavirus, campak), cuci tangan, air bersih
+- Early diagnosis and prompt treatment: oralit dini, kenali dehidrasi
+- Disability limitation: rehidrasi adekuat, zinc
+- Rehabilitation: pulihkan status gizi`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Health promotion"
+    },
+    {
+     "id": "p2",
+     "t": "Specific protection"
+    },
+    {
+     "id": "p3",
+     "t": "Early diagnosis and prompt treatment"
+    },
+    {
+     "id": "p4",
+     "t": "Disability limitation"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitation"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: PHBS, ASI dan MPASI higienis`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: imunisasi (rotavirus, campak), cuci tangan, air bersih`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: oralit dini, kenali dehidrasi`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: rehidrasi adekuat, zinc`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: pulihkan status gizi`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: kekhawatiran ibu terhadap muntah dan diare berulang
+- Aspek klinis: sesuai diagnosis kerja
+- Aspek risiko internal: usia 1,5 tahun, riwayat sakit berulang
+- Aspek eksternal/psikososial: higiene, air minum, pengetahuan ibu, ekonomi
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: kekhawatiran ibu terhadap muntah dan diare berulang`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia 1,5 tahun, riwayat sakit berulang`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: higiene, air minum, pengetahuan ibu, ekonomi`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa?",
+   "isi": `- Gastroenteritis: 4A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Diare akut/gastroenteritis 4A",
+     "q": "SKDI kasus ini?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyakit utama",
+     "isi": `- Gastroenteritis: 4A`,
+     "poin": [
+      "p1"
+     ]
     }
    ]
   }

@@ -1,7 +1,6 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "kompre-lengkap", "runtimeExecutable": "python3", "runtimeArgs": ["-m", "http.server", "8000"], "port": 8000 },
-    { "name": "kompre-publik", "runtimeExecutable": "sh", "runtimeArgs": ["tools/serve-publik.sh"], "port": 8001 }
+    { "name": "kompre", "runtimeExecutable": "python3", "runtimeArgs": ["-m", "http.server", "8000"], "port": 8000 }
   ]
 }

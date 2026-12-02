@@ -16,12 +16,6 @@
   "Anamnesis!"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "edukasi",
-  "pencegahan",
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -447,6 +441,274 @@
      "isi": `**Rinorea hebat**: ipratropium (Atrovent) 2 x 2 puff; Nasonex 1 x 2 puff`,
      "poin": [
       "p9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edukasi",
+   "jenis": "edukasi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Edukasi apa yang Anda berikan?",
+   "isi": `- Hindari pencetus: debu, mainan berbulu, buku berdebu; atur suhu AC dan bersihkan filter
+- Cara pakai obat semprot hidung dan cuci hidung
+- Kontrol, terutama untuk pendengaran`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Pengendalian debu di kamar"
+    },
+    {
+     "id": "p2",
+     "t": "Perawatan AC"
+    },
+    {
+     "id": "p3",
+     "t": "Cara pakai semprot hidung"
+    },
+    {
+     "id": "p4",
+     "t": "Kontrol dan evaluasi pendengaran"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Hindari pencetus",
+     "isi": `- Hindari pencetus: debu, mainan berbulu, buku berdebu; atur suhu AC dan bersihkan filter`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Cara pakai obat hidung",
+     "isi": `- Cara pakai obat semprot hidung dan cuci hidung`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kontrol",
+     "isi": `- Kontrol, terutama untuk pendengaran`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Health promotion: PHBS
+- Specific protection: hindari alergen, kebersihan kamar
+- Early diagnosis and prompt treatment: obati rhinitis, periksa telinga dan adenoid
+- Disability limitation: rujuk THT bila komplikasi
+- Rehabilitation: pantau pendengaran dan prestasi sekolah`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Health promotion"
+    },
+    {
+     "id": "p2",
+     "t": "Specific protection"
+    },
+    {
+     "id": "p3",
+     "t": "Early diagnosis and prompt treatment"
+    },
+    {
+     "id": "p4",
+     "t": "Disability limitation"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitation"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: PHBS`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: hindari alergen, kebersihan kamar`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: obati rhinitis, periksa telinga dan adenoid`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: rujuk THT bila komplikasi`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: pantau pendengaran dan prestasi sekolah`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: bersin dan hidung mampet, kekhawatiran orang tua
+- Aspek klinis: sesuai diagnosis kerja
+- Aspek risiko internal: atopi
+- Aspek eksternal/psikososial: AC, debu mainan dan buku, gangguan belajar
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: bersin dan hidung mampet, kekhawatiran orang tua`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: atopi`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: AC, debu mainan dan buku, gangguan belajar`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa?",
+   "isi": `- Rinitis alergi: 4A
+- Rinosinusitis akut: 4A
+- Otitis media akut: 4A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Rinitis alergi 4A",
+     "q": "SKDI rinitis alergi?"
+    },
+    {
+     "id": "p2",
+     "t": "Rinosinusitis akut 4A",
+     "q": "SKDI rinosinusitis akut?"
+    },
+    {
+     "id": "p3",
+     "t": "Otitis media akut 4A",
+     "q": "SKDI otitis media akut?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Masalah hidung",
+     "isi": `- Rinitis alergi: 4A`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Masalah sinus",
+     "isi": `- Rinosinusitis akut: 4A`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Masalah telinga",
+     "isi": `- Otitis media akut: 4A`,
+     "poin": [
+      "p3"
      ]
     }
    ]

@@ -26,18 +26,6 @@
     return out.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   }
 
-  // Insert private (unreviewed) sections after the section named in `setelah` (null = front).
-  // Id collisions are left in place so the validator can report them.
-  function gabungTambahan(kasus, privat) {
-    const bagian = [...(kasus.bagian || [])];
-    let depan = 0;
-    for (const b of (privat && privat.bagian) || []) {
-      const i = b.setelah === null ? depan++ : bagian.findIndex((x) => x.id === b.setelah) + 1;
-      bagian.splice(i === 0 && b.setelah !== null ? bagian.length : i, 0, b);
-    }
-    return { ...kasus, bagian };
-  }
-
   const isTambahanBaru = (b) => !!(b && b.tambahan && !b.ditinjau);
 
   // Sections shown for a case; unreviewed additions only when `tambahan` is on.
@@ -208,7 +196,28 @@
     const bagian = (c && c.bagian) || [];
     return bagian.some(punyaKomponen) && bagian.every((b) => !String(b.isi || "").trim() || punyaKomponen(b));
   };
-  const bagianUjian = (c, tambahan) => bagianTampil(c, tambahan).filter(punyaKomponen);
+  // jenis: section kinds chosen in the setup (null = all)
+  const bagianUjian = (c, tambahan, jenis) => bagianTampil(c, tambahan).filter((b) => punyaKomponen(b) && (!jenis || jenis.includes(b.jenis)));
+
+  // "Shuffle cases per stase": stases in name order, cases shuffled inside each, every case once.
+  function antreanStase(cases, rng) {
+    const per = new Map();
+    for (const c of cases) per.set(c.stase, [...(per.get(c.stase) || []), c.id]);
+    return [...per.keys()].sort((a, b) => a.localeCompare(b, "id")).flatMap((st) => {
+      const ids = per.get(st).slice();
+      for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
+      return ids;
+    });
+  }
+  // Next queued case that is still in the pool; a used-up queue is refilled from the pool.
+  function ambilAntrean(antrean, pool, rng) {
+    const ada = new Set(pool.map((c) => c.id));
+    let q = (antrean || []).slice();
+    let i = q.findIndex((id) => ada.has(id));
+    if (i < 0) { q = antreanStase(pool, rng); i = q.length ? 0 : -1; }
+    if (i < 0) return { id: null, sisa: [] };
+    return { id: q[i], sisa: q.slice(i + 1) };
+  }
   const lanjutanBagian = (ses) => ({ id: LANJUTAN, jenis: LANJUTAN, komponen: (ses.lanjutan || []).map((l, i) => ({ id: "l" + i, label: l.q, isi: l.a, poin: [] })) });
 
   const BIAYA = { anamnesis: 15, pf: 30, pp: 60 };
@@ -412,10 +421,10 @@
 
   // ---------- progress state ----------
 
-  const SET_DEFAULT = { baruPerHari: 20, timer: 0, tambahan: null, kartuTambahan: false, sulit: false };
+  const SET_DEFAULT = { baruPerHari: 20, timer: 0, tambahan: null, kartuTambahan: false, sulit: false, simJenis: null, simAcak: false };
 
   function emptyState() {
-    return { v: 1, srs: {}, belajar: {}, riwayat: [], baru: {}, tinjau: {}, sync: {}, set: { ...SET_DEFAULT }, setT: 0, resetAt: 0 };
+    return { v: 1, srs: {}, belajar: {}, riwayat: [], baru: {}, sync: {}, migrasi: [], set: { ...SET_DEFAULT }, setT: 0, resetAt: 0 };
   }
 
   const pickMap = (m, ok) => {
@@ -429,13 +438,14 @@
     if (!isObj(x) || x.v !== 1) return s;
     s.srs = pickMap(x.srs, (v) => isObj(v) && typeof v.due === "number" && typeof v.t === "number");
     s.belajar = pickMap(x.belajar, (v) => isObj(v) && typeof v.t === "number");
-    s.tinjau = pickMap(x.tinjau, (v) => isObj(v) && typeof v.t === "number" && (v.status === "setuju" || v.status === "ubah"));
     s.riwayat = (Array.isArray(x.riwayat) ? x.riwayat : []).filter((e) => isObj(e) && e.id && typeof e.t === "number" && e.caseId).slice(0, 100);
     s.baru = pickMap(x.baru, (v) => typeof v === "number");
+    s.migrasi = Array.isArray(x.migrasi) ? x.migrasi.filter((m) => typeof m === "string") : [];
     s.sync = pickMap(x.sync, (v) => isObj(v) && typeof v.d === "string" && typeof v.n === "number" && typeof v.t === "number");
     if (isObj(x.set)) for (const k of Object.keys(SET_DEFAULT)) {
       const v = x.set[k];
-      if (k === "tambahan" ? v === null || typeof v === "boolean" : typeof v === typeof SET_DEFAULT[k]) s.set[k] = v;
+      if (k === "simJenis") { if (Array.isArray(v)) s.set[k] = v.filter((x) => typeof x === "string"); }
+      else if (k === "tambahan" ? v === null || typeof v === "boolean" : typeof v === typeof SET_DEFAULT[k]) s.set[k] = v;
     }
     s.setT = num(x.setT);
     s.resetAt = num(x.resetAt);
@@ -471,7 +481,7 @@
       const keys = [a, b].flatMap((x) => (x.belajar[id] && x.belajar[id].t >= cut ? Object.keys(x.belajar[id].lihat || {}) : []));
       if (keys.length) out.belajar[id] = { ...out.belajar[id], lihat: Object.fromEntries([...new Set(keys)].sort().map((k) => [k, 1])) };
     }
-    out.tinjau = mergeMap(a.tinjau, b.tinjau, cut);
+    out.migrasi = [...new Set([...a.migrasi, ...b.migrasi])].sort();
     out.sync = mergeMap(a.sync, b.sync, 0); // write counters survive a reset, so the daily budget holds
     const seen = new Map();
     for (const e of [...a.riwayat, ...b.riwayat]) if (e.t >= cut) seen.set(e.id, newer(seen.get(e.id), e));
@@ -481,6 +491,72 @@
     out.set = { ...win.set };
     out.setT = win.setT;
     return out;
+  }
+
+  // ---------- progress cleanup ----------
+  // Drop progress that points at ids no longer in the data: opened components/sections, ratings and
+  // weak-segment lists in exam history, and spaced-repetition cards. Scores in history are kept.
+  // Idempotent; returns the number of removed entries. Mutates `s`.
+  function bersihkanProgres(s, cases) {
+    let n = 0;
+    const byId = new Map(cases.map((c) => [c.id, c]));
+    const kunci = (c) => {
+      const out = new Set();
+      for (const b of c.bagian || []) { out.add(b.id); for (const k of b.komponen || []) out.add(`${b.id}/${k.id}`); }
+      return out;
+    };
+    const saring = (m, ok) => {
+      if (!isObj(m)) return m;
+      for (const k of Object.keys(m)) if (!ok(k)) { delete m[k]; n++; }
+      return m;
+    };
+    for (const id of Object.keys(s.belajar || {})) {
+      const c = byId.get(id);
+      if (!c) { delete s.belajar[id]; n++; continue; }
+      const ada = kunci(c);
+      saring(s.belajar[id].buka, (k) => ada.has(k));
+      saring(s.belajar[id].lihat, (k) => ada.has(k));
+    }
+    const kartu = new Set(cardsFromCases(cases).map((x) => x.id));
+    saring(s.srs, (k) => kartu.has(k));
+    for (const e of s.riwayat || []) {
+      const c = byId.get(e.caseId);
+      if (!c) continue;
+      const ada = kunci(c);
+      if (isObj(e.nilai)) for (const bid of Object.keys(e.nilai)) {
+        if (bid === LANJUTAN) continue;
+        if (!ada.has(bid)) { delete e.nilai[bid]; n++; continue; }
+        saring(e.nilai[bid], (kid) => ada.has(`${bid}/${kid}`));
+      }
+      if (e.skor && Array.isArray(e.skor.lemah)) {
+        const sisa = e.skor.lemah.filter((x) => ada.has(`${x.bagianId}/${x.kompId}`));
+        n += e.skor.lemah.length - sisa.length;
+        e.skor.lemah = sisa;
+      }
+    }
+    return n;
+  }
+
+  // One-time migrations, recorded in s.migrasi so each runs once per device (and once after a merge).
+  const MIGRASI = [
+    // 2026-12-03: k01 and k02 segments were re-split, so their component ids now mean different things
+    ["2026-12-03-segmen-k01-k02", (s) => {
+      const kena = (id) => id === "k01" || id === "k02";
+      for (const id of Object.keys(s.belajar)) if (kena(id)) {
+        const b = s.belajar[id];
+        for (const m of [b.buka, b.lihat]) if (isObj(m)) for (const k of Object.keys(m)) if (k.includes("/")) delete m[k];
+      }
+      for (const k of Object.keys(s.srs)) if (/^k0[12]\/[^/]+\/k-/.test(k)) delete s.srs[k];
+      for (const e of s.riwayat) if (kena(e.caseId)) {
+        e.nilai = {};
+        if (e.skor && Array.isArray(e.skor.lemah)) e.skor.lemah = [];
+      }
+    }],
+  ];
+  function jalankanMigrasi(s) {
+    let ada = false;
+    for (const [id, f] of MIGRASI) if (!s.migrasi.includes(id)) { f(s); s.migrasi.push(id); ada = true; }
+    return ada;
   }
 
   // ---------- private sync write budget ----------
@@ -559,16 +635,7 @@
 
   // ---------- review export ----------
 
-  // Review decisions of unreviewed sections, as written to tinjauan.json.
-  function buildTinjauan(cases, tinjau, now) {
-    const items = [];
-    for (const c of cases) for (const b of c.bagian || []) {
-      if (!isTambahanBaru(b)) continue;
-      const d = tinjau[`${c.id}/${b.id}`];
-      if (d) items.push({ caseId: c.id, bagianId: b.id, status: d.status, catatan: d.catatan || "" });
-    }
-    return { v: 1, dibuat: new Date(now).toISOString(), items };
-  }
+
 
   // ---------- dictation ----------
 
@@ -607,14 +674,14 @@
   }
 
   return {
-    BAKU, DAY, usableCases, gabungTambahan, isTambahanBaru, bagianTampil, searchCases,
+    BAKU, DAY, usableCases, isTambahanBaru, bagianTampil, searchCases,
     punyaKomponen, cekKomponen, labelTerlarang, sisaCatatan, dedent, isiTampil, barisSkeleton, kompCardId,
     cardIdFor, cardsFromCases, review, queue, jatuhTempo,
     pickCase, scoreSesi, pickLanjutan, restoreSesi,
-    siapSimulasi, bagianUjian, lanjutanBagian, biayaSegmen, fmtJam, fmtBiaya, isiSegmen, tambahWaktu, jamBagian, jamTotal,
+    siapSimulasi, bagianUjian, antreanStase, ambilAntrean, lanjutanBagian, biayaSegmen, fmtJam, fmtBiaya, isiSegmen, tambahWaktu, jamBagian, jamTotal,
     bukaSegmen, cekSegmen, sudahCek, statusSegmen, belumDikerjakan, nilaiSegmen, ringkasVignette,
-    emptyState, normState, mergeState, createStore, dayKey, encodeTransfer, decodeTransfer,
+    emptyState, normState, mergeState, bersihkanProgres, jalankanMigrasi, createStore, dayKey, encodeTransfer, decodeTransfer,
     utcDay, syncTotal, bumpSync, syncPlan,
-    buildTinjauan, createDictation,
+    createDictation,
   };
 });

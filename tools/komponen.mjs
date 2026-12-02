@@ -6,7 +6,6 @@
 //                                  and optionally the lines that are patient findings for this segment (temuan)
 //        >> 10-12                  patient findings that belong to no single segment (temuanBagian)
 //        ! kalimat                 part of the section `catatan` that belongs to the component above
-// Public sections are written to data/cases, private ones to data-private/tambahan.
 import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
@@ -64,12 +63,9 @@ function main(files) {
       const id = blok.slice(0, blok.indexOf("\n")).trim();
       const kasus = cases.find((c) => c.id === id);
       if (!kasus) throw new Error(`${id}: kasus tidak ditemukan`);
-      const filePrivat = path.join(root, "data-private/tambahan", `${id}.json`);
-      const privat = fs.existsSync(filePrivat) ? JSON.parse(fs.readFileSync(filePrivat, "utf8")) : { bagian: [] };
-      const semua = [...kasus.bagian, ...privat.bagian];
+      const semua = kasus.bagian;
       susunKomponen(semua, blok.slice(blok.indexOf("\n") + 1));
       fs.writeFileSync(path.join(root, "data/cases", `${id}.js`), keJs(kasus));
-      if (privat.bagian.length) fs.writeFileSync(filePrivat, JSON.stringify(privat, null, 1) + "\n");
       console.log(`${id}: ${semua.map((b) => `${b.id} ${(b.komponen || []).length}`).join(", ")}`);
     }
   }

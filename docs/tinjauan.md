@@ -1,6 +1,6 @@
 # Tinjauan
 
-Daftar `catatan` dari data publik dan bagian tambahan yang menunggu tinjauan. Isi bagian tambahan ada di `data-private/tambahan/kXX.json` (tidak ikut repo).
+Daftar `catatan` dari data publik dan bagian tambahan yang menunggu tinjauan. Bagian tambahan AI sekarang ada di `data/cases` dengan badge "Tambahan AI, belum diverifikasi".
 
 ## k01 (hlm. 1–15)
 

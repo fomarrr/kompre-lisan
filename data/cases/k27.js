@@ -19,11 +19,6 @@
   "Tatalaksana"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "edukasi",
-  "pencegahan",
-  "holistik"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -742,6 +737,219 @@
      "isi": `- Ensefalitis toksoplasma: SKDI 2 → rujuk`,
      "poin": [
       "p1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edukasi",
+   "jenis": "edukasi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Edukasi apa yang Anda berikan kepada keluarga?",
+   "isi": `- Jelaskan penyakit dan perlunya rawat/rujuk
+- Kepatuhan obat toksoplasma, ARV, dan OAT sesuai indikasi
+- Konseling HIV, kerahasiaan, pemeriksaan pasangan, kondom`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Penjelasan penyakit dan rujukan"
+    },
+    {
+     "id": "p2",
+     "t": "Kepatuhan pengobatan"
+    },
+    {
+     "id": "p3",
+     "t": "Konseling HIV dan pasangan"
+    },
+    {
+     "id": "p4",
+     "t": "Perilaku aman"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyakit dan rujukan",
+     "isi": `- Jelaskan penyakit dan perlunya rawat/rujuk`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kepatuhan pengobatan",
+     "isi": `- Kepatuhan obat toksoplasma, ARV, dan OAT sesuai indikasi`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Konseling dan perilaku aman",
+     "isi": `- Konseling HIV, kerahasiaan, pemeriksaan pasangan, kondom`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Health promotion: edukasi HIV
+- Specific protection: perilaku seksual aman, hindari daging mentah, profilaksis kotrimoksazol
+- Early diagnosis and prompt treatment: tes HIV dini, ARV
+- Disability limitation: terapi infeksi oportunistik
+- Rehabilitation: rehabilitasi neurologis dan dukungan psikososial`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Health promotion"
+    },
+    {
+     "id": "p2",
+     "t": "Specific protection"
+    },
+    {
+     "id": "p3",
+     "t": "Early diagnosis and prompt treatment"
+    },
+    {
+     "id": "p4",
+     "t": "Disability limitation"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitation"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: edukasi HIV`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: perilaku seksual aman, hindari daging mentah, profilaksis kotrimoksazol`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: tes HIV dini, ARV`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: terapi infeksi oportunistik`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: rehabilitasi neurologis dan dukungan psikososial`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: dibawa keluarga karena meracau; kekhawatiran keluarga
+- Aspek klinis: sesuai diagnosis kerja
+- Aspek risiko internal: HIV, riwayat ganja, perilaku seksual
+- Aspek eksternal/psikososial: dukungan keluarga, stigma, pembiayaan
+- Derajat fungsional: bergantung penuh saat ini`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: dibawa keluarga karena meracau; kekhawatiran keluarga`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: HIV, riwayat ganja, perilaku seksual`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: dukungan keluarga, stigma, pembiayaan`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: bergantung penuh saat ini`,
+     "poin": [
+      "p5"
      ]
     }
    ]

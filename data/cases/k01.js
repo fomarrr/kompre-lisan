@@ -13,11 +13,6 @@
  "vignette": "Pasien perempuan 55 tahun datang dengan keluhan lemas sejak 3 bulan.",
  "pertanyaanSumber": [],
  "catatan": "",
- "bagianPrivat": [
-  "holistik",
-  "pencegahan",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -601,6 +596,87 @@
 | Normal | < 5,7 | < 100 | < 140 |`,
      "poin": [
       "p6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `Kerangka jawaban. Sumber tidak memberi data psikososial, jadi isinya contoh yang harus digali saat anamnesis.
+- Aspek personal: alasan datang (lemas 3 bulan), harapan, kekhawatiran, persepsi
+- Aspek klinis: diagnosis kerja DM (tipe, status gizi, kontrol glikemik) beserta komorbid dan komplikasi
+- Aspek risiko internal: usia, riwayat keluarga, pola makan, aktivitas fisik, berat badan
+- Aspek risiko eksternal dan psikososial: dukungan keluarga, pola makan di rumah, pekerjaan, ekonomi, akses layanan
+- Derajat fungsional: skala 1–5 sesuai kemampuan beraktivitas`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal: alasan datang, harapan, kekhawatiran, persepsi"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis: diagnosis kerja, komorbid, komplikasi"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek risiko eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional (skala 1–5)",
+     "q": "Apa saja lima aspek diagnosis holistik?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `Kerangka jawaban. Sumber tidak memberi data psikososial, jadi isinya contoh yang harus digali saat anamnesis.
+- Aspek personal: alasan datang (lemas 3 bulan), harapan, kekhawatiran, persepsi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: diagnosis kerja DM (tipe, status gizi, kontrol glikemik) beserta komorbid dan komplikasi`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia, riwayat keluarga, pola makan, aktivitas fisik, berat badan`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek risiko eksternal dan psikososial: dukungan keluarga, pola makan di rumah, pekerjaan, ekonomi, akses layanan`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: skala 1–5 sesuai kemampuan beraktivitas`,
+     "poin": [
+      "p5"
      ]
     }
    ]
@@ -1250,6 +1326,128 @@
   - Acarbose: suapan pertama`,
      "poin": [
       "p8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan pada kasus ini.",
+   "isi": `- Promosi kesehatan: edukasi gizi seimbang, aktivitas fisik, berhenti merokok untuk pasien dan keluarga
+- Perlindungan khusus: pengendalian berat badan dan pola makan pada kelompok berisiko, termasuk anggota keluarga
+- Diagnosis dini dan pengobatan segera: skrining gula darah pada yang berisiko; terapi DM sejak terdiagnosis
+- Pembatasan disabilitas: kontrol glikemik, tekanan darah, lipid; skrining mata, ginjal, saraf, dan kaki
+- Rehabilitasi: pemulihan fungsi bila sudah ada komplikasi (mis. pascastroke, pascaamputasi), dukungan psikososial`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Promosi kesehatan"
+    },
+    {
+     "id": "p2",
+     "t": "Perlindungan khusus"
+    },
+    {
+     "id": "p3",
+     "t": "Diagnosis dini dan pengobatan segera (skrining gula darah)"
+    },
+    {
+     "id": "p4",
+     "t": "Pembatasan disabilitas (kontrol target, skrining komplikasi, perawatan kaki)"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitasi",
+     "q": "Sebutkan 5 tingkat pencegahan beserta contohnya pada kasus ini."
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Promosi kesehatan",
+     "isi": `- Promosi kesehatan: edukasi gizi seimbang, aktivitas fisik, berhenti merokok untuk pasien dan keluarga`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Perlindungan khusus",
+     "isi": `- Perlindungan khusus: pengendalian berat badan dan pola makan pada kelompok berisiko, termasuk anggota keluarga`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Diagnosis dini dan pengobatan segera",
+     "isi": `- Diagnosis dini dan pengobatan segera: skrining gula darah pada yang berisiko; terapi DM sejak terdiagnosis`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pembatasan disabilitas",
+     "isi": `- Pembatasan disabilitas: kontrol glikemik, tekanan darah, lipid; skrining mata, ginjal, saraf, dan kaki`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitasi",
+     "isi": `- Rehabilitasi: pemulihan fungsi bila sudah ada komplikasi (mis. pascastroke, pascaamputasi), dukungan psikososial`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa untuk kasus ini?",
+   "isi": `- Diabetes melitus tipe 2: 4A
+- Hipoglikemia ringan: 4A
+- Hipoglikemia berat: 3B`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "DM tipe 2: 4A",
+     "q": "SKDI diabetes melitus tipe 2?"
+    },
+    {
+     "id": "p2",
+     "t": "Hipoglikemia ringan 4A, berat 3B",
+     "q": "SKDI hipoglikemia ringan dan berat?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyakit utama",
+     "isi": `- Diabetes melitus tipe 2: 4A`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Hipoglikemia",
+     "isi": `- Hipoglikemia ringan: 4A
+- Hipoglikemia berat: 3B`,
+     "poin": [
+      "p2"
      ]
     }
    ]

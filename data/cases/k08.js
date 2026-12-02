@@ -18,9 +18,6 @@
   "Edukasi? (termasuk ke dalam talaks saja)"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "holistik"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -832,6 +829,84 @@
      "isi": `- Slide tata laksana mencantumkan SKDI 4A`,
      "poin": [
       "p1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: lemas dan pusing; kekhawatiran tentang kehamilan; harapan ibu dan bayi sehat
+- Aspek klinis: G1P0A0 hamil, anemia defisiensi besi
+- Aspek risiko internal: usia 16 tahun, asupan besi rendah, kebiasaan teh
+- Aspek eksternal/psikososial: sosial ekonomi rendah, dukungan pasangan dan keluarga, akses ANC
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: lemas dan pusing; kekhawatiran tentang kehamilan; harapan ibu dan bayi sehat`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: G1P0A0 hamil, anemia defisiensi besi`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia 16 tahun, asupan besi rendah, kebiasaan teh`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: sosial ekonomi rendah, dukungan pasangan dan keluarga, akses ANC`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
      ]
     }
    ]

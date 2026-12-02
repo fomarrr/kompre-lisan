@@ -19,11 +19,6 @@
   "Jelaskan cara pendaftaran BPJS!"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "pencegahan",
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -793,6 +788,203 @@
       "p5"
      ],
      "catatan": "Persyaratan mengikuti catatan saat masa pandemi; cek ketentuan terbaru."
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Health promotion: PHBS, kesehatan reproduksi
+- Specific protection: ANC rutin; kalsium dan aspirin pada risiko tinggi
+- Early diagnosis and prompt treatment: ukur TD dan protein urin tiap ANC; MgSO4, antihipertensi, rujuk
+- Disability limitation: cegah eklampsia dan komplikasi, terminasi sesuai indikasi
+- Rehabilitation: kontrol TD pascasalin, kontrasepsi`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Health promotion"
+    },
+    {
+     "id": "p2",
+     "t": "Specific protection"
+    },
+    {
+     "id": "p3",
+     "t": "Early diagnosis and prompt treatment"
+    },
+    {
+     "id": "p4",
+     "t": "Disability limitation"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitation"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: PHBS, kesehatan reproduksi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: ANC rutin; kalsium dan aspirin pada risiko tinggi`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: ukur TD dan protein urin tiap ANC; MgSO4, antihipertensi, rujuk`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: cegah eklampsia dan komplikasi, terminasi sesuai indikasi`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: kontrol TD pascasalin, kontrasepsi`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: nyeri kepala berat, kekhawatiran akan kehamilan pertama
+- Aspek klinis: G1 dengan preeklampsia berat
+- Aspek risiko internal: usia 44 tahun, nulipara
+- Aspek eksternal/psikososial: tidak pernah ANC, dukungan keluarga, pembiayaan
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: nyeri kepala berat, kekhawatiran akan kehamilan pertama`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: G1 dengan preeklampsia berat`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia 44 tahun, nulipara`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: tidak pernah ANC, dukungan keluarga, pembiayaan`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa?",
+   "isi": `- Preeklampsia: 3B
+- Eklampsia: 3B`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Preeklampsia 3B",
+     "q": "SKDI preeklampsia?"
+    },
+    {
+     "id": "p2",
+     "t": "Eklampsia 3B",
+     "q": "SKDI eklampsia?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kondisi sebelum kejang",
+     "isi": `- Preeklampsia: 3B`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kondisi dengan kejang",
+     "isi": `- Eklampsia: 3B`,
+     "poin": [
+      "p2"
+     ]
     }
    ]
   }

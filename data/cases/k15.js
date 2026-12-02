@@ -20,9 +20,6 @@
   "Tata Laksana"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "holistik"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -643,6 +640,84 @@
      "isi": `- Slide tata laksana: SKDI 2`,
      "poin": [
       "p1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: datang karena mimisan; kekhawatiran akan benjolan leher
+- Aspek klinis: sesuai diagnosis kerja, berat badan kurang
+- Aspek risiko internal: laki-laki, merokok, alkohol, pola makan
+- Aspek eksternal/psikososial: permukiman padat, paparan serbuk kayu dan asap, ekonomi
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: datang karena mimisan; kekhawatiran akan benjolan leher`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja, berat badan kurang`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: laki-laki, merokok, alkohol, pola makan`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: permukiman padat, paparan serbuk kayu dan asap, ekonomi`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
      ]
     }
    ]

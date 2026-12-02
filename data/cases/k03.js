@@ -19,11 +19,6 @@
   "Tulis resep"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "holistik",
-  "pencegahan",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -1023,6 +1018,216 @@ S 1 dd tab 1`,
 S 1 dd tab 1`,
      "poin": [
       "p2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: datang karena mudah lelah dan susah tidur; harapan dan kekhawatiran perlu digali
+- Aspek klinis: gagal jantung kronik ec HHD, hipertensi tidak terkontrol, obesitas, nyeri pinggang bawah
+- Aspek risiko internal: usia, obesitas, kurang aktivitas, kepatuhan obat
+- Aspek eksternal/psikososial: pekerjaan, pola makan keluarga, dukungan minum obat
+- Derajat fungsional: dinilai dari kemampuan beraktivitas`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek risiko eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: datang karena mudah lelah dan susah tidur; harapan dan kekhawatiran perlu digali`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: gagal jantung kronik ec HHD, hipertensi tidak terkontrol, obesitas, nyeri pinggang bawah`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia, obesitas, kurang aktivitas, kepatuhan obat`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: pekerjaan, pola makan keluarga, dukungan minum obat`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: dinilai dari kemampuan beraktivitas`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Promosi kesehatan: edukasi gaya hidup sehat pada pasien dan keluarga
+- Perlindungan khusus: diet rendah garam, aktivitas fisik, turunkan BB, stop rokok
+- Diagnosis dini dan pengobatan segera: pantau TD, skrining DM dan kerusakan organ, terapi adekuat
+- Pembatasan disabilitas: kepatuhan obat, cegah dekompensasi dan komplikasi
+- Rehabilitasi: rehabilitasi jantung dan latihan bertahap`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Promosi kesehatan"
+    },
+    {
+     "id": "p2",
+     "t": "Perlindungan khusus"
+    },
+    {
+     "id": "p3",
+     "t": "Diagnosis dini dan pengobatan segera"
+    },
+    {
+     "id": "p4",
+     "t": "Pembatasan disabilitas"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitasi"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Promosi kesehatan",
+     "isi": `- Promosi kesehatan: edukasi gaya hidup sehat pada pasien dan keluarga`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Perlindungan khusus",
+     "isi": `- Perlindungan khusus: diet rendah garam, aktivitas fisik, turunkan BB, stop rokok`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Diagnosis dini dan pengobatan segera",
+     "isi": `- Diagnosis dini dan pengobatan segera: pantau TD, skrining DM dan kerusakan organ, terapi adekuat`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pembatasan disabilitas",
+     "isi": `- Pembatasan disabilitas: kepatuhan obat, cegah dekompensasi dan komplikasi`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitasi",
+     "isi": `- Rehabilitasi: rehabilitasi jantung dan latihan bertahap`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa untuk diagnosis pada kasus ini?",
+   "isi": `- Gagal jantung kronik: 3A
+- Hipertensi esensial: 4A
+- Obesitas: 4A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Gagal jantung kronik 3A",
+     "q": "SKDI gagal jantung kronik?"
+    },
+    {
+     "id": "p2",
+     "t": "Hipertensi esensial 4A",
+     "q": "SKDI hipertensi esensial?"
+    },
+    {
+     "id": "p3",
+     "t": "Obesitas 4A"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Masalah utama",
+     "isi": `- Gagal jantung kronik: 3A`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tekanan darah",
+     "isi": `- Hipertensi esensial: 4A`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Status gizi",
+     "isi": `- Obesitas: 4A`,
+     "poin": [
+      "p3"
      ]
     }
    ]

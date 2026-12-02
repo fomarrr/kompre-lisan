@@ -22,11 +22,6 @@
   "Kriteria rujuk"
  ],
  "catatan": "Vignette disusun dari foto pada slide; sumber tidak menuliskan identitas atau keluhan.",
- "bagianPrivat": [
-  "edukasi",
-  "pencegahan",
-  "holistik"
- ],
  "bagian": [
   {
    "id": "primary",
@@ -944,6 +939,219 @@
      "isi": `- Luka bakar derajat 3 dan 4: 3B`,
      "poin": [
       "p2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edukasi",
+   "jenis": "edukasi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Edukasi apa yang Anda berikan?",
+   "isi": `- Pertolongan pertama: dinginkan dengan air mengalir, jangan olesi bahan rumah tangga, jangan pecahkan lepuh
+- Jaga balutan, kenali tanda infeksi, kontrol
+- Asupan nutrisi dan latihan gerak`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Pertolongan pertama"
+    },
+    {
+     "id": "p2",
+     "t": "Perawatan balutan"
+    },
+    {
+     "id": "p3",
+     "t": "Tanda infeksi"
+    },
+    {
+     "id": "p4",
+     "t": "Nutrisi dan latihan gerak"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Pertolongan pertama",
+     "isi": `- Pertolongan pertama: dinginkan dengan air mengalir, jangan olesi bahan rumah tangga, jangan pecahkan lepuh`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Perawatan balutan dan tanda infeksi",
+     "isi": `- Jaga balutan, kenali tanda infeksi, kontrol`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Nutrisi dan latihan gerak",
+     "isi": `- Asupan nutrisi dan latihan gerak`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Health promotion: edukasi bahaya api
+- Specific protection: alat pelindung, pengawasan anak, hindari atraksi berbahaya
+- Early diagnosis and prompt treatment: pertolongan pertama dan resusitasi
+- Disability limitation: cegah infeksi dan kontraktur
+- Rehabilitation: fisioterapi, bedah rekonstruksi, dukungan psikologis`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Health promotion"
+    },
+    {
+     "id": "p2",
+     "t": "Specific protection"
+    },
+    {
+     "id": "p3",
+     "t": "Early diagnosis and prompt treatment"
+    },
+    {
+     "id": "p4",
+     "t": "Disability limitation"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitation"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: edukasi bahaya api`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: alat pelindung, pengawasan anak, hindari atraksi berbahaya`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: pertolongan pertama dan resusitasi`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: cegah infeksi dan kontraktur`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: fisioterapi, bedah rekonstruksi, dukungan psikologis`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: nyeri, cemas akan bekas luka
+- Aspek klinis: sesuai diagnosis
+- Aspek risiko internal: usia, perilaku
+- Aspek eksternal/psikososial: pengawasan, lingkungan, pembiayaan
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: nyeri, cemas akan bekas luka`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia, perilaku`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: pengawasan, lingkungan, pembiayaan`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
      ]
     }
    ]

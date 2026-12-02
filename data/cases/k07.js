@@ -14,11 +14,6 @@
  "vignette": "Tn. I, 48 tahun datang dengan keluhan nyeri di tengah dada yang terasa hingga punggung belakang, seperti tertimpa beban berat, selama 30 menit pada 4 jam SMRS. Ada keringat dingin, mual muntah.",
  "pertanyaanSumber": [],
  "catatan": "Keterangan penguji di vignette: pasien datang ke UGD sudah diberi tata laksana, dicek EKG dan darah, lalu ditanya data apa yang perlu ditambahkan.",
- "bagianPrivat": [
-  "holistik",
-  "pencegahan",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "tata-primer",
@@ -559,17 +554,20 @@ Pro: Tn. X, umur 56 tahun`,
     {
      "src": "img/k07/p113.jpg",
      "asal": "eksternal",
-     "ket": "EKG pasien"
+     "ket": "EKG pasien",
+     "stimulus": true
     },
     {
      "src": "img/k07/p114.jpg",
      "asal": "eksternal",
-     "ket": "EKG dengan lead posterior"
+     "ket": "EKG dengan lead posterior",
+     "stimulus": true
     },
     {
      "src": "img/k07/p117.jpg",
      "asal": "eksternal",
-     "ket": "Foto toraks"
+     "ket": "Foto toraks",
+     "stimulus": true
     },
     {
      "src": "img/k07/p118.jpg",
@@ -1006,6 +1004,196 @@ Pro: Tn. X, umur 56 tahun`,
      "poin": [
       "p4"
      ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: nyeri dada, takut meninggal, harapan segera tertolong
+- Aspek klinis: sesuai diagnosis kerja
+- Aspek risiko internal: laki-laki > 40 tahun, faktor risiko kardiovaskular yang ditemukan
+- Aspek eksternal/psikososial: pekerjaan, stres, pola makan, dukungan keluarga, pembiayaan
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: nyeri dada, takut meninggal, harapan segera tertolong`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: laki-laki > 40 tahun, faktor risiko kardiovaskular yang ditemukan`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: pekerjaan, stres, pola makan, dukungan keluarga, pembiayaan`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Promosi kesehatan: gaya hidup sehat jantung
+- Perlindungan khusus: berhenti merokok, kontrol TD, gula, lipid, berat badan
+- Diagnosis dini dan pengobatan segera: kenali nyeri dada, reperfusi tepat waktu
+- Pembatasan disabilitas: antiplatelet, statin, beta blocker, ACEi sesuai indikasi, kontrol rutin
+- Rehabilitasi: rehabilitasi jantung`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Promosi kesehatan"
+    },
+    {
+     "id": "p2",
+     "t": "Perlindungan khusus"
+    },
+    {
+     "id": "p3",
+     "t": "Diagnosis dini dan pengobatan segera"
+    },
+    {
+     "id": "p4",
+     "t": "Pembatasan disabilitas"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitasi"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Promosi kesehatan",
+     "isi": `- Promosi kesehatan: gaya hidup sehat jantung`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Perlindungan khusus",
+     "isi": `- Perlindungan khusus: berhenti merokok, kontrol TD, gula, lipid, berat badan`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Diagnosis dini dan pengobatan segera",
+     "isi": `- Diagnosis dini dan pengobatan segera: kenali nyeri dada, reperfusi tepat waktu`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pembatasan disabilitas",
+     "isi": `- Pembatasan disabilitas: antiplatelet, statin, beta blocker, ACEi sesuai indikasi, kontrol rutin`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitasi",
+     "isi": `- Rehabilitasi: rehabilitasi jantung`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa untuk kasus ini?",
+   "isi": `- Infark miokard: 3B
+- Sindrom koroner akut: 3B`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Infark miokard 3B",
+     "q": "SKDI infark miokard?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- Infark miokard: 3B`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kelompok sindrom",
+     "isi": `- Sindrom koroner akut: 3B`,
+     "poin": []
     }
    ]
   }

@@ -24,10 +24,6 @@
   "Rujuk"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "skdi",
-  "holistik"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -1229,6 +1225,125 @@ Rujuk juga bila ada kegawatan (batuk darah tidak berhenti) atau suspek keganasan
      "isi": `Rujuk juga bila ada kegawatan (batuk darah tidak berhenti) atau suspek keganasan paru.`,
      "poin": [
       "p7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa?",
+   "isi": `- Tuberkulosis paru tanpa komplikasi: 4A
+- Tuberkulosis dengan HIV: 3A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "TB paru tanpa komplikasi 4A",
+     "q": "SKDI TB paru?"
+    },
+    {
+     "id": "p2",
+     "t": "TB dengan HIV 3A",
+     "q": "SKDI TB dengan HIV?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyakit utama tanpa komplikasi",
+     "isi": `- Tuberkulosis paru tanpa komplikasi: 4A`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Dengan koinfeksi",
+     "isi": `- Tuberkulosis dengan HIV: 3A`,
+     "poin": [
+      "p2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: batuk lama, kekhawatiran kanker seperti ayahnya
+- Aspek klinis: sesuai diagnosis kerja
+- Aspek risiko internal: usia produktif, riwayat keluarga kanker paru, nafsu makan turun
+- Aspek eksternal/psikososial: lingkungan tempat tinggal, ventilasi, keluarga serumah
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: batuk lama, kekhawatiran kanker seperti ayahnya`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia produktif, riwayat keluarga kanker paru, nafsu makan turun`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: lingkungan tempat tinggal, ventilasi, keluarga serumah`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
      ]
     }
    ]

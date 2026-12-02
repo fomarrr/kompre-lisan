@@ -20,10 +20,6 @@
   "Tata Laksana Komprehensif"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -836,6 +832,125 @@
      "poin": [
       "p2",
       "p6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: datang karena sesak mendadak; harapan dan kekhawatiran pasien/keluarga
+- Aspek klinis: sesuai diagnosis kerja, beserta obesitas dan tekanan darah tinggi
+- Aspek risiko internal: usia lanjut, obesitas, hipertensi
+- Aspek eksternal/psikososial: perawat di rumah, pekerjaan, pembiayaan
+- Derajat fungsional: sesuai keterbatasan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: datang karena sesak mendadak; harapan dan kekhawatiran pasien/keluarga`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja, beserta obesitas dan tekanan darah tinggi`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia lanjut, obesitas, hipertensi`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: perawat di rumah, pekerjaan, pembiayaan`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keterbatasan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa untuk diagnosis pada kasus ini?",
+   "isi": `- Sindrom koroner akut: 3B
+- Gagal jantung akut: 3B`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "ACS 3B",
+     "q": "SKDI sindrom koroner akut?"
+    },
+    {
+     "id": "p2",
+     "t": "Gagal jantung akut 3B",
+     "q": "SKDI gagal jantung akut?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyebab dasar",
+     "isi": `- Sindrom koroner akut: 3B`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kondisi akut utama",
+     "isi": `- Gagal jantung akut: 3B`,
+     "poin": [
+      "p2"
      ]
     }
    ]

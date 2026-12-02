@@ -17,9 +17,6 @@
   "Uraikan 5 tingkat pencegahan pada pasien ini"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -1175,6 +1172,74 @@
      "isi": `- Edukasi komplikasi hipertensi dan dislipidemia: penyakit jantung, ginjal, hepar, stroke, gangguan metabolik, penyakit vaskular`,
      "poin": [
       "p6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa untuk diagnosis pada kasus ini?",
+   "isi": `- Hipertensi esensial: 4A
+- Dislipidemia: 4A
+- Tension headache: 4A
+- Obesitas: 4A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Hipertensi esensial 4A",
+     "q": "SKDI hipertensi esensial?"
+    },
+    {
+     "id": "p2",
+     "t": "Dislipidemia 4A",
+     "q": "SKDI dislipidemia?"
+    },
+    {
+     "id": "p3",
+     "t": "Tension headache 4A",
+     "q": "SKDI tension headache?"
+    },
+    {
+     "id": "p4",
+     "t": "Obesitas 4A"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Tekanan darah",
+     "isi": `- Hipertensi esensial: 4A`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Lipid",
+     "isi": `- Dislipidemia: 4A`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Nyeri kepala",
+     "isi": `- Tension headache: 4A`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Status gizi",
+     "isi": `- Obesitas: 4A`,
+     "poin": [
+      "p4"
      ]
     }
    ]

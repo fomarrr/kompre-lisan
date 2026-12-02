@@ -21,13 +21,6 @@
   "Tata laksana"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "diagnosis",
-  "edukasi",
-  "pencegahan",
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "primary",
@@ -438,6 +431,58 @@
    ]
   },
   {
+   "id": "diagnosis",
+   "jenis": "diagnosis",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Tuliskan diagnosis kerja pada kasus ini.",
+   "isi": `- Luka tembak masuk pada dada kiri (tidak tembus), curiga peluru tertinggal
+- Luka tembak tembus pada lengan atas kiri
+- Singkirkan pneumotoraks, hematotoraks, dan fraktur`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Luka tembak dada kiri tidak tembus"
+    },
+    {
+     "id": "p2",
+     "t": "Luka tembak tembus lengan atas kiri"
+    },
+    {
+     "id": "p3",
+     "t": "Singkirkan komplikasi toraks dan fraktur"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Luka di dada",
+     "isi": `- Luka tembak masuk pada dada kiri (tidak tembus), curiga peluru tertinggal`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Luka di lengan",
+     "isi": `- Luka tembak tembus pada lengan atas kiri`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Yang perlu disingkirkan",
+     "isi": `- Singkirkan pneumotoraks, hematotoraks, dan fraktur`,
+     "poin": [
+      "p3"
+     ]
+    }
+   ]
+  },
+  {
    "id": "tatalaksana",
    "jenis": "tatalaksana",
    "tanya": "Bagaimana tata laksana awalnya? Sebutkan dosis.",
@@ -605,6 +650,246 @@
      "isi": `- Safety triangle: m. pektoralis mayor, m. latissimus dorsi, ICS 5`,
      "poin": [
       "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edukasi",
+   "jenis": "edukasi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Edukasi apa yang Anda berikan kepada pasien dan keluarga?",
+   "isi": `- Jelaskan kondisi, risiko komplikasi, dan rencana rujukan; minta persetujuan tindakan
+- Segera lapor bila sesak, nyeri dada memberat, atau demam
+- Jelaskan aspek hukum: pelaporan dan visum atas permintaan penyidik`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Kondisi dan rencana rujukan"
+    },
+    {
+     "id": "p2",
+     "t": "Informed consent"
+    },
+    {
+     "id": "p3",
+     "t": "Tanda bahaya"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek medikolegal"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kondisi dan persetujuan",
+     "isi": `- Jelaskan kondisi, risiko komplikasi, dan rencana rujukan; minta persetujuan tindakan`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tanda bahaya",
+     "isi": `- Segera lapor bila sesak, nyeri dada memberat, atau demam`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Aspek hukum",
+     "isi": `- Jelaskan aspek hukum: pelaporan dan visum atas permintaan penyidik`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Health promotion: edukasi keselamatan dan pencegahan kekerasan
+- Specific protection: pengendalian senjata api, imunisasi tetanus
+- Early diagnosis and prompt treatment: primary survey, kenali komplikasi toraks
+- Disability limitation: WSD/torakotomi, cegah infeksi
+- Rehabilitation: fisioterapi dada dan lengan, pendampingan psikologis`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Health promotion"
+    },
+    {
+     "id": "p2",
+     "t": "Specific protection"
+    },
+    {
+     "id": "p3",
+     "t": "Early diagnosis and prompt treatment"
+    },
+    {
+     "id": "p4",
+     "t": "Disability limitation"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitation"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: edukasi keselamatan dan pencegahan kekerasan`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: pengendalian senjata api, imunisasi tetanus`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: primary survey, kenali komplikasi toraks`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: WSD/torakotomi, cegah infeksi`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: fisioterapi dada dan lengan, pendampingan psikologis`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: nyeri, takut, harapan selamat
+- Aspek klinis: sesuai diagnosis kerja
+- Aspek risiko internal: usia muda
+- Aspek eksternal/psikososial: kekerasan di lingkungan, keamanan, pembiayaan, proses hukum
+- Derajat fungsional: terganggu akibat luka`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: nyeri, takut, harapan selamat`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia muda`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: kekerasan di lingkungan, keamanan, pembiayaan, proses hukum`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: terganggu akibat luka`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI/kompetensi terkait?",
+   "isi": `- Luka tembak (trauma dan aspek medikolegal): 3B`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Luka tembak 3B",
+     "q": "SKDI luka tembak?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kompetensi terkait",
+     "isi": `- Luka tembak (trauma dan aspek medikolegal): 3B`,
+     "poin": [
+      "p1"
      ]
     }
    ]

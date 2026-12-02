@@ -17,11 +17,6 @@
   "Tatalaksana"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "holistik",
-  "pencegahan",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -756,6 +751,189 @@ R/ Capsaicin topikal 2% No. I — S 3 dd oleskan di bagian yang nyeri`,
      "isi": `- Alat bantu gerak, splint/proteksi sendi`,
      "poin": [
       "p6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: datang karena nyeri lutut; harapan bisa beraktivitas dan beribadah; kekhawatiran perlu digali
+- Aspek klinis: osteoarthritis genu dextra
+- Aspek risiko internal: usia, perempuan, berat badan
+- Aspek eksternal/psikososial: aktivitas rumah tangga, kondisi rumah, dukungan keluarga
+- Derajat fungsional: sesuai keterbatasan aktivitas`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: datang karena nyeri lutut; harapan bisa beraktivitas dan beribadah; kekhawatiran perlu digali`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: osteoarthritis genu dextra`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia, perempuan, berat badan`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: aktivitas rumah tangga, kondisi rumah, dukungan keluarga`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keterbatasan aktivitas`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Promosi kesehatan: edukasi kesehatan sendi dan berat badan ideal
+- Perlindungan khusus: hindari beban berlebih dan cedera lutut, latihan penguatan otot
+- Diagnosis dini dan pengobatan segera: kenali nyeri dan kaku sendi, terapi sesuai
+- Pembatasan disabilitas: latihan, alat bantu, kontrol nyeri, cegah jatuh
+- Rehabilitasi: fisioterapi, rehabilitasi pascaoperasi`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Promosi kesehatan"
+    },
+    {
+     "id": "p2",
+     "t": "Perlindungan khusus"
+    },
+    {
+     "id": "p3",
+     "t": "Diagnosis dini dan pengobatan segera"
+    },
+    {
+     "id": "p4",
+     "t": "Pembatasan disabilitas"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitasi"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Promosi kesehatan",
+     "isi": `- Promosi kesehatan: edukasi kesehatan sendi dan berat badan ideal`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Perlindungan khusus",
+     "isi": `- Perlindungan khusus: hindari beban berlebih dan cedera lutut, latihan penguatan otot`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Diagnosis dini dan pengobatan segera",
+     "isi": `- Diagnosis dini dan pengobatan segera: kenali nyeri dan kaku sendi, terapi sesuai`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pembatasan disabilitas",
+     "isi": `- Pembatasan disabilitas: latihan, alat bantu, kontrol nyeri, cegah jatuh`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitasi",
+     "isi": `- Rehabilitasi: fisioterapi, rehabilitasi pascaoperasi`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa untuk kasus ini?",
+   "isi": `- Osteoartritis: 3A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Osteoartritis 3A",
+     "q": "SKDI osteoartritis?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyakit sendi",
+     "isi": `- Osteoartritis: 3A`,
+     "poin": [
+      "p1"
      ]
     }
    ]

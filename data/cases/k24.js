@@ -19,10 +19,6 @@
   "Pencegahan 5 tingkat"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "pat",
@@ -1109,6 +1105,111 @@
      "isi": `- Rehabilitation: belum ada`,
      "poin": [
       "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: orang tua panik, takut berulang atau kerusakan otak
+- Aspek klinis: sesuai diagnosis kerja dengan fokus infeksi
+- Aspek risiko internal: usia 15 bulan
+- Aspek eksternal/psikososial: pengetahuan orang tua, akses fasilitas
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: orang tua panik, takut berulang atau kerusakan otak`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja dengan fokus infeksi`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia 15 bulan`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: pengetahuan orang tua, akses fasilitas`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa?",
+   "isi": `- Kejang demam: 4A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Kejang demam 4A",
+     "q": "SKDI kasus ini?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyakit utama",
+     "isi": `- Kejang demam: 4A`,
+     "poin": [
+      "p1"
      ]
     }
    ]

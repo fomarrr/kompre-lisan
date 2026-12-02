@@ -785,3 +785,14 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 <!-- /k33 -->
+
+## Gambar stimulus (2026-12-03)
+
+Gambar bertanda `stimulus` tampil sebelum segmen dijawab (Simulasi: di kartu Penguji tanpa keterangan; Belajar: di bawah pertanyaan).
+- k07 pp: EKG pasien, EKG lead posterior, foto toraks.
+- k22 pf: foto klinis pasien (dipotong dari slide hlm. 335, tanpa teks).
+- k25 pp: foto toraks.
+- k30 pf: foto klinis pasien (dipotong dari hlm. 492); temuan status generalis/kulit dipindah jadi kunci.
+- k31 pf: foto luka pasien (dipotong dari hlm. 510).
+- ⚠ k13 pf: sumber tidak punya foto klinis/otoskopi pasien (slide PF berupa tabel hasil, slide stadium hanya teks), jadi dibiarkan seperti sebelumnya.
+- ⚠ Belum dipasang: k16 pp (foto toraks menyatu dengan bagan alur), k23 diagnosis dan k25 pf (kurva pertumbuhan mungkin berisi coretan jawaban), k28 pf (foto berlabel diagnosis), k32 lokalis (bagan berisi teks jawaban).

@@ -5,13 +5,13 @@ Situs statis belajar & simulasi **Ujian Komprehensif Lisan FKUI**. Desain: `docs
 ## Aturan
 
 - Seperti pt-study: `index.html` + `js/core.js` (logika murni, dites) + `js/app.js` (tampilan) + `data/cases/*.js` + `img/`. Tanpa framework, build step, atau API berbayar. Penilaian = self-check checklist. `../pt-study` hanya dibaca.
-- Hosting: GitHub Pages **publik**, repo `fomarrr/kompre-lisan`. Hanya `source/` (PDF) dan `data-private/` yang tidak pernah di-commit. Semua gambar (`img/`) dan slide asli (`slides/`) publik: keputusan pemilik 2026-12-02, termasuk slide bernama/berfoto. Teks data tanpa token, email, atau nama orang dari slide.
+- Hosting: GitHub Pages **publik**, repo `fomarrr/kompre-lisan`. Hanya `source/` (PDF) yang tidak pernah di-commit. Semua gambar (`img/`) dan slide asli (`slides/`) publik: keputusan pemilik 2026-12-02, termasuk slide bernama/berfoto. Teks data tanpa token, email, atau nama orang dari slide.
 - Tiga mode saja: Belajar, Simulasi Ujian, Hafalan. Jangan menambah fitur tanpa diminta.
 - UI: **tidak ada bar/tab menempel di bawah** (browser Lens iOS memotongnya), tanpa logo, light & dark, nyaman di HP dan laptop, posisi tombol konsisten.
 - Isi kunci **mengikuti sumber apa adanya**. Jangan membetulkan isi medis; yang janggal ditulis di `catatan`.
-- Hanya bagian baku yang sama sekali tidak ada boleh dilengkapi: `tambahan: true`, `ditinjau: false`, badge "Tambahan, belum ditinjau". Disimpan di `data-private/tambahan/kXX.json` (gitignore); loader menggabungkan hanya bila file ada. Setelah ditinjau, pindahkan ke `data/cases` dengan `ditinjau:true`.
+- Hanya bagian baku yang sama sekali tidak ada boleh dilengkapi: `tambahan: true`, `ditinjau: false`, badge "Tambahan AI, belum diverifikasi". Disimpan di `data/cases` (publik) bersama bagian lain; default tampil, bisa disembunyikan lewat Pengaturan. Tidak ada mode lengkap/publik atau Mode tinjau.
 - Bagian yang disusun ulang dari slide lain: `sumberHal: [halaman]`.
-- Simulasi tidak menampilkan judul, topik, atau diagnosis sebelum ujian selesai; hanya vignette dan stase. Skor terpisah, kartu hafalan default mati. Hanya pemilik yang mengubah `ditinjau`.
+- Simulasi tidak menampilkan judul, topik, atau diagnosis sebelum ujian selesai; hanya vignette dan stase. Skor tambahan terpisah. Hanya pemilik yang mengubah `ditinjau`.
 - Gambar wajib punya `asal`: `senior` atau `eksternal` (buku/guideline/jurnal/screenshot web; ragu = eksternal), hanya dicatat; semua file di `img/`. Poin kunci selalu disalin jadi teks.
 - Simulasi memakai `tanyaSimulasi`/`vignetteSimulasi` (versi netral) bila teks asli membocorkan diagnosis/topik; Belajar memakai teks asli. Daftarnya di `docs/laporan-konversi.md`.
 - Id kasus = urutan di PDF (`k01`, …); nomor asli di `noSumber` (`null` bila tidak ada).

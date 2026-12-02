@@ -19,11 +19,6 @@
   "Tata laksana"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "pp",
-  "edukasi",
-  "holistik"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -715,6 +710,206 @@
      "isi": `- Abortus spontan komplit: 4A`,
      "poin": [
       "p3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pp",
+   "jenis": "pp",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Pemeriksaan penunjang apa yang Anda minta?",
+   "isi": `- DPL (Hb, leukosit, trombosit), golongan darah ABO dan rhesus
+- Tes kehamilan (beta-hCG)
+- USG: sisa jaringan konsepsi, singkirkan KET dan mola
+- Bila demam: kultur sesuai fasilitas; faal hemostasis bila perdarahan banyak`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "DPL dan golongan darah"
+    },
+    {
+     "id": "p2",
+     "t": "Tes kehamilan"
+    },
+    {
+     "id": "p3",
+     "t": "USG"
+    },
+    {
+     "id": "p4",
+     "t": "Pemeriksaan infeksi dan hemostasis"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Darah dan golongan darah",
+     "isi": `- DPL (Hb, leukosit, trombosit), golongan darah ABO dan rhesus`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tes kehamilan",
+     "isi": `- Tes kehamilan (beta-hCG)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Pencitraan",
+     "isi": `- USG: sisa jaringan konsepsi, singkirkan KET dan mola`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Infeksi dan hemostasis",
+     "isi": `- Bila demam: kultur sesuai fasilitas; faal hemostasis bila perdarahan banyak`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edukasi",
+   "jenis": "edukasi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Edukasi apa yang Anda berikan?",
+   "isi": `- Jelaskan diagnosis dan perlunya rujukan serta tindakan
+- Tanda bahaya: perdarahan banyak, demam, nyeri hebat, cairan berbau
+- Dukungan emosional, kontrasepsi, perencanaan kehamilan berikutnya`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Diagnosis dan rencana rujukan"
+    },
+    {
+     "id": "p2",
+     "t": "Tanda bahaya"
+    },
+    {
+     "id": "p3",
+     "t": "Dukungan emosional"
+    },
+    {
+     "id": "p4",
+     "t": "Kontrasepsi dan perencanaan kehamilan"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis dan rujukan",
+     "isi": `- Jelaskan diagnosis dan perlunya rujukan serta tindakan`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tanda bahaya",
+     "isi": `- Tanda bahaya: perdarahan banyak, demam, nyeri hebat, cairan berbau`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Dukungan dan kontrasepsi",
+     "isi": `- Dukungan emosional, kontrasepsi, perencanaan kehamilan berikutnya`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: takut kehilangan kehamilan lagi, harapan perdarahan berhenti
+- Aspek klinis: sesuai diagnosis kerja
+- Aspek risiko internal: usia 35 tahun, riwayat abortus
+- Aspek eksternal/psikososial: dukungan suami, akses rujukan, pembiayaan
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: takut kehilangan kehamilan lagi, harapan perdarahan berhenti`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia 35 tahun, riwayat abortus`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: dukungan suami, akses rujukan, pembiayaan`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
      ]
     }
    ]

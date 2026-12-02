@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { validateCases, versionErrors, gabungTambahan, BAKU } from "../tools/validate.mjs";
+import { validateCases, versionErrors, BAKU } from "../tools/validate.mjs";
 
 const root = fs.mkdtempSync(path.join(os.tmpdir(), "kompre-"));
 fs.mkdirSync(path.join(root, "img/k01"), { recursive: true });
@@ -34,7 +34,6 @@ const rusak = {
   "jenis bagian tak dikenal": (c) => { c.bagian.push({ ...c.bagian[0], id: "x", jenis: "aneh" }); },
   "bagian baku hilang": (c) => { c.bagian.pop(); },
   "id bagian ganda": (c) => { c.bagian.push({ ...c.bagian[0], jenis: "lain" }); },
-  "tambahan belum ditinjau di data publik": (c) => { Object.assign(c.bagian[0], { tambahan: true, ditinjau: false, catatan: "cek" }); },
   "tambahan tanpa catatan": (c) => { Object.assign(c.bagian[0], { tambahan: true, ditinjau: true }); },
   "sumberHal bukan daftar halaman": (c) => { c.bagian[0].sumberHal = ["27"]; },
   "sumberHal kosong": (c) => { c.bagian[0].sumberHal = []; },
@@ -90,46 +89,12 @@ test("versi: tanpa index.html dilewati, beda versi jadi error", () => {
   assert.ok(versionErrors(r).length > 0);
 });
 
-// unreviewed sections live in data-private/tambahan/<id>.json
-function pisah() {
+test("tambahan: bagian AI belum diverifikasi boleh di data publik; bagianPrivat ditolak", () => {
   const c = kasusValid();
-  const b = c.bagian.pop();
-  c.bagianPrivat = [b.jenis];
-  const p = { id: "k01", bagian: [{ ...b, tambahan: true, ditinjau: false, catatan: "cek", setelah: c.bagian.at(-1).id }] };
-  return { c, p };
-}
-test("privat: lengkap tanpa error", () => {
-  const { c, p } = pisah();
-  assert.deepEqual(run([c], { privat: { k01: p } }).errors, []);
-});
-test("privat: tanpa folder data-private hanya peringatan", () => {
-  const { c } = pisah();
-  const r = run([c], { privat: null });
-  assert.equal(r.errors.length, 0);
-  assert.equal(r.warnings.length, 1);
-});
-const rusakPrivat = {
-  "file privat hilang": (c, p) => ({}),
-  "bagianPrivat tidak cocok": (c, p) => { c.bagianPrivat.push("lain"); },
-  "sudah ditinjau tapi masih privat": (c, p) => { p.bagian[0].ditinjau = true; },
-  "setelah menunjuk id tak dikenal": (c, p) => { p.bagian[0].setelah = "tidak-ada"; },
-  "bagian privat tanpa tambahan": (c, p) => { delete p.bagian[0].tambahan; },
-  "id privat bentrok dengan publik": (c, p) => { p.bagian[0].id = c.bagian[0].id; },
-  "nama terlarang di bagian privat": (c, p) => { p.bagian[0].isi = "Nama Karangan"; },
-};
-for (const [nama, rusakkan] of Object.entries(rusakPrivat)) {
-  test("privat error: " + nama, () => {
-    const { c, p } = pisah();
-    const ganti = rusakkan(c, p);
-    const { errors } = run([c], { privat: ganti || { k01: p } });
-    assert.equal(errors.length, 1, errors.join("\n"));
-  });
-}
-test("gabung: bagian privat disisipkan setelah id yang ditunjuk", () => {
-  const c = { id: "k01", bagian: [{ id: "a" }, { id: "b" }] };
-  const p = { bagian: [{ id: "x", setelah: null }, { id: "y", setelah: "a" }, { id: "z", setelah: "y" }] };
-  assert.deepEqual(gabungTambahan(c, p).bagian.map((b) => b.id), ["x", "a", "y", "z", "b"]);
-  assert.equal(c.bagian.length, 2);
+  Object.assign(c.bagian.at(-1), { tambahan: true, ditinjau: false, catatan: "cek" });
+  assert.deepEqual(run([c]).errors, []);
+  c.bagianPrivat = ["skdi"];
+  assert.match(run([c]).errors.join(), /bagianPrivat/);
 });
 
 const komp = (b) => { b.komponen = [{ id: "c1", label: "Satu", isi: b.isi, poin: b.poin.map((p) => p.id) }]; };
@@ -139,7 +104,7 @@ test("komponen: kasus dengan komponen lengkap lolos; tanpa komponen hanya diperi
   const lama = kasusValid();
   assert.deepEqual(run([lama]).warnings, []); // no components anywhere in the data: nothing to report
   const dua = [c, { ...kasusValid("k02") }];
-  assert.match(validateCases(dua, { root, files: ["k01", "k02"], namaTerlarang: [], privat: null }).warnings.join(), /1 kasus belum punya komponen/);
+  assert.match(validateCases(dua, { root, files: ["k01", "k02"], namaTerlarang: [] }).warnings.join(), /1 kasus belum punya komponen/);
 });
 test("komponen: wajib di semua bagian berisi bila kasus sudah memakainya", () => {
   const c = kasusValid(); c.bagian.forEach(komp); delete c.bagian[2].komponen;

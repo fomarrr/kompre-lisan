@@ -135,11 +135,7 @@ function slideTeks(root) {
 
 function muatSemua(root) {
   const { cases } = muatKasus(root);
-  const dir = path.join(root, "data-private/tambahan");
-  const privat = fs.existsSync(dir)
-    ? fs.readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")))
-    : [];
-  return { cases, privat };
+  return { cases, privat: [] }; // AI additions now live in data/cases
 }
 
 export function temuan(cases, privat, hal) {
@@ -222,7 +218,6 @@ function main(args) {
   const perbaikan = spec.perbaikan || spec, dibiarkan = spec.dibiarkan || [];
   const hasil = terapkanPerbaikan([...cases, ...privat], perbaikan);
   for (const c of cases) fs.writeFileSync(path.join(root, "data/cases", `${c.id}.js`), keJs(c));
-  for (const p of privat) fs.writeFileSync(path.join(root, "data-private/tambahan", `${p.id}.json`), JSON.stringify(p, null, 1) + "\n");
   const alasan = Object.fromEntries(dibiarkan.map((d) => [`${d.at}|${d.detail}`, d.alasan]));
   const sisa = temuan(cases, privat, hal).map((x) => ({ ...x, alasan: alasan[`${x.at}|${x.detail}`] }));
   tulisLaporan(root, hasil, sisa);

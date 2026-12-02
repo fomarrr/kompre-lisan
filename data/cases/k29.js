@@ -20,10 +20,6 @@
   "Tata laksana komprehensif"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -622,6 +618,111 @@
      "isi": `- Rehabilitation: tidak ada`,
      "poin": [
       "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini, termasuk aspek kerja.",
+   "isi": `- Aspek personal: mata merah lama, khawatir penglihatan dan pekerjaan
+- Aspek klinis: sesuai diagnosis kerja
+- Aspek risiko internal: kebiasaan tidak memakai APD
+- Aspek eksternal/psikososial: pajanan las, bahan kimia, kebijakan APD perusahaan
+- Derajat fungsional: masih mampu bekerja`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal: pajanan kerja"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: mata merah lama, khawatir penglihatan dan pekerjaan`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: kebiasaan tidak memakai APD`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: pajanan las, bahan kimia, kebijakan APD perusahaan`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: masih mampu bekerja`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa?",
+   "isi": `- Konjungtivitis: 4A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Konjungtivitis 4A",
+     "q": "SKDI kasus ini?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyakit utama",
+     "isi": `- Konjungtivitis: 4A`,
+     "poin": [
+      "p1"
      ]
     }
    ]

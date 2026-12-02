@@ -129,3 +129,34 @@ test("cekKomponen: waktuMenit must be a positive number", () => {
   const b = { isi: "- 1", poin: [], komponen: [{ id: "c1", label: "A", isi: "- 1", poin: [], waktuMenit: 0 }] };
   assert.match(KL.cekKomponen(b).errors.join(), /waktuMenit/);
 });
+
+test("bagianUjian: only the chosen kinds, in case order", () => {
+  assert.deepEqual(KL.bagianUjian(kasus(), false, ["pp"]).map((b) => b.id), ["p"]);
+  assert.deepEqual(KL.bagianUjian(kasus(), false, null).map((b) => b.id), ["a", "p"]);
+  assert.deepEqual(KL.bagianUjian(kasus(), false, []).map((b) => b.id), []);
+});
+
+test("antreanStase: grouped by stase, shuffled inside each, every case once", () => {
+  const cs = [{ id: "a", stase: "IPD" }, { id: "b", stase: "Bedah" }, { id: "c", stase: "IPD" }, { id: "d", stase: "Bedah" }];
+  const q = KL.antreanStase(cs, () => 0.99);
+  assert.deepEqual(q.slice().sort(), ["a", "b", "c", "d"]);
+  assert.deepEqual(q.map((id) => cs.find((c) => c.id === id).stase), ["Bedah", "Bedah", "IPD", "IPD"]);
+});
+
+test("ambilAntrean: next queued case still in the pool; refills when used up", () => {
+  const cs = [{ id: "a", stase: "S" }, { id: "b", stase: "S" }];
+  let r = KL.ambilAntrean(["b", "x", "a"], cs, () => 0);
+  assert.equal(r.id, "b");
+  assert.deepEqual(r.sisa, ["x", "a"]);
+  r = KL.ambilAntrean(["x"], cs, () => 0);
+  assert.ok(["a", "b"].includes(r.id));
+  assert.equal(r.sisa.length, 1);
+  assert.equal(KL.ambilAntrean([], [], () => 0).id, null);
+});
+
+test("normState: keeps the chosen section kinds and the per-stase shuffle", () => {
+  const s = KL.normState({ v: 1, set: { simJenis: ["pp", "pf", 3], simAcak: true } });
+  assert.deepEqual(s.set.simJenis, ["pp", "pf"]);
+  assert.equal(s.set.simAcak, true);
+  assert.equal(KL.normState({ v: 1 }).set.simJenis, null);
+});

@@ -23,10 +23,6 @@
   "Jelaskan tentang BPJS"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -352,7 +348,8 @@
     {
      "src": "img/k25/p406.jpg",
      "asal": "eksternal",
-     "ket": "Foto toraks"
+     "ket": "Foto toraks",
+     "stimulus": true
     }
    ],
    "catatan": "",
@@ -1086,6 +1083,125 @@
       "p4"
      ],
      "catatan": "Rehabilitasi tidak disebut di sumber."
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: batuk anak, kekhawatiran orang tua
+- Aspek klinis: TB milier, gizi buruk, imunisasi tidak lengkap
+- Aspek risiko internal: usia bayi
+- Aspek eksternal/psikososial: kontak ayah TB, ventilasi, ekonomi, pola asuh
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: batuk anak, kekhawatiran orang tua`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: TB milier, gizi buruk, imunisasi tidak lengkap`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia bayi`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: kontak ayah TB, ventilasi, ekonomi, pola asuh`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa?",
+   "isi": `- TB dengan komplikasi/milier pada anak: 3B
+- Malnutrisi energi-protein: 4A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "TB milier anak 3B",
+     "q": "SKDI TB berat pada anak?"
+    },
+    {
+     "id": "p2",
+     "t": "Malnutrisi 4A",
+     "q": "SKDI malnutrisi?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Infeksi utama",
+     "isi": `- TB dengan komplikasi/milier pada anak: 3B`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Status gizi",
+     "isi": `- Malnutrisi energi-protein: 4A`,
+     "poin": [
+      "p2"
+     ]
     }
    ]
   }

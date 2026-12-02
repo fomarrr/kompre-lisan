@@ -20,12 +20,6 @@
   "Tata laksana"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "edukasi",
-  "pencegahan",
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -150,6 +144,12 @@
     }
    ],
    "gambar": [
+    {
+     "src": "img/k31/p510-foto.jpg",
+     "asal": "eksternal",
+     "ket": "Foto luka pasien",
+     "stimulus": true
+    },
     {
      "src": "img/k31/p510.jpg",
      "asal": "eksternal",
@@ -426,6 +426,246 @@
      "poin": [
       "p6",
       "p7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edukasi",
+   "jenis": "edukasi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Edukasi apa yang Anda berikan kepada pasien?",
+   "isi": `- Hak melapor dan perlindungan korban KDRT
+- Rencana keselamatan dan tempat aman, kontak darurat
+- Layanan pendampingan; kerahasiaan rekam medis`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Hak dan jalur pelaporan"
+    },
+    {
+     "id": "p2",
+     "t": "Rencana keselamatan"
+    },
+    {
+     "id": "p3",
+     "t": "Layanan pendampingan"
+    },
+    {
+     "id": "p4",
+     "t": "Kerahasiaan"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Hak melapor",
+     "isi": `- Hak melapor dan perlindungan korban KDRT`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Rencana keselamatan",
+     "isi": `- Rencana keselamatan dan tempat aman, kontak darurat`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Pendampingan dan kerahasiaan",
+     "isi": `- Layanan pendampingan; kerahasiaan rekam medis`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Health promotion: edukasi keluarga sehat dan komunikasi
+- Specific protection: konseling pranikah, dukungan sosial
+- Early diagnosis and prompt treatment: skrining KDRT, tangani luka dan trauma
+- Disability limitation: cegah kekerasan berulang dan gangguan jiwa
+- Rehabilitation: pemulihan psikososial dan ekonomi`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Health promotion"
+    },
+    {
+     "id": "p2",
+     "t": "Specific protection"
+    },
+    {
+     "id": "p3",
+     "t": "Early diagnosis and prompt treatment"
+    },
+    {
+     "id": "p4",
+     "t": "Disability limitation"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitation"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: edukasi keluarga sehat dan komunikasi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: konseling pranikah, dukungan sosial`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: skrining KDRT, tangani luka dan trauma`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: cegah kekerasan berulang dan gangguan jiwa`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: pemulihan psikososial dan ekonomi`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: nyeri, takut, harapan akan keamanan
+- Aspek klinis: sesuai diagnosis
+- Aspek risiko internal: usia muda
+- Aspek eksternal/psikososial: ketergantungan ekonomi, konflik rumah tangga, dukungan keluarga
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: nyeri, takut, harapan akan keamanan`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: usia muda`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: ketergantungan ekonomi, konflik rumah tangga, dukungan keluarga`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI/kompetensi terkait?",
+   "isi": `- Kekerasan tumpul (aspek medikolegal): 4A`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Kekerasan tumpul 4A",
+     "q": "SKDI kekerasan tumpul?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kompetensi terkait",
+     "isi": `- Kekerasan tumpul (aspek medikolegal): 4A`,
+     "poin": [
+      "p1"
      ]
     }
    ]

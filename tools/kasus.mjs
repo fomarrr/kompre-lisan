@@ -5,7 +5,7 @@
 //   ? question
 //   isi lines ... until a line "--"
 //   * point [| question]   *d dosis, *k kriteria, *a algoritma
-//   %s PAGE caption (senior, public)   %e PAGE caption (external, private)
+//   %s PAGE caption (senior)   %e PAGE caption (external)
 //   !note
 import fs from "node:fs";
 import path from "node:path";
@@ -79,19 +79,8 @@ export function keJs(kasus) {
 
 export function tulisKasus(root, spec) {
   const { laporan, bagian, ...meta } = spec;
-  const publik = [], privat = [];
-  bagian.forEach((b, i) => {
-    if (b.tambahan && !b.ditinjau) privat.push({ ...b, setelah: i ? bagian[i - 1].id : null });
-    else publik.push(b);
-  });
-  const kasus = { ...meta, ...(privat.length && { bagianPrivat: privat.map((b) => b.jenis) }), bagian: publik };
-  fs.writeFileSync(path.join(root, "data/cases", `${spec.id}.js`), keJs(kasus));
-
-  const filePrivat = path.join(root, "data-private/tambahan", `${spec.id}.json`);
-  if (privat.length) {
-    fs.mkdirSync(path.dirname(filePrivat), { recursive: true });
-    fs.writeFileSync(filePrivat, JSON.stringify({ id: spec.id, bagian: privat }, null, 1) + "\n");
-  } else fs.rmSync(filePrivat, { force: true });
+  // AI additions (tambahan:true, ditinjau:false) live in the same public file, shown with a badge
+  fs.writeFileSync(path.join(root, "data/cases", `${spec.id}.js`), keJs({ ...meta, bagian }));
 
   for (const d of ["img"]) fs.rmSync(path.join(root, d, spec.id), { recursive: true, force: true });
   for (const g of bagian.flatMap((b) => b.gambar)) {
@@ -116,7 +105,7 @@ export function tulisLaporan(root, k) {
   if (k.catatan) janggal.unshift(`- kasus: ${k.catatan}`);
   seksi[k.id] = [
     `## ${k.id} (no. sumber ${k.noSumber ?? "—"}, hlm. ${k.hal.join("–")}): ${k.judul}`,
-    `Tambahan (privat, belum ditinjau): ${tambahan.join(", ") || "tidak ada"}`,
+    `Tambahan AI, belum diverifikasi: ${tambahan.join(", ") || "tidak ada"}`,
     susun.length ? `Disusun ulang dari slide lain: ${susun.join("; ")}` : "",
     "Gambar:\n" + (gambar.join("\n") || "- tidak ada"),
     k.laporan ? "Keputusan konversi:\n" + k.laporan : "",

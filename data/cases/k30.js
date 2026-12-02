@@ -21,12 +21,6 @@
   "Bagaimana penanganannya?"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "edukasi",
-  "pencegahan",
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -159,6 +153,12 @@
    ],
    "gambar": [
     {
+     "src": "img/k30/p492-foto.jpg",
+     "asal": "eksternal",
+     "ket": "Foto klinis pasien",
+     "stimulus": true
+    },
+    {
      "src": "img/k30/p492.jpg",
      "asal": "eksternal",
      "ket": "Temuan fisik"
@@ -192,13 +192,12 @@
     {
      "id": "c3",
      "label": "Status generalis dan kulit",
-     "isi": ``,
+     "isi": `- Status generalis sesuai gambar: wajah bulat, penumpukan lemak, striae; plak likenifikasi pada tungkai/pergelangan kaki`,
      "poin": [
       "p2",
       "p3",
       "p4"
      ],
-     "temuan": "- Status generalis sesuai gambar: wajah bulat, penumpukan lemak, striae; plak likenifikasi pada tungkai/pergelangan kaki",
      "catatan": "Deskripsi efloresensi disimpulkan dari foto; slide hanya menulis 'lihat gambar'."
     },
     {
@@ -595,6 +594,260 @@
      "isi": `**Potensi (WHO)**: ultratinggi klobetasol propionat 0,05%; tinggi betametason dipropionat, fluosinonid; sedang desoksimetason, mometason/fluosinolon; rendah desonid, hidrokortison asetat 1%`,
      "poin": [
       "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edukasi",
+   "jenis": "edukasi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Edukasi apa yang Anda berikan?",
+   "isi": `- Jangan membeli/meneruskan steroid tanpa resep; jangan berhenti mendadak
+- Jangan menggaruk, kuku pendek, pelembap
+- Tanda krisis adrenal: lemas berat, muntah, pingsan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Bahaya steroid tanpa pengawasan"
+    },
+    {
+     "id": "p2",
+     "t": "Tidak berhenti mendadak"
+    },
+    {
+     "id": "p3",
+     "t": "Hindari menggaruk"
+    },
+    {
+     "id": "p4",
+     "t": "Tanda krisis adrenal"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penggunaan steroid",
+     "isi": `- Jangan membeli/meneruskan steroid tanpa resep; jangan berhenti mendadak`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Perawatan kulit",
+     "isi": `- Jangan menggaruk, kuku pendek, pelembap`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Tanda bahaya",
+     "isi": `- Tanda krisis adrenal: lemas berat, muntah, pingsan`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Health promotion: edukasi penggunaan obat rasional
+- Specific protection: obat keras hanya dengan resep, pantau terapi steroid
+- Early diagnosis and prompt treatment: kenali tanda Cushing, tapering
+- Disability limitation: cegah krisis adrenal, fraktur, infeksi
+- Rehabilitation: pantau tumbuh kembang dan psikologis`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Health promotion"
+    },
+    {
+     "id": "p2",
+     "t": "Specific protection"
+    },
+    {
+     "id": "p3",
+     "t": "Early diagnosis and prompt treatment"
+    },
+    {
+     "id": "p4",
+     "t": "Disability limitation"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitation"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: edukasi penggunaan obat rasional`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: obat keras hanya dengan resep, pantau terapi steroid`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: kenali tanda Cushing, tapering`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: cegah krisis adrenal, fraktur, infeksi`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: pantau tumbuh kembang dan psikologis`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: gatal menahun, kekhawatiran orang tua
+- Aspek klinis: sesuai diagnosis kerja, berat badan berlebih
+- Aspek risiko internal: kebiasaan menggaruk
+- Aspek eksternal/psikososial: akses obat tanpa resep, pengetahuan keluarga, sekolah
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: gatal menahun, kekhawatiran orang tua`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja, berat badan berlebih`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: kebiasaan menggaruk`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: akses obat tanpa resep, pengetahuan keluarga, sekolah`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa?",
+   "isi": `- Liken simpleks kronikus: 3A
+- Sindrom Cushing: 3B`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "LSK 3A",
+     "q": "SKDI liken simpleks kronikus?"
+    },
+    {
+     "id": "p2",
+     "t": "Cushing 3B",
+     "q": "SKDI sindrom Cushing?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyakit kulit",
+     "isi": `- Liken simpleks kronikus: 3A`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kelainan hormonal",
+     "isi": `- Sindrom Cushing: 3B`,
+     "poin": [
+      "p2"
      ]
     }
    ]

@@ -2,9 +2,9 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 const KL = createRequire(import.meta.url)("../js/core.js");
-const { usableCases, review, queue, cardsFromCases, searchCases, bagianTampil, gabungTambahan, cardIdFor,
+const { usableCases, review, queue, cardsFromCases, searchCases, bagianTampil, cardIdFor,
   pickCase, scoreSesi, pickLanjutan, restoreSesi, emptyState, normState, mergeState, createStore,
-  encodeTransfer, decodeTransfer, createDictation, buildTinjauan } = KL;
+  encodeTransfer, decodeTransfer, createDictation } = KL;
 
 const P = (id, q, jenis) => ({ id, t: "poin " + id, ...(q && { q }), ...(jenis && { jenis }) });
 const kasus = () => ({
@@ -63,13 +63,6 @@ test("bagianTampil membuang tambahan belum ditinjau bila dimatikan", () => {
   assert.deepEqual(bagianTampil(c, false).map((b) => b.id), ["a", "r"]);
   assert.deepEqual(bagianTampil(c, true).map((b) => b.id), ["a", "t", "r"]);
 });
-test("gabungTambahan menyisipkan setelah id tanpa mengubah input", () => {
-  const c = { id: "k", bagian: [{ id: "x" }, { id: "y" }] };
-  const out = gabungTambahan(c, { bagian: [{ id: "a", setelah: null }, { id: "b", setelah: "x" } ] });
-  assert.deepEqual(out.bagian.map((b) => b.id), ["a", "x", "b", "y"]);
-  assert.equal(c.bagian.length, 2);
-});
-
 // ---------- ujian ----------
 test("skor memisahkan sumber dan tambahan", () => {
   const s = scoreSesi(kasus(), { a: ["p1", "p2"], t: ["p1", "p2"] });
@@ -188,12 +181,6 @@ test("dikte: id-ID, not-allowed → onError, hasil → onText", () => {
   assert.match(err, /Izin mikrofon/);
   inst.onresult({ resultIndex: 0, results: [[{ transcript: " halo " }]] });
   assert.equal(teks, "halo");
-});
-
-// ---------- tinjauan ----------
-test("buildTinjauan hanya memuat bagian tambahan yang sudah diputuskan", () => {
-  const out = buildTinjauan([kasus()], { "k01/t": { status: "setuju", catatan: "", t: 1 }, "k01/a": { status: "setuju", t: 1 } }, 0);
-  assert.deepEqual(out.items, [{ caseId: "k01", bagianId: "t", status: "setuju", catatan: "" }]);
 });
 
 // ---------- kuota tulis sync pribadi ----------

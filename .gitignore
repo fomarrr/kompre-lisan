@@ -1,7 +1,6 @@
-# private: source PDF and unreviewed AI additions
+# private: source PDF
 source/
 *.pdf
-data-private/
 # temporary / local tooling
 tools/bin/
 .DS_Store

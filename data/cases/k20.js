@@ -19,12 +19,6 @@
   "Apa edukasi pada kasus ini?"
  ],
  "catatan": "",
- "bagianPrivat": [
-  "pp",
-  "pencegahan",
-  "holistik",
-  "skdi"
- ],
  "bagian": [
   {
    "id": "anamnesis",
@@ -554,6 +548,241 @@
      "isi": `- Penting terapi sebelum 10 bulan; lewat itu operasi cenderung kosmetik`,
      "poin": [
       "p7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pp",
+   "jenis": "pp",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Pemeriksaan penunjang apa yang diperlukan?",
+   "isi": `- DPL (Hb, leukosit) sebelum operasi
+- Skrining pendengaran
+- Skrining kelainan penyerta (misal ekokardiografi bila ada indikasi)`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "DPL pra-operasi"
+    },
+    {
+     "id": "p2",
+     "t": "Skrining pendengaran"
+    },
+    {
+     "id": "p3",
+     "t": "Evaluasi kelainan penyerta"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Darah pra-operasi",
+     "isi": `- DPL (Hb, leukosit) sebelum operasi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Skrining pendengaran",
+     "isi": `- Skrining pendengaran`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kelainan penyerta",
+     "isi": `- Skrining kelainan penyerta (misal ekokardiografi bila ada indikasi)`,
+     "poin": [
+      "p3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pencegahan",
+   "jenis": "pencegahan",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan 5 tingkat pencegahan.",
+   "isi": `- Health promotion: edukasi kehamilan sehat dan usia reproduksi
+- Specific protection: asam folat sebelum dan saat hamil, hindari rokok/alkohol/teratogen
+- Early diagnosis and prompt treatment: USG antenatal, tata laksana bertahap
+- Disability limitation: cegah malnutrisi, aspirasi, otitis media
+- Rehabilitation: terapi wicara, ortodonti, dukungan psikososial`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Health promotion"
+    },
+    {
+     "id": "p2",
+     "t": "Specific protection: asam folat"
+    },
+    {
+     "id": "p3",
+     "t": "Early diagnosis and prompt treatment"
+    },
+    {
+     "id": "p4",
+     "t": "Disability limitation"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitation"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: edukasi kehamilan sehat dan usia reproduksi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: asam folat sebelum dan saat hamil, hindari rokok/alkohol/teratogen`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: USG antenatal, tata laksana bertahap`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: cegah malnutrisi, aspirasi, otitis media`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: terapi wicara, ortodonti, dukungan psikososial`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holistik",
+   "jenis": "holistik",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "Uraikan diagnosis holistik pada kasus ini.",
+   "isi": `- Aspek personal: keluarga khawatir, ibu malu
+- Aspek klinis: sesuai diagnosis kerja, asupan belum adekuat
+- Aspek risiko internal: riwayat keluarga
+- Aspek eksternal/psikososial: ibu remaja, ekonomi, dukungan keluarga
+- Derajat fungsional: sesuai keadaan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Aspek personal"
+    },
+    {
+     "id": "p2",
+     "t": "Aspek klinis"
+    },
+    {
+     "id": "p3",
+     "t": "Aspek risiko internal"
+    },
+    {
+     "id": "p4",
+     "t": "Aspek eksternal dan psikososial"
+    },
+    {
+     "id": "p5",
+     "t": "Derajat fungsional"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal: keluarga khawatir, ibu malu`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: sesuai diagnosis kerja, asupan belum adekuat`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: riwayat keluarga`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek eksternal/psikososial: ibu remaja, ekonomi, dukungan keluarga`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: sesuai keadaan`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skdi",
+   "jenis": "skdi",
+   "tambahan": true,
+   "ditinjau": false,
+   "tanya": "SKDI berapa?",
+   "isi": `- Bibir sumbing/celah palatum: 2`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Cleft lip and palate 2",
+     "q": "SKDI kasus ini?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Tambahan, perlu diverifikasi terhadap daftar SKDI.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kelainan utama",
+     "isi": `- Bibir sumbing/celah palatum: 2`,
+     "poin": [
+      "p1"
      ]
     }
    ]
