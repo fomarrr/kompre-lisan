@@ -53,3 +53,28 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
 - **skdi** (tambahan, privat): Penyakit utama · Hipoglikemia
 <!-- /k01 -->
+
+<!-- k03 -->
+### k03: Perempuan 54 tahun, mudah lelah dan susah tidur
+
+59 segmen, 14 baris temuan.
+
+- **anamnesis**: Gejala kardiorespirasi · Komplikasi hipertensi · Komorbid dan kebiasaan · Kriteria mayor dan minor · temuanBagian 1 baris
+  - "Semuanya ada, tapi tidak ada komplikasi; ada keluhan nyeri pinggang bawah" = jawaban pasien → temuanBagian.
+  - ⚠ Label "Kriteria mayor dan minor" dipilih supaya nama kriteria (yang menyebut gagal jantung) tidak bocor.
+- **pf**: Keadaan umum dan tanda vital (+temuan) · Antropometri (+temuan) · Tekanan vena jugularis (+temuan) · Pemeriksaan jantung (+temuan) · Pemeriksaan paru (+temuan) · Mata · Ginjal · Pinggang bawah
+  - ⚠ Baris 0–11 hanya berisi hasil (KU, TTV, antropometri, JVP, jantung, paru) tanpa teks kunci; jadi segmen tanpa teks kunci (labelnya = yang harus diminta) dengan hasilnya sebagai temuan.
+- **pp**: Darah perifer lengkap (+temuan) · Profil lipid · Fungsi ginjal dan elektrolit · Gula darah · Rekam jantung · Pemeriksaan saraf · Radiologi dada · Penanda biokimia jantung · Alasan periksa fungsi ginjal · Alasan periksa gula darah
+  - "DPL → normal" dipindah ke temuan (segmen Darah perifer lengkap).
+  - ⚠ BNP 35 / NT-proBNP 125 pg/mL dibaca sebagai nilai batas, bukan hasil pasien; tetap kunci.
+- **diagnosis**: Masalah utama · Tekanan darah · Status gizi · Nyeri pinggang · Klasifikasi kapasitas fungsional
+- **tata-chf**: Penghambat RAAS dan beta bloker · Diuretik · Diet · Terapi alat · Perawatan diri dan gaya hidup · Indikasi tiap golongan obat
+- **tata-komorbid**: Komorbid hipertensi · Komorbid DM atau CKD · Hiperurisemia · Nyeri pinggang: obat · Nyeri pinggang: nonfarmakologi
+- **tak-terkontrol**: Alasan dari pasien · Alasan dari penyakit
+  - Tiga alasan satu baris dikelompokkan jadi dua segmen (pasien vs penyakit).
+- **edukasi**: Perjalanan penyakit dan kepatuhan obat · Gaya hidup · Edukasi komplikasi · Tanda bahaya
+- **resep**: Resep penghambat RAAS · Resep beta bloker
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
+- **skdi** (tambahan, privat): Masalah utama · Tekanan darah · Status gizi
+<!-- /k03 -->

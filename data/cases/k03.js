@@ -111,7 +111,59 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
      "ket": "Anamnesis tambahan dan tabel kriteria Framingham"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Gejala kardiorespirasi",
+     "isi": `- Ortopnea: sesak napas memberat ketika berbaring, membaik saat tegak
+- PND: terbangun karena sesak napas di malam hari
+- Batuk-batuk di malam hari?
+- Nyeri dada?
+- Pernah bengkak di kaki?`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Komplikasi hipertensi",
+     "isi": `- Mata: ada penurunan visus?
+- Nyeri kepala
+- Pandangan ganda atau berkabut?
+- BAK?`,
+     "poin": [
+      "p6",
+      "p7"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Komorbid dan kebiasaan",
+     "isi": `DM (belum pernah cek), paru, merokok, makan, olahraga, pekerjaan.`,
+     "poin": [
+      "p8",
+      "p9"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Kriteria mayor dan minor",
+     "isi": `**Kriteria Framingham gagal jantung (gambar): 2 mayor, atau 1 mayor + 2 minor**
+- Mayor: edema paru akut, kardiomegali, refluks hepatojugular, distensi vena leher, PND atau ortopnea, ronki, gallop S3
+- Minor: edema pergelangan kaki, dyspnea on exertion, hepatomegali, batuk malam, efusi pleura, takikardia (> 120)`,
+     "poin": [
+      "p10",
+      "p11",
+      "p12"
+     ]
+    }
+   ],
+   "temuanBagian": "Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**."
   },
   {
    "id": "pf",
@@ -183,7 +235,82 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
      "ket": "Pemeriksaan fisik dan ilustrasi straight leg raising"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keadaan umum dan tanda vital",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- KU: TSR\n- TD: 140/90 mmHg; nadi, napas, suhu: dbn"
+    },
+    {
+     "id": "c2",
+     "label": "Antropometri",
+     "isi": ``,
+     "poin": [
+      "p2"
+     ],
+     "temuan": "- TB 160, BB 70, IMT 27,34"
+    },
+    {
+     "id": "c3",
+     "label": "Tekanan vena jugularis",
+     "isi": ``,
+     "poin": [
+      "p3"
+     ],
+     "temuan": "- JVP: 5 + 2 cmH2O"
+    },
+    {
+     "id": "c4",
+     "label": "Pemeriksaan jantung",
+     "isi": ``,
+     "poin": [
+      "p4",
+      "p5"
+     ],
+     "temuan": "- Jantung\n  - Inspeksi: ictus cordis tidak terlihat\n  - Palpasi: ictus cordis tidak teraba\n  - Batas kanan ICS IV linea parasternal dextra\n  - Batas kiri ICS VI linea axillaris sinistra\n  - Batas atas ICS II linea parasternal sinistra\n  - Auskultasi: BJ I–II murni reguler, murmur (−), gallop (−)"
+    },
+    {
+     "id": "c5",
+     "label": "Pemeriksaan paru",
+     "isi": ``,
+     "poin": [
+      "p5"
+     ],
+     "temuan": "- Paru: auskultasi normal"
+    },
+    {
+     "id": "c6",
+     "label": "Mata",
+     "isi": `- Mata: visus, oftalmoskop (retinopati)`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Ginjal",
+     "isi": `- Ginjal: ballotement, nyeri ketok CVA`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c8",
+     "label": "Pinggang bawah",
+     "isi": `- LBP
+  - Sensorik: bisa jadi neuropati DM
+  - Motorik: gerak aktif pasif, SLR test (positif kalau nyeri → radikulopati), stiffness test`,
+     "poin": [
+      "p8",
+      "p9"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -256,7 +383,98 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
     }
    ],
    "gambar": [],
-   "catatan": "Slide menulis 'Peptine natriuretik'. Alasan HbA1c ditulis 'seberapa mampu Hb ikat oksigen'."
+   "catatan": "Slide menulis 'Peptine natriuretik'. Alasan HbA1c ditulis 'seberapa mampu Hb ikat oksigen'.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Darah perifer lengkap",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- DPL → normal"
+    },
+    {
+     "id": "c2",
+     "label": "Profil lipid",
+     "isi": `- Profil lipid`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Fungsi ginjal dan elektrolit",
+     "isi": `- Ur/Cr
+- Elektrolit`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Gula darah",
+     "isi": `- GDS`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rekam jantung",
+     "isi": `- EKG`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Pemeriksaan saraf",
+     "isi": `- Elektromiografi (EMG) (tentatif)`,
+     "poin": [
+      "p8"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Radiologi dada",
+     "isi": `- Foto toraks PA: kardiomegali, edema paru atau kongesti`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c8",
+     "label": "Penanda biokimia jantung",
+     "isi": `- Peptida natriuretik: BNP 35 pg/mL atau NT-proBNP 125 pg/mL`,
+     "poin": [
+      "p7"
+     ],
+     "catatan": "Slide menulis 'Peptine natriuretik'."
+    },
+    {
+     "id": "c9",
+     "label": "Alasan periksa fungsi ginjal",
+     "isi": `- DM bisa menjadi nefropati diabetik
+- Terjadi gangguan elektrolit
+- Melibatkan kerja angiotensin II jadi vasokonstriksi pembuluh darah seluruh tubuh
+- Hipertensi`,
+     "poin": [
+      "p9"
+     ]
+    },
+    {
+     "id": "c10",
+     "label": "Alasan periksa gula darah",
+     "isi": `- Curiga DM
+- GDP > 126 mg/dL atau GDS > 200 mg/dL; kalau normal cek ulang, kalau normal periksa TTGO; selain GDS cek HbA1c
+- Kalau Hb rendah, boleh cek HbA1c? Tidak boleh, karena Hb glikasi bergantung pada Hb; tunggu stabil`,
+     "poin": [
+      "p10"
+     ],
+     "catatan": "Alasan HbA1c ditulis 'seberapa mampu Hb ikat oksigen'."
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -309,7 +527,53 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
      "ket": "Daftar masalah dan klasifikasi NYHA"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Masalah utama",
+     "isi": `1. CHF ec HHD NYHA III (FC di soal tidak diketahui kelasnya karena tidak jelas)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tekanan darah",
+     "isi": `2. Hipertensi grade I tidak terkontrol`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Status gizi",
+     "isi": `3. Obesitas grade I`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Nyeri pinggang",
+     "isi": `4. LBP dd/ nefropati dd/ nefrolitiasis`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Klasifikasi kapasitas fungsional",
+     "isi": `- I: tanpa gejala dan tanpa keterbatasan aktivitas biasa
+- II: gejala ringan, sedikit terbatas saat aktivitas biasa
+- III: sangat terbatas, bergejala pada aktivitas lebih ringan dari biasa (jalan 20–100 m); nyaman hanya saat istirahat
+- IV: keterbatasan berat, bergejala saat istirahat`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "tata-chf",
@@ -412,7 +676,77 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
      "ket": "Indikasi obat dan algoritma gagal jantung akut"
     }
    ],
-   "catatan": "Diet DASH di slide menulis Na < 8 g/hari. Indikasi ACE-I ditulis 'LVEF ≥ 40%', berbeda arah dengan indikasi obat lain."
+   "catatan": "Diet DASH di slide menulis Na < 8 g/hari. Indikasi ACE-I ditulis 'LVEF ≥ 40%', berbeda arah dengan indikasi obat lain.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penghambat RAAS dan beta bloker",
+     "isi": `- Captopril 3 x 6,25 mg
+- Bisoprolol 1 x 5 mg`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Diuretik",
+     "isi": `- Furosemide 1 x 40 mg
+- Spironolactone 2 x 25 mg`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Diet",
+     "isi": `- Diet DASH (Dietary Approaches to Stop Hypertension): Na < 8 g/hari, protein < 2 g/hari`,
+     "poin": [
+      "p5"
+     ],
+     "catatan": "Diet DASH di slide menulis Na < 8 g/hari."
+    },
+    {
+     "id": "c4",
+     "label": "Terapi alat",
+     "isi": `- Non-bedah: implantable defibrillator (ICD), cardiac resynchronization`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Perawatan diri dan gaya hidup",
+     "isi": `- Compliance obat
+- Pantau BB, IMT < 30, cegah malnutrisi
+- Asupan cairan
+- Latihan fisik, stop rokok
+- Tidak direkomendasikan memakai Viagra`,
+     "poin": [
+      "p6",
+      "p12"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Indikasi tiap golongan obat",
+     "isi": `- ACE-I: LVEF ≥ 40% dengan atau tanpa gejala
+- Beta blocker: perbaiki fungsi ventrikel; LVEF < 40%
+- ARNI: gabungan valsartan dan sacubitril
+- Antagonis aldosteron: LVEF ≤ 40% gejala sedang–berat
+- Hidralazin + ISDN: pengganti ACEi dan ARB
+- Digoksin: AF normorespons
+- Diuretik: dengan gejala kongesti`,
+     "poin": [
+      "p8",
+      "p9",
+      "p10",
+      "p11"
+     ],
+     "catatan": "Indikasi ACE-I ditulis 'LVEF ≥ 40%', berbeda arah dengan indikasi obat lain."
+    }
+   ]
   },
   {
    "id": "tata-komorbid",
@@ -477,7 +811,59 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
     }
    ],
    "gambar": [],
-   "catatan": "Pemberian Na diklofenak (NSAID) pada pasien gagal jantung ditulis apa adanya."
+   "catatan": "Pemberian Na diklofenak (NSAID) pada pasien gagal jantung ditulis apa adanya.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Komorbid hipertensi",
+     "isi": `1. Salah satu atau lebih ACEi/ARB, beta blocker, MRA
+2. Diuretik tiazid/loop jika HT persisten dengan kombinasi 1
+3. Tambah amlodipin jika terapi 2 tidak bisa kontrol TD`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Komorbid DM atau CKD",
+     "isi": `1. Metformin; jika eGFR < 30 → ganti
+2. ACEi/ARB, beta blocker direkomendasikan
+3. MRA diberikan pada pasien dengan kombinasi tersebut tapi NYHA masih II–IV
+4. Hindari TZD → SE edema, HF, BB naik`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Hiperurisemia",
+     "isi": `- Diuretik bisa; allopurinol 1 x 100 mg`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Nyeri pinggang: obat",
+     "isi": `- Na diclofenac 2 x 25 mg`,
+     "poin": [
+      "p6"
+     ],
+     "catatan": "Pemberian Na diklofenak (NSAID) pada pasien gagal jantung ditulis apa adanya."
+    },
+    {
+     "id": "c5",
+     "label": "Nyeri pinggang: nonfarmakologi",
+     "isi": `- Edukasi hindari pencetus: angkat beban
+- Perbaiki postur, duduk tegak, bersandar
+- Turunkan BB`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "tak-terkontrol",
@@ -501,7 +887,27 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Alasan dari pasien",
+     "isi": `- Compliance pasien buruk
+- Pengobatan tidak disertai modifikasi gaya hidup`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Alasan dari penyakit",
+     "isi": `- Sudah timbul komplikasi`,
+     "poin": [
+      "p3"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -536,7 +942,43 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Perjalanan penyakit dan kepatuhan obat",
+     "isi": `- Penyakit pasien kronik, obat harus selalu diminum
+- Rajin kontrol, minum obat teratur`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Gaya hidup",
+     "isi": `- Diet, olahraga, berhenti merokok`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Edukasi komplikasi",
+     "isi": `- Komplikasi HT: otak, mata, jantung, ginjal`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Tanda bahaya",
+     "isi": `- Tanda butuh ke dokter: sesak napas, batuk malam hari, mudah lelah, nyeri kepala hebat`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "resep",
@@ -562,7 +1004,28 @@ S 1 dd tab 1`,
     }
    ],
    "gambar": [],
-   "catatan": "Resep memakai ramipril, sedangkan rencana terapi menulis captopril."
+   "catatan": "Resep memakai ramipril, sedangkan rencana terapi menulis captopril.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Resep penghambat RAAS",
+     "isi": `R/ Ramipril tab 5 mg No. XXX
+S 1 dd tab 1`,
+     "poin": [
+      "p1"
+     ],
+     "catatan": "Resep memakai ramipril, sedangkan rencana terapi menulis captopril."
+    },
+    {
+     "id": "c2",
+     "label": "Resep beta bloker",
+     "isi": `R/ Bisoprolol tab 5 mg No. XXX
+S 1 dd tab 1`,
+     "poin": [
+      "p2"
+     ]
+    }
+   ]
   }
  ]
 });
