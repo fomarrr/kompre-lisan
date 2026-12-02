@@ -1,0 +1,9 @@
+source/
+*.pdf
+tools/bin/
+.DS_Store
+graphify-out/
+img-private/
+.superpowers/
+data-private/
+slides-private/

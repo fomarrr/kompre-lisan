@@ -1,0 +1,393 @@
+(window.KASUS = window.KASUS || []).push({
+ "id": "k18",
+ "noSumber": "18",
+ "judul": "Wanita 32 tahun, nyeri perut kanan bawah yang makin berat",
+ "stase": "Bedah",
+ "topik": [
+  "gastrointestinal",
+  "kegawatdaruratan"
+ ],
+ "hal": [
+  278,
+  289
+ ],
+ "vignette": "Wanita X, 32 tahun, datang dengan keluhan nyeri perut kanan bawah yang hilang timbul dan semakin memberat.",
+ "pertanyaanSumber": [
+  "Anamnesis",
+  "Pemeriksaan fisis",
+  "Diagnosis kerja & diagnosis banding",
+  "Tata laksana"
+ ],
+ "catatan": "",
+ "bagianPrivat": [
+  "pencegahan",
+  "holistik",
+  "skdi"
+ ],
+ "bagian": [
+  {
+   "id": "anamnesis",
+   "jenis": "anamnesis",
+   "tanya": "Lakukan anamnesis pada pasien ini.",
+   "isi": `- Site: kanan bawah (awalnya epigastrium); onset 1 hari, memberat 5 jam
+- Karakter: dari epigastrium pindah ke kanan bawah, makin nyeri; menjalar
+- Penyerta: demam, mual, muntah
+- Waktu: terus-menerus; semua aktivitas menyakitkan, enak bila paha difleksikan
+- Severity 7/10
+- Demam: pola, obat; BAB (konstipasi/diare), BAK
+- Menstruasi, kemungkinan hamil, KB; duh vagina abnormal (IMS); KET (IUD), endometriosis; malaise
+- RPD: trauma, operasi; RPK: apendisitis; kebiasaan jajan, rokok, alkohol, aktivitas, nutrisi
+- Sosial: pekerjaan, BPJS, tinggal dengan siapa, harapan, persepsi, kekhawatiran`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Nyeri berpindah dari epigastrium ke kanan bawah",
+     "q": "Pola nyeri yang khas?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p2",
+     "t": "Lebih enak bila paha difleksikan",
+     "q": "Faktor peringan yang khas?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p3",
+     "t": "Demam, mual, muntah"
+    },
+    {
+     "id": "p4",
+     "t": "Skala nyeri"
+    },
+    {
+     "id": "p5",
+     "t": "BAB dan BAK"
+    },
+    {
+     "id": "p6",
+     "t": "Riwayat haid, kehamilan, KB/IUD, duh vagina",
+     "q": "Mengapa dan apa anamnesis ginekologi?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p7",
+     "t": "Riwayat trauma, operasi, keluarga"
+    },
+    {
+     "id": "p8",
+     "t": "Kebiasaan makan, rokok, alkohol"
+    },
+    {
+     "id": "p9",
+     "t": "Harapan, persepsi, kekhawatiran, pembiayaan"
+    }
+   ],
+   "gambar": [],
+   "catatan": ""
+  },
+  {
+   "id": "pf",
+   "jenis": "pf",
+   "tanya": "Pemeriksaan fisik dan tanda khusus apa yang dilakukan?",
+   "isi": `- TD 118/80, HR 88, RR 20, SpO2 96%, suhu 38,4 °C
+- Mata, leher, paru, jantung, ekstremitas dalam batas normal
+- Inspeksi abdomen: buncit, massa, venektasi
+- Palpasi: nyeri tekan McBurney, nyeri lepas (Blumberg), defans muskular (peritoneum), nyeri seluruh perut
+- Rovsing: tekan kiri bawah; Psoas: ekstensi panggul nyeri; Obturator: rotasi internal panggul; Dunphy: batuk nyeri di RLQ; Kocher: pindah epigastrium → kanan bawah
+- Perkusi asites; auskultasi bising usus menurun`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Tanda vital: demam"
+    },
+    {
+     "id": "p2",
+     "t": "McBurney dan nyeri lepas",
+     "q": "Tanda palpasi utama?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p3",
+     "t": "Rovsing: tekan kiri bawah menimbulkan nyeri kanan",
+     "q": "Apa itu Rovsing sign?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p4",
+     "t": "Psoas: nyeri saat ekstensi panggul",
+     "q": "Apa itu psoas sign?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p5",
+     "t": "Obturator: nyeri saat rotasi internal panggul",
+     "q": "Apa itu obturator sign?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p6",
+     "t": "Dunphy: nyeri RLQ saat batuk",
+     "q": "Apa itu Dunphy sign?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p7",
+     "t": "Defans muskular: iritasi peritoneum",
+     "q": "Arti defans muskular?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p8",
+     "t": "Bising usus menurun, asites"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Slide menyebut Kocher sign sebagai 'epigastric → umbilikus'."
+  },
+  {
+   "id": "pp",
+   "jenis": "pp",
+   "tanya": "Pemeriksaan penunjang apa yang diminta?",
+   "isi": `- DPL: leukositosis, shift to the left
+- LED
+- Beta-hCG urin
+- USG abdomen`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Leukositosis shift to the left",
+     "q": "Temuan DPL yang diharapkan?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p2",
+     "t": "LED"
+    },
+    {
+     "id": "p3",
+     "t": "Tes kehamilan urin",
+     "q": "Pemeriksaan wajib pada wanita usia subur?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p4",
+     "t": "USG abdomen"
+    }
+   ],
+   "gambar": [],
+   "catatan": ""
+  },
+  {
+   "id": "diagnosis",
+   "jenis": "diagnosis",
+   "sumberHal": [
+    283,
+    284,
+    285
+   ],
+   "tanya": "Apa diagnosis kerja dan bandingnya?",
+   "isi": `- Diagnosis: **apendisitis akut**
+- DD: kehamilan ektopik terganggu/PID; kolitis ulseratif (berdarah); divertikulosis
+
+**KET**: kehamilan di luar rahim (tersering tuba), akut abdomen, nyeri goyang portio, hemodinamik tidak stabil, kesadaran turun, serviks tertutup; USG hemoperitoneum (cavum Douglas) dan cairan bebas Morison
+**Kolitis**: radang kronik lapisan dalam kolon (UC mulai dari rektum, kontinu; Crohn patchy, semua lapisan)
+**Divertikulosis**: kantong pada dinding saluran cerna`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Apendisitis akut"
+    },
+    {
+     "id": "p2",
+     "t": "DD: KET/PID"
+    },
+    {
+     "id": "p3",
+     "t": "DD: kolitis ulseratif"
+    },
+    {
+     "id": "p4",
+     "t": "DD: divertikulosis"
+    },
+    {
+     "id": "p5",
+     "t": "KET: nyeri goyang portio, serviks tertutup, cairan bebas",
+     "q": "Ciri KET?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p6",
+     "t": "UC kontinu dari rektum; Crohn patchy semua lapisan",
+     "q": "Bedakan UC dan Crohn.",
+     "jenis": "kriteria"
+    }
+   ],
+   "gambar": [
+    {
+     "src": "img-private/k18/p283.jpg",
+     "asal": "eksternal",
+     "ket": "Kolitis"
+    },
+    {
+     "src": "img-private/k18/p284.jpg",
+     "asal": "eksternal",
+     "ket": "Divertikulosis"
+    }
+   ],
+   "catatan": ""
+  },
+  {
+   "id": "tatalaksana",
+   "jenis": "tatalaksana",
+   "sumberHal": [
+    286,
+    287
+   ],
+   "tanya": "Bagaimana tata laksana awal dan definitifnya? Sebutkan dosis.",
+   "isi": `- Primary survey ABCD; AMPLE (alergi, medikasi, riwayat, makan terakhir, kejadian)
+- Nyeri VAS 7: tramadol 3 x 50 mg
+- Antipiretik: parasetamol 3 x 500 mg
+- Antibiotik: seftriakson IV 2 g dosis tunggal
+- Definitif: operasi; puasa, tirah baring; rujuk dengan informed consent
+
+**Versi slide lain**: ketorolak 30 mg IV tiap 8 jam; antibiotik profilaksis seftriakson 1 g tiap 12 jam
+**Nyeri akut di IGD**: ringan (1–3) analgetik oral; sedang (4–6) oral ditambah NSAID/kodein; berat (7–10) opioid IV atau NSAID rektal; evaluasi ulang 30–60 menit`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Primary survey dan AMPLE"
+    },
+    {
+     "id": "p2",
+     "t": "Tramadol 3 x 50 mg",
+     "q": "Analgetik pada VAS 7 dan dosisnya?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p3",
+     "t": "Parasetamol 3 x 500 mg",
+     "q": "Antipiretik?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p4",
+     "t": "Seftriakson 2 g IV dosis tunggal",
+     "q": "Antibiotik pra-rujuk?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p5",
+     "t": "Ketorolak 30 mg IV/8 jam; seftriakson 1 g/12 jam (versi slide lain)",
+     "q": "Alternatif yang tercantum di slide lain?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p6",
+     "t": "Puasa dan tirah baring"
+    },
+    {
+     "id": "p7",
+     "t": "Definitif operasi; rujuk",
+     "q": "Terapi definitif?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p8",
+     "t": "Informed consent"
+    }
+   ],
+   "gambar": [
+    {
+     "src": "img-private/k18/p287.jpg",
+     "asal": "eksternal",
+     "ket": "Algoritma nyeri akut"
+    }
+   ],
+   "catatan": "Dua slide memberi regimen analgetik dan antibiotik yang berbeda."
+  },
+  {
+   "id": "resep",
+   "jenis": "lain",
+   "sumberHal": [
+    288
+   ],
+   "tanya": "Tuliskan resep yang diperlukan.",
+   "isi": `- R/ Ketorolac inj 30 mg/mL amp No. I, S pro inj
+- R/ Ceftriaxone inj 1 g vial No. II, S pro inj
+- R/ WFI 25 cc flc No. II, S pro inj
+- R/ Spuit 10 cc No. III, S pro inj
+- R/ Ondansetron inj 2 mg/mL amp No. I, S pro inj prn mual
+- Cantumkan identitas dokter, SIP, tempat, tanggal, paraf tiap obat`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Identitas dokter, SIP, tanggal"
+    },
+    {
+     "id": "p2",
+     "t": "Ketorolac 30 mg/mL"
+    },
+    {
+     "id": "p3",
+     "t": "Ceftriaxone 1 g vial"
+    },
+    {
+     "id": "p4",
+     "t": "WFI dan spuit"
+    },
+    {
+     "id": "p5",
+     "t": "Ondansetron bila mual"
+    },
+    {
+     "id": "p6",
+     "t": "Paraf tiap resep"
+    }
+   ],
+   "gambar": [],
+   "catatan": ""
+  },
+  {
+   "id": "edukasi",
+   "jenis": "edukasi",
+   "sumberHal": [
+    286,
+    289
+   ],
+   "tanya": "Edukasi dan komunikasi rujukan apa yang Anda sampaikan?",
+   "isi": `- Rujukan tetap berjenjang walau bukan peserta BPJS; ke RS tipe B bila bisa ditangani di sana
+- Sampaikan rujukan dalam kondisi gawat dengan bahasa awam
+- Risiko bila tidak segera: perforasi → peritonitis, abses, sepsis, syok, kematian
+- Jangan pulang walau nyeri berkurang karena analgetik
+- Bila minta pulang: informed refusal`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Rujukan berjenjang"
+    },
+    {
+     "id": "p2",
+     "t": "Kondisi gawat darurat"
+    },
+    {
+     "id": "p3",
+     "t": "Perforasi, peritonitis, abses, sepsis",
+     "q": "Komplikasi yang dijelaskan?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p4",
+     "t": "Nyeri hilang bukan berarti sembuh"
+    },
+    {
+     "id": "p5",
+     "t": "Informed refusal bila menolak",
+     "q": "Apa yang dilakukan bila pasien menolak?",
+     "jenis": "kriteria"
+    }
+   ],
+   "gambar": [],
+   "catatan": ""
+  }
+ ]
+});

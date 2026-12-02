@@ -1,0 +1,143 @@
+# Desain: Belajar & Simulasi Ujian Komprehensif Lisan FKUI
+
+Tanggal: 2026-12-02. Label **[Kamu]** = diputuskan pemilik. **[Claude]** = keputusan saya, silakan koreksi.
+
+## Tujuan
+
+Latihan ujian lisan berbasis kasus: penguji memberi satu kasus, lalu bertanya anamnesis, PF, penunjang, diagnosis/DD/diagnosis holistik, tatalaksana (farmako + nonfarmako dengan dosis), edukasi, 5 tingkat pencegahan, SKDI, dan pertanyaan lain. Dipakai di HP dan laptop, bisa dibagi ke teman.
+
+**Bukan tujuan:** penilaian AI/API berbayar, akun pengguna, editor soal di aplikasi, fitur ala nottest lama.
+
+**Gagal kalau:** isi medis sumber berubah diam-diam, tambahan Claude tidak bisa dibedakan dari sumber, progres hilang, atau tombol terpotong di browser Lens iOS.
+
+## Sumber (hasil pemeriksaan)
+
+- `source/Sitasi.pdf`, 547 halaman, tidak pernah di-commit. Sudah saya pindahkan dari root ke `source/`.
+- 31 judul kasus bernomor (1–4, 6, 6, 7–31; nomor 5 tidak ada, 28 mendahului 27), ditambah satu vignette tanpa header di hlm. 334 yang dicek saat konversi. Peta halaman ada di `docs/plan.md`.
+- Sekitar 140–165 halaman hampir tanpa teks (judul pemisah atau gambar).
+- Mesin ini tidak punya `pdftotext`/pustaka PDF Python. Ekstraksi memakai PDFKit lewat skrip Swift (`tools/pdf.swift`).
+- `../pt-study` sudah ada (commit `1e3fc78`), dipakai hanya baca. Strukturnya `index.html` + `questions*.js`, tanpa `data/cases/`.
+
+## Keputusan
+
+| Hal | Keputusan |
+|---|---|
+| Hosting | **[Kamu]** GitHub Pages publik (`fomarrr/`, nama repo usulan `kompre-lisan`). |
+| Slide gambar | **[Kamu]** Dosis, kriteria, dan langkah algoritma disalin jadi teks sehingga kasus utuh tanpa gambar. Gambar senior di `img/` (publik); gambar eksternal di `img-private/` (di-gitignore, hanya tampil bila filenya ada). |
+| Checklist | **[Kamu]** 5–15 poin kunci per bagian; teks lengkap sumber tetap tampil. |
+| Bagian yang tidak ada di sumber | **[Kamu]** Claude melengkapi: `tambahan: true`, `ditinjau: false`, badge **"Tambahan, belum ditinjau"**, disimpan di `data-private/tambahan/kXX.json` (di-gitignore). |
+| Id kasus | **[Kamu]** urutan kemunculan di PDF (`k01`, `k02`, …); nomor asli di `noSumber` (`null` bila tidak ada). |
+| Footer | **[Kamu]** "Disusun dari catatan kasus angkatan sebelumnya", tanpa nama orang. |
+| Worker | **[Kamu]** Claude tidak mencari atau men-deploy; Task 17 menulis `docs/worker-patch.md` untuk ditempel sendiri. |
+| Tes | **[Kamu]** `node:test` bawaan, tanpa dependency. |
+| Arsitektur, tiga mode, progres, batasan UI, aturan isi | **[Kamu]** sesuai permintaan awal. |
+
+### Aturan tambahan Claude **[Claude]**
+
+- Hanya bagian **yang sama sekali tidak ada** dari daftar baku (anamnesis, pf, pp, diagnosis, holistik, tatalaksana, edukasi, pencegahan, skdi) yang diisi. Bagian sumber yang tipis (mis. tatalaksana tanpa dosis) tidak ditambal; beri `catatan`.
+- Badge tampil di Belajar, Simulasi, dan Hafalan. Setelah pemilik mengubah `ditinjau: true`, badge menjadi "Tambahan, bukan dari sumber".
+- Loader menggabungkan `data-private/tambahan/kXX.json` hanya bila file itu ada (mode lokal lewat server HTTP; `file://` tidak bisa fetch). Kasus publik mencatat `bagianPrivat: [jenis]`; tiap bagian privat punya `setelah` (id bagian sebelumnya, `null` = paling depan). Setelah ditinjau pemilik, bagian dipindah ke `data/cases` dengan `ditinjau: true`.
+- Bagian yang disusun ulang dari slide lain memberi `sumberHal: [halaman]`.
+- Gambar yang asalnya meragukan dianggap `eksternal`. Halaman yang memuat screenshot web, buku, guideline, atau jurnal = `eksternal`.
+- Skor total hanya dari bagian sumber; bagian tambahan dilaporkan terpisah.
+- Kartu hafalan dari tambahan **mati secara default** (ada sakelar).
+- Dosis atau angka SKDI yang tidak saya yakini tidak ditulis; bagian tambahan selalu disertai `catatan` "perlu diverifikasi".
+
+## Pendekatan
+
+1. **Satu `index.html` berisi semua** (persis pt-study). Paling mirip acuan, tapi logika skor/SRS/merge tidak bisa dites.
+2. **`index.html` + `js/core.js`** (logika murni, dites `node --test`). Tetap statis tanpa build. **Dipilih [Claude]**: kehilangan progres adalah risiko terbesar, jadi logikanya harus bisa dites.
+3. Framework/ES module + build. Ditolak: melanggar batasan, tidak jalan di `file://`.
+
+## Struktur
+
+```
+index.html            UI + CSS inline
+js/core.js            logika murni (window.KL + module.exports)
+js/qr.js              pembuat QR (MIT, disalin dari pt-study)
+img-private/kNN/      gambar eksternal, di-gitignore
+data-private/tambahan/kNN.json  bagian tambahan belum ditinjau, di-gitignore
+slides-private/pNNN.jpg         semua slide asli, di-gitignore
+data/cases/index.js   window.CASE_FILES = ["k01", ...]
+data/cases/kNN.js     satu kasus per file
+img/kNN/pNNN.jpg      gambar senior yang dirujuk, lebar maks 1280
+version.json
+tools/                pdf.swift, validate.mjs
+test/                 node --test
+source/               di-gitignore
+```
+
+## Format data
+
+```js
+(window.KASUS = window.KASUS || []).push({
+  id: "k02", noSumber: "2",          // id = urutan di PDF; noSumber string atau null
+  judul: "Laki-laki 47 th, tekanan darah tinggi saat cek rutin", // keluhan, TANPA diagnosis
+  stase: "Ilmu Penyakit Dalam", topik: ["kardiovaskular"],      // sistem organ, bukan diagnosis
+  hal: [16, 31],
+  vignette: "…",
+  pertanyaanSumber: ["…"],          // daftar "Pertanyaan:" asli, boleh kosong
+  catatan: "",
+  bagian: [{                        // urutan array = urutan penguji bertanya
+    id: "tatalaksana", jenis: "tatalaksana",
+    tanya: "Bagaimana tatalaksananya, farmako dan nonfarmako?",
+    // hanya pada bagian buatan Claude: tambahan: true, ditinjau: true (yang belum ditinjau ada di data-private)
+    // bagian susunan ulang: sumberHal: [27, 28]
+    isi: "teks lengkap, markdown ringan (baris, '- ' bullet 2 tingkat, **tebal**, tabel pipa)",
+    poin: [{ id: "p1", t: "Poin checklist", q: "Dosis amlodipin?", jenis: "dosis" }],
+    gambar: [{ src: "img-private/k02/p025.jpg", asal: "eksternal", ket: "Algoritma …" }], // "senior" → img/
+    catatan: ""                     // typo/kejanggalan; isi TIDAK diubah
+  }]
+});
+```
+
+- `jenis` bagian: sembilan baku di atas + `lain` (mis. roleplay, primary survey, asuhan nutrisi).
+- `jenis` poin: `dosis` | `kriteria` | `algoritma` | kosong. Tiga yang pertama wajib punya `q`.
+- `id` kasus, bagian, dan poin adalah kunci progres: **tidak boleh diganti** setelah rilis.
+- Urutan bagian: ikuti `pertanyaanSumber` bila ada, selain itu urutan baku.
+- Nama penulis, handle, dan nama orang di slide dibuang (situs publik). Foto yang mengenali pasien tidak disalin. **[Claude]**
+
+## Mode
+
+Navigasi tiga mode ada di **header atas**. Tidak ada elemen menempel di bawah, tidak ada logo.
+
+**Belajar.** Daftar kasus (filter stase dan topik, cari teks di judul, vignette, dan isi). Buka kasus: vignette, lalu tiap bagian tertutup dengan "Coba jawab dulu" dan tombol **Buka jawaban**.
+
+**Simulasi.** Sebelum ujian selesai hanya **vignette dan stase** yang tampil: tanpa judul, topik, diagnosis, daftar pertanyaan sumber, atau nomor kasus. Daftar "pilih sendiri" juga hanya menampilkan stase dan vignette. Pertanyaan penguji sebelum bagian diagnosis tidak menyebut diagnosis. "Mulai ujian" mengambil kasus acak (mengutamakan yang belum/paling lama disimulasikan) atau pilih sendiri. Per bagian: pertanyaan → timer opsional (mati/60/120/180 dtk, tidak memaksa lanjut) → jawab lisan, ketik, atau dikte → **Buka kunci** → centang poin → **Lanjut**. Setelah bagian terakhir: ronde **pertanyaan lanjutan** (3–5 poin ber-`q` dari kasus itu, yang terlewat didahulukan, ditandai Tahu/Belum, tidak masuk skor). Lalu ringkasan: skor per bagian dan total, poin terlewat, simpan riwayat. Poin terlewat dan "Belum" membuat kartunya jatuh tempo di Hafalan.
+
+- Tombol aksi utama selalu di bar atas yang sticky (Keluar di kiri, Buka kunci/Lanjut di kanan), sehingga posisinya tetap. **[Claude]**
+- Sesi berjalan disimpan, sehingga tab yang dimuat ulang bisa dilanjutkan. **[Claude]**
+- Dikte: Web Speech API `id-ID`. Kalau tidak didukung, tombol tidak muncul; kalau gagal/izin ditolak, tampil pesan singkat dan ketik tetap jalan. Teks dikte tidak disimpan ke riwayat.
+
+**Hafalan.** Satu kartu per poin ber-`q`; sisa poin satu bagian digabung jadi satu kartu "Sebutkan …". Tombol **Lagi / Sulit / Bisa**.
+
+| Nilai | Jadwal |
+|---|---|
+| Lagi | jatuh tempo 10 menit, interval 0, ease −0,2 |
+| Sulit | interval max(1, bulat(interval × 1,2)) hari, ease −0,15 |
+| Bisa | 0 → 1 hari, 1 → 3 hari, selanjutnya bulat(interval × ease) |
+
+Ease awal 2,5, minimum 1,3. Kartu baru maks 20/hari (bisa diubah). Filter stase dan jenis (dosis/kriteria/algoritma).
+
+## Progres, pindah device, versi
+
+- `localStorage`: `kompre_v1` (progres), `kompre_sesi` (sesi berjalan, tidak disinkron), `kompre_theme`, `kompre_psync`, `kompre_short`.
+- Penggabungan antar-device selalu lewat fungsi murni `mergeState` (gabungan; yang terbaru menang; reset tidak "hidup lagi").
+- **Pindah Device:** kode 8 karakter lewat `POST https://recall-sync.farelldwipa.workers.dev/s`, dengan link panjang + QR sebagai cadangan.
+- **Sync pribadi:** ketik persis `syncdevice` di kolom cari. `GET/PUT <worker>/kompre`, header `Authorization: Bearer`, `X-Enc: gzip|none`, protokol sama dengan path `/pt` di pt-study. Token hanya di localStorage.
+- **Versi:** `APP_VERSION` di `index.html`, `version.json`, dan `?v=` script harus sama (`YYYY-MM-DD-N`); banner "Muat ulang" bila berbeda.
+
+## Tampilan
+
+Gaya mengikuti pt-study (Inter, kartu, slate) dan prinsip apple-design, tetapi CSS sendiri tanpa Tailwind CDN **[Claude]**. Light/dark (ikut sistem, bisa diganti). Satu kolom di HP; di laptop daftar kasus di samping isi. Gambar bisa diketuk untuk diperbesar.
+
+Footer (di akhir halaman, tidak menempel): *"Disusun dari catatan kasus angkatan sebelumnya"*.
+
+Disclaimer selalu tampil di atas: *"Kunci berasal dari catatan angkatan sebelumnya, bisa berbeda dengan penguji atau guideline terbaru. Bagian berlabel 'Tambahan' dibuat AI dan belum diverifikasi."*
+
+## Risiko dan hal yang butuh kamu
+
+1. **Path `/kompre` di Worker.** Kamu menempel sendiri dari `docs/worker-patch.md` (Task 17).
+2. **Publik:** gambar eksternal tidak ikut tayang, tetapi teks catatan (termasuk poin yang disalin dari tabel) publik.
+3. **Bagian tambahan** bisa salah. Periksa daftarnya sebelum dibagikan.
+4. Batas ukuran `/s` belum diketahui; diuji di Fase 3.

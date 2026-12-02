@@ -1,0 +1,661 @@
+(window.KASUS = window.KASUS || []).push({
+ "id": "k04",
+ "noSumber": "4",
+ "judul": "Laki-laki 23 tahun, nyeri menelan sejak 1 bulan",
+ "stase": "Ilmu Penyakit Dalam",
+ "topik": [
+  "infeksi",
+  "saluran cerna"
+ ],
+ "hal": [
+  43,
+  65
+ ],
+ "vignette": "Tn. AT 23 tahun dengan keluhan nyeri menelan sejak 1 bulan yang lalu. Ada rasa terbakar di dada dan nyeri perut.",
+ "pertanyaanSumber": [
+  "Anamnesis",
+  "Pemeriksaan Fisis",
+  "Pemeriksaan Penunjang",
+  "Daftar Masalah (Diagnosis)",
+  "Tata Laksana",
+  "Edukasi"
+ ],
+ "catatan": "",
+ "bagianPrivat": [
+  "holistik",
+  "pencegahan",
+  "skdi"
+ ],
+ "bagian": [
+  {
+   "id": "anamnesis",
+   "jenis": "anamnesis",
+   "tanya": "Anamnesis apa saja yang akan Anda lakukan?",
+   "isi": `**Eksplorasi nyeri menelan**
+- Onset? Nyerinya seperti apa? Susah menelan makanan padat atau cair?
+- Perubahan rasa di mulut jadi lebih pahit atau asam?
+- Nyeri tenggorok? Tenggorok terasa panas? Ada terasa benjolan?
+- Batuk? Sariawan? Bercak putih di lidah? Dada terasa panas/terbakar?
+- Riwayat minum obat maag/sakit maag?
+- Penurunan berat badan dan nafsu makan? Perubahan suara? Keluhan pendengaran?
+- Sering sakit, benjolan pada tubuh
+
+**Gejala konstitusional dan oportunistik**
+- Demam (> 37,5 °C) terus-menerus atau intermiten lebih dari satu bulan
+- Diare terus-menerus atau intermiten lebih dari satu bulan
+- Penurunan BB > 10% dari berat badan dasar
+- PPE: kulit kering yang meluas; kutil kelamin; perburukan penyakit kulit (dermatitis seboroik, psoriasis)
+- Jamur: kandidiasis oral, kandidiasis vaginal berulang
+- Virus: herpes zoster berulang, herpes genital berulang, moluskum kontagiosum, kondiloma
+- Infeksi pernapasan: TB, pneumonia berulang, sinusitis kronik berulang
+- Neurologis: nyeri kepala terus-menerus, kejang demam, penurunan fungsi kognitif
+- Faktor risiko: penasun, transfusi, seks bebas, MLM, tenaga kesehatan
+
+**Diare**: sejak kapan (2 minggu), frekuensi (4–5x), konsistensi, warna, bau, darah, lendir; tanda dehidrasi (masih bisa minum, mulut kering, BAK terakhir, mata/wajah cekung, lemas)
+**Demam**: pola, diukur, menggigil, tidak jelas > 1 bulan, obat dan respons
+**Penyerta (HEI, CAT: hepatitis, IMS, Candida, TB)**
+- Hepatitis (−): ikterik, nyeri perut kuadran kanan, mual muntah
+- IMS (−): gangguan BAK, lesi genital
+- Candida: putih-putih di mulut
+- TB: batuk lama, berdahak, berdarah, keringat malam, benjolan leher
+
+**RPD**: penyakit serupa, sakit kulit, herpes zoster, obat/sakit TB
+**RPK**: keluhan serupa, sakit kulit, TB; sudah menikah, pernikahan keberapa, jumlah keluarga, istri hamil, anak
+**Pengobatan**: obat yang sudah diminum dan perkembangannya, steroid lama, imunosupresan
+**Sosial**: pekerjaan, merokok, alkohol, IVDU, jarum tidak steril, tato, transfusi/donor, perilaku seksual (jumlah partner, sakit pada partner, pengaman, promiskuitas, sesama jenis)
+
+**Hasil anamnesis**
+- Gejala yang sudah sangat spesifik ke TB. Diare kronik 2 bulan, cair, tanpa lendir dan darah
+- Pengangguran, sudah menikah, belum punya anak; mantan pengguna narkoba suntik bergantian; teman sesama pengguna sudah meninggal, sebab tidak diketahui
+- Ayah meninggal karena penyakit paru; tinggal bersama ibu dan istri di kontrakan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Karakteristik nyeri menelan: onset, sifat, makanan padat/cair, rasa di mulut"
+    },
+    {
+     "id": "p2",
+     "t": "Bercak putih di mulut, sariawan, dada terbakar, riwayat maag"
+    },
+    {
+     "id": "p3",
+     "t": "Demam > 1 bulan"
+    },
+    {
+     "id": "p4",
+     "t": "Diare > 1 bulan: frekuensi, konsistensi, darah/lendir, tanda dehidrasi"
+    },
+    {
+     "id": "p5",
+     "t": "Penurunan BB > 10%",
+     "q": "Berapa penurunan berat badan yang bermakna?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p6",
+     "t": "Skrining TB: batuk lama, darah, keringat malam, benjolan leher"
+    },
+    {
+     "id": "p7",
+     "t": "Hepatitis dan IMS"
+    },
+    {
+     "id": "p8",
+     "t": "Infeksi oportunistik: kandidiasis, herpes, moluskum, kondiloma, pneumonia berulang",
+     "q": "Sebutkan infeksi oportunistik yang digali."
+    },
+    {
+     "id": "p9",
+     "t": "Gejala neurologis: nyeri kepala, kejang, penurunan kognitif"
+    },
+    {
+     "id": "p10",
+     "t": "Faktor risiko: penasun, transfusi, tato, perilaku seksual, tenaga kesehatan",
+     "q": "Faktor risiko apa yang wajib digali?"
+    },
+    {
+     "id": "p11",
+     "t": "RPD dan riwayat obat: TB, zoster, steroid, imunosupresan"
+    },
+    {
+     "id": "p12",
+     "t": "RPK dan keluarga: TB, status menikah, istri hamil, anak"
+    },
+    {
+     "id": "p13",
+     "t": "Sosial ekonomi: pekerjaan, rokok, alkohol, tempat tinggal"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Diare ditulis 2 minggu pada daftar anamnesis tetapi 2 bulan pada hasil anamnesis."
+  },
+  {
+   "id": "pf",
+   "jenis": "pf",
+   "tanya": "Pemeriksaan fisik apa yang Anda lakukan?",
+   "isi": `- KU dan TTV; BB/TB/IMT
+- Kulit: lesi (moluskum kontagiosum, zoster, luka lain), dermatitis seboroik, folikulitis, psoriasis
+- Mata/mulut: plak putih di lidah dan palatum, tidak hilang dengan minum, sedikit nyeri, berdarah bila dikerok
+- Leher: KGB, JVP, tiroid, trakea (biasanya normal)
+- Dada: deformitas, retraksi, iga gambang (normal kecuali malnutrisi)
+- Paru: normal di kasus; kalau TB/pneumonia ronki basah kasar
+- Jantung: IPPA normal
+- Abdomen: datar, supel, massa (−), BU meningkat, nyeri tekan/lepas bisa ada (di kasus tidak), bisa hepatosplenomegali
+- Ekstremitas: edema (−), akral hangat, CRT < 2 detik
+- Anogenital: kutil, lesi, bercak, radang
+- RT
+
+**Stadium klinis HIV WHO (gambar)**
+- 1: tanpa gejala atau limfadenopati generalisata persisten
+- 2: BB turun < 10%, keilitis angularis, ruam gatal, herpes zoster 5 tahun terakhir, ISPA berulang, ulkus mulut berulang
+- 3: BB turun > 10%, kandidiasis oral, oral hairy leukoplakia, diare/demam > 1 bulan tanpa sebab jelas, infeksi bakterial berat, TB paru dalam 1 tahun, gingivitis/periodontitis, anemia < 8, netropenia < 0,5, trombositopenia kronik < 50
+- 4: wasting syndrome, kandidiasis esofageal, herpes simpleks ulseratif > 1 bulan, limfoma, sarkoma Kaposi, kanker serviks invasif, retinitis CMV, PCP, TB ekstraparu, toksoplasmosis otak, meningitis kriptokokus, ensefalopati HIV`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Tanda vital dan status gizi"
+    },
+    {
+     "id": "p2",
+     "t": "Kulit: moluskum, zoster, dermatitis seboroik, folikulitis, psoriasis"
+    },
+    {
+     "id": "p3",
+     "t": "Mulut: plak putih tidak hilang dengan minum, berdarah bila dikerok",
+     "q": "Ciri plak kandidiasis oral?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p4",
+     "t": "KGB leher"
+    },
+    {
+     "id": "p5",
+     "t": "Paru: ronki bila TB/pneumonia"
+    },
+    {
+     "id": "p6",
+     "t": "Abdomen: bising usus, nyeri, hepatosplenomegali"
+    },
+    {
+     "id": "p7",
+     "t": "Ekstremitas dan CRT"
+    },
+    {
+     "id": "p8",
+     "t": "Anogenital dan rectal toucher"
+    },
+    {
+     "id": "p9",
+     "t": "Stadium 3: BB turun > 10%, kandidiasis oral, diare/demam > 1 bulan, TB paru",
+     "q": "Kriteria stadium klinis 3 WHO?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p10",
+     "t": "Stadium 4: wasting, kandidiasis esofageal, PCP, toksoplasmosis, TB ekstraparu, sarkoma Kaposi",
+     "q": "Contoh kondisi stadium klinis 4?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p11",
+     "t": "Stadium 2: BB turun < 10%, keilitis angularis, ruam gatal, zoster, ISPA berulang",
+     "q": "Kriteria stadium klinis 2?",
+     "jenis": "kriteria"
+    }
+   ],
+   "gambar": [
+    {
+     "src": "img-private/k04/p049.jpg",
+     "asal": "eksternal",
+     "ket": "Foto lesi mulut"
+    },
+    {
+     "src": "img-private/k04/p051.jpg",
+     "asal": "eksternal",
+     "ket": "Tabel stadium klinis HIV WHO"
+    }
+   ],
+   "catatan": ""
+  },
+  {
+   "id": "pp",
+   "jenis": "pp",
+   "tanya": "Pemeriksaan penunjang apa yang Anda minta?",
+   "isi": `- DPL → leukopenia/bisitopenia/pansitopenia; hitung jenis → limfopenia
+- ELISA HIV 3x (window period 2 minggu – 3 bulan)
+- CD4 count, viral load
+- Urinalisis, feses lengkap, Ur/Cr, SGPT/SGOT, HBsAg
+- Chest X-ray → TB
+- Ekstra: anti-HCV, VDRL/TPHA; perempuan: tes hamil, IVA/pap smear
+
+**Rapid test atau ELISA**
+- A1: pemeriksaan pertama, sensitivitas tinggi (> 99%)
+- A2 dan A3: spesifisitas tinggi (≥ 99%)
+- Antibodi muncul 2 minggu – 3 bulan; kalau negatif perlu diulang terutama bila ada perilaku berisiko
+
+**Interpretasi (gambar)**
+| Hasil | Interpretasi |
+| A1 (−), atau A1 A2 A3 (−) | non-reaktif |
+| A1 (+) A2 (+) A3 (−), atau A1 (+) A2 (−) A3 (−) | indeterminate, ulang 1 bulan |
+| A1 (+) A2 (+) A3 (+) | reaktif/positif, konseling dan rujuk PDP |
+
+**Sputum BTA SPS**: sewaktu pertama datang, pagi hari kedua, sewaktu hari kedua. Pot jernih, sekali pakai, kuat, tertutup rapat, mulut diameter 6 cm. Pewarnaan Ziehl-Neelsen, biakan Lowenstein-Jensen; BTA merah
+- +1: 10–99 BTA dalam 100 LP
+- +2: 1–10 BTA dalam 1 LP (minimal 50 LP)
+- +3: ≥ 10 BTA dalam 1 LP (minimal 20 LP)
+
+**Foto toraks**: infiltrat apeks (PO2 tinggi), kavitas (nekrosis perkijuan mencair keluar lewat bronkus), nodul retikuler (penyebaran endobronkial)`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "DPL dan hitung jenis (limfopenia)"
+    },
+    {
+     "id": "p2",
+     "t": "Tes HIV 3 reagen, ingat window period"
+    },
+    {
+     "id": "p3",
+     "t": "CD4 dan viral load"
+    },
+    {
+     "id": "p4",
+     "t": "Fungsi ginjal, hati, HBsAg, anti-HCV, VDRL/TPHA"
+    },
+    {
+     "id": "p5",
+     "t": "Urinalisis dan feses lengkap"
+    },
+    {
+     "id": "p6",
+     "t": "A1 sensitivitas > 99%; A2 dan A3 spesifisitas ≥ 99%",
+     "q": "Syarat reagen A1, A2, A3?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p7",
+     "t": "Reaktif: A1, A2, A3 positif; indeterminate bila hanya sebagian",
+     "q": "Interpretasi tiga reagen HIV?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p8",
+     "t": "Window period 2 minggu – 3 bulan",
+     "q": "Berapa window period antibodi HIV?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p9",
+     "t": "Sputum BTA sewaktu–pagi–sewaktu"
+    },
+    {
+     "id": "p10",
+     "t": "+1: 10–99/100 LP; +2: 1–10/LP; +3: ≥ 10/LP",
+     "q": "Skala pelaporan BTA?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p11",
+     "t": "Foto toraks: infiltrat apeks, kavitas, nodul"
+    }
+   ],
+   "gambar": [
+    {
+     "src": "img-private/k04/p052.jpg",
+     "asal": "eksternal",
+     "ket": "Pemeriksaan laboratorium sebelum ART"
+    },
+    {
+     "src": "img-private/k04/p053.jpg",
+     "asal": "eksternal",
+     "ket": "Alur dan interpretasi tes antibodi HIV"
+    },
+    {
+     "src": "img-private/k04/p055.jpg",
+     "asal": "eksternal",
+     "ket": "Foto toraks"
+    }
+   ],
+   "catatan": ""
+  },
+  {
+   "id": "diagnosis",
+   "jenis": "diagnosis",
+   "tanya": "Buat daftar masalah dan diagnosis banding.",
+   "isi": `- Susp. HIV/AIDS clinical stage 4 dengan komplikasi kandidiasis esofageal
+- Kandidiasis oral
+- Diare kronik dehidrasi ringan
+- TB paru pada HIV
+- Dermatitis (tidak ada data)
+- Anemia (tidak ada data)
+- DD: gangguan sistem imun, IBD, keganasan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Susp. HIV/AIDS stadium klinis 4 dengan kandidiasis esofageal"
+    },
+    {
+     "id": "p2",
+     "t": "Kandidiasis oral"
+    },
+    {
+     "id": "p3",
+     "t": "Diare kronik dehidrasi ringan"
+    },
+    {
+     "id": "p4",
+     "t": "TB paru pada HIV"
+    },
+    {
+     "id": "p5",
+     "t": "Dermatitis dan anemia (tanpa data)"
+    },
+    {
+     "id": "p6",
+     "t": "DD: gangguan imun, IBD, keganasan",
+     "q": "Diagnosis bandingnya?"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Daftar masalah menyebut stadium 4, sedangkan slide terapi ARV menulis stadium klinis 3."
+  },
+  {
+   "id": "tata-awal",
+   "jenis": "tatalaksana",
+   "tanya": "Bagaimana pendekatan tes dan tatalaksana infeksi mulutnya?",
+   "isi": `**Prinsip 5C**: consent, confidentiality, counseling (pre-test, post-test positif/negatif), correct test result, connection to care and treatment
+**Pendekatan tes**: KTS/VCT (sukarela) dan KTIP/PITC (inisiatif petugas)
+
+**Kandidiasis oral**
+- Ringan: nystatin suspensi 100.000 IU/mL (1 botol 12 mL) 4 x 1 mL/hari 10 hari; teteskan, ratakan, jangan ditelan, tidak makan minum 30 menit
+- Sedang–berat: fluconazole 1 x 50 mg/hari (sediaan kapsul 150 mg) 1–2 minggu
+- Alternatif: itraconazole 2 x 100 mg/hari 2–4 minggu`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "5C: consent, confidentiality, counseling, correct result, connection to care",
+     "q": "Sebutkan prinsip 5C.",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p2",
+     "t": "Pendekatan tes: KTS/VCT dan KTIP/PITC",
+     "q": "Dua pendekatan tes HIV?"
+    },
+    {
+     "id": "p3",
+     "t": "Nystatin 100.000 IU/mL 4 x 1 mL, 10 hari",
+     "q": "Terapi kandidiasis oral ringan dan dosisnya?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p4",
+     "t": "Cara pakai: ratakan, jangan ditelan, tidak makan minum 30 menit"
+    },
+    {
+     "id": "p5",
+     "t": "Fluconazole 1 x 50 mg/hari 1–2 minggu",
+     "q": "Terapi kandidiasis sedang–berat?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p6",
+     "t": "Itraconazole 2 x 100 mg/hari 2–4 minggu",
+     "q": "Alternatif antijamur dan dosisnya?",
+     "jenis": "dosis"
+    }
+   ],
+   "gambar": [],
+   "catatan": ""
+  },
+  {
+   "id": "tata-ppk",
+   "jenis": "tatalaksana",
+   "tanya": "Pengobatan pencegahan apa yang diberikan untuk infeksi oportunistik?",
+   "isi": `- Profilaksis primer: mencegah infeksi yang belum pernah diderita; sekunder: mencegah berulang
+- Pengobatan Pencegahan Kotrimoksazol (PPK): mencegah PCP dan toksoplasmosis
+
+**Tabel PPK primer (gambar)**
+- Indikasi: semua pasien HIV bila CD4 tidak tersedia; atau CD4 < 200 sel/mm3
+- Dihentikan: 2 tahun setelah kotrimoksazol bila dapat ARV; atau CD4 naik > 200 pada dua pemeriksaan berjarak 6 bulan dengan ARV
+- Dosis: 960 mg/hari dosis tunggal
+- Bayi dari ibu HIV usia 6 minggu: trimetoprim 8–10 mg/kgBB dosis tunggal, stop usia 18 bulan bila tes negatif
+- Efek samping: hipersensitivitas, rash, Stevens-Johnson, supresi sumsum tulang
+- Sekunder: setelah terapi PCP/toksoplasmosis selesai, selama 1 tahun
+- CD4 < 200 yang akan mulai ARV: kotrimoksazol 2 minggu sebelumnya (menilai kepatuhan dan efek samping)`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Profilaksis primer vs sekunder",
+     "q": "Beda profilaksis primer dan sekunder?"
+    },
+    {
+     "id": "p2",
+     "t": "Indikasi: CD4 < 200, atau semua pasien bila CD4 tidak tersedia",
+     "q": "Indikasi kotrimoksazol profilaksis?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p3",
+     "t": "960 mg/hari dosis tunggal",
+     "q": "Dosis profilaksis kotrimoksazol?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p4",
+     "t": "Stop: CD4 > 200 dua kali berjarak 6 bulan dengan ARV",
+     "q": "Kapan profilaksis dihentikan?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p5",
+     "t": "Diberikan 2 minggu sebelum ARV bila CD4 < 200",
+     "q": "Mengapa dan kapan kotrimoksazol mendahului ARV?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p6",
+     "t": "Efek samping: hipersensitivitas, SJS, supresi sumsum tulang"
+    },
+    {
+     "id": "p7",
+     "t": "Mencegah PCP dan toksoplasmosis"
+    }
+   ],
+   "gambar": [
+    {
+     "src": "img-private/k04/p059.jpg",
+     "asal": "eksternal",
+     "ket": "Tabel profilaksis kotrimoksazol"
+    }
+   ],
+   "catatan": ""
+  },
+  {
+   "id": "tata-arv",
+   "jenis": "tatalaksana",
+   "tanya": "Terapi antiretroviralnya apa? Tuliskan dosis dan resepnya.",
+   "isi": `**Indikasi mulai ARV (gambar)**: stadium 1–2 dengan CD4 < 350; stadium 3–4 berapa pun CD4; ko-infeksi TB; hepatitis B kronik aktif; ibu hamil
+
+**Kasus**: stadium klinis 3 → mulai ARV, 2 NRTI + 1 NNRTI
+- Zidovudine 2 x 300 mg
+- Lamivudine 2 x 150 mg
+- Efavirenz 1 x 600 mg
+
+**Kombinasi lini pertama (gambar)**: AZT+3TC+NVP, AZT+3TC+EFV, TDF+3TC(FTC)+NVP, TDF+3TC(FTC)+EFV
+
+**TB-HIV**: ARV mulai 2–8 minggu setelah OAT; OAT biasa; konseling sebelum ARV pada CD4 rendah; TB dan HIV ditanggung BPJS, suruh daftar BPJS
+
+**Resep**
+R/ Zidovudine 300 mg tab No. XXVIII — S 2 dd tab I
+R/ Lamivudine 150 mg tab No. XXVIII — S 2 dd tab I
+R/ Efavirenz 600 mg tab No. XIV — S 1 dd tab I
+R/ Cotrimoxazole 480 mg tab No. XXVIII — S 1 dd tab 2
+
+Atau FDC (lamivudine 300 mg + tenofovir 300 mg + efavirenz 600 mg):
+R/ FDC ARV dewasa tab No. XIV — S 1 dd tab 1
+R/ Cotrimoxazole 480 mg tab No. XXVIII — S 1 dd tab 2`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Mulai ARV: stadium 3–4, CD4 < 350, ko-infeksi TB, hepatitis B aktif, ibu hamil",
+     "q": "Indikasi memulai ARV?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p2",
+     "t": "Zidovudine 2 x 300 mg",
+     "q": "Dosis zidovudine?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p3",
+     "t": "Lamivudine 2 x 150 mg",
+     "q": "Dosis lamivudine?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p4",
+     "t": "Efavirenz 1 x 600 mg",
+     "q": "Dosis efavirenz?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p5",
+     "t": "FDC: lamivudine 300 + tenofovir 300 + efavirenz 600 mg, 1 x 1",
+     "q": "Komposisi dan dosis FDC?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p6",
+     "t": "Kotrimoksazol 480 mg 1 x 2 tablet",
+     "q": "Resep kotrimoksazol?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p7",
+     "t": "Lini pertama: 2 NRTI + 1 NNRTI",
+     "q": "Prinsip kombinasi ARV lini pertama?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p8",
+     "t": "TB-HIV: ARV dimulai 2–8 minggu setelah OAT",
+     "q": "Pada TB-HIV, kapan ARV dimulai?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p9",
+     "t": "Ditanggung BPJS"
+    }
+   ],
+   "gambar": [
+    {
+     "src": "img-private/k04/p060.jpg",
+     "asal": "eksternal",
+     "ket": "Indikasi mulai terapi ARV"
+    },
+    {
+     "src": "img-private/k04/p062.jpg",
+     "asal": "eksternal",
+     "ket": "Kombinasi ARV dan contoh resep"
+    }
+   ],
+   "catatan": ""
+  },
+  {
+   "id": "edukasi",
+   "jenis": "edukasi",
+   "tanya": "Konseling dan edukasi apa yang Anda berikan?",
+   "isi": `- Edukasi penyakit; obat harus diminum setiap hari
+- Rencanakan tempat simpan obat, PMO, jam minum
+- Rencanakan kontrol rutin, dukungan moral
+- Cek Hb berkala
+- Monitor minggu ke-2, 4, 8, 12, 24 sejak mulai ARV
+- Edukasi keluarga
+- Daftar BPJS`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Penyakit dan minum obat setiap hari"
+    },
+    {
+     "id": "p2",
+     "t": "Tempat simpan obat, PMO, jam minum"
+    },
+    {
+     "id": "p3",
+     "t": "Kontrol rutin dan dukungan moral"
+    },
+    {
+     "id": "p4",
+     "t": "Cek Hb berkala"
+    },
+    {
+     "id": "p5",
+     "t": "Monitor minggu 2, 4, 8, 12, 24",
+     "q": "Jadwal monitoring setelah mulai ARV?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p6",
+     "t": "Edukasi keluarga"
+    },
+    {
+     "id": "p7",
+     "t": "Daftar BPJS"
+    }
+   ],
+   "gambar": [],
+   "catatan": ""
+  },
+  {
+   "id": "lanjutan",
+   "jenis": "lain",
+   "tanya": "Pasien datang ke puskesmas: mau diapakan, tindakan awalnya apa, dan apa yang Anda sampaikan ke keluarga?",
+   "isi": `- Roleplay BBN (breaking bad news) ke istri dan ibu pasien soal kemungkinan penyakit dan rencana
+- Rujuk ke RSUD; di puskesmas hanya observasi (cara rujuk agar tidak diare terus di jalan)
+- Di puskesmas: cek ABC, cek dehidrasi (cara menentukan turgor); tatalaksana dehidrasi: rehidrasi, pasang kateter (disambungkan ke wadah), dll.
+- Edukasi istri dan ibu: penyakit, anjurkan keluarga konseling dan tes; boleh ngobrol biasa? hubungan seksual (kondom, apakah puskesmas punya kondom gratis?); makan bersama, ciuman (bila ada luka bisa menular); dukungan psikologis`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "BBN kepada istri dan ibu"
+    },
+    {
+     "id": "p2",
+     "t": "Rujuk ke RSUD"
+    },
+    {
+     "id": "p3",
+     "t": "Cek ABC dan derajat dehidrasi (turgor)"
+    },
+    {
+     "id": "p4",
+     "t": "Rehidrasi dan kateter"
+    },
+    {
+     "id": "p5",
+     "t": "Anjurkan keluarga konseling dan tes"
+    },
+    {
+     "id": "p6",
+     "t": "Ciuman berisiko bila ada luka; interaksi biasa dan makan bersama dibahas",
+     "q": "Apa yang Anda jawab soal ciuman dan interaksi sehari-hari?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p7",
+     "t": "Hubungan seksual dengan kondom"
+    },
+    {
+     "id": "p8",
+     "t": "Dukungan psikologis"
+    }
+   ],
+   "gambar": [],
+   "catatan": ""
+  }
+ ]
+});

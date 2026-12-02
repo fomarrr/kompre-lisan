@@ -1,0 +1,335 @@
+(window.KASUS = window.KASUS || []).push({
+ "id": "k22",
+ "noSumber": null,
+ "judul": "Anak laki-laki 15 bulan, diare berulang dan tampak sangat kurus",
+ "stase": "Ilmu Kesehatan Anak",
+ "topik": [
+  "anak",
+  "gizi"
+ ],
+ "hal": [
+  333,
+  339
+ ],
+ "vignette": "Anak laki-laki, usia 15 bulan, berat 6,5 kg, panjang badan 75 cm, dilarikan ke IGD karena diare berulang. Anak terlihat sangat kurus dan dari pemeriksaan fisik tampak baggy pants.",
+ "pertanyaanSumber": [
+  "Lakukan ANP pada pasien ini!"
+ ],
+ "catatan": "",
+ "bagianPrivat": [
+  "edukasi",
+  "pencegahan",
+  "holistik",
+  "skdi"
+ ],
+ "bagian": [
+  {
+   "id": "anamnesis",
+   "jenis": "anamnesis",
+   "sumberHal": [
+    335
+   ],
+   "tanya": "Apa yang digali pada asesmen anak ini?",
+   "isi": `- Elaborasi penyakit medis yang mendasari
+- Riwayat diet`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Penyakit medis yang mendasari"
+    },
+    {
+     "id": "p2",
+     "t": "Riwayat diet dan asupan"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Slide hanya menyebut dua hal ini."
+  },
+  {
+   "id": "pf",
+   "jenis": "pf",
+   "sumberHal": [
+    334,
+    335
+   ],
+   "tanya": "Apa temuan pemeriksaan fisik dan antropometri?",
+   "isi": `- Klinis: old man face, baggy pants, wasting, iga menonjol; terlihat sangat kurus
+- Antropometri: berat menurut panjang (BB 6,5 kg, PB 75 cm)
+- BB/U di bawah −3 (severely underweight)
+- TB/U antara 0 dan −2
+- BB/TB di bawah −3 (gizi buruk)`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Old man face, baggy pants, wasting, iga menonjol",
+     "q": "Tanda klinis gizi buruk tipe marasmik?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p2",
+     "t": "BB/U < −3: severely underweight",
+     "q": "Interpretasi BB/U?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p3",
+     "t": "TB/U antara 0 dan −2"
+    },
+    {
+     "id": "p4",
+     "t": "BB/TB < −3: gizi buruk",
+     "q": "Interpretasi BB/TB?",
+     "jenis": "kriteria"
+    }
+   ],
+   "gambar": [
+    {
+     "src": "img-private/k22/p335.jpg",
+     "asal": "eksternal",
+     "ket": "Asesmen dan antropometri"
+    }
+   ],
+   "catatan": ""
+  },
+  {
+   "id": "pp",
+   "jenis": "pp",
+   "sumberHal": [
+    335
+   ],
+   "tanya": "Pemeriksaan penunjang apa, dan atas indikasi apa?",
+   "isi": `- Laboratorium bila ada indikasi
+- Dehidrasi berat: elektrolit dan analisis gas darah
+- Penanda infeksi (bila ada, berikan antibiotik)`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Sesuai indikasi"
+    },
+    {
+     "id": "p2",
+     "t": "Dehidrasi berat: elektrolit dan AGD",
+     "q": "Pemeriksaan pada dehidrasi berat?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p3",
+     "t": "Penanda infeksi → antibiotik bila positif",
+     "q": "Mengapa memeriksa penanda infeksi?",
+     "jenis": "kriteria"
+    }
+   ],
+   "gambar": [],
+   "catatan": ""
+  },
+  {
+   "id": "diagnosis",
+   "jenis": "diagnosis",
+   "sumberHal": [
+    335
+   ],
+   "tanya": "Apa status gizi anak ini?",
+   "isi": `- Gizi buruk (BB/TB < −3) dengan severely underweight
+- Datang dengan diare berulang`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Gizi buruk"
+    },
+    {
+     "id": "p2",
+     "t": "Severely underweight"
+    },
+    {
+     "id": "p3",
+     "t": "Diare berulang"
+    }
+   ],
+   "gambar": [],
+   "catatan": ""
+  },
+  {
+   "id": "tatalaksana",
+   "jenis": "tatalaksana",
+   "sumberHal": [
+    333,
+    336
+   ],
+   "tanya": "Bagaimana prinsip penanganan gizi buruk? Sebutkan 10 langkah dan fasenya.",
+   "isi": `1. Hipoglikemia; 2. Hipotermia; 3. Dehidrasi (hari 1–2)
+4. Elektrolit; 5. Infeksi; 6. Mikronutrien (tanpa besi di stabilisasi, dengan besi di rehabilitasi)
+7. Pemberian makan hati-hati; 8. Tumbuh kejar; 9. Stimulasi sensorik; 10. Persiapan tindak lanjut
+
+- Stabilisasi: hari 1–2 dan 3–7; rehabilitasi: minggu 2–6
+- Cari dan atasi kegawatan: hipotermia, hipoglikemia, dehidrasi, gangguan elektrolit; cari penyakit dasar: infeksi`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "10 langkah dari hipoglikemia sampai persiapan tindak lanjut",
+     "q": "Sebutkan 10 langkah tata laksana gizi buruk.",
+     "jenis": "algoritma"
+    },
+    {
+     "id": "p2",
+     "t": "Hari 1–2: hipoglikemia, hipotermia, dehidrasi",
+     "q": "Apa yang diatasi pada hari 1–2?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p3",
+     "t": "Besi baru diberikan pada fase rehabilitasi",
+     "q": "Kapan zat besi diberikan?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p4",
+     "t": "Rehabilitasi minggu 2–6",
+     "q": "Rentang fase rehabilitasi?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p5",
+     "t": "Atasi penyakit dasar"
+    }
+   ],
+   "gambar": [
+    {
+     "src": "img-private/k22/p336.jpg",
+     "asal": "eksternal",
+     "ket": "Fase dan langkah tata laksana"
+    }
+   ],
+   "catatan": ""
+  },
+  {
+   "id": "energi",
+   "jenis": "tatalaksana",
+   "sumberHal": [
+    337,
+    338,
+    339
+   ],
+   "tanya": "Hitung kebutuhan energi dan cairan serta formulanya.",
+   "isi": `- Height age 11 bulan; kebutuhan ideal 9,5 x 110 = 1045 ≈ 1000 kkal
+- Cairan (berat aktual): 6,5 x 130 mL = 845 mL sebagai F-75
+- Energi cara I: 6,5 x (80–100) = 520–650 kkal; cara II: 50–75% x 1000 = 500–750 kkal
+- F-75 = 75 kkal/100 mL (susu skim, minyak kelapa, gula): volume 693–866 mL
+- Tiap 2–3 jam sesuai toleransi: 8 x 100 mL
+- Transisi/rehabilitasi: naikkan volume atau konsentrasi: hari 2 F-75 8 x 125 mL (154 mL/kg/hari), hari 3 F-100 8 x 125 mL
+
+| Fase | Cara I | Cara II |
+| Awal | F-75, 80–100 kkal/kg, cairan 130 mL/kg | F-75, 50–75% RDA, 130 |
+| Transisi | F-100, 100–150 kkal/kg, 150 | F-100, > 75 sampai < 100% RDA, 150 |
+| Rehabilitasi | F-100/135, 150–220 kkal/kg, protein 4–6 g/kg, 150 | F-100/135, 100% RDA, 150 |
+
+Fase stabilisasi jangan langsung 100% kebutuhan (cegah refeeding syndrome)`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Cairan 130 mL/kg: 845 mL F-75",
+     "q": "Kebutuhan cairan anak ini?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p2",
+     "t": "Energi awal 80–100 kkal/kg (520–650 kkal)",
+     "q": "Energi fase awal cara I?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p3",
+     "t": "8 x 100 mL tiap 2–3 jam",
+     "q": "Cara pemberian F-75?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p4",
+     "t": "Fase transisi F-100, 100–150 kkal/kg",
+     "q": "Energi fase transisi?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p5",
+     "t": "Rehabilitasi 150–220 kkal/kg, protein 4–6 g/kg",
+     "q": "Energi dan protein fase rehabilitasi?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p6",
+     "t": "Jangan langsung 100%: refeeding syndrome",
+     "q": "Mengapa energi dinaikkan bertahap?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p7",
+     "t": "Height age 11 bulan: ideal ± 1000 kkal",
+     "q": "Kebutuhan kalori ideal anak ini?",
+     "jenis": "kriteria"
+    }
+   ],
+   "gambar": [
+    {
+     "src": "img-private/k22/p337.jpg",
+     "asal": "eksternal",
+     "ket": "Kebutuhan energi menurut height age"
+    },
+    {
+     "src": "img-private/k22/p338.jpg",
+     "asal": "eksternal",
+     "ket": "Fase tata laksana nutrisi"
+    },
+    {
+     "src": "img-private/k22/p339.jpg",
+     "asal": "eksternal",
+     "ket": "Hitungan kasus dan mikronutrien"
+    }
+   ],
+   "catatan": ""
+  },
+  {
+   "id": "mikro",
+   "jenis": "tatalaksana",
+   "sumberHal": [
+    339
+   ],
+   "tanya": "Mikronutrien apa yang diberikan dan bagaimana memantaunya?",
+   "isi": `- Mineral mix, vitamin A, asam folat, suplementasi besi
+- Vitamin A 200.000 IU; asam folat 5 mg hari pertama lalu 1 mg/hari
+- Pantau: akseptabilitas, toleransi, kenaikan berat: 5 g/kg/hari cukup, 10 g/kg/hari memuaskan`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Mineral mix"
+    },
+    {
+     "id": "p2",
+     "t": "Vitamin A 200.000 IU",
+     "q": "Dosis vitamin A?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p3",
+     "t": "Asam folat 5 mg lalu 1 mg/hari",
+     "q": "Dosis asam folat?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p4",
+     "t": "Besi pada waktunya"
+    },
+    {
+     "id": "p5",
+     "t": "Akseptabilitas dan toleransi"
+    },
+    {
+     "id": "p6",
+     "t": "Kenaikan 5 g/kg/hari cukup; 10 memuaskan",
+     "q": "Target kenaikan berat badan?",
+     "jenis": "kriteria"
+    }
+   ],
+   "gambar": [],
+   "catatan": ""
+  }
+ ]
+});

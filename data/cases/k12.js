@@ -1,0 +1,274 @@
+(window.KASUS = window.KASUS || []).push({
+ "id": "k12",
+ "noSumber": "12",
+ "judul": "Anak 8 tahun, bersin-bersin dan hidung mampet sejak 1 tahun",
+ "stase": "THT-KL",
+ "topik": [
+  "THT",
+  "alergi"
+ ],
+ "hal": [
+  177,
+  185
+ ],
+ "vignette": "Seorang anak berusia 8 tahun mengeluh bersin-bersin dan hidung mampet sejak 1 tahun yang lalu.",
+ "pertanyaanSumber": [
+  "Anamnesis!"
+ ],
+ "catatan": "",
+ "bagianPrivat": [
+  "edukasi",
+  "pencegahan",
+  "holistik",
+  "skdi"
+ ],
+ "bagian": [
+  {
+   "id": "anamnesis",
+   "jenis": "anamnesis",
+   "tanya": "Lakukan anamnesis pada pasien ini.",
+   "isi": `**Cerita kasus**: bersin tiap pagi dan malam; tidur dengan AC; kamar banyak mainan dan buku komik; saat menonton TV suara harus dikeraskan
+**Rhinitis**: bersin berulang, kontak debu, ingus encer, mata dan hidung gatal (+ mata merah), lakrimasi, tanda atopi, riwayat alergi, obat yang diminum, riwayat keluarga alergi
+**Rhinosinusitis**: akut < 4 minggu, subakut 4 minggu–3 bulan, kronis > 3 bulan; etiologi akut S. pneumoniae, H. influenzae; 2 gejala dari: hidung tersumbat, sekret, nyeri/tekanan wajah, hiposmia
+**Alergi**: gatal, bersin, berair, shiner
+**Bakteri (3 dari)**: nyeri wajah unilateral, VAS 7–10, perubahan warna sekret, demam > 38, double sickening, ESR/CRP naik`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Pola bersin (pagi dan malam)"
+    },
+    {
+     "id": "p2",
+     "t": "Pencetus: debu, AC, mainan, buku"
+    },
+    {
+     "id": "p3",
+     "t": "Gejala: ingus encer, gatal, mata merah, lakrimasi"
+    },
+    {
+     "id": "p4",
+     "t": "Gangguan pendengaran (TV dikeraskan)",
+     "q": "Petunjuk apa yang mengarah gangguan telinga?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p5",
+     "t": "Atopi, riwayat alergi pribadi dan keluarga, obat"
+    },
+    {
+     "id": "p6",
+     "t": "Rhinosinusitis: akut < 4 mgg, subakut 4 mgg–3 bln, kronis > 3 bln",
+     "q": "Klasifikasi waktu rhinosinusitis?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p7",
+     "t": "Rhinosinusitis: 2 dari tersumbat, sekret, nyeri wajah, hiposmia",
+     "q": "Gejala diagnosis rhinosinusitis?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p8",
+     "t": "Bakterial 3 dari: nyeri unilateral, VAS 7–10, sekret berwarna, demam > 38, double sickening, ESR/CRP",
+     "q": "Tanda rhinosinusitis bakterial?",
+     "jenis": "kriteria"
+    }
+   ],
+   "gambar": [],
+   "catatan": ""
+  },
+  {
+   "id": "pf",
+   "jenis": "pf",
+   "tanya": "Pemeriksaan fisik apa yang dicari?",
+   "isi": `**Rhinitis alergi**: rinoskopi anterior mukosa edema, basah, pucat atau livide, sekret encer, hipertrofi mukosa; allergic shiner (stasis vena akibat obstruksi), allergic salute, allergic crease di dorsum nasi; cobblestone dinding posterior faring; facies adenoid (mulut terbuka, langit-langit tinggi, gangguan gigi); geographic tongue
+**Rhinosinusitis**: hiperemis, bengkak, post nasal drip; rinoskopi anterior dan posterior: pus di meatus medius/superior, mukosa edema hiperemis; pada anak bengkak dan merah di kantus medius`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Mukosa edema, basah, pucat/licin, sekret encer",
+     "q": "Gambaran rinoskopi anterior rhinitis alergi?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p2",
+     "t": "Allergic shiner, salute, crease",
+     "q": "Sebutkan tanda khas alergi pada wajah.",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p3",
+     "t": "Cobblestone appearance"
+    },
+    {
+     "id": "p4",
+     "t": "Facies adenoid",
+     "q": "Apa itu facies adenoid?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p5",
+     "t": "Geographic tongue"
+    },
+    {
+     "id": "p6",
+     "t": "Pus di meatus medius/superior",
+     "q": "Temuan khas rhinosinusitis?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p7",
+     "t": "Anak: bengkak merah kantus medius"
+    }
+   ],
+   "gambar": [],
+   "catatan": ""
+  },
+  {
+   "id": "pp",
+   "jenis": "pp",
+   "tanya": "Pemeriksaan penunjang apa yang diminta?",
+   "isi": `- Eosinofil, IgE
+- Rhinosinusitis: foto polos (Waters, PA, lateral: perselubungan, air fluid level, penebalan mukosa maksila/frontal) atau CT scan (gold standard)`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Eosinofil"
+    },
+    {
+     "id": "p2",
+     "t": "IgE"
+    },
+    {
+     "id": "p3",
+     "t": "Foto Waters: perselubungan, air fluid level, penebalan mukosa",
+     "q": "Temuan foto sinus pada rhinosinusitis?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p4",
+     "t": "CT scan gold standard",
+     "q": "Pemeriksaan baku emas rhinosinusitis?",
+     "jenis": "kriteria"
+    }
+   ],
+   "gambar": [],
+   "catatan": ""
+  },
+  {
+   "id": "diagnosis",
+   "jenis": "diagnosis",
+   "tanya": "Apa diagnosis Anda? Klasifikasikan.",
+   "isi": `- Rhinitis alergi kronik
+- Hipertrofi adenoid
+- Otitis media
+
+**Klasifikasi rhinitis alergi**
+- Intermiten: < 4 hari/minggu atau < 4 minggu
+- Persisten: > 4 hari/minggu atau > 4 minggu
+- Ringan: tidak mengganggu aktivitas, tidur, olahraga, pekerjaan
+- Sedang-berat: ada > 1 gangguan tersebut`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Rhinitis alergi kronik"
+    },
+    {
+     "id": "p2",
+     "t": "Hipertrofi adenoid"
+    },
+    {
+     "id": "p3",
+     "t": "Otitis media"
+    },
+    {
+     "id": "p4",
+     "t": "Intermiten vs persisten: 4 hari/minggu atau 4 minggu",
+     "q": "Beda rhinitis intermiten dan persisten?",
+     "jenis": "kriteria"
+    },
+    {
+     "id": "p5",
+     "t": "Ringan vs sedang-berat: gangguan aktivitas/tidur",
+     "q": "Kapan disebut sedang-berat?",
+     "jenis": "kriteria"
+    }
+   ],
+   "gambar": [],
+   "catatan": "Slide menulis intermiten '< 4 hari/minggu atau < 4x/minggu'; pasangannya di persisten '> 4 minggu'."
+  },
+  {
+   "id": "tatalaksana",
+   "jenis": "tatalaksana",
+   "tanya": "Bagaimana tata laksananya? Sebutkan dosis.",
+   "isi": `**Rhinitis alergi**: avoidance, eliminasi alergen, antihistamin H1
+**Rhinosinusitis**: tujuan mempercepat sembuh, cegah komplikasi dan kronik; prinsip membuka sumbatan kompleks ostiomeatal; antibiotik + dekongestan, amoksisilin-klavulanat atau sefalosporin gen 2 selama 10–14 hari
+
+**Simtomatik (< 10 hari)**: parasetamol 3 x 500 mg; oksimetazolin HCl 0,05% 2–3x atau pseudoefedrin 3 x 120 mg PO / efedrin HCl tetes hidung 2 x 1 tetes; cuci hidung NaCl 0,9%
+**Post viral**: mometason furoat spray 2 x 2 puff; beklometason dipropionat
+**Bakterial**: amoksisilin 3 x 500 mg; amoksiklav 3 x 62,5 mg; klindamisin 3 x 300 mg; 10–14 hari
+**Alergi**: setirizin 1 x 10 mg; loratadin 1 x 10 mg; difenhidramin 2 x 25 mg; CTM 1 x 4 mg
+**Rinorea hebat**: ipratropium (Atrovent) 2 x 2 puff; Nasonex 1 x 2 puff`,
+   "poin": [
+    {
+     "id": "p1",
+     "t": "Hindari dan eliminasi alergen"
+    },
+    {
+     "id": "p2",
+     "t": "Setirizin 1 x 10 mg / loratadin 1 x 10 mg",
+     "q": "Dosis antihistamin generasi 2?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p3",
+     "t": "Difenhidramin 2 x 25 mg; CTM 1 x 4 mg",
+     "q": "Dosis antihistamin generasi 1?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p4",
+     "t": "Mometason furoat 2 x 2 puff",
+     "q": "Steroid intranasal dan dosisnya?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p5",
+     "t": "Cuci hidung NaCl 0,9%"
+    },
+    {
+     "id": "p6",
+     "t": "Oksimetazolin 0,05% atau pseudoefedrin 3 x 120 mg",
+     "q": "Pilihan dekongestan?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p7",
+     "t": "Amoksisilin 3 x 500 mg 10–14 hari",
+     "q": "Antibiotik lini bakterial?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p8",
+     "t": "Klindamisin 3 x 300 mg",
+     "q": "Dosis klindamisin?",
+     "jenis": "dosis"
+    },
+    {
+     "id": "p9",
+     "t": "Ipratropium 2 x 2 puff bila rinorea hebat",
+     "q": "Obat tambahan bila rinorea banyak?",
+     "jenis": "dosis"
+    }
+   ],
+   "gambar": [
+    {
+     "src": "img-private/k12/p185.jpg",
+     "asal": "eksternal",
+     "ket": "Slide tata laksana"
+    }
+   ],
+   "catatan": "Pasien anak 8 tahun, tetapi sebagian dosis tampak dosis dewasa. 'Amoxiclav tab 3 dd 62,5 mg' hanya menyebut satu angka."
+  }
+ ]
+});
