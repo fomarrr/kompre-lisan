@@ -224,3 +224,26 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Penyakit utama
 <!-- /k10 -->
+
+<!-- k11 -->
+### k11: Perempuan 44 tahun hamil 8 bulan dengan sakit kepala
+
+47 segmen, 6 baris temuan.
+
+- **anamnesis**: Karakteristik nyeri kepala (+temuan) · Keluhan penyerta · Riwayat penyakit, kehamilan, keluarga, sosial
+  - Baris karakteristik nyeri kepala hanya berisi jawaban pasien (2 hari, terus-menerus, VAS 8) → temuan; segmennya tanpa teks kunci.
+  - ⚠ "Keluhan lain (semua −)" dan "HT/DM tidak tahu … tidak pernah ANC" memuat jawaban pasien di dalam baris kunci; tetap kunci.
+- **pf**: Keadaan umum dan tanda vital (+temuan) · Status generalis · Paru (+temuan) · Ekstremitas (+temuan) · Status obstetri
+  - KU, TTV (TD 160/90), ronki, dan edema dipindah ke temuan.
+- **pp**: Urinalisis (+temuan) · Hematologi · Fungsi ginjal dan hati · Radiologi dada dan gula darah · Kesejahteraan janin
+  - "Sudah ada: urinalisis protein +3" → temuan segmen Urinalisis.
+- **diagnosis**: Diagnosis utama · Dasar diagnosis · Diagnosis banding · Kriteria tanda berat · Kriteria komplikasi hematologis dan hati · Faktor risiko
+- **prinsip**: Tanpa tanda berat · Dengan tanda berat · Eklampsia · Rencana pada pasien ini
+- **mgso4**: Syarat dan persiapan · Dosis awal · Rumatan · Pemantauan
+- **antiht**: Pilihan obat dan dosis · Hipertensi berat akut
+- **edukasi**: Informasi penyakit dan tanda bahaya · ANC dan keluarga · Rujukan dan pembiayaan
+- **bpjs**: Jalur pendaftaran · Syarat luring · Syarat daring
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Kondisi sebelum kejang · Kondisi dengan kejang
+<!-- /k11 -->

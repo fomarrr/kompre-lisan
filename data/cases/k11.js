@@ -71,7 +71,40 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Karakteristik nyeri kepala",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "**Nyeri kepala**: sejak 2 hari, terus-menerus, makin berat, tidak turun dengan obat warung, tidak dipengaruhi aktivitas, seperti tertekan di 2 sisi, VAS 8"
+    },
+    {
+     "id": "c2",
+     "label": "Keluhan penyerta",
+     "isi": `**Keluhan lain (semua −)**: mual muntah, fotofobia, fonofobia, pandangan kabur, sesak, nyeri ulu hati/kanan atas, bengkak kaki/wajah/tangan, nyeri punggung bawah, gangguan BAK, riwayat kejang atau penurunan kesadaran; peningkatan berat mendadak tidak diukur`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Riwayat penyakit, kehamilan, keluarga, sosial",
+     "isi": `**Riwayat**: pemeriksaan sebelumnya; HT/DM tidak tahu; RPD lain; kehamilan: tidak pernah ANC; RPK serupa dan lain; RPSos`,
+     "poin": [
+      "p7",
+      "p8",
+      "p9"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -110,7 +143,53 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keadaan umum dan tanda vital",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- KU tampak sakit sedang, compos mentis\n- TD 160/90 mmHg, nadi 90 x/menit, RR 18 x/menit, afebris"
+    },
+    {
+     "id": "c2",
+     "label": "Status generalis",
+     "isi": `- Status generalis: BB, TB, LILA, neurologis, jantung, abdomen`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Paru",
+     "isi": ``,
+     "poin": [
+      "p2"
+     ],
+     "temuan": "- Paru: ronki"
+    },
+    {
+     "id": "c4",
+     "label": "Ekstremitas",
+     "isi": ``,
+     "poin": [
+      "p3"
+     ],
+     "temuan": "- Ekstremitas: edema kedua pergelangan kaki"
+    },
+    {
+     "id": "c5",
+     "label": "Status obstetri",
+     "isi": `- Status obstetri: Leopold, DJJ, pemeriksaan luar dan dalam`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -150,7 +229,51 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Urinalisis",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- Sudah ada: urinalisis protein +3"
+    },
+    {
+     "id": "c2",
+     "label": "Hematologi",
+     "isi": `- Hematologi lengkap, apusan darah tepi`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Fungsi ginjal dan hati",
+     "isi": `- Fungsi ginjal (ureum, kreatinin), fungsi hati (OT, PT, bilirubin), LDH`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Radiologi dada dan gula darah",
+     "isi": `- Foto toraks, GDS`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Kesejahteraan janin",
+     "isi": `- Janin: USG Doppler, CTG`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -227,7 +350,57 @@
      "ket": "Kriteria HELLP"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- **G1 JPKTH, preeklampsia berat**`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Dasar diagnosis",
+     "isi": `- Dasar: nyeri kepala berat; hipertensi, ronki, edema; proteinuria (salah satu penanda, bukan tanda utama)`,
+     "poin": []
+    },
+    {
+     "id": "c3",
+     "label": "Diagnosis banding",
+     "isi": `- DD: hipertensi gestasional, hipertensi kronik, hipertensi kronik superimposed preeklampsia`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Kriteria tanda berat",
+     "isi": `**Severe features**: TD sistolik ≥ 160 atau diastolik ≥ 110; kreatinin > 1,1 mg/dL atau 2x baseline; transaminase ≥ 2x atau nyeri kanan atas/epigastrik; nyeri kepala atau gangguan penglihatan baru; trombosit < 100.000; edema paru`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Kriteria komplikasi hematologis dan hati",
+     "isi": `**HELLP**: AST/ALT ≥ 2x; hemolisis (LDH > 600, apusan: sel rusak, bilirubin ≥ 1,2); trombosit < 100.000`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Faktor risiko",
+     "isi": `**Faktor risiko (RR)**: antibodi antifosfolipid 10; riwayat PE 7; DM, riwayat keluarga, gemeli, nulipara 3; IMT tinggi 2; usia > 40 1,6`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "prinsip",
@@ -272,7 +445,43 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Tanpa tanda berat",
+     "isi": `**Tanpa severe features**: rawat jalan, ANC rutin; TD dan janin 2x/minggu; lab dan cairan amnion 1x/minggu; USG tiap 3 minggu; istirahat; diet cukup protein, rendah karbohidrat, lemak, garam; pantau ginjal, hati, proteinuria`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Dengan tanda berat",
+     "isi": `**Berat**: MgSO4, antihipertensi, monitor tiap 15 menit, RUJUK; terminasi pada PEB usia > 34 minggu (tata laksana utama)`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Eklampsia",
+     "isi": `**Eklampsia**: tenang; proteksi jalan napas (miring, intubasi bila bisa), cegah cedera; MgSO4: sudah rumatan → tambah 2 g; belum → 4–6 g dalam 15–20 menit lalu 2 g/jam`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Rencana pada pasien ini",
+     "isi": `**Kasus ini**: dirujuk setelah pemberian MgSO4`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "mgso4",
@@ -328,7 +537,45 @@
      "ket": "Pemberian MgSO4"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Syarat dan persiapan",
+     "isi": `- Beri tahu pasien akan terasa panas
+- Syarat: tersedia Ca glukonas 10%, refleks patela ada, urin minimal 0,5 mL/kgBB/jam`,
+     "poin": [
+      "p4",
+      "p6"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Dosis awal",
+     "isi": `- Dosis awal: 4 g (10 mL MgSO4 40%) dilarutkan dengan 10 mL akuades, IV pelan 20 menit
+- Bila IV sulit: masing-masing 5 g (12,5 mL MgSO4 40%) IM bokong kiri dan kanan`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Rumatan",
+     "isi": `- Rumatan: 6 g (15 mL) dalam 500 mL RL/ringer asetat, 28 tetes/menit selama 6 jam, diulang sampai 24 jam setelah persalinan atau kejang terakhir`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pemantauan",
+     "isi": `- Pantau refleks, status mental, napas, urin; kadar terapeutik 4–8 mg/dL`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "antiht",
@@ -385,7 +632,33 @@
      "ket": "Tabel antihipertensi"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Pilihan obat dan dosis",
+     "isi": `| Obat | Dosis |
+| Nifedipine (short acting) | 4 x 10–30 mg oral; dapat menyebabkan hipotensi ibu dan janin, bila perlu sublingual |
+| Nikardipin | 5 mg/jam, titrasi 2,5 mg/jam tiap 5 menit sampai maksimum 10 mg/jam |
+| Metildopa | 2 x 250–500 mg oral, maksimum 2000 mg/hari |`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Hipertensi berat akut",
+     "isi": `- Hydralazine 5–10 mg IV dalam 2 menit; ulang 10 mg setelah 20 menit
+- Labetalol 20 mg IV, naik 40 lalu 80 mg tiap 10 menit; maksimum 220–300 mg/24 jam
+- Nifedipine 10 mg oral; 20 mg setelah 30 menit bila masih tinggi`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -423,7 +696,38 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Informasi penyakit dan tanda bahaya",
+     "isi": `- Beri informasi penyakit
+- Bila ada keluhan segera berobat`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "ANC dan keluarga",
+     "isi": `- Edukasi ANC
+- Suami dan keluarga dimotivasi mendampingi selama pengobatan`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Rujukan dan pembiayaan",
+     "isi": `- Harus dirujuk ke spesialis; tanyakan punya BPJS atau tidak`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "bpjs",
@@ -458,7 +762,39 @@
     }
    ],
    "gambar": [],
-   "catatan": "Persyaratan mengikuti catatan saat masa pandemi; cek ketentuan terbaru."
+   "catatan": "Persyaratan mengikuti catatan saat masa pandemi; cek ketentuan terbaru.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Jalur pendaftaran",
+     "isi": `- Bisa online, bisa offline (karena masih pandemi ya utamain online ya)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Syarat luring",
+     "isi": `- KTP dan KK (fotokopi bila luring)
+- Foto 3x4 terbaru (luring)
+- Iuran pertama (luring)`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Syarat daring",
+     "isi": `- Kartu NPWP (daring)
+- Email dan telepon (daring)`,
+     "poin": [
+      "p5"
+     ],
+     "catatan": "Persyaratan mengikuti catatan saat masa pandemi; cek ketentuan terbaru."
+    }
+   ]
   }
  ]
 });
