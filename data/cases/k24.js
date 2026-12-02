@@ -74,7 +74,31 @@
      "ket": "Pediatric assessment triangle"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Tiga komponen penilaian",
+     "isi": `- Appearance (TICLS): tonus, interaktivitas, consolability, look/gaze, speech/cry
+- Work of breathing: suara abnormal, posisi, retraksi, napas cuping, apnea/gasping
+- Circulation to skin: pucat, mottling, sianosis`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Interpretasi pola",
+     "isi": `- Pola: semua normal = stabil; hanya WOB = distres napas; WOB + appearance = gagal napas; hanya sirkulasi atau + appearance = syok; hanya appearance = SSP/metabolik; ketiganya = gagal kardiopulmoner`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "primary",
@@ -113,7 +137,43 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Airway",
+     "isi": `- Airway: trauma leher? aman? suara grok-grok → bersihkan/miringkan`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Breathing",
+     "isi": `- Breathing: spontan, laju, pola, SpO2 (target 95%)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Circulation",
+     "isi": `- Circulation: nadi, akral, TD, oliguria, pasang IV`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability dan exposure",
+     "isi": `- Disability: GCS, AVPU (A 15, V 13–14, P 8–12), trauma kepala
+- Exposure: trauma pada tubuh`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "algoritma",
@@ -179,7 +239,57 @@
      "ket": "Algoritma kejang akut"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Prarumah sakit (0–10 menit)",
+     "isi": `- 0–10 menit (prarumah sakit): diazepam rektal 5 mg (BB < 12 kg) atau 10 mg (≥ 12 kg), maks 2x selang 5 menit`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Di IGD (menit 10)",
+     "isi": `- IGD (menit 10): diazepam IV 0,2–0,5 mg/kg (2 mg/menit, maks 10 mg) atau midazolam 0,2 mg/kg IM/bukal`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Menit 20",
+     "isi": `- Menit 20: fenitoin 20 mg/kg IV (dalam 50 mL NaCl 0,9%, 20 menit, maks 1000 mg) atau fenobarbital 20 mg/kg IV (10–20 mg/menit, maks 1000 mg)`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Menit 30",
+     "isi": `- Menit 30: bila berlanjut, berikan obat yang belum dipakai; tambahan 5–10 mg/kg dapat diberikan`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Refrakter (≥ 60 menit)",
+     "isi": `- ≥ 60 menit (ICU, refrakter): midazolam bolus 100–200 mcg/kg lalu infus 100 mcg/kg/jam; propofol 1–3 mg/kg lalu 2–10 mg/kg/jam; pentobarbital 5–15 mg/kg lalu 0,5–5 mg/kg/jam`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Rumatan setelah berhenti",
+     "isi": `- Setelah berhenti, pertimbangkan rumatan: fenitoin 5–10 mg/kg atau fenobarbital 3–5 mg/kg/hari dibagi 2`,
+     "poin": []
+    }
+   ]
   },
   {
    "id": "anamnesis",
@@ -234,7 +344,51 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Identitas dan SAMPLE",
+     "isi": `- Identitas; SAMPLE`,
+     "poin": []
+    },
+    {
+     "id": "c2",
+     "label": "Karakteristik kejang",
+     "isi": `- Kejang: demam/pemicu sebelum kejang, pertama atau tidak, lama, bentuk, umum/fokal, lateralisasi mata, kesadaran, pascaiktal; tonik/klonik`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p8"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Gejala penyerta",
+     "isi": `- Penyerta: demam, muntah, penurunan kesadaran, lumpuh, regresi perkembangan`,
+     "poin": []
+    },
+    {
+     "id": "c4",
+     "label": "Fokus infeksi",
+     "isi": `- Fokus infeksi: nyeri telinga (OMSK), nyeri menelan, sesak/batuk, diare, BAK, ruam`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Riwayat perinatal, tumbuh kembang, keluarga, sosial",
+     "isi": `- Kehamilan, kelahiran, imunisasi, tumbuh kembang, ASI/makanan, RPD, RPK, sosial ekonomi`,
+     "poin": [
+      "p6",
+      "p7"
+     ]
+    }
+   ],
+   "temuanBagian": "**Hasil**: kejang 1x setengah jam lalu, mata mendelik ke atas, tangan kaku, < 1 menit; setelahnya sadar, menyusu lalu tidur; demam sejak sehari, tertinggi 39,6 °C; tanpa batuk pilek; asupan sulit; tidak ada cairan telinga; sudah diberi parasetamol, ambroxol, puyer; belum pernah kejang; keluarga tanpa riwayat; anak pertama, cukup bulan, spontan, BB lahir 4000 g, langsung menangis"
   },
   {
    "id": "pf",
@@ -285,7 +439,31 @@
     }
    ],
    "gambar": [],
-   "catatan": "Catatan penulis di slide 375 menyebut BB 9 kg dan gizi kurang, sedangkan hasil pemeriksaan BB 12 kg gizi baik."
+   "catatan": "Catatan penulis di slide 375 menyebut BB 9 kg dan gizi kurang, sedangkan hasil pemeriksaan BB 12 kg gizi baik.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keadaan umum dan fokus infeksi",
+     "isi": `**Pemeriksaan**: KU, TTV, antropometri, fokus infeksi`,
+     "poin": [
+      "p1",
+      "p2",
+      "p7"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Pemeriksaan neurologis",
+     "isi": `**Neurologi**: tanda rangsang meningeal (kaku kuduk, Kernig < 135°, Lasegue, Brudzinski 1 dan 2); refleks fisiologis, dinding perut, kremaster; refleks patologis (Babinski, Oppenheim, Hoffman, klonus; Babinski normal sampai 2 tahun); tanda TIK (UUB menonjol, tangis melengking, muntah proyektil); paresis`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5",
+      "p6"
+     ]
+    }
+   ],
+   "temuanBagian": "**Hasil**: TSS, CM, nadi 136, napas 40, suhu 39,5 °C, BB 12 kg gizi baik; UUB belum menutup 1 cm tidak menonjol, LK 46 cm; konjungtiva normal, pupil isokor; faring sedikit hiperemis, tonsil T1–T1; kaku kuduk dan Brudzinski −; jantung dan paru normal; abdomen normal; akral hangat, CRT < 3 detik; refleks fisiologis normal"
   },
   {
    "id": "pp",
@@ -343,7 +521,57 @@
      "ket": "Indikasi pungsi lumbal dan EEG"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Laboratorium dasar",
+     "isi": `- DPL, GDS, elektrolit, urinalisis, kultur darah, feses`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Sesuai fokus infeksi",
+     "isi": `- Sesuai fokus: kultur sekret telinga, swab tenggorok, kultur sputum/AGD/foto toraks, feses, urin`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Pungsi lumbal menurut usia",
+     "isi": `- Pungsi lumbal: < 12 bulan sangat dianjurkan; 12–18 bulan dianjurkan; > 18 bulan tidak rutin`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Indikasi pungsi lumbal",
+     "isi": `- Indikasi LP: tanda meningeal; curiga infeksi SSP; usia 6–12 bulan belum/tidak jelas imunisasi Hib; sudah mendapat antibiotik yang bisa mengaburkan meningitis`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "EEG dan pencitraan",
+     "isi": `- EEG tidak dianjurkan kecuali kejang fokal/demam kompleks
+- CT/MRI sesuai indikasi: hemiparesis, lesi struktural, TIK naik`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Keputusan pungsi lumbal pada pasien ini",
+     "isi": `- Pasien ini tidak perlu pungsi lumbal`,
+     "poin": []
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -402,7 +630,50 @@
      "ket": "Definisi dan klasifikasi"
     }
    ],
-   "catatan": "Diagnosis disimpulkan dari catatan penulis ('pilih kds') dan slide definisi."
+   "catatan": "Diagnosis disimpulkan dari catatan penulis ('pilih kds') dan slide definisi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- **Kejang demam sederhana** (demam, kejang umum < 1 menit, sekali, pascaiktal baik)`,
+     "poin": [
+      "p1"
+     ],
+     "catatan": "Diagnosis disimpulkan dari catatan penulis ('pilih kds') dan slide definisi."
+    },
+    {
+     "id": "c2",
+     "label": "Definisi",
+     "isi": `- Definisi: kejang pada usia 6 bulan–5 tahun dengan suhu > 38 °C, bukan karena proses intrakranial`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Pembagian jenis",
+     "isi": `- Sederhana: < 15 menit, umum tonik-klonik, tidak berulang dalam 24 jam
+- Kompleks: > 15 menit, fokal/parsial, atau berulang dalam 24 jam`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Membedakan kejang dari bukan kejang",
+     "isi": `| | Kejang | Bukan kejang |
+| Onset | tiba-tiba | gradual |
+| Kesadaran | terganggu | tidak |
+| Gerak | sinkron | asinkron |
+| Sianosis, deviasi mata | sering/selalu | jarang |
+| Lama | detik–menit | beberapa menit |
+| EEG iktal | selalu + | tidak pernah |`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "obatdemam",
@@ -480,7 +751,54 @@
      "ket": "Obat saat demam"
     }
    ],
-   "catatan": "Pernyataan dosis maksimum diazepam 7,5 mg berdampingan dengan dosis 10 mg untuk BB ≥ 12 kg. Efek samping fenobarbital ditulis 'retardasi mental'."
+   "catatan": "Pernyataan dosis maksimum diazepam 7,5 mg berdampingan dengan dosis 10 mg untuk BB ≥ 12 kg. Efek samping fenobarbital ditulis 'retardasi mental'.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Antipiretik",
+     "isi": `- Parasetamol 10–15 mg/kg/kali tiap 4–6 jam; ibuprofen 5–10 mg/kg/kali 3–4x`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Profilaksis intermiten: dosis",
+     "isi": `- Diazepam oral 0,3 mg/kg tiap 8 jam atau rektal 0,5 mg/kg (5 mg < 12 kg; 10 mg ≥ 12 kg), maks 7,5 mg/kali, 48 jam pertama demam bila suhu > 38,5 °C; ES ataksia, iritabel, sedasi`,
+     "poin": [
+      "p3",
+      "p4"
+     ],
+     "catatan": "Pernyataan dosis maksimum diazepam 7,5 mg berdampingan dengan dosis 10 mg untuk BB ≥ 12 kg."
+    },
+    {
+     "id": "c3",
+     "label": "Indikasi profilaksis intermiten",
+     "isi": `- Indikasi intermiten: kelainan neurologis berat (palsi serebral), ≥ 4x setahun, usia < 6 bulan, kejang pada suhu < 39 °C, suhu naik cepat pada episode sebelumnya`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Indikasi rumatan",
+     "isi": `- Rumatan (salah satu): kejang > 15 menit, kelainan neurologis (hemiparesis, Todd, CP, RM, hidrosefalus), fokal; pertimbangkan bila berulang ≥ 2x/24 jam, usia < 12 bulan, ≥ 4x/tahun`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Obat rumatan dan lamanya",
+     "isi": `- Fenobarbital 3–4 mg/kg/hari 1–2 dosis; asam valproat 15–40 mg/kg/hari 2–3 dosis (hati); 1 tahun bebas kejang lalu turun bertahap 1–2 bulan`,
+     "poin": [
+      "p7",
+      "p8",
+      "p9"
+     ]
+    }
+   ]
   },
   {
    "id": "rawat",
@@ -526,7 +844,34 @@
      "ket": "Indikasi rawat dan ICU"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Antibiotik",
+     "isi": `- Infeksi: seftriakson 2 x 750 mg IV, habiskan`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Indikasi rawat",
+     "isi": `- Rawat: kejang demam kompleks, hiperpireksia (> 40 °C), usia < 6 bulan, hipotermia saat kejang, kejang cepat setelah demam; kejang > 5 menit, tidak berhenti dengan diazepam rektal, fokal, defisit neurologis`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Indikasi ICU",
+     "isi": `- ICU: status epileptikus refrakter (> 60 menit; antikonvulsan kontinu, risiko apnea → ventilator), GCS < 8, kardiorespirasi tidak stabil`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "resep",
@@ -562,7 +907,27 @@
      "ket": "Contoh resep pulang"
     }
    ],
-   "catatan": "Dosis 5 mg ditulis di resep, padahal BB 12 kg (aturan 10 mg untuk ≥ 12 kg)."
+   "catatan": "Dosis 5 mg ditulis di resep, padahal BB 12 kg (aturan 10 mg untuk ≥ 12 kg).",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Resep antipiretik",
+     "isi": `- R/ Paracetamol syrup 120 mg/5 mL fl 60 mL No. I, S 4 dd Cth I prn demam`,
+     "poin": [
+      "p1",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Resep antikejang",
+     "isi": `- R/ Diazepam rectal tube 5 mg/2,5 mL No. II, S 1 dd rectal tube I prn kejang`,
+     "poin": [
+      "p2"
+     ],
+     "catatan": "Dosis 5 mg ditulis di resep, padahal BB 12 kg (aturan 10 mg untuk ≥ 12 kg)."
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -621,7 +986,53 @@
      "ket": "Edukasi di rumah"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Prognosis",
+     "isi": `- Prognosis baik, kemungkinan berulang, efek samping obat intermiten`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Saat kejang di rumah",
+     "isi": `- Tenang, jangan panik; jauhkan benda berbahaya; longgarkan pakaian
+- Jangan memasukkan apa pun ke mulut; miringkan; bersihkan muntah/lendir`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Pemantauan kejang",
+     "isi": `- Ukur suhu, catat lama dan pola (rekam video); dampingi anak`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Obat kejang di rumah: kapan dan cara",
+     "isi": `- Diazepam rektal bila kejang > 5 menit, satu kali saja oleh orang tua; jangan bila sudah berhenti
+**Cara diazepam rektal**: lumasi ujung; < 3 tahun masukkan setengah nozzle; anak miring; pencet; tarik sambil tetap dipencet; katupkan bokong 3–4 menit`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Kapan ke rumah sakit",
+     "isi": `- Bawa ke RS bila ≥ 5 menit, suhu > 40 °C, tidak berhenti dengan diazepam, fokal, tidak sadar, atau lumpuh`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "pencegahan",
@@ -658,7 +1069,49 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: PHBS`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: profilaksis saat demam`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: sesuai tata laksana`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: antibiotik, tata laksana demam, atasi gizi kurang (makan sesuai kebutuhan kalori)`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: belum ada`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   }
  ]
 });

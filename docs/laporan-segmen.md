@@ -486,3 +486,26 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Masalah utama
 <!-- /k23 -->
+
+<!-- k24 -->
+### k24: Anak laki-laki 15 bulan, kejang 1 jam sebelum masuk rumah sakit
+
+55 segmen, 2 baris temuan.
+
+- **pat**: Tiga komponen penilaian · Interpretasi pola
+- **primary**: Airway · Breathing · Circulation · Disability dan exposure
+- **algoritma**: Prarumah sakit (0–10 menit) · Di IGD (menit 10) · Menit 20 · Menit 30 · Refrakter (≥ 60 menit) · Rumatan setelah berhenti
+- **anamnesis**: Identitas dan SAMPLE · Karakteristik kejang · Gejala penyerta · Fokus infeksi · Riwayat perinatal, tumbuh kembang, keluarga, sosial · temuanBagian 1 baris
+  - Baris "Hasil" anamnesis (jawaban orang tua) → temuanBagian karena mencakup banyak segmen.
+- **pf**: Keadaan umum dan fokus infeksi · Pemeriksaan neurologis · temuanBagian 1 baris
+  - Baris "Hasil" PF (TTV, suhu 39,5, BB 12 kg, UUB, faring hiperemis, meningeal −) → temuanBagian.
+- **pp**: Laboratorium dasar · Sesuai fokus infeksi · Pungsi lumbal menurut usia · Indikasi pungsi lumbal · EEG dan pencitraan · Keputusan pungsi lumbal pada pasien ini
+- **diagnosis**: Diagnosis utama · Definisi · Pembagian jenis · Membedakan kejang dari bukan kejang
+- **obatdemam**: Antipiretik · Profilaksis intermiten: dosis · Indikasi profilaksis intermiten · Indikasi rumatan · Obat rumatan dan lamanya
+- **rawat**: Antibiotik · Indikasi rawat · Indikasi ICU
+- **resep**: Resep antipiretik · Resep antikejang
+- **edukasi**: Prognosis · Saat kejang di rumah · Pemantauan kejang · Obat kejang di rumah: kapan dan cara · Kapan ke rumah sakit
+- **pencegahan**: Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Penyakit utama
+<!-- /k24 -->
