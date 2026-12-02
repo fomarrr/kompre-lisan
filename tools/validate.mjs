@@ -15,6 +15,7 @@ function ganda(ids) {
 
 // Insert private (unreviewed) sections after the id named in `setelah` (null = first). Input is not mutated.
 export const { gabungTambahan } = createRequire(import.meta.url)("../js/core.js");
+const { cekKomponen, punyaKomponen } = createRequire(import.meta.url)("../js/core.js");
 
 // privat: {id: parsed data-private/tambahan/<id>.json}, or null when data-private/ is absent (public clone)
 export function validateCases(cases, { root, files, namaTerlarang, privat = null }) {
@@ -24,7 +25,7 @@ export function validateCases(cases, { root, files, namaTerlarang, privat = null
   for (const id of files) if (!ids.includes(id)) errors.push(`${id}: ada di CASE_FILES tetapi datanya tidak ada`);
   for (const id of new Set(ids)) if (!files.includes(id)) errors.push(`${id}: data tidak terdaftar di CASE_FILES`);
 
-  const seen = new Set();
+  const seen = new Set(), tanpaKomponen = [];
   for (const c of cases) {
     if (seen.has(c.id)) continue; // duplicate already reported
     seen.add(c.id);
@@ -59,8 +60,15 @@ export function validateCases(cases, { root, files, namaTerlarang, privat = null
     const ada = new Set([...bagian.map((b) => b.jenis), ...(privatCocok ? disembunyikan : [])]);
     if (privatCocok) for (const j of BAKU) if (!ada.has(j)) err(`bagian baku tidak ada: ${j}`);
 
+    const pakaiKomponen = bagian.some(punyaKomponen);
+    if (!pakaiKomponen) tanpaKomponen.push(c.id);
     for (const b of bagian) {
       const e = (m) => err(`${b.id}: ${m}`);
+      if (punyaKomponen(b)) {
+        const k = cekKomponen(b);
+        k.errors.forEach(e);
+        for (const w of k.warnings) warnings.push(`${c.id}: ${b.id}: ${w}`);
+      } else if (pakaiKomponen && String(b.isi || "").trim()) e("bagian berisi jawaban belum punya komponen");
       if (publik.includes(b) && b.tambahan && b.ditinjau === false) e("tambahan belum ditinjau tidak boleh di data publik");
       if (b.sumberHal !== undefined && !(Array.isArray(b.sumberHal) && b.sumberHal.length && b.sumberHal.every((h) => Number.isInteger(h) && h > 0))) e("sumberHal harus daftar nomor halaman");
       if (!JENIS_BAGIAN.includes(b.jenis)) e(`jenis tidak dikenal: ${b.jenis}`);
@@ -86,6 +94,8 @@ export function validateCases(cases, { root, files, namaTerlarang, privat = null
     const teks = JSON.stringify([c, p ?? null]).toLowerCase();
     for (const n of namaTerlarang) if (teks.includes(n.toLowerCase())) err(`memuat nama terlarang: ${n}`);
   }
+  // Roll-out is per case: report the rest only once some case uses components
+  if (tanpaKomponen.length && tanpaKomponen.length < seen.size) warnings.push(`${tanpaKomponen.length} kasus belum punya komponen: ${tanpaKomponen.join(", ")}`);
   return { errors, warnings };
 }
 

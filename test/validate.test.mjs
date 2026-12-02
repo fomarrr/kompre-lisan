@@ -131,3 +131,21 @@ test("gabung: bagian privat disisipkan setelah id yang ditunjuk", () => {
   assert.deepEqual(gabungTambahan(c, p).bagian.map((b) => b.id), ["x", "a", "y", "z", "b"]);
   assert.equal(c.bagian.length, 2);
 });
+
+const komp = (b) => { b.komponen = [{ id: "c1", label: "Satu", isi: b.isi, poin: b.poin.map((p) => p.id) }]; };
+test("komponen: kasus dengan komponen lengkap lolos; tanpa komponen hanya diperingatkan", () => {
+  const c = kasusValid(); c.bagian.forEach(komp);
+  assert.deepEqual(run([c]), { errors: [], warnings: [] });
+  const lama = kasusValid();
+  assert.deepEqual(run([lama]).warnings, []); // no components anywhere in the data: nothing to report
+  const dua = [c, { ...kasusValid("k02") }];
+  assert.match(validateCases(dua, { root, files: ["k01", "k02"], namaTerlarang: [], privat: null }).warnings.join(), /1 kasus belum punya komponen/);
+});
+test("komponen: wajib di semua bagian berisi bila kasus sudah memakainya", () => {
+  const c = kasusValid(); c.bagian.forEach(komp); delete c.bagian[2].komponen;
+  assert.match(run([c]).errors.join(), /pp: bagian berisi jawaban belum punya komponen/);
+});
+test("komponen: isi yang tidak sama dengan jawaban ditolak", () => {
+  const c = kasusValid(); c.bagian.forEach(komp); c.bagian[0].komponen[0].isi = "isi lain";
+  assert.match(run([c]).errors.join(), /anamnesis: gabungan isi komponen tidak sama/);
+});

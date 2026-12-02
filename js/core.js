@@ -59,6 +59,70 @@
     });
   }
 
+  // ---------- answer components ----------
+  // A section's answer split into small labelled pieces: komponen[] = {id, label, isi, poin[], catatan?}.
+  // `isi` pieces are verbatim slices of the section answer, in order.
+
+  const punyaKomponen = (b) => !!(b && Array.isArray(b.komponen) && b.komponen.length);
+  // Comparison form: bullet markers, indentation, blank lines and repeated spaces do not count
+  const rapi = (s) => String(s || "").split("\n")
+    .map((l) => l.trim().replace(/^([-*•]|\d+[.)])\s+/, "").replace(/\s+/g, " "))
+    .filter(Boolean).join(" ");
+
+  function cekKomponen(b) {
+    const errors = [], warnings = [];
+    const ids = new Set(), poin = new Set((b.poin || []).map((p) => p.id)), terkait = new Set();
+    let catatan = String(b.catatan || "");
+    for (const k of b.komponen || []) {
+      if (!k.id || ids.has(k.id)) errors.push(k.id ? `id komponen ganda: ${k.id}` : "komponen tanpa id");
+      ids.add(k.id);
+      if (!String(k.label || "").trim()) errors.push(`${k.id}: label kosong`);
+      if (!rapi(k.isi)) errors.push(`${k.id}: isi komponen kosong`);
+      if (!Array.isArray(k.poin)) errors.push(`${k.id}: poin komponen harus daftar`);
+      for (const p of k.poin || []) {
+        if (!poin.has(p)) errors.push(`${k.id}: poin tak dikenal: ${p}`);
+        terkait.add(p);
+      }
+      if (k.catatan !== undefined) {
+        if (!k.catatan || !catatan.includes(k.catatan)) errors.push(`${k.id}: catatan komponen bukan bagian dari catatan (atau dipakai dua kali)`);
+        else catatan = catatan.replace(k.catatan, "");
+      }
+    }
+    if (rapi((b.komponen || []).map((k) => k.isi).join("\n")) !== rapi(b.isi)) errors.push("gabungan isi komponen tidak sama dengan jawaban (ada yang hilang, dobel, atau berubah)");
+    for (const p of poin) if (!terkait.has(p)) warnings.push(`poin ${p} tidak terkait komponen mana pun`);
+    return { errors, warnings };
+  }
+
+  // Section note minus the sentences already shown inside a component
+  function sisaCatatan(b) {
+    let s = String(b.catatan || "");
+    for (const k of b.komponen || []) if (k.catatan) s = s.replace(k.catatan, "");
+    return s.replace(/\s+/g, " ").trim();
+  }
+
+  // Drop the indentation all lines share, so a nested slice renders as a normal list
+  function dedent(isi) {
+    const lines = String(isi || "").split("\n");
+    const n = Math.min(...lines.filter((l) => l.trim()).map((l) => l.match(/^ */)[0].length));
+    return n > 0 && isFinite(n) ? lines.map((l) => l.slice(n)).join("\n") : lines.join("\n");
+  }
+
+  const NILAI = { ingat: 1, sebagian: 0.5, lupa: 0 };
+  const nilaiKomp = (nilai, bagianId, kompId) => {
+    const v = nilai && nilai[bagianId] && nilai[bagianId][kompId];
+    return v in NILAI ? v : "";
+  };
+  const kompCardId = (caseId, bagianId, kompId) => `${caseId}/${bagianId}/k-${kompId}`;
+
+  // Points of a section that count as said: ticked ones, or those whose components are all rated Ingat
+  function poinKena(b, centang, nilai) {
+    if (!punyaKomponen(b)) return new Set((centang && centang[b.id]) || []);
+    return new Set((b.poin || []).map((p) => p.id).filter((id) => {
+      const ks = b.komponen.filter((k) => (k.poin || []).includes(id));
+      return ks.length > 0 && ks.every((k) => nilaiKomp(nilai, b.id, k.id) === "ingat");
+    }));
+  }
+
   // ---------- cards + SRS ----------
 
   function cardIdFor(kasus, bagianId, poinId) {
@@ -70,13 +134,14 @@
   function cardsFromCases(cases) {
     const out = [];
     for (const c of cases) for (const b of c.bagian || []) {
-      const base = { caseId: c.id, bagianId: b.id, stase: c.stase, tambahan: isTambahanBaru(b) };
+      const base = { caseId: c.id, bagianId: b.id, stase: c.stase, tambahan: isTambahanBaru(b), tipe: "poin" };
       const rest = [];
       for (const p of b.poin || []) {
         if (p.q) out.push({ ...base, id: `${c.id}/${b.id}/${p.id}`, poinIds: [p.id], front: p.q, back: [p.t], jenis: p.jenis || "" });
         else rest.push(p);
       }
       if (rest.length) out.push({ ...base, id: `${c.id}/${b.id}/_`, poinIds: rest.map((p) => p.id), front: b.tanya || "Sebutkan poinnya.", back: rest.map((p) => p.t), jenis: "" });
+      for (const k of b.komponen || []) out.push({ ...base, tipe: "komponen", id: kompCardId(c.id, b.id, k.id), kompId: k.id, poinIds: k.poin || [], front: k.label, back: [k.isi], jenis: "" });
     }
     return out;
   }
@@ -97,11 +162,16 @@
 
   function queue(cards, srs, now, o = {}) {
     const ok = cards.filter((c) => (o.tambahan || !c.tambahan) && (!o.stase || c.stase === o.stase) &&
-      (!o.jenis || c.jenis === o.jenis) && (!o.caseId || c.caseId === o.caseId));
+      (!o.jenis || c.jenis === o.jenis) && (!o.caseId || c.caseId === o.caseId) && (!o.tipe || c.tipe === o.tipe));
     const due = ok.filter((c) => srs[c.id] && num(srs[c.id].due) <= now).sort((a, b) => srs[a.id].due - srs[b.id].due);
     const jatah = Math.max(0, num(o.baruPerHari, 20) - num(o.baruHariIni));
     const baru = ok.filter((c) => !srs[c.id]).slice(0, jatah);
     return [...due, ...baru];
+  }
+
+  // Put a card in today's queue without grading it
+  function jatuhTempo(st, now) {
+    return { ...(isObj(st) ? st : { ivl: 0, ease: 2.5, n: 0, lapses: 0 }), due: now, t: now };
   }
 
   // ---------- exam ----------
@@ -117,33 +187,44 @@
 
   const pct = (k, t) => (t ? Math.round((k / t) * 100) : 0);
 
-  function scoreSesi(kasus, centang, bagianIds) {
+  // A section with components scores by rating (Ingat 1, Sebagian 0.5, else 0); others by ticked points.
+  function scoreSesi(kasus, centang, bagianIds, nilai) {
     const ids = bagianIds || (kasus.bagian || []).map((b) => b.id);
-    const perBagian = [], terlewat = [];
-    const sum = { sumber: [0, 0], tambahan: [0, 0] };
+    const perBagian = [], terlewat = [], lemah = [];
+    const sum = { sumber: [0, 0, new Set()], tambahan: [0, 0, new Set()] };
     for (const id of ids) {
       const b = (kasus.bagian || []).find((x) => x.id === id);
       if (!b) continue;
-      const on = new Set((centang && centang[id]) || []);
-      const poin = b.poin || [];
-      const kena = poin.filter((p) => on.has(p.id)).length;
+      let kena = 0, total, unit;
+      if (punyaKomponen(b)) {
+        unit = "komponen"; total = b.komponen.length;
+        for (const k of b.komponen) {
+          const v = nilaiKomp(nilai, id, k.id);
+          kena += NILAI[v] || 0;
+          if (v !== "ingat") lemah.push({ bagianId: id, kompId: k.id, nilai: v || "lupa" });
+        }
+      } else {
+        const on = new Set((centang && centang[id]) || []), poin = b.poin || [];
+        unit = "poin"; total = poin.length; kena = poin.filter((p) => on.has(p.id)).length;
+        for (const p of poin) if (!on.has(p.id)) terlewat.push(`${id}/${p.id}`);
+      }
       const tambahan = isTambahanBaru(b);
-      perBagian.push({ id, jenis: b.jenis, kena, total: poin.length, tambahan });
-      const k = tambahan ? "tambahan" : "sumber";
-      sum[k][0] += kena; sum[k][1] += poin.length;
-      for (const p of poin) if (!on.has(p.id)) terlewat.push(`${id}/${p.id}`);
+      perBagian.push({ id, jenis: b.jenis, kena, total, unit, tambahan });
+      const t = sum[tambahan ? "tambahan" : "sumber"];
+      t[0] += kena; t[1] += total; t[2].add(unit);
     }
-    const pack = ([kena, total]) => ({ kena, total, persen: pct(kena, total) });
-    return { perBagian, sumber: pack(sum.sumber), tambahan: pack(sum.tambahan), terlewat };
+    // `unit` is set only when components are involved ("butir" when mixed with plain points)
+    const pack = ([kena, total, units]) => ({ kena, total, persen: pct(kena, total), ...(units.has("komponen") && { unit: units.size > 1 ? "butir" : "komponen" }) });
+    return { perBagian, sumber: pack(sum.sumber), tambahan: pack(sum.tambahan), terlewat, lemah };
   }
 
   // Follow-up questions: missed dosage points first, then dosage, then missed, then the rest.
-  function pickLanjutan(kasus, centang, n, rng, bagianIds) {
+  function pickLanjutan(kasus, centang, n, rng, bagianIds, nilai) {
     const ids = new Set(bagianIds || (kasus.bagian || []).map((b) => b.id));
     const pool = [];
     for (const b of kasus.bagian || []) {
       if (!ids.has(b.id)) continue;
-      const on = new Set((centang && centang[b.id]) || []);
+      const on = poinKena(b, centang, nilai);
       for (const p of b.poin || []) {
         if (!p.q) continue;
         const pr = (p.jenis === "dosis" ? 2 : 0) + (on.has(p.id) ? 0 : 1);
@@ -170,15 +251,22 @@
       const v = isObj(s.centang) && Array.isArray(s.centang[id]) ? s.centang[id] : [];
       centang[id] = v.filter((p) => ada.has(p));
     }
+    const buka = {}, nilai = {};
+    for (const id of bagianIds) {
+      const ada = new Set((byId.get(id).komponen || []).map((k) => k.id));
+      if (isObj(s.buka) && Array.isArray(s.buka[id])) buka[id] = s.buka[id].filter((k) => ada.has(k));
+      if (isObj(s.nilai) && isObj(s.nilai[id])) nilai[id] = pickMap(s.nilai[id], (v) => v in NILAI);
+      for (const k of Object.keys(nilai[id] || {})) if (!ada.has(k)) delete nilai[id][k];
+    }
     const tahap = ["tanya", "kunci", "lanjutan", "selesai"].includes(s.tahap) ? s.tahap : "tanya";
     const lanjutan = (Array.isArray(s.lanjutan) ? s.lanjutan : []).filter((l) => isObj(l) && byId.has(l.bagianId));
-    return { id: String(s.id || ""), caseId: s.caseId, bagianIds, idx, tahap, centang, lanjutan,
+    return { id: String(s.id || ""), caseId: s.caseId, bagianIds, idx, tahap, centang, buka, nilai, lanjutan,
       jawab: isObj(s.jawab) ? s.jawab : {}, mulai: num(s.mulai), opsi: isObj(s.opsi) ? s.opsi : {} };
   }
 
   // ---------- progress state ----------
 
-  const SET_DEFAULT = { baruPerHari: 20, timer: 0, tambahan: null, kartuTambahan: false };
+  const SET_DEFAULT = { baruPerHari: 20, timer: 0, tambahan: null, kartuTambahan: false, sulit: false };
 
   function emptyState() {
     return { v: 1, srs: {}, belajar: {}, riwayat: [], baru: {}, tinjau: {}, sync: {}, set: { ...SET_DEFAULT }, setT: 0, resetAt: 0 };
@@ -232,6 +320,11 @@
     out.resetAt = cut;
     out.srs = mergeMap(a.srs, b.srs, cut);
     out.belajar = mergeMap(a.belajar, b.belajar, cut);
+    // "components already opened" only grows, so keep both devices' entries
+    for (const id of Object.keys(out.belajar)) {
+      const keys = [a, b].flatMap((x) => (x.belajar[id] && x.belajar[id].t >= cut ? Object.keys(x.belajar[id].lihat || {}) : []));
+      if (keys.length) out.belajar[id] = { ...out.belajar[id], lihat: Object.fromEntries([...new Set(keys)].sort().map((k) => [k, 1])) };
+    }
     out.tinjau = mergeMap(a.tinjau, b.tinjau, cut);
     out.sync = mergeMap(a.sync, b.sync, 0); // write counters survive a reset, so the daily budget holds
     const seen = new Map();
@@ -369,7 +462,8 @@
 
   return {
     BAKU, DAY, usableCases, gabungTambahan, isTambahanBaru, bagianTampil, searchCases,
-    cardIdFor, cardsFromCases, review, queue,
+    punyaKomponen, cekKomponen, sisaCatatan, dedent, kompCardId,
+    cardIdFor, cardsFromCases, review, queue, jatuhTempo,
     pickCase, scoreSesi, pickLanjutan, restoreSesi,
     emptyState, normState, mergeState, createStore, dayKey, encodeTransfer, decodeTransfer,
     utcDay, syncTotal, bumpSync, syncPlan,

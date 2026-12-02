@@ -87,6 +87,7 @@ source/               di-gitignore
     // bagian susunan ulang: sumberHal: [27, 28]
     isi: "teks lengkap, markdown ringan (baris, '- ' bullet 2 tingkat, **tebal**, tabel pipa)",
     poin: [{ id: "p1", t: "Poin checklist", q: "Dosis amlodipin?", jenis: "dosis" }],
+    komponen: [{ id: "c1", label: "Lini pertama", isi: "potongan persis dari isi", poin: ["p1"] }],
     gambar: [{ src: "img/k02/p025.jpg", asal: "eksternal", ket: "Algoritma …" }], // asal hanya dicatat
     catatan: ""                     // typo/kejanggalan; isi TIDAK diubah
   }]
@@ -95,7 +96,8 @@ source/               di-gitignore
 
 - `jenis` bagian: sembilan baku di atas + `lain` (mis. roleplay, primary survey, asuhan nutrisi).
 - `jenis` poin: `dosis` | `kriteria` | `algoritma` | kosong. Tiga yang pertama wajib punya `q`.
-- `id` kasus, bagian, dan poin adalah kunci progres: **tidak boleh diganti** setelah rilis.
+- `id` kasus, bagian, poin, dan komponen adalah kunci progres: **tidak boleh diganti** setelah rilis.
+- `komponen`: label kategori yang tidak membocorkan isi; gabungan semua `isi` (spasi dan bullet dinormalisasi) harus sama dengan jawaban bagian. `catatan` komponen (opsional) adalah potongan catatan bagian. Pembagian ditulis lewat `tools/komponen.mjs`.
 - Urutan bagian: ikuti `pertanyaanSumber` bila ada, selain itu urutan baku.
 - Nama penulis, handle, dan nama orang di slide dibuang (situs publik). Foto yang mengenali pasien tidak disalin. **[Claude]**
 
@@ -104,6 +106,11 @@ source/               di-gitignore
 Navigasi tiga mode ada di **header atas**. Tidak ada elemen menempel di bawah, tidak ada logo.
 
 **Belajar.** Daftar kasus (filter stase dan topik, cari teks di judul, vignette, dan isi). Buka kasus: vignette, lalu tiap bagian tertutup dengan "Coba jawab dulu" dan tombol **Buka jawaban**. Setelah dibuka hanya jawaban, gambar, dan catatan yang tampil; poin kunci tidak ditampilkan di Belajar (poin dipakai di Simulasi dan Hafalan).
+
+**Komponen jawaban** (bagian yang punya `komponen`; sementara k01 dan k02). Satu bagian tampil sebagai daftar label; isi tiap komponen tersembunyi sampai diketuk, dengan tombol kecil "Buka semua". Isi komponen adalah potongan jawaban yang persis sama; gambar, sumber halaman, dan catatan sisa tampil setelah semua komponen dibuka, catatan yang terkait tampil di dalam komponennya.
+- Belajar: tanpa penilaian; komponen yang pernah dibuka tersimpan (`belajar[id].lihat`).
+- Simulasi: sebutkan dulu, buka per komponen, nilai **Ingat / Sebagian / Lupa** (1 / 0,5 / 0; belum dinilai = 0). Menggantikan checklist poin. **Mode sulit** menyembunyikan label ("Komponen 1/7…"). Debrief menampilkan komponen Lupa/Sebagian dan satu tombol untuk memasukkannya ke Hafalan.
+- Hafalan: selain kartu poin, satu kartu per komponen (depan: kasus dan label, belakang: isi); filter tipe kartu.
 
 **Simulasi.** Sebelum ujian selesai hanya **vignette dan stase** yang tampil: tanpa judul, topik, diagnosis, daftar pertanyaan sumber, atau nomor kasus. Daftar "pilih sendiri" juga hanya menampilkan stase dan vignette. Pertanyaan penguji sebelum bagian diagnosis tidak menyebut diagnosis. "Mulai ujian" mengambil kasus acak (mengutamakan yang belum/paling lama disimulasikan) atau pilih sendiri. Per bagian: pertanyaan → timer opsional (mati/60/120/180 dtk, tidak memaksa lanjut) → jawab lisan, ketik, atau dikte → **Buka kunci** → centang poin (jawaban lengkap di bawahnya, terlipat: "Lihat jawaban lengkap") → **Lanjut**. Setelah bagian terakhir: ronde **pertanyaan lanjutan** (3–5 poin ber-`q` dari kasus itu, yang terlewat didahulukan, ditandai Tahu/Belum, tidak masuk skor). Lalu ringkasan: skor per bagian dan total, poin terlewat, simpan riwayat. Poin terlewat dan "Belum" membuat kartunya jatuh tempo di Hafalan.
 

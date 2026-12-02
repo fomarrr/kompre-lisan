@@ -105,7 +105,97 @@
     }
    ],
    "gambar": [],
-   "catatan": "Batas usia di sini (pria > 40, wanita > 50) berbeda dari batas skrining profil lipid di slide pencegahan (≥ 45 dan ≥ 55)."
+   "catatan": "Batas usia di sini (pria > 40, wanita > 50) berbeda dari batas skrining profil lipid di slide pencegahan (≥ 45 dan ≥ 55).",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Hasil: keluhan utama",
+     "isi": `**Hasil anamnesis**
+- Sakit kepala hingga ke bahu sejak 3 bulan terakhir
+  - Berulang, seminggu 1–2x, durasi 1 jam, nyeri tekan di 2 sisi, tidak terpengaruh aktivitas, mual muntah (−), fotofobia (−), fonofobia (−)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Hasil: kebiasaan",
+     "isi": `- Riwayat makan: fast food sering, makan asin?
+- Olahraga jarang
+- Merokok? Iya, berapa banyak, sejak kapan
+- Alkohol?`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Hasil: RPK",
+     "isi": `- RPK: ayah meninggal stroke, HT, jantung, DM
+  - Usia berapa? Ada jantung juga kah?`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Hasil: sosial dan lain-lain",
+     "isi": `- RPSos: pekerjaan, stressor di pekerjaan? BPJS
+- Lain-lain: tiap hari menyetir sendiri ke kantor. Sudah berkeluarga (istri 40 tahun, anak 3 berusia 4, 10, dan 13 tahun). Weekend suka makan-makan sama anak istri. Sering melakukan kegiatan sosial dengan teman kantor.`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Kondisi 1: gejala dan risiko",
+     "isi": `**Hipertensi**
+- Gejala konstitusional: nyeri leher, tengkuk, kepala
+- Gaya hidup (makan, aktivitas fisik, olahraga)
+- Riwayat BB berlebih
+- RPK (3 generasi)`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Kondisi 1: penyerta dan organ target",
+     "isi": `- Sindrom metabolik: DM, kolesterol
+- Organ damage: ginjal, CVD (stroke), jantung (ACS, HF), mata buram`,
+     "poin": [
+      "p7",
+      "p8"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Kondisi 2: risiko dasar",
+     "isi": `**Dislipidemia**
+- Disfungsi ereksi (pria)
+- Usia: pria > 40 tahun, wanita > 50 tahun atau menopause
+- RPK dislipidemia, PJK`,
+     "poin": [
+      "p9"
+     ],
+     "catatan": "Batas usia di sini (pria > 40, wanita > 50) berbeda dari batas skrining profil lipid di slide pencegahan (≥ 45 dan ≥ 55)."
+    },
+    {
+     "id": "c8",
+     "label": "Kondisi 2: risiko lanjut dan penyerta",
+     "isi": `- Obesitas
+- Merokok, RPK jantung < 55 tahun → FR aterosklerotik
+- RPD: CKD, inflamasi kronik (keganasan, TB)
+- Penyerta: DM, hipotiroidisme, penyakit hati obstruktif, sindrom nefrotik, obat (steroid, beta bloker, progestin)`,
+     "poin": [
+      "p8",
+      "p9",
+      "p10",
+      "p11"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -167,7 +257,73 @@
     }
    ],
    "gambar": [],
-   "catatan": "'LP' juga tercantum di daftar penyebab dislipidemia sekunder; maksudnya tidak jelas."
+   "catatan": "'LP' juga tercantum di daftar penyebab dislipidemia sekunder; maksudnya tidak jelas.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Hasil pemeriksaan",
+     "isi": `**Hasil**
+- TD 150/95 mmHg
+- BB/TB 70/168
+- IMT 24,8 kg/m²
+- LP 92 cm
+- Lain-lain DBN`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kondisi 1: umum",
+     "isi": `**Hipertensi**
+- KU, TTV`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kondisi 1: generalis",
+     "isi": `- Generalis
+  - Jantung → keluhan hipertensi
+  - Tiroid
+  - Neurologis → keluhan nyeri kepala
+  - Ekstremitas → edema pada CHF`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Kondisi 2: auskultasi",
+     "isi": `**Dislipidemia**
+- Bruit di karotid`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Kondisi 2: antropometri",
+     "isi": `- LP (Asia Selatan): pria > 90 cm, wanita > 80 cm`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Kondisi 2: penyebab sekunder",
+     "isi": `- Penyebab dislipidemia sekunder: sindrom nefrotik, hepatitis, hipotiroid, Cushing, LP`,
+     "poin": [
+      "p8"
+     ],
+     "catatan": "'LP' juga tercantum di daftar penyebab dislipidemia sekunder; maksudnya tidak jelas."
+    }
+   ]
   },
   {
    "id": "pp",
@@ -227,7 +383,73 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Hasil",
+     "isi": `**Hasil**
+- TG 250
+- GDP 125`,
+     "poin": []
+    },
+    {
+     "id": "c2",
+     "label": "Hematologi",
+     "isi": `**Yang diminta**
+- Pemeriksaan hematologi (ngomongnya ini ya pas minta DPL)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Profil lipid",
+     "isi": `- Profil lipid: kolesterol total (N < 200), LDL (N < 100), HDL (N > 40), TG (N < 150 puasa)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Profil gula darah",
+     "isi": `- Gula darah: GDS, GDP, GD2PP, HbA1c`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Laboratorium lain",
+     "isi": `- Hemostasis
+- Fungsi ginjal
+- Urinalisis
+- Elektrolit`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Jantung dan pencitraan",
+     "isi": `- EKG
+- USG Doppler abdomen → evaluasi ginjal
+- USG karotis`,
+     "poin": [
+      "p6",
+      "p7"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Penanda khusus",
+     "isi": `- Seromarker: lipoprotein A (RPK penyakit KV usia dini), Apo B (kombinasi DM, CKD, hiperlipidemia, sindrom metabolik)`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "holistik",
@@ -274,7 +496,54 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek personal",
+     "isi": `- Aspek personal
+  - Alasan: pemeriksaan lebih lanjut dari hipertensi
+  - Harapan: kontrol tekanan darah
+  - Kekhawatiran dan persepsi: takut bernasib sama dengan ayah`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aspek klinis",
+     "isi": `- Aspek klinis: hipertensi grade I, dislipidemia, GDPT, tension type headache, overweight`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko internal",
+     "isi": `- Aspek risiko internal: genetik, diet buruk, sedenter, perokok`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Risiko eksternal dan psikososial",
+     "isi": `- Aspek risiko eksternal dan psikososial: makan-makan keluarga pas weekend`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Derajat fungsional",
+     "isi": `- Derajat fungsional: 1`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -375,7 +644,102 @@
     }
    ],
    "gambar": [],
-   "catatan": "Slide menulis stage III dengan tanda ≥ bergaris bawah. IMT tepat 25 tidak tercakup ('23–24,9 over, > 25 obese'). Kriteria TTH kronik 'selama setidaknya 6 bulan' ditulis apa adanya."
+   "catatan": "Slide menulis stage III dengan tanda ≥ bergaris bawah. IMT tepat 25 tidak tercakup ('23–24,9 over, > 25 obese'). Kriteria TTH kronik 'selama setidaknya 6 bulan' ditulis apa adanya.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis 1",
+     "isi": `- Hipertensi grade I: TD 140/90 – < 160/100 mmHg`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Diagnosis 2",
+     "isi": `- Dislipidemia
+  - FR: rokok, diet buruk, olahraga jarang
+  - Lab: TG 250 (N < 150)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Diagnosis 3",
+     "isi": `- GDPT: GDP 125
+  - Harus periksa ulang TTGO untuk menentukan DM atau tidak`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Diagnosis 4",
+     "isi": `- Tension type headache: nyeri kepala sejak 3 bulan terakhir`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Diagnosis 5",
+     "isi": `- Overweight
+  - IMT 24,8 kg/m² (< 18,5 under, 18,5–22,9 normal, 23–24,9 over, > 25 obese)
+  - LP 92 cm (pria N < 90 cm, wanita N < 80 cm): abdominal obesity/overweight`,
+     "poin": [
+      "p5",
+      "p6"
+     ],
+     "catatan": "IMT tepat 25 tidak tercakup ('23–24,9 over, > 25 obese')."
+    },
+    {
+     "id": "c6",
+     "label": "Temuan lain 1",
+     "isi": `**Temuan lain: hipertensi**
+- Minimal 2x pemeriksaan visit dalam 1 bulan baru hipertensi tegak
+- Stage II 160/100 – < 180/110 mmHg
+- Stage III ≥ 180/110 mmHg (urgensi tanpa target organ damage, emergensi dengan target organ damage)`,
+     "poin": [
+      "p7",
+      "p8",
+      "p9"
+     ],
+     "catatan": "Slide menulis stage III dengan tanda ≥ bergaris bawah."
+    },
+    {
+     "id": "c7",
+     "label": "Temuan lain 2",
+     "isi": `**Temuan lain: dislipidemia**
+- Riwayat jantung, RPK jantung < 55 tahun
+- PF: bruit carotid, tanda sekunder (Cushing, nefrotik, hipotiroid, hepatitis)
+- Lab: kolesterol total (N < 200), LDL (N < 100), HDL (N > 40)`,
+     "poin": []
+    },
+    {
+     "id": "c8",
+     "label": "Temuan lain 3: kriteria",
+     "isi": `**Temuan lain: tension type headache, memenuhi kriteria**
+- Minimal 10 episode, kurang dari 180 hari/tahun atau 15 hari/bulan
+- Durasi 30 menit – 7 hari
+- Karakteristik nyeri minimal 2 (tertekan, mild–moderate, bilateral, tidak terpengaruh aktivitas sehari-hari)
+- Tidak terdapat kedua hal berikut (mual muntah, fotofobia dan fonofobia); foto-/fono- boleh ada salah satu`,
+     "poin": [
+      "p10",
+      "p11"
+     ]
+    },
+    {
+     "id": "c9",
+     "label": "Temuan lain 3: kronisitas",
+     "isi": `- Kronik: minimal 15 hari/bulan selama setidaknya 6 bulan
+- Kronik harian: minimal 6 hari/minggu`,
+     "poin": [
+      "p12"
+     ],
+     "catatan": "Kriteria TTH kronik 'selama setidaknya 6 bulan' ditulis apa adanya."
+    }
+   ]
   },
   {
    "id": "pencegahan",
@@ -443,7 +807,88 @@
     }
    ],
    "gambar": [],
-   "catatan": "'Beralkohol (durian, tape)' dan 'gula merah' sebagai penambah rasa ditulis apa adanya."
+   "catatan": "'Beralkohol (durian, tape)' dan 'gula merah' sebagai penambah rasa ditulis apa adanya.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Promosi kesehatan",
+     "isi": `| Langkah pencegahan | Hal yang dilakukan |
+| Health promotion | Edukasi keluarga |`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Perlindungan khusus",
+     "isi": `| Specific protection | Diet hipertensi dan dislipidemia, turunkan BB (TD turun 5–10 mmHg/10 kg), berhenti merokok, aktivitas fisik 6 x 30 menit/minggu, skrining keluarga |`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Diagnosis dini dan pengobatan segera",
+     "isi": `| Early diagnosis & prompt treatment | HT: captopril 2 x 6,25 mg (SE: batuk, angioedema). Dislipidemia: simvastatin 1 x 20 mg (SE: miopati, OT/PT meningkat), lini 2: asam nikotinik, ezetimibe. Hitung cardiovascular risk (skor Framingham). TTH: ibuprofen 200–400 mg prn, NSAID lain juga bisa (kalau kronik pakai amitriptilin 10–25 mg/hari 3–4 minggu) |`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pembatasan disabilitas",
+     "isi": `| Disability limitation | Edukasi komplikasi hipertensi, dislipidemia: penyakit jantung, ginjal, hepar, stroke, gangguan metabolik, penyakit vaskular |`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitasi",
+     "isi": `| Rehabilitation | - |`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Perlindungan khusus: diet 1",
+     "isi": `**Specific protection: diet hipertensi**
+- Hindari: jeroan, makanan olahan dengan garam, makanan/minuman kaleng, yang diawetkan, mentega, keju, bumbu-bumbu, beralkohol (durian, tape)
+- Kalau kurang rasa bisa tambahkan gula merah, bawang, garam rendah Na, ditumis`,
+     "poin": [
+      "p2"
+     ],
+     "catatan": "'Beralkohol (durian, tape)' dan 'gula merah' sebagai penambah rasa ditulis apa adanya."
+    },
+    {
+     "id": "c7",
+     "label": "Perlindungan khusus: diet 2",
+     "isi": `**Diet dislipidemia**
+- Karbohidrat: tinggi serat, batasi kue, gula
+- Protein: ayam, ikan, hindari jeroan
+- Lemak: minyak nabati, hindari lemak jenuh
+- Buah dan sayur`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c8",
+     "label": "Skrining anggota keluarga",
+     "isi": `**Skrining profil lipid pada anggota keluarga yang**
+- Usia laki-laki ≥ 45 tahun, wanita ≥ 55 tahun
+- RPK PJK dini (infark miokard atau sudden death < 55 tahun pada ayah atau < 65 tahun pada ibu)
+- Perokok aktif
+- Hipertensi (TD ≥ 140/90 mmHg atau dengan pengobatan antihipertensi)
+- HDL rendah (< 40 mg/dL)`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -571,6 +1016,98 @@
     28,
     29,
     31
+   ],
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Obat kondisi 1",
+     "isi": `- Hipertensi: captopril 2 x 6,25 mg (SE: batuk, angioedema)`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Obat kondisi 2",
+     "isi": `- Dislipidemia: simvastatin 1 x 20 mg (SE: miopati, OT/PT meningkat); lini 2: asam nikotinik, ezetimibe`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Penilaian risiko",
+     "isi": `- Hitung cardiovascular risk (skor Framingham)`,
+     "poin": [
+      "p7"
+     ],
+     "catatan": "Slide juga menampilkan bagan SCORE 10-year cardiovascular risk."
+    },
+    {
+     "id": "c4",
+     "label": "Obat kondisi 3",
+     "isi": `- TTH: ibuprofen 200–400 mg prn nyeri, NSAID lain juga bisa; kalau kronik amitriptilin 10–25 mg/hari 3–4 minggu`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Algoritma: terapi awal",
+     "isi": `**Algoritma hipertensi (gambar)**
+- Terapi inisial, kombinasi 2 obat: ACEi atau ARB + CCB atau diuretik. Pertimbangkan terapi tunggal pada HT derajat 1 risiko rendah (TDS < 150 mmHg), usia ≥ 80 tahun, atau ringkih`,
+     "poin": [
+      "p8",
+      "p9"
+     ],
+     "catatan": "Teks menulis captopril tunggal, sedangkan algoritma di gambar menganjurkan kombinasi dua obat sebagai terapi inisial."
+    },
+    {
+     "id": "c6",
+     "label": "Algoritma: langkah lanjutan",
+     "isi": `- Langkah II, kombinasi 3 obat: ACEi atau ARB + CCB + diuretik
+- Langkah III, HT resisten: tambah spironolakton 25–50 mg 1x/hari atau diuretik lain, alfa bloker, atau beta bloker; pertimbangkan rujuk`,
+     "poin": [
+      "p10",
+      "p11"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Algoritma: indikasi tambahan",
+     "isi": `- Beta bloker pada setiap langkah bila ada indikasi: gagal jantung, angina, pasca MI, fibrilasi atrial, perempuan muda atau merencanakan kehamilan
+- Coretan di slide: amlodipin, candesartan, valsartan, furosemide`,
+     "poin": [
+      "p12"
+     ]
+    },
+    {
+     "id": "c8",
+     "label": "Statin: intensitas tinggi",
+     "isi": `**Intensitas statin (gambar)**
+| Intensitas | Penurunan LDL | Obat dan dosis |
+| Tinggi | ≥ 50% | atorvastatin 40–80, rosuvastatin 20–40 mg |`,
+     "poin": [
+      "p13"
+     ]
+    },
+    {
+     "id": "c9",
+     "label": "Statin: intensitas sedang",
+     "isi": `| Sedang | 30% – < 50% | atorvastatin 10–20, rosuvastatin 5–10, simvastatin 20–40, pravastatin 40–80, lovastatin 40, fluvastatin XL 80 atau 2 x 40, pitavastatin 2–4 mg |`,
+     "poin": [
+      "p14"
+     ]
+    },
+    {
+     "id": "c10",
+     "label": "Statin: intensitas rendah",
+     "isi": `| Rendah | < 30% | simvastatin 10, pravastatin 10–20, lovastatin 20, fluvastatin 20–40, pitavastatin 1 mg |`,
+     "poin": []
+    }
    ]
   },
   {
@@ -613,6 +1150,49 @@
    "catatan": "Sumber tidak punya slide edukasi tersendiri; disusun dari butir edukasi di slide pencegahan.",
    "sumberHal": [
     27
+   ],
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Sasaran",
+     "isi": `- Edukasi keluarga`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Diet dan berat badan",
+     "isi": `- Diet hipertensi dan dislipidemia, turunkan BB`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kebiasaan",
+     "isi": `- Berhenti merokok`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Aktivitas",
+     "isi": `- Aktivitas fisik 6 x 30 menit/minggu`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Komplikasi",
+     "isi": `- Edukasi komplikasi hipertensi dan dislipidemia: penyakit jantung, ginjal, hepar, stroke, gangguan metabolik, penyakit vaskular`,
+     "poin": [
+      "p6"
+     ]
+    }
    ]
   }
  ]
