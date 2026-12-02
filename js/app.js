@@ -366,7 +366,7 @@
       <div class="card"><div class="label" style="margin-bottom:8px">Riwayat ujian</div>
         ${riw.length ? `<div class="list" style="margin:0">${riw.map((e) => {
           const c = BYID.get(e.caseId), p = (e.skor && e.skor.sumber && e.skor.sumber.persen) || 0;
-          return `<a class="item row" href="#/hasil/${esc(e.id)}"><span class="num" style="font-weight:700;width:46px;color:${scoreColor(p)}">${p}%</span><span class="grow"><span class="t" style="display:block">${esc(c ? c.judul : e.caseId)}</span><span class="m">${esc(fmtTgl(e.t))}${c ? " · " + esc(c.stase) : ""}</span></span></a>`;
+          return `<a class="item row" style="display:flex;flex-wrap:nowrap" href="#/hasil/${esc(e.id)}"><span class="num" style="font-weight:700;width:46px;color:${scoreColor(p)}">${p}%</span><span class="grow"><span class="t" style="display:block">${esc(c ? c.judul : e.caseId)}</span><span class="m">${esc(fmtTgl(e.t))}${c ? " · " + esc(c.stase) : ""}</span></span></a>`;
         }).join("")}</div>` : '<p class="small muted">Belum ada ujian.</p>'}
       </div>`);
     const pool = () => CASES.filter((c) => !simOpt.stase || c.stase === simOpt.stase);

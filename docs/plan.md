@@ -181,7 +181,7 @@ Semua fungsi `js/core.js` murni, menerima `now` (ms) dan `rng` (`() => number`) 
   - `review(st: Srs|undefined, nilai: "lagi"|"sulit"|"bisa", now): Srs`, `Srs = {due, ivl, ease, n, lapses, t}`
   - `queue(cards, srs: Record<string,Srs>, now, o: {baruPerHari, baruHariIni, tambahan: boolean, stase?, jenis?}): Card[]` jatuh tempo dulu (terlama), lalu baru sesuai sisa jatah
 
-- [ ] **Step 1: Tes gagal:**
+- [x] **Step 1: Tes gagal:**
 ```js
 test("usableCases melewati entri rusak", () => {
   const out = usableCases([null, {id:"k07",vignette:"v",bagian:[]}, {id:"x"}, {id:"k06",vignette:"v",bagian:[]}]);
@@ -198,9 +198,9 @@ test("lagi: 10 menit, ease turun, tidak di bawah 1.3", () => {
 });
 ```
   Ditambah: `sulit` pada kartu baru memberi `ivl 1`, `ease 2.35`; satu bagian dengan 2 poin ber-`q` dan 3 tanpa → 3 kartu; `queue` dengan `tambahan:false` tidak memuat kartu tambahan; jatah baru 20 dengan `baruHariIni:19` → 1 kartu baru; `searchCases` menemukan kata yang hanya ada di `isi` dan tidak peka huruf besar; `filterPublik(c,false)` membuang bagian `ditinjau:false`, mempertahankan `ditinjau:true`; `filterPublik(c,true)` mempertahankan semua; `isLocal({protocol:"https:",hostname:"x.github.io"})` → `false`.
-- [ ] **Step 2:** `node --test test/core-kartu.test.mjs` → FAIL.
-- [ ] **Step 3:** Implementasikan.
-- [ ] **Step 4:** Tes → PASS. Commit `feat: logika kartu dan SRS`.
+- [x] **Step 2:** `node --test test/core-kartu.test.mjs` → FAIL.
+- [x] **Step 3:** Implementasikan.
+- [x] **Step 4:** Tes → PASS. Commit `feat: logika kartu dan SRS`.
 
 ### Task 9: core — ujian
 
@@ -215,8 +215,8 @@ test("lagi: 10 menit, ease turun, tidak di bawah 1.3", () => {
   - `cardIdFor(kasus, bagianId, poinId): string`
   - `restoreSesi(raw: string|null, cases): Sesi|null`
 
-- [ ] **Step 1: Tes gagal:** skor memisahkan sumber dan tambahan (sumber 2/4 → `persen 50`, tambahan tidak memengaruhi); `pickLanjutan` dengan 1 poin terlewat ber-`q` menaruhnya pertama dan tidak melebihi jumlah tersedia; kasus tanpa poin ber-`q` → `[]`; `cardIdFor` poin tanpa `q` → `caseId/bagianId/_`; `restoreSesi` → `null` untuk `null`, `"{"`, `caseId` tak dikenal, dan `idx` melampaui jumlah bagian; id poin yang sudah hilang dibuang dari `centang`; `pickCase([] , [], rng)` → `null`.
-- [ ] **Step 2:** Tes → FAIL. **Step 3:** Implementasikan. **Step 4:** PASS. Commit `feat: logika ujian`.
+- [x] **Step 1: Tes gagal:** skor memisahkan sumber dan tambahan (sumber 2/4 → `persen 50`, tambahan tidak memengaruhi); `pickLanjutan` dengan 1 poin terlewat ber-`q` menaruhnya pertama dan tidak melebihi jumlah tersedia; kasus tanpa poin ber-`q` → `[]`; `cardIdFor` poin tanpa `q` → `caseId/bagianId/_`; `restoreSesi` → `null` untuk `null`, `"{"`, `caseId` tak dikenal, dan `idx` melampaui jumlah bagian; id poin yang sudah hilang dibuang dari `centang`; `pickCase([] , [], rng)` → `null`.
+- [x] **Step 2:** Tes → FAIL. **Step 3:** Implementasikan. **Step 4:** PASS. Commit `feat: logika ujian`.
 
 ### Task 10: core — progres, gabung, transfer
 
@@ -230,8 +230,8 @@ test("lagi: 10 menit, ease turun, tidak di bawah 1.3", () => {
   - `createStore(storage: Storage|null, key): {load(): State, save(s): boolean, ok: boolean}` jatuh ke memori bila storage melempar
   - `encodeTransfer(s): Promise<string>` berawalan `KL1.` (gzip + base64url; `KL0.` tanpa gzip bila `CompressionStream` tidak ada), `decodeTransfer(str): Promise<State>` melempar `Error("format")`
 
-- [ ] **Step 1: Tes gagal:** `normState` untuk `null`, `"x"`, `{v:1, srs:5}` → State kosong yang valid; `createStore` dengan `setItem` yang melempar → `save` `false`, `load` tetap mengembalikan nilai terakhir; JSON rusak → `emptyState()`; `mergeState(a,b)` sama dengan `mergeState(b,a)` dan idempoten; kartu ber-`t` 5 tidak hidup lagi bila sisi lain `resetAt` 10; id kartu tak dikenal tetap dibawa tanpa error; `decodeTransfer(await encodeTransfer(s))` sama dengan `s`; `decodeTransfer("PT-abc")` dan string terpotong melempar `format`.
-- [ ] **Step 2:** FAIL. **Step 3:** Implementasikan. **Step 4:** PASS. Commit `feat: progres dan transfer`.
+- [x] **Step 1: Tes gagal:** `normState` untuk `null`, `"x"`, `{v:1, srs:5}` → State kosong yang valid; `createStore` dengan `setItem` yang melempar → `save` `false`, `load` tetap mengembalikan nilai terakhir; JSON rusak → `emptyState()`; `mergeState(a,b)` sama dengan `mergeState(b,a)` dan idempoten; kartu ber-`t` 5 tidak hidup lagi bila sisi lain `resetAt` 10; id kartu tak dikenal tetap dibawa tanpa error; `decodeTransfer(await encodeTransfer(s))` sama dengan `s`; `decodeTransfer("PT-abc")` dan string terpotong melempar `format`.
+- [x] **Step 2:** FAIL. **Step 3:** Implementasikan. **Step 4:** PASS. Commit `feat: progres dan transfer`.
 
 ### Task 11: Kerangka UI dan mode Belajar
 
@@ -241,12 +241,12 @@ test("lagi: 10 menit, ease turun, tidak di bawah 1.3", () => {
 - Consumes: Task 8, 10.
 - Produces: `loadCases(): Promise<Case[]>` (script tag per `CASE_FILES`, `?v=APP_VERSION`, file gagal dilewati); `go(view: "belajar"|"simulasi"|"hafalan", arg?)` berbasis hash; `renderBagian(el, kasus, bagian, {terbuka})`; `renderIsi(md: string): string` (meng-escape HTML dulu, lalu bullet 2 tingkat, tebal, tabel pipa); `save()`.
 
-- [ ] **Step 0:** Loader memakai `filterPublik(usableCases(window.KASUS), isLocal(location))`; gambar yang gagal dimuat (mis. `img-private/` di publik) dihapus dari tampilan; footer "Disusun dari catatan kasus angkatan sebelumnya" di akhir halaman.
-- [ ] **Step 1:** Header atas (tiga mode, tema, Pindah Device), disclaimer persis dari `docs/design.md`, token warna light/dark di `:root` dan `[data-theme="dark"]`, `viewport-fit=cover`.
-- [ ] **Step 2:** Daftar kasus dengan cari, filter stase dan topik; halaman kasus: vignette, bagian tertutup, "Coba jawab dulu", **Buka jawaban**, label Tambahan, `catatan`, gambar dengan perbesar. Status buka tersimpan; ada "Tutup semua".
-- [ ] **Step 3: Verifikasi browser** pada 375×812 dan 1280×800, light dan dark: tidak ada elemen `fixed`/`sticky` di bawah; tidak ada scroll horizontal; konsol bersih; judul daftar tidak membocorkan diagnosis.
-- [ ] **Step 4:** Tambahkan id palsu `k99` ke `CASE_FILES` sementara → daftar tetap tampil; kembalikan.
-- [ ] **Step 5:** `node --test && node tools/validate.mjs` → lulus. Commit `feat: mode belajar`.
+- [x] **Step 0:** Loader memakai `filterPublik(usableCases(window.KASUS), isLocal(location))`; gambar yang gagal dimuat (mis. `img-private/` di publik) dihapus dari tampilan; footer "Disusun dari catatan kasus angkatan sebelumnya" di akhir halaman.
+- [x] **Step 1:** Header atas (tiga mode, tema, Pindah Device), disclaimer persis dari `docs/design.md`, token warna light/dark di `:root` dan `[data-theme="dark"]`, `viewport-fit=cover`.
+- [x] **Step 2:** Daftar kasus dengan cari, filter stase dan topik; halaman kasus: vignette, bagian tertutup, "Coba jawab dulu", **Buka jawaban**, label Tambahan, `catatan`, gambar dengan perbesar. Status buka tersimpan; ada "Tutup semua".
+- [x] **Step 3: Verifikasi browser** pada 375×812 dan 1280×800, light dan dark: tidak ada elemen `fixed`/`sticky` di bawah; tidak ada scroll horizontal; konsol bersih; judul daftar tidak membocorkan diagnosis.
+- [x] **Step 4:** Tambahkan id palsu `k99` ke `CASE_FILES` sementara → daftar tetap tampil; kembalikan.
+- [x] **Step 5:** `node --test && node tools/validate.mjs` → lulus. Commit `feat: mode belajar`.
 
 ### Task 12: Mode Simulasi
 
@@ -256,11 +256,11 @@ test("lagi: 10 menit, ease turun, tidak di bawah 1.3", () => {
 - Consumes: Task 9, `renderBagian`.
 - Produces: `createDictation(win, {onText(teks), onError(pesan), onEnd()}): {start(), stop()}|null` di core.
 
-- [ ] **Step 1: Tes gagal:** `createDictation({}, cb)` → `null`; konstruktor palsu yang `start()`-nya melempar → `onError` dipanggil, tidak melempar; event error `not-allowed` → `onError`; `lang` = `id-ID`.
-- [ ] **Step 2:** FAIL. **Step 3:** Implementasikan (`SpeechRecognition || webkitSpeechRecognition`). **Step 4:** PASS.
-- [ ] **Step 5:** UI: layar mulai (acak / pilih), alur per bagian sesuai design, timer, textarea + tombol dikte, checklist, bar atas sticky untuk Keluar dan aksi utama, ronde lanjutan (n = 4), ringkasan, riwayat (daftar + detail). Terlewat/"Belum": `review(st,"lagi",now)` pada `cardIdFor`.
-- [ ] **Step 6: Browser:** satu ujian penuh di 375 px; muat ulang di tengah → tawaran lanjutkan; tombol aksi tidak berpindah antar-langkah; hapus `window.SpeechRecognition` dan `webkitSpeechRecognition` → tombol dikte hilang.
-- [ ] **Step 7:** Commit `feat: mode simulasi`.
+- [x] **Step 1: Tes gagal:** `createDictation({}, cb)` → `null`; konstruktor palsu yang `start()`-nya melempar → `onError` dipanggil, tidak melempar; event error `not-allowed` → `onError`; `lang` = `id-ID`.
+- [x] **Step 2:** FAIL. **Step 3:** Implementasikan (`SpeechRecognition || webkitSpeechRecognition`). **Step 4:** PASS.
+- [x] **Step 5:** UI: layar mulai (acak / pilih), alur per bagian sesuai design, timer, textarea + tombol dikte, checklist, bar atas sticky untuk Keluar dan aksi utama, ronde lanjutan (n = 4), ringkasan, riwayat (daftar + detail). Terlewat/"Belum": `review(st,"lagi",now)` pada `cardIdFor`.
+- [x] **Step 6: Browser:** satu ujian penuh di 375 px; muat ulang di tengah → tawaran lanjutkan; tombol aksi tidak berpindah antar-langkah; hapus `window.SpeechRecognition` dan `webkitSpeechRecognition` → tombol dikte hilang.
+- [x] **Step 7:** Commit `feat: mode simulasi`.
 
 ### Task 13: Mode Hafalan
 
@@ -268,9 +268,9 @@ test("lagi: 10 menit, ease turun, tidak di bawah 1.3", () => {
 
 **Interfaces:** Consumes `cardsFromCases`, `queue`, `review`.
 
-- [ ] **Step 1:** Ringkasan (jatuh tempo, baru), filter stase dan jenis, sakelar kartu tambahan (default mati), jatah baru. Kartu: depan menyertakan vignette singkat; **Tampilkan jawaban**; Lagi / Sulit / Bisa pada posisi tetap; kartu "Lagi" kembali dalam sesi.
-- [ ] **Step 2: Browser:** `?now=+2d` menggeser jam (implementasikan seperti nottest) dan kartu "Bisa" muncul lagi; keadaan kosong tampil wajar; keyboard laptop: spasi buka, 1/2/3 nilai.
-- [ ] **Step 3:** Commit `feat: mode hafalan`.
+- [x] **Step 1:** Ringkasan (jatuh tempo, baru), filter stase dan jenis, sakelar kartu tambahan (default mati), jatah baru. Kartu: depan menyertakan vignette singkat; **Tampilkan jawaban**; Lagi / Sulit / Bisa pada posisi tetap; kartu "Lagi" kembali dalam sesi.
+- [x] **Step 2: Browser:** `?now=+2d` menggeser jam (implementasikan seperti nottest) dan kartu "Bisa" muncul lagi; keadaan kosong tampil wajar; keyboard laptop: spasi buka, 1/2/3 nilai.
+- [x] **Step 3:** Commit `feat: mode hafalan`.
 
 ### Task 14: Pindah Device, sync pribadi, banner versi
 
@@ -278,14 +278,24 @@ test("lagi: 10 menit, ease turun, tidak di bawah 1.3", () => {
 
 **Interfaces:** Consumes `encodeTransfer`, `decodeTransfer`, `mergeState`.
 
-- [ ] **Step 1:** Salin pustaka QR (beserta notice MIT) dari pt-study ke `js/qr.js`.
-- [ ] **Step 2:** Modal Pindah Device: kode 8 karakter (`POST /s`, `Content-Type: text/plain`; `GET /s/<kode>` → `{data}`), cadangan link `#p=` + QR bila muat; terima kode atau link; hasilnya **digabung** dengan `mergeState`. Pesan jelas untuk kedaluwarsa dan offline.
-- [ ] **Step 3:** Sync pribadi: terbuka hanya bila isi kolom cari persis `syncdevice`; protokol `/kompre` menurut design (GET 200/204, PUT, 401, 404 → "Worker belum diperbarui (path /kompre tidak dikenal).", 503); debounce 5 dtk, juga saat tab disembunyikan; ditunda selama ujian.
-- [ ] **Step 4:** Banner versi seperti `checkForUpdate` pt-study; dilewati pada `file:`. Reset progres (konfirmasi dua langkah, set `resetAt`).
-- [ ] **Step 5: Browser** dengan `fetch` di-stub (tidak mengirim ke Worker asli): buat kode → terapkan di storage kosong → progres sama; 404 menampilkan pesan; ubah `version.json` → banner muncul di atas.
-- [ ] **Step 6:** `node --test && node tools/validate.mjs`. Commit `feat: pindah device, sync, versi`.
+- [x] **Step 1:** Salin pustaka QR (beserta notice MIT) dari pt-study ke `js/qr.js`.
+- [x] **Step 2:** Modal Pindah Device: kode 8 karakter (`POST /s`, `Content-Type: text/plain`; `GET /s/<kode>` → `{data}`), cadangan link `#p=` + QR bila muat; terima kode atau link; hasilnya **digabung** dengan `mergeState`. Pesan jelas untuk kedaluwarsa dan offline.
+- [x] **Step 3:** Sync pribadi: terbuka hanya bila isi kolom cari persis `syncdevice`; protokol `/kompre` menurut design (GET 200/204, PUT, 401, 404 → "Worker belum diperbarui (path /kompre tidak dikenal).", 503); debounce 5 dtk, juga saat tab disembunyikan; ditunda selama ujian.
+- [x] **Step 4:** Banner versi seperti `checkForUpdate` pt-study; dilewati pada `file:`. Reset progres (konfirmasi dua langkah, set `resetAt`).
+- [x] **Step 5: Browser** dengan `fetch` di-stub (tidak mengirim ke Worker asli): buat kode → terapkan di storage kosong → progres sama; 404 menampilkan pesan; ubah `version.json` → banner muncul di atas.
+- [x] **Step 6:** `node --test && node tools/validate.mjs`. Commit `feat: pindah device, sync, versi`.
 
 ---
+
+### Catatan build Fase 2 (2026-12-02)
+
+- UI dipisah: `index.html` (markup + CSS, token pt-study tanpa Tailwind CDN) dan `js/app.js` (tampilan); logika murni tetap di `js/core.js`.
+- Mode lengkap ditentukan oleh satu probe `data-private/tambahan/<kasus pertama ber-bagianPrivat>.json`, bukan `isLocal`. Slide asli hanya diprobe (HEAD `slides-private/p001.jpg`) bila mode lengkap, supaya build publik hanya punya satu 404 di konsol.
+- Tidak ada `filterPublik`; `bagianTampil(kasus, tambahan)` dipakai di Belajar dan Simulasi. Setelan "Tampilkan bagian tambahan" default ON di mode lengkap.
+- Pertanyaan lanjutan: 4 poin; urutan prioritas dosis terlewat > dosis > terlewat > lainnya.
+- Disclaimer lengkap di beranda bisa ditutup; satu baris ringkas tetap tampil di atas semua halaman.
+- Sesi ujian di `kompre_sesi` (tidak disinkron), keputusan tinjau di `State.tinjau` (ikut sinkron).
+- `tools/terapkan-tinjauan.mjs` + `test/tinjauan.test.mjs`; `docs/worker-patch.md` ditulis (Task 17 langkah 1).
 
 # Fase 3: Verifikasi dan deploy
 
@@ -308,7 +318,7 @@ test("lagi: 10 menit, ease turun, tidak di bawah 1.3", () => {
 
 ### Task 17: Worker `/kompre` dan Pindah Device nyata
 
-- [ ] Tulis `docs/worker-patch.md`: route `/kompre`, format request mengikuti cara pt-study memanggil Worker (`psyncFetch` di `../pt-study/index.html`), kunci KV terpisah, `/s` dan `/pt` tidak berubah. Jangan mencari kode Worker dan jangan deploy.
+- [x] Tulis `docs/worker-patch.md`: route `/kompre`, format request mengikuti cara pt-study memanggil Worker (`psyncFetch` di `../pt-study/index.html`), kunci KV terpisah, `/s` dan `/pt` tidak berubah. Jangan mencari kode Worker dan jangan deploy.
 - [ ] Pemilik menempelnya di dashboard Cloudflare.
 - [ ] Dengan izin pemilik: uji `/s` memakai progres dummy, termasuk progres besar (semua kartu + 100 riwayat). Bila ditolak karena ukuran, buang riwayat lama dari kode pindah.
 - [ ] Pemilik memasukkan token lewat `syncdevice` di dua device; progres bertemu.

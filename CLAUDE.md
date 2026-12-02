@@ -4,7 +4,7 @@ Situs statis belajar & simulasi **Ujian Komprehensif Lisan FKUI**. Desain: `docs
 
 ## Aturan
 
-- Seperti pt-study: `index.html` + `js/core.js` + `data/cases/*.js` + `img/`. Tanpa framework, build step, atau API berbayar. Penilaian = self-check checklist. `../pt-study` hanya dibaca.
+- Seperti pt-study: `index.html` + `js/core.js` (logika murni, dites) + `js/app.js` (tampilan) + `data/cases/*.js` + `img/`. Tanpa framework, build step, atau API berbayar. Penilaian = self-check checklist. `../pt-study` hanya dibaca.
 - Hosting: GitHub Pages **publik**. `source/`, `img-private/`, `data-private/`, `slides-private/`, dan PDF tidak pernah di-commit. Tanpa token, email, atau nama orang dari slide.
 - Tiga mode saja: Belajar, Simulasi Ujian, Hafalan. Jangan menambah fitur tanpa diminta.
 - UI: **tidak ada bar/tab menempel di bawah** (browser Lens iOS memotongnya), tanpa logo, light & dark, nyaman di HP dan laptop, posisi tombol konsisten.
