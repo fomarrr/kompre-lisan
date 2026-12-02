@@ -347,3 +347,23 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **skdi** (tambahan, privat): Penyakit utama tanpa komplikasi · Dengan koinfeksi
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 <!-- /k16 -->
+
+<!-- k17 -->
+### k17: Wanita 42 tahun, keluhan BAB perih
+
+43 segmen, 3 baris temuan.
+
+- **anamnesis**: Karakteristik keluhan (+temuan) · Kebiasaan di toilet · Perdarahan dari anus · Keluhan benjolan dan iritasi · Gejala akibat perdarahan · Faktor risiko
+  - "BAB perih sejak 2 minggu … gatal, VAS 5" = jawaban pasien → temuan Karakteristik keluhan.
+  - ⚠ Baris faktor risiko memuat jawaban pasien ("minum 2 gelas/hari"); tetap kunci.
+- **pf**: Keadaan umum, tanda vital, antropometri (+temuan) · Mata dan abdomen (+temuan) · Inspeksi anus menurut derajat · Palpasi anus menurut derajat
+  - KU, TTV, BB/TB, konjungtiva, dan abdomen pasien → temuan.
+- **dd**: Penyebab kolon tanpa nyeri · Keganasan dan pascatindakan · Penyebab anorektal · Kolitis dan inflamasi usus · Asal saluran cerna atas
+- **pp**: Laboratorium darah · Pemeriksaan kanal anus · Pemeriksaan kolon
+- **diagnosis**: Diagnosis utama · Pembagian menurut letak · Derajat menurut prolaps
+- **skdi**: Derajat 1 dan 2 · Derajat 3 dan 4
+- **tatalaksana**: Terapi medis: indikasi dan obat lokal · Melancarkan defekasi · Atasi keluhan · Perdarahan · Pada derajat 1 · Bedah
+- **edukasi**: Serat · Cairan · Kebiasaan BAB · Rendam duduk
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+<!-- /k17 -->

@@ -74,7 +74,60 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Karakteristik keluhan",
+     "isi": `- Biasanya tidak nyeri kecuali ada trombosis`,
+     "poin": [
+      "p1",
+      "p2"
+     ],
+     "temuan": "- BAB perih sejak 2 minggu, muncul saat BAB; gatal, VAS 5"
+    },
+    {
+     "id": "c2",
+     "label": "Kebiasaan di toilet",
+     "isi": `- Kloset duduk/jongkok; duduk lama di jamban`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Perdarahan dari anus",
+     "isi": `- Darah dari anus: warna (cerah = hematokezia), jumlah; biasanya tiap BAB`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Keluhan benjolan dan iritasi",
+     "isi": `- Keluhan hemoroid: dubur panas, benjolan, sulit BAB, iritasi perianal`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Gejala akibat perdarahan",
+     "isi": `- Anemia: pusing, lemah, pucat`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Faktor risiko",
+     "isi": `**Faktor risiko**: konstipasi; kurang sayur-buah; minum 2 gelas/hari; obesitas; diare akut/kronik; angkat berat (pekerjaan); usia < 50; riwayat fisura ani; makanan pedas; kurang aktivitas; alkohol`,
+     "poin": [
+      "p7",
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -112,7 +165,45 @@
     }
    ],
    "gambar": [],
-   "catatan": "Slide PF terpotong setelah derajat 2."
+   "catatan": "Slide PF terpotong setelah derajat 2.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keadaan umum, tanda vital, antropometri",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- Semua organ diperiksa; KU tampak sakit sedang; TTV normal; BB 50 kg, TB 155 cm"
+    },
+    {
+     "id": "c2",
+     "label": "Mata dan abdomen",
+     "isi": ``,
+     "poin": [
+      "p2",
+      "p3"
+     ],
+     "temuan": "- Konjungtiva tidak anemis; abdomen tanpa nyeri tekan dan benjolan"
+    },
+    {
+     "id": "c3",
+     "label": "Inspeksi anus menurut derajat",
+     "isi": `- Inspeksi: derajat 1–2 tidak tampak benjolan (2 bisa tampak/tidak); derajat 3 benjolan dapat dimasukkan manual; derajat 4 tidak dapat dimasukkan`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Palpasi anus menurut derajat",
+     "isi": `- Palpasi: derajat 1 tidak teraba pembengkakan; derajat 2 teraba`,
+     "poin": [
+      "p5"
+     ],
+     "catatan": "Slide PF terpotong setelah derajat 2."
+    }
+   ]
   },
   {
    "id": "dd",
@@ -183,7 +274,56 @@
      "ket": "Tabel DD perdarahan saluran cerna bawah"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyebab kolon tanpa nyeri",
+     "isi": `| Etiologi | Ciri |
+| Divertikular | akut, berat, tanpa nyeri |
+| Angiodisplasia | rekuren, tanpa nyeri, anemia defisiensi besi |`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Keganasan dan pascatindakan",
+     "isi": `| Karsinoma kolon | kronis lambat, perubahan pola BAB, anemia, BB turun |
+| Pasca polipektomi/biopsi | dalam 30 hari, self limiting |`,
+     "poin": [
+      "p3",
+      "p7"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Penyebab anorektal",
+     "isi": `| Hemoroid | terkait BAB, gatal/panas; nyeri bila trombosis |`,
+     "poin": []
+    },
+    {
+     "id": "c4",
+     "label": "Kolitis dan inflamasi usus",
+     "isi": `| Kolitis iskemik | diare berdarah + nyeri perut bawah, faktor risiko jantung, self limiting |
+| Kolitis infeksius | demam, antibiotik sebelumnya |
+| Crohn | BB turun, nyeri perut rekuren |`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Asal saluran cerna atas",
+     "isi": `| SCBA | rasio BUN/kreatinin naik atau darah pada NGT |`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -215,7 +355,34 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Laboratorium darah",
+     "isi": `- DPL, apusan darah tepi, elektrolit, koagulasi, golongan darah, LED`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Pemeriksaan kanal anus",
+     "isi": `- Anoskopi: stigmata perdarahan (bekuan melekat, erosi, kemerahan di atas hemoroid)`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Pemeriksaan kolon",
+     "isi": `- Kolonoskopi: pilihan pada perdarahan SCBB; sebaiknya dalam 12–48 jam, setelah bilas kolon`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -266,7 +433,38 @@
      "ket": "Anatomi dan derajat hemoroid"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- **Hemoroid interna derajat 1**`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Pembagian menurut letak",
+     "isi": `- Interna: di atas linea dentata; eksterna: di bawah linea dentata`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Derajat menurut prolaps",
+     "isi": `1. mencapai lumen kanal anal
+2. mencapai sfingter eksternal, prolaps dan masuk spontan
+3. prolaps, masuk dengan bantuan jari
+4. prolaps tidak bisa masuk; cenderung trombosis dan infark`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "skdi",
@@ -290,7 +488,25 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Derajat 1 dan 2",
+     "isi": `- Derajat 1 dan 2: 4A`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Derajat 3 dan 4",
+     "isi": `- Derajat 3 dan 4: 3A`,
+     "poin": [
+      "p2"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -352,7 +568,61 @@
     }
    ],
    "gambar": [],
-   "catatan": "Pektin kaolin diberi tanda tanya di sumber."
+   "catatan": "Pektin kaolin diberi tanda tanya di sumber.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Terapi medis: indikasi dan obat lokal",
+     "isi": `**Medis** (interna 1–3, atau kontraindikasi/menolak operasi): pektin kaolin (ditandai '??'), supositoria antihemoroid 2 g (bismuth subgalat 150 mg, hexachlorophene 2,5 mg, lignokain 10 mg, zinc oxide 120 mg), lidokain topikal`,
+     "poin": [
+      "p5",
+      "p7"
+     ],
+     "catatan": "Pektin kaolin diberi tanda tanya di sumber."
+    },
+    {
+     "id": "c2",
+     "label": "Melancarkan defekasi",
+     "isi": `**Defekasi**: suplemen serat psyllium/ispaghula husk; pencahar natrium dioktil sulfosuksinat 300 mg`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Atasi keluhan",
+     "isi": `**Keluhan**: anestesi lokal (singkat, iritatif); sediaan penenang; kortikosteroid topikal; interna → supositoria, eksterna → salep/krim`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Perdarahan",
+     "isi": `**Perdarahan**: diosmin 90% + hesperidin 10% 500 mg 2x/hari selama 8 minggu`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Pada derajat 1",
+     "isi": `**Derajat 1**: posisi lateral kiri; hindari NSAID dan pedas; analgesik lidokain; konstipasi: magnesium sulfat`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Bedah",
+     "isi": `**Bedah** (derajat 4 atau gagal medis): rubber band ligation, laser, hemoroidektomi`,
+     "poin": [
+      "p7",
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -394,7 +664,42 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Serat",
+     "isi": `- Serat 25–30 g/hari: jagung, buncis, kacang, brokoli`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Cairan",
+     "isi": `- Air 6–8 gelas (30–40 mL/kgBB/hari)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kebiasaan BAB",
+     "isi": `- Jangan menahan BAB; posisi jongkok; hindari mengedan`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Rendam duduk",
+     "isi": `- Rendam duduk air hangat 10–15 menit, 2–3x/hari`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   }
  ]
 });
