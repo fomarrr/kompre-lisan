@@ -306,3 +306,22 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Penyakit utama
 <!-- /k14 -->
+
+<!-- k15 -->
+### k15: Laki-laki 42 tahun, mimisan hidung kanan sejak 2 jam
+
+37 segmen, 11 baris temuan.
+
+- **anamnesis**: Kepala dan wajah · Benjolan leher (+temuan) · Hidung · Mata · Telinga · Tenggorok · Gejala umum · Riwayat penyakit dahulu dan keluarga (+temuan) · Riwayat sosial dan pajanan
+  - Jawaban pasien (benjolan sebesar telur puyuh membesar 6 bulan; DM/HT tidak ada, RPK negatif) → temuan.
+  - ⚠ Baris sosial mencampur yang harus ditanyakan (ras, alkohol, ikan asin, asap, pembiayaan) dengan jawaban pasien (rokok 1 bungkus/hari, buruh, tukang kayu, rumah padat); tetap kunci.
+- **pf**: Keadaan umum dan antropometri (+temuan) · Tanda vital (+temuan) · Wajah dan mata (+temuan) · Leher (+temuan) · Rinoskopi anterior (+temuan) · Rinoskopi posterior (+temuan) · Faring (+temuan) · Otoskopi (+temuan) · Tes penala dan interpretasinya (+temuan)
+  - Semua hasil PF pasien (KU, TTV, wajah, KGB, rinoskopi, otoskopi, hasil penala) → temuan; kuncinya label dan tabel interpretasi penala.
+- **pp**: Laboratorium darah · Pencitraan · Patologi anatomi · Audiometri
+- **diagnosis**: Diagnosis utama · Diagnosis banding
+- **tatalaksana**: Atasi perdarahan dan nyeri · Rujukan
+- **edukasi**: Penjelasan penyakit dan gejalanya · Pola makan · Kebiasaan merokok
+- **pencegahan**: Health promotion · Early detection and prompt treatment
+- **skdi**: Penyakit utama
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+<!-- /k15 -->

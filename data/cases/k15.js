@@ -91,7 +91,85 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kepala dan wajah",
+     "isi": `- Kepala: nyeri kepala, nyeri wajah, pusing`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Benjolan leher",
+     "isi": ``,
+     "poin": [
+      "p2"
+     ],
+     "temuan": "- Leher: benjolan leher kanan, awalnya sebesar telur puyuh, membesar dalam 6 bulan"
+    },
+    {
+     "id": "c3",
+     "label": "Hidung",
+     "isi": `- Hidung: hiposmia/terasa penuh, epistaksis unilateral, ingus putih bercampur darah`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Mata",
+     "isi": `- Mata: diplopia, proptosis, nyeri atau pergeseran bola mata`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Telinga",
+     "isi": `- Telinga: tinitus, rasa penuh, gangguan dengar unilateral`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Tenggorok",
+     "isi": `- Tenggorok: disfagia, gangguan pengecapan, serak`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Gejala umum",
+     "isi": `- Mudah lelah, berat badan turun`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c8",
+     "label": "Riwayat penyakit dahulu dan keluarga",
+     "isi": ``,
+     "poin": [
+      "p10"
+     ],
+     "temuan": "**Riwayat**: DM/HT tidak ada; RPK negatif (DM, HT, keganasan, keluhan serupa)"
+    },
+    {
+     "id": "c9",
+     "label": "Riwayat sosial dan pajanan",
+     "isi": `**Sosial**: ras; merokok 1 bungkus/hari sejak SMA; alkohol; ikan asin, makanan kaleng, asap, makanan dibakar; alergi obat dan makanan; tinggal ngontrak bersama, rumah padat; buruh di permukiman kumuh Jakarta Utara; tukang kayu; pembiayaan`,
+     "poin": [
+      "p8",
+      "p9",
+      "p10"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -164,7 +242,93 @@
      "ket": "Interpretasi tes penala"
     }
    ],
-   "catatan": "Pada tuli konduktif < 30 dB, Rinne bisa masih positif (catatan slide)."
+   "catatan": "Pada tuli konduktif < 30 dB, Rinne bisa masih positif (catatan slide).",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keadaan umum dan antropometri",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- KU tampak sakit sedang, CM; BB 44 kg, TB 168 cm"
+    },
+    {
+     "id": "c2",
+     "label": "Tanda vital",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- TD 130/80, suhu 36,4 °C, HR 80, RR 20"
+    },
+    {
+     "id": "c3",
+     "label": "Wajah dan mata",
+     "isi": ``,
+     "poin": [
+      "p2"
+     ],
+     "temuan": "- Wajah tidak simetris; konjungtiva tidak pucat, tidak diplopia"
+    },
+    {
+     "id": "c4",
+     "label": "Leher",
+     "isi": ``,
+     "poin": [
+      "p3"
+     ],
+     "temuan": "- Leher: KGB membesar, tegas, tidak nyeri"
+    },
+    {
+     "id": "c5",
+     "label": "Rinoskopi anterior",
+     "isi": ``,
+     "poin": [
+      "p4"
+     ],
+     "temuan": "- Hidung kiri lapang, konka eutrofi; kanan: bekuan darah, tidak ada perdarahan baru, tidak tampak massa"
+    },
+    {
+     "id": "c6",
+     "label": "Rinoskopi posterior",
+     "isi": ``,
+     "poin": [
+      "p5"
+     ],
+     "temuan": "- Rinoskopi posterior: **massa nasofaring di fossa Rosenmuller**, atap nasofaring kanan tidak rata"
+    },
+    {
+     "id": "c7",
+     "label": "Faring",
+     "isi": ``,
+     "poin": [],
+     "temuan": "- Faring posterior granuler, tidak hiperemis"
+    },
+    {
+     "id": "c8",
+     "label": "Otoskopi",
+     "isi": ``,
+     "poin": [
+      "p6"
+     ],
+     "temuan": "- Telinga kiri: MT utuh, refleks cahaya +; kanan: MT utuh, refleks cahaya turun"
+    },
+    {
+     "id": "c9",
+     "label": "Tes penala dan interpretasinya",
+     "isi": `| Rinne | Weber | Schwabach | Arti |
+| + | tidak ada lateralisasi | sama | normal |
+| − | ke telinga sakit | memanjang | tuli konduktif |
+| + | ke telinga sehat | memendek | tuli sensorineural |`,
+     "poin": [
+      "p7",
+      "p8"
+     ],
+     "temuan": "- Rinne (−/+), Weber lateralisasi kanan, Schwabach memanjang",
+     "catatan": "Pada tuli konduktif < 30 dB, Rinne bisa masih positif (catatan slide)."
+    }
+   ]
   },
   {
    "id": "pp",
@@ -205,7 +369,44 @@
     }
    ],
    "gambar": [],
-   "catatan": "Sumber menulis audiometri 'tuli konduktif kiri', sedangkan temuan lain mengarah ke sisi kanan."
+   "catatan": "Sumber menulis audiometri 'tuli konduktif kiri', sedangkan temuan lain mengarah ke sisi kanan.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Laboratorium darah",
+     "isi": `- Lab: DPL, LED, PT/aPTT`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Pencitraan",
+     "isi": `- Pencitraan: CT scan kontras/MRI; foto toraks dan USG untuk stadium`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Patologi anatomi",
+     "isi": `- Patologi anatomi: biopsi massa nasofaring`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Audiometri",
+     "isi": `- THT: audiometri (tuli konduktif kiri)`,
+     "poin": [
+      "p6"
+     ],
+     "catatan": "Sumber menulis audiometri 'tuli konduktif kiri', sedangkan temuan lain mengarah ke sisi kanan."
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -236,7 +437,28 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- Diagnosis: **suspek karsinoma nasofaring dekstra**`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Diagnosis banding",
+     "isi": `- DD: polip nasal; limfadenopati TB (lingkungan kumuh); parotitis; limfoma maligna Hodgkin atau non-Hodgkin`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -270,7 +492,28 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Atasi perdarahan dan nyeri",
+     "isi": `- Perdarahan: tampon atau kauterisasi
+- Analgetik`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Rujukan",
+     "isi": `- Rujuk ke spesialis THT; pastikan pasien datang ke fasilitas rujukan`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -305,7 +548,35 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penjelasan penyakit dan gejalanya",
+     "isi": `- Edukasi penyakit dan pencegahan
+- Mimisan dan telinga penuh merupakan gejala massa di tenggorok`,
+     "poin": [
+      "p1",
+      "p4"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Pola makan",
+     "isi": `- Hindari ikan asin, makanan asin dan bakar, makanan kaleng`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kebiasaan merokok",
+     "isi": `- Berhenti merokok`,
+     "poin": [
+      "p3"
+     ]
+    }
+   ]
   },
   {
    "id": "pencegahan",
@@ -327,7 +598,26 @@
     }
    ],
    "gambar": [],
-   "catatan": "Sumber hanya menyebut dua tingkat pencegahan."
+   "catatan": "Sumber hanya menyebut dua tingkat pencegahan.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: edukasi penyakit dan pencegahan, hindari ikan asin/makanan bakar/kaleng, stop merokok`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Early detection and prompt treatment",
+     "isi": `- Early detection and prompt treatment: atasi perdarahan, analgetik, rujuk`,
+     "poin": [
+      "p2"
+     ],
+     "catatan": "Sumber hanya menyebut dua tingkat pencegahan."
+    }
+   ]
   },
   {
    "id": "skdi",
@@ -345,7 +635,17 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyakit utama",
+     "isi": `- Slide tata laksana: SKDI 2`,
+     "poin": [
+      "p1"
+     ]
+    }
+   ]
   }
  ]
 });
