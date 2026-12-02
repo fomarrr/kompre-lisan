@@ -263,7 +263,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k12/p185.jpg",
+     "src": "img/k12/p185.jpg",
      "asal": "eksternal",
      "ket": "Slide tata laksana"
     }

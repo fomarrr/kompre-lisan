@@ -120,12 +120,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k30/p492.jpg",
+     "src": "img/k30/p492.jpg",
      "asal": "eksternal",
      "ket": "Temuan fisik"
     },
     {
-     "src": "img-private/k30/p502.jpg",
+     "src": "img/k30/p502.jpg",
      "asal": "eksternal",
      "ket": "Gejala sindrom Cushing"
     }
@@ -183,7 +183,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k30/p495.jpg",
+     "src": "img/k30/p495.jpg",
      "asal": "eksternal",
      "ket": "Alur diagnostik Cushing"
     }
@@ -265,12 +265,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k30/p499.jpg",
+     "src": "img/k30/p499.jpg",
      "asal": "eksternal",
      "ket": "Aksis HPA"
     },
     {
-     "src": "img-private/k30/p501.jpg",
+     "src": "img/k30/p501.jpg",
      "asal": "eksternal",
      "ket": "Efek kortisol"
     }
@@ -326,7 +326,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k30/p505.jpg",
+     "src": "img/k30/p505.jpg",
      "asal": "eksternal",
      "ket": "Alur penghentian glukokortikoid"
     }
@@ -367,7 +367,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k30/p506.jpg",
+     "src": "img/k30/p506.jpg",
      "asal": "eksternal",
      "ket": "Potensi kortikosteroid topikal"
     }

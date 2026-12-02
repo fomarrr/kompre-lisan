@@ -131,7 +131,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k13/p190.jpg",
+     "src": "img/k13/p190.jpg",
      "asal": "eksternal",
      "ket": "Diagnosis banding nyeri telinga"
     }
@@ -287,7 +287,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k13/p206.jpg",
+     "src": "img/k13/p206.jpg",
      "asal": "eksternal",
      "ket": "Klasifikasi rinitis alergi"
     }
@@ -357,17 +357,17 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k13/p201.jpg",
+     "src": "img/k13/p201.jpg",
      "asal": "eksternal",
      "ket": "Stadium oklusi dan hiperemis"
     },
     {
-     "src": "img-private/k13/p202.jpg",
+     "src": "img/k13/p202.jpg",
      "asal": "eksternal",
      "ket": "Stadium supurasi dan perforasi"
     },
     {
-     "src": "img-private/k13/p203.jpg",
+     "src": "img/k13/p203.jpg",
      "asal": "eksternal",
      "ket": "Stadium resolusi"
     }
@@ -470,12 +470,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k13/p208.jpg",
+     "src": "img/k13/p208.jpg",
      "asal": "eksternal",
      "ket": "Miringotomi"
     },
     {
-     "src": "img-private/k13/p209.jpg",
+     "src": "img/k13/p209.jpg",
      "asal": "eksternal",
      "ket": "Algoritma ARIA"
     }

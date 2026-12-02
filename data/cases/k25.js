@@ -120,7 +120,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k25/p397.jpg",
+     "src": "img/k25/p397.jpg",
      "asal": "eksternal",
      "ket": "Sistem skoring TB anak"
     }
@@ -166,17 +166,17 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k25/p400.jpg",
+     "src": "img/k25/p400.jpg",
      "asal": "eksternal",
      "ket": "Kurva BB menurut usia"
     },
     {
-     "src": "img-private/k25/p401.jpg",
+     "src": "img/k25/p401.jpg",
      "asal": "eksternal",
      "ket": "Kurva PB menurut usia"
     },
     {
-     "src": "img-private/k25/p402.jpg",
+     "src": "img/k25/p402.jpg",
      "asal": "eksternal",
      "ket": "Kurva BB menurut TB"
     }
@@ -231,12 +231,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k25/p405.jpg",
+     "src": "img/k25/p405.jpg",
      "asal": "eksternal",
      "ket": "Alur diagnosis TB anak"
     },
     {
-     "src": "img-private/k25/p406.jpg",
+     "src": "img/k25/p406.jpg",
      "asal": "eksternal",
      "ket": "Foto toraks"
     }
@@ -344,12 +344,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k25/p411.jpg",
+     "src": "img/k25/p411.jpg",
      "asal": "eksternal",
      "ket": "Dosis OAT dan KDT anak"
     },
     {
-     "src": "img-private/k25/p412.jpg",
+     "src": "img/k25/p412.jpg",
      "asal": "eksternal",
      "ket": "Paduan OAT anak"
     }
@@ -446,12 +446,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k25/p418.jpg",
+     "src": "img/k25/p418.jpg",
      "asal": "eksternal",
      "ket": "Jadwal imunisasi IDAI"
     },
     {
-     "src": "img-private/k25/p419.jpg",
+     "src": "img/k25/p419.jpg",
      "asal": "eksternal",
      "ket": "Tabel perkembangan"
     }
@@ -500,7 +500,13 @@
      "t": "Naikkan tekstur bertahap"
     }
    ],
-   "gambar": [],
+   "gambar": [
+    {
+     "src": "img/k25/p421.jpg",
+     "asal": "eksternal",
+     "ket": "MPASI dan aturan pemberian makan"
+    }
+   ],
    "catatan": ""
   },
   {
@@ -547,7 +553,18 @@
      "t": "Ibu mampu merawat dan serah terima puskesmas"
     }
    ],
-   "gambar": [],
+   "gambar": [
+    {
+     "src": "img/k25/p422.jpg",
+     "asal": "eksternal",
+     "ket": "10 langkah tata laksana gizi buruk"
+    },
+    {
+     "src": "img/k25/p423.jpg",
+     "asal": "senior",
+     "ket": "Kriteria boleh pulang"
+    }
+   ],
    "catatan": ""
   },
   {
@@ -584,7 +601,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k25/p425.jpg",
+     "src": "img/k25/p425.jpg",
      "asal": "eksternal",
      "ket": "Poster JKN"
     }

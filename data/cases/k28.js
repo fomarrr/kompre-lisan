@@ -80,12 +80,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k28/p463.jpg",
+     "src": "img/k28/p463.jpg",
      "asal": "eksternal",
      "ket": "Gejala pembeda mata merah"
     },
     {
-     "src": "img-private/k28/p472.jpg",
+     "src": "img/k28/p472.jpg",
      "asal": "eksternal",
      "ket": "Anamnesis glaukoma primer sudut tertutup"
     }
@@ -198,17 +198,17 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k28/p465.jpg",
+     "src": "img/k28/p465.jpg",
      "asal": "eksternal",
      "ket": "Pembeda pemeriksaan fisik"
     },
     {
-     "src": "img-private/k28/p474.jpg",
+     "src": "img/k28/p474.jpg",
      "asal": "eksternal",
      "ket": "Gambaran klinis glaukoma akut"
     },
     {
-     "src": "img-private/k28/p475.jpg",
+     "src": "img/k28/p475.jpg",
      "asal": "eksternal",
      "ket": "Ringkasan temuan"
     }
@@ -304,12 +304,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k28/p467.jpg",
+     "src": "img/k28/p467.jpg",
      "asal": "eksternal",
      "ket": "Kriteria diagnosis"
     },
     {
-     "src": "img-private/k28/p470.jpg",
+     "src": "img/k28/p470.jpg",
      "asal": "eksternal",
      "ket": "Sudut tertutup"
     }
@@ -381,7 +381,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k28/p476.jpg",
+     "src": "img/k28/p476.jpg",
      "asal": "eksternal",
      "ket": "Tata laksana medikamentosa"
     }
@@ -423,7 +423,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k28/p469.jpg",
+     "src": "img/k28/p469.jpg",
      "asal": "eksternal",
      "ket": "Ringkasan tata laksana"
     }

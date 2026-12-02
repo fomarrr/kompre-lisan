@@ -130,7 +130,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k09/p141.jpg",
+     "src": "img/k09/p141.jpg",
      "asal": "eksternal",
      "ket": "Pemeriksaan fisik"
     }
@@ -195,7 +195,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k09/p143.jpg",
+     "src": "img/k09/p143.jpg",
      "asal": "eksternal",
      "ket": "Tabel dan ilustrasi jenis abortus"
     }

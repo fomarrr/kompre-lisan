@@ -212,17 +212,17 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k11/p169.jpg",
+     "src": "img/k11/p169.jpg",
      "asal": "eksternal",
      "ket": "Kriteria severe features"
     },
     {
-     "src": "img-private/k11/p170.jpg",
+     "src": "img/k11/p170.jpg",
      "asal": "eksternal",
      "ket": "Patofisiologi dan faktor risiko"
     },
     {
-     "src": "img-private/k11/p171.jpg",
+     "src": "img/k11/p171.jpg",
      "asal": "eksternal",
      "ket": "Kriteria HELLP"
     }
@@ -323,7 +323,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k11/p173.jpg",
+     "src": "img/k11/p173.jpg",
      "asal": "eksternal",
      "ket": "Pemberian MgSO4"
     }
@@ -380,7 +380,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k11/p174.jpg",
+     "src": "img/k11/p174.jpg",
      "asal": "eksternal",
      "ket": "Tabel antihipertensi"
     }

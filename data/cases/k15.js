@@ -159,7 +159,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k15/p239.jpg",
+     "src": "img/k15/p239.jpg",
      "asal": "eksternal",
      "ket": "Interpretasi tes penala"
     }

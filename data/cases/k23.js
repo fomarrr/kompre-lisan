@@ -180,7 +180,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k23/p348.jpg",
+     "src": "img/k23/p348.jpg",
      "asal": "eksternal",
      "ket": "MPASI"
     }
@@ -236,12 +236,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k23/p351.jpg",
+     "src": "img/k23/p351.jpg",
      "asal": "eksternal",
      "ket": "Interpretasi kurva WHO"
     },
     {
-     "src": "img-private/k23/p352.jpg",
+     "src": "img/k23/p352.jpg",
      "asal": "eksternal",
      "ket": "Kurva CDC dan Waterlow"
     }
@@ -313,17 +313,17 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k23/p354.jpg",
+     "src": "img/k23/p354.jpg",
      "asal": "eksternal",
      "ket": "Kurva BB menurut usia"
     },
     {
-     "src": "img-private/k23/p356.jpg",
+     "src": "img/k23/p356.jpg",
      "asal": "eksternal",
      "ket": "Kurva PB menurut usia"
     },
     {
-     "src": "img-private/k23/p358.jpg",
+     "src": "img/k23/p358.jpg",
      "asal": "eksternal",
      "ket": "Kurva BB menurut PB"
     }
@@ -386,7 +386,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k23/p363.jpg",
+     "src": "img/k23/p363.jpg",
      "asal": "eksternal",
      "ket": "Algoritma rute pemberian"
     }
@@ -442,7 +442,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k23/p365.jpg",
+     "src": "img/k23/p365.jpg",
      "asal": "eksternal",
      "ket": "Komposisi dan MPASI menurut usia"
     }
@@ -545,22 +545,22 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k23/p370.jpg",
+     "src": "img/k23/p370.jpg",
      "asal": "eksternal",
      "ket": "Tanda lapar bayi"
     },
     {
-     "src": "img-private/k23/p371.jpg",
+     "src": "img/k23/p371.jpg",
      "asal": "eksternal",
      "ket": "Posisi menyusui"
     },
     {
-     "src": "img-private/k23/p372.jpg",
+     "src": "img/k23/p372.jpg",
      "asal": "eksternal",
      "ket": "Memerah ASI"
     },
     {
-     "src": "img-private/k23/p373.jpg",
+     "src": "img/k23/p373.jpg",
      "asal": "eksternal",
      "ket": "Penyimpanan ASI perah"
     }

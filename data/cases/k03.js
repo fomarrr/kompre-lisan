@@ -106,7 +106,7 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
    ],
    "gambar": [
     {
-     "src": "img-private/k03/p034.jpg",
+     "src": "img/k03/p034.jpg",
      "asal": "eksternal",
      "ket": "Anamnesis tambahan dan tabel kriteria Framingham"
     }
@@ -178,7 +178,7 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
    ],
    "gambar": [
     {
-     "src": "img-private/k03/p035.jpg",
+     "src": "img/k03/p035.jpg",
      "asal": "eksternal",
      "ket": "Pemeriksaan fisik dan ilustrasi straight leg raising"
     }
@@ -304,7 +304,7 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
    ],
    "gambar": [
     {
-     "src": "img-private/k03/p037.jpg",
+     "src": "img/k03/p037.jpg",
      "asal": "eksternal",
      "ket": "Daftar masalah dan klasifikasi NYHA"
     }
@@ -407,7 +407,7 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
    ],
    "gambar": [
     {
-     "src": "img-private/k03/p039.jpg",
+     "src": "img/k03/p039.jpg",
      "asal": "eksternal",
      "ket": "Indikasi obat dan algoritma gagal jantung akut"
     }

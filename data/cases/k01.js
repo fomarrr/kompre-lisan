@@ -149,7 +149,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k01/p005.jpg",
+     "src": "img/k01/p005.jpg",
      "asal": "eksternal",
      "ket": "Formulir pemeriksaan kaki (bentuk, kulit, kuku, klasifikasi luka Wagner)"
     }
@@ -295,7 +295,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k01/p007.jpg",
+     "src": "img/k01/p007.jpg",
      "asal": "eksternal",
      "ket": "Algoritma dan tabel kriteria diagnosis DM"
     },
@@ -485,7 +485,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k01/p011.jpg",
+     "src": "img/k01/p011.jpg",
      "asal": "eksternal",
      "ket": "Algoritme pengelolaan DM tipe 2, Perkeni 2015"
     },
@@ -551,7 +551,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k01/p014.jpg",
+     "src": "img/k01/p014.jpg",
      "asal": "eksternal",
      "ket": "Tabel sasaran pengendalian DM"
     }

@@ -175,7 +175,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k07/p109.jpg",
+     "src": "img/k07/p109.jpg",
      "asal": "eksternal",
      "ket": "Klasifikasi Killip"
     }
@@ -353,22 +353,22 @@ Pro: Tn. X, umur 56 tahun`,
    ],
    "gambar": [
     {
-     "src": "img-private/k07/p113.jpg",
+     "src": "img/k07/p113.jpg",
      "asal": "eksternal",
      "ket": "EKG pasien"
     },
     {
-     "src": "img-private/k07/p114.jpg",
+     "src": "img/k07/p114.jpg",
      "asal": "eksternal",
      "ket": "EKG dengan lead posterior"
     },
     {
-     "src": "img-private/k07/p117.jpg",
+     "src": "img/k07/p117.jpg",
      "asal": "eksternal",
      "ket": "Foto toraks"
     },
     {
-     "src": "img-private/k07/p118.jpg",
+     "src": "img/k07/p118.jpg",
      "asal": "eksternal",
      "ket": "Cardiac marker, kriteria ST, dan lokasi infark"
     }
@@ -413,7 +413,7 @@ Pro: Tn. X, umur 56 tahun`,
    ],
    "gambar": [
     {
-     "src": "img-private/k07/p120.jpg",
+     "src": "img/k07/p120.jpg",
      "asal": "eksternal",
      "ket": "Diagnosis dan pembeda sindrom koroner akut"
     }
@@ -508,7 +508,7 @@ Pro: Tn. X, umur 56 tahun`,
    ],
    "gambar": [
     {
-     "src": "img-private/k07/p122.jpg",
+     "src": "img/k07/p122.jpg",
      "asal": "eksternal",
      "ket": "Fibrinolitik dan tabel kontraindikasi"
     }

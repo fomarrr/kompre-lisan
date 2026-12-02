@@ -77,7 +77,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k29/p480.jpg",
+     "src": "img/k29/p480.jpg",
      "asal": "eksternal",
      "ket": "Gejala pembeda mata merah visus normal"
     }
@@ -134,7 +134,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k29/p482.jpg",
+     "src": "img/k29/p482.jpg",
      "asal": "eksternal",
      "ket": "Pemeriksaan fisis mata"
     }
@@ -187,7 +187,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k29/p483.jpg",
+     "src": "img/k29/p483.jpg",
      "asal": "eksternal",
      "ket": "Penunjang mata merah"
     }

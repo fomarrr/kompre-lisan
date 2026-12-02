@@ -128,7 +128,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k26/p430.jpg",
+     "src": "img/k26/p430.jpg",
      "asal": "eksternal",
      "ket": "Algoritma anafilaksis"
     }
@@ -200,14 +200,19 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k26/p435.jpg",
+     "src": "img/k26/p435.jpg",
      "asal": "eksternal",
      "ket": "Algoritma EAACI"
     },
     {
-     "src": "img-private/k26/p436.jpg",
+     "src": "img/k26/p436.jpg",
      "asal": "eksternal",
      "ket": "Sediaan obat"
+    },
+    {
+     "src": "img/k26/p433.jpg",
+     "asal": "senior",
+     "ket": "Prinsip tata laksana"
     }
    ],
    "catatan": "Dosis maksimal ranitidin ditulis '50 cc'. Salbutamol dalam 4 mL diberi tanda tanya di sumber."
@@ -262,12 +267,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k26/p438.jpg",
+     "src": "img/k26/p438.jpg",
      "asal": "eksternal",
      "ket": "Kriteria diagnosis"
     },
     {
-     "src": "img-private/k26/p439.jpg",
+     "src": "img/k26/p439.jpg",
      "asal": "eksternal",
      "ket": "Kriteria versi sederhana"
     }

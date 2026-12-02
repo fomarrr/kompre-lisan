@@ -92,17 +92,17 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k33/p534.jpg",
+     "src": "img/k33/p534.jpg",
      "asal": "eksternal",
      "ket": "Airway"
     },
     {
-     "src": "img-private/k33/p535.jpg",
+     "src": "img/k33/p535.jpg",
      "asal": "eksternal",
      "ket": "Breathing"
     },
     {
-     "src": "img-private/k33/p536.jpg",
+     "src": "img/k33/p536.jpg",
      "asal": "eksternal",
      "ket": "Circulation"
     }
@@ -179,7 +179,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k33/p538.jpg",
+     "src": "img/k33/p538.jpg",
      "asal": "eksternal",
      "ket": "Cairan, analgesia, pipa, dan rumus rumatan"
     }
@@ -297,9 +297,19 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k33/p542.jpg",
+     "src": "img/k33/p542.jpg",
      "asal": "eksternal",
      "ket": "Rule of nines"
+    },
+    {
+     "src": "img/k33/p540.jpg",
+     "asal": "eksternal",
+     "ket": "Derajat luka bakar"
+    },
+    {
+     "src": "img/k33/p541.jpg",
+     "asal": "eksternal",
+     "ket": "Kategori kedalaman luka bakar"
     }
    ],
    "catatan": ""
@@ -409,7 +419,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k33/p544.jpg",
+     "src": "img/k33/p544.jpg",
      "asal": "eksternal",
      "ket": "Pilihan balutan"
     }

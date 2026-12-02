@@ -58,7 +58,7 @@ test("parseSpec membaca meta, bagian, poin, gambar", () => {
   assert.deepEqual(a.poin, [{ id: "p1", t: "poin satu" }, { id: "p2", t: "poin dosis", q: "Berapa dosisnya?", jenis: "dosis" }]);
   assert.deepEqual(a.gambar, [
     { src: "img/k03/p033.jpg", asal: "senior", ket: "catatan tangan" },
-    { src: "img-private/k03/p034.jpg", asal: "eksternal", ket: "tabel guideline" },
+    { src: "img/k03/p034.jpg", asal: "eksternal", ket: "tabel guideline" },
   ]);
   assert.equal(a.catatan, "janggal");
   assert.equal(h.tambahan, true);
@@ -73,8 +73,8 @@ test("parseSpec: noSumber '-' jadi null, baris tak dikenal ditolak", () => {
 
 function akar() {
   const r = fs.mkdtempSync(path.join(os.tmpdir(), "kompre-k-"));
-  fs.mkdirSync(path.join(r, "slides-private"));
-  for (const n of ["033", "034"]) fs.writeFileSync(path.join(r, `slides-private/p${n}.jpg`), n);
+  fs.mkdirSync(path.join(r, "slides"));
+  for (const n of ["033", "034"]) fs.writeFileSync(path.join(r, `slides/p${n}.jpg`), n);
   fs.mkdirSync(path.join(r, "data/cases"), { recursive: true });
   fs.mkdirSync(path.join(r, "docs"));
   return r;
@@ -91,7 +91,7 @@ test("tulisKasus memisahkan tambahan ke data-private dan menyalin gambar", () =>
   const p = JSON.parse(fs.readFileSync(path.join(r, "data-private/tambahan/k03.json")));
   assert.equal(p.bagian[0].setelah, "anamnesis");
   assert.ok(fs.existsSync(path.join(r, "img/k03/p033.jpg")));
-  assert.ok(fs.existsSync(path.join(r, "img-private/k03/p034.jpg")));
+  assert.ok(fs.existsSync(path.join(r, "img/k03/p034.jpg")));
   assert.deepEqual(muatKasus(r).files, ["k03"]);
 });
 

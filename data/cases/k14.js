@@ -87,7 +87,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k14/p215.jpg",
+     "src": "img/k14/p215.jpg",
      "asal": "eksternal",
      "ket": "Kuesioner TNSS, NOSE, dan ESS"
     }
@@ -146,17 +146,17 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k14/p220.jpg",
+     "src": "img/k14/p220.jpg",
      "asal": "eksternal",
      "ket": "Allergic shiner dan rongga hidung"
     },
     {
-     "src": "img-private/k14/p221.jpg",
+     "src": "img/k14/p221.jpg",
      "asal": "eksternal",
      "ket": "Tonsil"
     },
     {
-     "src": "img-private/k14/p222.jpg",
+     "src": "img/k14/p222.jpg",
      "asal": "eksternal",
      "ket": "Membran timpani"
     }
@@ -337,12 +337,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k14/p226.jpg",
+     "src": "img/k14/p226.jpg",
      "asal": "eksternal",
      "ket": "Algoritma terapi berdasar VAS"
     },
     {
-     "src": "img-private/k14/p227.jpg",
+     "src": "img/k14/p227.jpg",
      "asal": "eksternal",
      "ket": "Algoritma ARIA"
     }
@@ -443,7 +443,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k14/p232.jpg",
+     "src": "img/k14/p232.jpg",
      "asal": "eksternal",
      "ket": "Cara cuci hidung"
     }

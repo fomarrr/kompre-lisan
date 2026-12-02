@@ -5,14 +5,15 @@ Situs statis belajar & simulasi **Ujian Komprehensif Lisan FKUI**. Desain: `docs
 ## Aturan
 
 - Seperti pt-study: `index.html` + `js/core.js` (logika murni, dites) + `js/app.js` (tampilan) + `data/cases/*.js` + `img/`. Tanpa framework, build step, atau API berbayar. Penilaian = self-check checklist. `../pt-study` hanya dibaca.
-- Hosting: GitHub Pages **publik**. `source/`, `img-private/`, `data-private/`, `slides-private/`, dan PDF tidak pernah di-commit. Tanpa token, email, atau nama orang dari slide.
+- Hosting: GitHub Pages **publik**, repo `fomarrr/kompre-lisan`. Hanya `source/` (PDF) dan `data-private/` yang tidak pernah di-commit. Semua gambar (`img/`) dan slide asli (`slides/`) publik: keputusan pemilik 2026-12-02, termasuk slide bernama/berfoto. Teks data tanpa token, email, atau nama orang dari slide.
 - Tiga mode saja: Belajar, Simulasi Ujian, Hafalan. Jangan menambah fitur tanpa diminta.
 - UI: **tidak ada bar/tab menempel di bawah** (browser Lens iOS memotongnya), tanpa logo, light & dark, nyaman di HP dan laptop, posisi tombol konsisten.
 - Isi kunci **mengikuti sumber apa adanya**. Jangan membetulkan isi medis; yang janggal ditulis di `catatan`.
 - Hanya bagian baku yang sama sekali tidak ada boleh dilengkapi: `tambahan: true`, `ditinjau: false`, badge "Tambahan, belum ditinjau". Disimpan di `data-private/tambahan/kXX.json` (gitignore); loader menggabungkan hanya bila file ada. Setelah ditinjau, pindahkan ke `data/cases` dengan `ditinjau:true`.
 - Bagian yang disusun ulang dari slide lain: `sumberHal: [halaman]`.
 - Simulasi tidak menampilkan judul, topik, atau diagnosis sebelum ujian selesai; hanya vignette dan stase. Skor terpisah, kartu hafalan default mati. Hanya pemilik yang mengubah `ditinjau`.
-- Gambar wajib punya `asal`: `senior` (`img/`, publik) atau `eksternal` (buku/guideline/jurnal/screenshot web → `img-private/`; ragu = eksternal). Poin kunci selalu disalin jadi teks.
+- Gambar wajib punya `asal`: `senior` atau `eksternal` (buku/guideline/jurnal/screenshot web; ragu = eksternal), hanya dicatat; semua file di `img/`. Poin kunci selalu disalin jadi teks.
+- Simulasi memakai `tanyaSimulasi`/`vignetteSimulasi` (versi netral) bila teks asli membocorkan diagnosis/topik; Belajar memakai teks asli. Daftarnya di `docs/laporan-konversi.md`.
 - Id kasus = urutan di PDF (`k01`, …); nomor asli di `noSumber` (`null` bila tidak ada).
 - Footer: "Disusun dari catatan kasus angkatan sebelumnya", tanpa nama orang.
 - Disclaimer sumber selalu tampil di atas.
@@ -24,7 +25,7 @@ Situs statis belajar & simulasi **Ujian Komprehensif Lisan FKUI**. Desain: `docs
 
 ## Konversi
 
-"Lanjutkan konversi" = kerjakan dari kasus pertama yang belum dicentang di bagian *Status konversi* `docs/plan.md`, tanpa bertanya di antara kasus; keraguan diputuskan dan dicatat. Satu kasus: tulis spec (format di kepala `tools/kasus.mjs`) di scratchpad → `node tools/kasus.mjs spec.txt` (menulis data, memvalidasi, menulis `docs/laporan-konversi.md`, mencentang) → commit `data: kasus kNN`. Lihat slide dari `slides-private/` (`tools/bin/pdf grid`), hanya halaman tanpa teks.
+"Lanjutkan konversi" = kerjakan dari kasus pertama yang belum dicentang di bagian *Status konversi* `docs/plan.md`, tanpa bertanya di antara kasus; keraguan diputuskan dan dicatat. Satu kasus: tulis spec (format di kepala `tools/kasus.mjs`) di scratchpad → `node tools/kasus.mjs spec.txt` (menulis data, memvalidasi, menulis `docs/laporan-konversi.md`, mencentang) → commit `data: kasus kNN`. Lihat slide dari `slides/` (`tools/bin/pdf grid`), hanya halaman tanpa teks.
 
 ## Hemat token
 

@@ -113,12 +113,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k20/p309.jpg",
+     "src": "img/k20/p309.jpg",
      "asal": "eksternal",
      "ket": "Klasifikasi Tessier dan tipe celah"
     },
     {
-     "src": "img-private/k20/p311.jpg",
+     "src": "img/k20/p311.jpg",
      "asal": "eksternal",
      "ket": "Contoh klinis untuk latihan"
     }
@@ -275,7 +275,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k20/p313.jpg",
+     "src": "img/k20/p313.jpg",
      "asal": "eksternal",
      "ket": "Tahapan tata laksana"
     }

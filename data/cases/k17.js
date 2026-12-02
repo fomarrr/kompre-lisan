@@ -178,7 +178,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k17/p270.jpg",
+     "src": "img/k17/p270.jpg",
      "asal": "eksternal",
      "ket": "Tabel DD perdarahan saluran cerna bawah"
     }
@@ -261,7 +261,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k17/p272.jpg",
+     "src": "img/k17/p272.jpg",
      "asal": "eksternal",
      "ket": "Anatomi dan derajat hemoroid"
     }

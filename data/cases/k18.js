@@ -224,12 +224,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k18/p283.jpg",
+     "src": "img/k18/p283.jpg",
      "asal": "eksternal",
      "ket": "Kolitis"
     },
     {
-     "src": "img-private/k18/p284.jpg",
+     "src": "img/k18/p284.jpg",
      "asal": "eksternal",
      "ket": "Divertikulosis"
     }
@@ -298,7 +298,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k18/p287.jpg",
+     "src": "img/k18/p287.jpg",
      "asal": "eksternal",
      "ket": "Algoritma nyeri akut"
     }
@@ -344,7 +344,13 @@
      "t": "Paraf tiap resep"
     }
    ],
-   "gambar": [],
+   "gambar": [
+    {
+     "src": "img/k18/p288.jpg",
+     "asal": "senior",
+     "ket": "Contoh penulisan resep"
+    }
+   ],
    "catatan": ""
   },
   {

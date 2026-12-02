@@ -211,17 +211,17 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k32/p521.jpg",
+     "src": "img/k32/p521.jpg",
      "asal": "eksternal",
      "ket": "Deskripsi luka tembak dada"
     },
     {
-     "src": "img-private/k32/p522.jpg",
+     "src": "img/k32/p522.jpg",
      "asal": "eksternal",
      "ket": "Deskripsi luka tembak lengan"
     },
     {
-     "src": "img-private/k32/p523.jpg",
+     "src": "img/k32/p523.jpg",
      "asal": "eksternal",
      "ket": "Catatan jarak dan arah tembakan"
     }

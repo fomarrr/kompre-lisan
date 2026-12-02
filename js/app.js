@@ -34,7 +34,8 @@
   }
 
   // ----- data -----
-  let CASES = [], BYID = new Map(), LENGKAP = false, SLIDES = false, CARDS = [];
+  let CASES = [], BYID = new Map(), LENGKAP = false, CARDS = [];
+  const SLIDES = true; // original slides are published in slides/
   const tambahanOn = () => LENGKAP && S.set.tambahan !== false;
   const JENIS = { anamnesis: "Anamnesis", pf: "Pemeriksaan fisik", pp: "Pemeriksaan penunjang", diagnosis: "Diagnosis", holistik: "Diagnosis holistik",
     tatalaksana: "Tata laksana", edukasi: "Edukasi", pencegahan: "Pencegahan", skdi: "SKDI", lain: "Pertanyaan lain" };
@@ -63,7 +64,6 @@
         const priv = { [withPrivat[0].id]: probe };
         await Promise.all(withPrivat.slice(1).map(async (c) => { priv[c.id] = await fetchJson(`data-private/tambahan/${c.id}.json`); }));
         cases = cases.map((c) => (priv[c.id] ? KL.gabungTambahan(c, priv[c.id]) : c));
-        try { SLIDES = (await fetch("slides-private/p001.jpg", { method: "HEAD", cache: "no-store" })).ok; } catch (e) { SLIDES = false; }
       }
     }
     CASES = cases;
@@ -146,12 +146,12 @@
   }
 
   function renderFigs(b) {
-    const g = (b.gambar || []).filter((x) => x.asal === "senior" || LENGKAP);
+    const g = b.gambar || [];
     if (!g.length) return "";
     return `<div class="figs">${g.map((x, i) => `<figure><button type="button" data-fig="${i}" aria-label="Perbesar gambar"><img src="${esc(x.src)}" alt="${esc(x.ket)}" loading="lazy" onerror="this.closest('figure').remove()"></button><figcaption>${esc(x.ket)}</figcaption></figure>`).join("")}</div>`;
   }
   function bindFigs(el, b) {
-    const g = (b.gambar || []).filter((x) => x.asal === "senior" || LENGKAP);
+    const g = b.gambar || [];
     $$("[data-fig]", el).forEach((btn) => btn.addEventListener("click", () => openViewer(g.map((x) => ({ src: x.src, label: x.ket })), Number(btn.dataset.fig))));
   }
   const renderCatatan = (b) => (b.catatan ? `<div class="warn">${ICON.warn}<div><b>Catatan:</b> ${esc(b.catatan)}</div></div>` : "");
@@ -228,7 +228,7 @@
         </div>
         <div class="bar" style="margin-top:12px"><i style="width:${CASES.length ? (p.dipelajari / CASES.length) * 100 : 0}%"></i></div>
       </div>
-      ${LENGKAP ? `<div class="card row" style="margin-top:12px"><div class="grow"><b>Mode lengkap</b><p class="small muted">Bagian tambahan, gambar eksternal, dan slide asli tersedia di perangkat ini.</p></div><a class="btn btn-soft btn-sm" href="#/tinjau">Mode tinjau</a></div>` : ""}`);
+      ${LENGKAP ? `<div class="card row" style="margin-top:12px"><div class="grow"><b>Mode lengkap</b><p class="small muted">Bagian tambahan yang belum ditinjau tersedia di perangkat ini.</p></div><a class="btn btn-soft btn-sm" href="#/tinjau">Mode tinjau</a></div>` : ""}`);
   }
 
   // ----- Belajar -----
@@ -780,7 +780,7 @@
           <label class="switch"><input type="checkbox" id="setKartuTamb" ${S.set.kartuTambahan ? "checked" : ""}/> <span>Kartu hafalan dari bagian tambahan</span></label>` : ""}
         <label class="row small"><span class="grow"><b>Kartu baru per hari</b></span><input type="number" id="setBaru" min="0" max="500" value="${S.set.baruPerHari}" style="width:96px" /></label>
         ${LENGKAP ? `<a class="btn btn-soft btn-block" href="#/tinjau" id="setTinjau">Mode tinjau bagian tambahan</a>` : ""}
-        <div class="soft small"><b>Mode:</b> ${LENGKAP ? "lengkap (data privat tersedia)" : "publik"}${SLIDES ? " · slide asli tersedia" : ""}<br><b>Penyimpanan:</b> ${store.ok ? "browser ini" : "diblokir, progres tidak tersimpan"}${psyncCfg ? `<br><b>Sync pribadi:</b> ${esc(psyncStatus.text)}` : ""}<br><span class="tiny muted mono">Versi ${APP_VERSION}</span></div>
+        <div class="soft small"><b>Mode:</b> ${LENGKAP ? "lengkap (data privat tersedia)" : "publik"}<br><b>Penyimpanan:</b> ${store.ok ? "browser ini" : "diblokir, progres tidak tersimpan"}${psyncCfg ? `<br><b>Sync pribadi:</b> ${esc(psyncStatus.text)}` : ""}<br><span class="tiny muted mono">Versi ${APP_VERSION}</span></div>
         <div id="resetBox"><button type="button" class="btn btn-ghost btn-sm" id="reset1" style="color:rgb(var(--r-600))">Reset progres…</button></div>
       </div>`);
     const el = m.el;
@@ -1024,7 +1024,7 @@
     const [a, b] = kasus.hal || [];
     if (!a) return;
     const items = [];
-    for (let p = a; p <= (b || a); p++) items.push({ src: `slides-private/p${pad3(p)}.jpg`, label: `hlm. ${p}` });
+    for (let p = a; p <= (b || a); p++) items.push({ src: `slides/p${pad3(p)}.jpg`, label: `hlm. ${p}` });
     openViewer(items, 0, "Slide asli");
   }
   function openViewer(items, start, title) {

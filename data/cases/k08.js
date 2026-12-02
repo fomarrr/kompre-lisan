@@ -161,7 +161,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k08/p129.jpg",
+     "src": "img/k08/p129.jpg",
      "asal": "eksternal",
      "ket": "PF dan rumus tinggi fundus"
     }
@@ -256,7 +256,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k08/p137.jpg",
+     "src": "img/k08/p137.jpg",
      "asal": "eksternal",
      "ket": "Ringkasan anemia defisiensi besi"
     }
@@ -368,7 +368,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k08/p133.jpg",
+     "src": "img/k08/p133.jpg",
      "asal": "eksternal",
      "ket": "Jadwal ANC dan pemeriksaan"
     }

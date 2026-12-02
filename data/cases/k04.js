@@ -206,12 +206,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k04/p049.jpg",
+     "src": "img/k04/p049.jpg",
      "asal": "eksternal",
      "ket": "Foto lesi mulut"
     },
     {
-     "src": "img-private/k04/p051.jpg",
+     "src": "img/k04/p051.jpg",
      "asal": "eksternal",
      "ket": "Tabel stadium klinis HIV WHO"
     }
@@ -302,17 +302,17 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k04/p052.jpg",
+     "src": "img/k04/p052.jpg",
      "asal": "eksternal",
      "ket": "Pemeriksaan laboratorium sebelum ART"
     },
     {
-     "src": "img-private/k04/p053.jpg",
+     "src": "img/k04/p053.jpg",
      "asal": "eksternal",
      "ket": "Alur dan interpretasi tes antibodi HIV"
     },
     {
-     "src": "img-private/k04/p055.jpg",
+     "src": "img/k04/p055.jpg",
      "asal": "eksternal",
      "ket": "Foto toraks"
     }
@@ -465,7 +465,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k04/p059.jpg",
+     "src": "img/k04/p059.jpg",
      "asal": "eksternal",
      "ket": "Tabel profilaksis kotrimoksazol"
     }
@@ -552,12 +552,12 @@ R/ Cotrimoxazole 480 mg tab No. XXVIII — S 1 dd tab 2`,
    ],
    "gambar": [
     {
-     "src": "img-private/k04/p060.jpg",
+     "src": "img/k04/p060.jpg",
      "asal": "eksternal",
      "ket": "Indikasi mulai terapi ARV"
     },
     {
-     "src": "img-private/k04/p062.jpg",
+     "src": "img/k04/p062.jpg",
      "asal": "eksternal",
      "ket": "Kombinasi ARV dan contoh resep"
     }

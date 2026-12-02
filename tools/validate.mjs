@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 export const BAKU = ["anamnesis", "pf", "pp", "diagnosis", "holistik", "tatalaksana", "edukasi", "pencegahan", "skdi"];
 const JENIS_BAGIAN = [...BAKU, "lain"];
 const BUTUH_Q = ["dosis", "kriteria", "algoritma"];
-const FOLDER = { senior: "img/", eksternal: "img-private/" };
+const ASAL = ["senior", "eksternal"];
 
 function ganda(ids) {
   return ids.filter((id, i) => ids.indexOf(id) !== i);
@@ -23,7 +23,6 @@ export function validateCases(cases, { root, files, namaTerlarang, privat = null
   for (const id of ganda(ids)) errors.push(`${id}: id kasus ganda`);
   for (const id of files) if (!ids.includes(id)) errors.push(`${id}: ada di CASE_FILES tetapi datanya tidak ada`);
   for (const id of new Set(ids)) if (!files.includes(id)) errors.push(`${id}: data tidak terdaftar di CASE_FILES`);
-  const adaPrivat = fs.existsSync(path.join(root, "img-private"));
 
   const seen = new Set();
   for (const c of cases) {
@@ -79,13 +78,9 @@ export function validateCases(cases, { root, files, namaTerlarang, privat = null
         else if (p.jenis && !p.q) e(`${p.id}: poin ${p.jenis} wajib punya q`);
       }
       for (const g of b.gambar || []) {
-        if (!FOLDER[g.asal]) e(`gambar ${g.src}: asal harus senior atau eksternal`);
-        else if (!g.src.startsWith(FOLDER[g.asal])) e(`gambar ${g.src}: asal ${g.asal} harus di ${FOLDER[g.asal]}`);
-        else if (!fs.existsSync(path.join(root, g.src))) {
-          const m = `gambar tidak ada: ${g.src}`;
-          if (g.asal === "eksternal" && !adaPrivat) warnings.push(`${c.id}: ${b.id}: ${m}`);
-          else e(m);
-        }
+        if (!ASAL.includes(g.asal)) e(`gambar ${g.src}: asal harus senior atau eksternal`);
+        else if (!g.src.startsWith("img/")) e(`gambar ${g.src}: harus di img/`);
+        else if (!fs.existsSync(path.join(root, g.src))) e(`gambar tidak ada: ${g.src}`);
       }
     }
     const teks = JSON.stringify([c, p ?? null]).toLowerCase();

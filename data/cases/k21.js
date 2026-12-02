@@ -199,7 +199,13 @@
      "t": "Etiologi: rotavirus, ETEC, Shigella, dll."
     }
    ],
-   "gambar": [],
+   "gambar": [
+    {
+     "src": "img/k21/p322.jpg",
+     "asal": "eksternal",
+     "ket": "Patogenesis dan penilaian dehidrasi (WHO)"
+    }
+   ],
    "catatan": ""
   },
   {
@@ -294,12 +300,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k21/p324.jpg",
+     "src": "img/k21/p324.jpg",
      "asal": "eksternal",
      "ket": "Faktor risiko indikasi antibiotik"
     },
     {
-     "src": "img-private/k21/p325.jpg",
+     "src": "img/k21/p325.jpg",
      "asal": "eksternal",
      "ket": "Antibiotik dan antiparasit"
     }
@@ -404,7 +410,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k21/p330.jpg",
+     "src": "img/k21/p330.jpg",
      "asal": "eksternal",
      "ket": "VVM dan lemari es vaksin"
     }
@@ -460,7 +466,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k21/p331.jpg",
+     "src": "img/k21/p331.jpg",
      "asal": "eksternal",
      "ket": "Jadwal imunisasi anak"
     }

@@ -112,7 +112,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k31/p510.jpg",
+     "src": "img/k31/p510.jpg",
      "asal": "eksternal",
      "ket": "Pemeriksaan dan contoh deskripsi luka"
     }

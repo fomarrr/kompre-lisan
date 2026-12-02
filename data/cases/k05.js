@@ -156,7 +156,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k05/p076.jpg",
+     "src": "img/k05/p076.jpg",
      "asal": "eksternal",
      "ket": "Foto kedua lutut pasien"
     }
@@ -203,17 +203,17 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k05/p078.jpg",
+     "src": "img/k05/p078.jpg",
      "asal": "eksternal",
      "ket": "Rontgen lutut dan bacaannya"
     },
     {
-     "src": "img-private/k05/p079.jpg",
+     "src": "img/k05/p079.jpg",
      "asal": "eksternal",
      "ket": "Skala Kellgren-Lawrence"
     },
     {
-     "src": "img-private/k05/p080.jpg",
+     "src": "img/k05/p080.jpg",
      "asal": "eksternal",
      "ket": "Tabel derajat osteofit"
     }
@@ -266,17 +266,17 @@ DD yang dibandingkan di slide: rheumatoid arthritis, gout`,
    ],
    "gambar": [
     {
-     "src": "img-private/k05/p083.jpg",
+     "src": "img/k05/p083.jpg",
      "asal": "eksternal",
      "ket": "Kriteria diagnosis OA lutut"
     },
     {
-     "src": "img-private/k05/p087.jpg",
+     "src": "img/k05/p087.jpg",
      "asal": "eksternal",
      "ket": "Perbandingan OA, RA, gout"
     },
     {
-     "src": "img-private/k05/p088.jpg",
+     "src": "img/k05/p088.jpg",
      "asal": "eksternal",
      "ket": "OA vs RA"
     }
@@ -380,7 +380,13 @@ R/ Capsaicin topikal 2% No. I — S 3 dd oleskan di bagian yang nyeri`,
      "jenis": "dosis"
     }
    ],
-   "gambar": [],
+   "gambar": [
+    {
+     "src": "img/k05/p086.jpg",
+     "asal": "senior",
+     "ket": "Contoh resep"
+    }
+   ],
    "catatan": "Capsaicin di teks 0,1%, di resep 2%. Resep 3 x 2 tablet (3 g/hari) dengan No. XX hanya cukup sekitar 3 hari."
   },
   {

@@ -103,7 +103,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k19/p294.jpg",
+     "src": "img/k19/p294.jpg",
      "asal": "eksternal",
      "ket": "IPSS"
     }
@@ -174,7 +174,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k19/p296.jpg",
+     "src": "img/k19/p296.jpg",
      "asal": "eksternal",
      "ket": "Diagnosis banding dan jenis batu"
     }
@@ -351,7 +351,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k19/p302.jpg",
+     "src": "img/k19/p302.jpg",
      "asal": "eksternal",
      "ket": "Intervensi menurut ukuran"
     }

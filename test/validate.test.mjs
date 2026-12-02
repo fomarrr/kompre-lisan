@@ -44,7 +44,8 @@ const rusak = {
   "lebih dari 15 poin": (c) => { c.bagian[0].poin = Array.from({ length: 16 }, (_, i) => ({ id: "p" + i, t: "t" })); },
   "tanpa poin": (c) => { c.bagian[0].poin = []; },
   "asal gambar tak dikenal": (c) => { c.bagian[0].gambar = [gbr("img/k01/p001.jpg", "lain")]; },
-  "asal gambar tidak cocok folder": (c) => { c.bagian[0].gambar = [gbr("img/k01/p001.jpg", "eksternal")]; },
+  "gambar di luar img/": (c) => { c.bagian[0].gambar = [gbr("img-private/k01/p001.jpg", "eksternal")]; },
+  "gambar eksternal tidak ada": (c) => { c.bagian[0].gambar = [gbr("img/k01/p999.jpg", "eksternal")]; },
   "gambar senior tidak ada": (c) => { c.bagian[0].gambar = [gbr("img/k01/p999.jpg", "senior")]; },
   "nama terlarang": (c) => { c.bagian[0].isi = "oleh nama karangan"; },
   "tanyaSimulasi kosong": (c) => { c.bagian[0].tanyaSimulasi = " "; },
@@ -70,15 +71,6 @@ test("error: id terdaftar tanpa data", () => {
 });
 test("error: data tidak terdaftar", () => {
   assert.equal(run([kasusValid()], { files: [] }).errors.length, 1);
-});
-test("gambar eksternal hilang: peringatan tanpa img-private, error bila foldernya ada", () => {
-  const c = kasusValid();
-  c.bagian[0].gambar = [gbr("img-private/k01/p001.jpg", "eksternal")];
-  assert.equal(run([c]).errors.length, 0);
-  assert.equal(run([c]).warnings.length, 1);
-  fs.mkdirSync(path.join(root, "img-private"));
-  assert.equal(run([c]).errors.length, 1);
-  fs.rmdirSync(path.join(root, "img-private"));
 });
 test("peringatan: bagian sumber dengan poin sedikit, kecuali skdi dan tambahan", () => {
   const c = kasusValid();

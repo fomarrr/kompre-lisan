@@ -84,7 +84,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k22/p335.jpg",
+     "src": "img/k22/p335.jpg",
      "asal": "eksternal",
      "ket": "Asesmen dan antropometri"
     }
@@ -194,7 +194,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k22/p336.jpg",
+     "src": "img/k22/p336.jpg",
      "asal": "eksternal",
      "ket": "Fase dan langkah tata laksana"
     }
@@ -269,17 +269,17 @@ Fase stabilisasi jangan langsung 100% kebutuhan (cegah refeeding syndrome)`,
    ],
    "gambar": [
     {
-     "src": "img-private/k22/p337.jpg",
+     "src": "img/k22/p337.jpg",
      "asal": "eksternal",
      "ket": "Kebutuhan energi menurut height age"
     },
     {
-     "src": "img-private/k22/p338.jpg",
+     "src": "img/k22/p338.jpg",
      "asal": "eksternal",
      "ket": "Fase tata laksana nutrisi"
     },
     {
-     "src": "img-private/k22/p339.jpg",
+     "src": "img/k22/p339.jpg",
      "asal": "eksternal",
      "ket": "Hitungan kasus dan mikronutrien"
     }

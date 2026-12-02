@@ -61,7 +61,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k10/p152.jpg",
+     "src": "img/k10/p152.jpg",
      "asal": "eksternal",
      "ket": "Patokan tinggi fundus menurut usia kehamilan"
     }
@@ -167,7 +167,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k10/p157.jpg",
+     "src": "img/k10/p157.jpg",
      "asal": "eksternal",
      "ket": "Pemeriksaan obstetri dan manuver Leopold"
     }
@@ -368,7 +368,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k10/p160.jpg",
+     "src": "img/k10/p160.jpg",
      "asal": "eksternal",
      "ket": "Jadwal imunisasi tetanus"
     }

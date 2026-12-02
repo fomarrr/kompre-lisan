@@ -79,7 +79,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k06/p091.jpg",
+     "src": "img/k06/p091.jpg",
      "asal": "eksternal",
      "ket": "Kriteria Framingham dan kelas NYHA"
     }
@@ -194,22 +194,22 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k06/p094.jpg",
+     "src": "img/k06/p094.jpg",
      "asal": "eksternal",
      "ket": "EKG pasien"
     },
     {
-     "src": "img-private/k06/p095.jpg",
+     "src": "img/k06/p095.jpg",
      "asal": "eksternal",
      "ket": "Evolusi STEMI"
     },
     {
-     "src": "img-private/k06/p096.jpg",
+     "src": "img/k06/p096.jpg",
      "asal": "eksternal",
      "ket": "Foto toraks"
     },
     {
-     "src": "img-private/k06/p097.jpg",
+     "src": "img/k06/p097.jpg",
      "asal": "eksternal",
      "ket": "Foto toraks berlabel tanda gagal jantung"
     }
@@ -314,7 +314,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k06/p101.jpg",
+     "src": "img/k06/p101.jpg",
      "asal": "eksternal",
      "ket": "Algoritma syok, hipoperfusi, dan edema paru akut"
     }

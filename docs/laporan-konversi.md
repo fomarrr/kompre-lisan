@@ -730,3 +730,23 @@ Field `tanyaSimulasi` (bagian) dan `vignetteSimulasi` (kasus) dipakai mode Simul
 - k33 vignette: “Sumber tidak memuat teks soal, hanya rangkaian foto: seseorang menyemburkan api saat atraksi, kendaraan ambulans, sebuah klinik dengan pertanyaan "Ada apa ya?", dan kulit seorang anak yang tampak kemerahan dengan lepuh. Lakukan pendekatan dan tata laksana.” → “Seorang pasien datang setelah cedera saat atraksi menyemburkan api. Kulit tampak kemerahan dengan lepuh. Lakukan pendekatan dan tata laksana.”
 - k33/primary: “Lakukan primary survey pada pasien luka bakar.” → “Lakukan primary survey pada pasien ini.”
 - k33/pf: “Bagaimana menilai derajat, luas, dan berat luka bakar?” → “Bagaimana menilai derajat, luas, dan berat lukanya?”
+
+## tayang: semua gambar dan slide publik (keputusan pemilik, 2026-12-02)
+
+Semua gambar dipindah dari `img-private/` ke `img/`; field `asal` tetap dicatat (senior/eksternal). Semua slide asli tayang di `slides/` dan tombol "Lihat slide asli" selalu muncul. Yang tetap privat hanya `data-private/` dan `source/Sitasi.pdf`. Pemilik sudah diberi tahu bahwa slide memuat nama orang, nomor SIP/induk, foto pasien dan orang, serta halaman buku/guideline, dan memilih tetap menayangkan semuanya.
+
+Slide yang dulu dilewati karena nama/identitas, kini dipakai sebagai gambar:
+
+- `img/k05/p086.jpg` (senior) → k05/tata-farmako: Contoh resep
+- `img/k18/p288.jpg` (senior) → k18/resep: Contoh penulisan resep
+- `img/k21/p322.jpg` (eksternal) → k21/diagnosis: Patogenesis dan penilaian dehidrasi (WHO)
+- `img/k24/p392.jpg` (senior) → k24/resep: Contoh resep pulang
+- `img/k25/p421.jpg` (eksternal) → k25/gizi: MPASI dan aturan pemberian makan
+- `img/k25/p422.jpg` (eksternal) → k25/giziburuk: 10 langkah tata laksana gizi buruk
+- `img/k25/p423.jpg` (senior) → k25/giziburuk: Kriteria boleh pulang
+- `img/k26/p433.jpg` (senior) → k26/lengkap: Prinsip tata laksana
+- `img/k27/p458.jpg` (eksternal) → k27/diagnosis: Epidemiologi infeksi otak di Indonesia
+- `img/k33/p540.jpg` (eksternal) → k33/pf: Derajat luka bakar
+- `img/k33/p541.jpg` (eksternal) → k33/pf: Kategori kedalaman luka bakar
+
+Slide judul bernama (mis. hlm. 527) dan foto vignette (hlm. 528–531) tidak dijadikan gambar bagian karena tidak berisi materi; semuanya tetap bisa dilihat lewat "Lihat slide asli".

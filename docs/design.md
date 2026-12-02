@@ -23,7 +23,7 @@ Latihan ujian lisan berbasis kasus: penguji memberi satu kasus, lalu bertanya an
 | Hal | Keputusan |
 |---|---|
 | Hosting | **[Kamu]** GitHub Pages publik (`fomarrr/`, nama repo usulan `kompre-lisan`). |
-| Slide gambar | **[Kamu]** Dosis, kriteria, dan langkah algoritma disalin jadi teks sehingga kasus utuh tanpa gambar. Gambar senior di `img/` (publik); gambar eksternal di `img-private/` (di-gitignore, hanya tampil bila filenya ada). |
+| Slide gambar | **[Kamu]** Dosis, kriteria, dan langkah algoritma disalin jadi teks sehingga kasus utuh tanpa gambar. Gambar senior di `img/` (publik); gambar eksternal di `img-private/` (di-gitignore, hanya tampil bila filenya ada). **Diubah 2026-12-02 [Kamu]:** semua gambar di `img/` dan semua slide di `slides/`, publik. |
 | Checklist | **[Kamu]** 5–15 poin kunci per bagian; teks lengkap sumber tetap tampil. |
 | Bagian yang tidak ada di sumber | **[Kamu]** Claude melengkapi: `tambahan: true`, `ditinjau: false`, badge **"Tambahan, belum ditinjau"**, disimpan di `data-private/tambahan/kXX.json` (di-gitignore). |
 | Id kasus | **[Kamu]** urutan kemunculan di PDF (`k01`, `k02`, …); nomor asli di `noSumber` (`null` bila tidak ada). |
@@ -55,9 +55,9 @@ Latihan ujian lisan berbasis kasus: penguji memberi satu kasus, lalu bertanya an
 index.html            UI + CSS inline
 js/core.js            logika murni (window.KL + module.exports)
 js/qr.js              pembuat QR (MIT, disalin dari pt-study)
-img-private/kNN/      gambar eksternal, di-gitignore
+img/kNN/pNNN.jpg      semua gambar (senior dan eksternal), publik
 data-private/tambahan/kNN.json  bagian tambahan belum ditinjau, di-gitignore
-slides-private/pNNN.jpg         semua slide asli, di-gitignore
+slides/pNNN.jpg                 semua slide asli, publik
 data/cases/index.js   window.CASE_FILES = ["k01", ...]
 data/cases/kNN.js     satu kasus per file
 img/kNN/pNNN.jpg      gambar senior yang dirujuk, lebar maks 1280
@@ -87,7 +87,7 @@ source/               di-gitignore
     // bagian susunan ulang: sumberHal: [27, 28]
     isi: "teks lengkap, markdown ringan (baris, '- ' bullet 2 tingkat, **tebal**, tabel pipa)",
     poin: [{ id: "p1", t: "Poin checklist", q: "Dosis amlodipin?", jenis: "dosis" }],
-    gambar: [{ src: "img-private/k02/p025.jpg", asal: "eksternal", ket: "Algoritma …" }], // "senior" → img/
+    gambar: [{ src: "img/k02/p025.jpg", asal: "eksternal", ket: "Algoritma …" }], // asal hanya dicatat
     catatan: ""                     // typo/kejanggalan; isi TIDAK diubah
   }]
 });

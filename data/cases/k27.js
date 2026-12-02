@@ -227,7 +227,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k27/p452.jpg",
+     "src": "img/k27/p452.jpg",
      "asal": "eksternal",
      "ket": "CT scan kepala"
     }
@@ -282,17 +282,17 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k27/p453.jpg",
+     "src": "img/k27/p453.jpg",
      "asal": "eksternal",
      "ket": "Analisis CSS"
     },
     {
-     "src": "img-private/k27/p455.jpg",
+     "src": "img/k27/p455.jpg",
      "asal": "eksternal",
      "ket": "DD infeksi SSP"
     },
     {
-     "src": "img-private/k27/p456.jpg",
+     "src": "img/k27/p456.jpg",
      "asal": "eksternal",
      "ket": "Bagan infeksi otak"
     }
@@ -344,7 +344,13 @@
      "t": "DD: ensefalitis virus/bakteri, meningitis bakterial"
     }
    ],
-   "gambar": [],
+   "gambar": [
+    {
+     "src": "img/k27/p458.jpg",
+     "asal": "eksternal",
+     "ket": "Epidemiologi infeksi otak di Indonesia"
+    }
+   ],
    "catatan": ""
   },
   {

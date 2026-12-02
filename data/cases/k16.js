@@ -103,7 +103,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k16/p248.jpg",
+     "src": "img/k16/p248.jpg",
      "asal": "eksternal",
      "ket": "Definisi hasil pengobatan TB"
     }
@@ -167,12 +167,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k16/p249.jpg",
+     "src": "img/k16/p249.jpg",
      "asal": "eksternal",
      "ket": "Skoring TB anak"
     },
     {
-     "src": "img-private/k16/p252.jpg",
+     "src": "img/k16/p252.jpg",
      "asal": "eksternal",
      "ket": "Alur diagnosis TB anak"
     }
@@ -276,7 +276,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k16/p251.jpg",
+     "src": "img/k16/p251.jpg",
      "asal": "eksternal",
      "ket": "Alur diagnosis TB dan foto toraks"
     }
@@ -405,12 +405,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k16/p254.jpg",
+     "src": "img/k16/p254.jpg",
      "asal": "eksternal",
      "ket": "Dosis OAT dan KDT kategori 1"
     },
     {
-     "src": "img-private/k16/p255.jpg",
+     "src": "img/k16/p255.jpg",
      "asal": "eksternal",
      "ket": "KDT kategori 2"
     }
@@ -469,12 +469,12 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k16/p256.jpg",
+     "src": "img/k16/p256.jpg",
      "asal": "eksternal",
      "ket": "Efek samping mayor"
     },
     {
-     "src": "img-private/k16/p257.jpg",
+     "src": "img/k16/p257.jpg",
      "asal": "eksternal",
      "ket": "Efek samping minor"
     }
@@ -529,7 +529,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k16/p259.jpg",
+     "src": "img/k16/p259.jpg",
      "asal": "eksternal",
      "ket": "Standar TB-HIV"
     }
@@ -634,7 +634,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k16/p263.jpg",
+     "src": "img/k16/p263.jpg",
      "asal": "eksternal",
      "ket": "Pemantauan dahak"
     }

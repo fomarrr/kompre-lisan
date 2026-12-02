@@ -43,7 +43,7 @@ export function parseSpec(teks) {
       b.poin.push(p);
     } else if ((m = baris.match(/^%([se]) (\d+) (.+)$/))) {
       const asal = m[1] === "s" ? "senior" : "eksternal";
-      b.gambar.push({ src: `${asal === "senior" ? "img" : "img-private"}/${meta.id.trim()}/p${pad(m[2])}.jpg`, asal, ket: m[3].trim() });
+      b.gambar.push({ src: `img/${meta.id.trim()}/p${pad(m[2])}.jpg`, asal, ket: m[3].trim() });
     } else if (baris.startsWith("!")) {
       b.catatan = (b.catatan + " " + baris.slice(1)).trim();
     } else {
@@ -93,10 +93,10 @@ export function tulisKasus(root, spec) {
     fs.writeFileSync(filePrivat, JSON.stringify({ id: spec.id, bagian: privat }, null, 1) + "\n");
   } else fs.rmSync(filePrivat, { force: true });
 
-  for (const d of ["img", "img-private"]) fs.rmSync(path.join(root, d, spec.id), { recursive: true, force: true });
+  for (const d of ["img"]) fs.rmSync(path.join(root, d, spec.id), { recursive: true, force: true });
   for (const g of bagian.flatMap((b) => b.gambar)) {
     fs.mkdirSync(path.join(root, path.dirname(g.src)), { recursive: true });
-    fs.copyFileSync(path.join(root, "slides-private", path.basename(g.src)), path.join(root, g.src));
+    fs.copyFileSync(path.join(root, "slides", path.basename(g.src)), path.join(root, g.src));
   }
 
   const ids = fs.readdirSync(path.join(root, "data/cases")).filter((f) => /^k\d+\.js$/.test(f)).map((f) => f.slice(0, -3)).sort();

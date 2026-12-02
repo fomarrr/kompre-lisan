@@ -69,7 +69,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k24/p376.jpg",
+     "src": "img/k24/p376.jpg",
      "asal": "eksternal",
      "ket": "Pediatric assessment triangle"
     }
@@ -174,7 +174,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k24/p377.jpg",
+     "src": "img/k24/p377.jpg",
      "asal": "eksternal",
      "ket": "Algoritma kejang akut"
     }
@@ -338,7 +338,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k24/p384.jpg",
+     "src": "img/k24/p384.jpg",
      "asal": "eksternal",
      "ket": "Indikasi pungsi lumbal dan EEG"
     }
@@ -397,7 +397,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k24/p393.jpg",
+     "src": "img/k24/p393.jpg",
      "asal": "eksternal",
      "ket": "Definisi dan klasifikasi"
     }
@@ -475,7 +475,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k24/p385.jpg",
+     "src": "img/k24/p385.jpg",
      "asal": "eksternal",
      "ket": "Obat saat demam"
     }
@@ -521,7 +521,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k24/p388.jpg",
+     "src": "img/k24/p388.jpg",
      "asal": "eksternal",
      "ket": "Indikasi rawat dan ICU"
     }
@@ -555,7 +555,13 @@
      "t": "Identitas dokter dan SIP"
     }
    ],
-   "gambar": [],
+   "gambar": [
+    {
+     "src": "img/k24/p392.jpg",
+     "asal": "senior",
+     "ket": "Contoh resep pulang"
+    }
+   ],
    "catatan": "Dosis 5 mg ditulis di resep, padahal BB 12 kg (aturan 10 mg untuk ≥ 12 kg)."
   },
   {
@@ -610,7 +616,7 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k24/p390.jpg",
+     "src": "img/k24/p390.jpg",
      "asal": "eksternal",
      "ket": "Edukasi di rumah"
     }

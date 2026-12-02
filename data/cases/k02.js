@@ -550,17 +550,17 @@
    ],
    "gambar": [
     {
-     "src": "img-private/k02/p028.jpg",
+     "src": "img/k02/p028.jpg",
      "asal": "eksternal",
      "ket": "Bagan SCORE risiko kardiovaskular 10 tahun"
     },
     {
-     "src": "img-private/k02/p029.jpg",
+     "src": "img/k02/p029.jpg",
      "asal": "eksternal",
      "ket": "Algoritma terapi hipertensi"
     },
     {
-     "src": "img-private/k02/p031.jpg",
+     "src": "img/k02/p031.jpg",
      "asal": "eksternal",
      "ket": "Tabel intensitas statin"
     }
