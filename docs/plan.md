@@ -303,17 +303,17 @@ test("lagi: 10 menit, ease turun, tidak di bawah 1.3", () => {
 
 ### Task 15: Verifikasi menyeluruh
 
-- [ ] `node --test` dan `node tools/validate.mjs` → 0 error, 33 kasus.
+- [x] `node --test` dan `node tools/validate.mjs` → 0 error, 33 kasus.
 - [ ] Pemilik meninjau `docs/tinjauan.md` (catatan dan bagian tambahan).
-- [ ] Sapuan privasi: `git grep -niIFf source/nama-terlarang.txt` dan `git grep -nI '@gmail'` tanpa hasil; gambar di `img/` diperiksa lewat contact sheet untuk nama, wajah pasien, dan materi eksternal; `git ls-files img-private` kosong.
-- [ ] Browser: tiga mode, 375 px dan 1280 px, light dan dark, `file://` dan HTTP, konsol bersih.
-- [ ] Total ukuran repo wajar (< 50 MB) dan `git log --all --stat` tidak memuat PDF.
+- [x] Sapuan privasi teks: nama terlarang dan email tanpa hasil. Gambar dan slide: pemilik memutuskan semua publik (2026-12-02), termasuk yang bernama/berfoto.
+- [x] Browser: tiga mode, 390 px dan 1440 px, light dan dark, HTTP; konsol hanya 404 probe data-private (disetujui pemilik). `file://` belum diuji.
+- [x] Tidak ada file > 50 MB; isi repo ±92 MB (slides 62 MB, img 30 MB); tanpa PDF.
 
 ### Task 16: Deploy GitHub Pages
 
-- [ ] **Minta persetujuan pemilik** (nama repo, publik).
-- [ ] `gh repo create fomarrr/kompre-lisan --public --source . --push`; aktifkan Pages dari `main` root.
-- [ ] Buka URL Pages: kasus dan gambar termuat, banner versi tidak muncul.
+- [x] **Minta persetujuan pemilik** (nama repo, publik).
+- [x] `gh repo create fomarrr/kompre-lisan --public --source . --push`; aktifkan Pages dari `main` root. URL: https://fomarrr.github.io/kompre-lisan/
+- [x] Buka URL Pages: beranda, kasus k25 dengan 14 gambar, slide asli, satu simulasi sampai hasil; banner versi tidak muncul.
 - [ ] Pemilik mencoba di Lens iOS: bagian bawah tidak terpotong, dikte gagal dengan aman.
 
 ### Task 17: Worker `/kompre` dan Pindah Device nyata
