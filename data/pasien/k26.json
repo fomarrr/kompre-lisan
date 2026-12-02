@@ -1,0 +1,635 @@
+{
+ "id": "k26",
+ "setting": "puskesmas",
+ "akut": true,
+ "keterangan": "UGD puskesmas 24 jam; tersedia epinefrin, cairan infus, oksigen. Pemeriksaan alergi harus dirujuk.",
+ "identitas": "An. R, perempuan, 8 tahun (diantar ibu)",
+ "keluhan": "Bengkak seluruh tubuh, kelopak mata, dan bibir 30 menit setelah makan udang",
+ "pembuka": "Dok, anak saya bengkak semua habis makan udang, bibirnya tebal, katanya sesak.",
+ "anamnesis": [
+  {
+   "id": "a-paparan",
+   "grup": "Keluhan utama",
+   "tanya": "Makan apa dan kapan? Gejalanya mulai bagaimana?",
+   "jawab": "Makan udang goreng di acara keluarga, setengah jam lalu. Lalu gatal, bentol-bentol, mata dan bibir bengkak.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-serangga",
+   "grup": "Keluhan utama",
+   "tanya": "Ada digigit serangga atau minum obat sebelum bengkak?",
+   "jawab": "Tidak ada, Dok. Cuma makan udang.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1",
+    "diagnosis/c2"
+   ]
+  },
+  {
+   "id": "a-organ",
+   "grup": "Keluhan penyerta",
+   "tanya": "Suaranya serak? Sesak? Pernah pingsan, muntah, atau sakit perut?",
+   "jawab": "Suaranya biasa. Agak sesak, tadi lemas seperti mau pingsan. Tidak muntah.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-demam",
+   "grup": "Keluhan penyerta",
+   "tanya": "Ada demam beberapa hari ini?",
+   "jawab": "Tidak ada, Dok.",
+   "kunci": false
+  },
+  {
+   "id": "a-bak",
+   "grup": "Keluhan penyerta",
+   "tanya": "Kencingnya berkurang atau berbusa akhir-akhir ini?",
+   "jawab": "Tidak, Dok, biasa saja.",
+   "kunci": false
+  },
+  {
+   "id": "a-alergi",
+   "grup": "Riwayat penyakit dahulu",
+   "tanya": "Pernah alergi, asma, atau kejadian seperti ini sebelumnya?",
+   "jawab": "Dulu pernah gatal-gatal setelah makan kepiting, tapi tidak separah ini. Asma tidak ada.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-imun",
+   "grup": "Riwayat penyakit dahulu",
+   "tanya": "Imunisasinya lengkap?",
+   "jawab": "Lengkap, Dok.",
+   "kunci": false
+  },
+  {
+   "id": "a-obat",
+   "grup": "Obat dan keluarga",
+   "tanya": "Sudah diberi obat apa? Ada keluarga yang alergi atau asma?",
+   "jawab": "Belum dikasih apa-apa, langsung kami bawa ke sini. Ayahnya alergi makanan laut.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  {
+   "id": "a-sekolah",
+   "grup": "Sosial",
+   "tanya": "Kelas berapa dan sering jajan di sekolah?",
+   "jawab": "Kelas 2 SD, Dok. Jajan di kantin sekolah.",
+   "kunci": false
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-pat",
+   "grup": "Penilaian awal",
+   "nama": "Penilaian awal (PAT)",
+   "temuan": "Appearance: sadar, gelisah, menangis, suara tidak serak. Work of breathing: napas cepat, retraksi ringan, tidak ada stridor atau mengi. Circulation: kulit pucat, mottling di tungkai.",
+   "kunci": true,
+   "segmen": [
+    "awal/c1",
+    "awal/c2"
+   ],
+   "alasan": "Nilai PAT sambil menghentikan paparan dan mengangkat tungkai (slide)."
+  },
+  {
+   "id": "f-a",
+   "grup": "Survei primer",
+   "nama": "Airway",
+   "temuan": "Jalan napas bebas, tidak serak, tidak ada stridor. Bibir bengkak.",
+   "kunci": true,
+   "segmen": [
+    "awal/c3"
+   ]
+  },
+  {
+   "id": "f-b",
+   "grup": "Survei primer",
+   "nama": "Breathing",
+   "temuan": "Napas 30 x/menit, retraksi ringan, vesikuler tanpa mengi, SpO2 94%.",
+   "kunci": true,
+   "segmen": [
+    "awal/c3"
+   ]
+  },
+  {
+   "id": "f-c",
+   "grup": "Survei primer",
+   "nama": "Circulation",
+   "temuan": "TD 90/60, nadi 120, napas 30. Nadi teraba lemah, akral dingin, CRT 3 detik.",
+   "kunci": true,
+   "segmen": [
+    "awal/c3"
+   ]
+  },
+  {
+   "id": "f-bb",
+   "grup": "Umum",
+   "nama": "Berat badan",
+   "temuan": "BB 25 kg.",
+   "kunci": true,
+   "segmen": [
+    "awal/c3"
+   ],
+   "alasan": "Dosis epinefrin, cairan, dan antihistamin dihitung per kg."
+  },
+  {
+   "id": "f-kulit",
+   "grup": "Kulit",
+   "nama": "Kulit",
+   "temuan": "Urtikaria luas di badan dan ekstremitas; angioedema kelopak mata dan bibir.",
+   "kunci": true,
+   "segmen": [
+    "awal/c2",
+    "diagnosis/c3"
+   ]
+  },
+  {
+   "id": "f-abd",
+   "grup": "Abdomen",
+   "nama": "Abdomen",
+   "temuan": "Datar, supel, bising usus normal.",
+   "kunci": false
+  },
+  {
+   "id": "f-edema",
+   "grup": "Ekstremitas",
+   "nama": "Edema tungkai",
+   "temuan": "Tidak ada edema pitting di tungkai.",
+   "kunci": false
+  }
+ ],
+ "pp": [
+  {
+   "id": "spt",
+   "tes": "Skin prick test (rujuk Sp. kulit)",
+   "tersedia": false,
+   "waktuMenit": 60,
+   "hasil": "Positif untuk udang dan kepiting.",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "ige",
+   "tes": "IgE spesifik",
+   "tersedia": false,
+   "waktuMenit": 1440,
+   "hasil": "IgE spesifik udang meningkat.",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  {
+   "id": "dpl",
+   "tes": "Darah perifer lengkap",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Hb 12,4; Ht 37; leukosit 9.800; eosinofil 6%; trombosit 290.000",
+   "kunci": false,
+   "alasan": "Tidak mengubah tata laksana akut; epinefrin tidak boleh ditunda."
+  },
+  {
+   "id": "triptase",
+   "tes": "Triptase serum",
+   "tersedia": false,
+   "waktuMenit": 1440,
+   "hasil": "Meningkat.",
+   "kunci": false,
+   "alasan": "Tidak ada di kunci slide dan tidak tersedia; diagnosis anafilaksis bersifat klinis."
+  },
+  {
+   "id": "urin",
+   "tes": "Urinalisis",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Protein negatif.",
+   "kunci": false,
+   "alasan": "Bengkak muncul mendadak setelah makan udang dengan urtikaria; bukan sindrom nefrotik."
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "stop",
+   "nama": "Hentikan paparan alergen",
+   "jenis": "prosedur",
+   "dosisOpsi": [],
+   "nilai": "benar",
+   "alasan": "Stop antigen adalah langkah pertama (slide).",
+   "segmen": [
+    "awal/c1"
+   ]
+  },
+  {
+   "id": "posisi",
+   "nama": "Baringkan dan angkat tungkai (Trendelenburg)",
+   "jenis": "prosedur",
+   "dosisOpsi": [],
+   "nilai": "benar",
+   "alasan": "Posisi Trendelenburg pada syok (slide).",
+   "segmen": [
+    "awal/c1",
+    "lengkap/c1"
+   ]
+  },
+  {
+   "id": "epi",
+   "nama": "Epinefrin 1:1000 IM",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "0,01 mg/kg/kali, maks 0,3 mg, IM",
+     "benar": true,
+     "label": "0,25 mg (0,25 mL) IM paha anterolateral"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "0,25 mg IV bolus cepat"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "1 mg IM"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "0,25 mg SC lengan atas"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Lini pertama: 0,01 mg/kg, maks 0,3 mg, IM paha anterolateral; boleh diulang tiap 10–15 menit (slide).",
+   "segmen": [
+    "emergensi/c1"
+   ]
+  },
+  {
+   "id": "o2",
+   "nama": "Oksigen 6–8 L/menit",
+   "jenis": "prosedur",
+   "dosisOpsi": [],
+   "nilai": "benar",
+   "alasan": "Oksigen 6–8 L/menit (slide).",
+   "segmen": [
+    "lengkap/c1"
+   ]
+  },
+  {
+   "id": "cairan",
+   "nama": "Kristaloid IV",
+   "jenis": "cairan",
+   "dosisOpsi": [
+    {
+     "teks": "20 mL/kg dalam 1 jam",
+     "benar": true,
+     "label": "500 mL (20 mL/kg) dalam 1 jam"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "250 mL (10 mL/kg) dalam 8 jam"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "1.500 mL diguyur dalam 5 menit"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "IV line dan kristaloid 20 mL/kg dalam 1 jam (slide).",
+   "segmen": [
+    "emergensi/c2"
+   ]
+  },
+  {
+   "id": "difen",
+   "nama": "Difenhidramin IM",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "1–2 mg/kg/kali, maks 50 mg IM",
+     "benar": true,
+     "label": "25–50 mg IM (1–2 mg/kg)"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "5 mg IM"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "100 mg IV"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Antihistamin 1–2 mg/kg, maks 50 mg (slide).",
+   "segmen": [
+    "emergensi/c3"
+   ]
+  },
+  {
+   "id": "mp",
+   "nama": "Metilprednisolon IV",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "1–2 mg/kg maks 125 mg IV",
+     "benar": true,
+     "label": "25–50 mg IV (1–2 mg/kg)"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "500 mg IV"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "5 mg oral"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Mencegah reaksi bifasik: 1–2 mg/kg, maks 125 mg (slide).",
+   "segmen": [
+    "lengkap/c2"
+   ]
+  },
+  {
+   "id": "duduk",
+   "nama": "Dudukkan atau berdirikan pasien",
+   "jenis": "prosedur",
+   "dosisOpsi": [],
+   "nilai": "berbahaya",
+   "alasan": "Pada syok anafilaksis posisi tegak dapat memicu henti jantung; berbaringkan dan angkat tungkai (slide)."
+  },
+  {
+   "id": "steroidsaja",
+   "nama": "Kortikosteroid saja tanpa epinefrin",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "salah",
+   "alasan": "Steroid bekerja lambat dan bukan lini pertama; epinefrin IM adalah lini pertama (slide)."
+  },
+  {
+   "id": "amox",
+   "nama": "Amoksisilin oral",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "salah",
+   "alasan": "Tidak ada infeksi; antibiotik justru dapat menjadi pencetus alergi."
+  },
+  {
+   "id": "salbu",
+   "nama": "Salbutamol nebulisasi",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "netral",
+   "alasan": "Diberikan bila ada bronkospasme; pasien ini tidak mengi."
+  },
+  {
+   "id": "dopamin",
+   "nama": "Dopamin drip",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "netral",
+   "alasan": "Hanya bila hipotensi menetap setelah epinefrin dan cairan (slide)."
+  },
+  {
+   "id": "ranitidin",
+   "nama": "Ranitidin",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "netral",
+   "alasan": "Untuk gejala gastrointestinal; pasien ini tidak muntah atau nyeri perut."
+  }
+ ],
+ "status": [
+  {
+   "id": "awal",
+   "vital": {
+    "td": "90/60",
+    "nadi": 120,
+    "napas": 30,
+    "suhu": 36.8,
+    "spo2": 94
+   },
+   "deskripsi": "Gelisah, gatal, urtikaria luas, bibir dan kelopak mata bengkak. Akral dingin.",
+   "transisi": [
+    {
+     "ke": "membaik",
+     "dengan": [
+      "epi",
+      "cairan"
+     ]
+    },
+    {
+     "ke": "sebagian",
+     "dengan": [
+      "epi"
+     ]
+    },
+    {
+     "ke": "berat",
+     "menit": 10,
+     "tanpa": [
+      "epi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sebagian",
+   "vital": {
+    "td": "96/62",
+    "nadi": 110,
+    "napas": 26,
+    "suhu": 36.8,
+    "spo2": 96
+   },
+   "deskripsi": "Setelah epinefrin bengkak mulai berkurang, tetapi akral masih dingin dan nadi cepat.",
+   "transisi": [
+    {
+     "ke": "membaik",
+     "dengan": [
+      "cairan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "berat",
+   "vital": {
+    "td": "70/40",
+    "nadi": 150,
+    "napas": 38,
+    "suhu": 36.6,
+    "spo2": 88
+   },
+   "deskripsi": "Suara mulai serak, stridor, sangat lemas. Nadi cepat dan lemah.",
+   "transisi": [
+    {
+     "ke": "membaik",
+     "dengan": [
+      "epi",
+      "cairan"
+     ]
+    },
+    {
+     "ke": "sebagian",
+     "dengan": [
+      "epi"
+     ]
+    },
+    {
+     "ke": "henti",
+     "menit": 25,
+     "tanpa": [
+      "epi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "membaik",
+   "akhir": true,
+   "vital": {
+    "td": "104/68",
+    "nadi": 98,
+    "napas": 22,
+    "suhu": 36.8,
+    "spo2": 98
+   },
+   "deskripsi": "Hemodinamik pulih, bengkak dan urtikaria berkurang. Perlu observasi reaksi bifasik.",
+   "transisi": []
+  },
+  {
+   "id": "henti",
+   "akhir": true,
+   "vital": {
+    "td": "–",
+    "nadi": 0,
+    "napas": 0,
+    "suhu": 36.2,
+    "spo2": 70
+   },
+   "deskripsi": "Henti napas dan nadi tidak teraba. Epinefrin terlambat.",
+   "transisi": []
+  }
+ ],
+ "diagnosis": {
+  "kerja": "Syok anafilaksis et causa udang",
+  "sinonim": [
+   "Syok anafilaksis",
+   "Syok anafilaktik",
+   "Syok anafilaksis karena udang",
+   "Syok anafilaksis ec udang",
+   "Anaphylactic shock"
+  ],
+  "dd": [
+   "Urtikaria akut dengan angioedema",
+   "Asma eksaserbasi akut"
+  ],
+  "pengecoh": [
+   "Sindrom nefrotik",
+   "Keracunan makanan",
+   "Gagal jantung akut"
+  ],
+  "segmen": [
+   "diagnosis/c1",
+   "diagnosis/c3",
+   "diagnosis/c4",
+   "diagnosis/c5"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "Jelaskan penyakit dan komplikasinya, termasuk sesak",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Hindari udang dan makanan laut pencetus",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e3",
+   "teks": "Dampingi anak saat olahraga",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "e4",
+   "teks": "Kenali tanda anafilaksis dan pertolongan awalnya",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ]
+  },
+  {
+   "id": "e5",
+   "teks": "Alergi akan hilang sendiri, boleh makan udang lagi minggu depan",
+   "kunci": false
+  },
+  {
+   "id": "e6",
+   "teks": "Bila bengkak lagi cukup diolesi minyak kayu putih",
+   "kunci": false
+  }
+ ],
+ "disposisi": {
+  "benar": "rawat",
+  "alasanOpsi": [
+   {
+    "teks": "Observasi 12–24 jam karena ada gangguan sirkulasi (risiko reaksi bifasik)",
+    "benar": true
+   },
+   {
+    "teks": "Pulang setelah bengkak berkurang",
+    "benar": false
+   },
+   {
+    "teks": "Observasi 1 jam lalu pulang",
+    "benar": false
+   },
+   {
+    "teks": "Rujuk segera untuk skin prick test",
+    "benar": false
+   }
+  ]
+ },
+ "targetWaktu": [
+  {
+   "id": "t-epi",
+   "label": "Epinefrin IM ≤ 5 menit",
+   "jenis": "tindakan",
+   "ref": "epi",
+   "menit": 5
+  }
+ ],
+ "catatan": [
+  "Dosis dalam sediaan difenhidramin ditulis 10 mg/mL.",
+  "Slide lain menulis epinefrin tiap 5–15 menit, dewasa maks 0,5 mL, dan bolus cairan diulang sampai total 60 mL/kg.",
+  "Dosis maksimal ranitidin ditulis '50 cc'; salbutamol dalam 4 mL diberi tanda tanya di sumber."
+ ]
+}
