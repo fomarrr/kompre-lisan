@@ -593,3 +593,22 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Penyakit utama
 <!-- /k28 -->
+
+<!-- k29 -->
+### k29: Laki-laki 29 tahun, mata merah sejak 2 bulan
+
+36 segmen, 1 baris temuan.
+
+- **anamnesis**: Karakteristik mata merah (+temuan) · Faktor risiko · Riwayat penyakit dan keluarga · Riwayat sosial dan pekerjaan
+  - "Data pasien" (kedua mata, perih, membaik saat libur, las tanpa APD, bahan kimia) → temuan Karakteristik mata merah.
+  - ⚠ Pertanyaan sumber "Data apa yang diperoleh?", tetapi mengikuti aturan, jawaban pasien tetap temuan.
+- **pf**: Tekanan darah · Fungsi visual dan gerak bola mata · Palpebra · Konjungtiva · Segmen anterior lain
+  - ⚠ Baris visus–gerak bola mata dan kornea–lensa diakhiri hasil "normal"; tidak bisa dipisah tanpa mengubah teks, jadi tetap kunci.
+- **pp**: Bila curiga infeksi konjungtiva · Uji mata kering · Pewarnaan permukaan mata · Membedakan episkleritis dan skleritis · Pencitraan
+- **diagnosis**: Diagnosis utama · Diagnosis banding
+- **tatalaksana**: Bila gatal dominan · Bakteri · Virus · Alergi · Gonore · Terapi suportif
+- **edukasi**: Kebiasaan menyentuh mata · Kontrol · APD dan pencegahan penularan
+- **pencegahan**: Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Penyakit utama
+<!-- /k29 -->

@@ -82,7 +82,45 @@
      "ket": "Gejala pembeda mata merah visus normal"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Karakteristik mata merah",
+     "isi": `**Pembeda**: merah merata (DES, xeroftalmia, konjungtivitis) atau lokal (skleritis, episkleritis, perdarahan subkonjungtiva, pterigium, pinguekulitis); waktu (pagi: blefaritis; malam: skleritis; musiman/terus: alergi); bengkak kelopak; nyeri; sekret (purulen: bakteri; cair: virus; mukoid: alergi; kering: DES); berpasir`,
+     "poin": [
+      "p1",
+      "p2",
+      "p4",
+      "p5"
+     ],
+     "temuan": "**Data pasien**: merah kedua mata; gatal dan perih (dominan perih); membaik saat libur; tidak demam; bekerja di bagian las, APD jarang, sering kontak bahan kimia dan asap timah, memakai cairan pembersih; visus tidak turun"
+    },
+    {
+     "id": "c2",
+     "label": "Faktor risiko",
+     "isi": `**Faktor risiko**: lensa kontak, kontak penderita, pengencer darah/steroid, merokok, batuk keras, trauma, UV`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Riwayat penyakit dan keluarga",
+     "isi": `**RPD/RPK**: berulang, autoimun, dermatitis atopik/seboroik, nutrisi, HT; pterigium, atopi keluarga`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Riwayat sosial dan pekerjaan",
+     "isi": `**Sosial**: pekerjaan, BPJS, ras, menikah, lingkungan`,
+     "poin": [
+      "p3"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -139,7 +177,50 @@
      "ket": "Pemeriksaan fisis mata"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Tekanan darah",
+     "isi": `- Tekanan darah (perdarahan subkonjungtiva)`,
+     "poin": []
+    },
+    {
+     "id": "c2",
+     "label": "Fungsi visual dan gerak bola mata",
+     "isi": `- Visus (Snellen), TIO, lapang pandang, kedudukan (Hirschberg), gerak bola mata: normal`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Palpebra",
+     "isi": `- Palpebra: edema (konjungtivitis, blefaritis), entropion, trikiasis`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Konjungtiva",
+     "isi": `- Konjungtiva (inspeksi dan eversi): injeksi konjungtiva (konjungtivitis), siliar (skleritis, episkleritis), folikel (bakteri, virus), pseudomembran (difteri/adenovirus), cobblestone (alergi)`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Segmen anterior lain",
+     "isi": `- Kornea, bilik mata depan, iris/pupil, lensa: normal`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -192,7 +273,50 @@
      "ket": "Penunjang mata merah"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Bila curiga infeksi konjungtiva",
+     "isi": `- Konjungtivitis: swab konjungtiva`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Uji mata kering",
+     "isi": `- DES: Schirmer I (< 10 mm/5 menit abnormal), Schirmer II (< 5 mm defisiensi), TBUT (< 10 detik: musin), kompres MGD (lipid)`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Pewarnaan permukaan mata",
+     "isi": `- Xeroftalmia: rose bengal`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Membedakan episkleritis dan skleritis",
+     "isi": `- Fenilefrin 10%: injeksi hilang → episkleritis; menetap → skleritis`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Pencitraan",
+     "isi": `- Skleritis posterior: USG`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -215,7 +339,26 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- Konjungtivitis ec infeksi dd/ non-infeksi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Diagnosis banding",
+     "isi": `- DD: benda asing, trauma kimia`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -278,7 +421,61 @@
     }
    ],
    "gambar": [],
-   "catatan": "Penulis menyatakan sumber tidak lengkap dan bagian ini disusun dengan perkiraan. Steroid tetes dicantumkan juga untuk etiologi virus. Cetirizine + fluorometolon untuk virus berasal dari slide lain kasus ini."
+   "catatan": "Penulis menyatakan sumber tidak lengkap dan bagian ini disusun dengan perkiraan. Steroid tetes dicantumkan juga untuk etiologi virus. Cetirizine + fluorometolon untuk virus berasal dari slide lain kasus ini.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Bila gatal dominan",
+     "isi": `- Gatal dominan: antihistamin dahulu`,
+     "poin": [],
+     "catatan": "Penulis menyatakan sumber tidak lengkap dan bagian ini disusun dengan perkiraan."
+    },
+    {
+     "id": "c2",
+     "label": "Bakteri",
+     "isi": `- Bakteri: ofloksasin tetes 0,3% 4 x 1 tetes (10 hari) + kloramfenikol salep 1% malam`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Virus",
+     "isi": `- Virus: kompres hangat; asiklovir salep 3% 5x/hari 10 hari bila HSV; cetirizine 10 mg + fluorometolon 0,1% 2 x 1 tetes`,
+     "poin": [
+      "p3",
+      "p8"
+     ],
+     "catatan": "Steroid tetes dicantumkan juga untuk etiologi virus. Cetirizine + fluorometolon untuk virus berasal dari slide lain kasus ini."
+    },
+    {
+     "id": "c4",
+     "label": "Alergi",
+     "isi": `- Alergi: cetirizine 10 mg; fluorometolon 0,1% 2 x 1 tetes 2 minggu; kompres dingin`,
+     "poin": [
+      "p4",
+      "p5",
+      "p8"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Gonore",
+     "isi": `- Gonore: kloramfenikol tetes 1% tiap jam + suntikan 50.000 U/kg/hari sampai kuman negatif 3 hari berturut-turut`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Terapi suportif",
+     "isi": `- Air mata buatan`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -318,7 +515,36 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kebiasaan menyentuh mata",
+     "isi": `- Jangan mengucek mata; cuci tangan sebelum menyentuh mata`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kontrol",
+     "isi": `- Kontrol bila berulang`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "APD dan pencegahan penularan",
+     "isi": `- Pakai APD; jangan berbagi handuk; hindari alergen`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "pencegahan",
@@ -356,7 +582,49 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: PHBS`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: APD, tidak berbagi handuk, hindari alergen`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: obati sesuai etiologi, air mata buatan`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: tidak mengucek, cuci tangan, kontrol bila berulang`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: tidak ada`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   }
  ]
 });
