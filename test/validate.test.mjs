@@ -114,3 +114,16 @@ test("komponen: isi yang tidak sama dengan jawaban ditolak", () => {
   const c = kasusValid(); c.bagian.forEach(komp); c.bagian[0].komponen[0].isi = "isi lain";
   assert.match(run([c]).errors.join(), /anamnesis: gabungan isi komponen, temuan, dan temuanBagian tidak sama/);
 });
+
+test("validatePasien: file terdaftar dicek terhadap kasusnya; file tak terdaftar ditolak", async () => {
+  const { validatePasien } = await import("../tools/validate.mjs");
+  const r = fs.mkdtempSync(path.join(os.tmpdir(), "kompre-p-"));
+  fs.mkdirSync(path.join(r, "data/pasien"), { recursive: true });
+  fs.writeFileSync(path.join(r, "data/pasien/index.js"), 'window.PASIEN_FILES = ["k01"];\n');
+  assert.match(validatePasien(r, [kasusValid()]).errors.join(), /file tidak ada/);
+  fs.writeFileSync(path.join(r, "data/pasien/k01.json"), JSON.stringify({ id: "k01" }));
+  fs.writeFileSync(path.join(r, "data/pasien/k09.json"), "{}");
+  const e = validatePasien(r, [kasusValid()]).errors.join("\n");
+  assert.match(e, /pasien k01: field setting kosong/);
+  assert.match(e, /k09.json: tidak terdaftar/);
+});

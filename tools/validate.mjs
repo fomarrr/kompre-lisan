@@ -80,6 +80,31 @@ export function validateCases(cases, { root, files, namaTerlarang }) {
   return { errors, warnings };
 }
 
+// Mode Pasien files: data/pasien/index.js lists ids, each with data/pasien/<id>.json checked against its case
+const { cekPasien } = createRequire(import.meta.url)("../js/core.js");
+export function validatePasien(root, cases) {
+  const errors = [], warnings = [];
+  const idx = path.join(root, "data/pasien/index.js");
+  if (!fs.existsSync(idx)) return { errors, warnings };
+  const m = fs.readFileSync(idx, "utf8").match(/PASIEN_FILES\s*=\s*(\[[^\]]*\])/);
+  const ids = m ? JSON.parse(m[1]) : [];
+  for (const id of ids) {
+    const f = path.join(root, "data/pasien", `${id}.json`);
+    if (!fs.existsSync(f)) { errors.push(`pasien ${id}: file tidak ada`); continue; }
+    let p;
+    try { p = JSON.parse(fs.readFileSync(f, "utf8")); } catch (e) { errors.push(`pasien ${id}: JSON rusak: ${e.message}`); continue; }
+    if (p.id !== id) errors.push(`pasien ${id}: id di file ${p.id}`);
+    const r = cekPasien(p, cases.find((c) => c.id === id));
+    r.errors.forEach((x) => errors.push(`pasien ${id}: ${x}`));
+    r.warnings.forEach((x) => warnings.push(`pasien ${id}: ${x}`));
+    for (const g of [...(p.pf || []), ...(p.pp || [])].flatMap((x) => x.gambar || []))
+      if (!/^(img|slides)\//.test(g.src) || !fs.existsSync(path.join(root, g.src))) errors.push(`pasien ${id}: gambar tidak ada: ${g.src}`);
+  }
+  for (const f of fs.readdirSync(path.join(root, "data/pasien")).filter((f) => f.endsWith(".json")))
+    if (!ids.includes(f.slice(0, -5))) errors.push(`pasien ${f}: tidak terdaftar di data/pasien/index.js`);
+  return { errors, warnings };
+}
+
 // APP_VERSION, version.json and every ?v= must match (only once the app exists)
 export function versionErrors(root) {
   const html = path.join(root, "index.html");
@@ -106,7 +131,9 @@ function main() {
     : [];
   const { errors, warnings } = validateCases(cases, { root, files: window.CASE_FILES || [], namaTerlarang });
   if (!namaTerlarang.length) warnings.push("source/nama-terlarang.txt tidak ada: sapuan nama dilewati");
-  const all = [...loadErrors, ...errors, ...versionErrors(root)];
+  const ps = validatePasien(root, cases);
+  warnings.push(...ps.warnings);
+  const all = [...loadErrors, ...errors, ...ps.errors, ...versionErrors(root)];
   for (const w of warnings) console.log("peringatan: " + w);
   for (const e of all) console.log("ERROR: " + e);
   console.log(`${cases.length} kasus, ${all.length} error, ${warnings.length} peringatan`);
