@@ -553,3 +553,24 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Reaksi tanpa syok · Reaksi dengan syok
 <!-- /k26 -->
+
+<!-- k27 -->
+### k27: Laki-laki 37 tahun, bicara meracau sejak 2 hari
+
+46 segmen, 6 baris temuan.
+
+- **anamnesis**: Onset dan gejala neurologis · Gejala infeksi kronik · Riwayat penyakit dahulu dan keluarga · Sosial dan perilaku berisiko · temuanBagian 1 baris
+  - Baris "Hasil" (jawaban keluarga: melamun, sakit kepala 3 bulan, tidak tidur, ganja, perilaku seksual) → temuanBagian.
+- **pendekatan**: Onset akut menurut penyerta · Onset gradual · Tanpa lateralisasi dan metabolik · Infeksi SSP
+- **pf**: Kesadaran dan gizi (+temuan) · Tanda vital (+temuan) · Mata dan leher (+temuan) · Status generalis (+temuan) · Status psikiatri · Pemeriksaan neurologis (+temuan)
+  - Hasil PF pasien (GCS 8, suhu 39,5, kaku kuduk, Babinski +, hemiparesis kiri) → temuan; daftar status psikiatri tetap kunci.
+- **pp**: Laboratorium dasar · Serologi virus dan CD4 · Skrining infeksi paru · Pungsi lumbal · Pencitraan kepala · Serologi lanjutan
+  - ⚠ Baris pungsi lumbal memuat hasil "(hasil normal)"; tetap kunci.
+- **css**: Tekanan, warna, sel · Protein, glukosa, Gram · Ciri klinis
+- **diagnosis**: Diagnosis utama · Sindrom klinis · Penyakit penyerta · Diagnosis banding
+- **tatalaksana**: Sikap dan nonfarmakologis · Terapi fase akut · Rumatan · Profilaksis · Terapi tambahan
+- **skdi**: Penyakit utama
+- **edukasi** (tambahan, privat): Penyakit dan rujukan · Kepatuhan pengobatan · Konseling dan perilaku aman
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+<!-- /k27 -->

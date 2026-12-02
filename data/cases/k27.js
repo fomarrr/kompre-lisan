@@ -73,7 +73,46 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Onset dan gejala neurologis",
+     "isi": `- Onset perlahan/tiba-tiba, trauma, sakit kepala, demam, kejang (lokasi, frekuensi, lama, kesadaran), mual muntah, sering bingung, batuk pilek, kelemahan anggota gerak`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Gejala infeksi kronik",
+     "isi": `- Gejala HIV dan TB`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Riwayat penyakit dahulu dan keluarga",
+     "isi": `- RPD: serupa, BB turun mendadak, jantung, HT, stroke, bepergian, operasi, ginjal, hati, DM dan obatnya
+- RPK serupa`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Sosial dan perilaku berisiko",
+     "isi": `- Sosial: pekerjaan, bepergian, hewan peliharaan, jarum suntik bersama, seks berganti pasangan`,
+     "poin": [
+      "p6",
+      "p7"
+     ]
+    }
+   ],
+   "temuanBagian": "**Hasil**: suka melamun, sakit kepala sejak 3 bulan; 1 minggu tidak bisa tidur, mondar-mandir, teriak, seperti bicara dengan seseorang; pernah pakai ganja (berhenti 5 tahun lalu); sering berhubungan seksual berganti dengan mantan pacar dan pekerja seks"
   },
   {
    "id": "pendekatan",
@@ -128,7 +167,49 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Onset akut menurut penyerta",
+     "isi": `- Akut + thunderclap headache: SAH
+- Akut + defisit: vaskular
+- Akut + alkohol/narkotik: intoksikasi
+- Akut + trauma: EDH (lucid interval)`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Onset gradual",
+     "isi": `- Gradual + trauma: SDH; gradual: tumor, abses`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Tanpa lateralisasi dan metabolik",
+     "isi": `- Delirium tanpa lateralisasi: metabolik/infeksi
+- Metabolik: hipo/hiperglikemia, uremia, ensefalopati hepatik, hipo/hipernatremia`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Infeksi SSP",
+     "isi": `- Meningitis: demam, nyeri kepala, muntah, kaku leher
+- Ensefalitis: gangguan kesadaran dan perilaku, defisit fokal, kejang`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -177,7 +258,62 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kesadaran dan gizi",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- KU tidak sadar, GCS E2M4V2 (8); gizi cukup"
+    },
+    {
+     "id": "c2",
+     "label": "Tanda vital",
+     "isi": ``,
+     "poin": [
+      "p2"
+     ],
+     "temuan": "- TD, nadi, napas normal; suhu 39,5 °C"
+    },
+    {
+     "id": "c3",
+     "label": "Mata dan leher",
+     "isi": ``,
+     "poin": [
+      "p3"
+     ],
+     "temuan": "- Pupil isokor, konjungtiva anemis, refleks cahaya +; kaku kuduk"
+    },
+    {
+     "id": "c4",
+     "label": "Status generalis",
+     "isi": ``,
+     "poin": [],
+     "temuan": "- Jantung, paru, abdomen normal; akral hangat, CRT < 2 detik"
+    },
+    {
+     "id": "c5",
+     "label": "Status psikiatri",
+     "isi": `- Status psikiatri: penampilan, sikap, perilaku, mood, afek, bicara, proses dan isi pikir, persepsi, kognitif, insight`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Pemeriksaan neurologis",
+     "isi": ``,
+     "poin": [
+      "p5",
+      "p6",
+      "p7"
+     ],
+     "temuan": "- Nervus I–XII normal; refleks fisiologis meningkat; Babinski +; tonus hipertonus kiri; klonus −; motorik 5555/4444 (kanan/kiri); Laseque, Kernig −"
+    }
+   ]
   },
   {
    "id": "pp",
@@ -232,7 +368,57 @@
      "ket": "CT scan kepala"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Laboratorium dasar",
+     "isi": `- DPL (leukositosis, LED naik), GDS, elektrolit`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Serologi virus dan CD4",
+     "isi": `- Rapid test HIV, CD4`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Skrining infeksi paru",
+     "isi": `- Foto toraks, BTA/GeneXpert`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pungsi lumbal",
+     "isi": `- CSS: bila CD4 < 100 dengan curiga infeksi lain atau tidak membaik (hasil normal)`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Pencitraan kepala",
+     "isi": `- CT/MRI kepala: lesi ring enhancement dengan edema vasogenik → toksoplasma`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Serologi lanjutan",
+     "isi": `- Serologi anti-toxo: IgG negatif menyingkirkan diagnosis`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "css",
@@ -297,7 +483,41 @@
      "ket": "Bagan infeksi otak"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Tekanan, warna, sel",
+     "isi": `| | Bakteri | Virus | TB | Ensefalitis |
+| Tekanan | naik tinggi | normal/naik | naik | naik |
+| Warna | keruh | jernih | xantokrom | jernih |
+| Leukosit | > 1000 | 10–1000 | 500–1000 | 10–500 |
+| PMN/MN | PMN +++ | MN +++ | MN +++ | MN ++ |`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Protein, glukosa, Gram",
+     "isi": `| Protein | naik tinggi | normal/naik | naik | normal |
+| Glukosa | turun | normal | turun | normal |
+| Gram | positif | negatif | negatif | negatif |`,
+     "poin": []
+    },
+    {
+     "id": "c3",
+     "label": "Ciri klinis",
+     "isi": `- Meningitis TB: onset kronik, demam > 7 hari, perbaikan lambat, tuberkulostatik
+- Ensefalitis: akut, kejang umum/fokal, somnolen–sopor, perbaikan lambat
+- Ensefalopati: atasi penyakit primer (ekstra-SSP)`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -351,7 +571,43 @@
      "ket": "Epidemiologi infeksi otak di Indonesia"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- **Ensefalitis toksoplasma** pada HIV positif (reaktivasi infeksi kronik saat CD4 < 100)`,
+     "poin": [
+      "p1",
+      "p4"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Sindrom klinis",
+     "isi": `- Sindrom meningoensefalitis: nyeri kepala, hemiparesis, kejang, penurunan kesadaran`,
+     "poin": []
+    },
+    {
+     "id": "c3",
+     "label": "Penyakit penyerta",
+     "isi": `- HIV; TB paru`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Diagnosis banding",
+     "isi": `- DD: meningitis kriptokokus (nyeri kepala hebat, demam, TIK naik, papiledema, gangguan dengar; tinta India/kultur +); meningitis TB (BTA/kultur CSS; probable: CSS abnormal + TB paru aktif); ensefalitis virus; ensefalitis bakterial; meningitis bakterial`,
+     "poin": [
+      "p5",
+      "p6",
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -413,7 +669,53 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Sikap dan nonfarmakologis",
+     "isi": `**Sikap**: perkenalan, informed consent, cuci tangan, periksa
+**Nonfarmakologis**: oksigen, rawat inap`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Terapi fase akut",
+     "isi": `**Akut**: pirimetamin loading 200 mg lalu 2 x 25 mg (BB < 50 kg) atau 3 x 25 mg (> 50 kg) PO; klindamisin 4 x 600 mg PO; leukovorin 10–20 mg/hari`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Rumatan",
+     "isi": `**Rumatan**: setengah dosis akut sampai CD4 > 200 dalam 6 bulan`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Profilaksis",
+     "isi": `**Profilaksis**: TMP-SMX 960 mg/hari bila CD4 < 100`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Terapi tambahan",
+     "isi": `**Lain**: kortikosteroid pada lesi fokal dengan edema/herniasi; simtomatik (antikonvulsan, manitol)`,
+     "poin": [
+      "p7",
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "skdi",
@@ -432,7 +734,17 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyakit utama",
+     "isi": `- Ensefalitis toksoplasma: SKDI 2 → rujuk`,
+     "poin": [
+      "p1"
+     ]
+    }
+   ]
   }
  ]
 });
