@@ -59,7 +59,31 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Langkah 1–2",
+     "isi": `1. Nutritional assessment (anamnesis, PF antropometri, lab bila gizi buruk)
+2. Requirement`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Langkah 3–5",
+     "isi": `3. Route of delivery
+4. Dietary regimen
+5. Monitoring dan evaluasi`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "anamnesis",
@@ -129,7 +153,83 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Identitas dan keluhan utama",
+     "isi": `- Identitas anak dan orang tua (pengetahuan orang tua penting)
+- Keluhan utama dan onset`,
+     "poin": []
+    },
+    {
+     "id": "c2",
+     "label": "Riwayat ASI",
+     "isi": `- ASI: sejak kapan, frekuensi, posisi, durasi, masalah; terputus-putus/mudah tertidur (tanda PJB); mastitis ibu, berapa lama berhenti, penggantinya`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Riwayat MPASI",
+     "isi": `- MPASI: mulai kapan, kepala sudah tegak, jenis, frekuensi, selingan, ASI masih diberikan`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Kesulitan makan",
+     "isi": `- Bedakan picky eater (berubah-ubah, perilaku) dan tidak bisa makan (muntah, tersedak, satu tekstur menetap; struktural/fungsional)
+- Muntah setelah minum susu (celah bibir); makan lama/diemut; bonding dan tanda lapar`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Susu formula",
+     "isi": `- Bila tidak ASI: alasan, merek susu formula, frekuensi dan volume`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Berat badan, BAK, BAB",
+     "isi": `- Berat sejak lahir; BAK dan BAB`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Tanda bahaya",
+     "isi": `- Red flags: demam lama, diare, batuk pilek, sesak, biru`,
+     "poin": [
+      "p8"
+     ]
+    },
+    {
+     "id": "c8",
+     "label": "Perkembangan",
+     "isi": `- Perkembangan (cek PrimaKu): gerak kasar belajar berdiri; halus memasukkan benda ke mulut, menggenggam; bicara mengulang bunyi, 2–3 suku kata`,
+     "poin": [
+      "p9"
+     ]
+    },
+    {
+     "id": "c9",
+     "label": "Riwayat penyakit, keluarga, sosial, imunisasi",
+     "isi": `- RPD (rawat, diare berulang, TB, kejang, PJB, trauma), RPK, saudara, sosial ekonomi, kehamilan-kelahiran, imunisasi, tumbuh kembang`,
+     "poin": [
+      "p10"
+     ]
+    }
+   ]
   },
   {
    "id": "asimpasi",
@@ -185,7 +285,35 @@
      "ket": "MPASI"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Prinsip ASI",
+     "isi": `**ASI**: inisiasi dini (< 1 hari), kolostrum (merangsang prolaktin, tinggi protein dan kekebalan); protein 0,9%, laktosa 7%, IgA; tiap 3 jam (8x/hari), 10–30 menit agar dapat fore milk dan hind milk; cukup bila BAK 6–8x/hari`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tanda lapar",
+     "isi": `**Tanda lapar**: awal: kepala bergerak, mulut membuka; berikutnya gelisah, meregang, tangan ke mulut; terakhir menangis (tenangkan dulu)`,
+     "poin": []
+    },
+    {
+     "id": "c3",
+     "label": "Prinsip MPASI",
+     "isi": `**MPASI**: bergizi seimbang; usia 6 bulan umumnya, 4 bulan bila malnutrisi; kepala harus tegak; yang tak tercukupi ASI pada 6 bulan: kalori 30%, protein 20%, besi 97%, zinc, vitamin A dan C; utamakan besi-zinc (daging, ayam, hati), protein hewani, karbohidrat`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -246,7 +374,44 @@
      "ket": "Kurva CDC dan Waterlow"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Pemeriksaan klinis",
+     "isi": `- Tanda kelainan struktural; neurologis dan milestone; antropometri`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kurva menurut usia",
+     "isi": `- WAZ, LAZ, WHZ: 0–5 tahun WHO 2006; 5–18 tahun CDC 2000
+- BMI: 0–2 tahun WHO 2006; 2–18 tahun CDC 2000`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Batas z-skor",
+     "isi": `- WHO: < −2 stunted/underweight/wasted; < −3 severely; > +2 overweight, > +3 obese (BB/TB, IMT)`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Klasifikasi Waterlow",
+     "isi": `- Waterlow (% median BB/TB): obesitas > 120; overweight > 110; normal > 90; gizi kurang 70–90; gizi buruk < 70`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -277,7 +442,41 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Indikasi laboratorium",
+     "isi": `- Tidak rutin, kecuali gizi buruk dengan tanda:`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Edema",
+     "isi": `- Edema: albumin`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Infeksi",
+     "isi": `- Infeksi: DPL, LED/CRP, kultur feses`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Anemia",
+     "isi": `- Anemia: DPL, indeks eritrosit`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -328,7 +527,33 @@
      "ket": "Kurva BB menurut PB"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Berat menurut umur",
+     "isi": `- BB/U antara −2 dan −3: underweight`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tinggi menurut umur",
+     "isi": `- TB/U antara −2 dan 0: normal`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Berat menurut tinggi",
+     "isi": `- BB/TB antara −2 dan −3: gizi kurang`,
+     "poin": [
+      "p3"
+     ]
+    }
+   ]
   },
   {
    "id": "kebutuhan",
@@ -391,7 +616,56 @@
      "ket": "Algoritma rute pemberian"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Rumus kebutuhan kalori",
+     "isi": `- Kalori/hari = BB ideal x RDA height age`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "BB ideal dan height age",
+     "isi": `- BB ideal dari kurva BB/TB (TB 70 cm → 8,5 kg); height age dari TB/U (70 cm → 7,5 bulan)`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kebutuhan kalori pasien ini",
+     "isi": `- 8,5 x 110 = 935 kkal/hari`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "RDA menurut usia",
+     "isi": `| Usia | RDA kkal/kg |
+| 0–6 bulan | 120 |
+| 6–12 bulan | 110 |
+| 1–3 tahun | 100 |
+| 4–6 tahun | 90 |
+| 7–9 tahun | 80 |
+| 10–12 tahun | L 60–70; P 50–60 |
+| 12–18 tahun | L 50–60; P 40–50 |`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rute pemberian",
+     "isi": `**Rute**: gizi kurang optimalkan oral; gizi buruk enteral (NGT); saluran cerna tidak bisa dipakai → parenteral; enteral > 3–4 minggu → gastrostomi/jejunostomi`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "regimen",
@@ -447,7 +721,49 @@
      "ket": "Komposisi dan MPASI menurut usia"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Komposisi ASI dan MPASI",
+     "isi": `**Komposisi ASI:MPASI**: 6–8 bulan 70:30; 9–11 bulan 50:50; > 12 bulan 30:70`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "MPASI menurut usia",
+     "isi": `**MPASI**: 6–8 bulan lumat, 2–3x + selingan 1–2x, ½ mangkuk (125 mL); 9–11 bulan lebih kasar/cincang + finger food, 3–4x, ½–¾ mangkuk 250 mL; 12–24 bulan makanan keluarga, 3–4x, ¾–1 mangkuk`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kemampuan makan",
+     "isi": `**Kemampuan makan**: 0–5 bln cair; 4–6 bln semisolid (kepala tegak); 5–9 bln munching; 10–12 bln makanan keluarga lunak`,
+     "poin": []
+    },
+    {
+     "id": "c4",
+     "label": "Rencana pada pasien ini",
+     "isi": `**Kasus** (940 kkal): ASI 470 kkal = ± 700 mL (470/0,67), tiap 2 jam: 3 x 150 + 2 x 125 mL; MPASI 470 kkal: 3 makan utama (karbohidrat, protein hewani, besi-zinc, lemak) + 1 selingan`,
+     "poin": [
+      "p2",
+      "p3",
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Jadwal harian",
+     "isi": `**Jadwal**: 06 ASI 150; 08 sarapan; 10 ASI 125; 12 makan siang; 14 ASI 125; 16 snack; 18 makan malam; 20 ASI 150; 04 ASI 150`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "monitor",
@@ -487,7 +803,37 @@
     }
    ],
    "gambar": [],
-   "catatan": "Rentang '< 3 bulan' dan 'sampai 1 tahun' pada slide saling tumpang tindih."
+   "catatan": "Rentang '< 3 bulan' dan 'sampai 1 tahun' pada slide saling tumpang tindih.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Akseptabilitas dan toleransi",
+     "isi": `- Akseptabilitas ASI dan MPASI
+- Toleransi: muntah, refluks, pola BAB`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kenaikan berat badan",
+     "isi": `- Efektivitas (kenaikan BB): < 3 bulan 750 g/bulan; 4–6 bulan 600; trimester 3: 400; sampai 1 tahun 200–300`,
+     "poin": [
+      "p3"
+     ],
+     "catatan": "Rentang '< 3 bulan' dan 'sampai 1 tahun' pada slide saling tumpang tindih."
+    },
+    {
+     "id": "c3",
+     "label": "Tanda kecukupan",
+     "isi": `- BB tidak boleh turun; BAK 6–8x, BAB 4–6x/hari`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -565,7 +911,50 @@
      "ket": "Penyimpanan ASI perah"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Posisi menyusui",
+     "isi": `- Posisi menyusui: badan bayi menghadap ibu, kepala-leher-punggung ditopang, mulut mencakup puting dan areola`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Jadwal dan kecukupan ASI",
+     "isi": `- Jadwal ASI: kenali tanda lapar, kosongkan payudara, nilai kecukupan`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Memerah ASI",
+     "isi": `- Memerah ASI (tangan/pompa) dan menyimpan`,
+     "poin": []
+    },
+    {
+     "id": "c4",
+     "label": "Daya tahan ASI perah",
+     "isi": `- Daya tahan ASI perah (gambar): suhu ruang 16–29 °C 3–4 jam optimal (6–8 jam maks, steril); coolbag ≤ 15 °C 24 jam; kulkas ≤ 4 °C 72 jam optimal (5–8 hari maks); freezer ≤ −17 °C 6 bulan optimal (12 bulan maks)`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Dukungan",
+     "isi": `- Dukungan keluarga, tempat kerja, pemerintah`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   }
  ]
 });

@@ -464,3 +464,25 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Masalah utama
 <!-- /k22 -->
+
+<!-- k23 -->
+### k23: Anak laki-laki 9 bulan, berat badan sulit naik
+
+54 segmen, 0 baris temuan.
+
+- Tidak ada hasil pemeriksaan dari penguji selain di vignette; tidak ada temuan.
+- **anp**: Langkah 1–2 · Langkah 3–5
+  - ⚠ Pertanyaannya meminta langkah-langkah, jadi label memakai nomor langkah supaya nama langkah tidak bocor.
+- **anamnesis**: Identitas dan keluhan utama · Riwayat ASI · Riwayat MPASI · Kesulitan makan · Susu formula · Berat badan, BAK, BAB · Tanda bahaya · Perkembangan · Riwayat penyakit, keluarga, sosial, imunisasi
+- **asimpasi**: Prinsip ASI · Tanda lapar · Prinsip MPASI
+- **pf**: Pemeriksaan klinis · Kurva menurut usia · Batas z-skor · Klasifikasi Waterlow
+- **pp**: Indikasi laboratorium · Edema · Infeksi · Anemia
+- **diagnosis**: Berat menurut umur · Tinggi menurut umur · Berat menurut tinggi
+- **kebutuhan**: Rumus kebutuhan kalori · BB ideal dan height age · Kebutuhan kalori pasien ini · RDA menurut usia · Rute pemberian
+- **regimen**: Komposisi ASI dan MPASI · MPASI menurut usia · Kemampuan makan · Rencana pada pasien ini · Jadwal harian
+- **monitor**: Akseptabilitas dan toleransi · Kenaikan berat badan · Tanda kecukupan
+- **edukasi**: Posisi menyusui · Jadwal dan kecukupan ASI · Memerah ASI · Daya tahan ASI perah · Dukungan
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Masalah utama
+<!-- /k23 -->
