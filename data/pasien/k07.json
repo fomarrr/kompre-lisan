@@ -1,0 +1,1002 @@
+{
+ "id": "k07",
+ "setting": "IGD",
+ "akut": true,
+ "keterangan": "IGD RS tanpa cath lab; RS dengan fasilitas PCI terdekat lebih dari 2 jam perjalanan.",
+ "identitas": "Tn. I, 48 tahun",
+ "keluhan": "Nyeri tengah dada sejak 4 jam",
+ "pembuka": "Dok, dada saya sakit sekali… kayak ditimpa batu. Tolong, Dok.",
+ "anamnesis": [
+  {
+   "id": "a-onset",
+   "grup": "Keluhan utama (OPQRST)",
+   "tanya": "Sejak kapan nyerinya? Muncul saat apa?",
+   "jawab": "Sekitar 4 jam lalu, Dok. Tiba-tiba, waktu saya lagi duduk nonton TV.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-kerja",
+   "grup": "Sosial dan kebiasaan",
+   "tanya": "Bapak bekerja sebagai apa?",
+   "jawab": "Sopir truk antarkota, Dok.",
+   "kunci": false
+  },
+  {
+   "id": "a-rasa",
+   "grup": "Keluhan utama (OPQRST)",
+   "tanya": "Nyerinya seperti apa rasanya?",
+   "jawab": "Berat sekali, kayak dada saya ditimpa beban.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-lokasi",
+   "grup": "Keluhan utama (OPQRST)",
+   "tanya": "Di bagian mana, dan menjalar ke mana?",
+   "jawab": "Di tengah dada, tembus ke punggung belakang. Lengan kiri juga terasa pegal.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-durasi",
+   "grup": "Keluhan utama (OPQRST)",
+   "tanya": "Berapa lama nyerinya? Hilang kalau istirahat?",
+   "jawab": "Tadi sekitar setengah jam tidak hilang walau saya diam saja. Sekarang masih sakit.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-skala",
+   "grup": "Keluhan utama (OPQRST)",
+   "tanya": "Kalau 0 sampai 10, seberapa sakit?",
+   "jawab": "Delapan, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-otonom",
+   "grup": "Keluhan penyerta",
+   "tanya": "Ada keringat dingin, mual, atau muntah?",
+   "jawab": "Iya, keringat dingin terus. Mual, tadi sempat muntah sekali.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-batuk",
+   "grup": "Keluhan penyerta",
+   "tanya": "Ada batuk atau pilek belakangan ini?",
+   "jawab": "Tidak ada, Dok.",
+   "kunci": false
+  },
+  {
+   "id": "a-sesak",
+   "grup": "Keluhan penyerta",
+   "tanya": "Sesak napas atau sempat mau pingsan?",
+   "jawab": "Agak sesak, Dok. Pingsan tidak.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-bab",
+   "grup": "Keluhan penyerta",
+   "tanya": "BAB dan BAK lancar?",
+   "jawab": "Lancar, Dok.",
+   "kunci": false
+  },
+  {
+   "id": "a-rokok",
+   "grup": "Sosial dan kebiasaan",
+   "tanya": "Bapak merokok?",
+   "jawab": "Iya, sebungkus sehari sejak SMA.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-olahraga",
+   "grup": "Sosial dan kebiasaan",
+   "tanya": "Sering olahraga?",
+   "jawab": "Jarang, Dok. Kerjanya duduk nyetir terus.",
+   "kunci": false
+  },
+  {
+   "id": "a-ht",
+   "grup": "Riwayat penyakit dahulu",
+   "tanya": "Punya darah tinggi, kencing manis, atau kolesterol?",
+   "jawab": "Kata dokter tensi saya tinggi, tapi obatnya jarang diminum. Gula dan kolesterol belum pernah cek.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3",
+    "anamnesis/c4"
+   ]
+  },
+  {
+   "id": "a-rpd",
+   "grup": "Riwayat penyakit dahulu",
+   "tanya": "Pernah nyeri seperti ini, sakit jantung, atau stroke sebelumnya?",
+   "jawab": "Belum pernah, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4",
+    "reperfusi/c9"
+   ],
+   "alasan": "Menggali riwayat jantung dan menyingkirkan kontraindikasi fibrinolitik (stroke)."
+  },
+  {
+   "id": "a-kuning",
+   "grup": "Riwayat penyakit dahulu",
+   "tanya": "Pernah sakit kuning?",
+   "jawab": "Tidak pernah.",
+   "kunci": false
+  },
+  {
+   "id": "a-rpk",
+   "grup": "Riwayat keluarga",
+   "tanya": "Ada keluarga yang sakit jantung di usia muda?",
+   "jawab": "Bapak saya meninggal serangan jantung, umurnya sekitar 50.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3",
+    "anamnesis/c4"
+   ]
+  },
+  {
+   "id": "a-rpk2",
+   "grup": "Riwayat keluarga",
+   "tanya": "Ada keluarga yang sakit paru?",
+   "jawab": "Tidak ada, Dok.",
+   "kunci": false
+  },
+  {
+   "id": "a-obat",
+   "grup": "Obat dan alergi",
+   "tanya": "Sudah minum obat apa untuk nyerinya? Ada alergi obat?",
+   "jawab": "Belum minum apa-apa. Alergi tidak ada.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  {
+   "id": "a-pde5",
+   "grup": "Obat dan alergi",
+   "tanya": "Dalam dua hari ini minum obat kuat seperti sildenafil?",
+   "jawab": "Tidak, Dok.",
+   "kunci": true,
+   "segmen": [
+    "tata-mona/c3"
+   ],
+   "alasan": "Sildenafil 24 jam atau tadalafil 48 jam terakhir adalah kontraindikasi nitrat."
+  },
+  {
+   "id": "a-diseksi",
+   "grup": "Menyingkirkan penyebab lain",
+   "tanya": "Nyerinya tajam seperti disobek, menembus ke punggung?",
+   "jawab": "Bukan tajam, Dok. Lebih kayak ditekan berat.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5"
+   ]
+  },
+  {
+   "id": "a-emboli",
+   "grup": "Menyingkirkan penyebab lain",
+   "tanya": "Ada operasi, lama tidak bergerak, atau perjalanan jauh baru-baru ini? Ada trauma dada?",
+   "jawab": "Tidak ada, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5"
+   ]
+  },
+  {
+   "id": "a-pleura",
+   "grup": "Menyingkirkan penyebab lain",
+   "tanya": "Nyeri berubah saat tarik napas, atau membaik kalau duduk condong ke depan?",
+   "jawab": "Tidak berubah, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c6"
+   ]
+  },
+  {
+   "id": "a-makan",
+   "grup": "Menyingkirkan penyebab lain",
+   "tanya": "Nyerinya berhubungan dengan makan? Sering sakit maag?",
+   "jawab": "Tidak ada hubungannya sama makan. Maag jarang.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c6"
+   ]
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-ab",
+   "grup": "Survei primer",
+   "nama": "Airway dan breathing",
+   "temuan": "Jalan napas bebas, bicara lancar. Napas spontan 24 x/menit, reguler.",
+   "kunci": true,
+   "segmen": [
+    "tata-primer/c1",
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-c",
+   "grup": "Survei primer",
+   "nama": "Circulation",
+   "temuan": "Nadi 60 x/menit reguler, isi cukup. Akral dingin dan berkeringat, CRT 2 detik.",
+   "kunci": true,
+   "segmen": [
+    "tata-primer/c1",
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-ku",
+   "grup": "Umum",
+   "nama": "Keadaan umum dan tanda vital",
+   "temuan": "Tampak sakit berat, gelisah, berkeringat. TD 140/90 mmHg, nadi 60 x/menit, napas 24 x/menit, suhu 36,7 °C, SpO2 93% udara ruang.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-leher",
+   "grup": "Umum",
+   "nama": "Leher",
+   "temuan": "JVP 5+2 cmH2O, tidak ada bruit.",
+   "kunci": false
+  },
+  {
+   "id": "f-insp",
+   "grup": "Jantung",
+   "nama": "Inspeksi dan palpasi dada",
+   "temuan": "Dada simetris, tidak ada jejas. Iktus kordis teraba di ICS V linea midklavikularis kiri.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-perk",
+   "grup": "Jantung",
+   "nama": "Perkusi jantung",
+   "temuan": "Batas jantung dalam batas normal.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-ausk",
+   "grup": "Jantung",
+   "nama": "Auskultasi jantung",
+   "temuan": "BJ I–II reguler, terdengar S3 gallop. Tidak ada murmur.",
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  {
+   "id": "f-paru",
+   "grup": "Paru",
+   "nama": "Auskultasi paru",
+   "temuan": "Vesikuler, ronki basah halus di kedua basal paru.",
+   "kunci": true,
+   "segmen": [
+    "pf/c4"
+   ],
+   "alasan": "Ronki basal dan S3 menentukan kelas Killip."
+  },
+  {
+   "id": "f-abd",
+   "grup": "Abdomen",
+   "nama": "Pemeriksaan abdomen",
+   "temuan": "Datar, supel, nyeri tekan epigastrium tidak ada, bising usus normal.",
+   "kunci": false
+  },
+  {
+   "id": "f-eks",
+   "grup": "Ekstremitas",
+   "nama": "Ekstremitas dan pulsasi",
+   "temuan": "Akral dingin, tidak edema. Pulsasi radialis kanan dan kiri sama kuat.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ],
+   "alasan": "Pulsasi kedua lengan sama membantu menyingkirkan diseksi aorta."
+  },
+  {
+   "id": "f-neuro",
+   "grup": "Neurologis",
+   "nama": "Status neurologis",
+   "temuan": "GCS 15, tidak ada defisit neurologis fokal.",
+   "kunci": false
+  }
+ ],
+ "pp": [
+  {
+   "id": "ekg",
+   "tes": "EKG 12 sadapan",
+   "tersedia": true,
+   "waktuMenit": 5,
+   "hasil": "Sinus rhythm, HR 60, normoaxis, P normal, PR 0,16 s, QRS 0,08 s, R tinggi lebar di V2–3 (normal atau infark posterior)\nST elevasi II, III, aVF, V5–V9; ST depresi V1–V3; tidak ada T inversi",
+   "kunci": true,
+   "segmen": [
+    "pp/c1",
+    "pp/c2",
+    "pp/c5",
+    "pp/c6"
+   ],
+   "gambar": [
+    {
+     "src": "img/k07/p113.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ekgpost",
+   "tes": "EKG sadapan posterior (V7–V9)",
+   "tersedia": true,
+   "waktuMenit": 5,
+   "hasil": "Sadapan posterior tampak ST elevasi (lihat gambar).",
+   "kunci": true,
+   "segmen": [
+    "pp/c1",
+    "pp/c6"
+   ],
+   "gambar": [
+    {
+     "src": "img/k07/p114.jpg"
+    }
+   ]
+  },
+  {
+   "id": "trop",
+   "tes": "hs-Troponin T",
+   "tersedia": true,
+   "waktuMenit": 60,
+   "hasil": "hs-troponin T 143",
+   "kunci": true,
+   "segmen": [
+    "pp/c4"
+   ]
+  },
+  {
+   "id": "dpl",
+   "tes": "Darah perifer lengkap",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Hb 15,7; Ht 48,1; eritrosit 5,01; MCV 96; MCH 31,3; MCHC 32,6; WBC 13.550; trombosit 351.000",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "ginjal",
+   "tes": "Ureum dan kreatinin",
+   "tersedia": true,
+   "waktuMenit": 45,
+   "hasil": "Ureum 14,9; kreatinin 0,75",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "gds",
+   "tes": "Gula darah sewaktu",
+   "tersedia": true,
+   "waktuMenit": 10,
+   "hasil": "GDS 123",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "hemo",
+   "tes": "PT/aPTT",
+   "tersedia": true,
+   "waktuMenit": 45,
+   "hasil": "PT 12,0 detik (kontrol 11,5); aPTT 32 detik (kontrol 31)",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "lipid",
+   "tes": "Profil lipid",
+   "tersedia": true,
+   "waktuMenit": 120,
+   "hasil": "Kolesterol total 236; LDL 162; HDL 38; TG 180",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "cxr",
+   "tes": "Foto toraks",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "CTR < 50%, mediastinum tidak melebar, tidak ada infiltrat atau efusi.",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ],
+   "gambar": [
+    {
+     "src": "img/k07/p117.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ckmb",
+   "tes": "CK-MB",
+   "tersedia": true,
+   "waktuMenit": 60,
+   "hasil": "CK-MB 48 U/L (N < 10)",
+   "kunci": false,
+   "alasan": "Slide hanya meminta hs-troponin; reperfusi tidak menunggu marker."
+  },
+  {
+   "id": "eko",
+   "tes": "Ekokardiografi",
+   "tersedia": false,
+   "waktuMenit": 60,
+   "hasil": "Hipokinetik dinding inferior dan posterolateral.",
+   "kunci": false,
+   "alasan": "Tidak tersedia di IGD ini dan tidak boleh menunda reperfusi."
+  },
+  {
+   "id": "ddimer",
+   "tes": "D-dimer",
+   "tersedia": true,
+   "waktuMenit": 60,
+   "hasil": "D-dimer 0,3 mg/L (normal)",
+   "kunci": false,
+   "alasan": "EKG sudah menunjukkan STEMI; emboli paru tidak dicurigai."
+  },
+  {
+   "id": "amilase",
+   "tes": "Amilase dan lipase",
+   "tersedia": true,
+   "waktuMenit": 60,
+   "hasil": "Amilase 60 U/L; lipase 40 U/L (normal)",
+   "kunci": false,
+   "alasan": "Tidak ada keluhan pankreatitis; bukan prioritas pada nyeri dada iskemik."
+  },
+  {
+   "id": "cta",
+   "tes": "CT angiografi aorta",
+   "tersedia": false,
+   "waktuMenit": 90,
+   "hasil": "Tidak ada diseksi.",
+   "kunci": false,
+   "alasan": "Klinis tidak mengarah ke diseksi (nyeri tidak tajam, pulsasi sama); tidak tersedia di sini."
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "mon",
+   "nama": "Pasang monitor EKG dan akses IV",
+   "jenis": "prosedur",
+   "dosisOpsi": [],
+   "nilai": "benar",
+   "alasan": "Monitor, oksigen, dan IV line adalah langkah awal terapi (slide).",
+   "segmen": [
+    "tata-mona/c2"
+   ]
+  },
+  {
+   "id": "o2",
+   "nama": "Oksigen nasal kanul",
+   "jenis": "prosedur",
+   "dosisOpsi": [],
+   "nilai": "benar",
+   "alasan": "SpO2 93%, di bawah 95%: berikan oksigen (slide).",
+   "segmen": [
+    "tata-mona/c2"
+   ]
+  },
+  {
+   "id": "isdn",
+   "nama": "ISDN sublingual",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "5 mg SL",
+     "benar": true
+    },
+    {
+     "teks": "10 mg SL",
+     "benar": false
+    },
+    {
+     "teks": "5 mg IV bolus",
+     "benar": false
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Nitrat untuk nyeri iskemik; tidak ada kontraindikasi (TD 140/90, nadi 60, tanpa sildenafil).",
+   "segmen": [
+    "tata-mona/c3"
+   ]
+  },
+  {
+   "id": "asa",
+   "nama": "Aspirin",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "160–325 mg dikunyah",
+     "benar": true
+    },
+    {
+     "teks": "80 mg ditelan",
+     "benar": false
+    },
+    {
+     "teks": "500 mg ditelan",
+     "benar": false
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Antiplatelet loading dikunyah (slide).",
+   "segmen": [
+    "tata-mona/c4"
+   ]
+  },
+  {
+   "id": "clopi",
+   "nama": "Clopidogrel",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "300 mg",
+     "benar": true
+    },
+    {
+     "teks": "75 mg",
+     "benar": false
+    },
+    {
+     "teks": "150 mg",
+     "benar": false
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Loading 300 mg; 600 mg hanya bila direncanakan PCI (slide).",
+   "segmen": [
+    "tata-mona/c4"
+   ]
+  },
+  {
+   "id": "morfin",
+   "nama": "Morfin IV",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "2 mg dalam 10–30 menit",
+     "benar": true
+    },
+    {
+     "teks": "10 mg bolus cepat",
+     "benar": false
+    },
+    {
+     "teks": "0,5 mg",
+     "benar": false
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Diencerkan, beri 2 mg pelan; pantau depresi napas dan hipotensi (slide).",
+   "segmen": [
+    "tata-mona/c5"
+   ]
+  },
+  {
+   "id": "strepto",
+   "nama": "Streptokinase (fibrinolitik)",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "1,5 juta unit dalam 100 cc NS/D5 selama 30–60 menit",
+     "benar": true
+    },
+    {
+     "teks": "250.000 unit bolus IV",
+     "benar": false
+    },
+    {
+     "teks": "1,5 juta unit bolus IV cepat",
+     "benar": false
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "STEMI < 12 jam dan PCI tidak tercapai < 120 menit: fibrinolitik, target door-to-needle < 30 menit (slide).",
+   "segmen": [
+    "reperfusi/c1",
+    "reperfusi/c3"
+   ]
+  },
+  {
+   "id": "fonda",
+   "nama": "Fondaparinux",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "2,5 mg IV bolus",
+     "benar": true
+    },
+    {
+     "teks": "10 mg IV bolus",
+     "benar": false
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Antikoagulan setelah streptokinase (slide).",
+   "segmen": [
+    "reperfusi/c3"
+   ]
+  },
+  {
+   "id": "ketorolak",
+   "nama": "Ketorolak 30 mg IV",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "berbahaya",
+   "alasan": "NSAID dihindari pada infark akut: menambah risiko kejadian kardiovaskular dan perdarahan bersama antiplatelet/fibrinolitik. Nyeri diatasi nitrat dan morfin."
+  },
+  {
+   "id": "guyur",
+   "nama": "NaCl 0,9% 1.000 mL diguyur",
+   "jenis": "cairan",
+   "dosisOpsi": [],
+   "nilai": "salah",
+   "alasan": "Ada tanda kongesti (ronki basal, S3; Killip II): cairan bolus memperberat edema paru."
+  },
+  {
+   "id": "tunda",
+   "nama": "Tunda reperfusi sampai hasil troponin keluar",
+   "jenis": "prosedur",
+   "dosisOpsi": [],
+   "nilai": "salah",
+   "alasan": "Reperfusi STEMI < 12 jam tidak menunggu marker; door-to-needle < 30 menit (slide)."
+  },
+  {
+   "id": "antasida",
+   "nama": "Antasida 15 mL",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "netral",
+   "alasan": "Tidak mengatasi iskemia; bukan prioritas."
+  },
+  {
+   "id": "kateter",
+   "nama": "Pasang kateter urin",
+   "jenis": "prosedur",
+   "dosisOpsi": [],
+   "nilai": "netral",
+   "alasan": "Tidak wajib pada keadaan ini; tidak memengaruhi reperfusi."
+  }
+ ],
+ "status": [
+  {
+   "id": "awal",
+   "vital": {
+    "td": "140/90",
+    "nadi": 60,
+    "napas": 24,
+    "suhu": 36.7,
+    "spo2": 93
+   },
+   "deskripsi": "Gelisah, berkeringat dingin, memegangi dada. Nyeri 8/10, agak sesak.",
+   "transisi": [
+    {
+     "ke": "membaik",
+     "dengan": [
+      "o2",
+      "asa",
+      "clopi",
+      "strepto"
+     ]
+    },
+    {
+     "ke": "syok",
+     "menit": 30,
+     "tanpa": [
+      "strepto"
+     ]
+    },
+    {
+     "ke": "oksigen",
+     "dengan": [
+      "o2"
+     ]
+    },
+    {
+     "ke": "hipoksia",
+     "menit": 5,
+     "tanpa": [
+      "o2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hipoksia",
+   "vital": {
+    "td": "130/85",
+    "nadi": 58,
+    "napas": 30,
+    "suhu": 36.7,
+    "spo2": 88
+   },
+   "deskripsi": "Sesak memberat, bibir mulai kebiruan. Ronki makin luas.",
+   "transisi": [
+    {
+     "ke": "membaik",
+     "dengan": [
+      "o2",
+      "asa",
+      "clopi",
+      "strepto"
+     ]
+    },
+    {
+     "ke": "syok",
+     "menit": 30,
+     "tanpa": [
+      "strepto"
+     ]
+    },
+    {
+     "ke": "oksigen",
+     "dengan": [
+      "o2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oksigen",
+   "vital": {
+    "td": "138/88",
+    "nadi": 60,
+    "napas": 22,
+    "suhu": 36.7,
+    "spo2": 96
+   },
+   "deskripsi": "Saturasi membaik dengan oksigen, tetapi nyeri dada masih berat.",
+   "transisi": [
+    {
+     "ke": "membaik",
+     "dengan": [
+      "o2",
+      "asa",
+      "clopi",
+      "strepto"
+     ]
+    },
+    {
+     "ke": "syok",
+     "menit": 30,
+     "tanpa": [
+      "strepto"
+     ]
+    },
+    {
+     "ke": "reda",
+     "dengan": [
+      "isdn"
+     ]
+    },
+    {
+     "ke": "reda",
+     "dengan": [
+      "morfin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reda",
+   "vital": {
+    "td": "128/80",
+    "nadi": 62,
+    "napas": 20,
+    "suhu": 36.7,
+    "spo2": 97
+   },
+   "deskripsi": "Nyeri berkurang menjadi 4/10, masih berkeringat. Reperfusi belum dilakukan.",
+   "transisi": [
+    {
+     "ke": "membaik",
+     "dengan": [
+      "o2",
+      "asa",
+      "clopi",
+      "strepto"
+     ]
+    },
+    {
+     "ke": "syok",
+     "menit": 30,
+     "tanpa": [
+      "strepto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "membaik",
+   "akhir": true,
+   "vital": {
+    "td": "124/78",
+    "nadi": 66,
+    "napas": 18,
+    "suhu": 36.7,
+    "spo2": 98
+   },
+   "deskripsi": "Fibrinolitik berjalan; nyeri hampir hilang, hemodinamik stabil. Siap dirujuk ke RS PCI.",
+   "transisi": []
+  },
+  {
+   "id": "syok",
+   "akhir": true,
+   "vital": {
+    "td": "80/50",
+    "nadi": 48,
+    "napas": 32,
+    "suhu": 36.2,
+    "spo2": 85
+   },
+   "deskripsi": "Syok kardiogenik: TD 80/50, bradikardia, akral dingin basah, kesadaran menurun. Reperfusi terlambat.",
+   "transisi": []
+  }
+ ],
+ "diagnosis": {
+  "kerja": "STEMI inferoposterolateral onset 4 jam, Killip II",
+  "sinonim": [
+   "STEMI inferoposterolateral",
+   "STEMI inferior posterior lateral",
+   "STEMI inferoposterolateral Killip II",
+   "STEMI",
+   "ST elevation myocardial infarction",
+   "infark miokard akut dengan elevasi ST",
+   "IMA STEMI"
+  ],
+  "dd": [
+   "Diseksi aorta",
+   "Emboli paru"
+  ],
+  "pengecoh": [
+   "NSTEMI",
+   "Angina pektoris stabil",
+   "Kolik bilier"
+  ],
+  "segmen": [
+   "diagnosis/c1",
+   "diagnosis/c2"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "Jelaskan bahwa ini serangan jantung yang berbahaya dan perlu ditangani segera",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Jelaskan rencana terapi, termasuk obat penghancur bekuan darah (fibrinolitik)",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e3",
+   "teks": "Jelaskan alasan dirujuk ke RS dengan fasilitas PCI",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e4",
+   "teks": "Risiko PCI (perdarahan, infeksi) lebih kecil daripada manfaatnya",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e5",
+   "teks": "Berhenti merokok; kontrol tekanan darah, gula, dan kolesterol",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "e6",
+   "teks": "Boleh pulang bila nyerinya sudah hilang",
+   "kunci": false
+  },
+  {
+   "id": "e7",
+   "teks": "Kemungkinan hanya maag, cukup minum obat lambung",
+   "kunci": false
+  },
+  {
+   "id": "e8",
+   "teks": "Segera kembali bekerja dan olahraga berat untuk melatih jantung",
+   "kunci": false
+  }
+ ],
+ "disposisi": {
+  "benar": "rujuk",
+  "alasanOpsi": [
+   {
+    "teks": "Setelah fibrinolitik, rujuk ke faskes PCI untuk angiografi",
+    "benar": true
+   },
+   {
+    "teks": "Nyeri sudah berkurang sehingga cukup rawat jalan",
+    "benar": false
+   },
+   {
+    "teks": "Rawat di bangsal biasa tanpa monitor",
+    "benar": false
+   },
+   {
+    "teks": "Rujuk langsung tanpa reperfusi karena PCI lebih dari 120 menit",
+    "benar": false
+   }
+  ]
+ },
+ "targetWaktu": [
+  {
+   "id": "t-ekg",
+   "label": "EKG ≤ 10 menit sejak tiba",
+   "jenis": "pp",
+   "ref": "ekg",
+   "menit": 10
+  },
+  {
+   "id": "t-dtn",
+   "label": "Fibrinolitik (door-to-needle) < 30 menit",
+   "jenis": "tindakan",
+   "ref": "strepto",
+   "menit": 30
+  }
+ ],
+ "catatan": [
+  "Resep di slide menulis umur 56 tahun, sedangkan vignette 48 tahun."
+ ]
+}
