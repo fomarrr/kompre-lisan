@@ -10,6 +10,13 @@ Lima kasus contoh. Semua isi pasien buatan AI dari kunci slide; **⚠ = keputusa
 - ⚠ Opsi dosis boleh punya `label` tampilan (mis. "175 mL/kg/hari") sementara `teks` mencocokkan kalimat slide untuk validator.
 - ⚠ Status pasien tidak memperhitungkan urutan atau dosis (mis. pilokarpin sebelum TIO turun tetap dihitung).
 
+## Revisi tampilan (baris reveal)
+- ⚠ Label baris dan teks aksi ditulis AI; dicek manual supaya tidak membocorkan jawaban, tetapi label kategori (mis. "Gejala klasik", "Hipoglikemia") tetap menyebut topik pertanyaannya.
+- ⚠ Respons tindakan yang tidak mengubah status pasien ditulis AI (field `respons`), mis. "Gatal berkurang", "Sesak bertambah".
+- ⚠ Diagnosis kini hanya dipilih dari chip (pilihan ketik dihapus mengikuti permintaan); pencocokan sinonim tetap dipakai di skor.
+- ⚠ Grup penunjang: Lab, EKG, Pencitraan, Mata, Alergi, Lain.
+- ⚠ Flashcard per kasus memakai jatah kartu baru harian yang sama untuk semua kasus.
+
 ## k07: nyeri dada, IGD (akut)
 - ⚠ Skenario dibuat "IGD RS tanpa cath lab, RS PCI > 2 jam" supaya fibrinolitik streptokinase (slide) menjadi tindakan benar; alteplase tidak dimasukkan sebagai pilihan.
 - ⚠ TTV (TD 140/90, nadi 60, napas 24, SpO2 93%), S3 dan ronki basal dibuat AI agar sesuai Killip II; EKG, gambar EKG/CXR, dan lab (Hb, Ht, hs-troponin T 143, dst.) dari slide.

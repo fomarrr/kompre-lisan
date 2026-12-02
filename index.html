@@ -231,7 +231,7 @@
     .bubble { max-width: 85%; padding: 9px 13px; border-radius: 18px; font-size: 15px; line-height: 1.45; animation: reveal .35s var(--spring-soft) both; }
     .bubble.pas { align-self: flex-start; background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--hairline); border-bottom-left-radius: 6px; }
     .bubble.me { align-self: flex-end; background: rgb(var(--a-500)); color: #fff; border-bottom-right-radius: 6px; }
-    .ptabs { position: sticky; top: calc(56px + env(safe-area-inset-top)); z-index: 30; display: flex; gap: 4px; overflow-x: auto; padding: 4px; margin: 0 0 12px; border-radius: 999px; background: var(--glass-strong); -webkit-backdrop-filter: blur(20px) saturate(180%); backdrop-filter: blur(20px) saturate(180%); box-shadow: inset 0 0 0 1px var(--hairline); scrollbar-width: none; }
+    .ptabs { position: sticky; top: var(--phdr-h, 112px); z-index: 30; display: flex; gap: 4px; overflow-x: auto; padding: 4px; margin: 0 0 12px; border-radius: 999px; background: var(--glass-strong); -webkit-backdrop-filter: blur(20px) saturate(180%); backdrop-filter: blur(20px) saturate(180%); box-shadow: inset 0 0 0 1px var(--hairline); scrollbar-width: none; }
     .ptabs::-webkit-scrollbar { display: none; }
     .ptabs button { flex: none; border: 0; background: transparent; padding: 7px 13px; border-radius: 999px; font: inherit; font-size: 13px; font-weight: 600; color: rgb(var(--n-600)); cursor: pointer; white-space: nowrap; }
     .ptabs button[aria-selected="true"] { background: var(--surface-raised); color: rgb(var(--n-900)); box-shadow: 0 1px 2px rgb(0 0 0 / .08), inset 0 0 0 1px var(--hairline); }
@@ -253,6 +253,51 @@
     .opt.pill { border-radius: 999px; padding: 7px 14px; }
     @media (max-width: 480px) { .vitals { grid-template-columns: repeat(3, minmax(0, 1fr)); } .vt b { font-size: 15px; } }
     @media (prefers-reduced-motion: reduce) { .bubble, .dosis { animation: fade .15s ease both; } .vitals.kilat .vt { animation: none; } }
+    .due-badge { margin-left: auto; min-width: 20px; padding: 1px 7px; border-radius: 999px; background: rgb(var(--y-100)); color: rgb(var(--y-900)); font-size: 11px; font-weight: 700; text-align: center; box-shadow: inset 0 0 0 1px rgb(var(--y-200)); }
+    .phero { position: relative; overflow: hidden; display: flex; gap: 16px; align-items: flex-end; padding: 22px 22px 20px; margin: 6px 0 14px; border-radius: var(--r-card, 22px); color: #eafff8;
+      background: radial-gradient(120% 140% at 0% 0%, #0f766e 0%, #0b4f4a 45%, #072a2e 100%); box-shadow: 0 10px 30px rgb(7 42 46 / .25); }
+    .phero h1 { color: #fff; }
+    .phero p { margin-top: 6px; color: rgb(234 255 248 / .82); font-size: 14px; max-width: 640px; }
+    .phero-k { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #5eead4; }
+    .ekg-line { position: absolute; right: -6px; top: 14px; width: 42%; max-width: 320px; height: 34px; color: #5eead4; opacity: .45; pointer-events: none; }
+    .phdr { position: sticky; top: 0; z-index: 31; background: var(--glass-strong); -webkit-backdrop-filter: blur(20px) saturate(180%); backdrop-filter: blur(20px) saturate(180%); border-bottom: 1px solid var(--hairline); border-radius: 0 0 16px 16px; padding-top: env(safe-area-inset-top); }
+    .phdr-in { padding: 8px 12px 10px; }
+    .phdr-top { display: flex; align-items: center; gap: 10px; }
+    .phdr-id { flex: 1; min-width: 0; text-align: center; line-height: 1.25; }
+    .phdr-id b { display: block; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .phdr-id span { font-size: 12px; color: rgb(var(--n-500)); }
+    .mon { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin-top: 8px; padding: 6px; border-radius: 14px; background: #06090d; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .08); }
+    .mon-c { display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 2px 0; }
+    .mon-l { font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: rgb(255 255 255 / .55); }
+    .mon-c b { font-size: 20px; line-height: 1.15; letter-spacing: -0.02em; white-space: nowrap; }
+    .mon-u { font-size: 10px; color: rgb(255 255 255 / .45); }
+    .mon-c.hr b { color: #4ade80; } .mon-c.td b { color: #f87171; } .mon-c.spo2 b { color: #38bdf8; } .mon-c.rr b { color: #facc15; } .mon-c.suhu b { color: #e5e7eb; }
+    .mon.kilat { animation: monKilat 1.4s ease; }
+    @keyframes monKilat { 0%, 30% { box-shadow: inset 0 0 0 2px #facc15; } 100% { box-shadow: inset 0 0 0 1px rgb(255 255 255 / .08); } }
+    .pinfo { padding: 12px 2px 4px; }
+    .pquote { margin: 12px 0 4px; padding: 2px 0 2px 14px; border-left: 3px solid rgb(var(--n-300)); font-size: 16px; line-height: 1.5; color: rgb(var(--n-800)); font-style: italic; }
+    .prows { border-top: 1px solid var(--hairline); }
+    .prow { display: grid; grid-template-columns: minmax(96px, 190px) 1fr; gap: 12px; align-items: start; padding: 10px 0; border-bottom: 1px solid var(--hairline); }
+    .pl { font-size: 13px; font-weight: 600; color: rgb(var(--n-600)); padding-top: 2px; overflow-wrap: anywhere; }
+    .prow.open .pl { color: rgb(var(--n-900)); }
+    .pr { min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+    .pr.masuk { animation: fade .45s ease both; }
+    .pact { border: 0; background: none; padding: 2px 0; font: inherit; font-size: 15px; color: rgb(var(--a-600)); text-align: left; cursor: pointer; }
+    .pact:hover { text-decoration: underline; }
+    .pact:active { opacity: .6; }
+    .pcost { font-size: 12px; color: rgb(var(--n-500)); white-space: nowrap; }
+    .pans { font-size: 15px; line-height: 1.5; color: rgb(var(--n-900)); width: 100%; }
+    .pans.muted { color: rgb(var(--n-500)); }
+    .pthumbs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+    .pthumbs button { padding: 0; border: 1px solid var(--hairline); border-radius: 10px; overflow: hidden; background: #fff; cursor: zoom-in; }
+    .pthumbs img { display: block; height: 72px; width: auto; max-width: 160px; object-fit: cover; }
+    .pdosis, .pchips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pchip { border: 1px solid var(--hairline); background: rgb(var(--n-50)); color: rgb(var(--n-900)); border-radius: 999px; padding: 7px 13px; font: inherit; font-size: 14px; text-align: left; cursor: pointer; transition: transform .1s, background-color .15s; }
+    .pchip:active { transform: scale(.97); }
+    .pchip[aria-pressed="true"] { background: rgb(var(--a-500)); border-color: rgb(var(--a-500)); color: #fff; }
+    .pchip.ghost { background: none; color: rgb(var(--n-500)); }
+    @media (max-width: 480px) { .mon-c b { font-size: 16px; } .mon-l, .mon-u { font-size: 9px; } .prow { grid-template-columns: 92px 1fr; } .phero { padding: 18px; } }
+    @media (prefers-reduced-motion: reduce) { .pr.masuk { animation: none; } .mon.kilat { animation: none; } }
     .jenis-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 4px 12px; }
     .temuan.penguji { margin-top: 0; }
     .temuan.masuk { animation: reveal .45s var(--spring-soft) both; }
@@ -405,7 +450,7 @@
       <nav class="nav" aria-label="Mode">
         <a href="#/belajar" data-nav="belajar">Belajar</a>
         <a href="#/simulasi" data-nav="simulasi">Simulasi Ujian</a>
-        <a href="#/hafalan" data-nav="hafalan">Hafalan</a>
+        <a href="#/pasien" data-nav="pasien">Pasien</a>
       </nav>
       <div class="hdr-actions">
         <button type="button" class="btn btn-soft btn-icon" id="themeBtn" title="Ganti tema" aria-label="Ganti tema">
@@ -428,11 +473,11 @@
   <footer>Disusun dari catatan kasus angkatan sebelumnya<br /><span class="mono" id="verLabel"></span></footer>
 
   <noscript><p style="padding:16px">Aplikasi ini memerlukan JavaScript.</p></noscript>
-  <script>const APP_VERSION = '2026-12-03-14';</script>
-  <script src="data/pasien/index.js?v=2026-12-03-14"></script>
-  <script src="data/cases/index.js?v=2026-12-03-14"></script>
-  <script src="js/core.js?v=2026-12-03-14"></script>
-  <script src="js/qr.js?v=2026-12-03-14"></script>
-  <script src="js/app.js?v=2026-12-03-14"></script>
+  <script>const APP_VERSION = '2026-12-03-15';</script>
+  <script src="data/pasien/index.js?v=2026-12-03-15"></script>
+  <script src="data/cases/index.js?v=2026-12-03-15"></script>
+  <script src="js/core.js?v=2026-12-03-15"></script>
+  <script src="js/qr.js?v=2026-12-03-15"></script>
+  <script src="js/app.js?v=2026-12-03-15"></script>
 </body>
 </html>
