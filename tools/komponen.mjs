@@ -2,7 +2,9 @@
 // CLI: node tools/komponen.mjs <spec.txt> ...
 // Spec:  @k01                      case
 //        #<bagianId>               section
-//        Label | 0-3+7 | p1,p2     lines of `isi` (0-based, inclusive; + joins ranges) and related point ids
+//        Label | 0-3+7 | p1,p2 | 9  lines of `isi` (0-based, inclusive; + joins ranges), related point ids,
+//                                  and optionally the lines that are patient findings for this segment (temuan)
+//        >> 10-12                  patient findings that belong to no single segment (temuanBagian)
 //        ! kalimat                 part of the section `catatan` that belongs to the component above
 // Public sections are written to data/cases, private ones to data-private/tambahan.
 import fs from "node:fs";
@@ -12,6 +14,16 @@ import { fileURLToPath } from "node:url";
 import { muatKasus, keJs } from "./kasus.mjs";
 
 const { cekKomponen } = createRequire(import.meta.url)("../js/core.js");
+
+// Lines of a section answer by range spec, e.g. "0-3+7"
+function potong(b, rentang) {
+  const semua = b.isi.split("\n");
+  return rentang.split("+").map((r) => {
+    const [a, z = a] = r.split("-").map(Number);
+    if (!(a >= 0 && z >= a && z < semua.length)) throw new Error(`${b.id}: rentang tidak sah: ${r}`);
+    return semua.slice(a, z + 1).join("\n").replace(/^\n+|\s+$/g, "");
+  }).join("\n");
+}
 
 // Mutates the sections named in the spec text (without the @case line).
 export function susunKomponen(bagian, spec) {
@@ -23,17 +35,18 @@ export function susunKomponen(bagian, spec) {
       b = bagian.find((x) => x.id === baris.slice(1).trim());
       if (!b) throw new Error(`${baris}: bagian tidak ditemukan`);
       b.komponen = [];
+      delete b.temuanBagian;
       disentuh.add(b);
     } else if (baris.startsWith("! ")) {
       b.komponen.at(-1).catatan = baris.slice(2).trim();
+    } else if (baris.startsWith(">>")) {
+      const t = potong(b, baris.slice(2).trim());
+      b.temuanBagian = b.temuanBagian ? b.temuanBagian + "\n" + t : t;
     } else {
-      const [label, rentang, poin = ""] = baris.split("|").map((s) => s.trim());
-      const semua = b.isi.split("\n");
-      const isi = rentang.split("+").map((r) => {
-        const [a, z = a] = r.split("-").map(Number);
-        return semua.slice(a, z + 1).join("\n").replace(/^\n+|\s+$/g, "");
-      }).join("\n");
-      b.komponen.push({ id: "c" + (b.komponen.length + 1), label, isi, poin: poin.split(",").map((s) => s.trim()).filter(Boolean) });
+      const [label, rentang, poin = "", temuan = ""] = baris.split("|").map((s) => s.trim());
+      const k = { id: "c" + (b.komponen.length + 1), label, isi: potong(b, rentang), poin: poin.split(",").map((s) => s.trim()).filter(Boolean) };
+      if (temuan) k.temuan = potong(b, temuan);
+      b.komponen.push(k);
     }
   }
   for (const x of disentuh) {

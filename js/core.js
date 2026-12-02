@@ -70,7 +70,10 @@
     .filter(Boolean).join(" ");
 
   const barisRapi = (s) => String(s || "").split("\n").map(rapi).filter(Boolean);
-  // Every answer line is used exactly once, and each component lists its lines in answer order
+  // A line that is only a bold heading ("**Hasil**") may be left out; it is never used twice
+  // (also a table separator row "|---|---|")
+  const judulSaja = (l) => /^\*\*[^*]+\*\*:?$/.test(l) || /^\|?[\s:|-]*-{3,}[\s:|-]*$/.test(l);
+  // Every answer line is used exactly once, and each piece lists its lines in answer order
   function isiSama(jawaban, potongan) {
     const a = barisRapi(jawaban), dipakai = new Array(a.length).fill(false);
     for (const isi of potongan) {
@@ -82,7 +85,23 @@
         dipakai[j] = true; pos = j;
       }
     }
-    return dipakai.every(Boolean);
+    return dipakai.every((x, i) => x || judulSaja(a[i]));
+  }
+
+  // Segment labels must be answerable from the question alone: no generic/meta labels, no section names.
+  const NAMA_BAGIAN = {
+    anamnesis: ["anamnesis"], pf: ["pemeriksaan fisik", "pf"], pp: ["pemeriksaan penunjang", "penunjang", "pp"],
+    diagnosis: ["diagnosis", "diagnosis kerja"], holistik: ["diagnosis holistik", "holistik"],
+    tatalaksana: ["tata laksana", "tatalaksana"], edukasi: ["edukasi"], pencegahan: ["pencegahan"], skdi: ["skdi"],
+    lain: ["pertanyaan lain"],
+  };
+  const LABEL_GENERIK = /^(hasil|temuan|catatan|data|umum|lainnya|lain-lain|lain lain|lain|tambahan|slide|halaman|bagian|segmen|poin|kondisi|diagnosis|tabel)\b(\s*\d+|\s+(lain|lainnya|pemeriksaan|tulisan tangan)|\s*:.*)?$/;
+  function labelTerlarang(label, jenis) {
+    const l = String(label || "").trim().toLocaleLowerCase("id").replace(/\s+/g, " ");
+    if (!l) return true;
+    if (/^(hasil|temuan|catatan|slide)\b/.test(l)) return true;
+    if (LABEL_GENERIK.test(l)) return true;
+    return Object.values(NAMA_BAGIAN).some((xs) => xs.includes(l)) || (NAMA_BAGIAN[jenis] || []).includes(l);
   }
 
   function cekKomponen(b) {
@@ -93,6 +112,8 @@
       if (!k.id || ids.has(k.id)) errors.push(k.id ? `id komponen ganda: ${k.id}` : "komponen tanpa id");
       ids.add(k.id);
       if (!String(k.label || "").trim()) errors.push(`${k.id}: label kosong`);
+      else if (labelTerlarang(k.label, b.jenis)) errors.push(`${k.id}: label terlarang (generik, meta, atau nama bagian): ${k.label}`);
+      if (k.temuan !== undefined && !(typeof k.temuan === "string" && rapi(k.temuan))) errors.push(`${k.id}: temuan harus teks`);
       if (!rapi(k.isi)) errors.push(`${k.id}: isi komponen kosong`);
       if (!Array.isArray(k.poin)) errors.push(`${k.id}: poin komponen harus daftar`);
       if (k.waktuMenit !== undefined && !(num(k.waktuMenit) > 0)) errors.push(`${k.id}: waktuMenit harus angka lebih dari 0`);
@@ -105,7 +126,9 @@
         else catatan = catatan.replace(k.catatan, "");
       }
     }
-    if (!isiSama(b.isi, (b.komponen || []).map((k) => k.isi))) errors.push("gabungan isi komponen tidak sama dengan jawaban (ada yang hilang, dobel, atau berubah)");
+    if (b.temuanBagian !== undefined && !(typeof b.temuanBagian === "string" && rapi(b.temuanBagian))) errors.push("temuanBagian harus teks");
+    const potongan = [...(b.komponen || []).flatMap((k) => [k.isi, k.temuan]), b.temuanBagian].filter((x) => typeof x === "string");
+    if (!isiSama(b.isi, potongan)) errors.push("gabungan isi komponen, temuan, dan temuanBagian tidak sama dengan jawaban (ada yang hilang, dobel, atau berubah)");
     for (const p of poin) if (!terkait.has(p)) warnings.push(`poin ${p} tidak terkait komponen mana pun`);
     return { errors, warnings };
   }
@@ -584,7 +607,7 @@
 
   return {
     BAKU, DAY, usableCases, gabungTambahan, isTambahanBaru, bagianTampil, searchCases,
-    punyaKomponen, cekKomponen, sisaCatatan, dedent, isiTampil, barisSkeleton, kompCardId,
+    punyaKomponen, cekKomponen, labelTerlarang, sisaCatatan, dedent, isiTampil, barisSkeleton, kompCardId,
     cardIdFor, cardsFromCases, review, queue, jatuhTempo,
     pickCase, scoreSesi, pickLanjutan, restoreSesi,
     siapSimulasi, bagianUjian, lanjutanBagian, biayaSegmen, fmtJam, fmtBiaya, isiSegmen, tambahWaktu, jamBagian, jamTotal,

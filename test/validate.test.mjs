@@ -147,5 +147,5 @@ test("komponen: wajib di semua bagian berisi bila kasus sudah memakainya", () =>
 });
 test("komponen: isi yang tidak sama dengan jawaban ditolak", () => {
   const c = kasusValid(); c.bagian.forEach(komp); c.bagian[0].komponen[0].isi = "isi lain";
-  assert.match(run([c]).errors.join(), /anamnesis: gabungan isi komponen tidak sama/);
+  assert.match(run([c]).errors.join(), /anamnesis: gabungan isi komponen, temuan, dan temuanBagian tidak sama/);
 });

@@ -162,6 +162,8 @@
   const NILAI_CHIP = { ingat: "chip-green", sebagian: "chip-amber", lupa: "chip-red" };
   const isiKomp = (k) => renderIsi(KL.isiTampil(k));
   const catatanKomp = (k) => (k.catatan ? renderCatatan({ catatan: k.catatan }) : "");
+  // Patient data the examiner gives once asked: never a scored segment
+  const temuanHtml = (md, judul) => (md ? `<div class="temuan"><div class="label">${esc(judul)}</div><div class="isi">${renderIsi(KL.dedent(md))}</div></div>` : "");
   const chipNilai = (v) => (v ? `<span class="chip ${NILAI_CHIP[v]}">${NILAI_LABEL[v]}</span>` : "");
   function skeleton(k, lebar) {
     // roughly 6.9px per character of .isi text; 28px is the card padding
@@ -192,7 +194,7 @@
       if (buka) {
         el.removeAttribute("role"); el.removeAttribute("aria-label");
         if (el.hasAttribute("tabindex")) el.setAttribute("tabindex", "-1"); // keep focus so Tab moves on from here
-        body.innerHTML = `<div class="komp-isi${animate ? " masuk" : ""}"><div class="isi">${isiKomp(k)}</div>${catatanKomp(k)}</div>`;
+        body.innerHTML = `<div class="komp-isi${animate ? " masuk" : ""}"><div class="isi">${isiKomp(k)}</div>${temuanHtml(k.temuan, "Temuan pada pasien")}${catatanKomp(k)}</div>`;
       } else {
         el.setAttribute("role", "button"); el.setAttribute("tabindex", "0"); el.setAttribute("aria-label", `${k.label}, ketuk untuk membuka`);
         body.innerHTML = skeleton(k, lebar);
@@ -206,7 +208,7 @@
       $("[data-tutup]", host).disabled = terbuka.size === 0;
       const tail = $(".komp-tail", host), sisa = KL.sisaCatatan(b);
       if (terbuka.size === n && !tail.firstChild) {
-        tail.innerHTML = `<div class="stack" style="margin-top:10px">${renderFigs(b)}${renderSumberHal(b)}${sisa ? renderCatatan({ catatan: sisa }) : ""}</div>`;
+        tail.innerHTML = `<div class="stack" style="margin-top:10px">${temuanHtml(b.temuanBagian, "Temuan pada pasien")}${renderFigs(b)}${renderSumberHal(b)}${sisa ? renderCatatan({ catatan: sisa }) : ""}</div>`;
         bindFigs(tail, b);
       } else if (terbuka.size < n) tail.innerHTML = "";
     };
@@ -596,6 +598,7 @@
         </div>` : `<div class="seg-b">
           <div class="soft seg-j"><div class="tiny muted">Jawabanmu</div>${sulit && kat ? `<div><b>${esc(kat)}</b></div>` : ""}<div>${jawab.trim() ? esc(jawab) : '<span class="muted">(tidak diketik)</span>'}</div></div>
           <div class="komp open"><div class="komp-h"><span class="komp-l">Kunci</span></div><div class="komp-body"><div class="komp-isi${o.kunci === k.id ? " masuk" : ""}"><div class="isi">${lanjut ? renderIsi(k.isi) : isiKomp(k)}</div>${catatanKomp(k)}</div></div></div>
+          ${k.temuan ? `<div class="temuan penguji${o.kunci === k.id ? " masuk" : ""}"><div class="label">Penguji:</div><div class="isi">${renderIsi(KL.dedent(k.temuan))}</div></div>` : ""}
           <div class="komp-nilai">${Object.entries(NILAI_LABEL).map(([v, l]) => `<button type="button" class="btn btn-soft btn-sm" data-v="${v}" aria-pressed="${st === v}">${l}</button>`).join("")}</div>
         </div>`;
       return `<div class="seg st-${st}${buka ? " open" : ""}${!buka && ses.sorot === k.id ? " sorot" : ""}" data-s="${esc(k.id)}">
@@ -670,6 +673,7 @@
       if (!ses) return;
       belum.forEach((id) => KL.isiSegmen(ses, "nilai", b.id, id, "lupa"));
     }
+    if (b.temuanBagian) { await infoBox("Penguji:", `<div class="temuan penguji"><div class="isi">${renderIsi(KL.dedent(b.temuanBagian))}</div></div>`, "Lanjut"); if (!ses) return; }
     detak();
     ses.aktif = ""; ses.sorot = ""; tBagian = now();
     if (dalamLanjut()) { selesaiUjian(); return; }
@@ -954,6 +958,12 @@
     return { el: m.firstElementChild, close };
   }
   const modalHead = (title, sub) => `<div class="modal-h"><div><h2>${esc(title)}</h2>${sub ? `<p class="small muted" style="margin-top:2px">${esc(sub)}</p>` : ""}</div><button type="button" class="btn btn-ghost btn-icon btn-sm" data-close aria-label="Tutup">${ICON.x}</button></div>`;
+  function infoBox(title, html, ok) {
+    return new Promise((res) => {
+      const m = openModal(`${modalHead(title)}${html}<div class="row" style="justify-content:flex-end;margin-top:16px"><button type="button" class="btn btn-primary" id="okBtn">${esc(ok)}</button></div>`, { onClose: () => res(true) });
+      $("#okBtn", m.el).addEventListener("click", () => m.close());
+    });
+  }
   function confirmBox(title, body, ok, danger, batal = "Batal") {
     return new Promise((res) => {
       let v = false;

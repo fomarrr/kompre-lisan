@@ -23,6 +23,17 @@ Situs statis belajar & simulasi **Ujian Komprehensif Lisan FKUI**. Desain: `docs
 - Tiap rilis: naikkan versi yang sama di `APP_VERSION`, `version.json`, dan `?v=` (`YYYY-MM-DD-N`).
 - Bahasa UI dan commit: Indonesia. Komentar kode: Inggris.
 
+## Segmen (komponen)
+
+Tiap bagian berisi jawaban dibagi jadi `komponen` (segmen) lewat `tools/komponen.mjs`; berlaku untuk Belajar (tap-to-reveal), Simulasi (segmen), dan Hafalan.
+
+- **Kunci vs temuan.** Kunci = yang harus disebut mahasiswa (yang ditanyakan, diperiksa, diminta, diberikan, diedukasikan) → segmen yang dinilai. Temuan = data pasien yang diberikan penguji setelah diminta (hasil anamnesis, nilai TTV/antropometri, hasil PF, hasil lab/EKG/rontgen, contoh hitungan dengan angka pasien) → **bukan** segmen.
+- Temuan disimpan di field `temuan` komponen kunci terkait (Profil lipid → "TG 250"). Yang tidak bisa dipetakan ke satu komponen → `temuanBagian` milik bagian.
+- Tampilan: Simulasi menampilkan temuan sebagai kartu "Penguji:" setelah segmennya di-Cek (tanpa penilaian); `temuanBagian` muncul setelah "Selesai bagian". Belajar menampilkan temuan di bawah isi kunci dengan label "Temuan pada pasien".
+- **Label segmen** harus bisa dijawab dari pertanyaan penguji + vignette saja, dan spesifik ("Profil lipid", "Gejala klasik", "Komplikasi mikrovaskular", "Lini pertama", "Edukasi minum obat"). Dilarang label generik/meta ("Hasil", "Lainnya", "Tambahan", "Catatan", "Catatan tulisan tangan", "Umum", "Lain-lain", "Data", "Slide X", "Diagnosis 1"), label sama dengan nama bagian, dan label yang membocorkan isi atau diagnosis.
+- Satu segmen = satu kategori yang wajar ditanya penguji: pisahkan yang mencampur dua kategori, gabungkan yang hanya satu kata dan tidak bisa berdiri sendiri. Uji tiap segmen: "Kalau penguji bertanya [pertanyaan bagian], bisakah mahasiswa menjawab segmen berlabel ini?"
+- Validator: gabungan isi semua komponen + semua temuan + `temuanBagian` (dinormalisasi; baris yang hanya judul tebal boleh tidak dipakai) harus sama dengan jawaban bagian, dan label terlarang ditolak. Laporan: `docs/laporan-segmen.md` (⚠ = masih meragukan).
+
 ## Konversi
 
 "Lanjutkan konversi" = kerjakan dari kasus pertama yang belum dicentang di bagian *Status konversi* `docs/plan.md`, tanpa bertanya di antara kasus; keraguan diputuskan dan dicatat. Satu kasus: tulis spec (format di kepala `tools/kasus.mjs`) di scratchpad → `node tools/kasus.mjs spec.txt` (menulis data, memvalidasi, menulis `docs/laporan-konversi.md`, mencentang) → commit `data: kasus kNN`. Lihat slide dari `slides/` (`tools/bin/pdf grid`), hanya halaman tanpa teks.
