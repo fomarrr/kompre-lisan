@@ -85,7 +85,47 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Demam",
+     "isi": `**Demam**: onset, suhu diukur, pola, periode bebas demam, obat yang diminum`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Karakteristik nyeri telinga",
+     "isi": `**Nyeri telinga**: kedua sisi, VAS, riwayat keluar cairan, terasa penuh, berdenging, penurunan dengar, sekret (warna, berdenyut), nyeri wajah/paralisis, gatal/benda asing, nyeri saat membuka mulut + KGB (furunkel), nyeri mastoid, nyeri kepala, keseimbangan, sulit menelan, terbangun tersedak`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Faktor risiko dan sumber nyeri alih",
+     "isi": `**Faktor risiko**: batuk pilek, nyeri tekan wajah, penciuman, hidung meler/tersumbat, sakit gigi, tonsilitis (nyeri alih N. V dan IX), mengorek telinga`,
+     "poin": [
+      "p5",
+      "p6",
+      "p8",
+      "p9"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Keluhan saat tidur",
+     "isi": `**Komplikasi (OSA)**: mengorok, mengantuk siang, terbangun sesak/tersedak, konsentrasi turun, pusing pagi`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ],
+   "temuanBagian": "**Hasil**: demam, batuk kering kadang, pilek, nyeri menelan 2 hari; nyeri kedua telinga VAS 7, belum keluar cairan, sulit tidur, mengorok, mengantuk pagi; sejak usia 4 tahun bersin pagi dan meler bila AC/debu, 2x/minggu tidak mengganggu; gosok hidung; tidak mengorek telinga; pertama kali; anak ke-3 dari 4, dua kakak batuk pilek seminggu lalu; ibu pil KB sering lupa"
   },
   {
    "id": "ddnyeri",
@@ -136,7 +176,35 @@
      "ket": "Diagnosis banding nyeri telinga"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Telinga luar",
+     "isi": `**Telinga luar**: benda asing; impaksi serumen; keratosis obturans (nyeri berat, bilateral, terkait sinusitis dan bronkiektasis); kolesteatoma eksterna (otorea, nyeri kronis, unilateral, ulserasi); furunkel (nyeri hebat saat buka mulut, KGB); otitis eksterna difus (nyeri tekan tragus, MAE sempit); otomikosis (gatal); miringitis bulosa; herpes zoster otikus (vesikel dermatom)`,
+     "poin": [
+      "p1",
+      "p3",
+      "p5"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Telinga tengah",
+     "isi": `**Telinga tengah**: OMA; obstruksi tuba; OMSK; otitis media efusi (glue ear); mastoiditis akut; abses ekstradural; barotrauma; neoplasma`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Nyeri alih",
+     "isi": `**Nyeri alih**: N. V (karies, abses, TMJ, rongga mulut, neuralgia sfenopalatina); N. IX (tonsilitis, abses peritonsil, tonsilektomi); N. X (epiglotis, laring, esofagus); C2–C3 (spondilitis, trauma servikal)`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -209,7 +277,99 @@
     }
    ],
    "gambar": [],
-   "catatan": "Satu slide menulis geographic tongue (+), tabel mulut menulis tidak ada; slide mulut juga menulis jumlah gigi 32 pada anak 6 tahun."
+   "catatan": "Satu slide menulis geographic tongue (+), tabel mulut menulis tidak ada; slide mulut juga menulis jumlah gigi 32 pada anak 6 tahun.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keadaan umum, tanda vital, antropometri",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- KU tampak sakit sedang; TTV dalam batas normal; BB 22 kg, TB 123 cm"
+    },
+    {
+     "id": "c2",
+     "label": "Wajah",
+     "isi": ``,
+     "poin": [
+      "p2"
+     ],
+     "temuan": "- Wajah: allergic shiner +, allergic salute +, nasal crease +, facies adenoid −"
+    },
+    {
+     "id": "c3",
+     "label": "KGB sekitar telinga",
+     "isi": ``,
+     "poin": [
+      "p3"
+     ],
+     "temuan": "- KGB pre/retroaurikuler tidak membesar"
+    },
+    {
+     "id": "c4",
+     "label": "Telinga",
+     "isi": ``,
+     "poin": [
+      "p4"
+     ],
+     "temuan": "- Telinga kanan: tidak ada furunkel/nyeri mastoid, liang hiperemis, MT intak **bulging + eksudat purulen**, refleks cahaya jam 5, belum perforasi; kiri dalam batas normal"
+    },
+    {
+     "id": "c5",
+     "label": "Tes penala",
+     "isi": ``,
+     "poin": [
+      "p5"
+     ],
+     "temuan": "- Tes penala: Rinne +, Weber tidak lateralisasi, Schwabach sama"
+    },
+    {
+     "id": "c6",
+     "label": "Hidung",
+     "isi": ``,
+     "poin": [
+      "p6"
+     ],
+     "temuan": "- Hidung: edema konka inferior, sekret encer bening, sedikit livid; tidak ada sekret meatus media"
+    },
+    {
+     "id": "c7",
+     "label": "Tenggorok",
+     "isi": ``,
+     "poin": [
+      "p7"
+     ],
+     "temuan": "- Tenggorok: Friedman II, geographic tongue +, cobblestone −, tonsil T1–T1",
+     "catatan": "Satu slide menulis geographic tongue (+), tabel mulut menulis tidak ada; slide mulut juga menulis jumlah gigi 32 pada anak 6 tahun."
+    },
+    {
+     "id": "c8",
+     "label": "Rinoskopi posterior",
+     "isi": ``,
+     "poin": [
+      "p7"
+     ],
+     "temuan": "- Rinoskopi posterior: hipertrofi adenoid, faring posterior hiperemis"
+    },
+    {
+     "id": "c9",
+     "label": "Skor gejala hidung dan kantuk",
+     "isi": ``,
+     "poin": [
+      "p8"
+     ],
+     "temuan": "**Skoring**: TNSS total 5 (gatal 1, bersin 3, tersumbat 1); NOSE; ESS total 3 (kantuk siang normal rendah)"
+    },
+    {
+     "id": "c10",
+     "label": "Klasifikasi Friedman",
+     "isi": `**Friedman**: I uvula, palatum mole, tonsil terlihat; II uvula terlihat, tonsil tidak; III hanya palatum mole; IV hanya palatum durum`,
+     "poin": [
+      "p9"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -238,7 +398,35 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Darah perifer lengkap",
+     "isi": `- DPL (leukositosis)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Uji alergi",
+     "isi": `- Skin prick test
+- IgE total (darah atau sekret hidung)`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Radiologi sinus",
+     "isi": `- Rontgen sinus paranasal`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -292,7 +480,50 @@
      "ket": "Klasifikasi rinitis alergi"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Masalah telinga",
+     "isi": `- OMA aurikula dekstra stadium supurasi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Masalah hidung",
+     "isi": `- Rinitis alergi intermiten ringan`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Masalah nasofaring",
+     "isi": `- Hipertrofi adenoid`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Masalah tidur",
+     "isi": `- Suspek OSA`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Klasifikasi rinitis alergi",
+     "isi": `**ARIA**: intermiten < 4 hari/minggu atau < 4 minggu; persisten ≥ 4 hari/minggu dan ≥ 4 minggu; ringan: tidur, sekolah/kerja, aktivitas normal, gejala tidak mengganggu; sedang-berat: ≥ 1 terganggu`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "stadium",
@@ -371,7 +602,47 @@
      "ket": "Stadium resolusi"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Stadium 1–2",
+     "isi": `| Stadium | Gambaran | Terapi |
+| Oklusi | MT retraksi, tekanan negatif | buka tuba: tetes hidung HCl efedrin 0,5% (< 12 th) atau 1% (> 12 th); antibiotik bila bakteri |
+| Hiperemis | pembuluh melebar, MT hiperemis, edema | penisilin/ampisilin 7 hari (alergi: eritromisin), analgetik, tetes hidung |`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Stadium 3",
+     "isi": `| Supurasi | edema, eksudat purulen, MT bulging, nyeri dan demam hebat | antibiotik + miringotomi bila MT utuh |`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Stadium 4–5",
+     "isi": `| Perforasi | MT ruptur, sekret berdenyut, pasien tenang | cuci telinga H2O2 3% 3–5 hari, antibiotik (koamoksiklav 2 x 500 mg dewasa) |
+| Resolusi | MT kembali normal, sekret kering | bila tidak resolusi, antibiotik sampai 3 minggu |`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Bila sekret menetap",
+     "isi": `> 3 minggu sekret: OM supuratif subakut; perforasi menetap dan sekret > 1,5–2 bulan: OMSK`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -420,7 +691,45 @@
     }
    ],
    "gambar": [],
-   "catatan": "Slide menulis penisilin '4 x 50–100 mg/kgBB', sedangkan tabel stadium menulis 50–100 mg/kgBB per hari dibagi 4 dosis."
+   "catatan": "Slide menulis penisilin '4 x 50–100 mg/kgBB', sedangkan tabel stadium menulis 50–100 mg/kgBB per hari dibagi 4 dosis.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Infeksi telinga",
+     "isi": `**OMA supurasi**: antibiotik penisilin 4 x 50–100 mg/kgBB selama 7 hari; miringotomi bila membran timpani utuh`,
+     "poin": [
+      "p1",
+      "p2"
+     ],
+     "catatan": "Slide menulis penisilin '4 x 50–100 mg/kgBB', sedangkan tabel stadium menulis 50–100 mg/kgBB per hari dibagi 4 dosis."
+    },
+    {
+     "id": "c2",
+     "label": "Hidung: antihistamin",
+     "isi": `**Rinitis alergi intermiten ringan**: loratadin dewasa 1 x 10 mg, anak 1 x 2,5 mg sirup (1 mg/mL); dan/atau dekongestan`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Hidung: dekongestan",
+     "isi": `- Intranasal oksimetazolin 0,05%/0,1%: anak 2 x 1 puff, dewasa 2 x 2 puff
+- Oral pseudoefedrin HCl: anak 3 x 15 mg (4–5 th), 3 x 30 mg (6–12 th); dewasa 2 x 120 mg atau 3 x 80 mg`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Adenoid",
+     "isi": `**Hipertrofi adenoid**: nilai indikasi operasi`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "tindakan",
@@ -479,7 +788,43 @@
      "ket": "Algoritma ARIA"
     }
    ],
-   "catatan": "Slide adenoid memakai judul tonsilektomi dan indikasinya untuk tonsil."
+   "catatan": "Slide adenoid memakai judul tonsilektomi dan indikasinya untuk tonsil.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Miringotomi",
+     "isi": `**Miringotomi**: insisi pars tensa untuk drainase (beda dengan timpanosintesis: pungsi untuk mikrobiologi); kuadran posteroinferior; dilihat langsung, anak tenang; komplikasi: perdarahan liang telinga, dislokasi tulang pendengaran, trauma fenestra rotundum, N. fasialis, bulbus jugularis`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Indikasi absolut operasi",
+     "isi": `**Operasi (indikasi absolut)**: hipertrofi tonsil dengan obstruksi napas, disfagia berat, gangguan tidur, komplikasi kardiopulmoner; abses peritonsil; tonsilitis dengan kejang demam; curiga keganasan`,
+     "poin": [
+      "p3"
+     ],
+     "catatan": "Slide adenoid memakai judul tonsilektomi dan indikasinya untuk tonsil."
+    },
+    {
+     "id": "c3",
+     "label": "Indikasi relatif operasi",
+     "isi": `**Relatif**: tonsilitis berulang ≥ 3 kali; halitosis akibat tonsilitis kronik; karier Streptococcus beta hemolitikus`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Terapi bertahap rinitis alergi",
+     "isi": `**ARIA**: intermiten ringan: antihistamin H1 oral/intranasal ± dekongestan atau LTRA; intermiten sedang-berat dan persisten ringan: tambah opsi steroid intranasal; persisten sedang-berat: steroid intranasal, evaluasi 2–4 minggu; hindari alergen; cek asma`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   }
  ]
 });

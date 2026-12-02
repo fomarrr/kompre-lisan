@@ -264,3 +264,26 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Masalah hidung · Masalah sinus · Masalah telinga
 <!-- /k12 -->
+
+<!-- k13 -->
+### k13: Anak 6 tahun, demam tinggi dan nyeri pada kedua telinga
+
+53 segmen, 10 baris temuan.
+
+- **anamnesis**: Demam · Karakteristik nyeri telinga · Faktor risiko dan sumber nyeri alih · Keluhan saat tidur · temuanBagian 1 baris
+  - Baris "Hasil" (jawaban pasien: demam, batuk pilek, VAS 7, mengorok, bersin pagi, kakak batuk pilek, ibu lupa pil KB) → temuanBagian karena mencakup banyak segmen.
+- **ddnyeri**: Telinga luar · Telinga tengah · Nyeri alih
+- **pf**: Keadaan umum, tanda vital, antropometri (+temuan) · Wajah (+temuan) · KGB sekitar telinga (+temuan) · Telinga (+temuan) · Tes penala (+temuan) · Hidung (+temuan) · Tenggorok (+temuan) · Rinoskopi posterior (+temuan) · Skor gejala hidung dan kantuk (+temuan) · Klasifikasi Friedman
+  - Semua hasil PF pasien (baris 0–7 dan skor TNSS/ESS) dipindah ke temuan; kuncinya label (daerah yang diperiksa).
+  - ⚠ Pertanyaan sumber berbunyi "Apa temuannya?", tetapi mengikuti aturan, hasil PF tetap temuan, bukan kunci.
+- **pp**: Darah perifer lengkap · Uji alergi · Radiologi sinus
+- **diagnosis**: Masalah telinga · Masalah hidung · Masalah nasofaring · Masalah tidur · Klasifikasi rinitis alergi
+- **stadium**: Stadium 1–2 · Stadium 3 · Stadium 4–5 · Bila sekret menetap
+  - Label memakai nomor stadium supaya nama stadium tidak bocor.
+- **tatalaksana**: Infeksi telinga · Hidung: antihistamin · Hidung: dekongestan · Adenoid
+- **tindakan**: Miringotomi · Indikasi absolut operasi · Indikasi relatif operasi · Terapi bertahap rinitis alergi
+- **edukasi** (tambahan, privat): Telinga dan antibiotik · Alergen dan obat hidung · Cegah penularan · Tanda bahaya
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Masalah telinga · Masalah hidung
+<!-- /k13 -->
