@@ -1,2 +1,2 @@
 // Patient files (Mode Pasien); each id has data/pasien/<id>.json
-window.PASIEN_FILES = ["k01", "k07"];
+window.PASIEN_FILES = ["k01", "k07", "k21"];

@@ -1,0 +1,616 @@
+{
+ "id": "k21",
+ "setting": "puskesmas",
+ "akut": true,
+ "keterangan": "Puskesmas rawat inap; laboratorium dasar tersedia, elektrolit dan kultur harus dirujuk.",
+ "identitas": "An. T, laki-laki, 1,5 tahun (diantar ibu)",
+ "keluhan": "Muntah dan BAB encer sejak 2 hari",
+ "pembuka": "Dok, anak saya muntah terus tiap dikasih susu, BAB-nya cair dari dua hari lalu.",
+ "anamnesis": [
+  {
+   "id": "a-onset",
+   "grup": "Keluhan utama",
+   "tanya": "Sejak kapan diarenya, sehari berapa kali?",
+   "jawab": "Dari dua hari lalu, Dok. Sehari sekitar lima kali.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-feses",
+   "grup": "Keluhan utama",
+   "tanya": "BAB-nya seperti apa? Ada ampas, lendir, atau darah?",
+   "jawab": "Cair tapi masih ada ampasnya, baunya busuk. Tidak ada lendir atau darah.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-ulang",
+   "grup": "Keluhan utama",
+   "tanya": "Pernah sakit seperti ini sebelumnya?",
+   "jawab": "Tiga bulan ini sudah dua kali, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-muntah",
+   "grup": "Keluhan penyerta",
+   "tanya": "Muntahnya bagaimana? Isinya apa?",
+   "jawab": "Tiap dikasih susu langsung muntah, isinya ya susu sama makanan tadi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-demam",
+   "grup": "Keluhan penyerta",
+   "tanya": "Ada demam?",
+   "jawab": "Agak hangat, Dok, tidak terlalu tinggi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-batuk",
+   "grup": "Keluhan penyerta",
+   "tanya": "Ada batuk pilek atau sesak?",
+   "jawab": "Tidak ada sesak, Dok. Batuk pilek juga tidak.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-minum",
+   "grup": "Keluhan penyerta",
+   "tanya": "Masih mau makan dan minum? Kapan terakhir kencing?",
+   "jawab": "Minumnya malah rakus, Dok. Makan tidak mau. Kencing terakhir tiga jam lalu, sedikit.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ],
+   "alasan": "Nafsu minum dan BAK terakhir menilai derajat dehidrasi."
+  },
+  {
+   "id": "a-obat",
+   "grup": "Obat",
+   "tanya": "Sudah diberi obat atau cairan apa di rumah?",
+   "jawab": "Cuma saya kasih teh sama garam, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-kejang",
+   "grup": "Keluhan penyerta",
+   "tanya": "Pernah kejang?",
+   "jawab": "Tidak pernah, Dok.",
+   "kunci": false
+  },
+  {
+   "id": "a-makan",
+   "grup": "Riwayat lain",
+   "tanya": "Biasanya makan apa? Air minumnya dari mana?",
+   "jawab": "Masih ASI sama bubur. Air minum dari air sumur, kadang tidak dimasak.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-rpk",
+   "grup": "Riwayat lain",
+   "tanya": "Di rumah ada yang diare juga?",
+   "jawab": "Tidak ada, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-perinatal",
+   "grup": "Riwayat lain",
+   "tanya": "Waktu hamil dan lahir ada masalah? Imunisasinya lengkap?",
+   "jawab": "Lahir normal di bidan, cukup bulan. Imunisasi ada yang belum, Dok, campak belum.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-kembang",
+   "grup": "Riwayat lain",
+   "tanya": "Sudah bisa jalan dan bicara?",
+   "jawab": "Sudah jalan, bicara baru beberapa kata.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-mainan",
+   "grup": "Riwayat lain",
+   "tanya": "Suka main di luar rumah?",
+   "jawab": "Iya, sering main di tanah sama kakaknya.",
+   "kunci": false
+  },
+  {
+   "id": "a-alergi",
+   "grup": "Obat",
+   "tanya": "Ada alergi obat atau makanan?",
+   "jawab": "Setahu saya tidak ada.",
+   "kunci": false
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-ku",
+   "grup": "Umum",
+   "nama": "Keadaan umum, tanda vital, antropometri",
+   "temuan": "Gelisah, rewel. Nadi 130 x/menit, napas 32 x/menit, suhu 38,0 °C. BB 10,5 kg, PB 80 cm.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-uub",
+   "grup": "Kepala",
+   "nama": "Ubun-ubun",
+   "temuan": "Ubun-ubun besar sudah menutup.",
+   "kunci": false
+  },
+  {
+   "id": "f-mata",
+   "grup": "Kepala",
+   "nama": "Mata",
+   "temuan": "Mata cekung, air mata berkurang saat menangis.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-mulut",
+   "grup": "Kepala",
+   "nama": "Mulut",
+   "temuan": "Mukosa bibir dan lidah kering.",
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  {
+   "id": "f-dada",
+   "grup": "Dada",
+   "nama": "Paru dan jantung",
+   "temuan": "Napas vesikuler, tidak ada ronki. BJ I–II reguler, tidak ada gallop.",
+   "kunci": true,
+   "segmen": [
+    "pf/c4"
+   ]
+  },
+  {
+   "id": "f-abd",
+   "grup": "Abdomen",
+   "nama": "Abdomen dan turgor",
+   "temuan": "Datar, bising usus meningkat. Cubitan kulit perut kembali lambat.",
+   "kunci": true,
+   "segmen": [
+    "pf/c5"
+   ]
+  },
+  {
+   "id": "f-eks",
+   "grup": "Ekstremitas",
+   "nama": "Ekstremitas",
+   "temuan": "Akral hangat, CRT < 2 detik.",
+   "kunci": false
+  },
+  {
+   "id": "f-bokong",
+   "grup": "Bokong",
+   "nama": "Bokong dan perianal",
+   "temuan": "Eritema natum di sekitar anus, feses di popok berbau asam.",
+   "kunci": true,
+   "segmen": [
+    "pf/c6"
+   ]
+  },
+  {
+   "id": "f-telinga",
+   "grup": "Kepala",
+   "nama": "Telinga",
+   "temuan": "Membran timpani intak, tidak hiperemis.",
+   "kunci": false
+  }
+ ],
+ "pp": [
+  {
+   "id": "dpl",
+   "tes": "Darah perifer lengkap dan hitung jenis",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Hb 11,6; Ht 36; leukosit 9.200; hitung jenis dalam batas normal; trombosit 310.000",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "urin",
+   "tes": "Urinalisis",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "BJ 1,030; leukosit 0–1/LPB; nitrit negatif; keton +1",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  {
+   "id": "feses",
+   "tes": "Feses lengkap",
+   "tersedia": true,
+   "waktuMenit": 45,
+   "hasil": "Cair, lendir negatif, darah negatif, leukosit 0–2/LPB, eritrosit negatif, telur cacing negatif, pH 5",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "elektrolit",
+   "tes": "Elektrolit",
+   "tersedia": false,
+   "waktuMenit": 60,
+   "hasil": "Na 134; K 3,6; Cl 100",
+   "kunci": true,
+   "segmen": [
+    "pp/c4"
+   ]
+  },
+  {
+   "id": "kultur",
+   "tes": "Kultur feses",
+   "tersedia": false,
+   "waktuMenit": 2880,
+   "hasil": "Tidak tumbuh kuman patogen.",
+   "kunci": false,
+   "alasan": "Tidak ada darah atau lendir; bukan indikasi kultur."
+  },
+  {
+   "id": "widal",
+   "tes": "Tes Widal",
+   "tersedia": true,
+   "waktuMenit": 60,
+   "hasil": "Negatif",
+   "kunci": false,
+   "alasan": "Demam baru 2 hari dan klinis diare akut; Widal tidak membantu."
+  },
+  {
+   "id": "bno",
+   "tes": "Foto polos abdomen",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Tidak tampak tanda obstruksi.",
+   "kunci": false,
+   "alasan": "Tidak ada distensi atau tanda obstruksi."
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "kaen",
+   "nama": "Rehidrasi IV KaEN 3B",
+   "jenis": "cairan",
+   "dosisOpsi": [
+    {
+     "teks": "10–15 kg 175",
+     "benar": true,
+     "label": "175 mL/kg/hari (± 1.840 mL/hari)"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "200 mL/kg/hari"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "100 mL/kg/hari"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "BB 10,5 kg: KaEN 3B 175 mL/kg/hari, lalu maintenance KaEN 1B (slide).",
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  },
+  {
+   "id": "zinc",
+   "nama": "Zinc",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "10 mg selama 14 hari",
+     "benar": true
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "20 mg selama 3 hari"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "10 mg selama 3 hari"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Berat > 10 kg: zinc 10 mg selama 14 hari (slide).",
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  },
+  {
+   "id": "mpasi",
+   "nama": "Lanjutkan ASI dan MPASI, sedikit tapi sering",
+   "jenis": "prosedur",
+   "dosisOpsi": [],
+   "nilai": "benar",
+   "alasan": "Nutrisi tetap diberikan (slide).",
+   "segmen": [
+    "tatalaksana/c2"
+   ]
+  },
+  {
+   "id": "loperamid",
+   "nama": "Loperamid",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "berbahaya",
+   "alasan": "Antimotilitas dikontraindikasikan pada anak di bawah 2 tahun: risiko ileus dan depresi SSP."
+  },
+  {
+   "id": "kotri",
+   "nama": "Kotrimoksazol",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "salah",
+   "alasan": "Anak ini tidak perlu antibiotik: tidak ada darah, kolera, atau faktor risiko (slide)."
+  },
+  {
+   "id": "metro",
+   "nama": "Metronidazol",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "salah",
+   "alasan": "Tidak ada trofozoit E. histolytica atau Giardia; diare belum 14 hari (slide)."
+  },
+  {
+   "id": "puasa",
+   "nama": "Puasakan anak sampai diare berhenti",
+   "jenis": "prosedur",
+   "dosisOpsi": [],
+   "nilai": "salah",
+   "alasan": "Nutrisi harus dilanjutkan; puasa memperlambat pemulihan mukosa."
+  },
+  {
+   "id": "probiotik",
+   "nama": "Probiotik",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "netral",
+   "alasan": "Tidak ada di kunci slide; tidak mengganti rehidrasi dan zinc."
+  },
+  {
+   "id": "parasetamol",
+   "nama": "Parasetamol sirup",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "netral",
+   "alasan": "Boleh untuk demam, tetapi bukan prinsip utama tata laksana diare."
+  }
+ ],
+ "status": [
+  {
+   "id": "awal",
+   "vital": {
+    "td": "90/60",
+    "nadi": 130,
+    "napas": 32,
+    "suhu": 38.0,
+    "spo2": 98
+   },
+   "deskripsi": "Gelisah, rewel, minum dengan lahap. Mata cekung, mukosa kering.",
+   "transisi": [
+    {
+     "ke": "membaik",
+     "dengan": [
+      "kaen"
+     ]
+    },
+    {
+     "ke": "berat",
+     "menit": 60,
+     "tanpa": [
+      "kaen"
+     ]
+    },
+    {
+     "ke": "lemas",
+     "menit": 30,
+     "tanpa": [
+      "kaen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lemas",
+   "vital": {
+    "td": "85/55",
+    "nadi": 145,
+    "napas": 36,
+    "suhu": 38.2,
+    "spo2": 98
+   },
+   "deskripsi": "Masih muntah dua kali; anak mulai lemas, belum kencing.",
+   "transisi": [
+    {
+     "ke": "membaik",
+     "dengan": [
+      "kaen"
+     ]
+    },
+    {
+     "ke": "berat",
+     "menit": 60,
+     "tanpa": [
+      "kaen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "membaik",
+   "akhir": true,
+   "vital": {
+    "td": "95/60",
+    "nadi": 112,
+    "napas": 28,
+    "suhu": 37.6,
+    "spo2": 99
+   },
+   "deskripsi": "Setelah rehidrasi, anak lebih tenang, sudah kencing, mata tidak lagi cekung.",
+   "transisi": []
+  },
+  {
+   "id": "berat",
+   "akhir": true,
+   "vital": {
+    "td": "70/40",
+    "nadi": 168,
+    "napas": 42,
+    "suhu": 38.4,
+    "spo2": 96
+   },
+   "deskripsi": "Dehidrasi berat: letargi, nadi cepat lemah, cubitan kulit kembali sangat lambat. Rehidrasi terlambat.",
+   "transisi": []
+  }
+ ],
+ "diagnosis": {
+  "kerja": "Diare akut dengan dehidrasi ringan-sedang",
+  "sinonim": [
+   "DADRS",
+   "Diare akut dehidrasi ringan sedang",
+   "Diare akut dengan dehidrasi ringan sedang",
+   "Gastroenteritis akut dengan dehidrasi ringan-sedang",
+   "GEA dehidrasi ringan sedang",
+   "Diare akut dehidrasi tidak berat"
+  ],
+  "dd": [
+   "Intoleransi laktosa",
+   "Infeksi saluran kemih"
+  ],
+  "pengecoh": [
+   "Diare akut dengan dehidrasi berat",
+   "Disentri",
+   "Kolera"
+  ],
+  "segmen": [
+   "diagnosis/c1",
+   "diagnosis/c4"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "Makan sedikit tapi sering; pisang halus dan bubur",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Bila diare lagi: oralit 10 mL/kg tiap diare dan 5 mL/kg tiap muntah",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e3",
+   "teks": "Kejar imunisasi yang tertinggal",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "e4",
+   "teks": "BAB di toilet; air minum bersih dan dimasak; PHBS",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ]
+  },
+  {
+   "id": "e5",
+   "teks": "Hentikan ASI selama diare",
+   "kunci": false
+  },
+  {
+   "id": "e6",
+   "teks": "Larutan teh dan garam cukup sebagai pengganti oralit",
+   "kunci": false
+  },
+  {
+   "id": "e7",
+   "teks": "Beli obat antidiare di warung bila BAB masih cair",
+   "kunci": false
+  }
+ ],
+ "disposisi": {
+  "benar": "rawat",
+  "alasanOpsi": [
+   {
+    "teks": "Rehidrasi IV dan observasi sampai dehidrasi teratasi",
+    "benar": true
+   },
+   {
+    "teks": "Pulang dengan oralit saja karena demam tidak tinggi",
+    "benar": false
+   },
+   {
+    "teks": "Rujuk ke RS karena butuh antibiotik",
+    "benar": false
+   },
+   {
+    "teks": "Kontrol besok tanpa terapi",
+    "benar": false
+   }
+  ]
+ },
+ "targetWaktu": [
+  {
+   "id": "t-rehid",
+   "label": "Rehidrasi dimulai ≤ 30 menit",
+   "jenis": "tindakan",
+   "ref": "kaen",
+   "menit": 30
+  }
+ ],
+ "catatan": [
+  "Slide menulis dosis zinc 10 mg untuk berat > 10 kg."
+ ]
+}
