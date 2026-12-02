@@ -74,7 +74,39 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Karakteristik diare",
+     "isi": `**Diare**: sejak kapan, jumlah, ampas vs cairan, warna, darah, pernah sebelumnya`,
+     "poin": [
+      "p1",
+      "p2",
+      "p5",
+      "p6"
+     ],
+     "temuan": "**Cerita kasus**: muntah setiap diberi susu, isi sesuai makanan/minuman; BAB cair 5x/hari masih berampas, bau busuk, tanpa lendir/darah; demam tidak tinggi; BAK terakhir 3 jam lalu; hanya diberi teh dan garam; 3 bulan terakhir 2x sakit serupa"
+    },
+    {
+     "id": "c2",
+     "label": "Keluhan penyerta dan hidrasi",
+     "isi": `**Penyerta**: demam, mual muntah, sesak, masih mau makan-minum, BAK terakhir`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Riwayat keluarga, sosial, kehamilan, tumbuh kembang",
+     "isi": `**Lain**: RPK; sosial ekonomi dan kebiasaan makan; kehamilan, kelahiran, imunisasi, tumbuh kembang`,
+     "poin": [
+      "p7",
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -123,7 +155,58 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keadaan umum, tanda vital, antropometri",
+     "isi": `- KU dan kesadaran; tanda vital dan antropometri`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Mata",
+     "isi": `- Mata: air mata, mata cekung`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Mulut",
+     "isi": `- Mulut: mukosa`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Dada",
+     "isi": `- Dada: ronki atau gallop`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Abdomen",
+     "isi": `- Abdomen: turgor kulit`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Bokong",
+     "isi": `- Bokong: feses bau asam, eritema natum`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -155,7 +238,42 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Darah dan hitung jenis",
+     "isi": `- DPL: leukositosis bila bakteri
+- Hitung jenis: shift to the left pada bakteri`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Urin",
+     "isi": `- Urinalisis: ISK dan status rehidrasi`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Feses",
+     "isi": `- Feses lengkap`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Elektrolit",
+     "isi": `- Elektrolit`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -206,7 +324,43 @@
      "ket": "Patogenesis dan penilaian dehidrasi (WHO)"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- DADRS (diare akut dengan dehidrasi ringan-sedang)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Patogenesis",
+     "isi": `**Patogenesis**: virus merusak epitel dan memendekkan vili; bakteri adhesi, invasi, toksin; protozoa adhesi, mikroabses`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Etiologi",
+     "isi": `**Etiologi**: rotavirus, ETEC, Shigella, C. jejuni, V. cholerae O1, Salmonella, Cryptosporidium`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Penilaian derajat dehidrasi",
+     "isi": `**WHO**: nilai kondisi, mata, air mata, mulut-lidah, haus, cubit kulit, ubun-ubun, ekstremitas, nadi, napas; timbang anak
+- C: berat, kehilangan > 10% BB; B: ringan-sedang, 5–10%; A: tanpa dehidrasi, < 5%`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -253,7 +407,34 @@
     }
    ],
    "gambar": [],
-   "catatan": "Dosis zinc ditulis 10 mg untuk berat > 10 kg."
+   "catatan": "Dosis zinc ditulis 10 mg untuk berat > 10 kg.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Prinsip 1–2 beserta dosis",
+     "isi": `1. Rehidrasi: IV KaEN 3B: 3–10 kg 200 mL/kg/hari; 10–15 kg 175; > 15 kg 135. Lalu maintenance KaEN 1B (10 x 100, 10 x 50, sisa x 20)
+2. Zinc: berat > 10 kg: 10 mg selama 14 hari`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+     ],
+     "catatan": "Dosis zinc ditulis 10 mg untuk berat > 10 kg."
+    },
+    {
+     "id": "c2",
+     "label": "Prinsip 3–5",
+     "isi": `3. Nutrisi: lanjutkan MPASI
+4. Antibiotik bila perlu (anak ini tidak perlu)
+5. Edukasi`,
+     "poin": [
+      "p1",
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "antibiotik",
@@ -310,7 +491,43 @@
      "ket": "Antibiotik dan antiparasit"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Indikasi antibiotik",
+     "isi": `**Faktor risiko indikasi antibiotik**: usia < 3 (atau 6) bulan; klinis berat; malnutrisi; penyakit kronik/imunodefisiensi; tempat penitipan/rumah sakit/institusi; traveler's diarrhea`,
+     "poin": [
+      "p1",
+      "p5"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kolera",
+     "isi": `**Kolera**: tetrasiklin atau doksisiklin (resisten: furazolidon, kotrimoksazol, kloramfenikol)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Disentri",
+     "isi": `**Disentri** (diterapi sebagai shigellosis): sefiksim, asam nalidiksat`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Amebiasis dan giardiasis",
+     "isi": `**Amebiasis**: metronidazol bila trofozoit E. histolytica mengandung eritrosit atau darah menetap setelah terapi shigellosis
+**Giardiasis**: metronidazol bila diare > 14 hari atau Giardia pada feses`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -355,7 +572,44 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Pola makan",
+     "isi": `- Makan sedikit tapi sering
+- Pisang halus, bubur`,
+     "poin": [
+      "p1",
+      "p4"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Oralit di rumah",
+     "isi": `- Bila diare lagi: oralit 10 mL/kg tiap diare, 5 mL/kg tiap muntah`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Imunisasi",
+     "isi": `- Kejar imunisasi`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Higiene",
+     "isi": `- BAB di toilet; air minum bersih dan dimasak; PHBS`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "imunisasi",
@@ -415,7 +669,57 @@
      "ket": "VVM dan lemari es vaksin"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Pasif dan aktif",
+     "isi": `- Pasif: transfer antibodi (ATS pada luka tusuk, HBIg pada bayi ibu HBsAg+); aktif: vaksin merangsang antibodi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Efektivitas vaksin",
+     "isi": `- Edukasi orang tua: proteksi sekitar 90%, bila sakit lebih ringan`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Vaksin hidup",
+     "isi": `- Hidup dilemahkan: BCG, OPV, campak, mumps, rubella, varisela`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Vaksin inaktif",
+     "isi": `- Inaktif: utuh (pertusis whole cell, IPV) atau fraksi (toksoid difteri dan tetanus, influenza, Hib, pneumokokus, tifoid, hepatitis A dan B); perlu 2–5 dosis`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Penyimpanan di lemari es",
+     "isi": `- Lemari es: rak I polio, campak, BCG; rak II DPT, hepatitis B; rak III DT, TT; cold pack menjaga suhu; catat suhu 2x sehari`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Membaca VVM",
+     "isi": `- VVM: segi empat lebih terang dari lingkaran boleh dipakai; sama atau lebih gelap jangan dipakai`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "jadwal",
@@ -471,7 +775,52 @@
      "ket": "Jadwal imunisasi anak"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Usia 0–1 bulan",
+     "isi": `- < 24 jam: HB-0
+- 1 bulan: BCG, polio 1`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Usia 2–4 bulan",
+     "isi": `- 2 bulan: DPT-HB-Hib 1, polio 2
+- 3 bulan: DPT-HB-Hib 2, polio 3
+- 4 bulan: DPT-HB-Hib 3, polio 4, IPV`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Usia 9 dan 18 bulan",
+     "isi": `- 9 bulan: campak/MR
+- 18 bulan: DPT-HB-Hib dan MR lanjutan`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Usia sekolah",
+     "isi": `- Kelas 1 SD: DT dan campak/MR; kelas 2 dan 5: Td`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Imunisasi dasar",
+     "isi": `- Imunisasi dasar: hepatitis B, polio, BCG, DTP, campak`,
+     "poin": []
+    }
+   ]
   }
  ]
 });

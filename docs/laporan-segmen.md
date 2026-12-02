@@ -423,3 +423,24 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Kelainan utama
 <!-- /k20 -->
+
+<!-- k21 -->
+### k21: Anak 1,5 tahun, muntah dan BAB encer sejak 2 hari
+
+49 segmen, 1 baris temuan.
+
+- **anamnesis**: Karakteristik diare (+temuan) · Keluhan penyerta dan hidrasi · Riwayat keluarga, sosial, kehamilan, tumbuh kembang
+  - "Cerita kasus" (muntah tiap diberi susu, BAB cair 5x, BAK 3 jam lalu, diberi teh-garam, 2x sakit serupa) = jawaban ibu → temuan Karakteristik diare.
+- **pf**: Keadaan umum, tanda vital, antropometri · Mata · Mulut · Dada · Abdomen · Bokong
+- **pp**: Darah dan hitung jenis · Urin · Feses · Elektrolit
+- **diagnosis**: Diagnosis utama · Patogenesis · Etiologi · Penilaian derajat dehidrasi
+- **tatalaksana**: Prinsip 1–2 beserta dosis · Prinsip 3–5
+  - ⚠ Pertanyaannya "sebutkan 5 prinsip", jadi label memakai nomor prinsip supaya nama prinsip tidak bocor.
+- **antibiotik**: Indikasi antibiotik · Kolera · Disentri · Amebiasis dan giardiasis
+- **edukasi**: Pola makan · Oralit di rumah · Imunisasi · Higiene
+- **imunisasi**: Pasif dan aktif · Efektivitas vaksin · Vaksin hidup · Vaksin inaktif · Penyimpanan di lemari es · Membaca VVM
+- **jadwal**: Usia 0–1 bulan · Usia 2–4 bulan · Usia 9 dan 18 bulan · Usia sekolah · Imunisasi dasar
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Penyakit utama
+<!-- /k21 -->
