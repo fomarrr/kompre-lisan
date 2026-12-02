@@ -651,3 +651,25 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Kompetensi terkait
 <!-- /k31 -->
+
+<!-- k32 -->
+### k32: Laki-laki 23 tahun, datang ke IGD karena luka tembak 5 jam lalu
+
+43 segmen, 6 baris temuan.
+
+- **primary**: Airway (+temuan) · Breathing (+temuan) · Circulation (+temuan) · Disability (+temuan) · Exposure (+temuan)
+  - Semua baris primary survey adalah hasil pasien (A clear, RR 20, nadi 100, GCS 15, trauma dada kiri) → temuan; kuncinya label A–E.
+- **anamnesis**: Kronologis kejadian (+temuan) · Keluhan penyulit dada
+  - Baris "Hasil" (ditembak saat naik motor, dada tidak tembus, lengan tembus, tindakan di klinik) → temuan Kronologis kejadian.
+- **pf**: Keadaan umum dan tanda syok · Pemeriksaan dada · Tanda bahaya dan tindakan segera · Dinding dada: krepitasi dan luka terbuka
+- **lokalis**: Luka di dada · Luka di lengan · Menilai jarak dan arah tembakan
+  - ⚠ Deskripsi luka pasien tetap kunci karena pertanyaannya meminta mendeskripsikan luka secara forensik.
+- **pp**: Darah · Radiologi · Gas darah dan elektrolit · Hemostasis
+- **tatalaksana**: Analgetik · Profilaksis tetanus · Antibiotik · Perdarahan
+- **rujuk**: Indikasi rujuk · Indikasi torakotomi · Tindakan sebelum rujuk · Lokasi pemasangan drain
+- **diagnosis** (tambahan, privat): Luka di dada · Luka di lengan · Yang perlu disingkirkan
+- **edukasi** (tambahan, privat): Kondisi dan persetujuan · Tanda bahaya · Aspek hukum
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Kompetensi terkait
+<!-- /k32 -->
