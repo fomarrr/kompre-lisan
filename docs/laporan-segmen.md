@@ -673,3 +673,25 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Kompetensi terkait
 <!-- /k32 -->
+
+<!-- k33 -->
+### k33: Pasien cedera saat atraksi dengan api
+
+53 segmen, 0 baris temuan.
+
+- Sumber tidak memuat data pasien tertentu, jadi tidak ada temuan.
+- **primary**: Airway dan servikal · Breathing · Circulation · Disability · Exposure
+- **cairan**: Indikasi resusitasi · Rumus resusitasi · Pemantauan · Analgesia · Pipa dan kateter · Radiologi · Cairan rumatan · Tujuan terapi cairan
+- **anamnesis**: Riwayat singkat trauma · Riwayat paparan · Tambahan pada anak
+- **pf**: Pemeriksaan menyeluruh · Derajat I dan IIa · Derajat IIb dan III · Luas pada dewasa · Luas pada anak · Kategori berat
+- **pp**: Darah · Monitor jantung dan oksigen · Radiologi
+- **diagnosis**: Unsur rumusan diagnosis
+- **dressing**: Derajat IIa–IIb · Derajat III · Kapan ganti balutan
+- **nutrisi**: Kebutuhan kalori · Makronutrien · Mikronutrien
+- **komplikasi**: Jaringan parut · Kontraktur
+- **rujuk**: Usia dan luas · Derajat dan lokasi · Penyebab khusus · Kondisi penyerta
+- **skdi**: Derajat 1–2 · Derajat 3–4
+- **edukasi** (tambahan, privat): Pertolongan pertama · Perawatan balutan dan tanda infeksi · Nutrisi dan latihan gerak
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+<!-- /k33 -->

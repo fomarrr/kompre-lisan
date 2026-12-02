@@ -107,7 +107,53 @@
      "ket": "Circulation"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Airway dan servikal",
+     "isi": `**A (airway + servikal)**: tanda trauma inhalasi: luka bakar wajah, alis dan bulu hidung terbakar, edema mukosa bibir dan intraoral, lidah bengkak (ragu: laringoskopi); suara serak, wheezing, gargling; aliran udara menurun/tidak ada. Jaga patensi; bila ada 3 tanda terakhir pada look: intubasi; collar neck`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Breathing",
+     "isi": `**B (breathing)**: usaha napas, sianosis, tracheal tug, otot bantu, saturasi; keracunan CO (merah cherry, tidak bernapas); eskar melingkar dada → eskarotomi. Waspada napas < 10 atau > 30x/menit; oksigen 100% 12–15 L/menit NRM; nilai indikasi intubasi`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Circulation",
+     "isi": `**C (circulation)**: TD, CRT < 2 detik, hipovolemia, eskar melingkar ekstremitas → eskarotomi; IV 2 jalur besar (no. 16) di area tidak terbakar, bila tidak bisa vena seksi; ambil DPL, elektrolit, AGD, laktat; bolus kristaloid (RL); cari perdarahan lain (toraks, abdomen, pelvis, femur)`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability",
+     "isi": `**D**: GCS, AVPU, refleks cahaya pupil`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Exposure",
+     "isi": `**E**: lepas aksesoris dan pakaian, miringkan untuk melihat sisi posterior, jaga hangat, hitung luas dengan rule of nines`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "cairan",
@@ -184,7 +230,76 @@
      "ket": "Cairan, analgesia, pipa, dan rumus rumatan"
     }
    ],
-   "catatan": "Slide menulis 'Harold-Segar' dan 'Darrow'."
+   "catatan": "Slide menulis 'Harold-Segar' dan 'Darrow'.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Indikasi resusitasi",
+     "isi": `- Indikasi resusitasi: luas > 20% (dewasa), > 10% (anak)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Rumus resusitasi",
+     "isi": `- Parkland modifikasi: 3–4 ml/kgBB/% luas luka bakar; anak ditambah cairan rumatan; kristaloid (Hartmann/RL)
+- Separuh dalam 8 jam pertama, sisanya 16 jam berikutnya; dihitung sejak saat trauma`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Pemantauan",
+     "isi": `- Monitor: produksi urin tiap jam, EKG, nadi, TD, napas, pulse oximetry, AGD; titrasi`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Analgesia",
+     "isi": `- Analgesia: morfin IV 0,05–0,1 mg/kg, titrasi`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Pipa dan kateter",
+     "isi": `- Pipa: NGT bila luas > 10% (anak) / > 20% (dewasa), cedera penyerta, atau dekompresi; kateter Foley untuk urin`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Radiologi",
+     "isi": `- Radiologi: tulang servikal, toraks, panggul, lain sesuai indikasi`,
+     "poin": []
+    },
+    {
+     "id": "c7",
+     "label": "Cairan rumatan",
+     "isi": `**Rumatan (Darrow)**: 10 kg pertama 100, 10 kg kedua 50, selanjutnya 20 ml/kgBB/24 jam
+**Modifikasi Holliday-Segar**: 4, 2, 1 ml/kgBB/jam`,
+     "poin": [
+      "p7",
+      "p8"
+     ],
+     "catatan": "Slide menulis 'Harold-Segar' dan 'Darrow'."
+    },
+    {
+     "id": "c8",
+     "label": "Tujuan terapi cairan",
+     "isi": `**Tujuan terapi cairan**: resusitasi, rumatan, replacement, redistribusi`,
+     "poin": [
+      "p9"
+     ]
+    }
+   ]
   },
   {
    "id": "anamnesis",
@@ -225,7 +340,36 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Riwayat singkat trauma",
+     "isi": `**AMPLE**: alergi; obat yang dikonsumsi; penyakit terdahulu; makan terakhir; peristiwa saat trauma`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Riwayat paparan",
+     "isi": `**Luka bakar**: durasi paparan, jenis pakaian, suhu dan kondisi air bila air panas, kecukupan pertolongan pertama`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Tambahan pada anak",
+     "isi": `**Anak**: tambah riwayat kehamilan, kelahiran, tumbuh kembang, imunisasi`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -312,7 +456,60 @@
      "ket": "Kategori kedalaman luka bakar"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Pemeriksaan menyeluruh",
+     "isi": `- Secondary survey: pemeriksaan kepala sampai kaki setelah ancaman nyawa teratasi`,
+     "poin": []
+    },
+    {
+     "id": "c2",
+     "label": "Derajat I dan IIa",
+     "isi": `- I (superfisial): epidermis; merah, kering, nyeri; hilang 48–72 jam tanpa cacat
+- IIa: epidermis + sebagian dermis; merah muda, bula, bengkak, nyeri; sembuh 2 minggu, parut minimal`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Derajat IIb dan III",
+     "isi": `- IIb: dermis dalam; merah-pucat, basah, nyeri (-); sembuh minggu–bulan dengan parut
+- III: seluruh dermis atau lebih; putih, eskar, tanpa perfusi dan sensasi; granulasi setelah minggu kedua → skin graft cegah kontraktur`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Luas pada dewasa",
+     "isi": `**Rule of nines dewasa**: kepala 9; badan depan 18; belakang 18; tiap lengan 9; tiap tungkai 18; genital 1`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Luas pada anak",
+     "isi": `**Anak**: kepala 18; badan depan 18; belakang 18; tiap lengan 9; tiap tungkai 14`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Kategori berat",
+     "isi": `**Berat**: ringan: II < 15%; sedang: II 15–25% atau III < 10% (kecuali wajah, tangan, kaki); berat: II > 25%, III > 10% atau di wajah/tangan/kaki, listrik, disertai trauma jalan napas, fraktur, jaringan lunak luas`,
+     "poin": [
+      "p7",
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -348,7 +545,35 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Darah",
+     "isi": `- DPL, elektrolit, AGD, laktat`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Monitor jantung dan oksigen",
+     "isi": `- EKG, pulse oximetry`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Radiologi",
+     "isi": `- Radiologi: servikal, toraks, panggul, lain sesuai indikasi`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -383,7 +608,22 @@
     }
    ],
    "gambar": [],
-   "catatan": "Sumber tidak menuliskan diagnosis untuk pasien tertentu; rumusan disusun dari slide klasifikasi."
+   "catatan": "Sumber tidak menuliskan diagnosis untuk pasien tertentu; rumusan disusun dari slide klasifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Unsur rumusan diagnosis",
+     "isi": `- Luka bakar, sebut penyebab, derajat (I–III), luas (% TBSA), lokasi, dan kategori berat (ringan/sedang/berat)`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ],
+     "catatan": "Sumber tidak menuliskan diagnosis untuk pasien tertentu; rumusan disusun dari slide klasifikasi."
+    }
+   ]
   },
   {
    "id": "dressing",
@@ -424,7 +664,35 @@
      "ket": "Pilihan balutan"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Derajat IIa–IIb",
+     "isi": `- IIa: transparent film dressing
+- IIa–IIb: foam dressing, moist exposed burn ointment, tulle/kasa lembap`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Derajat III",
+     "isi": `- III: nano-crystal silver, krim silver sulfadiazin, salep antibiotik`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kapan ganti balutan",
+     "isi": `- Ganti balutan bila: terlepas, cairan tembus, eksudat bocor, bau busuk, demam tanpa penjelasan, bengkak jaringan perifer`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "nutrisi",
@@ -465,7 +733,37 @@
     }
    ],
    "gambar": [],
-   "catatan": "Batas karbohidrat tertulis '5 mg/kgBB' tanpa satuan waktu; janggal."
+   "catatan": "Batas karbohidrat tertulis '5 mg/kgBB' tanpa satuan waktu; janggal.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kebutuhan kalori",
+     "isi": `- Hipermetabolik: nutrisi 2x lebih banyak
+- Kalori 24 jam = (25 kkal x kgBB) + (40 kkal x %TBSA)`,
+     "poin": [
+      "p1",
+      "p5"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Makronutrien",
+     "isi": `- Karbohidrat 30–40% (tidak lebih dari 5 mg/kgBB); protein 2,5–3 g/kg/hari; lemak 15–25 g/hari`,
+     "poin": [
+      "p2",
+      "p3"
+     ],
+     "catatan": "Batas karbohidrat tertulis '5 mg/kgBB' tanpa satuan waktu; janggal."
+    },
+    {
+     "id": "c3",
+     "label": "Mikronutrien",
+     "isi": `- Antioksidan; vitamin A dan beta karoten 10.000 IU/hari; vitamin C 500–1000 mg/hari; vitamin E 100–400 IU/hari`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "komplikasi",
@@ -499,7 +797,29 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Jaringan parut",
+     "isi": `- Parut hipertrofi: menebal, tidak rata, gelap, tidak melebihi batas luka
+- Keloid: melebihi batas luka; deltoid, sternum, punggung, telinga`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kontraktur",
+     "isi": `- Kontraktur: dapat menyebabkan deformitas; dibebaskan dengan graft atau flap`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "rujuk",
@@ -547,7 +867,45 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Usia dan luas",
+     "isi": `- Usia < 1 tahun; 1–2 tahun dengan > 5% TBSA; > 2 tahun partial thickness > 10% TBSA`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Derajat dan lokasi",
+     "isi": `- Derajat III
+- Wajah, jari tangan, jari kaki, genitalia, perineum; melingkari tangan atau dada`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Penyebab khusus",
+     "isi": `- Listrik/petir, kimia, inhalasi`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Kondisi penyerta",
+     "isi": `- Penyakit penyulit, disertai trauma, anak dicurigai korban kekerasan, sepsis, tata laksana tidak tersedia di fasilitas primer`,
+     "poin": [
+      "p5",
+      "p6",
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "skdi",
@@ -570,7 +928,25 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Derajat 1–2",
+     "isi": `- Luka bakar derajat 1 dan 2: 4A`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Derajat 3–4",
+     "isi": `- Luka bakar derajat 3 dan 4: 3B`,
+     "poin": [
+      "p2"
+     ]
+    }
+   ]
   }
  ]
 });
