@@ -195,3 +195,42 @@ test("buildTinjauan hanya memuat bagian tambahan yang sudah diputuskan", () => {
   const out = buildTinjauan([kasus()], { "k01/t": { status: "setuju", catatan: "", t: 1 }, "k01/a": { status: "setuju", t: 1 } }, 0);
   assert.deepEqual(out.items, [{ caseId: "k01", bagianId: "t", status: "setuju", catatan: "" }]);
 });
+
+// ---------- kuota tulis sync pribadi ----------
+const { syncPlan, syncTotal, bumpSync, utcDay } = KL;
+test("syncPlan: jeda makin panjang seiring jumlah tulis hari ini", () => {
+  assert.deepEqual(syncPlan(0, 25e3, "change"), { ok: true, wait: 0 });
+  assert.deepEqual(syncPlan(10, 5e3, "change"), { ok: false, wait: 15e3 });
+  assert.deepEqual(syncPlan(40, 60e3, "change"), { ok: false, wait: 60e3 });
+  assert.deepEqual(syncPlan(70, 700e3, "change"), { ok: true, wait: 0 });
+  assert.equal(syncPlan(85, 1e9, "change").ok, false);
+  assert.equal(syncPlan(85, 1e9, "change").wait, Infinity);
+});
+test("syncPlan: tab disembunyikan dan tombol manual punya batas sendiri", () => {
+  assert.equal(syncPlan(50, 30e3, "hide").ok, false);
+  assert.equal(syncPlan(50, 60e3, "hide").ok, true);
+  assert.equal(syncPlan(90, 1e9, "hide").ok, false);
+  assert.equal(syncPlan(94, 0, "manual").ok, true);
+  assert.equal(syncPlan(95, 1e9, "manual").ok, false);
+});
+test("syncTotal menjumlah semua perangkat hanya untuk hari itu (UTC)", () => {
+  const s = emptyState();
+  s.sync = { a: { d: "2026-12-03", n: 30, t: 1 }, b: { d: "2026-12-03", n: 12, t: 2 }, c: { d: "2026-12-02", n: 80, t: 3 } };
+  assert.equal(syncTotal(s, "2026-12-03"), 42);
+  assert.equal(utcDay(Date.UTC(2026, 11, 3, 23, 30)), "2026-12-03");
+});
+test("bumpSync menambah hitungan perangkat sendiri dan mulai dari nol di hari baru", () => {
+  let s = bumpSync(emptyState(), "a", "2026-12-03", 10);
+  s = bumpSync(s, "a", "2026-12-03", 20);
+  assert.deepEqual(s.sync.a, { d: "2026-12-03", n: 2, t: 20 });
+  s = bumpSync(s, "a", "2026-12-04", 30);
+  assert.deepEqual(s.sync.a, { d: "2026-12-04", n: 1, t: 30 });
+});
+test("mergeState membawa hitungan sync per perangkat, tidak terhapus oleh reset", () => {
+  const a = emptyState(); a.sync = { a: { d: "2026-12-03", n: 5, t: 50 } };
+  const b = emptyState(); b.resetAt = 100; b.sync = { a: { d: "2026-12-03", n: 3, t: 40 }, b: { d: "2026-12-03", n: 7, t: 60 } };
+  const m = mergeState(a, b);
+  assert.deepEqual(m.sync, { a: { d: "2026-12-03", n: 5, t: 50 }, b: { d: "2026-12-03", n: 7, t: 60 } });
+  assert.deepEqual(m, mergeState(b, a));
+  assert.deepEqual(normState({ v: 1, sync: { x: { d: 5 }, y: { d: "2026-12-03", n: 1, t: 1 } } }).sync, { y: { d: "2026-12-03", n: 1, t: 1 } });
+});

@@ -933,6 +933,9 @@
   try { const c = JSON.parse(lsGet(PSYNC_LS) || "null"); psyncCfg = c && c.url && c.token ? c : null; } catch (e) {}
   if (psyncCfg) psyncStatus = { kind: "idle", text: "Aktif" };
   const psyncSave = () => lsSet(PSYNC_LS, psyncCfg ? JSON.stringify(psyncCfg) : null);
+  // Per-device id for the shared daily write counter (State.sync).
+  const psyncDev = lsGet("kompre_dev") || (() => { const d = Math.random().toString(36).slice(2, 10); lsSet("kompre_dev", d); return d; })();
+  const noSync = (s) => { const { sync, ...rest } = s; return rest; };
   const canon = (v) => Array.isArray(v) ? "[" + v.map(canon).join(",") + "]" : v && typeof v === "object" ? "{" + Object.keys(v).sort().map((k) => JSON.stringify(k) + ":" + canon(v[k])).join(",") + "}" : JSON.stringify(v === undefined ? null : v);
   function psyncSet(kind, text) { psyncStatus = { kind, text }; const s = $("#psyncStatus"); if (s) s.textContent = text; }
   async function gz(str) {
@@ -971,16 +974,32 @@
         if (!remote || remote.v !== 1) throw new Error("Format data di server tidak dikenali.");
       }
       const local = KL.normState(S);
-      const merged = KL.mergeState(local, remote || local);
-      const mSig = canon(merged);
-      if (mSig !== canon(local)) { psyncApplying = true; S = merged; store.save(S); psyncApplying = false; if (route.view !== "ujian") render(); }
-      if (!remote || mSig !== canon(KL.normState(remote))) {
+      let merged = KL.mergeState(local, remote || local);
+      // Only real progress decides whether a write is needed; the write counters themselves do not.
+      const needPut = !remote || canon(noSync(merged)) !== canon(noSync(KL.normState(remote)));
+      let blocked = null;
+      if (needPut) {
+        const t = Date.now(), day = KL.utcDay(t), total = KL.syncTotal(merged, day);
+        const plan = KL.syncPlan(total, t - (psyncCfg.lastPut || 0), reason);
+        if (plan.ok) merged = KL.bumpSync(merged, psyncDev, day, t);
+        else blocked = KL.syncPlan(total, t - (psyncCfg.lastPut || 0), "change");
+      }
+      if (canon(merged) !== canon(local)) { psyncApplying = true; S = merged; store.save(S); psyncApplying = false; if (route.view !== "ujian") render(); }
+      if (needPut && !blocked) {
         const { body, enc } = await gz(JSON.stringify(merged));
         const p = await psyncFetch("PUT", body, enc, reason === "hide");
         if (!p.ok) throw new Error(p.status === 503 ? "Batas harian KV tercapai, coba lagi besok." : "Gagal menyimpan (" + p.status + ").");
+        psyncCfg.lastPut = Date.now();
       }
       psyncCfg.last = Date.now(); psyncSave();
-      psyncSet("ok", "Tersinkron " + new Date().toLocaleTimeString("id-ID", { hour: "2-digit", minute: "2-digit" }));
+      const jam = (d) => d.toLocaleTimeString("id-ID", { hour: "2-digit", minute: "2-digit" });
+      if (blocked && blocked.wait === Infinity) {
+        const besok = new Date(Date.UTC(new Date().getUTCFullYear(), new Date().getUTCMonth(), new Date().getUTCDate() + 1));
+        psyncSet("wait", `Batas tulis harian tercapai; perubahan dikirim setelah ${jam(besok)}`);
+      } else if (blocked) {
+        psyncSchedule(Math.max(1000, blocked.wait));
+        psyncSet("wait", "Perubahan menunggu jeda tulis");
+      } else psyncSet("ok", "Tersinkron " + jam(new Date()));
     } catch (e) {
       psyncSet("err", e && e.name === "AbortError" ? "Server tidak merespons." : e && e.fatal ? e.message : navigator.onLine === false ? "Sedang offline." : (e && e.message) || "Gagal.");
     } finally {
@@ -988,8 +1007,15 @@
       if (psyncAgain) { psyncAgain = false; psyncSchedule(1500); }
     }
   }
-  function psyncSchedule(ms) { if (!psyncCfg) return; clearTimeout(psyncTimer); psyncTimer = setTimeout(() => psyncRun("change"), ms == null ? 5000 : ms); }
-  function psyncNote() { if (psyncCfg && !psyncApplying) psyncSchedule(); }
+  function psyncSchedule(ms) { if (!psyncCfg) return; clearTimeout(psyncTimer); psyncTimer = setTimeout(() => { psyncTimer = null; psyncRun("change"); }, ms); }
+  // Throttle, not debounce: the first change opens a window; later changes ride along in the same write.
+  function psyncNote() {
+    if (!psyncCfg || psyncApplying || psyncTimer) return;
+    const t = Date.now();
+    const plan = KL.syncPlan(KL.syncTotal(S, KL.utcDay(t)), t - (psyncCfg.lastPut || 0), "change");
+    if (plan.wait === Infinity) { psyncSet("wait", "Batas tulis harian tercapai; perubahan dikirim besok"); return; }
+    psyncSchedule(Math.max(20e3, plan.wait));
+  }
   function openPsync() {
     const m = openModal(`${modalHead("Sync Pribadi")}
       <div class="soft">
@@ -1001,7 +1027,7 @@
           <button type="button" class="btn btn-green btn-block" id="psOn">Aktifkan</button></div>
         </div>
         <div id="psOnBox" ${psyncCfg ? "" : "hidden"}>
-          <p class="tiny muted" style="margin-bottom:10px">Sinkron saat aplikasi dibuka, 5 detik setelah ada perubahan, dan saat tab disembunyikan. Ditunda selama ujian berjalan.</p>
+          <p class="tiny muted" style="margin-bottom:10px">Sinkron saat aplikasi dibuka, sekitar 20 detik setelah ada perubahan, dan saat tab disembunyikan. Ditunda selama ujian berjalan. Agar kuota Cloudflare aman, penulisan dibatasi di bawah 100 per hari untuk semua perangkat; makin banyak penulisan hari itu, makin panjang jedanya.</p>
           <div class="row"><button type="button" class="btn btn-soft btn-sm" id="psNow">Sinkronkan sekarang</button><button type="button" class="btn btn-ghost btn-sm" id="psOffBtn" style="color:rgb(var(--r-600))">Matikan di perangkat ini</button></div>
         </div>
       </div>`);

@@ -45,7 +45,11 @@ Kode Kompre Lisan berawalan `KL1.` (gzip) atau `KL0.` (tanpa gzip). Worker sekar
 
 ## Hal yang perlu diperhatikan
 
-- **Kuota tulis KV gratis 1.000/hari dipakai bersama** oleh Recall, Progress Test, link pendek, dan Kompre Lisan. Kompre Lisan mengirim `PUT` 5 detik setelah perubahan terakhir (sama seperti pt-study) dan saat tab disembunyikan. Sesi hafalan panjang dengan jeda antarkartu lebih dari 5 detik bisa menghasilkan puluhan sampai ratusan penulisan. Bila kuota mulai sering habis (pesan "Batas harian KV tercapai"), jeda di aplikasi bisa dinaikkan.
+- **Kuota tulis KV gratis 1.000/hari dipakai bersama** oleh Recall, Progress Test, link pendek, dan Kompre Lisan (batas akun, reset 00.00 UTC = 07.00 WIB). Kompre Lisan menjaga dirinya **di bawah 100 `PUT` per hari untuk semua perangkat** (`syncPlan` di `js/core.js`):
+  - Perubahan dikumpulkan lalu dikirim sekali ±20 detik setelah perubahan pertama; perubahan berikutnya ikut di penulisan yang sama.
+  - Jeda minimum antarpenulisan: 20 detik (0–29 tulis hari itu), 2 menit (30–59), 10 menit (60–84). Mulai 85, sinkron otomatis berhenti sampai besok.
+  - Saat tab disembunyikan: dikirim bila sudah ≥ 60 detik sejak tulis terakhir dan total < 90. Tombol "Sinkronkan sekarang": selama total < 95.
+  - Hitungan tulis per perangkat ikut disimpan di dokumen (`sync`), jadi batasnya berlaku gabungan untuk semua perangkat. `GET` (baca) tidak memakai kuota tulis.
 - Ukuran dokumen `/kompre` jauh di bawah `MAX_BYTES` (progres penuh ±270 KB sebelum gzip).
 
 ## Cek setelah ditempel

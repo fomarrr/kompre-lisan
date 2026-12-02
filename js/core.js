@@ -181,7 +181,7 @@
   const SET_DEFAULT = { baruPerHari: 20, timer: 0, tambahan: null, kartuTambahan: false };
 
   function emptyState() {
-    return { v: 1, srs: {}, belajar: {}, riwayat: [], baru: {}, tinjau: {}, set: { ...SET_DEFAULT }, setT: 0, resetAt: 0 };
+    return { v: 1, srs: {}, belajar: {}, riwayat: [], baru: {}, tinjau: {}, sync: {}, set: { ...SET_DEFAULT }, setT: 0, resetAt: 0 };
   }
 
   const pickMap = (m, ok) => {
@@ -198,6 +198,7 @@
     s.tinjau = pickMap(x.tinjau, (v) => isObj(v) && typeof v.t === "number" && (v.status === "setuju" || v.status === "ubah"));
     s.riwayat = (Array.isArray(x.riwayat) ? x.riwayat : []).filter((e) => isObj(e) && e.id && typeof e.t === "number" && e.caseId).slice(0, 100);
     s.baru = pickMap(x.baru, (v) => typeof v === "number");
+    s.sync = pickMap(x.sync, (v) => isObj(v) && typeof v.d === "string" && typeof v.n === "number" && typeof v.t === "number");
     if (isObj(x.set)) for (const k of Object.keys(SET_DEFAULT)) {
       const v = x.set[k];
       if (k === "tambahan" ? v === null || typeof v === "boolean" : typeof v === typeof SET_DEFAULT[k]) s.set[k] = v;
@@ -232,6 +233,7 @@
     out.srs = mergeMap(a.srs, b.srs, cut);
     out.belajar = mergeMap(a.belajar, b.belajar, cut);
     out.tinjau = mergeMap(a.tinjau, b.tinjau, cut);
+    out.sync = mergeMap(a.sync, b.sync, 0); // write counters survive a reset, so the daily budget holds
     const seen = new Map();
     for (const e of [...a.riwayat, ...b.riwayat]) if (e.t >= cut) seen.set(e.id, newer(seen.get(e.id), e));
     out.riwayat = [...seen.values()].sort((x, y) => y.t - x.t || (x.id < y.id ? -1 : 1)).slice(0, 100);
@@ -240,6 +242,25 @@
     out.set = { ...win.set };
     out.setT = win.setT;
     return out;
+  }
+
+  // ---------- private sync write budget ----------
+  // Cloudflare's free KV allows 1,000 writes/day per account (reset 00:00 UTC), shared with other apps.
+  // Kompre stays under 100/day across all devices: the gap between writes grows with today's count.
+  const SYNC_TIERS = [[30, 20e3], [60, 120e3], [85, 600e3]]; // [writes so far, min gap ms]
+  const utcDay = (now) => new Date(now).toISOString().slice(0, 10);
+  const syncTotal = (s, day) => Object.values((s && s.sync) || {}).reduce((a, v) => a + (v.d === day ? v.n : 0), 0);
+  function bumpSync(s, dev, day, now) {
+    const cur = s.sync && s.sync[dev];
+    return { ...s, sync: { ...s.sync, [dev]: { d: day, n: (cur && cur.d === day ? cur.n : 0) + 1, t: now } } };
+  }
+  // reason: "change" (auto), "hide" (tab hidden), "manual" (button). Returns whether to write now, else how long to wait.
+  function syncPlan(total, sinceLast, reason) {
+    if (reason === "manual") return total < 95 ? { ok: true, wait: 0 } : { ok: false, wait: Infinity };
+    if (reason === "hide") return total < 90 && sinceLast >= 60e3 ? { ok: true, wait: 0 } : { ok: false, wait: Infinity };
+    const tier = SYNC_TIERS.find(([max]) => total < max);
+    if (!tier) return { ok: false, wait: Infinity };
+    return sinceLast >= tier[1] ? { ok: true, wait: 0 } : { ok: false, wait: tier[1] - sinceLast };
   }
 
   function createStore(storage, key) {
@@ -351,6 +372,7 @@
     cardIdFor, cardsFromCases, review, queue,
     pickCase, scoreSesi, pickLanjutan, restoreSesi,
     emptyState, normState, mergeState, createStore, dayKey, encodeTransfer, decodeTransfer,
+    utcDay, syncTotal, bumpSync, syncPlan,
     buildTinjauan, createDictation,
   };
 });
