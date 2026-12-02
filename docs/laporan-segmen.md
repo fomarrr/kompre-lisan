@@ -78,3 +78,25 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
 - **skdi** (tambahan, privat): Masalah utama · Tekanan darah · Status gizi
 <!-- /k03 -->
+
+<!-- k04 -->
+### k04: Laki-laki 23 tahun, nyeri menelan sejak 1 bulan
+
+76 segmen, 3 baris temuan.
+
+- **anamnesis**: Karakteristik nyeri menelan · Keluhan penyerta dan riwayat maag · Gejala sistemik · Gejala konstitusional kronik · Kelainan kulit · Infeksi berulang · Gejala neurologis · Faktor risiko perilaku · Diare (+temuan) · Demam · Penyakit penyerta · Riwayat penyakit dahulu · Riwayat keluarga dan pernikahan (+temuan) · Riwayat pengobatan · Riwayat sosial dan perilaku (+temuan)
+  - Hasil anamnesis (3 baris) dipindah ke temuan: diare kronik → Diare; pekerjaan dan riwayat narkoba suntik → Riwayat sosial; ayah dan tempat tinggal → Riwayat keluarga.
+  - ⚠ Baris hasil "Gejala yang sudah sangat spesifik ke TB. Diare kronik 2 bulan…" mencampur TB dan diare; ditempel ke segmen Diare.
+- **pf**: Keadaan umum, tanda vital, antropometri · Kulit · Mata dan mulut · Leher · Dada, paru, jantung · Abdomen · Ekstremitas · Anogenital dan colok dubur · Stadium klinis awal (1–2) · Stadium klinis lanjut (3–4)
+  - ⚠ "Paru: normal di kasus" dan "nyeri tekan/lepas … (di kasus tidak)" memuat hasil pasien di dalam baris kunci; tidak bisa dipisah tanpa mengubah teks, jadi tetap kunci.
+- **pp**: Darah perifer lengkap · Tes serologi utama · Pemantauan imunologis · Fungsi organ dan skrining infeksi · Radiologi dada · Skrining tambahan · Strategi tes tiga reagen · Interpretasi hasil tes · Pemeriksaan dahak
+- **diagnosis**: Masalah utama · Mulut · Diare dan hidrasi · Masalah paru · Masalah kulit dan darah · Diagnosis banding
+- **tata-awal**: Prinsip tes dan konseling · Jenis pendekatan tes · Infeksi mulut ringan · Infeksi mulut sedang–berat dan alternatif
+- **tata-ppk**: Jenis profilaksis · Indikasi dan penghentian · Dosis dewasa dan bayi · Efek samping · Profilaksis sekunder dan waktu mulai
+- **tata-arv**: Indikasi mulai ARV · Regimen pasien ini · Kombinasi lini pertama · Waktu mulai bila ada TB · Resep obat terpisah · Resep kombinasi dosis tetap
+- **edukasi**: Penyakit dan cara minum obat · Kontrol dan dukungan · Jadwal pemantauan · Keluarga dan pembiayaan
+- **lanjutan**: Menyampaikan kabar buruk · Rujukan · Tindakan awal di puskesmas · Edukasi keluarga
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
+- **skdi** (tambahan, privat): Infeksi utama tanpa komplikasi · Infeksi utama dengan komplikasi · Infeksi mulut
+<!-- /k04 -->
