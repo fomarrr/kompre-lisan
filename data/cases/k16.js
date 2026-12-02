@@ -108,7 +108,70 @@
      "ket": "Definisi hasil pengobatan TB"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Gejala respiratorik dan konstitusional",
+     "isi": `**Gejala TB**: batuk berdahak ≥ 2 minggu, dahak/batuk darah, sesak, lemas, nafsu makan dan BB turun, malaise, keringat malam tanpa aktivitas, demam > 1 bulan, nyeri dada (pleura parietal)`,
+     "poin": [
+      "p1",
+      "p2"
+     ],
+     "temuan": "**Cerita kasus**: dahak berubah putih → hijau sejak 2 minggu; tidak batuk darah; nafsu makan turun, BB tidak turun; demam tidak tinggi; tidak sesak; nyeri dada tidak menjalar, memberat saat tarik napas; sekitar tidak ada yang batuk; belum pernah TB/OAT; ayah kanker paru"
+    },
+    {
+     "id": "c2",
+     "label": "Faktor risiko lingkungan dan kontak",
+     "isi": `**Faktor risiko**: kontak TB/TB-MDR, permukiman padat/kumuh/pengungsian, rumah sumpek ventilasi dan cahaya buruk, belum BCG`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Penyingkir diagnosis banding",
+     "isi": `**Singkirkan DD**: merokok → PPOK, asma, GERD/LPR`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Komorbid",
+     "isi": `**Komorbid**: DM, HT, HIV`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Riwayat penyakit dahulu dan keluarga",
+     "isi": `**RPD**: TB sebelumnya, lama obat, sembuh atau tidak, efek samping; **RPK**: penyakit serupa/paru; alergi obat`,
+     "poin": [
+      "p8",
+      "p9"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Riwayat sosial",
+     "isi": `**Sosial**: rokok, narkoba, seks bebas (risiko HIV), pekerjaan`,
+     "poin": [
+      "p10"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Kategori hasil pengobatan sebelumnya",
+     "isi": `**Hasil pengobatan TB**: sembuh; pengobatan lengkap; gagal; meninggal; putus berobat (≥ 2 bulan terus-menerus); tidak dievaluasi`,
+     "poin": [
+      "p11"
+     ]
+    }
+   ]
   },
   {
    "id": "skoringanak",
@@ -177,7 +240,55 @@
      "ket": "Alur diagnosis TB anak"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kontak dan uji tuberkulin",
+     "isi": `| Parameter | 0 | 1 | 2 | 3 |
+| Kontak TB | tidak jelas | | laporan keluarga/BTA − atau tidak jelas | BTA + |
+| Tuberkulin | negatif | | | positif (≥ 10 mm; ≥ 5 mm imunosupresi) |`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Gizi, demam, batuk",
+     "isi": `| Status gizi | | gizi kurang | gizi buruk | |
+| Demam tanpa sebab | | ≥ 2 minggu | | |
+| Batuk | | ≥ 3 minggu | | |`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kelenjar, tulang, foto dada",
+     "isi": `| Limfadenopati koli/aksila/inguinal | | ≥ 1 cm, > 1, tidak nyeri | | |
+| Bengkak tulang/sendi | | ada | | |
+| Foto dada | normal | sugestif TB | | |`,
+     "poin": []
+    },
+    {
+     "id": "c4",
+     "label": "Batas skor dan pengecualian",
+     "isi": `- TB bila skor ≥ 6 (maks 13); skrofuloderma langsung didiagnosis TB; balita skor 5 dirujuk`,
+     "poin": [
+      "p1",
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Alur diagnosis",
+     "isi": `- Alur: gejala ≥ 2 minggu menetap → mikroskopis/TCM; positif → TB terkonfirmasi; negatif/tidak diperiksa → skoring atau uji tuberkulin dan kontak → TB klinis atau observasi 2 minggu → rujuk`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -215,7 +326,35 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keadaan umum dan tanda vital",
+     "isi": `- KU (ringan/sedang/berat), kesadaran, BB, TB, tanda vital`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Paru",
+     "isi": `- Paru: kelainan di apeks atau apeks lobus inferior; suara amforik (kavitas); ronki`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kelenjar getah bening leher",
+     "isi": `- KGB leher membesar multipel, kecil, mobile, tidak nyeri`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -281,7 +420,74 @@
      "ket": "Alur diagnosis TB dan foto toraks"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Hematologi dan LED",
+     "isi": `- DPL/hitung jenis: limfositosis, monositosis; LED naik`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Fungsi organ sebelum terapi",
+     "isi": `- Hb, eritrosit; ureum/kreatinin (HES), OT/PT (R), asam urat (Z)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Skrining HIV",
+     "isi": `- HIV`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pemeriksaan dahak",
+     "isi": `- Dahak: TCM; kultur dan uji kepekaan lini 1 (RHES) dan 2 (Ofx, Km, Am); BTA sewaktu-pagi Ziehl-Neelsen`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Radiologi dada",
+     "isi": `- Foto toraks PA-lateral/top lordotik: infiltrat, atelektasis, trakea tertarik, milier, kavitas, efusi unilateral, fibrosis, kalsifikasi`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Cairan pleura",
+     "isi": `- Cairan pleura: Rivalta + (eksudat)`,
+     "poin": [
+      "p8"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Kultur",
+     "isi": `- Kultur paling sensitif (Lowenstein-Jensen): dahak, pleura, CSS, bilas bronkus/lambung, BAL`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c8",
+     "label": "Ekstraparu",
+     "isi": `- Ekstraparu: biopsi`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -331,7 +537,46 @@
     }
    ],
    "gambar": [],
-   "catatan": "Penulisan definisi resistensi pada slide disingkat."
+   "catatan": "Penulisan definisi resistensi pada slide disingkat.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis lengkap",
+     "isi": `- **TB paru terkonfirmasi bakteriologis, kasus baru, status HIV tidak diketahui**`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Diagnosis banding",
+     "isi": `- DD: bronkiektasis, bronkitis kronis, asma, kanker paru`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Klasifikasi lokasi, riwayat, HIV",
+     "isi": `- Lokasi: paru / ekstraparu
+- Riwayat: baru (belum pernah OAT atau < 28 dosis); pernah diobati (≥ 28 dosis); lain-lain (hasil tidak diketahui)
+- Status HIV: positif, negatif, tidak diketahui`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Klasifikasi kepekaan obat",
+     "isi": `- Kepekaan: mono resisten (1 OAT lini 1); poli resisten (> 1 selain R+H); MDR (R dan H); XDR (MDR + fluorokuinolon + ≥ 1 injeksi lini 2); RR`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6"
+     ],
+     "catatan": "Penulisan definisi resistensi pada slide disingkat."
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -415,7 +660,56 @@
      "ket": "KDT kategori 2"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kategori 1",
+     "isi": `- Kategori 1: 2(HRZE)/4(HR)3 atau 2(HRZE)/4(HR): TB paru bakteriologis, klinis, ekstraparu`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kategori 2",
+     "isi": `- Kategori 2: 2(HRZE)S/(HRZE)/5(HR)3E3 atau 2(HRZE)S/(HRZE)/5(HR)E`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Dosis per kg",
+     "isi": `| Obat | Harian mg/kg (maks) | 3x/minggu mg/kg (maks) |
+| H | 5 (4–6), 300 mg | 10 (8–12), 900 mg |
+| R | 10 (8–12), 600 mg | 10 (8–12), 600 mg |
+| Z | 25 (20–30) | 35 (30–40) |
+| E | 15 (15–20) | 30 (25–35) |
+| S | 15 (12–18) | 15 (12–18) |`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Dosis tetap kategori 1",
+     "isi": `**KDT Kategori 1** (intensif 4KDT 56 hari; lanjutan 16 minggu): 30–37 kg 2 tab; 38–54 kg 3; 55–70 kg 4; ≥ 71 kg 5`,
+     "poin": [
+      "p7",
+      "p8"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Dosis tetap kategori 2",
+     "isi": `**KDT Kategori 2**: intensif 56 hari + streptomisin (500/750/1000/1000 mg) lalu 28 hari 4KDT; lanjutan RHE 20 minggu; jumlah tablet sama menurut BB`,
+     "poin": []
+    }
+   ]
   },
   {
    "id": "efek",
@@ -479,7 +773,31 @@
      "ket": "Efek samping minor"
     }
    ],
-   "catatan": "Tabel menulis nyeri sendi akibat isoniazid."
+   "catatan": "Tabel menulis nyeri sendi akibat isoniazid.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Efek samping mayor",
+     "isi": `**Mayor (hentikan, rujuk)**: ruam (S, H, R, Z); tuli dan vertigo (S → stop S); ikterus/hepatitis (H, Z, R); bingung; gangguan visus (E → stop E); syok, purpura, gagal ginjal (S)`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3",
+      "p6"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Efek samping minor",
+     "isi": `**Minor (lanjutkan, cek dosis)**: mual, anoreksia (Z, R, H) → obat dengan sedikit makanan atau sebelum tidur; nyeri sendi (H) → aspirin/NSAID/parasetamol; kesemutan (H) → piridoksin 50–75 mg/hari; mengantuk (H) → minum sebelum tidur; urin merah (R) → jelaskan normal; sindrom flu (R intermiten) → ubah jadi harian`,
+     "poin": [
+      "p4",
+      "p5",
+      "p7"
+     ],
+     "catatan": "Tabel menulis nyeri sendi akibat isoniazid."
+    }
+   ]
   },
   {
    "id": "khusus",
@@ -534,7 +852,30 @@
      "ket": "Standar TB-HIV"
     }
    ],
-   "catatan": "Kotak slide menulis kotrimoksazol dewasa 1 x 960 mg/hari, trimetoprim 4–6 mg/kg/hari."
+   "catatan": "Kotak slide menulis kotrimoksazol dewasa 1 x 960 mg/hari, trimetoprim 4–6 mg/kg/hari.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Dengan DM",
+     "isi": `**TB-DM**: terapi DM sama dengan perhatian: interaksi OAT menurunkan absorpsi OHO; DM tak terkontrol → pertimbangkan 9 bulan; insulin pilihan utama; waspada nefrotoksisitas (S, kanamisin, etambutol); kepatuhan`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Dengan HIV",
+     "isi": `**TB-HIV**: semua terduga TB berisiko → PITC HIV (kecuali negatif dalam 2 bulan); Xpert MTB tes awal; OAT 8 minggu → ARV + kotrimoksazol; CD4 < 50 → ARV setelah 2 minggu OAT (kecuali meningitis TB); ODHA tanpa TB aktif → isoniazid 6 bulan: dewasa 5 mg/kg, anak 10 mg/kg (maks 300 mg)`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5",
+      "p6"
+     ],
+     "catatan": "Kotak slide menulis kotrimoksazol dewasa 1 x 960 mg/hari, trimetoprim 4–6 mg/kg/hari."
+    }
+   ]
   },
   {
    "id": "formtb",
@@ -571,7 +912,29 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Formulir pasien",
+     "isi": `- TB.01: kartu pengobatan
+- TB.02: kartu identitas pasien`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Formulir pemeriksaan dan rujukan",
+     "isi": `- TB.05: permohonan pemeriksaan dahak
+- TB.09: rujukan/pindah pasien`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -639,7 +1002,59 @@
      "ket": "Pemantauan dahak"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyakit dan penularan",
+     "isi": `- Penyakit TB dan cara penularan`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Cara minum obat",
+     "isi": `- Obat: cara minum (perut kosong, sekali minum), efek samping, rutin`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Pencegahan penularan di rumah",
+     "isi": `- Etika batuk, masker; ventilasi rumah; keluarga serumah periksa`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Rokok dan nutrisi",
+     "isi": `- Berhenti merokok; nutrisi`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Evaluasi selama terapi",
+     "isi": `- Evaluasi: efek samping, dahak dan biakan tiap bulan fase intensif, tiap 2 bulan fase lanjutan; lab, elektrolit, Ur/Cr tiap bulan; foto toraks tiap 6 bulan`,
+     "poin": []
+    },
+    {
+     "id": "c6",
+     "label": "Jadwal pemeriksaan dahak",
+     "isi": `**Pemantauan dahak (kategori 1)**: akhir bulan 2 (bila BTA + diulang akhir bulan 3), bulan 5, dan bulan 6; positif pada bulan 5/6 → gagal`,
+     "poin": [
+      "p8",
+      "p9"
+     ]
+    }
+   ]
   },
   {
    "id": "pencegahan",
@@ -678,7 +1093,50 @@
     }
    ],
    "gambar": [],
-   "catatan": "Rehabilitasi tidak disebut di sumber."
+   "catatan": "Rehabilitasi tidak disebut di sumber.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: PHBS, nutrisi, aktivitas fisik`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: masker, ventilasi dan sinar matahari`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis pada pasien",
+     "isi": `- Early diagnosis and prompt treatment pasien`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Early diagnosis pada keluarga",
+     "isi": `- Early diagnosis and prompt treatment keluarga: skoring TB anak, cek BTA orang serumah`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: terapi OAT`,
+     "poin": [
+      "p5"
+     ],
+     "catatan": "Rehabilitasi tidak disebut di sumber."
+    }
+   ]
   },
   {
    "id": "rujuk",
@@ -730,7 +1188,50 @@ Rujuk juga bila ada kegawatan (batuk darah tidak berhenti) atau suspek keganasan
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Gagal atau tidak konversi",
+     "isi": `1. Gagal pengobatan kategori 2
+2. Kategori 2 tidak konversi setelah 3 bulan
+4. Gagal pengobatan kategori 1
+5. Kategori 1 tetap positif setelah 3 bulan`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Riwayat obat tidak standar, kambuh, putus",
+     "isi": `3. Riwayat pengobatan tidak standar dengan kuinolon dan injeksi lini 2 ≥ 1 bulan
+6. Kambuh (kategori 1/2)
+7. Kembali setelah putus berobat`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kontak dan koinfeksi",
+     "isi": `8. Kontak erat pasien TB MDR
+9. Koinfeksi TB-HIV tidak respons OAT`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Kegawatan dan curiga keganasan",
+     "isi": `Rujuk juga bila ada kegawatan (batuk darah tidak berhenti) atau suspek keganasan paru.`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   }
  ]
 });

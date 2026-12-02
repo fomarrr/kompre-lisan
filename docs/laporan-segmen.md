@@ -325,3 +325,25 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **skdi**: Penyakit utama
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 <!-- /k15 -->
+
+<!-- k16 -->
+### k16: Perempuan 25 tahun, batuk selama 1 bulan
+
+60 segmen, 1 baris temuan.
+
+- **anamnesis**: Gejala respiratorik dan konstitusional (+temuan) · Faktor risiko lingkungan dan kontak · Penyingkir diagnosis banding · Komorbid · Riwayat penyakit dahulu dan keluarga · Riwayat sosial · Kategori hasil pengobatan sebelumnya
+  - "Cerita kasus" (jawaban pasien) → temuan segmen gejala.
+- **skoringanak**: Kontak dan uji tuberkulin · Gizi, demam, batuk · Kelenjar, tulang, foto dada · Batas skor dan pengecualian · Alur diagnosis
+- **pf**: Keadaan umum dan tanda vital · Paru · Kelenjar getah bening leher
+- **pp**: Hematologi dan LED · Fungsi organ sebelum terapi · Skrining HIV · Pemeriksaan dahak · Radiologi dada · Cairan pleura · Kultur · Ekstraparu
+- **diagnosis**: Diagnosis lengkap · Diagnosis banding · Klasifikasi lokasi, riwayat, HIV · Klasifikasi kepekaan obat
+- **tatalaksana**: Kategori 1 · Kategori 2 · Dosis per kg · Dosis tetap kategori 1 · Dosis tetap kategori 2
+- **efek**: Efek samping mayor · Efek samping minor
+- **khusus**: Dengan DM · Dengan HIV
+- **formtb**: Formulir pasien · Formulir pemeriksaan dan rujukan
+- **edukasi**: Penyakit dan penularan · Cara minum obat · Pencegahan penularan di rumah · Rokok dan nutrisi · Evaluasi selama terapi · Jadwal pemeriksaan dahak
+- **pencegahan**: Health promotion · Specific protection · Early diagnosis pada pasien · Early diagnosis pada keluarga · Disability limitation
+- **rujuk**: Gagal atau tidak konversi · Riwayat obat tidak standar, kambuh, putus · Kontak dan koinfeksi · Kegawatan dan curiga keganasan
+- **skdi** (tambahan, privat): Penyakit utama tanpa komplikasi · Dengan koinfeksi
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+<!-- /k16 -->
