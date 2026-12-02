@@ -75,7 +75,41 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Tindakan pertama",
+     "isi": `- Stop antigen, nilai PAT, posisi Trendelenburg (angkat tungkai)`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tiga komponen penilaian awal",
+     "isi": `- Appearance: tonus, interaksi, konsolabilitas, look, speech: serak, edema, stridor
+- Work of breathing: sesak, mengi, sianosis, SpO2 < 92%
+- Circulation: pucat, mottling`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Survei primer ABC",
+     "isi": `- ABC: A edema laring/serak/stridor (aman); B laju, pola, saturasi (aman); C nadi, akral, TD; pasang monitor`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6",
+      "p7"
+     ],
+     "temuan": "- **TD 90/60, nadi 120, napas 30** (BB 25 kg)"
+    }
+   ]
   },
   {
    "id": "emergensi",
@@ -133,7 +167,44 @@
      "ket": "Algoritma anafilaksis"
     }
    ],
-   "catatan": "Dosis dalam sediaan difenhidramin ditulis 10 mg/mL."
+   "catatan": "Dosis dalam sediaan difenhidramin ditulis 10 mg/mL.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Obat lini pertama",
+     "isi": `- Epinefrin 1:1000: 0,01 mg/kg/kali, maks 0,3 mg, IM anterolateral paha (vastus lateralis); ulang maks 2–3x selang 10–15 menit (1 ampul = 1 mL)`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Cairan",
+     "isi": `- IV line: kristaloid 20 mL/kg dalam 1 jam`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Antihistamin",
+     "isi": `- Difenhidramin 1–2 mg/kg/kali, maks 50 mg IM (ampul 1 mL = 10 mg)`,
+     "poin": [
+      "p5"
+     ],
+     "catatan": "Dosis dalam sediaan difenhidramin ditulis 10 mg/mL."
+    },
+    {
+     "id": "c4",
+     "label": "Evaluasi dan observasi",
+     "isi": `- Evaluasi: monitor klinis 4–6 jam (minimal 4 jam bila hanya urtikaria)`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "lengkap",
@@ -215,7 +286,57 @@
      "ket": "Prinsip tata laksana"
     }
    ],
-   "catatan": "Dosis maksimal ranitidin ditulis '50 cc'. Salbutamol dalam 4 mL diberi tanda tanya di sumber. Slide lain menulis epinefrin tiap 5–15 menit, dewasa maks 0,5 mL. Slide lain menulis bolus cairan diulang sampai total 60 mL/kg."
+   "catatan": "Dosis maksimal ranitidin ditulis '50 cc'. Salbutamol dalam 4 mL diberi tanda tanya di sumber. Slide lain menulis epinefrin tiap 5–15 menit, dewasa maks 0,5 mL. Slide lain menulis bolus cairan diulang sampai total 60 mL/kg.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Posisi, obat lini pertama, cairan",
+     "isi": `1. Elevasi kaki, hindari paparan
+2. Epinefrin 1:1000 0,01 mg/kg, maks 0,3 mL, ulang 10–15 menit, 2–3x
+3. Cairan 20 mL/kg dalam 1 jam; oksigen 6–8 L/menit`,
+     "poin": []
+    },
+    {
+     "id": "c2",
+     "label": "Antihistamin dan steroid",
+     "isi": `4. Difenhidramin 1–2 mg/kg maks 50 mg IV/IM
+5. Metilprednisolon 1–2 mg/kg maks 125 mg IV (cegah reaksi bifasik sampai 3 hari)`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Bronkodilator dan vasopresor",
+     "isi": `6. Salbutamol 2,5 mg dalam NaCl 0,9% 4 mL (?) nebulisasi; adrenalin nebulisasi untuk airway
+7. Dopamin 2–10 mcg/kg/menit IV`,
+     "poin": [
+      "p3",
+      "p4"
+     ],
+     "catatan": "Salbutamol dalam 4 mL diberi tanda tanya di sumber."
+    },
+    {
+     "id": "c4",
+     "label": "Lama observasi",
+     "isi": `8. Monitoring 6–8 jam bila gangguan napas; 12–24 jam bila gangguan sirkulasi`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Gejala cerna dan sebelum pulang",
+     "isi": `9. Gejala GI: ranitidin 1 mg/kg maks 50 'cc'
+10. Sebelum pulang nilai risiko berulang; bila berisiko resepkan epinefrin auto-injector`,
+     "poin": [
+      "p5",
+      "p7"
+     ],
+     "catatan": "Dosis maksimal ranitidin ditulis '50 cc'."
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -277,7 +398,52 @@
      "ket": "Kriteria versi sederhana"
     }
    ],
-   "catatan": "Teks slide kriteria 1 hanya menulis 'dengan 1 gejala'; rincian mengikuti gambar."
+   "catatan": "Teks slide kriteria 1 hanya menulis 'dengan 1 gejala'; rincian mengikuti gambar.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- **Syok anafilaksis** (pemicu pada kasus: udang)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Penyebab",
+     "isi": `- Penyebab: obat (antibiotik), makanan, bahan biologis, gigitan serangga`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kriteria 1",
+     "isi": `- Kriteria 1: onset akut (menit–beberapa jam) pada kulit/mukosa dengan ≥ 1: sesak, TD turun/disfungsi organ`,
+     "poin": [
+      "p2"
+     ],
+     "catatan": "Teks slide kriteria 1 hanya menulis 'dengan 1 gejala'; rincian mengikuti gambar."
+    },
+    {
+     "id": "c4",
+     "label": "Kriteria 2 dan 3",
+     "isi": `- Kriteria 2: setelah paparan alergen yang mungkin, ≥ 2 dari: kulit/mukosa, napas, TD turun, gejala GI
+- Kriteria 3: TD turun setelah paparan alergen yang diketahui`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Batas hipotensi anak",
+     "isi": `**Versi sederhana (tulisan tangan)**: alergen pasti → hipotensi (1 bln–1 th < 70; 1–10 th < 70 + 2x usia; > 10 th < 90)`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "gejala",
@@ -321,7 +487,36 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Gejala",
+     "isi": `- Gejala: bersin, biduran gatal, sesak/mengi, nadi cepat lemah, TD turun, pusing/pingsan, kram perut, mual muntah diare, kesemutan, gelisah/kesadaran turun, berdebar, sulit menelan, bengkak mata-bibir-lidah-tenggorok`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Pencetus",
+     "isi": `- Pencetus: obat (antibiotik, OAINS, pelemas otot, antikejang), makanan (laut, telur, susu, gandum, kacang, buah), sengatan serangga, pengawet, tanaman, lateks, olahraga, idiopatik`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Faktor risiko",
+     "isi": `- Faktor risiko: asma/alergi, pernah anafilaksis, riwayat keluarga`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -353,7 +548,41 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penjelasan penyakit",
+     "isi": `- Penyakit dan komplikasi (sesak)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Hindari alergen",
+     "isi": `- Hindari alergen`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Pendampingan aktivitas",
+     "isi": `- Dampingi saat olahraga`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Kenali tanda dan pertolongan awal",
+     "isi": `- Kenali tanda anafilaksis dan penanganan awal`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -379,7 +608,26 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Rujukan dan uji kulit",
+     "isi": `- Rujuk Sp. kulit: skin prick test, uji eliminasi dan provokasi`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Serologi",
+     "isi": `- IgE spesifik (mahal)`,
+     "poin": [
+      "p3"
+     ]
+    }
+   ]
   }
  ]
 });

@@ -534,3 +534,22 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Infeksi utama · Status gizi
 <!-- /k25 -->
+
+<!-- k26 -->
+### k26: Anak perempuan 8 tahun, bengkak seluruh tubuh setelah makan udang
+
+42 segmen, 1 baris temuan.
+
+- **awal**: Tindakan pertama · Tiga komponen penilaian awal · Survei primer ABC (+temuan)
+  - TTV pasien (TD 90/60, nadi 120, napas 30, BB 25 kg) → temuan segmen Survei primer ABC.
+- **emergensi**: Obat lini pertama · Cairan · Antihistamin · Evaluasi dan observasi
+- **lengkap**: Posisi, obat lini pertama, cairan · Antihistamin dan steroid · Bronkodilator dan vasopresor · Lama observasi · Gejala cerna dan sebelum pulang
+- **diagnosis**: Diagnosis utama · Penyebab · Kriteria 1 · Kriteria 2 dan 3 · Batas hipotensi anak
+- **gejala**: Gejala · Pencetus · Faktor risiko
+- **edukasi**: Penjelasan penyakit · Hindari alergen · Pendampingan aktivitas · Kenali tanda dan pertolongan awal
+- **pp**: Rujukan dan uji kulit · Serologi
+- **anamnesis** (tambahan, privat): Paparan dan urutan gejala · Gejala organ · Riwayat alergi · Obat, keluarga, tindakan awal
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Reaksi tanpa syok · Reaksi dengan syok
+<!-- /k26 -->
