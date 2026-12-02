@@ -95,6 +95,7 @@
       if (!String(k.label || "").trim()) errors.push(`${k.id}: label kosong`);
       if (!rapi(k.isi)) errors.push(`${k.id}: isi komponen kosong`);
       if (!Array.isArray(k.poin)) errors.push(`${k.id}: poin komponen harus daftar`);
+      if (k.waktuMenit !== undefined && !(num(k.waktuMenit) > 0)) errors.push(`${k.id}: waktuMenit harus angka lebih dari 0`);
       for (const p of k.poin || []) {
         if (!poin.has(p)) errors.push(`${k.id}: poin tak dikenal: ${p}`);
         terkait.add(p);
@@ -171,6 +172,72 @@
       const ks = b.komponen.filter((k) => (k.poin || []).includes(id));
       return ks.length > 0 && ks.every((k) => nilaiKomp(nilai, b.id, k.id) === "ingat");
     }));
+  }
+
+  // ---------- exam segments ----------
+  // In the simulation every component of a section is a segment: opened, answered, checked, then rated.
+  // A session keeps, per section id: buka (opened, cost charged), cek, nilai, jawab, kategori, waktu {nyata ms, aksi s}.
+  // The follow-up round is a pseudo section "lanjutan" with one segment per question.
+
+  const LANJUTAN = "lanjutan";
+  const siapSimulasi = (c) => {
+    const bagian = (c && c.bagian) || [];
+    return bagian.some(punyaKomponen) && bagian.every((b) => !String(b.isi || "").trim() || punyaKomponen(b));
+  };
+  const bagianUjian = (c, tambahan) => bagianTampil(c, tambahan).filter(punyaKomponen);
+  const lanjutanBagian = (ses) => ({ id: LANJUTAN, jenis: LANJUTAN, komponen: (ses.lanjutan || []).map((l, i) => ({ id: "l" + i, label: l.q, isi: l.a, poin: [] })) });
+
+  const BIAYA = { anamnesis: 15, pf: 30, pp: 60 };
+  const biayaSegmen = (b, k) => {
+    const menit = num(k && k.waktuMenit) || num(b && b.waktuMenit);
+    return menit > 0 ? Math.round(menit * 60) : BIAYA[b && b.jenis] || 30;
+  };
+  const fmtJam = (detik) => `${String(Math.floor(detik / 60)).padStart(2, "0")}:${String(detik % 60).padStart(2, "0")}`;
+  const fmtBiaya = (detik) => (detik < 60 ? `${detik} dtk` : `${(detik / 60).toLocaleString("id-ID", { maximumFractionDigits: 1 })} mnt`);
+
+  const daftar = (ses, key, bid) => ((ses[key] = ses[key] || {})[bid] || []);
+  const tandai = (ses, key, bid, kid) => { const a = daftar(ses, key, bid); if (!a.includes(kid)) ses[key][bid] = [...a, kid]; };
+  const isiSegmen = (ses, key, bid, kid, teks) => { (ses[key] = ses[key] || {})[bid] = { ...ses[key][bid], [kid]: teks }; };
+  const waktuDari = (ses, bid) => { ses.waktu = ses.waktu || {}; return (ses.waktu[bid] = ses.waktu[bid] || { nyata: 0, aksi: 0 }); };
+  const tambahWaktu = (ses, bid, ms) => { waktuDari(ses, bid).nyata += Math.max(0, ms); };
+  const jamBagian = (ses, bid) => { const w = (ses.waktu || {})[bid]; return w ? Math.round(num(w.nyata) / 1000) + num(w.aksi) : 0; };
+  const jamTotal = (ses) => Object.keys(ses.waktu || {}).reduce((a, bid) => a + jamBagian(ses, bid), 0);
+
+  function bukaSegmen(ses, b, kid) {
+    if (!daftar(ses, "buka", b.id).includes(kid)) {
+      tandai(ses, "buka", b.id, kid);
+      waktuDari(ses, b.id).aksi += biayaSegmen(b, b.komponen.find((k) => k.id === kid));
+    }
+    ses.aktif = kid;
+  }
+  const cekSegmen = (ses, bid, kid) => tandai(ses, "cek", bid, kid);
+  const sudahCek = (ses, bid, kid) => daftar(ses, "cek", bid).includes(kid);
+  function statusSegmen(ses, bid, kid) {
+    const v = nilaiKomp(ses.nilai, bid, kid);
+    if (v) return v;
+    const teks = ((ses.jawab || {})[bid] || {})[kid];
+    return sudahCek(ses, bid, kid) || String(teks || "").trim() ? "dijawab" : "belum";
+  }
+  const belumDikerjakan = (ses, b) => b.komponen.map((k) => k.id).filter((id) => !nilaiKomp(ses.nilai, b.id, id));
+  // Rating closes the row and highlights the next unrated segment after it, wrapping around
+  function nilaiSegmen(ses, b, kid, v) {
+    cekSegmen(ses, b.id, kid);
+    isiSegmen(ses, "nilai", b.id, kid, v);
+    const ids = b.komponen.map((k) => k.id), i = ids.indexOf(kid), sisa = new Set(belumDikerjakan(ses, b));
+    ses.aktif = "";
+    ses.sorot = [...ids.slice(i + 1), ...ids.slice(0, i)].find((id) => sisa.has(id)) || "";
+    return ses.sorot;
+  }
+
+  // One-line stand-in for the vignette: who and how old, never the complaint
+  function ringkasVignette(v) {
+    const s = String(v || "").slice(0, 120);
+    const inisial = s.match(/\b(Ny|Tn|An|By)\.\s*([A-Z]{1,2})\b/);
+    const sebut = [[/anak laki-laki/i, "Anak laki-laki"], [/anak perempuan/i, "Anak perempuan"], [/laki-laki|\bpria\b|\bTn\./i, "Laki-laki"],
+      [/perempuan|wanita|\bNy\./i, "Perempuan"], [/\banak\b/i, "Anak"], [/\bbayi\b/i, "Bayi"]].find(([re]) => re.test(s));
+    const siapa = inisial ? `${inisial[1]}. ${inisial[2]}` : sebut ? sebut[1] : "Pasien";
+    const u = s.match(/(\d+(?:,\d+)?)\s*(tahun|bulan|hari)/i);
+    return u ? `${siapa}, ${u[1]} ${{ tahun: "th", bulan: "bln", hari: "hr" }[u[2].toLowerCase()]}` : siapa;
   }
 
   // ---------- cards + SRS ----------
@@ -301,17 +368,22 @@
       const v = isObj(s.centang) && Array.isArray(s.centang[id]) ? s.centang[id] : [];
       centang[id] = v.filter((p) => ada.has(p));
     }
-    const buka = {}, nilai = {};
-    for (const id of bagianIds) {
-      const ada = new Set((byId.get(id).komponen || []).map((k) => k.id));
-      if (isObj(s.buka) && Array.isArray(s.buka[id])) buka[id] = s.buka[id].filter((k) => ada.has(k));
-      if (isObj(s.nilai) && isObj(s.nilai[id])) nilai[id] = pickMap(s.nilai[id], (v) => v in NILAI);
-      for (const k of Object.keys(nilai[id] || {})) if (!ada.has(k)) delete nilai[id][k];
+    const lanjutan = (Array.isArray(s.lanjutan) ? s.lanjutan : []).filter((l) => isObj(l) && byId.has(l.bagianId));
+    const buka = {}, cek = {}, nilai = {}, jawab = {}, kategori = {}, waktu = {};
+    const segmen = new Map(bagianIds.map((id) => [id, new Set((byId.get(id).komponen || []).map((k) => k.id))]));
+    segmen.set(LANJUTAN, new Set(lanjutan.map((l, i) => "l" + i)));
+    for (const [id, ada] of segmen) {
+      for (const [dari, ke] of [[s.buka, buka], [s.cek, cek]]) if (isObj(dari) && Array.isArray(dari[id])) ke[id] = dari[id].filter((k) => ada.has(k));
+      for (const [dari, ke, ok] of [[s.nilai, nilai, (v) => v in NILAI], [s.jawab, jawab, (v) => typeof v === "string"], [s.kategori, kategori, (v) => typeof v === "string"]]) {
+        if (isObj(dari) && isObj(dari[id])) ke[id] = Object.fromEntries(Object.entries(dari[id]).filter(([k, v]) => ada.has(k) && ok(v)));
+      }
+      if (isObj(s.waktu) && isObj(s.waktu[id])) waktu[id] = { nyata: num(s.waktu[id].nyata), aksi: num(s.waktu[id].aksi) };
     }
     const tahap = ["tanya", "kunci", "lanjutan", "selesai"].includes(s.tahap) ? s.tahap : "tanya";
-    const lanjutan = (Array.isArray(s.lanjutan) ? s.lanjutan : []).filter((l) => isObj(l) && byId.has(l.bagianId));
-    return { id: String(s.id || ""), caseId: s.caseId, bagianIds, idx, tahap, centang, buka, nilai, lanjutan,
-      jawab: isObj(s.jawab) ? s.jawab : {}, mulai: num(s.mulai), opsi: isObj(s.opsi) ? s.opsi : {} };
+    const aktifDi = segmen.get(tahap === LANJUTAN ? LANJUTAN : bagianIds[idx]) || new Set();
+    const pilih = (k) => (aktifDi.has(k) ? k : "");
+    return { id: String(s.id || ""), caseId: s.caseId, bagianIds, idx, tahap, centang, buka, cek, nilai, jawab, kategori, waktu,
+      aktif: pilih(s.aktif), sorot: pilih(s.sorot), lipat: !!s.lipat, lanjutan, mulai: num(s.mulai), opsi: isObj(s.opsi) ? s.opsi : {} };
   }
 
   // ---------- progress state ----------
@@ -515,6 +587,8 @@
     punyaKomponen, cekKomponen, sisaCatatan, dedent, isiTampil, barisSkeleton, kompCardId,
     cardIdFor, cardsFromCases, review, queue, jatuhTempo,
     pickCase, scoreSesi, pickLanjutan, restoreSesi,
+    siapSimulasi, bagianUjian, lanjutanBagian, biayaSegmen, fmtJam, fmtBiaya, isiSegmen, tambahWaktu, jamBagian, jamTotal,
+    bukaSegmen, cekSegmen, sudahCek, statusSegmen, belumDikerjakan, nilaiSegmen, ringkasVignette,
     emptyState, normState, mergeState, createStore, dayKey, encodeTransfer, decodeTransfer,
     utcDay, syncTotal, bumpSync, syncPlan,
     buildTinjauan, createDictation,
