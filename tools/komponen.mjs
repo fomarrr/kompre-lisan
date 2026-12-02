@@ -2,7 +2,7 @@
 // CLI: node tools/komponen.mjs <spec.txt> ...
 // Spec:  @k01                      case
 //        #<bagianId>               section
-//        Label | 0-3 | p1,p2       lines of `isi` (0-based, inclusive) and related point ids
+//        Label | 0-3+7 | p1,p2     lines of `isi` (0-based, inclusive; + joins ranges) and related point ids
 //        ! kalimat                 part of the section `catatan` that belongs to the component above
 // Public sections are written to data/cases, private ones to data-private/tambahan.
 import fs from "node:fs";
@@ -28,8 +28,11 @@ export function susunKomponen(bagian, spec) {
       b.komponen.at(-1).catatan = baris.slice(2).trim();
     } else {
       const [label, rentang, poin = ""] = baris.split("|").map((s) => s.trim());
-      const [a, z = a] = rentang.split("-").map(Number);
-      const isi = b.isi.split("\n").slice(a, z + 1).join("\n").replace(/^\n+|\s+$/g, "");
+      const semua = b.isi.split("\n");
+      const isi = rentang.split("+").map((r) => {
+        const [a, z = a] = r.split("-").map(Number);
+        return semua.slice(a, z + 1).join("\n").replace(/^\n+|\s+$/g, "");
+      }).join("\n");
       b.komponen.push({ id: "c" + (b.komponen.length + 1), label, isi, poin: poin.split(",").map((s) => s.trim()).filter(Boolean) });
     }
   }

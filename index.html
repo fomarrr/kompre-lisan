@@ -194,32 +194,36 @@
     .sec { scroll-margin-top: 80px; }
     .chip-red { background: rgb(var(--r-50)); color: rgb(var(--r-700)); box-shadow: inset 0 0 0 1px rgb(var(--r-200)); }
     /* ===== Answer components ===== */
-    .komp-bar { display: flex; align-items: center; gap: 8px; margin: 10px 0 6px; }
-    .komps { display: flex; flex-direction: column; gap: 6px; }
-    .komp { background: rgb(var(--n-50)); border: 1px solid var(--hairline); border-radius: var(--r-inner); }
-    .komp.open, .komp[open] { border-color: var(--hairline-strong); }
-    .komp-h { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 46px; padding: 10px 12px; margin: 0; background: none; border: 0; border-radius: var(--r-inner); font: inherit; font-size: 14px; font-weight: 600; line-height: 1.35; text-align: left; color: rgb(var(--n-900)); cursor: pointer; list-style: none; transition: transform .1s; -webkit-tap-highlight-color: transparent; }
-    .komp-h::-webkit-details-marker { display: none; }
-    .komp-h:active { transform: scale(.99); }
-    .komp-h:focus-visible { outline: 2px solid rgb(var(--a-500) / .6); outline-offset: 2px; }
+    .komp-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 10px 0 8px; }
+    .komps { display: flex; flex-direction: column; gap: 8px; }
+    .komp { background: rgb(var(--n-50)); border: 1px solid var(--hairline); border-radius: var(--r-inner); padding: 11px 13px 12px; -webkit-tap-highlight-color: transparent; }
+    .komp.open { border-color: var(--hairline-strong); }
+    .komp:not(.open) { cursor: pointer; transition: transform .2s var(--spring-soft), border-color .2s; }
+    .komp:not(.open):hover { border-color: var(--hairline-strong); }
+    .komp:not(.open):active { transform: scale(.99); }
+    .komp:focus-visible { outline: 2px solid rgb(var(--a-500) / .7); outline-offset: 2px; }
+    .komp-h { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; font-weight: 600; line-height: 1.35; color: rgb(var(--n-900)); }
     .komp-l { flex: 1; min-width: 0; }
-    .komp-m { display: inline-flex; flex: none; }
-    .komp-seen { display: inline-flex; width: 14px; color: rgb(var(--g-500)); }
-    .komp-h > svg { width: 16px; height: 16px; flex: none; color: rgb(var(--n-500)); transition: transform .35s var(--spring); }
-    .komp.open .komp-h > svg, .komp[open] .komp-h > svg { transform: rotate(90deg); }
-    .komp-b { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .38s var(--spring-soft); }
-    .komp.open .komp-b { grid-template-rows: 1fr; }
-    .komp-in { min-height: 0; overflow: hidden; visibility: hidden; transition: visibility .38s; }
-    .komp.open .komp-in { visibility: visible; }
-    .komp.instan .komp-b, .komp.instan .komp-in, .komp.instan .komp-h > svg { transition: none; }
-    .komp-pad { padding: 0 12px 12px; }
-    .komp-pad .warn { margin-top: 10px; }
+    .komp-m { display: inline-flex; flex: none; min-height: 18px; align-items: center; }
+    .komp-seen { display: inline-flex; width: 15px; color: rgb(var(--g-500)); }
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .komp-body { margin-top: 6px; }
+    .skel { position: relative; }
+    .skel-l { height: 23px; display: flex; align-items: center; }
+    .skel-l i { display: block; height: 9px; border-radius: 9px; background: rgb(var(--n-500) / .17); }
+    .skel-l.l1 { padding-left: 20px; }
+    .skel-l.l2 { padding-left: 40px; }
+    .skel-t { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); white-space: nowrap; font-size: 12px; font-weight: 500; line-height: 1; padding: 5px 10px; border-radius: 999px; background: var(--surface); color: rgb(var(--n-500)); box-shadow: 0 0 0 1px var(--hairline); }
+    .komp-isi { transform-origin: 50% 0; }
+    .komp-isi.masuk { animation: reveal .45s var(--spring-soft) both; }
+    @keyframes reveal { from { opacity: 0; transform: scale(.97); } }
+    .komp-isi .warn { margin-top: 10px; }
     .komp-nilai { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
     .komp-nilai .btn { min-height: 40px; }
     .komp-nilai .btn[aria-pressed="true"][data-v="ingat"] { background: rgb(var(--g-100)); color: rgb(var(--g-700)); box-shadow: inset 0 0 0 1.5px rgb(var(--g-500)); }
     .komp-nilai .btn[aria-pressed="true"][data-v="sebagian"] { background: rgb(var(--y-100)); color: rgb(var(--y-900)); box-shadow: inset 0 0 0 1.5px rgb(var(--y-500)); }
     .komp-nilai .btn[aria-pressed="true"][data-v="lupa"] { background: rgb(var(--r-50)); color: rgb(var(--r-700)); box-shadow: inset 0 0 0 1.5px rgb(var(--r-500)); }
-    @media (prefers-reduced-motion: reduce) { .komp-b, .komp-in, .komp-h > svg { transition: none !important; } }
+    @media (prefers-reduced-motion: reduce) { .komp-isi.masuk { animation: fade .15s ease both; } .komp { transition: none; } .komp:not(.open):active { transform: none; } }
     .sec-h { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 6px; }
     .sec-tanya { font-weight: 600; color: rgb(var(--n-900)); font-size: 15px; }
     .reveal { overflow: hidden; }
@@ -360,10 +364,10 @@
   <footer>Disusun dari catatan kasus angkatan sebelumnya<br /><span class="mono" id="verLabel"></span></footer>
 
   <noscript><p style="padding:16px">Aplikasi ini memerlukan JavaScript.</p></noscript>
-  <script>const APP_VERSION = '2026-12-03-3';</script>
-  <script src="data/cases/index.js?v=2026-12-03-3"></script>
-  <script src="js/core.js?v=2026-12-03-3"></script>
-  <script src="js/qr.js?v=2026-12-03-3"></script>
-  <script src="js/app.js?v=2026-12-03-3"></script>
+  <script>const APP_VERSION = '2026-12-03-4';</script>
+  <script src="data/cases/index.js?v=2026-12-03-4"></script>
+  <script src="js/core.js?v=2026-12-03-4"></script>
+  <script src="js/qr.js?v=2026-12-03-4"></script>
+  <script src="js/app.js?v=2026-12-03-4"></script>
 </body>
 </html>

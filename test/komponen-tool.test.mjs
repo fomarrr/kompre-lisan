@@ -15,3 +15,8 @@ test("susunKomponen: refuses a split that loses text or names an unknown section
   assert.throws(() => susunKomponen(bag(), "#a\nGejala | 0-2 | p1"), /tidak sama dengan jawaban/);
   assert.throws(() => susunKomponen(bag(), "#zz\nX | 0 |"), /bagian tidak ditemukan/);
 });
+test("susunKomponen: ranges joined with + merge non-adjacent lines", () => {
+  const b = bag();
+  susunKomponen(b, "#a\nGejala | 0+4 | p1\nLain | 1-2 |");
+  assert.equal(b[0].komponen[0].isi, "**J**\n- Dua");
+});

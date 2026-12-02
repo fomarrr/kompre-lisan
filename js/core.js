@@ -61,13 +61,29 @@
 
   // ---------- answer components ----------
   // A section's answer split into small labelled pieces: komponen[] = {id, label, isi, poin[], catatan?}.
-  // `isi` pieces are verbatim slices of the section answer, in order.
+  // `isi` pieces are verbatim lines of the section answer; a piece may merge non-adjacent lines but keeps their order.
 
   const punyaKomponen = (b) => !!(b && Array.isArray(b.komponen) && b.komponen.length);
   // Comparison form: bullet markers, indentation, blank lines and repeated spaces do not count
   const rapi = (s) => String(s || "").split("\n")
     .map((l) => l.trim().replace(/^([-*•]|\d+[.)])\s+/, "").replace(/\s+/g, " "))
     .filter(Boolean).join(" ");
+
+  const barisRapi = (s) => String(s || "").split("\n").map(rapi).filter(Boolean);
+  // Every answer line is used exactly once, and each component lists its lines in answer order
+  function isiSama(jawaban, potongan) {
+    const a = barisRapi(jawaban), dipakai = new Array(a.length).fill(false);
+    for (const isi of potongan) {
+      let pos = -1;
+      for (const l of barisRapi(isi)) {
+        let j = pos + 1;
+        while (j < a.length && (dipakai[j] || a[j] !== l)) j++;
+        if (j >= a.length) return false;
+        dipakai[j] = true; pos = j;
+      }
+    }
+    return dipakai.every(Boolean);
+  }
 
   function cekKomponen(b) {
     const errors = [], warnings = [];
@@ -88,7 +104,7 @@
         else catatan = catatan.replace(k.catatan, "");
       }
     }
-    if (rapi((b.komponen || []).map((k) => k.isi).join("\n")) !== rapi(b.isi)) errors.push("gabungan isi komponen tidak sama dengan jawaban (ada yang hilang, dobel, atau berubah)");
+    if (!isiSama(b.isi, (b.komponen || []).map((k) => k.isi))) errors.push("gabungan isi komponen tidak sama dengan jawaban (ada yang hilang, dobel, atau berubah)");
     for (const p of poin) if (!terkait.has(p)) warnings.push(`poin ${p} tidak terkait komponen mana pun`);
     return { errors, warnings };
   }
@@ -105,6 +121,40 @@
     const lines = String(isi || "").split("\n");
     const n = Math.min(...lines.filter((l) => l.trim()).map((l) => l.match(/^ */)[0].length));
     return n > 0 && isFinite(n) ? lines.map((l) => l.slice(n)).join("\n") : lines.join("\n");
+  }
+
+  const indent = (l) => l.match(/^ */)[0].length;
+  const polos = (s) => rapi(s).replace(/\*\*/g, "");
+  const kunciLabel = (s) => polos(s).replace(/\s*:$/, "").toLowerCase();
+
+  // Display form of a component: a first line that only repeats the label is dropped, its sub-bullets move up
+  function isiTampil(k) {
+    const lines = dedent(k.isi).split("\n");
+    const i = lines.findIndex((l) => l.trim());
+    if (i < 0 || kunciLabel(lines[i]) !== kunciLabel(k.label)) return lines.join("\n");
+    const sisa = lines.slice(i + 1);
+    if (!sisa.some((l) => l.trim())) return lines.join("\n");
+    const induk = indent(lines[i]);
+    let n = sisa.findIndex((l) => l.trim() && indent(l) <= induk);
+    if (n < 0) n = sisa.length;
+    const anak = sisa.slice(0, n).filter((l) => l.trim());
+    const naik = anak.length ? Math.min(...anak.map(indent)) - induk : 0;
+    const out = sisa.map((l, j) => (j < n ? l.slice(Math.min(naik, indent(l))) : l));
+    while (out.length && !out[0].trim()) out.shift();
+    return dedent(out.join("\n"));
+  }
+
+  // Placeholder bars for a closed component: bullet level and relative width per visual line, never the text
+  function barisSkeleton(md, cols) {
+    const out = [];
+    for (const l of String(md || "").split("\n")) {
+      if (!l.trim() || /^\s*\|[\s|:-]+$/.test(l)) continue;
+      const bullet = /^\s*([-*•]|\d+[.)])\s+/.test(l), lvl = bullet ? (indent(l) >= 2 ? 2 : 1) : 0;
+      const teks = polos(/^\s*\|/.test(l) ? l.replace(/\|/g, " ") : l);
+      const muat = Math.max(8, cols - lvl * 3), n = Math.max(1, Math.ceil(teks.length / muat));
+      for (let i = 0; i < n; i++) out.push({ lvl, w: i < n - 1 ? 1 : Math.min(1, Math.max(0.18, (teks.length - muat * i) / muat)) });
+    }
+    return out;
   }
 
   const NILAI = { ingat: 1, sebagian: 0.5, lupa: 0 };
@@ -462,7 +512,7 @@
 
   return {
     BAKU, DAY, usableCases, gabungTambahan, isTambahanBaru, bagianTampil, searchCases,
-    punyaKomponen, cekKomponen, sisaCatatan, dedent, kompCardId,
+    punyaKomponen, cekKomponen, sisaCatatan, dedent, isiTampil, barisSkeleton, kompCardId,
     cardIdFor, cardsFromCases, review, queue, jatuhTempo,
     pickCase, scoreSesi, pickLanjutan, restoreSesi,
     emptyState, normState, mergeState, createStore, dayKey, encodeTransfer, decodeTransfer,

@@ -142,10 +142,12 @@
     {
      "id": "c5",
      "label": "Komplikasi lain",
-     "isi": `- Komplikasi hipoglikemi: autonomik (lapar, diaforesis, gelisah, paresthesia, palpitasi, tremulousness, pucat) dan neuroglikopenik (lemah, lesu, pusing, dizziness, pandangan kabur)`,
+     "isi": `- Komplikasi hipoglikemi: autonomik (lapar, diaforesis, gelisah, paresthesia, palpitasi, tremulousness, pucat) dan neuroglikopenik (lemah, lesu, pusing, dizziness, pandangan kabur)
+- Coretan di slide: serum glucose < 50 mg/dL, membaik dengan gula, gejala hipoglikemik`,
      "poin": [
       "p7"
-     ]
+     ],
+     "catatan": "Coretan tangan (glukosa < 50, membaik dengan gula, gejala) tampak seperti trias Whipple."
     },
     {
      "id": "c6",
@@ -185,13 +187,6 @@
       "p12",
       "p13"
      ]
-    },
-    {
-     "id": "c10",
-     "label": "Catatan tulisan tangan",
-     "isi": `- Coretan di slide: serum glucose < 50 mg/dL, membaik dengan gula, gejala hipoglikemik`,
-     "poin": [],
-     "catatan": "Coretan tangan (glukosa < 50, membaik dengan gula, gejala) tampak seperti trias Whipple."
     }
    ]
   },
@@ -551,11 +546,12 @@
      "id": "c4",
      "label": "Penyerta dan kelengkapan",
      "isi": `- **Sindrom metabolik**: HT (>130/80 mmHg), obesitas sentral, dislipidemia, gula
-- Jangan lupa tulis diagnosis lengkap: DM, HT, obesitas, dll.`,
+- Jangan lupa tulis diagnosis lengkap: DM, HT, obesitas, dll.
+**Coretan di slide (sindrom metabolik):** lingkar pinggang ♂ > 102 cm, ♀ > 88 cm; TG ≥ 150; HDL ♂ < 40, ♀ < 50; TD 130/85; GDP 100`,
      "poin": [
       "p10"
      ],
-     "catatan": "Teks ketik menulis HT sindrom metabolik >130/80 mmHg, coretan tangan 130/85."
+     "catatan": "Teks ketik menulis HT sindrom metabolik >130/80 mmHg, coretan tangan 130/85. Batas lingkar pinggang di coretan (102/88 cm) berbeda dari batas Asia yang dipakai kasus lain di sumber (90/80 cm)."
     },
     {
      "id": "c5",
@@ -583,13 +579,6 @@
      "poin": [
       "p6"
      ]
-    },
-    {
-     "id": "c7",
-     "label": "Catatan tulisan tangan",
-     "isi": `**Coretan di slide (sindrom metabolik):** lingkar pinggang ♂ > 102 cm, ♀ > 88 cm; TG ≥ 150; HDL ♂ < 40, ♀ < 50; TD 130/85; GDP 100`,
-     "poin": [],
-     "catatan": "Batas lingkar pinggang di coretan (102/88 cm) berbeda dari batas Asia yang dipakai kasus lain di sumber (90/80 cm)."
     }
    ]
   },
@@ -859,9 +848,12 @@
     {
      "id": "c1",
      "label": "Lini pertama",
-     "isi": `- 1st line: metformin 500/850 mg (500–3000 mg) 1–3x/hari`,
+     "isi": `- 1st line: metformin 500/850 mg (500–3000 mg) 1–3x/hari
+**Tabel tulisan tangan (gambar)**
+- Metformin 3 x 500 mg pc; ES dispepsia, asidosis laktat; KI GFR < 30, CHF, liver`,
      "poin": [
-      "p1"
+      "p1",
+      "p10"
      ]
     },
     {
@@ -870,19 +862,24 @@
      "isi": `- Sulfonilurea
   - 6–8 jam: gliquidone 30 mg (harian 15–120 mg) 1–3x/hari
   - 12–24 jam: glibenclamide 2,5–5 mg (harian 2,5–20 mg) 1–2x/hari
-  - 24 jam: glimepiride 1, 2, 3, 4 mg (harian 1–8 mg) 1x/hari`,
+  - 24 jam: glimepiride 1, 2, 3, 4 mg (harian 1–8 mg) 1x/hari
+- Glibenclamide 5–20 mg, glimepiride 1 mg, gliclazide 1–2 x 80 mg, glipizide 5–20 mg, gliquidone 1–3 x 30 mg (ac); ES hipoglikemia, BB naik`,
      "poin": [
       "p2",
       "p3",
       "p4"
-     ]
+     ],
+     "catatan": "Dosis pioglitazone '1–3 x 15 mg' dan glibenclamide '5–20 mg' di tabel tangan berbeda dari kebiasaan/teks ketik."
     },
     {
      "id": "c3",
      "label": "Golongan lain",
-     "isi": `- Acarbose: 50/100 mg (harian 100–300 mg)`,
+     "isi": `- Acarbose: 50/100 mg (harian 100–300 mg)
+- Pioglitazone 1–3 x 15 mg; ES edema, CHF, jatuh, anemia
+- Sitagliptin 1 x 25 mg`,
      "poin": [
-      "p5"
+      "p5",
+      "p11"
      ]
     },
     {
@@ -906,38 +903,6 @@
       "p9"
      ],
      "catatan": "Algoritme bertahun 2015."
-    },
-    {
-     "id": "c6",
-     "label": "Tabel tangan: lini pertama",
-     "isi": `**Tabel tulisan tangan (gambar)**
-- Metformin 3 x 500 mg pc; ES dispepsia, asidosis laktat; KI GFR < 30, CHF, liver`,
-     "poin": [
-      "p10"
-     ]
-    },
-    {
-     "id": "c7",
-     "label": "Tabel tangan: obat tambahan",
-     "isi": `- Pioglitazone 1–3 x 15 mg; ES edema, CHF, jatuh, anemia`,
-     "poin": [
-      "p11"
-     ]
-    },
-    {
-     "id": "c8",
-     "label": "Tabel tangan: SU",
-     "isi": `- Glibenclamide 5–20 mg, glimepiride 1 mg, gliclazide 1–2 x 80 mg, glipizide 5–20 mg, gliquidone 1–3 x 30 mg (ac); ES hipoglikemia, BB naik`,
-     "poin": [],
-     "catatan": "Dosis pioglitazone '1–3 x 15 mg' dan glibenclamide '5–20 mg' di tabel tangan berbeda dari kebiasaan/teks ketik."
-    },
-    {
-     "id": "c9",
-     "label": "Tabel tangan: golongan lain",
-     "isi": `- Sitagliptin 1 x 25 mg`,
-     "poin": [
-      "p11"
-     ]
     },
     {
      "id": "c10",

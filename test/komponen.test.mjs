@@ -97,3 +97,35 @@ test("mergeState: opened-component progress is the union of both devices; sulit 
   assert.equal(KL.emptyState().set.sulit, false);
   assert.equal(KL.normState({ v: 1, set: { sulit: true } }).set.sulit, true);
 });
+
+test("cekKomponen: a component may merge non-adjacent lines, but keeps their order", () => {
+  const gabung = B(); gabung.komponen = [
+    { id: "c1", label: "A", isi: "**Judul**\n- Satu\n  - Anak satu\n| T | isi |", poin: ["p1", "p3"] },
+    { id: "c2", label: "B", isi: "1. Dua  spasi", poin: ["p2"] },
+  ];
+  assert.deepEqual(KL.cekKomponen(gabung).errors, []);
+  const balik = B(); balik.komponen = [
+    { id: "c1", label: "A", isi: "| T | isi |\n**Judul**\n- Satu\n  - Anak satu", poin: ["p1", "p2", "p3"] },
+    { id: "c2", label: "B", isi: "1. Dua  spasi", poin: [] },
+  ];
+  assert.match(KL.cekKomponen(balik).errors.join(), /tidak sama dengan jawaban/);
+});
+
+test("isiTampil: hides a first line that only repeats the label and lifts its sub-bullets", () => {
+  assert.equal(KL.isiTampil({ label: "RPD", isi: "- RPD:\n  - Satu\n    - Dalam\n  - Dua" }), "- Satu\n  - Dalam\n- Dua");
+  assert.equal(KL.isiTampil({ label: "Kriteria diagnosis", isi: "**Kriteria diagnosis**\n- GDP" }), "- GDP");
+  assert.equal(KL.isiTampil({ label: "RPD", isi: "- RPD:\n  - Satu\n- Lain\n  - Anak" }), "- Satu\n- Lain\n  - Anak");
+});
+
+test("isiTampil: keeps lines that say more than the label, or are the only line", () => {
+  assert.equal(KL.isiTampil({ label: "RPK", isi: "- RPK: riwayat DM" }), "- RPK: riwayat DM");
+  assert.equal(KL.isiTampil({ label: "Mata", isi: "- Mata" }), "- Mata");
+  assert.equal(KL.isiTampil({ label: "Leher", isi: "  - Leher: JVP" }), "- Leher: JVP");
+});
+
+test("barisSkeleton: one bar per displayed line, wrapped lines get more bars, no text", () => {
+  const out = KL.barisSkeleton("**Judul**\n- " + "a".repeat(50) + "\n  - pendek\n\n| a | b |\n|---|---|", 40);
+  assert.deepEqual(out.map((x) => x.lvl), [0, 1, 1, 2, 0]);
+  assert.ok(out.every((x) => x.w > 0 && x.w <= 1 && Object.keys(x).length === 2));
+  assert.equal(out[1].w, 1);
+});

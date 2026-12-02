@@ -157,74 +157,88 @@
   const renderCatatan = (b) => (b.catatan ? `<div class="warn">${ICON.warn}<div><b>Catatan:</b> ${esc(b.catatan)}</div></div>` : "");
   const renderSumberHal = (b) => (b.sumberHal && b.sumberHal.length ? `<p class="tiny muted">Disusun ulang dari slide hlm. ${b.sumberHal.join(", ")}.</p>` : "");
 
-  // ----- Answer components: labels visible, each piece of the key opens on tap -----
+  // ----- Answer components: tap-to-reveal cards. A closed card holds placeholder bars only, never the text. -----
   const NILAI_LABEL = { ingat: "Ingat", sebagian: "Sebagian", lupa: "Lupa" };
   const NILAI_CHIP = { ingat: "chip-green", sebagian: "chip-amber", lupa: "chip-red" };
-  const isiKomp = (isi) => renderIsi(KL.dedent(isi));
+  const isiKomp = (k) => renderIsi(KL.isiTampil(k));
   const catatanKomp = (k) => (k.catatan ? renderCatatan({ catatan: k.catatan }) : "");
+  const chipNilai = (v) => (v ? `<span class="chip ${NILAI_CHIP[v]}">${NILAI_LABEL[v]}</span>` : "");
+  function skeleton(k, lebar) {
+    // roughly 6.9px per character of .isi text; 28px is the card padding
+    const bars = KL.barisSkeleton(KL.isiTampil(k), Math.floor((lebar - 28) / 6.9));
+    return `<div class="skel"><div aria-hidden="true">${bars.map((x) => `<div class="skel-l l${x.lvl}"><i style="width:${Math.round(x.w * 96)}%"></i></div>`).join("")}</div><span class="skel-t">Ketuk untuk membuka</span></div>`;
+  }
 
-  // o: shown(id) initially open, seen(id) opened before, onOpen(ids), onClose(ids), hide (labels hidden until opened),
-  //    nilai(id) / setNilai(id, v) for self-rating (exam only)
+  // o: shown(id) initially open, seen(id) opened before (study), onOpen(ids), onClose(ids), hide (labels hidden while closed),
+  //    nilai(id) / setNilai(id, v) for self-rating (exam), bacaSaja (debrief: no bar, rating shown in the corner)
   function drawKomponen(host, b, o) {
     const n = b.komponen.length;
     const terbuka = new Set(b.komponen.filter((k) => o.shown(k.id)).map((k) => k.id));
     host.innerHTML = `
-      <div class="komp-bar"><span class="tiny muted num grow" data-hit></span><button type="button" class="btn btn-ghost btn-sm" data-semua></button></div>
-      <div class="komps">${b.komponen.map((k, i) => `<div class="komp" data-k="${esc(k.id)}">
-        <button type="button" class="komp-h" aria-expanded="false"><span class="komp-l">${o.hide && !o.seen(k.id) ? `<span class="muted">Komponen ${i + 1}/${n}…</span>` : esc(k.label)}</span><span class="komp-m"></span>${ICON.right}</button>
-        <div class="komp-b"><div class="komp-in"></div></div></div>`).join("")}</div>
+      ${o.bacaSaja ? "" : '<div class="komp-bar"><span class="small muted grow" data-hit aria-live="polite"></span><button type="button" class="btn btn-soft btn-sm" data-semua>Buka semua</button><button type="button" class="btn btn-ghost btn-sm" data-tutup>Tutup lagi</button></div>'}
+      <div class="komps">${b.komponen.map((k) => `<div class="komp" data-k="${esc(k.id)}"><div class="komp-h"><span class="komp-l"></span><span class="komp-m"></span></div><div class="komp-body"></div></div>`).join("")}</div>
       <div class="komp-tail"></div>`;
     const box = (id) => $(`[data-k="${id}"]`, host);
-    const tandai = (k) => {
-      const v = o.nilai ? o.nilai(k.id) : "";
-      $(".komp-m", box(k.id)).innerHTML = o.nilai
-        ? (v ? `<span class="chip ${NILAI_CHIP[v]}">${NILAI_LABEL[v]}</span>` : "")
-        : (o.seen(k.id) ? `<span class="komp-seen" title="Sudah dibuka">${ICON.check}</span>` : "");
-      $$("[data-v]", box(k.id)).forEach((x) => x.setAttribute("aria-pressed", x.dataset.v === v));
+    const lebar = $(".komps", host).clientWidth || Math.min(window.innerWidth - 70, 700);
+    const namaTampil = (k, i) => (o.hide && !terbuka.has(k.id) ? `Komponen ${i + 1}/${n}…` : k.label);
+    const pojok = (k) => {
+      const buka = terbuka.has(k.id), el = $(".komp-m", box(k.id));
+      if (o.bacaSaja) el.innerHTML = chipNilai(o.nilai(k.id));
+      else if (o.setNilai) el.innerHTML = buka ? "" : chipNilai(o.nilai(k.id));
+      else el.innerHTML = o.seen(k.id) ? `<span class="komp-seen" title="Sudah dibuka">${ICON.check}<span class="sr">sudah dibuka</span></span>` : "";
+      if (o.setNilai) $$("[data-v]", box(k.id)).forEach((x) => x.setAttribute("aria-pressed", x.dataset.v === o.nilai(k.id)));
     };
-    const buka = (k, open, animate) => {
-      const el = box(k.id), inner = $(".komp-in", el);
-      if (open && !inner.firstChild) {
-        inner.innerHTML = `<div class="komp-pad"><div class="isi">${isiKomp(k.isi)}</div>${catatanKomp(k)}${o.setNilai
-          ? `<div class="komp-nilai">${Object.entries(NILAI_LABEL).map(([v, l]) => `<button type="button" class="btn btn-soft btn-sm" data-v="${v}" aria-pressed="false">${l}</button>`).join("")}</div>` : ""}</div>`;
-        $$("[data-v]", inner).forEach((x) => x.addEventListener("click", () => { o.setNilai(k.id, x.dataset.v); tandai(k); ringkas(); }));
+    const gambar = (k, i, animate) => {
+      const el = box(k.id), body = $(".komp-body", el), buka = terbuka.has(k.id), nama = namaTampil(k, i);
+      el.classList.toggle("open", buka);
+      $(".komp-l", el).textContent = nama;
+      if (buka) {
+        el.removeAttribute("role"); el.removeAttribute("aria-label");
+        if (el.hasAttribute("tabindex")) el.setAttribute("tabindex", "-1"); // keep focus so Tab moves on from here
+        body.innerHTML = `<div class="komp-isi${animate ? " masuk" : ""}"><div class="isi">${isiKomp(k)}</div>${catatanKomp(k)}${o.setNilai
+          ? `<div class="komp-nilai">${Object.entries(NILAI_LABEL).map(([v, l]) => `<button type="button" class="btn btn-soft btn-sm" data-v="${v}">${l}</button>`).join("")}</div>` : ""}</div>`;
+        $$("[data-v]", body).forEach((x) => x.addEventListener("click", () => { o.setNilai(k.id, x.dataset.v); pojok(k); ringkas(); }));
+      } else {
+        el.setAttribute("role", "button"); el.setAttribute("tabindex", "0"); el.setAttribute("aria-label", `${nama}, ketuk untuk membuka`);
+        body.innerHTML = skeleton(k, lebar);
       }
-      if (open) $(".komp-l", el).textContent = k.label;
-      el.classList.toggle("instan", !animate);
-      if (animate) void el.offsetHeight; // start the transition from the closed state
-      el.classList.toggle("open", open);
-      $(".komp-h", el).setAttribute("aria-expanded", open);
-      tandai(k);
+      pojok(k);
     };
     const ringkas = () => {
-      const semua = terbuka.size === n;
-      const dibuka = b.komponen.filter((k) => o.seen(k.id)).length;
+      if (o.bacaSaja) return;
       const dinilai = o.nilai ? b.komponen.filter((k) => o.nilai(k.id)).length : 0;
-      $("[data-hit]", host).textContent = o.nilai ? `${dinilai}/${n} dinilai` : `${dibuka}/${n} komponen sudah dibuka`;
-      $("[data-semua]", host).textContent = semua ? "Tutup semua" : "Buka semua";
+      $("[data-hit]", host).textContent = `${terbuka.size}/${n} dibuka${o.setNilai ? ` · ${dinilai} dinilai` : ""}`;
+      $("[data-semua]", host).disabled = terbuka.size === n;
+      $("[data-tutup]", host).disabled = terbuka.size === 0;
       const tail = $(".komp-tail", host), sisa = KL.sisaCatatan(b);
-      if (semua && !tail.firstChild) {
+      if (terbuka.size === n && !tail.firstChild) {
         tail.innerHTML = `<div class="stack" style="margin-top:10px">${renderFigs(b)}${renderSumberHal(b)}${sisa ? renderCatatan({ catatan: sisa }) : ""}</div>`;
         bindFigs(tail, b);
-      } else if (!semua) tail.innerHTML = "";
+      } else if (terbuka.size < n) tail.innerHTML = "";
     };
     const ubah = (ks, open) => {
       if (!ks.length) return;
       ks.forEach((k) => (open ? terbuka.add(k.id) : terbuka.delete(k.id)));
       (open ? o.onOpen : o.onClose)(ks.map((k) => k.id));
-      ks.forEach((k) => buka(k, open, true));
+      ks.forEach((k) => gambar(k, b.komponen.indexOf(k), open));
       ringkas();
     };
-    b.komponen.forEach((k) => {
-      buka(k, terbuka.has(k.id), false);
-      $(".komp-h", box(k.id)).addEventListener("click", () => ubah([k], !terbuka.has(k.id)));
+    const bukaSemua = () => ubah(b.komponen.filter((k) => !terbuka.has(k.id)), true);
+    b.komponen.forEach((k, i) => {
+      gambar(k, i, false);
+      const el = box(k.id);
+      el.addEventListener("click", () => { if (!terbuka.has(k.id)) ubah([k], true); });
+      el.addEventListener("keydown", (e) => {
+        if (e.target !== el || terbuka.has(k.id) || (e.key !== "Enter" && e.key !== " ")) return;
+        e.preventDefault(); ubah([k], true);
+      });
     });
-    $("[data-semua]", host).addEventListener("click", () => {
-      if (terbuka.size === n) ubah(b.komponen, false);
-      else ubah(b.komponen.filter((k) => !terbuka.has(k.id)), true);
-    });
+    if (!o.bacaSaja) {
+      $("[data-semua]", host).addEventListener("click", bukaSemua);
+      $("[data-tutup]", host).addEventListener("click", () => ubah(b.komponen.filter((k) => terbuka.has(k.id)), false));
+    }
     ringkas();
-    return { bukaSemua: () => ubah(b.komponen.filter((k) => !terbuka.has(k.id)), true) };
+    return { bukaSemua };
   }
 
   // ===== Views =====
@@ -572,7 +586,7 @@
           if (ses.tahap === "tanya" && set.size === b.komponen.length) { ses.tahap = "kunci"; if (dikte) dikte.stop(); $("#aksi").textContent = labelAksi(); }
           saveSesi();
         },
-        onClose: () => {},
+        onClose: (ids) => { ses.buka[b.id] = [...dibuka()].filter((id) => !ids.includes(id)); saveSesi(); },
         nilai: (id) => (ses.nilai[b.id] || {})[id] || "",
         setNilai: (id, v) => { ses.nilai[b.id] = { ...ses.nilai[b.id], [id]: v }; saveSesi(); },
       });
@@ -704,7 +718,7 @@
       </div>
       ${lemahKomp.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Komponen Lupa dan Sebagian</div>
         <div class="stack">${[...new Set(lemahKomp.map((x) => x.b))].map((b) => `<div><div class="small" style="font-weight:600;margin-bottom:4px">${esc(JENIS[b.jenis] || b.jenis)} ${dupJenis(kasus, b) ? `<span class="muted">· ${esc(short(b.tanya))}</span>` : ""}${b.tambahan ? ' <span class="chip chip-amber" style="font-size:11px">Tambahan</span>' : ""}</div>
-          <div class="komps">${lemahKomp.filter((x) => x.b === b).map((x) => `<details class="komp komp-d"><summary class="komp-h"><span class="komp-l">${esc(x.k.label)}</span><span class="komp-m"><span class="chip ${NILAI_CHIP[x.nilai]}">${NILAI_LABEL[x.nilai]}</span></span>${ICON.right}</summary><div class="komp-pad"><div class="isi">${isiKomp(x.k.isi)}</div>${catatanKomp(x.k)}</div></details>`).join("")}</div></div>`).join("")}</div>
+          <div data-lemah="${esc(b.id)}"></div></div>`).join("")}</div>
         <div class="row" style="margin-top:12px">${sudahMasuk
           ? '<span class="chip chip-green">Sudah masuk Hafalan</span><button type="button" class="btn btn-soft btn-sm" id="latihKomp">Latih sekarang</button>'
           : `<button type="button" class="btn btn-primary btn-sm" id="masukHaf">${ICON.cards}<span>Masukkan ${lemahKomp.length} komponen ke Hafalan</span></button>`}</div>
@@ -718,6 +732,15 @@
         const b = kasus.bagian.find((x) => x.id === l.bagianId), pt = b && (b.poin || []).find((q) => q.id === l.poinId);
         return pt ? `<li><span class="chip ${l.hasil === "tahu" ? "chip-green" : "chip-amber"}">${l.hasil === "tahu" ? "Tahu" : "Belum"}</span><span><b>${esc(pt.q)}</b><span class="q">${esc(pt.t)}</span></span></li>` : "";
       }).join("")}</ul></div>` : ""}`);
+    $$("[data-lemah]", el).forEach((host) => {
+      const xs = lemahKomp.filter((x) => x.b.id === host.dataset.lemah), buka = new Set();
+      drawKomponen(host, { komponen: xs.map((x) => x.k) }, {
+        bacaSaja: true,
+        shown: (id) => buka.has(id), seen: () => false,
+        onOpen: (ids) => ids.forEach((id) => buka.add(id)), onClose: () => {},
+        nilai: (id) => xs.find((x) => x.k.id === id).nilai,
+      });
+    });
     if ($("#masukHaf", el)) $("#masukHaf", el).addEventListener("click", () => {
       const t = now();
       lemahKomp.forEach((x) => (S.srs[x.card] = KL.jatuhTempo(S.srs[x.card], t)));
@@ -784,7 +807,7 @@
     const kasus = BYID.get(card.caseId), b = kasus && kasus.bagian.find((x) => x.id === card.bagianId);
     const komp = card.tipe === "komponen" && b ? b.komponen.find((x) => x.id === card.kompId) : null;
     const belakang = komp
-      ? `<div class="isi">${isiKomp(komp.isi)}</div>${komp.catatan ? `<div style="margin-top:10px">${catatanKomp(komp)}</div>` : ""}`
+      ? `<div class="isi">${isiKomp(komp)}</div>${komp.catatan ? `<div style="margin-top:10px">${catatanKomp(komp)}</div>` : ""}`
       : `<ul class="poin">${card.back.map((t) => `<li><span class="bullet"></span><span>${esc(t)}</span></li>`).join("")}</ul>${b && b.catatan ? `<div style="margin-top:10px">${renderCatatan(b)}</div>` : ""}`;
     el.insertAdjacentHTML("beforeend", `
       <div style="max-width:680px;margin:0 auto">
