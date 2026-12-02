@@ -35,6 +35,15 @@ test("cekKomponen: findings must be text when present", () => {
   assert.match(KL.cekKomponen(c).errors.join(), /temuanBagian/);
 });
 
+test("cekKomponen: a segment may have no key text when it carries findings (the label is the key)", () => {
+  const b = pp(); b.isi += "\n- JVP 5+2"; b.komponen.push({ id: "c3", label: "JVP", isi: "", temuan: "- JVP 5+2", poin: [] });
+  assert.deepEqual(KL.cekKomponen(b).errors, []);
+  delete b.komponen[2].temuan; b.temuanBagian += "\n- JVP 5+2";
+  assert.match(KL.cekKomponen(b).errors.join(), /isi komponen kosong/);
+  const c = { id: "k", stase: "S", judul: "J", bagian: [{ ...pp(), komponen: [...pp().komponen, { id: "c3", label: "JVP", isi: "", temuan: "- x", poin: [] }] }] };
+  assert.equal(KL.cardsFromCases([c]).filter((x) => x.tipe === "komponen").length, 2);
+});
+
 test("labelTerlarang: generic, meta and section-name labels are rejected", () => {
   for (const l of ["Hasil", "hasil: keluhan utama", "Hasil pemeriksaan", "Lainnya", "Tambahan", "Catatan", "Catatan tulisan tangan",
     "Umum", "Lain-lain", "Data", "Slide 3", "Temuan lain", "Diagnosis 1", "Kondisi 2", "Pemeriksaan penunjang", "Penunjang", "Tatalaksana", "Anamnesis"])

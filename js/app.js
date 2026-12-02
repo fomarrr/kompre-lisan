@@ -160,14 +160,14 @@
   // ----- Answer components: tap-to-reveal cards. A closed card holds placeholder bars only, never the text. -----
   const NILAI_LABEL = { ingat: "Ingat", sebagian: "Sebagian", lupa: "Lupa" };
   const NILAI_CHIP = { ingat: "chip-green", sebagian: "chip-amber", lupa: "chip-red" };
-  const isiKomp = (k) => renderIsi(KL.isiTampil(k));
+  const isiKomp = (k) => (String(k.isi || "").trim() ? renderIsi(KL.isiTampil(k)) : `<p class="small muted">Sumber hanya mencatat hasilnya; kuncinya adalah meminta <b>${esc(k.label)}</b>.</p>`);
   const catatanKomp = (k) => (k.catatan ? renderCatatan({ catatan: k.catatan }) : "");
   // Patient data the examiner gives once asked: never a scored segment
   const temuanHtml = (md, judul) => (md ? `<div class="temuan"><div class="label">${esc(judul)}</div><div class="isi">${renderIsi(KL.dedent(md))}</div></div>` : "");
   const chipNilai = (v) => (v ? `<span class="chip ${NILAI_CHIP[v]}">${NILAI_LABEL[v]}</span>` : "");
   function skeleton(k, lebar) {
     // roughly 6.9px per character of .isi text; 28px is the card padding
-    const bars = KL.barisSkeleton(KL.isiTampil(k), Math.floor((lebar - 28) / 6.9));
+    const bars = KL.barisSkeleton(String(k.isi || "").trim() ? KL.isiTampil(k) : k.temuan, Math.floor((lebar - 28) / 6.9));
     return `<div class="skel"><div aria-hidden="true">${bars.map((x) => `<div class="skel-l l${x.lvl}"><i style="width:${Math.round(x.w * 96)}%"></i></div>`).join("")}</div><span class="skel-t">Ketuk untuk membuka</span></div>`;
   }
 

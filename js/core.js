@@ -114,7 +114,8 @@
       if (!String(k.label || "").trim()) errors.push(`${k.id}: label kosong`);
       else if (labelTerlarang(k.label, b.jenis)) errors.push(`${k.id}: label terlarang (generik, meta, atau nama bagian): ${k.label}`);
       if (k.temuan !== undefined && !(typeof k.temuan === "string" && rapi(k.temuan))) errors.push(`${k.id}: temuan harus teks`);
-      if (!rapi(k.isi)) errors.push(`${k.id}: isi komponen kosong`);
+      // A segment may have no key text when the source only records the result: its label is the key
+      if (!rapi(k.isi) && !rapi(k.temuan)) errors.push(`${k.id}: isi komponen kosong`);
       if (!Array.isArray(k.poin)) errors.push(`${k.id}: poin komponen harus daftar`);
       if (k.waktuMenit !== undefined && !(num(k.waktuMenit) > 0)) errors.push(`${k.id}: waktuMenit harus angka lebih dari 0`);
       for (const p of k.poin || []) {
@@ -281,7 +282,7 @@
         else rest.push(p);
       }
       if (rest.length) out.push({ ...base, id: `${c.id}/${b.id}/_`, poinIds: rest.map((p) => p.id), front: b.tanya || "Sebutkan poinnya.", back: rest.map((p) => p.t), jenis: "" });
-      for (const k of b.komponen || []) out.push({ ...base, tipe: "komponen", id: kompCardId(c.id, b.id, k.id), kompId: k.id, poinIds: k.poin || [], front: k.label, back: [k.isi], jenis: "" });
+      for (const k of (b.komponen || []).filter((k) => rapi(k.isi))) out.push({ ...base, tipe: "komponen", id: kompCardId(c.id, b.id, k.id), kompId: k.id, poinIds: k.poin || [], front: k.label, back: [k.isi], jenis: "" });
     }
     return out;
   }

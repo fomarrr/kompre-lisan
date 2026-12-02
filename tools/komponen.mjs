@@ -17,6 +17,7 @@ const { cekKomponen } = createRequire(import.meta.url)("../js/core.js");
 
 // Lines of a section answer by range spec, e.g. "0-3+7"
 function potong(b, rentang) {
+  if (!rentang) return "";
   const semua = b.isi.split("\n");
   return rentang.split("+").map((r) => {
     const [a, z = a] = r.split("-").map(Number);
