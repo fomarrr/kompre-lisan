@@ -50,7 +50,30 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Survei primer",
+     "isi": `- Setting IGD: langsung primary survey
+- Airway: clear?
+- Breathing: bernapas spontan? reguler? frekuensi?
+- Circulation: nadi teraba reguler? kuat?`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Langkah setelah ABC aman",
+     "isi": `- Setelah ABC aman: anamnesis singkat (maksimal 10 menit)`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "anamnesis",
@@ -120,7 +143,70 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Karakteristik nyeri",
+     "isi": `- Onset: sejak kapan; tiba-tiba, saat istirahat. Kalau muncul saat aktivitas dan membaik dengan istirahat: APS
+- Provocation/palliation: saat istirahat tidak membaik
+- Quality: tertindih benda berat
+- Region/radiation: retrosternal, menjalar ke lengan kiri, dagu/rahang kiri, bahu kiri
+- Severity: VAS 7–10
+- Time: terus-menerus/intermiten, > 20 menit`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Gejala penyerta",
+     "isi": `**Gejala otonom**: diaforesis, mual/muntah, nyeri abdomen, sesak, sinkop`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Faktor risiko kardiovaskular",
+     "isi": `**Faktor risiko**: laki-laki, > 40 tahun; hipertensi, DM, rokok, dislipidemia, riwayat keluarga (PJK < 55 tahun pada laki-laki atau perempuan sebelum menopause)`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Riwayat penyakit, keluarga, dan obat",
+     "isi": `**Obat yang sudah diminum untuk keluhan ini**
+**RPD**: DM, HT, stroke, kolesterol, terkontrol? **RPK**: DM, HT, stroke, kolesterol, jantung. **Obat**: rutin, kepatuhan, efek`,
+     "poin": [
+      "p8"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Diagnosis banding mengancam nyawa",
+     "isi": `- Diseksi aorta: nyeri tajam menembus ke belakang
+- Pneumotoraks: penyakit paru lama atau trauma dada
+- Emboli paru: imobilisasi lama (operasi hip/vertebra), penerbangan lama kelas ekonomi`,
+     "poin": [
+      "p5",
+      "p7"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Diagnosis banding nyeri pleuritik dan pencernaan",
+     "isi": `- Dispepsia: mual muntah, nyeri tajam, dipengaruhi makan
+- Pleuritis: dipengaruhi pernapasan
+- Perikarditis: membaik duduk/condong ke depan, tajam seperti ditusuk`,
+     "poin": [
+      "p6",
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -180,7 +266,47 @@
      "ket": "Klasifikasi Killip"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keadaan umum dan tanda vital",
+     "isi": `- KU dan TTV: bisa takikardia, takipnea, hipo/hipertensi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Inspeksi–perkusi dan generalis",
+     "isi": `- Inspeksi, palpasi, perkusi normal
+- PF jantung dan generalis normal selama tidak ada komorbid atau komplikasi (mis. HF)`,
+     "poin": []
+    },
+    {
+     "id": "c3",
+     "label": "Auskultasi dan tanda komplikasi mekanik",
+     "isi": `- Auskultasi normal; kadang S4 gallop. MR murmur baru (holosistolik dekat apeks) → ruptur otot papilaris. Murmur holosistolik menjalar ke midsternal + thrill → ruptur septum ventrikel`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Klasifikasi kongesti dan syok",
+     "isi": `| Kelas | Deskripsi | Mortalitas |
+| I | tanpa tanda kongesti paru/vena | 0–5% |
+| II | gagal jantung sedang: ronki basal, S3, takipnea, tanda gagal jantung kanan | 10–20% |
+| III | gagal jantung berat, edema paru | 35–45% |
+| IV | syok, TDS < 90, vasokonstriksi perifer, sianosis, bingung, oliguria | 85–95% |`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "tata-mona",
@@ -242,7 +368,53 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Prinsip terapi awal",
+     "isi": `- Konfirmasi angina tipikal → MONACO (sebelum EKG/cardiac marker); diagnosis ditulis menunggu EKG/marker (STEMI/NSTEMI dan lokasi)`,
+     "poin": []
+    },
+    {
+     "id": "c2",
+     "label": "Monitor, oksigen, akses IV",
+     "isi": `- Monitor, oksigen, IV line. Oksigen bila SaO2 < 95%`,
+     "poin": [
+      "p1",
+      "p8"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Nitrat",
+     "isi": `- ISDN 5 mg SL, bisa diulang 3x interval 5 menit
+  - KI: bradikardia berat (< 50), takikardia berat (> 120), hipotensi (< 90/60), sildenafil dalam 24 jam atau tadalafil dalam 48 jam`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Antiplatelet",
+     "isi": `- Aspirin loading 160–325 mg dikunyah (4 tablet 80 mg = 320 mg)
+- Clopidogrel loading 300 mg (4 tablet 75 mg); 600 mg bila mau PCI`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Analgetik opioid",
+     "isi": `- Morfin (1 ampul 10 mg/mL) diencerkan sampai 20 cc D5%, beri 2 mg dalam 10–30 menit, bisa diulang (1–5 mg IV); monitor depresi napas dan hipotensi; siapkan naloxone dan alat intubasi`,
+     "poin": [
+      "p6",
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "resep",
@@ -280,7 +452,39 @@ Pro: Tn. X, umur 56 tahun`,
     }
    ],
    "gambar": [],
-   "catatan": "Resep menulis umur 56 tahun, vignette 48 tahun. Clopidogrel 4 x 75 mg = 300 mg."
+   "catatan": "Resep menulis umur 56 tahun, vignette 48 tahun. Clopidogrel 4 x 75 mg = 300 mg.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Resep antiplatelet",
+     "isi": `R/ Aspirin 80 mg tab No. IV — S 1 dd tab 4
+R/ Clopidogrel 75 mg tab No. IV — S 1 dd tab 4`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Resep nitrat",
+     "isi": `R/ ISDN 5 mg SL tab No. III — S 1 dd tab I pro nyeri SL`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Resep opioid, alat, dan identitas pasien",
+     "isi": `R/ Morfin 10 mg/mL amp No. I — S pro injeksi
+R/ NaCl 0,9% 100 cc kolf No. I — S pro injeksi
+R/ Spuit 5 cc No. II — S pro injeksi
+Pro: Tn. X, umur 56 tahun`,
+     "poin": [
+      "p4"
+     ],
+     "catatan": "Resep menulis umur 56 tahun, vignette 48 tahun."
+    }
+   ]
   },
   {
    "id": "pp",
@@ -373,7 +577,67 @@ Pro: Tn. X, umur 56 tahun`,
      "ket": "Cardiac marker, kriteria ST, dan lokasi infark"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Pembacaan EKG pasien",
+     "isi": `**EKG** (laporkan rate, rhythm, axis, P, PR, QRS, ST, T, QT)
+- Sinus rhythm, HR 60, normoaxis, P normal, PR 0,16 s, QRS 0,08 s, R tinggi lebar di V2–3 (normal atau infark posterior)
+- ST elevasi II, III, aVF, V5–V9; ST depresi V1–V3; tidak ada T inversi`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kesimpulan EKG",
+     "isi": `- Kesimpulan: sinus rhythm, STEMI inferoposterolateral`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Laboratorium dan pencitraan tambahan",
+     "isi": `**Tambahan**: DPL, PT/aPTT, Ur/Cr, profil lipid, rontgen, ekokardiografi`,
+     "poin": [
+      "p8",
+      "p9"
+     ],
+     "temuan": "**Laboratorium**: Hb 15,7; Ht 48,1; eritrosit 5,01; MCV 96; MCH 31,3; MCHC 32,6; WBC 13.550; trombosit 351.000; hs-troponin T 143; ureum 14,9; kreatinin 0,75; GDS 123"
+    },
+    {
+     "id": "c4",
+     "label": "Penanda jantung",
+     "isi": `| Marker | Onset naik | Durasi | Normal |
+| Troponin | 3–4 jam | 2–3 hari, sampai 2 minggu bila nekrosis luas | TnT < 0,1; TnI < 0,04 ng/mL |
+| CK-MB | 4–6 jam | puncak 12 jam, hilang 2 hari | < 10 U/L |
+| hs-cTn | 1–2 jam | puncak 16 jam, sampai 10 hari | hsTnT < 0,014; hsTnI < 0,10 ng/mL |`,
+     "poin": [
+      "p5",
+      "p6",
+      "p7"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Kriteria elevasi ST",
+     "isi": `**Kriteria elevasi ST (gambar)**: pria < 40 th V2–V3 > 2,5 mm; pria ≥ 40 th V2–V3 > 2 mm; perempuan V2–V3 > 1,5 mm; lead lain > 1 mm`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Lokasi infark menurut lead",
+     "isi": `**Lokasi**: V1–V2 septal (proximal LAD); V3–V4 anterior (LAD); V5–V6 lateral (LCX); I, aVL, V5, V6 high lateral; V1–V4 anteroseptal; V1–V6 anterior ekstensif; II, III, aVF inferior (RCA)`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -418,7 +682,31 @@ Pro: Tn. X, umur 56 tahun`,
      "ket": "Diagnosis dan pembeda sindrom koroner akut"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis, onset, dan kelas",
+     "isi": `- STEMI inferoposterolateral onset 4 jam, Killip class II`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Pembeda menurut EKG dan marker",
+     "isi": `| Diagnosis | EKG | Cardiac marker |
+| UAP | normal, ST depresi atau T berubah, tanpa ST elevasi | normal |
+| NSTEMI | normal, ST depresi atau T berubah, tanpa ST elevasi | meningkat |
+| STEMI | ST elevasi abnormal | meningkat |`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "reperfusi",
@@ -513,7 +801,85 @@ Pro: Tn. X, umur 56 tahun`,
      "ket": "Fibrinolitik dan tabel kontraindikasi"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Indikasi dan pilihan reperfusi",
+     "isi": `- Reperfusi pada STEMI < 12 jam. Fasilitas PCI < 120 menit → rujuk; kalau tidak → fibrinolitik bila tanpa kontraindikasi (best < 6 jam; < 3 jam)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Target waktu",
+     "isi": `- Door-to-balloon < 90 menit; door-to-needle < 30 menit`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Fibrinolitik non-spesifik fibrin",
+     "isi": `- Streptokinase 1,5 juta unit dalam 100 cc NS/D5 selama 30–60 menit (syringe pump); monitor PAHA (perdarahan, aritmia, hipotensi, alergi); lalu fondaparinux 2,5 mg IV bolus → 1 x 2,5 mg SC 24–48 jam`,
+     "poin": [
+      "p3",
+      "p4",
+      "p11"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Fibrinolitik spesifik fibrin",
+     "isi": `- Alteplase bolus 15 mg IV; 0,75 mg/kg selama 30 menit (sampai 50 mg); lalu 0,5 mg/kg selama 60 menit (sampai 35 mg); lalu enoxaparin 0,3 cc IV, 15 menit kemudian 0,6 cc SC tiap 12 jam`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Setelah fibrinolitik dan bila gagal",
+     "isi": `- Setelah fibrinolitik rujuk ke faskes PCI untuk angiografi rutin
+- Gagal fibrinolitik: resolusi ST < 50% dalam 60–90 menit, hemodinamik/elektrik tidak stabil, iskemia memburuk, nyeri menetap → rescue PCI; aspirin + clopidogrel (loading 300; > 75 tahun 75 mg)`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Onset lebih dari 12 jam",
+     "isi": `- Onset > 12 jam dengan iskemia berlangsung (EKG dinamis, nyeri berulang, gagal jantung, syok, aritmia maligna) → reperfusi
+- PCI tidak disarankan pada arteri tersumbat total > 24 jam pada pasien stabil tanpa iskemia`,
+     "poin": [
+      "p12"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Pilihan stent dan akses",
+     "isi": `- DES lebih disarankan daripada BMS bila tanpa KI DAPT dan patuh; primary PCI pada infarct-related artery, akses radial`,
+     "poin": []
+    },
+    {
+     "id": "c8",
+     "label": "Antiplatelet pasca-PCI",
+     "isi": `- Post-PCI: aspirin 80 mg seumur hidup; clopidogrel 75 mg (atau prasugrel 60 lalu 10 mg; ticagrelor 180 lalu 2 x 90 mg) sampai 12 bulan`,
+     "poin": [
+      "p9",
+      "p10"
+     ]
+    },
+    {
+     "id": "c9",
+     "label": "Kontraindikasi fibrinolitik",
+     "isi": `**Kontraindikasi fibrinolitik**: 5 kranial (stroke hemoragik, stroke iskemik, tumor, operasi kraniofasial, trauma); 3 ekstrakranial (diseksi aorta, malformasi AV, perdarahan internal aktif selain menstruasi)`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -549,7 +915,36 @@ Pro: Tn. X, umur 56 tahun`,
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis dan rencana",
+     "isi": `1. Diagnosis: serangan jantung, berbahaya, butuh penanganan segera dan bisa menyebabkan kematian; sudah diusahakan sebaik mungkin; jelaskan rencana termasuk fibrinolitik`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Bila dirujuk PCI",
+     "isi": `2. Bila PCI: dirujuk, jelaskan alasan; komplikasi PCI perdarahan atau infeksi, di tempat PCI bisa ditangani; manfaat melebihi risiko`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kontrol faktor risiko",
+     "isi": `3. Bila UAP/NSTEMI: jelaskan diagnosis dan terapi; kontrol faktor risiko (berhenti merokok, kontrol DM, HT, kolesterol), periksa rutin, turunkan BB, hati-hati aktivitas fisik, jaga pola makan`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "nstemi",
@@ -584,7 +979,35 @@ Pro: Tn. X, umur 56 tahun`,
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Risiko sangat tinggi",
+     "isi": `- Stratifikasi risiko di IGD untuk menentukan strategi invasif
+- Risiko sangat tinggi (salah satu: angina berulang, syok kardiogenik, aritmia maligna VT/VF/TAVB, hemodinamik tidak stabil): PCI dalam 2 jam sesuai ketersediaan`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Risiko tinggi",
+     "isi": `- Enzim naik tanpa kriteria sangat tinggi: rawat 5 hari, PCI saat atau setelah pulang`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko rendah",
+     "isi": `- Tanpa perubahan EKG dan enzim: ischemic stress test (treadmill, ekokardiografi stress, perfusion scanning, MRI); negatif boleh pulang`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   }
  ]
 });

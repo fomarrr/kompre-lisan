@@ -139,3 +139,26 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Penyebab dasar · Kondisi akut utama
 <!-- /k06 -->
+
+<!-- k07 -->
+### k07: Laki-laki 48 tahun, nyeri tengah dada seperti tertimpa beban
+
+55 segmen, 1 baris temuan.
+
+- **tata-primer**: Survei primer · Langkah setelah ABC aman
+- **anamnesis**: Karakteristik nyeri · Gejala penyerta · Faktor risiko kardiovaskular · Riwayat penyakit, keluarga, dan obat · Diagnosis banding mengancam nyawa · Diagnosis banding nyeri pleuritik dan pencernaan
+  - Judul "Obat yang sudah diminum untuk keluhan ini" (berisi kunci) digabung ke segmen riwayat.
+- **pf**: Keadaan umum dan tanda vital · Inspeksi–perkusi dan generalis · Auskultasi dan tanda komplikasi mekanik · Klasifikasi kongesti dan syok
+- **tata-mona**: Prinsip terapi awal · Monitor, oksigen, akses IV · Nitrat · Antiplatelet · Analgetik opioid
+- **resep**: Resep antiplatelet · Resep nitrat · Resep opioid, alat, dan identitas pasien
+- **pp**: Pembacaan EKG pasien · Kesimpulan EKG · Laboratorium dan pencitraan tambahan (+temuan) · Penanda jantung · Kriteria elevasi ST · Lokasi infark menurut lead
+  - Hasil lab pasien (Hb, leukosit, hs-troponin T 143, ureum, kreatinin, GDS) dipindah ke temuan segmen lab.
+  - ⚠ Pembacaan EKG pasien (irama, ST elevasi, kesimpulan) tetap kunci karena pertanyaannya "laporkan interpretasinya"; gambar EKG-nya adalah temuan dari penguji.
+- **diagnosis**: Diagnosis, onset, dan kelas · Pembeda menurut EKG dan marker
+- **reperfusi**: Indikasi dan pilihan reperfusi · Target waktu · Fibrinolitik non-spesifik fibrin · Fibrinolitik spesifik fibrin · Setelah fibrinolitik dan bila gagal · Onset lebih dari 12 jam · Pilihan stent dan akses · Antiplatelet pasca-PCI · Kontraindikasi fibrinolitik
+- **edukasi**: Diagnosis dan rencana · Bila dirujuk PCI · Kontrol faktor risiko
+- **nstemi**: Risiko sangat tinggi · Risiko tinggi · Risiko rendah
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
+- **skdi** (tambahan, privat): Diagnosis utama · Kelompok sindrom
+<!-- /k07 -->
