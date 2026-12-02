@@ -109,7 +109,91 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Pembukaan dan identitas",
+     "isi": `1. Perkenalkan diri, cuci tangan
+2. Identitas: nama, usia, alamat, pekerjaan, pembayaran`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Karakteristik nyeri",
+     "isi": `3. Keluhan utama nyeri lutut sejak 5 bulan
+- Onset: tiba-tiba? pagi/malam?
+- P: apa yang menimbulkan nyeri; membaik/memburuk saat duduk/aktivitas; bisa melakukan gerakan salat?
+- Q: ditusuk, tumpul, pegal, panas
+- R: nyeri selain di lutut; sendi besar/kecil
+- S: skala 1–10
+- T: makin berat? durasi; hilang timbul atau terus-menerus
+- Progresivitas`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Membedakan artikular dan non-artikular",
+     "isi": `**Arahkan artikular vs non-artikular**: nyeri bisa ditunjuk atau luas dan dalam; akut/kronik (< 6 minggu / > 6 minggu); bengkak; sendi mana saja
+| | Artikular | Non-artikular |
+| Struktur | sinovium, cairan sinovial, kartilago, ligamen intraartikular, kapsul, tulang jukstaartikular | ligamen ekstraartikular, tendon, bursa, otot, fascia, tulang, saraf, kulit |
+| Penyakit | osteoarthritis, infectious arthritis, gout, pseudogout, reactive arthritis | trauma, fraktur, fibromialgia, polimialgia reumatika, bursitis, tendinitis |
+| Nyeri | dalam/difus | dapat ditunjuk, fokal |
+| Nyeri dan ROM | terbatas pada gerak aktif dan pasif | terbatas pada gerak aktif |
+| Bengkak | + | − / jarang |`,
+     "poin": [
+      "p3",
+      "p4",
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Akut atau kronik, inflamasi atau tidak",
+     "isi": `- Onset akut → DD artritis akut, artritis infeksi, gout, pseudogout, reactive arthritis
+- Inflamasi atau non-inflamasi: kaku sendi pagi (non-inflamasi < 30 menit, inflamasi > 30 menit), bengkak (− / +), demam atau gejala sistemik (tidak / ya)`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Pekerjaan dan trauma",
+     "isi": `- Pekerjaan: sering angkat beban? mengganggu aktivitas dan cara jalan? riwayat jatuh atau operasi lutut`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Faktor risiko sendi",
+     "isi": `- FR: riwayat penyakit sendi keluarga; tinggi dan berat badan (obesitas); asam urat`,
+     "poin": [
+      "p8"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Penyerta untuk pemilihan obat",
+     "isi": `- Penyerta (tidak ada), terutama untuk pemilihan NSAID: GI (maag, ulkus, perdarahan, liver; muntah darah, BAB hitam, pemakaian NSAID non-selektif), kardiovaskular, ginjal, asma, depresi`,
+     "poin": [
+      "p9",
+      "p10"
+     ]
+    },
+    {
+     "id": "c8",
+     "label": "Riwayat keluarga dan merokok",
+     "isi": `**Riwayat**: RPK penyakit sendi/OA; riwayat merokok`,
+     "poin": [
+      "p11"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -161,7 +245,53 @@
      "ket": "Foto kedua lutut pasien"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Persiapan, tanda vital, antropometri",
+     "isi": `1. Cuci tangan, informed consent
+2. Keadaan umum dan tanda vital
+3. Tinggi dan berat badan`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Inspeksi berdiri dan berjalan",
+     "isi": `4. Ekstremitas: minta pasien jalan (gait); berdiri, inspeksi genu varus/valgus dan kurvatura dari sagital; berbaring telentang`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Look",
+     "isi": `- Look: tanda inflamasi (bengkak), deformitas (rotasi, angulasi, discrepancy), bulge sign/swipe test, patellar tap test`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Feel",
+     "isi": `- Feel: hangat, nyeri tekan, krepitasi`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Move",
+     "isi": `- Move: gerak pasif fleksi-ekstensi genu, nyeri?; gerak aktif, nyeri?`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -218,7 +348,46 @@
      "ket": "Tabel derajat osteofit"
     }
    ],
-   "catatan": "Label gambar menulis Grade 1–4 di bawah lima kolom klasifikasi."
+   "catatan": "Label gambar menulis Grade 1–4 di bawah lima kolom klasifikasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penanda inflamasi",
+     "isi": `- DPL: marker inflamasi, infeksi; LED meningkat → inflamasi
+3. LED (bedakan inflamasi dan non-inflamasi)`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Radiologi lutut",
+     "isi": `1. Rontgen genu dextra AP
+- Cari: kerusakan kartilago, kista subartikular, osteofit, sklerosis tulang sekitar, fibrosis kapsular`,
+     "poin": [
+      "p1",
+      "p4"
+     ],
+     "temuan": "- Bacaan: severe loss of joint space kedua kompartemen (medial > lateral) dengan osteofit, sklerosis subkondral, deformitas varus; sugestif osteoarthritis grade 4"
+    },
+    {
+     "id": "c3",
+     "label": "Serologi reumatologi",
+     "isi": `2. Rheumatoid factor (eksklusi DD RA)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Klasifikasi derajat radiologis",
+     "isi": `**Kellgren-Lawrence (gambar)**: 0 normal; 1 doubtful (osteofit minimal); 2 mild (osteofit jelas, celah sendi normal); 3 moderate (penyempitan celah sedang); 4 severe (celah sangat sempit, sklerosis subkondral)`,
+     "poin": [
+      "p5"
+     ],
+     "catatan": "Label gambar menulis Grade 1–4 di bawah lima kolom klasifikasi."
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -281,7 +450,38 @@ DD yang dibandingkan di slide: rheumatoid arthritis, gout`,
      "ket": "OA vs RA"
     }
    ],
-   "catatan": "Usia kasus di vignette 67 tahun, slide diagnosis dan resep menulis 60 tahun. RF 1:80 melebihi kriteria < 1:40 yang ditampilkan."
+   "catatan": "Usia kasus di vignette 67 tahun, slide diagnosis dan resep menulis 60 tahun. RF 1:80 melebihi kriteria < 1:40 yang ditampilkan.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis dan kriteria pada pasien",
+     "isi": `**Osteoarthritis genu dextra**
+- Nyeri sendi lutut, ditambah: osteofit; kaku sendi 20 menit; usia 60 tahun; nyeri tekan tepi tulang; tidak teraba hangat pada sinovium; LED 25 mm/jam; RF 1:80`,
+     "poin": [
+      "p1",
+      "p5"
+     ],
+     "catatan": "Usia kasus di vignette 67 tahun, slide diagnosis dan resep menulis 60 tahun. RF 1:80 melebihi kriteria < 1:40 yang ditampilkan."
+    },
+    {
+     "id": "c2",
+     "label": "Kriteria klinis dan laboratoris",
+     "isi": `**Kriteria klinis dan laboratoris (gambar)**: nyeri sendi lutut dan minimal 5 dari 9: usia > 50, kaku sendi < 30 menit, krepitus gerak aktif, nyeri tekan tepi tulang, pembesaran tulang, tidak hangat pada sinovium, LED < 40 mm/jam, RF < 1:40, analisis cairan sinovium sesuai OA (sensitivitas 92%, spesifisitas 75%)`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Diagnosis banding",
+     "isi": `DD yang dibandingkan di slide: rheumatoid arthritis, gout`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "tata-nonfarmako",
@@ -322,7 +522,45 @@ DD yang dibandingkan di slide: rheumatoid arthritis, gout`,
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Edukasi dan berat badan",
+     "isi": `- Edukasi penyakit
+- Penurunan berat badan`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Latihan fisik",
+     "isi": `- Latihan fisik: low-impact aerobic (berenang, latihan aquatic), stretching menguatkan kuadrisep`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Alat bantu",
+     "isi": `- Kesulitan berjalan: alat bantu gerak/walker; splint atau pelindung sendi`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Nyeri dan indikasi operasi",
+     "isi": `- Nyeri → NSAID atau kortikosteroid intraartikular
+- Operasi: respons tidak baik terhadap terapi medis dan gangguan progresif signifikan pada aktivitas`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "tata-farmako",
@@ -387,7 +625,62 @@ R/ Capsaicin topikal 2% No. I — S 3 dd oleskan di bagian yang nyeri`,
      "ket": "Contoh resep"
     }
    ],
-   "catatan": "Capsaicin di teks 0,1%, di resep 2%. Resep 3 x 2 tablet (3 g/hari) dengan No. XX hanya cukup sekitar 3 hari."
+   "catatan": "Capsaicin di teks 0,1%, di resep 2%. Resep 3 x 2 tablet (3 g/hari) dengan No. XX hanya cukup sekitar 3 hari.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Analgetik oral pertama",
+     "isi": `- Parasetamol analgetik 3–4 x 1 g/hari (sediaan 500 mg)
+- Nyeri ringan–sedang cukup parasetamol < 4 g/hari`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Obat topikal",
+     "isi": `- Capsaicin krim topikal 0,1% 3x/hari`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Antiinflamasi nonsteroid",
+     "isi": `- NSAID non-selektif (ibuprofen, piroksikam, asam mefenamat) + ranitidine
+- NSAID semiselektif (meloxicam); selektif (celecoxib)`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Injeksi intraartikular",
+     "isi": `- Nyeri sedang–berat dengan bengkak: injeksi glukokortikoid intraartikular (triamcinolone hexacetonide 40 mg) untuk 1–3 minggu pertama, lanjut NSAID`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Alasan pilihan obat pada pasien",
+     "isi": `- Dipilih parasetamol karena VAS 5, usia > 60 tahun khawatir perdarahan GI`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Resep",
+     "isi": `R/ Parasetamol tab 500 mg No. XX — S 3 dd tab 2
+R/ Capsaicin topikal 2% No. I — S 3 dd oleskan di bagian yang nyeri`,
+     "poin": [
+      "p7"
+     ],
+     "catatan": "Capsaicin di teks 0,1%, di resep 2%. Resep 3 x 2 tablet (3 g/hari) dengan No. XX hanya cukup sekitar 3 hari."
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -429,7 +722,43 @@ R/ Capsaicin topikal 2% No. I — S 3 dd oleskan di bagian yang nyeri`,
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penjelasan penyakit",
+     "isi": `- "Bu, dari hasil pemeriksaan, nyeri lutut ibu kemungkinan disebabkan penipisan tulang rawan sehingga terjadi gesekan antartulang. Ini proses degeneratif/penuaan."`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Faktor risiko",
+     "isi": `- Faktor risiko: usia tua, riwayat keluarga, perempuan, aktivitas sering angkat beban, obesitas`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Berat badan dan latihan",
+     "isi": `- Penurunan berat badan; latihan fisik low-impact dan penguatan paha`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Alat bantu",
+     "isi": `- Alat bantu gerak, splint/proteksi sendi`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   }
  ]
 });

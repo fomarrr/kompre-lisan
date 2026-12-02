@@ -100,3 +100,22 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
 - **skdi** (tambahan, privat): Infeksi utama tanpa komplikasi · Infeksi utama dengan komplikasi · Infeksi mulut
 <!-- /k04 -->
+
+<!-- k05 -->
+### k05: Perempuan 67 tahun, nyeri lutut sejak 5 bulan
+
+45 segmen, 1 baris temuan.
+
+- **anamnesis**: Pembukaan dan identitas · Karakteristik nyeri · Membedakan artikular dan non-artikular · Akut atau kronik, inflamasi atau tidak · Pekerjaan dan trauma · Faktor risiko sendi · Penyerta untuk pemilihan obat · Riwayat keluarga dan merokok
+- **pf**: Persiapan, tanda vital, antropometri · Inspeksi berdiri dan berjalan · Look · Feel · Move
+- **pp**: Penanda inflamasi · Radiologi lutut (+temuan) · Serologi reumatologi · Klasifikasi derajat radiologis
+  - Bacaan rontgen pasien ("severe loss of joint space … sugestif osteoarthritis grade 4") dipindah ke temuan Radiologi lutut.
+- **diagnosis**: Diagnosis dan kriteria pada pasien · Kriteria klinis dan laboratoris · Diagnosis banding
+  - ⚠ Data pasien yang memenuhi kriteria (kaku 20 menit, LED 25, RF 1:80) tetap kunci karena pertanyaannya "kriteria yang dipenuhi".
+- **tata-nonfarmako**: Edukasi dan berat badan · Latihan fisik · Alat bantu · Nyeri dan indikasi operasi
+- **tata-farmako**: Analgetik oral pertama · Obat topikal · Antiinflamasi nonsteroid · Injeksi intraartikular · Alasan pilihan obat pada pasien · Resep
+- **edukasi**: Penjelasan penyakit · Faktor risiko · Berat badan dan latihan · Alat bantu
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
+- **skdi** (tambahan, privat): Penyakit sendi
+<!-- /k05 -->
