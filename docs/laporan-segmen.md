@@ -204,3 +204,23 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **edukasi** (tambahan, privat): Diagnosis dan rujukan · Tanda bahaya · Dukungan dan kontrasepsi
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 <!-- /k09 -->
+
+<!-- k10 -->
+### k10: Perempuan 30 tahun hamil anak pertama dengan keputihan gatal
+
+37 segmen, 0 baris temuan.
+
+- Hasil pasien (TFU 28 cm, pseudohifa) sudah ada di vignette, jadi tidak ada temuan yang dipindah.
+- **hamil**: Taksiran persalinan · Interpretasi tinggi fundus · Tanda pasti kehamilan · Tanda tidak pasti kehamilan
+  - ⚠ Hitungan dengan angka pasien (28 − 2 = 26 minggu) satu baris dengan rumus TFU; tetap kunci karena pertanyaannya meminta interpretasi TFU.
+- **anamnesis**: Anamnesis antenatal · Faktor risiko perilaku seksual · Gejala penyerta keputihan
+- **pf**: Status umum dan generalis · Status obstetri · Tanda pada vulva dan vagina
+- **pp**: Pemeriksaan duh · Lab kunjungan pertama · Lab sesuai indikasi · USG kehamilan
+- **diagnosis**: Diagnosis utama · Diagnosis banding
+- **tatalaksana**: Antijamur · Pasangan dan skrining · Penyulit yang perlu diwaspadai
+- **anc**: Jadwal ANC · Suplemen besi dan folat · Anemia pada kehamilan · Pencegahan preeklampsia · Imunisasi tetanus
+- **edukasi**: Perilaku seksual aman · Faktor predisposisi dan pakaian
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Penyakit utama
+<!-- /k10 -->

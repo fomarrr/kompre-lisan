@@ -66,7 +66,42 @@
      "ket": "Patokan tinggi fundus menurut usia kehamilan"
     }
    ],
-   "catatan": "Rumus di slide '(usia kehamilan + 2) cm', tetapi coretan menghitung 28 − 2 = 26 minggu; kasus lain menulis ± 2 cm."
+   "catatan": "Rumus di slide '(usia kehamilan + 2) cm', tetapi coretan menghitung 28 − 2 = 26 minggu; kasus lain menulis ± 2 cm.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Taksiran persalinan",
+     "isi": `**Taksiran persalinan** (HPHT awal November 2011): rumus Naegele H+7, B−3, T+1 dari HPHT`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Interpretasi tinggi fundus",
+     "isi": `**Interpretasi TFU 28 cm**: usia 20–36 minggu, TFU = (usia kehamilan + 2) cm. Catatan tulisan tangan di slide: 28 − 2 = 26 minggu`,
+     "poin": [
+      "p2"
+     ],
+     "catatan": "Rumus di slide '(usia kehamilan + 2) cm', tetapi coretan menghitung 28 − 2 = 26 minggu; kasus lain menulis ± 2 cm."
+    },
+    {
+     "id": "c3",
+     "label": "Tanda pasti kehamilan",
+     "isi": `**Tanda pasti kehamilan**: DJJ 10 minggu; palpasi fetus 22 minggu; USG 6 minggu`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Tanda tidak pasti kehamilan",
+     "isi": `**Tanda tidak pasti**: peningkatan beta-hCG, amenorea, morning sickness, perubahan kulit`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "anamnesis",
@@ -111,7 +146,36 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Anamnesis antenatal",
+     "isi": `**ANC**: gejala kehamilan; HPHT; pemeriksaan kehamilan sebelumnya; keluhan lain; RPD, RPK, RPSos; riwayat obstetri (kehamilan, masalah persalinan, cara persalinan); riwayat haid (siklus, jumlah pembalut, nyeri); riwayat kontrasepsi`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Faktor risiko perilaku seksual",
+     "isi": `**Faktor risiko IMS**: pasangan > 1; pasangan seksual baru 1 bulan terakhir; ≥ 1 episode IMS; pasangan berisiko`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Gejala penyerta keputihan",
+     "isi": `**Gejala**: gatal, disuria, dispareunia, duh putih susu bergumpal`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -172,7 +236,38 @@
      "ket": "Pemeriksaan obstetri dan manuver Leopold"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Status umum dan generalis",
+     "isi": `**Umum**: tanda vital; BB, TB, LILA; muka (edema, pucat); status generalis (mata, gigi-mulut, karies, tiroid, jantung, paru, payudara, abdomen, tulang belakang, ekstremitas: edema, varises, refleks patella; kebersihan kulit)`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Status obstetri",
+     "isi": `**Obstetri**: TFU (> 20 minggu); vulva/perineum (varises, kondiloma, edema, hemoroid); pemeriksaan dalam (< 12 minggu); inspekulo (serviks, tanda infeksi, cairan ostium); palpasi abdomen (Leopold); DJJ dengan fetoskop/Doppler (> 16 minggu)`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Tanda pada vulva dan vagina",
+     "isi": `**Temuan pada kandidosis**: eritema dan edema, duh putih susu bergumpal, pH < 4,5`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -221,7 +316,43 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Pemeriksaan duh",
+     "isi": `**Untuk duh**: sediaan basah (pseudohifa, ragi bertunas); Gram (PMN, ragi bertunas, pseudohifa); pH < 4,5`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Lab kunjungan pertama",
+     "isi": `**ANC kunjungan pertama**: Hb, golongan darah ABO dan rhesus, HIV (rutin di daerah epidemi tinggi; bila rendah, indikasi IMS dan TB), rapid test/apusan malaria, hepatitis B, rubella`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Lab sesuai indikasi",
+     "isi": `**Sesuai indikasi**: protein urin (trimester 2–3, hipertensi); Hb trimester 3; sputum BTA (imunodefisiensi, batuk > 2 minggu, LILA < 23,5); tes sifilis; gula darah puasa`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "USG kehamilan",
+     "isi": `**USG**: < 15 minggu (usia gestasi, viabilitas, letak dan jumlah janin, kelainan berat); 20 minggu (anomali); trimester 3 (perencanaan)`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -253,7 +384,27 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- Diagnosis: **kandidosis vulvovaginitis** (pada kehamilan anak pertama)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Diagnosis banding",
+     "isi": `- DD: trikomoniasis (strawberry cervix, duh berbusa, flagel bergerak pada sediaan basah)
+- DD: bakterial vaginosis (duh putih keabuan, cair, banyak, amis, clue cell, whiff test +)`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -300,7 +451,40 @@
     }
    ],
    "gambar": [],
-   "catatan": "Itraconazole dicantumkan di bawah 'Drugs' padahal pasien hamil."
+   "catatan": "Itraconazole dicantumkan di bawah 'Drugs' padahal pasien hamil.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Antijamur",
+     "isi": `- Klotrimazol 1 g per vaginam
+- Itraconazole 2 x 200 mg selama 2 hari (sediaan 100 mg)
+- Kontraindikasi: fluconazole 150 mg tab tunggal`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ],
+     "catatan": "Itraconazole dicantumkan di bawah 'Drugs' padahal pasien hamil."
+    },
+    {
+     "id": "c2",
+     "label": "Pasangan dan skrining",
+     "isi": `- Notifikasi pasangan
+- Provider initiated testing and counseling: skrining sifilis dan HIV`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Penyulit yang perlu diwaspadai",
+     "isi": `- Kegawatdaruratan: korioamnionitis, ketuban pecah dini, gawat janin, sepsis`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "anc",
@@ -373,7 +557,53 @@
      "ket": "Jadwal imunisasi tetanus"
     }
    ],
-   "catatan": "Slide ANC menulis anemia mikrositik normokrom → infeksi kronik."
+   "catatan": "Slide ANC menulis anemia mikrositik normokrom → infeksi kronik.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Jadwal ANC",
+     "isi": `**Jadwal (WHO, minimal 4x)**: < 28 minggu tiap 4 minggu; 28–36 tiap 2 minggu; > 36 tiap 1 minggu`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Suplemen besi dan folat",
+     "isi": `**Besi**: 60 mg elemental (320 mg sulfas ferosus) setelah mual berkurang + asam folat 400 mcg 1x/hari; efek samping saluran cerna; tidak diminum dengan teh/kopi; asam folat idealnya 2 bulan sebelum hamil`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Anemia pada kehamilan",
+     "isi": `**Anemia**: 60 mg besi + 250 mcg folat 3x/hari, periksa 90 hari, bila membaik lanjut sampai 42 hari pascasalin. Mikrositik hipokrom → ADB (180 mg/hari); mikrositik normokrom → infeksi kronik; makrositik → defisiensi folat (1 x 2 mg) atau B12 (1 x 250–1000 mcg). Transfusi bila Hb < 7 atau Ht < 20% atau bergejala`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5"
+     ],
+     "catatan": "Slide ANC menulis anemia mikrositik normokrom → infeksi kronik."
+    },
+    {
+     "id": "c4",
+     "label": "Pencegahan preeklampsia",
+     "isi": `**Pencegahan preeklampsia**: kalsium 1,5–2 g/hari; aspirin 75 mg mulai usia 20 minggu (risiko: riwayat PE, DM, HT kronik, ginjal, autoimun, kehamilan ganda)`,
+     "poin": [
+      "p6",
+      "p7"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Imunisasi tetanus",
+     "isi": `**Tetanus toksoid**: belum/tidak diketahui → 0,5 mL IM lengan atas sesuai jadwal; sudah pernah → booster 0,5 mL`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -403,7 +633,28 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Perilaku seksual aman",
+     "isi": `- ABCD: abstinence, be faithful, condom, drugs`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Faktor predisposisi dan pakaian",
+     "isi": `- Edukasi faktor predisposisi
+- Hindari pakaian ketat dan bahan iritan`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    }
+   ]
   }
  ]
 });
