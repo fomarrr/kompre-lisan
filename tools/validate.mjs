@@ -14,15 +14,7 @@ function ganda(ids) {
 }
 
 // Insert private (unreviewed) sections after the id named in `setelah` (null = first). Input is not mutated.
-export function gabungTambahan(kasus, privat) {
-  const bagian = [...(kasus.bagian || [])];
-  let depan = 0;
-  for (const b of privat?.bagian || []) {
-    const i = b.setelah === null ? depan++ : bagian.findIndex((x) => x.id === b.setelah) + 1;
-    bagian.splice(i === 0 && b.setelah !== null ? bagian.length : i, 0, b);
-  }
-  return { ...kasus, bagian };
-}
+export const { gabungTambahan } = createRequire(import.meta.url)("../js/core.js");
 
 // privat: {id: parsed data-private/tambahan/<id>.json}, or null when data-private/ is absent (public clone)
 export function validateCases(cases, { root, files, namaTerlarang, privat = null }) {
