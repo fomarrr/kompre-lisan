@@ -104,7 +104,117 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Usia kehamilan dan ANC",
+     "isi": `- Kontrol ke bidan/puskesmas? berapa kali? hasil pemeriksaan, USG?`,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- HPHT lupa, kira-kira hamil 7–8 bulan"
+    },
+    {
+     "id": "c2",
+     "label": "Suplemen kehamilan",
+     "isi": `- Rutin tablet besi (obat merah)? asam folat (obat kuning)?`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kenaikan berat badan",
+     "isi": `- Kenaikan berat badan`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pola makan dan minum",
+     "isi": `- Makan daging merah, sayur hijau (jarang); minum teh/kopi (sering)`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Riwayat lemas dan gejala penyerta",
+     "isi": `- Sebelum hamil pernah lemas?
+- Gejala lain: berdebar, sesak, pusing; makan terakhir`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Tanda infeksi",
+     "isi": `- Demam, keputihan, nyeri pinggang (infeksi: HIV, bakteri, parasit, fungal, IMS)`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Tekanan darah dan tanda bahaya",
+     "isi": `- HT saat hamil, pandangan kabur, nyeri kepala, nyeri ulu hati, mual muntah → PE with severe feature`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c8",
+     "label": "Mual muntah awal kehamilan",
+     "isi": `- Mual muntah berat di awal kehamilan → hiperemesis gravidarum`,
+     "poin": [
+      "p8"
+     ]
+    },
+    {
+     "id": "c9",
+     "label": "Perdarahan dan abortus",
+     "isi": `- Perdarahan jalan lahir, riwayat aborsi`,
+     "poin": [
+      "p9"
+     ]
+    },
+    {
+     "id": "c10",
+     "label": "Riwayat penyakit dahulu dan keluarga",
+     "isi": `**RPD**: DM, HT, RA, SLE, CKD, keganasan; obat rutin
+**RPK**: anemia, penyakit kronik`,
+     "poin": [
+      "p10"
+     ]
+    },
+    {
+     "id": "c11",
+     "label": "Menstruasi dan obstetri",
+     "isi": `**Menstruasi**: banyaknya, lama, siklus sebelum hamil
+**Obstetri**: jumlah anak, jenis kelamin, BBLR, prematur, abortus`,
+     "poin": [
+      "p11"
+     ]
+    },
+    {
+     "id": "c12",
+     "label": "Kontrasepsi",
+     "isi": `**Kontrasepsi**: AKDR bisa menyebabkan anemia`,
+     "poin": [
+      "p12"
+     ]
+    },
+    {
+     "id": "c13",
+     "label": "Sosial ekonomi",
+     "isi": `**Sosial ekonomi**: makan sehari-hari, merokok, alkohol, jumlah anak, suami keberapa (1, buruh), BPJS/pribadi`,
+     "poin": [
+      "p13"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -166,7 +276,70 @@
      "ket": "PF dan rumus tinggi fundus"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keadaan umum dan tanda vital",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- KU tampak sakit sedang; kesadaran\n- TTV normal, tidak demam"
+    },
+    {
+     "id": "c2",
+     "label": "Antropometri",
+     "isi": `- IMT; hitung kenaikan BB sejak sebelum hamil`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Mata",
+     "isi": ``,
+     "poin": [
+      "p3"
+     ],
+     "temuan": "- Mata: konjungtiva pucat, sklera anikterik"
+    },
+    {
+     "id": "c4",
+     "label": "Tanda komplikasi hipertensi kehamilan",
+     "isi": `- Cek HELLP syndrome: hepatomegali tidak ada, edema ekstremitas tidak ada`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Tinggi fundus dan DJJ",
+     "isi": `- Tinggi fundus (normal usia 20–36 minggu: usia kehamilan dalam minggu ± 2 cm)
+- DJJ`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Leopold",
+     "isi": ``,
+     "poin": [
+      "p7"
+     ],
+     "temuan": "- Leopold: I 4 jari di atas umbilikus, ± 32 cm; II punggung kanan; III presentasi kepala; IV 5/5"
+    },
+    {
+     "id": "c7",
+     "label": "Pemeriksaan jalan lahir",
+     "isi": `- Pemeriksaan luar-dalam: apakah tampak jaringan/darah keluar`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -214,7 +387,67 @@
     }
    ],
    "gambar": [],
-   "catatan": "'Rencana swab PCR menjelang kehamilan' kemungkinan maksudnya menjelang persalinan."
+   "catatan": "'Rencana swab PCR menjelang kehamilan' kemungkinan maksudnya menjelang persalinan.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Darah perifer lengkap",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- DPL: Hb 6,8; Ht 20%; leukosit 8.600; trombosit 150.000"
+    },
+    {
+     "id": "c2",
+     "label": "Apusan darah tepi",
+     "isi": ``,
+     "poin": [
+      "p2"
+     ],
+     "temuan": "- Apusan darah tepi: anemia mikrositik hipokrom"
+    },
+    {
+     "id": "c3",
+     "label": "Profil besi",
+     "isi": `- Profil besi: ferritin < 15 ng/mL → terapi (buku pink); bila normal periksa SI dan TIBC. ADB: SI dan ferritin turun, TIBC naik`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Urin",
+     "isi": `- Urin 24 jam/urinalisis: proteinuria? dipstick negatif (positif bila +1, +2)`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Gula darah",
+     "isi": `- Gula darah sewaktu`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Hemostasis dan fungsi hati",
+     "isi": `- PT/APTT, SGOT/SGPT`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Persiapan persalinan",
+     "isi": `- Rencana swab PCR menjelang kehamilan`,
+     "poin": [],
+     "catatan": "'Rencana swab PCR menjelang kehamilan' kemungkinan maksudnya menjelang persalinan."
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -261,7 +494,50 @@
      "ket": "Ringkasan anemia defisiensi besi"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Status kehamilan",
+     "isi": `- G1P0A0 hamil 30 minggu, JPKTH`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Masalah darah",
+     "isi": `- Anemia defisiensi besi ec konsumsi besi rendah`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Masalah sosial",
+     "isi": `- Sosial ekonomi rendah (harus komprehensif)`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Diagnosis banding",
+     "isi": `- DD: ADB ec PE with severe feature? hipoglikemia? IMS? anemia penyakit kronis, hemoglobinopati, talasemia, keganasan`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Batas Hb pada kehamilan",
+     "isi": `**Batas anemia ibu hamil**: Hb < 11 (trimester 1 dan 3), < 10,5 (trimester 2), karena hemodilusi`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -313,7 +589,41 @@
     }
    ],
    "gambar": [],
-   "catatan": "Syarat transfusi ditulis 'jika Ht > 20%' (arah tanda janggal). Dosis vitamin C ditandai ragu oleh penulis sumber."
+   "catatan": "Syarat transfusi ditulis 'jika Ht > 20%' (arah tanda janggal). Dosis vitamin C ditandai ragu oleh penulis sumber.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Indikasi transfusi dan dosis",
+     "isi": `- Hb < 7 → indikasi transfusi, PRC 4 x ΔHb x BB, lalu rujuk
+- Atau jika Ht > 20%, atau Hb 7 bergejala (pusing, kunang-kunang, takikardia)`,
+     "poin": [
+      "p1",
+      "p2"
+     ],
+     "catatan": "Syarat transfusi ditulis 'jika Ht > 20%' (arah tanda janggal)."
+    },
+    {
+     "id": "c2",
+     "label": "Terapi oral lanjutan",
+     "isi": `- Ferritin < 15 ng/mL → besi elemental 180 mg/hari (3 tablet) + asam folat 250 mcg selama 3 bulan (90 hari)
+  - Perbaikan: lanjutkan sampai 42 hari pascasalin
+  - Tidak: rujuk`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Vitamin C",
+     "isi": `- Vitamin C 60 mg atau 180 mg? Penelitian di Indonesia: 60 mg besi elemental + 60 mg vitamin C menurunkan efek samping; dosis 180 mg belum ditemukan sumbernya`,
+     "poin": [
+      "p6"
+     ],
+     "catatan": "Dosis vitamin C ditandai ragu oleh penulis sumber."
+    }
+   ]
   },
   {
    "id": "pencegahan",
@@ -373,7 +683,52 @@
      "ket": "Jadwal ANC dan pemeriksaan"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `**Health promotion**: sebelum hamil jaga kebersihan, nutrisi dan cairan cukup, higiene dan sanitasi, pendidikan seks bertanggung jawab; selama hamil ikut kelas ibu hamil`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `**Specific protection**: edukasi; tablet tambah darah rutin (ES mual, muntah, sulit BAB → simptomatik); daging merah, hati, sayuran hijau; sayur, buah, vitamin C (jus jeruk); hindari kopi dan teh`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis",
+     "isi": `**Early diagnosis**: ANC rutin minimal 4x; evaluasi klinis, nutrisi, tablet besi dan folat; status obstetri; USG; lab kunjungan pertama (Hb, ABO, rhesus, tes HIV, rapid test malaria bila dari daerah endemik 2 minggu terakhir); lab sesuai indikasi; 1x ke dokter
+**Jadwal ANC (gambar)**: trimester I 1x (sebelum minggu 16); II 1x (minggu 24–28); III 2x (minggu 30–32 dan 36–38)`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Prompt treatment",
+     "isi": `**Prompt treatment**: transfusi/rujuk bila berat; besi dan asam folat`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitasi",
+     "isi": `**Rehabilitasi**: kontrasepsi pascasalin; rencanakan kehamilan berikutnya dengan nutrisi, besi, folat`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -415,7 +770,43 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Suplemen dan efek sampingnya",
+     "isi": `- Konsumsi rutin tablet tambah darah; efek samping mual, muntah, sulit BAB`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Pola makan",
+     "isi": `- Konsumsi daging merah, hati, sayuran hijau, sayur, buah, vitamin C; hindari kopi dan teh`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kelas ibu hamil",
+     "isi": `- Ikut kelas ibu hamil`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Kontrasepsi dan rencana kehamilan",
+     "isi": `- Kontrasepsi pascasalin dan perencanaan kehamilan berikutnya`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "skdi",
@@ -433,7 +824,17 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Masalah utama",
+     "isi": `- Slide tata laksana mencantumkan SKDI 4A`,
+     "poin": [
+      "p1"
+     ]
+    }
+   ]
   }
  ]
 });

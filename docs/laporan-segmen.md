@@ -162,3 +162,25 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
 - **skdi** (tambahan, privat): Diagnosis utama · Kelompok sindrom
 <!-- /k07 -->
+
+<!-- k08 -->
+### k08: Perempuan 16 tahun, hamil, lemas dan pusing berkunang-kunang
+
+50 segmen, 7 baris temuan.
+
+- **anamnesis**: Usia kehamilan dan ANC (+temuan) · Suplemen kehamilan · Kenaikan berat badan · Pola makan dan minum · Riwayat lemas dan gejala penyerta · Tanda infeksi · Tekanan darah dan tanda bahaya · Mual muntah awal kehamilan · Perdarahan dan abortus · Riwayat penyakit dahulu dan keluarga · Menstruasi dan obstetri · Kontrasepsi · Sosial ekonomi
+  - "HPHT lupa, kira-kira hamil 7–8 bulan" = jawaban pasien → temuan Usia kehamilan dan ANC.
+  - ⚠ "(jarang)", "(sering)", dan "(1, buruh)" adalah jawaban pasien di dalam baris kunci; tidak bisa dipisah tanpa mengubah teks, jadi tetap kunci.
+- **pf**: Keadaan umum dan tanda vital (+temuan) · Antropometri · Mata (+temuan) · Tanda komplikasi hipertensi kehamilan · Tinggi fundus dan DJJ · Leopold (+temuan) · Pemeriksaan jalan lahir
+  - KU/TTV, konjungtiva pucat, dan hasil Leopold dipindah ke temuan (segmen tanpa teks kunci).
+  - ⚠ "Cek HELLP syndrome: hepatomegali tidak ada, edema tidak ada" mencampur kunci dan hasil; tetap kunci.
+- **pp**: Darah perifer lengkap (+temuan) · Apusan darah tepi (+temuan) · Profil besi · Urin · Gula darah · Hemostasis dan fungsi hati · Persiapan persalinan
+  - Hasil DPL (Hb 6,8 dst.) dan apusan (mikrositik hipokrom) dipindah ke temuan.
+  - ⚠ "dipstick negatif" pada baris urin tetap kunci (satu baris dengan nama pemeriksaan).
+- **diagnosis**: Status kehamilan · Masalah darah · Masalah sosial · Diagnosis banding · Batas Hb pada kehamilan
+- **tatalaksana**: Indikasi transfusi dan dosis · Terapi oral lanjutan · Vitamin C
+- **pencegahan**: Health promotion · Specific protection · Early diagnosis · Prompt treatment · Rehabilitasi
+- **edukasi**: Suplemen dan efek sampingnya · Pola makan · Kelas ibu hamil · Kontrasepsi dan rencana kehamilan
+- **skdi**: Masalah utama
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+<!-- /k08 -->
