@@ -910,7 +910,7 @@
   function drawVital(el, kilat) {
     const v = KL.vitalPasien(pas, pasData), st = KL.statusPasien(pas, pasData), box = $("#pVital", el);
     if (!box) return;
-    const sel = (l, x, u) => `<div class="vt"><span class="tiny muted">${l}</span><b class="num">${esc(x === undefined ? "–" : x)}</b><span class="tiny muted">${u}</span></div>`;
+    const sel = (l, x, u) => `<div class="vt"><span class="tiny muted">${l}</span><b class="num">${esc(x === undefined ? "–" : typeof x === "number" ? x.toLocaleString("id-ID") : x)}</b><span class="tiny muted">${u}</span></div>`;
     box.innerHTML = `<div class="vitals${kilat ? " kilat" : ""}">${sel("TD", v.td, "mmHg")}${sel("Nadi", v.nadi, "x/mnt")}${sel("Napas", v.napas, "x/mnt")}${sel("Suhu", v.suhu, "°C")}${sel("SpO₂", v.spo2, "%")}</div>${st ? `<p class="small" style="margin-top:8px">${esc(st.deskripsi)}</p>` : ""}`;
   }
   function drawPasien(el) {
@@ -925,6 +925,7 @@
         <div class="row" style="gap:6px;margin-bottom:6px"><span class="chip">${esc(c.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span><span class="grow"></span><span class="tiny muted ai-label">Kasus simulasi AI</span></div>
         <h2 style="font-size:17px">${esc(p.identitas)}</h2>
         <p class="small muted" style="margin-top:2px">Keluhan utama: ${esc(p.keluhan)}</p>
+        ${p.keterangan ? `<p class="tiny muted" style="margin-top:4px">${esc(p.keterangan)}</p>` : ""}
         <div id="pVital" style="margin-top:10px"></div>
         <div class="row" style="margin-top:10px"><span class="tiny muted grow">Jam simulasi bertambah tiap aksi dan saat layar terbuka.</span><button type="button" class="btn btn-soft btn-sm" id="pTunggu">Tunggu 5 menit</button></div>
       </div>
