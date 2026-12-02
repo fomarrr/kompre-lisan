@@ -509,3 +509,28 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Penyakit utama
 <!-- /k24 -->
+
+<!-- k25 -->
+### k25: Anak laki-laki 8 bulan dengan batuk
+
+55 segmen, 4 baris temuan.
+
+- **anamnesis**: Faktor risiko kontak dan lingkungan · Riwayat batuk dan pengobatan · Riwayat keluarga · Alergi obat · Riwayat kehamilan, imunisasi, tumbuh kembang
+  - ⚠ Baris RPK memuat jawaban keluarga "(ayah TB +, ibu dan kakak tidak diketahui)"; tetap kunci.
+- **skoring**: Kontak dan uji tuberkulin · Gizi, demam, batuk · Kelenjar, tulang, foto dada · Batas skor dan pengecualian
+- **pf**: Keadaan umum, antropometri, tanda vital (+temuan) · Konjungtiva, KGB leher, paru (+temuan) · Plot kurva pertumbuhan
+  - Hasil PF pasien (KU, BB 6,5 kg, TB 70 cm, TTV, konjungtiva anemis, KGB leher, ronki) → temuan.
+- **pp**: Hematologi dan status besi · Tes cepat molekuler (+temuan) · Uji tuberkulin (+temuan) · Foto toraks · Pemeriksaan dahak · Alur diagnosis
+  - Hasil TCM (negatif) dan tuberkulin (> 10 mm) → temuan.
+- **diagnosis**: Diagnosis utama · Status imunisasi · Status gizi · Masalah darah
+- **tatalaksana**: Langkah pertama di layanan primer · Regimen menurut kategori · Dosis dan efek samping · Dosis kombinasi tetap
+- **lingkungan**: Program puskesmas
+- **edukasi**: Gaya hidup · Cegah penularan · Skrining keluarga · Kepatuhan obat
+- **imunisasi**: Jadwal imunisasi · Perkembangan 6–9 bulan · Stimulasi
+- **gizi**: Prinsip dan MPASI 6–8 bulan · MPASI 9–23 bulan · Aturan makan
+- **giziburuk**: Fase awal · Transisi · Rehabilitasi dan tindak lanjut · Kriteria pulang
+- **bpjs**: Penyelenggara dan dasar hukum · Kepesertaan · Hak dan kewajiban
+- **pencegahan**: Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Infeksi utama · Status gizi
+<!-- /k25 -->

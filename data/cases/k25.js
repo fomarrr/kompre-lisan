@@ -69,7 +69,50 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Faktor risiko kontak dan lingkungan",
+     "isi": `- Faktor risiko: kontak erat TB/TB-MDR, permukiman padat/kumuh/pengungsian, rumah sumpek ventilasi dan cahaya buruk, belum BCG, status HIV`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3",
+      "p5"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Riwayat batuk dan pengobatan",
+     "isi": `- RPD: batuk sebelumnya, efek samping pengobatan`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Riwayat keluarga",
+     "isi": `- RPK: penyakit serupa (ayah TB +, ibu dan kakak tidak diketahui), penyakit paru`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Alergi obat",
+     "isi": `- Alergi obat`,
+     "poin": []
+    },
+    {
+     "id": "c5",
+     "label": "Riwayat kehamilan, imunisasi, tumbuh kembang",
+     "isi": `- 4 pilar: kehamilan dan kelahiran, imunisasi, tumbuh, kembang`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "skoring",
@@ -125,7 +168,47 @@
      "ket": "Sistem skoring TB anak"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kontak dan uji tuberkulin",
+     "isi": `| Parameter | 0 | 1 | 2 | 3 |
+| Kontak TB | tidak jelas | | laporan keluarga/BTA − atau tidak jelas | BTA + |
+| Tuberkulin | negatif | | | ≥ 10 mm (≥ 5 mm imunosupresi) |`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Gizi, demam, batuk",
+     "isi": `| Gizi | | BB/TB < 90% atau BB/U < 80% | BB/TB < 70% atau BB/U < 60% | |
+| Demam tanpa sebab | | ≥ 2 minggu | | |
+| Batuk | | ≥ 3 minggu | | |`,
+     "poin": [
+      "p2",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kelenjar, tulang, foto dada",
+     "isi": `| KGB koli/aksila/inguinal | | ≥ 1 cm, ≥ 1, tidak nyeri | | |
+| Bengkak tulang/sendi | | ada | | |
+| Foto dada | normal | sugestif TB | | |`,
+     "poin": []
+    },
+    {
+     "id": "c4",
+     "label": "Batas skor dan pengecualian",
+     "isi": `- TB bila skor ≥ 6 (maks 13); skrofuloderma langsung TB; reaksi cepat BCG < 7 hari dievaluasi skoring; balita skor 5 dirujuk; foto dada bukan alat utama`,
+     "poin": [
+      "p1",
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -181,7 +264,38 @@
      "ket": "Kurva BB menurut TB"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keadaan umum, antropometri, tanda vital",
+     "isi": ``,
+     "poin": [
+      "p1",
+      "p2"
+     ],
+     "temuan": "- KU tampak sakit sedang, CM; BB 6,5 kg, TB 70 cm; TTV normal"
+    },
+    {
+     "id": "c2",
+     "label": "Konjungtiva, KGB leher, paru",
+     "isi": ``,
+     "poin": [
+      "p3",
+      "p4",
+      "p5"
+     ],
+     "temuan": "- Konjungtiva anemis; pembesaran KGB leher; paru ronki"
+    },
+    {
+     "id": "c3",
+     "label": "Plot kurva pertumbuhan",
+     "isi": `- Antropometri diplot pada kurva WHO (BB/U, PB/U, BB/PB)`,
+     "poin": [
+      "p2"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -241,7 +355,60 @@
      "ket": "Foto toraks"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Hematologi dan status besi",
+     "isi": `- DPL dengan MCV, MCH, MCHC; status besi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tes cepat molekuler",
+     "isi": ``,
+     "poin": [
+      "p2"
+     ],
+     "temuan": "- TCM: negatif"
+    },
+    {
+     "id": "c3",
+     "label": "Uji tuberkulin",
+     "isi": ``,
+     "poin": [
+      "p2"
+     ],
+     "temuan": "- Uji tuberkulin: > 10 mm"
+    },
+    {
+     "id": "c4",
+     "label": "Foto toraks",
+     "isi": `- Foto toraks`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Pemeriksaan dahak",
+     "isi": `- Dahak: BTA 2x, induksi sputum NaCl + salbutamol 15 menit; kultur Lowenstein-Jensen; GeneXpert`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Alur diagnosis",
+     "isi": `**Alur**: gejala khas ≥ 2 minggu menetap → mikroskopis/TCM; positif → TB terkonfirmasi bakteriologis; negatif → skoring (≥ 6 → TB klinis; < 6 → tuberkulin + dan/atau kontak → TB klinis) → bila tidak, observasi 2 minggu`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -270,7 +437,41 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- TB milier anak terkonfirmasi klinis, kasus baru, status HIV belum diketahui`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Status imunisasi",
+     "isi": `- Imunisasi tidak lengkap`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Status gizi",
+     "isi": `- Gizi buruk`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Masalah darah",
+     "isi": `- Suspek anemia defisiensi besi`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -354,7 +555,52 @@
      "ket": "Paduan OAT anak"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Langkah pertama di layanan primer",
+     "isi": `**RUJUK**`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Regimen menurut kategori",
+     "isi": `| Kategori | Intensif | Lanjutan |
+| TB klinis, kelenjar, efusi pleura | 2HRZ | 4HR |
+| Terkonfirmasi bakteriologis, kerusakan luas, ekstraparu lain | 2HRZE | 4HR |
+| Tulang/sendi, milier, meningitis | 2HRZE | 10HR |`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Dosis dan efek samping",
+     "isi": `| Obat | mg/kg/hari | Maks | Efek samping |
+| H | 10 (7–15) | 300 | hepatitis, neuritis perifer |
+| R | 15 (10–20) | 600 | GI, kulit, hepatitis, trombositopenia, cairan oranye |
+| Z | 35 (30–40) | - | hepar, artralgia, GI |
+| E | 20 (15–25) | - | neuritis optik, buta warna merah-hijau |`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6",
+      "p8"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Dosis kombinasi tetap",
+     "isi": `**KDT anak** (RHZ 75/50/150; RH 75/50): 5–7 kg 1 tab; 8–11: 2; 12–16: 3; 17–22: 4; 23–30: 5; > 30 OAT dewasa`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "lingkungan",
@@ -375,7 +621,18 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Program puskesmas",
+     "isi": `- Program puskesmas: sosialisasi dan skrining TB`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -409,7 +666,41 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Gaya hidup",
+     "isi": `- PHBS, nutrisi, aktivitas fisik`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Cegah penularan",
+     "isi": `- Masker, ventilasi dan sinar matahari`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Skrining keluarga",
+     "isi": `- Keluarga: skoring TB anak lain, cek BTA orang serumah`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Kepatuhan obat",
+     "isi": `- Terapi OAT teratur`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "imunisasi",
@@ -456,7 +747,34 @@
      "ket": "Tabel perkembangan"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Jadwal imunisasi",
+     "isi": `- Jadwal IDAI 2017: HB lahir, 2, 3, 4 bulan; polio 0–4; BCG sekali; DTP dan Hib 2, 3, 4 bulan; PCV 2, 4, 6; rotavirus; influenza mulai 6 bulan; campak 9 bulan`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Perkembangan 6–9 bulan",
+     "isi": `- Perkembangan 6–9 bulan: duduk sendiri, merangkak, belajar berdiri; memindahkan benda antar tangan, meraup benda kecil; takut pada orang asing, bermain cilukba; mencari mainan jatuh, tepuk tangan`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Stimulasi",
+     "isi": `- Stimulasi: ajari duduk, cilukba, memegang makanan, berdiri berpegangan, sering bicara`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "gizi",
@@ -507,7 +825,37 @@
      "ket": "MPASI dan aturan pemberian makan"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Prinsip dan MPASI 6–8 bulan",
+     "isi": `**MPASI**: mulai lunak, tekstur bertahap
+- 6–8 bulan: bubur halus kental; 2–3 sdm sampai ½ mangkuk (125 mL); 2–3x + selingan 1–2x; ASI:MPASI 70:30`,
+     "poin": [
+      "p1",
+      "p5"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "MPASI 9–23 bulan",
+     "isi": `- 9–11 bulan: cincang halus/saring kasar, finger food; ½ mangkuk; 3–4x + selingan; 50:50
+- 12–23 bulan: makanan keluarga; ¾–1 mangkuk; 3–4x + selingan; 30:70`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Aturan makan",
+     "isi": `**Feeding rules**: teratur 3 makan + 2 selingan, jarak 2–3 jam, susu 2–3x, makan < 30 menit; tanpa TV/gawai, bukan hadiah; porsi kecil padat dulu, air putih saja saat makan, biarkan makan sendiri, hentikan bila 10–15 menit menolak, jangan memaksa`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "giziburuk",
@@ -565,7 +913,44 @@
      "ket": "Kriteria boleh pulang"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Fase awal",
+     "isi": `- Awal (1–2 hari sampai 7): energi 80–100 kkal/kg, protein 1–1,5 g/kg, cairan 130 mL/kg (100 bila edema)
+- Besi tidak diberikan pada fase stabilisasi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Transisi",
+     "isi": `- Transisi (hari 3–7): 100–150 kkal, protein 2–3 g, cairan 150`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Rehabilitasi dan tindak lanjut",
+     "isi": `- Rehabilitasi (minggu 2–6): 150–220 kkal, protein 3–4 g, cairan 150–200
+- Tindak lanjut (minggu 7–26): kontrol minggu 1 dan 2, bulan 1, 3, 6`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Kriteria pulang",
+     "isi": `**Boleh pulang**: dulu BB −1 SD, sekarang kenaikan 15% dari awal; nafsu makan naik; infeksi teratasi; ibu bisa merawat; ada tenaga kesehatan (serah terima puskesmas)`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "bpjs",
@@ -606,7 +991,36 @@
      "ket": "Poster JKN"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyelenggara dan dasar hukum",
+     "isi": `- JKN diselenggarakan BPJS Kesehatan (UU 40/2004, Sistem Jaminan Sosial Nasional)
+- Berlaku bertahap sejak 1 Januari 2014`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kepesertaan",
+     "isi": `- Wajib bagi setiap penduduk termasuk orang asing yang bekerja ≥ 6 bulan`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Hak dan kewajiban",
+     "isi": `- Hak: kartu peserta dan pelayanan di faskes kerja sama
+- Kewajiban: membayar iuran, melapor saat pindah domisili atau kerja`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "pencegahan",
@@ -638,7 +1052,42 @@
     }
    ],
    "gambar": [],
-   "catatan": "Rehabilitasi tidak disebut di sumber."
+   "catatan": "Rehabilitasi tidak disebut di sumber.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: PHBS, nutrisi, aktivitas fisik`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: masker, ventilasi matahari`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: skoring TB anak, BTA orang serumah`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: terapi OAT`,
+     "poin": [
+      "p4"
+     ],
+     "catatan": "Rehabilitasi tidak disebut di sumber."
+    }
+   ]
   }
  ]
 });
