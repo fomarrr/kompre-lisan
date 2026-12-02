@@ -612,3 +612,23 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Penyakit utama
 <!-- /k29 -->
+
+<!-- k30 -->
+### k30: Anak 8 tahun, gatal-gatal sejak 2 tahun
+
+38 segmen, 5 baris temuan.
+
+- **anamnesis**: Lokasi awal dan perjalanan gatal (+temuan) · Riwayat pengobatan (+temuan) · Gejala sistemik lain · Riwayat keluarga
+  - Jawaban pasien (awal di tungkai, digaruk lalu menebal; pil hijau 1 x 5 mg selama 2 tahun) → temuan; segmennya tanpa teks kunci.
+- **pf**: Keadaan umum dan tanda vital (+temuan) · Antropometri (+temuan) · Status generalis dan kulit (+temuan) · Tanda sistemik yang dicari
+  - KU/TTV, BB 45 kg/TB 110 cm, dan status generalis pasien → temuan; daftar tanda yang dicari tetap kunci.
+- **pp**: Skrining · Mencari penyebab · Alur menurut kadar ACTH
+- **diagnosis**: Diagnosis utama · Diagnosis banding
+- **patof**: Aksis hormon · Efek kelebihan kortisol
+- **tatalaksana**: Prinsip · Cara penghentian · Yang diwaspadai · Ekivalensi dosis · Alur pemantauan kortisol
+- **lsk**: Antigatal · Steroid topikal · Potensi steroid topikal
+- **edukasi** (tambahan, privat): Penggunaan steroid · Perawatan kulit · Tanda bahaya
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Penyakit kulit · Kelainan hormonal
+<!-- /k30 -->

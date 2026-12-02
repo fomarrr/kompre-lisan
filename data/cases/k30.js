@@ -74,7 +74,46 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Lokasi awal dan perjalanan gatal",
+     "isi": ``,
+     "poin": [
+      "p1",
+      "p2"
+     ],
+     "temuan": "- Awalnya di tungkai bawah; makin sering digaruk di kulit sehat, menyebar dan kulit menebal"
+    },
+    {
+     "id": "c2",
+     "label": "Riwayat pengobatan",
+     "isi": ``,
+     "poin": [
+      "p3"
+     ],
+     "temuan": "- Minum pil hijau 1 x 5 mg tiap hari, keluhan berkurang, diteruskan 2 tahun"
+    },
+    {
+     "id": "c3",
+     "label": "Gejala sistemik lain",
+     "isi": `- Gejala lain: otot mengecil dan lemas, mudah berdarah (kulit menipis), perut membuncit dan striae, mudah fraktur, moon face, buffalo hump, berat naik, nyeri kepala, nyeri perut, gangguan BAB, masalah psikologis`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Riwayat keluarga",
+     "isi": `- Riwayat keluarga serupa atau alergi`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -130,7 +169,49 @@
      "ket": "Gejala sindrom Cushing"
     }
    ],
-   "catatan": "Deskripsi efloresensi disimpulkan dari foto; slide hanya menulis 'lihat gambar'."
+   "catatan": "Deskripsi efloresensi disimpulkan dari foto; slide hanya menulis 'lihat gambar'.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keadaan umum dan tanda vital",
+     "isi": ``,
+     "poin": [
+      "p5"
+     ],
+     "temuan": "- KU tampak sakit ringan, CM; TTV dalam batas normal (TD, nadi, napas bisa naik)"
+    },
+    {
+     "id": "c2",
+     "label": "Antropometri",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- BB 45 kg, TB 110 cm"
+    },
+    {
+     "id": "c3",
+     "label": "Status generalis dan kulit",
+     "isi": ``,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ],
+     "temuan": "- Status generalis sesuai gambar: wajah bulat, penumpukan lemak, striae; plak likenifikasi pada tungkai/pergelangan kaki",
+     "catatan": "Deskripsi efloresensi disimpulkan dari foto; slide hanya menulis 'lihat gambar'."
+    },
+    {
+     "id": "c4",
+     "label": "Tanda sistemik yang dicari",
+     "isi": `- Gejala Cushing (gambar): moon face, buffalo hump, kelemahan otot, kulit tipis, akne, hirsutisme, striae, HT`,
+     "poin": [
+      "p2",
+      "p3",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -188,7 +269,37 @@
      "ket": "Alur diagnostik Cushing"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Skrining",
+     "isi": `**Skrining**: kortisol bebas urin 24 jam (> 50–100 mcg/hari); kortisol plasma tengah malam / saliva larut malam (> 50 nmol/L, tidak tersupresi); low dose dexamethasone suppression test (6 jam selama 2 hari); dex-CRH test (bedakan pseudo-Cushing: trauma, depresi, ansietas, alkohol, fraktur)`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Mencari penyebab",
+     "isi": `**Penyebab**: CRH stimulation (adenoma pituitari vs ACTH ektopik/adrenal); high dose DST (adenoma pituitari tersupresi); CT/MRI`,
+     "poin": [
+      "p5",
+      "p7"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Alur menurut kadar ACTH",
+     "isi": `**Alur ACTH**: < 5 pg/mL → ACTH-independen → CT adrenal; > 20 → ACTH-dependen → MRI pituitari, CRH, 8 mg dex; 5–20 → tes lanjutan; inkonklusif → IPSS`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -218,7 +329,27 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- WD: sindrom Cushing; liken simpleks kronikus (LSK)`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Diagnosis banding",
+     "isi": `- DD: psoriasis, dermatitis atopik`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "patof",
@@ -275,7 +406,30 @@
      "ket": "Efek kortisol"
     }
    ],
-   "catatan": "Slide menulis 'otot: gluconeogenesis menurunkan uptake glukosa'."
+   "catatan": "Slide menulis 'otot: gluconeogenesis menurunkan uptake glukosa'.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aksis hormon",
+     "isi": `**Aksis HPA**: glutamat → hipotalamus CRH → hipofisis ACTH → adrenal kortisol → umpan balik menekan CRH dan ACTH; sisa kortisol lewat urin`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Efek kelebihan kortisol",
+     "isi": `**Kortisol berlebih**: CRH dan ACTH turun; imun turun (apoptosis sel T, sel B dan migrasi neutrofil turun); katekolamin dan simpatis naik; insulin turun, glukagon naik; hati: glukoneogenesis naik, sintesis glikogen turun; otot: uptake glukosa turun, degradasi protein; lemak: lipolisis → FFA dan gliserol; kolagen ditekan`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5",
+      "p6"
+     ],
+     "catatan": "Slide menulis 'otot: gluconeogenesis menurunkan uptake glukosa'."
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -331,7 +485,51 @@
      "ket": "Alur penghentian glukokortikoid"
     }
    ],
-   "catatan": "Rasio ekivalensi deksametason pada slide (1,6) janggal."
+   "catatan": "Rasio ekivalensi deksametason pada slide (1,6) janggal.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Prinsip",
+     "isi": `- Prinsip: cari dan atasi penyebab; kasus ini: tapering off`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Cara penghentian",
+     "isi": `- Stop kortikosteroid tapering off setelah 2 minggu: 2–4 mg/minggu (cegah krisis adrenal; adrenal atrofi)`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Yang diwaspadai",
+     "isi": `- Waspada: insufisiensi adrenal sekunder, perburukan penyakit dasar, gejala withdrawal`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Ekivalensi dosis",
+     "isi": `- Ekivalensi: prednison : metilprednisolon : hidrokortison : deksametason = 1 : 0,8 : 4 : 1,6`,
+     "poin": [
+      "p4"
+     ],
+     "catatan": "Rasio ekivalensi deksametason pada slide (1,6) janggal."
+    },
+    {
+     "id": "c5",
+     "label": "Alur pemantauan kortisol",
+     "isi": `- Alur: turunkan dosis ke fisiologis → hidrokortison pagi/selang sehari → kortisol pagi: < 3 mcg/dL insufisien (lanjut, ulang 4–6 minggu); 3–20 tes lanjutan; > 20 aksis pulih, boleh stop`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "lsk",
@@ -372,7 +570,34 @@
      "ket": "Potensi kortikosteroid topikal"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Antigatal",
+     "isi": `- Gatal: antihistamin dengan efek sedasi: cetirizine, difenhidramin, hidroksizin, prometazin`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Steroid topikal",
+     "isi": `- Kortikosteroid topikal potensi kuat`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Potensi steroid topikal",
+     "isi": `**Potensi (WHO)**: ultratinggi klobetasol propionat 0,05%; tinggi betametason dipropionat, fluosinonid; sedang desoksimetason, mometason/fluosinolon; rendah desonid, hidrokortison asetat 1%`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   }
  ]
 });
