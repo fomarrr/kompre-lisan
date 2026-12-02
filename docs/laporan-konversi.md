@@ -714,3 +714,19 @@ Kejanggalan sumber:
 - cairan: Slide menulis 'Harold-Segar' dan 'Darrow'.
 - diagnosis: Sumber tidak menuliskan diagnosis untuk pasien tertentu; rumusan disusun dari slide klasifikasi.
 - nutrisi: Batas karbohidrat tertulis '5 mg/kgBB' tanpa satuan waktu; janggal.
+
+## simulasi: teks netral untuk mode Simulasi
+
+Field `tanyaSimulasi` (bagian) dan `vignetteSimulasi` (kasus) dipakai mode Simulasi sebelum ujian selesai; mode Belajar dan halaman hasil tetap memakai teks asli. Hanya teks yang menyebut diagnosis atau topik sebelum bagian diagnosis dijawab. `pertanyaanSumber` tidak pernah tampil di Simulasi, jadi tidak diberi versi netral. Petunjuk yang memang bagian dari soal sumber (mis. "pseudohifa" di k10, "baggy pants" di k22, "bibir sumbing" di k20) tidak diubah.
+
+- k07/tata-mona: “Nyeri dadanya tipikal. Apa terapi awal sebelum hasil EKG dan enzim? Sebutkan dosis dan kontraindikasinya.” → “Apa terapi awal sebelum hasil pemeriksaan penunjang keluar? Sebutkan dosis dan kontraindikasinya.”
+- k13/diagnosis: “Apa diagnosisnya? Bagaimana klasifikasi rinitis alergi?” → “Apa diagnosisnya? Bagaimana klasifikasinya?”
+- k16/skoringanak: “Bagaimana menegakkan TB pada anak? Jelaskan sistem skoringnya.” → “Bagaimana menegakkan diagnosis penyakit ini bila pasiennya anak? Jelaskan sistem skoringnya.”
+- k16/diagnosis: “Apa diagnosisnya? Jelaskan klasifikasi TB.” → “Apa diagnosisnya? Jelaskan klasifikasinya.”
+- k19/dd: “Apa diagnosis bandingnya? Jelaskan jenis batu.” → “Apa diagnosis bandingnya? Jelaskan jenis-jenis penyebab utamanya.”
+- k21/diagnosis: “Apa diagnosisnya? Bagaimana menentukan derajat dehidrasi?” → “Apa diagnosisnya? Bagaimana menentukan derajatnya?”
+- k25/skoring: “Jelaskan sistem skoring TB anak.” → “Jelaskan sistem skoring yang dipakai untuk menegakkan diagnosis pada anak ini.”
+- k27/css: “Bedakan hasil CSS dan klinis pada infeksi SSP.” → “Bedakan hasil CSS dan klinis pada kemungkinan penyebabnya.”
+- k33 vignette: “Sumber tidak memuat teks soal, hanya rangkaian foto: seseorang menyemburkan api saat atraksi, kendaraan ambulans, sebuah klinik dengan pertanyaan "Ada apa ya?", dan kulit seorang anak yang tampak kemerahan dengan lepuh. Lakukan pendekatan dan tata laksana.” → “Seorang pasien datang setelah cedera saat atraksi menyemburkan api. Kulit tampak kemerahan dengan lepuh. Lakukan pendekatan dan tata laksana.”
+- k33/primary: “Lakukan primary survey pada pasien luka bakar.” → “Lakukan primary survey pada pasien ini.”
+- k33/pf: “Bagaimana menilai derajat, luas, dan berat luka bakar?” → “Bagaimana menilai derajat, luas, dan berat lukanya?”

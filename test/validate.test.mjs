@@ -47,7 +47,15 @@ const rusak = {
   "asal gambar tidak cocok folder": (c) => { c.bagian[0].gambar = [gbr("img/k01/p001.jpg", "eksternal")]; },
   "gambar senior tidak ada": (c) => { c.bagian[0].gambar = [gbr("img/k01/p999.jpg", "senior")]; },
   "nama terlarang": (c) => { c.bagian[0].isi = "oleh nama karangan"; },
+  "tanyaSimulasi kosong": (c) => { c.bagian[0].tanyaSimulasi = " "; },
+  "tanyaSimulasi sama dengan tanya": (c) => { c.bagian[0].tanyaSimulasi = c.bagian[0].tanya; },
+  "vignetteSimulasi bukan teks": (c) => { c.vignetteSimulasi = 5; },
+  "nama terlarang di tanyaSimulasi": (c) => { c.bagian[0].tanyaSimulasi = "oleh nama karangan?"; },
 };
+test("tanyaSimulasi dan vignetteSimulasi yang benar lolos", () => {
+  const c = kasusValid(); c.vignetteSimulasi = "versi netral"; c.bagian[0].tanyaSimulasi = "pertanyaan netral?";
+  assert.deepEqual(run([c]).errors, []);
+});
 for (const [nama, rusakkan] of Object.entries(rusak)) {
   test("error: " + nama, () => {
     const c = kasusValid(), all = [c];

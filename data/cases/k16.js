@@ -118,6 +118,7 @@
     252
    ],
    "tanya": "Bagaimana menegakkan TB pada anak? Jelaskan sistem skoringnya.",
+   "tanyaSimulasi": "Bagaimana menegakkan diagnosis penyakit ini bila pasiennya anak? Jelaskan sistem skoringnya.",
    "isi": `| Parameter | 0 | 1 | 2 | 3 |
 | Kontak TB | tidak jelas | | laporan keluarga/BTA − atau tidak jelas | BTA + |
 | Tuberkulin | negatif | | | positif (≥ 10 mm; ≥ 5 mm imunosupresi) |
@@ -286,6 +287,7 @@
    "id": "diagnosis",
    "jenis": "diagnosis",
    "tanya": "Apa diagnosisnya? Jelaskan klasifikasi TB.",
+   "tanyaSimulasi": "Apa diagnosisnya? Jelaskan klasifikasinya.",
    "isi": `- **TB paru terkonfirmasi bakteriologis, kasus baru, status HIV tidak diketahui**
 - DD: bronkiektasis, bronkitis kronis, asma, kanker paru
 

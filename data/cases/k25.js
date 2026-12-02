@@ -78,6 +78,7 @@
     397
    ],
    "tanya": "Jelaskan sistem skoring TB anak.",
+   "tanyaSimulasi": "Jelaskan sistem skoring yang dipakai untuk menegakkan diagnosis pada anak ini.",
    "isi": `| Parameter | 0 | 1 | 2 | 3 |
 | Kontak TB | tidak jelas | | laporan keluarga/BTA − atau tidak jelas | BTA + |
 | Tuberkulin | negatif | | | ≥ 10 mm (≥ 5 mm imunosupresi) |

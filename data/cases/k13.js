@@ -248,6 +248,7 @@
     206
    ],
    "tanya": "Apa diagnosisnya? Bagaimana klasifikasi rinitis alergi?",
+   "tanyaSimulasi": "Apa diagnosisnya? Bagaimana klasifikasinya?",
    "isi": `- OMA aurikula dekstra stadium supurasi
 - Rinitis alergi intermiten ringan
 - Hipertrofi adenoid

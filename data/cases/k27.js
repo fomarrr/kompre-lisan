@@ -243,6 +243,7 @@
     456
    ],
    "tanya": "Bedakan hasil CSS dan klinis pada infeksi SSP.",
+   "tanyaSimulasi": "Bedakan hasil CSS dan klinis pada kemungkinan penyebabnya.",
    "isi": `| | Bakteri | Virus | TB | Ensefalitis |
 | Tekanan | naik tinggi | normal/naik | naik | naik |
 | Warna | keruh | jernih | xantokrom | jernih |

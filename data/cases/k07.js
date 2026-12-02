@@ -186,6 +186,7 @@
    "id": "tata-mona",
    "jenis": "tatalaksana",
    "tanya": "Nyeri dadanya tipikal. Apa terapi awal sebelum hasil EKG dan enzim? Sebutkan dosis dan kontraindikasinya.",
+   "tanyaSimulasi": "Apa terapi awal sebelum hasil pemeriksaan penunjang keluar? Sebutkan dosis dan kontraindikasinya.",
    "isi": `- Konfirmasi angina tipikal → MONACO (sebelum EKG/cardiac marker); diagnosis ditulis menunggu EKG/marker (STEMI/NSTEMI dan lokasi)
 - Monitor, oksigen, IV line. Oksigen bila SaO2 < 95%
 - ISDN 5 mg SL, bisa diulang 3x interval 5 menit

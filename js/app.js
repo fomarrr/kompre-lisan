@@ -372,7 +372,7 @@
     const pool = () => CASES.filter((c) => !simOpt.stase || c.stase === simOpt.stase);
     const drawPick = () => {
       $("#pick", el).innerHTML = `<label><input type="radio" name="pk" value="" ${!simOpt.caseId ? "checked" : ""}/><span><b>Acak</b> <span class="muted">(belum pernah dulu, lalu yang paling lama)</span></span></label>` +
-        pool().map((c) => `<label><input type="radio" name="pk" value="${c.id}" ${simOpt.caseId === c.id ? "checked" : ""}/><span><span class="chip" style="margin-bottom:3px">${esc(c.stase)}</span><br>${esc(c.vignette.length > 150 ? c.vignette.slice(0, 150) + "…" : c.vignette)}</span></label>`).join("");
+        pool().map((c) => `<label><input type="radio" name="pk" value="${c.id}" ${simOpt.caseId === c.id ? "checked" : ""}/><span><span class="chip" style="margin-bottom:3px">${esc(c.stase)}</span><br>${esc(short(c.vignetteSimulasi || c.vignette, 150))}</span></label>`).join("");
       $$('input[name="pk"]', el).forEach((r) => r.addEventListener("change", () => { simOpt.caseId = r.value; info(); }));
       info();
     };
@@ -435,7 +435,7 @@
       </div></div>
       <div style="max-width:780px;margin:14px auto 0">
         <div class="steps">${ses.bagianIds.map((_, i) => `<i class="${i < ses.idx || inLanjut ? "done" : i === ses.idx ? "cur" : ""}"></i>`).join("")}</div>
-        <div class="card"><div class="row" style="margin-bottom:6px"><span class="chip">${esc(sesKasus.stase)}</span></div><p class="vignette">${esc(sesKasus.vignette)}</p></div>
+        <div class="card"><div class="row" style="margin-bottom:6px"><span class="chip">${esc(sesKasus.stase)}</span></div><p class="vignette">${esc(sesKasus.vignetteSimulasi || sesKasus.vignette)}</p></div>
         <div class="card" id="ujiBody"></div>
       </div>`;
     const body = $("#ujiBody", el);
@@ -452,7 +452,7 @@
     const on = new Set(ses.centang[b.id] || []);
     body.innerHTML = `
       <div class="sec-h"><span class="label">Penguji</span>${badgeTambahan(b)}</div>
-      <p class="sec-tanya" style="font-size:16px">${esc(b.tanya)}</p>
+      <p class="sec-tanya" style="font-size:16px">${esc(b.tanyaSimulasi || b.tanya)}</p>
       <div style="margin-top:12px">
         <textarea id="jawab" placeholder="Jawab lisan, ketik, atau pakai dikte…" aria-label="Jawaban">${esc(ses.jawab[b.id] || "")}</textarea>
         <div class="row" style="margin-top:8px"><button type="button" class="btn btn-soft btn-sm" id="dikteBtn" hidden>${ICON.mic}<span>Dikte</span></button><span class="tiny muted" id="dikteMsg"></span></div>

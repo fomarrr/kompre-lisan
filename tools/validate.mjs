@@ -31,6 +31,12 @@ export function validateCases(cases, { root, files, namaTerlarang, privat = null
     seen.add(c.id);
     const err = (m) => errors.push(`${c.id}: ${m}`);
     for (const k of ["id", "judul", "stase", "vignette"]) if (!c[k]) err(`field ${k} kosong`);
+    const netral = (v, asli, nama, e) => {
+      if (v === undefined) return;
+      if (typeof v !== "string" || !v.trim()) e(`${nama} harus teks`);
+      else if (v.trim() === String(asli || "").trim()) e(`${nama} sama dengan teks asli`);
+    };
+    netral(c.vignetteSimulasi, c.vignette, "vignetteSimulasi", err);
     if (!(c.noSumber === null || typeof c.noSumber === "string")) err("noSumber harus string atau null");
     if (!Array.isArray(c.hal) || c.hal.length !== 2) err("hal harus [awal, akhir]");
     const publik = c.bagian || [];
@@ -59,6 +65,7 @@ export function validateCases(cases, { root, files, namaTerlarang, privat = null
       if (publik.includes(b) && b.tambahan && b.ditinjau === false) e("tambahan belum ditinjau tidak boleh di data publik");
       if (b.sumberHal !== undefined && !(Array.isArray(b.sumberHal) && b.sumberHal.length && b.sumberHal.every((h) => Number.isInteger(h) && h > 0))) e("sumberHal harus daftar nomor halaman");
       if (!JENIS_BAGIAN.includes(b.jenis)) e(`jenis tidak dikenal: ${b.jenis}`);
+      netral(b.tanyaSimulasi, b.tanya, "tanyaSimulasi", e);
       if (b.tambahan) {
         if (typeof b.ditinjau !== "boolean") e("tambahan tanpa ditinjau (true/false)");
         if (!b.catatan) e("tambahan tanpa catatan");

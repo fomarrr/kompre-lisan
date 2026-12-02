@@ -117,6 +117,7 @@
     296
    ],
    "tanya": "Apa diagnosis bandingnya? Jelaskan jenis batu.",
+   "tanyaSimulasi": "Apa diagnosis bandingnya? Jelaskan jenis-jenis penyebab utamanya.",
    "isi": `**Menurut lokasi**
 - Nefrolitiasis: tersering di vesikoureter, pelvikoureter, bifurkasio a. iliaka; kolik, gangguan kemih, nyeri ketok kostovertebra, ginjal teraba
 - Ureterolitiasis: kolik hilang timbul, mual, nyeri alih

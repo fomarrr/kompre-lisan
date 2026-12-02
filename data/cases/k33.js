@@ -13,6 +13,7 @@
   547
  ],
  "vignette": "Sumber tidak memuat teks soal, hanya rangkaian foto: seseorang menyemburkan api saat atraksi, kendaraan ambulans, sebuah klinik dengan pertanyaan \"Ada apa ya?\", dan kulit seorang anak yang tampak kemerahan dengan lepuh. Lakukan pendekatan dan tata laksana.",
+ "vignetteSimulasi": "Seorang pasien datang setelah cedera saat atraksi menyemburkan api. Kulit tampak kemerahan dengan lepuh. Lakukan pendekatan dan tata laksana.",
  "pertanyaanSumber": [
   "Primary survey",
   "Secondary survey",
@@ -37,6 +38,7 @@
     537
    ],
    "tanya": "Lakukan primary survey pada pasien luka bakar.",
+   "tanyaSimulasi": "Lakukan primary survey pada pasien ini.",
    "isi": `**A (airway + servikal)**: tanda trauma inhalasi: luka bakar wajah, alis dan bulu hidung terbakar, edema mukosa bibir dan intraoral, lidah bengkak (ragu: laringoskopi); suara serak, wheezing, gargling; aliran udara menurun/tidak ada. Jaga patensi; bila ada 3 tanda terakhir pada look: intubasi; collar neck
 **B (breathing)**: usaha napas, sianosis, tracheal tug, otot bantu, saturasi; keracunan CO (merah cherry, tidak bernapas); eskar melingkar dada → eskarotomi. Waspada napas < 10 atau > 30x/menit; oksigen 100% 12–15 L/menit NRM; nilai indikasi intubasi
 **C (circulation)**: TD, CRT < 2 detik, hipovolemia, eskar melingkar ekstremitas → eskarotomi; IV 2 jalur besar (no. 16) di area tidak terbakar, bila tidak bisa vena seksi; ambil DPL, elektrolit, AGD, laktat; bolus kristaloid (RL); cari perdarahan lain (toraks, abdomen, pelvis, femur)
@@ -234,6 +236,7 @@
     543
    ],
    "tanya": "Bagaimana menilai derajat, luas, dan berat luka bakar?",
+   "tanyaSimulasi": "Bagaimana menilai derajat, luas, dan berat lukanya?",
    "isi": `- Secondary survey: pemeriksaan kepala sampai kaki setelah ancaman nyawa teratasi
 - I (superfisial): epidermis; merah, kering, nyeri; hilang 48–72 jam tanpa cacat
 - IIa: epidermis + sebagian dermis; merah muda, bula, bengkak, nyeri; sembuh 2 minggu, parut minimal

@@ -76,11 +76,13 @@ source/               di-gitignore
   stase: "Ilmu Penyakit Dalam", topik: ["kardiovaskular"],      // sistem organ, bukan diagnosis
   hal: [16, 31],
   vignette: "…",
+  // opsional: vignetteSimulasi: versi netral untuk Simulasi
   pertanyaanSumber: ["…"],          // daftar "Pertanyaan:" asli, boleh kosong
   catatan: "",
   bagian: [{                        // urutan array = urutan penguji bertanya
     id: "tatalaksana", jenis: "tatalaksana",
     tanya: "Bagaimana tatalaksananya, farmako dan nonfarmako?",
+    // opsional: tanyaSimulasi: versi netral bila tanya menyebut diagnosis/topik (dipakai Simulasi saja)
     // hanya pada bagian buatan Claude: tambahan: true, ditinjau: true (yang belum ditinjau ada di data-private)
     // bagian susunan ulang: sumberHal: [27, 28]
     isi: "teks lengkap, markdown ringan (baris, '- ' bullet 2 tingkat, **tebal**, tabel pipa)",

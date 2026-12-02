@@ -164,6 +164,7 @@
     322
    ],
    "tanya": "Apa diagnosisnya? Bagaimana menentukan derajat dehidrasi?",
+   "tanyaSimulasi": "Apa diagnosisnya? Bagaimana menentukan derajatnya?",
    "isi": `- DADRS (diare akut dengan dehidrasi ringan-sedang)
 
 **Patogenesis**: virus merusak epitel dan memendekkan vili; bakteri adhesi, invasi, toksin; protozoa adhesi, mikroabses
