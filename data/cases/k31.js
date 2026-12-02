@@ -75,7 +75,46 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Identitas",
+     "isi": `**Identitas**: nama, TTL, agama, jenis kelamin, pekerjaan, kewarganegaraan, alamat`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kronologis kejadian",
+     "isi": `**Kronologis (7 jam)**: dipukul 1x dengan tangan, mata kiri, di rumah; pelaku suami; terasa sakit, tidak berdarah; pemicu; keadaan rumah (belum punya anak); finansial (pasien tidak bekerja, suami bekerja)`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Keluhan setelah kejadian",
+     "isi": `**Setelah kejadian**: gangguan penglihatan, telinga berdenging, kemerahan; pusing, mual, muntah, perdarahan tidak ada`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Riwayat kekerasan sebelumnya",
+     "isi": `- Riwayat luka/trauma sebelumnya
+**RPD**: pernah sebelumnya (frekuensi, terakhir), kekerasan seksual, motif, hubungan keluarga`,
+     "poin": [
+      "p7",
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -117,7 +156,35 @@
      "ket": "Pemeriksaan dan contoh deskripsi luka"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Status generalis",
+     "isi": `- Status generalis: KU, kesadaran, TD, nadi, pernapasan, suhu`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Status lokalis",
+     "isi": `- Status lokalis: luka/memar; jenis (kekerasan tajam/tumpul); dokumentasi`,
+     "poin": [
+      "p2",
+      "p5"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Deskripsi luka pasien",
+     "isi": `- Contoh: "Tepat pada kelopak mata kiri atas dan bawah terdapat memar berwarna ungu kehijauan berukuran 5 x 4 cm"`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -135,7 +202,18 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Pencitraan bila perlu",
+     "isi": `- Foto polos atau CT scan bila perlu`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -159,7 +237,33 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Status permintaan",
+     "isi": `- Request for expert evidence`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Jenis luka",
+     "isi": `- Multiple hematoma et soft tissue swelling`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Mekanisme kejadian",
+     "isi": `- Assault by bodily force`,
+     "poin": [
+      "p3"
+     ]
+    }
+   ]
   },
   {
    "id": "kdrt",
@@ -201,7 +305,42 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Bentuk kekerasan",
+     "isi": `- Penderitaan fisik, seksual, psikologis, penelantaran`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Siklus kekerasan",
+     "isi": `- Siklus: kekerasan → minta maaf → bulan madu → konflik → kekerasan`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Ruang lingkup",
+     "isi": `- Ruang lingkup: suami, istri, anak; kerabat yang tinggal serumah; anak adopsi; pembantu rumah tangga`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Penyebab",
+     "isi": `- Penyebab internal: suami pemarah, masalah psikologis, istri dianggap tidak menjalankan tugas; eksternal: ekonomi, hubungan gelap`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -249,7 +388,47 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Aspek medikolegal",
+     "isi": `1. Visum et repertum: perlu surat permintaan visum dari polisi; tanpa itu hanya surat keterangan medis → arahkan ke polisi. Derajat luka: ringan akibat kekerasan tumpul`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Terapi medis dan psikologis",
+     "isi": `2. Analgetik bila nyeri
+3. Psikoterapi suportif`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Konsultasi",
+     "isi": `4. Konsul psikiatri
+5. Konsul dokter mata`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Tindak lanjut dan keluarga",
+     "isi": `6. Kontrol ke klinik pemulihan stres pascatrauma
+7. Pendekatan keluarga, ajak suami datang`,
+     "poin": [
+      "p6",
+      "p7"
+     ]
+    }
+   ]
   }
  ]
 });

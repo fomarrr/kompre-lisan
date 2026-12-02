@@ -632,3 +632,22 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Penyakit kulit · Kelainan hormonal
 <!-- /k30 -->
+
+<!-- k31 -->
+### k31: Perempuan 23 tahun, dipukul suami 7 jam sebelum datang
+
+33 segmen, 0 baris temuan.
+
+- **anamnesis**: Identitas · Kronologis kejadian · Keluhan setelah kejadian · Riwayat kekerasan sebelumnya
+  - ⚠ Baris kronologis dan keluhan setelah kejadian mencampur yang harus ditanyakan dengan jawaban pasien (dipukul 1x di mata kiri, tidak berdarah, perdarahan tidak ada); tetap kunci.
+- **pf**: Status generalis · Status lokalis · Deskripsi luka pasien
+  - ⚠ Contoh deskripsi memar pasien tetap kunci karena pertanyaannya "bagaimana mendeskripsikan lukanya".
+- **pp**: Pencitraan bila perlu
+- **diagnosis**: Status permintaan · Jenis luka · Mekanisme kejadian
+- **kdrt**: Bentuk kekerasan · Siklus kekerasan · Ruang lingkup · Penyebab
+- **tatalaksana**: Aspek medikolegal · Terapi medis dan psikologis · Konsultasi · Tindak lanjut dan keluarga
+- **edukasi** (tambahan, privat): Hak melapor · Rencana keselamatan · Pendampingan dan kerahasiaan
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Kompetensi terkait
+<!-- /k31 -->
