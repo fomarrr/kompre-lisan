@@ -90,7 +90,66 @@
      "ket": "Anamnesis glaukoma primer sudut tertutup"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Onset dan lateralitas",
+     "isi": `- Onset, intermiten/terus-menerus; satu/dua mata`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Mata merah dan visus",
+     "isi": `- Mata merah (total pada keratitis, uveitis anterior, glaukoma akut); visus turun mendadak; buram berkabut (keratitis) atau halo (glaukoma akut)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Karakteristik nyeri",
+     "isi": `- Nyeri menjalar ke kepala ipsilateral: seperti dibor (glaukoma akut), bertambah saat ditekan dan ke pelipis (uveitis), tanpa nyeri (acanthamoeba)`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Gejala penyerta dan riwayat mata",
+     "isi": `- Mual muntah (TIO sangat tinggi); fotofobia; sekret, gatal; kelilipan; kacamata; lensa kontak; trauma; operasi`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Riwayat penyakit, obat, keluarga, sosial",
+     "isi": `- Obat, HT, DM, alergi; RPK; sosial`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Pencetus",
+     "isi": `- Pencetus midriasis: nonton di ruang gelap, midriatikum, semipronasi, stres, topiramat, ipratropium, anestesi, steroid, antidepresan`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Faktor risiko",
+     "isi": `- Faktor risiko: usia ± 60, wanita, ras India/Cina, keluarga, hipermetropia, aksial pendek, DM, HT`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "dd",
@@ -130,7 +189,37 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Infeksi dan inflamasi segmen anterior",
+     "isi": `- Keratitis (bakteri, virus, jamur, acanthamoeba): berkabut, fotofobia, riwayat lensa kontak
+- Uveitis anterior: fotofobia, nyeri bertambah saat ditekan`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Gangguan aliran akueous",
+     "isi": `- Glaukoma sudut tertutup primer akut: halo, nyeri seperti dibor, mual muntah`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Infeksi intraokular",
+     "isi": `- Endoftalmitis: fotofobia, riwayat trauma/operasi
+- Panoftalmitis: berair, sulit menggerakkan bola mata, proptosis`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -213,7 +302,72 @@
      "ket": "Ringkasan temuan"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keadaan umum dan tanda vital",
+     "isi": `- Kesadaran, KU, TTV, BB/TB/IMT`,
+     "poin": []
+    },
+    {
+     "id": "c2",
+     "label": "Visus",
+     "isi": `- Visus turun (6/60–HM), tidak membaik dengan pinhole`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Tekanan intraokular",
+     "isi": `- TIO > 40 (50–100) mmHg (tonometri dengan propakain 0,5%)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Lapang pandang",
+     "isi": `- Lapang pandang menyempit (konfrontasi); skotoma Bjerrum, Seidel, arkuata`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Palpebra dan konjungtiva",
+     "isi": `- Palpebra edema; konjungtiva hiperemis, kemosis, injeksi siliar`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Kornea, BMD, iris, pupil",
+     "isi": `- Edema epitel kornea; BMD dangkal; iris diskolorasi/bombe; pupil middilatasi, oval, refleks negatif`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Funduskopi",
+     "isi": `- Funduskopi: CDR membesar, pergeseran vaskular ke nasal (bean pot)`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c8",
+     "label": "Pembeda diagnosis banding",
+     "isi": `- Banding: uveitis: sel-flare, sinekia posterior; keratitis: infiltrat/ulkus; endoftalmitis: hipopion, refleks fundus turun`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -258,7 +412,55 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Funduskopi",
+     "isi": `- Funduskopi: cupping, CDR membesar`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Slit lamp",
+     "isi": `- Slit lamp`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Penilaian sudut bilik mata depan",
+     "isi": `- Gonioskopi: struktur dan lebar sudut bilik mata depan`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Bila keratitis",
+     "isi": `- Keratitis: fluoresein, Gram/kultur, PCR, KOH`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Bila uveitis",
+     "isi": `- Uveitis: ANA, RF, foto toraks (TB), serologi sifilis dan borrelia`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Bila endoftalmitis",
+     "isi": `- Endoftalmitis/panoftalmitis: slit lamp`,
+     "poin": []
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -314,7 +516,49 @@
      "ket": "Sudut tertutup"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- **Glaukoma sudut tertutup akut**`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kriteria diagnosis",
+     "isi": `- Diagnosis bila 2 gejala (nyeri okular, mual/muntah, buram) + 3 tanda (TIO > 21, injeksi konjungtiva, edema epitel kornea, pupil middilatasi nonreaktif, BMD dangkal)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Patofisiologi",
+     "isi": `- Sudut tertutup: iris perifer menutup trabekular meshwork → obstruksi aliran akueous → TIO naik`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Mekanisme penutupan sudut",
+     "isi": `- Mekanisme: blok pupil relatif, non-blok pupil, lens-induced, retrolentikular, campuran`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Bentuk intermiten",
+     "isi": `- Intermiten ringan-sedang yang sembuh sendiri: subakut`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -386,7 +630,61 @@
      "ket": "Tata laksana medikamentosa"
     }
    ],
-   "catatan": "Dosis lanjutan asetazolamid berbeda antar slide (4 x 250 mg dan 3 x 250 mg). Slide kuliah menulis asetazolamid 3 x 250 mg. Slide kuliah menulis pilokarpin 2 tetes."
+   "catatan": "Dosis lanjutan asetazolamid berbeda antar slide (4 x 250 mg dan 3 x 250 mg). Slide kuliah menulis asetazolamid 3 x 250 mg. Slide kuliah menulis pilokarpin 2 tetes.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penghambat produksi akueous sistemik",
+     "isi": `- Asetazolamid 500 mg IV, setelah 1 jam 4 x 250 mg; target TIO < 21; KCl 500 mg (hipokalemia)`,
+     "poin": [
+      "p1",
+      "p2",
+      "p7"
+     ],
+     "catatan": "Dosis lanjutan asetazolamid berbeda antar slide (4 x 250 mg dan 3 x 250 mg). Slide kuliah menulis asetazolamid 3 x 250 mg."
+    },
+    {
+     "id": "c2",
+     "label": "Tetes penurun produksi akueous",
+     "isi": `- Timolol 0,5% 2 x 1 tetes (atau betaksolol 0,5%): menurunkan produksi akueous`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Tetes penambah aliran keluar",
+     "isi": `- 30–60 menit kemudian pilokarpin 2% tiap 30 menit selama 1–2 jam lalu tiap 6 jam: menambah outflow (setelah TIO < 40)`,
+     "poin": [
+      "p4"
+     ],
+     "catatan": "Slide kuliah menulis pilokarpin 2 tetes."
+    },
+    {
+     "id": "c4",
+     "label": "Agen hiperosmotik",
+     "isi": `- Manitol 20% 2 g/kg atau gliserin 50% 1–1,5 g/kg bila TIO > 40–50 atau tidak respons asetazolamid; pantau lab, toraks, ekokardiografi`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Antiinflamasi tetes",
+     "isi": `- Deksametason/betametason tetes 3–4x/hari`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Suportif",
+     "isi": `- Analgetik, antiemetik, batasi cairan`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "bedah",
@@ -428,7 +726,29 @@
      "ket": "Ringkasan tata laksana"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Pilihan menurut TIO",
+     "isi": `- Fakoemulsifikasi + IOL tanpa LPI bila indikasi langsung
+- TIO < 30: langsung
+- TIO > 30: trabekulotomi atau laser peripheral iridotomy dulu, fakoemulsifikasi + IOL beberapa bulan kemudian`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Terapi definitif dan pemantauan",
+     "isi": `- Iridotomi perifer sebagai terapi definitif; monitoring jangka panjang`,
+     "poin": [
+      "p1",
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -445,7 +765,18 @@
     }
    ],
    "gambar": [],
-   "catatan": "Sumber hanya memuat satu butir edukasi."
+   "catatan": "Sumber hanya memuat satu butir edukasi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kegawatan kondisi",
+     "isi": `- Ini kondisi gawat darurat`,
+     "poin": [
+      "p1"
+     ],
+     "catatan": "Sumber hanya memuat satu butir edukasi."
+    }
+   ]
   }
  ]
 });

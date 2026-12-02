@@ -574,3 +574,22 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 <!-- /k27 -->
+
+<!-- k28 -->
+### k28: Wanita 52 tahun, nyeri mata kiri disertai mata merah dan penglihatan turun
+
+49 segmen, 0 baris temuan.
+
+- Tidak ada hasil pasien di luar vignette; PF ditanyakan sebagai "temuan yang diharapkan", jadi tetap kunci.
+- **anamnesis**: Onset dan lateralitas · Mata merah dan visus · Karakteristik nyeri · Gejala penyerta dan riwayat mata · Riwayat penyakit, obat, keluarga, sosial · Pencetus · Faktor risiko
+- **dd**: Infeksi dan inflamasi segmen anterior · Gangguan aliran akueous · Infeksi intraokular
+- **pf**: Keadaan umum dan tanda vital · Visus · Tekanan intraokular · Lapang pandang · Palpebra dan konjungtiva · Kornea, BMD, iris, pupil · Funduskopi · Pembeda diagnosis banding
+- **pp**: Funduskopi · Slit lamp · Penilaian sudut bilik mata depan · Bila keratitis · Bila uveitis · Bila endoftalmitis
+- **diagnosis**: Diagnosis utama · Kriteria diagnosis · Patofisiologi · Mekanisme penutupan sudut · Bentuk intermiten
+- **tatalaksana**: Penghambat produksi akueous sistemik · Tetes penurun produksi akueous · Tetes penambah aliran keluar · Agen hiperosmotik · Antiinflamasi tetes · Suportif
+- **bedah**: Pilihan menurut TIO · Terapi definitif dan pemantauan
+- **edukasi**: Kegawatan kondisi
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Penyakit utama
+<!-- /k28 -->
