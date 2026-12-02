@@ -92,7 +92,66 @@
      "ket": "Kuesioner TNSS, NOSE, dan ESS"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keluhan hidung",
+     "isi": `- Hidung: rinorea, kongesti, gatal, bersin, anosmia, epistaksis, nyeri wajah, gangguan tidur`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Keluhan telinga",
+     "isi": `- Telinga: otorea, otalgia, gangguan dengar (waspada emergensi), tinitus, vertigo`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Keluhan tenggorok",
+     "isi": `- Tenggorok: disfagia, disartria, disfonia, nyeri, post nasal drip, sumbatan napas`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Karakteristik keluhan",
+     "isi": `**OPQRST**: onset dan frekuensi; pencetus/pereda; deskripsi; satu/dua sisi; VAS, gangguan tidur/aktivitas; progresi dan durasi`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Kuesioner dan skor",
+     "isi": `**Skoring**: TNSS, NOSE, ESS, RSI, STOP-BANG`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Riwayat atopi",
+     "isi": `**Atopi**: alergi makanan, dermatitis atopik, rinitis, asma; alergen yang diketahui; atopi keluarga; gejala sistemik; riwayat rawat; sosial ekonomi`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Ciri pola keluhan",
+     "isi": `**Khas rinitis alergi**: tersumbat (malam saat mau tidur), bersin berulang, pilek watery bening (kuning → infeksi sekunder), gatal, mata merah; bulu binatang, debu, makanan; onset anak/remaja; berapa kali seminggu, berapa lama, ganggu tidur/aktivitas`,
+     "poin": [
+      "p7",
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -161,7 +220,65 @@
      "ket": "Membran timpani"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Tanda vital",
+     "isi": ``,
+     "poin": [],
+     "temuan": "- Tanda vital dalam batas normal"
+    },
+    {
+     "id": "c2",
+     "label": "Wajah",
+     "isi": `- Wajah: allergic shiner (stasis vena akibat obstruksi), allergic salute, nasal crease, facies adenoid`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Palpasi sinus",
+     "isi": `- Palpasi: nyeri tekan sinus maksila/frontal (komplikasi)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Rinoskopi anterior",
+     "isi": `- Rinoskopi anterior: hipertrofi konka inferior, edema, mukosa pucat, konka media tak terlihat, sekret encer jernih; septum deviasi, polip`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rinoskopi posterior",
+     "isi": `- Rinoskopi posterior: hipertrofi adenoid`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Rongga mulut",
+     "isi": `- Rongga mulut: cobblestone, geographic tongue, post nasal drip, infeksi gigi`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Tanda infeksi",
+     "isi": `- Bila infeksi: demam, sekret mukopurulen kuning-hijau`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -230,7 +347,54 @@
     }
    ],
    "gambar": [],
-   "catatan": "Sumber tidak memuat slide diagnosis akhir maupun klasifikasi ARIA untuk pasien ini."
+   "catatan": "Sumber tidak memuat slide diagnosis akhir maupun klasifikasi ARIA untuk pasien ini.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- Diagnosis kerja: **rinitis alergi**`,
+     "poin": [
+      "p1"
+     ],
+     "catatan": "Sumber tidak memuat slide diagnosis akhir maupun klasifikasi ARIA untuk pasien ini."
+    },
+    {
+     "id": "c2",
+     "label": "Diagnosis banding non-infeksi",
+     "isi": `- Rinitis vasomotor: tersumbat bergantian, dipengaruhi posisi
+- Rinitis medikamentosa: obat semprot/cuci hidung jangka lama > 10 hari`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Diagnosis banding infeksi",
+     "isi": `- Rinosinusitis akut/kronik (< / > 12 minggu): nyeri wajah, penciuman turun
+- Rinitis simpleks: prodromal panas-gatal, bersin, ingus encer, demam; mukopurulen bila infeksi sekunder
+- Rinitis difteri: demam, pseudomembran putih mudah berdarah, krusta coklat
+- Rinitis jamur: ulkus/perforasi septum, jaringan nekrotik hitam
+- Rinitis TB: riwayat TB, imunitas turun`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Diagnosis banding anatomis dan telinga",
+     "isi": `- Rinitis okupasional; deviasi septum (trauma); hipertrofi adenoid (anak), konka bulosa (dewasa)
+- Otitis media bila nyeri telinga`,
+     "poin": [
+      "p8",
+      "p9"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -279,7 +443,38 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Uji in vitro",
+     "isi": `**In vitro**: eosinofilia dan IgE total naik; eosinofil sekret hidung dengan Giemsa (bisa di puskesmas); IgE spesifik (mahal)`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Uji in vivo",
+     "isi": `**In vivo**: tes cukit kulit (spesialis), uji intradermal tunggal/serial (SET), challenge test makanan`,
+     "poin": [
+      "p6",
+      "p1"
+     ],
+     "temuan": "**Skin prick test (hasil)**: D. pteronyssinus +4, D. farinae +4, telur +; kontrol histamin +, kontrol negatif −; lainnya negatif"
+    },
+    {
+     "id": "c3",
+     "label": "Uji fungsi hidung (spesialis)",
+     "isi": `**Spesialis**: peak nasal inspiratory flow`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -347,7 +542,56 @@
      "ket": "Algoritma ARIA"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Intermiten ringan",
+     "isi": `**Intermiten ringan**: antihistamin oral: loratadin dewasa 1 x 10 mg, anak 1 x 2,5 mg sirup (1 mg/mL), dan/atau dekongestan`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Intermiten sedang-berat",
+     "isi": `**Intermiten sedang-berat**: loratadin; bila tersumbat dominan: oksimetazolin intranasal dewasa 2 x 2 puff, anak 2 x 1 puff, maksimal 2 minggu`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Persisten ringan",
+     "isi": `**Persisten ringan**: loratadin; tersumbat dominan: INCS fluticasone furoate dewasa 1 x 2 puff, anak 1 x 1 puff`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Persisten sedang-berat",
+     "isi": `**Persisten sedang-berat**: INCS fluticasone furoate + loratadin`,
+     "poin": []
+    },
+    {
+     "id": "c5",
+     "label": "Evaluasi dan penyesuaian",
+     "isi": `**Evaluasi** 2–4 minggu dengan TNSS: membaik lanjut 1 bulan/step down; tidak: cek diagnosis, kepatuhan, infeksi; naikkan INCS; gatal/bersin tambah H1; rinorea tambah ipratropium; tersumbat: dekongestan intranasal atau kortikosteroid oral 2 x 4 mg, evaluasi 2 minggu, tidak membaik → rujuk/operasi`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Dengan asma",
+     "isi": `**Dengan asma**: antihistamin diganti LTRA: montelukast dewasa 1 x 10 mg, anak 1 x 4 mg kunyah`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "rujuk",
@@ -399,7 +643,41 @@
     }
    ],
    "gambar": [],
-   "catatan": "Slide menulis 'FEES' untuk operasi reduksi konka; kemungkinan FESS. Indikasi adenoid bercampur dengan indikasi tonsil."
+   "catatan": "Slide menulis 'FEES' untuk operasi reduksi konka; kemungkinan FESS. Indikasi adenoid bercampur dengan indikasi tonsil.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kriteria rujuk",
+     "isi": `**Rujuk**: persisten sedang-berat tidak membaik setelah step up 2 minggu dan sumbatan sangat berat; imunoterapi spesifik (membentuk IgG blocking, menurunkan IgE; intradermal/sublingual); skin prick test; operasi reduksi konka (FESS); resisten obat; kelainan anatomi (septum deviasi); rinosinusitis berat; polip; rinosinusitis jamur`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3"
+     ],
+     "catatan": "Slide menulis 'FEES' untuk operasi reduksi konka; kemungkinan FESS."
+    },
+    {
+     "id": "c2",
+     "label": "Komplikasi pada adenoid",
+     "isi": `**Hipertrofi adenoid**: sensitisasi inhalan → inflamasi kronik; adenoidektomi terutama usia < 12 tahun, dianjurkan 7–12 tahun (bisa tumbuh lagi)
+- Absolut: obstruksi napas, disfagia berat, OSA, abses peritonsil, kejang demam
+- Relatif: berulang > 3x/tahun, halitosis`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6"
+     ],
+     "catatan": "Indikasi adenoid bercampur dengan indikasi tonsil."
+    },
+    {
+     "id": "c3",
+     "label": "Komplikasi pada telinga tengah",
+     "isi": `**Disfungsi tuba**: edema mukosa → sumbatan → OME`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -448,7 +726,30 @@
      "ket": "Cara cuci hidung"
     }
    ],
-   "catatan": "Slide 'Hindari Allergen' tidak memiliki isi."
+   "catatan": "Slide 'Hindari Allergen' tidak memiliki isi.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Cuci hidung",
+     "isi": `**Cuci hidung** (1–2x/hari): NaCl 0,9% dalam spuit 10 cc; ujung spuit ke satu lubang; kepala menunduk dan miring; bernapas lewat mulut, tekan spuit hingga cairan keluar lubang lain; lalu buang sisa dengan napas lewat hidung`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Hindari alergen",
+     "isi": `**Hindari alergen**`,
+     "poin": [
+      "p6"
+     ],
+     "catatan": "Slide 'Hindari Allergen' tidak memiliki isi."
+    }
+   ]
   }
  ]
 });

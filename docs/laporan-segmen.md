@@ -287,3 +287,22 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Masalah telinga · Masalah hidung
 <!-- /k13 -->
+
+<!-- k14 -->
+### k14: Anak laki-laki 8 tahun, hidung tersumbat tiap pagi selama 1 tahun
+
+43 segmen, 2 baris temuan.
+
+- **anamnesis**: Keluhan hidung · Keluhan telinga · Keluhan tenggorok · Karakteristik keluhan · Kuesioner dan skor · Riwayat atopi · Ciri pola keluhan
+- **pf**: Tanda vital (+temuan) · Wajah · Palpasi sinus · Rinoskopi anterior · Rinoskopi posterior · Rongga mulut · Tanda infeksi
+  - "Tanda vital dalam batas normal" → temuan.
+- **diagnosis**: Diagnosis utama · Diagnosis banding non-infeksi · Diagnosis banding infeksi · Diagnosis banding anatomis dan telinga
+- **pp**: Uji in vitro · Uji in vivo (+temuan) · Uji fungsi hidung (spesialis)
+  - Hasil skin prick test pasien (D. pteronyssinus +4, dst.) → temuan segmen Uji in vivo.
+- **tatalaksana**: Intermiten ringan · Intermiten sedang-berat · Persisten ringan · Persisten sedang-berat · Evaluasi dan penyesuaian · Dengan asma
+- **rujuk**: Kriteria rujuk · Komplikasi pada adenoid · Komplikasi pada telinga tengah
+- **edukasi**: Cuci hidung · Hindari alergen
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Penyakit utama
+<!-- /k14 -->
