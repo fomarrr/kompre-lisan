@@ -103,7 +103,7 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Gejala klasik",
+     "label": "Onset dan gejala klasik",
      "isi": `- Onset keluhan
 - Gejala klasik: polidipsi, poliuri, polifagi, penurunan BB tidak jelas sebabnya`,
      "poin": [
@@ -121,7 +121,7 @@
     },
     {
      "id": "c3",
-     "label": "Komplikasi akut",
+     "label": "Komplikasi akut hiperglikemia",
      "isi": `- Komplikasi hiperglikemi
   - Akut: riwayat perawatan di rumah sakit, penkes, sesak`,
      "poin": [
@@ -131,17 +131,23 @@
     },
     {
      "id": "c4",
-     "label": "Komplikasi kronik",
-     "isi": `  - Kronik: makroangio (kelemahan satu sisi, bicara pelo, mulut mencong, nyeri dada seperti ditekan, nyeri tungkai)
-  - Mikroangio (pandangan kabur, kesemutan, nyeri memberat dengan aktivitas, membaik dengan istirahat (klaudikasio intermiten), gangguan BAK, BAK berbusa)`,
+     "label": "Komplikasi makrovaskular",
+     "isi": `  - Kronik: makroangio (kelemahan satu sisi, bicara pelo, mulut mencong, nyeri dada seperti ditekan, nyeri tungkai)`,
      "poin": [
-      "p5",
-      "p6"
+      "p5"
      ]
     },
     {
      "id": "c5",
-     "label": "Komplikasi lain",
+     "label": "Komplikasi mikrovaskular",
+     "isi": `  - Mikroangio (pandangan kabur, kesemutan, nyeri memberat dengan aktivitas, membaik dengan istirahat (klaudikasio intermiten), gangguan BAK, BAK berbusa)`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Gejala hipoglikemia",
      "isi": `- Komplikasi hipoglikemi: autonomik (lapar, diaforesis, gelisah, paresthesia, palpitasi, tremulousness, pucat) dan neuroglikopenik (lemah, lesu, pusing, dizziness, pandangan kabur)
 - Coretan di slide: serum glucose < 50 mg/dL, membaik dengan gula, gejala hipoglikemik`,
      "poin": [
@@ -150,41 +156,53 @@
      "catatan": "Coretan tangan (glukosa < 50, membaik dengan gula, gejala) tampak seperti trias Whipple."
     },
     {
-     "id": "c6",
-     "label": "Kebiasaan",
+     "id": "c7",
+     "label": "Pola makan dan aktivitas",
      "isi": `- Pola makan dan aktivitas`,
      "poin": [
       "p8"
      ]
     },
     {
-     "id": "c7",
-     "label": "RPD",
+     "id": "c8",
+     "label": "Riwayat penyakit dahulu",
      "isi": `- RPD:
   - Riwayat DM, hipertensi, komplikasi DM (stroke, ACS, PAD, ginjal, mata) sebelumnya? Riwayat pengobatan? Compliance?
   - Riwayat check-up sebelumnya
-  - Riwayat dirawat sebelumnya
-  - Riwayat melahirkan bayi BBL > 4000 atau PCOS (untuk wanita)`,
+  - Riwayat dirawat sebelumnya`,
      "poin": [
-      "p9",
+      "p9"
+     ]
+    },
+    {
+     "id": "c9",
+     "label": "Riwayat obstetri",
+     "isi": `  - Riwayat melahirkan bayi BBL > 4000 atau PCOS (untuk wanita)`,
+     "poin": [
       "p10"
      ]
     },
     {
-     "id": "c8",
-     "label": "RPK",
+     "id": "c10",
+     "label": "Riwayat keluarga",
      "isi": `- RPK: riwayat DM, hipertensi, komplikasi DM (stroke, ACS, PAD, ginjal, mata)`,
      "poin": [
       "p11"
      ]
     },
     {
-     "id": "c9",
-     "label": "Sosial ekonomi dan obat",
-     "isi": `- RSosEk: pola makan, olahraga, merokok, alkohol, tinggal dengan siapa, PMO
-- Riwayat pengobatan: minum obat-obatan, jamu, riwayat obat`,
+     "id": "c11",
+     "label": "Sosial ekonomi",
+     "isi": `- RSosEk: pola makan, olahraga, merokok, alkohol, tinggal dengan siapa, PMO`,
      "poin": [
-      "p12",
+      "p12"
+     ]
+    },
+    {
+     "id": "c12",
+     "label": "Riwayat pengobatan",
+     "isi": `- Riwayat pengobatan: minum obat-obatan, jamu, riwayat obat`,
+     "poin": [
       "p13"
      ]
     }
@@ -247,7 +265,7 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Pemeriksaan umum",
+     "label": "Keadaan umum dan tanda vital",
      "isi": `- Kesadaran, KU dan TTV, status gizi`,
      "poin": [
       "p1",
@@ -353,7 +371,7 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Laboratorium dasar",
+     "label": "Hematologi",
      "isi": `1. Laboratorium
   - DPL`,
      "poin": [
@@ -370,16 +388,22 @@
     },
     {
      "id": "c3",
-     "label": "Fungsi organ dan profil lain",
-     "isi": `  - Fungsi ginjal dan hati
-  - Profil lipid`,
+     "label": "Fungsi ginjal dan hati",
+     "isi": `  - Fungsi ginjal dan hati`,
      "poin": [
-      "p3",
-      "p4"
+      "p3"
      ]
     },
     {
      "id": "c4",
+     "label": "Profil lipid",
+     "isi": `  - Profil lipid`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
      "label": "Urin",
      "isi": `2. Urinalisis`,
      "poin": [
@@ -387,15 +411,15 @@
      ]
     },
     {
-     "id": "c5",
-     "label": "Mata",
+     "id": "c6",
+     "label": "Pemeriksaan mata",
      "isi": `3. Pemeriksaan mata (visus, tonometri, konfrontasi, funduskopi)`,
      "poin": [
       "p6"
      ]
     },
     {
-     "id": "c6",
+     "id": "c7",
      "label": "Jantung dan radiologi",
      "isi": `4. EKG stress test
 5. Rontgen`,
@@ -404,8 +428,8 @@
      ]
     },
     {
-     "id": "c7",
-     "label": "Vaskular dan saraf",
+     "id": "c8",
+     "label": "Vaskular dan saraf tepi",
      "isi": `6. PF vaskular: ABI
 7. PF neurologi: parestesi dengan monofilamen`,
      "poin": [
@@ -515,7 +539,7 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Alur dengan gejala",
+     "label": "Alur dengan gejala klasik",
      "isi": `- Ada gejala klasik atau tidak?
   - Kalau ada → tes GDS/GDP → abnormal → DM
   - Kalau ada → tes GDS/GDP → normal → ulangi GDP/GDS → abnormal → DM
@@ -527,7 +551,7 @@
     },
     {
      "id": "c2",
-     "label": "Alur tanpa gejala",
+     "label": "Alur tanpa gejala klasik",
      "isi": `- Tidak ada gejala klasik (lihat algoritma)`,
      "poin": [
       "p8",
@@ -536,17 +560,17 @@
     },
     {
      "id": "c3",
-     "label": "Rumusan diagnosis",
-     "isi": `- Diagnosis: DMT2 / T1, obese/normoweight, GD terkontrol/belum terkontrol on OHO/insulin`,
+     "label": "Rumusan diagnosis lengkap",
+     "isi": `- Diagnosis: DMT2 / T1, obese/normoweight, GD terkontrol/belum terkontrol on OHO/insulin
+- Jangan lupa tulis diagnosis lengkap: DM, HT, obesitas, dll.`,
      "poin": [
       "p1"
      ]
     },
     {
      "id": "c4",
-     "label": "Penyerta dan kelengkapan",
+     "label": "Sindrom metabolik",
      "isi": `- **Sindrom metabolik**: HT (>130/80 mmHg), obesitas sentral, dislipidemia, gula
-- Jangan lupa tulis diagnosis lengkap: DM, HT, obesitas, dll.
 **Coretan di slide (sindrom metabolik):** lingkar pinggang ♂ > 102 cm, ♀ > 88 cm; TG ≥ 150; HDL ♂ < 40, ♀ < 50; TD 130/85; GDP 100`,
      "poin": [
       "p10"
@@ -556,8 +580,7 @@
     {
      "id": "c5",
      "label": "Kriteria diagnosis",
-     "isi": `**Kriteria diagnosis**
-- GDP ≥ 126 mg/dL (puasa = tidak ada asupan kalori minimal 8 jam), atau
+     "isi": `- GDP ≥ 126 mg/dL (puasa = tidak ada asupan kalori minimal 8 jam), atau
 - Glukosa plasma 2 jam setelah TTGO beban 75 g ≥ 200 mg/dL, atau
 - GDS ≥ 200 mg/dL dengan keluhan klasik, atau
 - HbA1c ≥ 6,5% (metode terstandar NGSP)`,
@@ -571,7 +594,7 @@
     },
     {
      "id": "c6",
-     "label": "Tabel klasifikasi",
+     "label": "Klasifikasi nilai glukosa",
      "isi": `| | HbA1c (%) | GDP (mg/dL) | 2 jam TTGO (mg/dL) |
 | Diabetes | ≥ 6,5 | ≥ 126 | ≥ 200 |
 | Prediabetes | 5,7–6,4 | 100–125 | 140–199 |
@@ -665,68 +688,49 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Komposisi makronutrien",
-     "isi": `**Diet DM**
-- Komposisi makanan
+     "label": "Komposisi makanan",
+     "isi": `- Komposisi makanan
   - CHO: 45–65%
   - Protein: 15–20%
-  - Lemak: 20–25%, lebih banyak MUFA, batasi PUFA`,
-     "poin": [
-      "p1"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Batas dan target harian",
-     "isi": `  - Kolesterol < 300 mg/hari
+  - Lemak: 20–25%, lebih banyak MUFA, batasi PUFA
+  - Kolesterol < 300 mg/hari
   - Serat 25 g/hari`,
      "poin": [
+      "p1",
       "p2"
      ]
     },
     {
-     "id": "c3",
-     "label": "Kebutuhan kalori",
+     "id": "c2",
+     "label": "Kebutuhan kalori dasar",
      "isi": `- Perhitungan kalori
   - Laki-laki: 30 kkal/kg BB ideal
-  - Wanita: 25 kkal/kg BB ideal`,
+  - Wanita: 25 kkal/kg BB ideal
+  - Rumus Broca: BB ideal = (TB − 100) − 10% (kecuali pria < 160 cm, wanita < 150 cm)`,
      "poin": [
-      "p3"
-     ]
-    },
-    {
-     "id": "c4",
-     "label": "Berat badan ideal",
-     "isi": `  - Rumus Broca: BB ideal = (TB − 100) − 10% (kecuali pria < 160 cm, wanita < 150 cm)`,
-     "poin": [
+      "p3",
       "p4"
      ]
     },
     {
-     "id": "c5",
-     "label": "Penyesuaian: gizi dan usia",
+     "id": "c3",
+     "label": "Penyesuaian kalori",
      "isi": `- Penyesuaian kalori
   - Status gizi: gemuk −20%, lebih −10%, kurang +20%
-  - Usia > 40 tahun: −5% (40–59), −10% (60–69), −20% (>70)`,
-     "poin": [
-      "p5",
-      "p6"
-     ]
-    },
-    {
-     "id": "c6",
-     "label": "Penyesuaian lain",
-     "isi": `  - Stres metabolik (sepsis, operasi, trauma): 10–30%
+  - Usia > 40 tahun: −5% (40–59), −10% (60–69), −20% (>70)
+  - Stres metabolik (sepsis, operasi, trauma): 10–30%
   - Aktivitas fisik: ringan +10%, sedang +20%, berat +30–50%
   - Hamil: trimester I, II +300 kkal; trimester III dan laktasi +500 kkal`,
      "poin": [
+      "p5",
+      "p6",
       "p7"
      ],
      "catatan": "Slide tidak menulis tanda +/− untuk stres metabolik; ditulis 10–30%. Stres metabolik di slide ditulis 10–30% tanpa tanda +; kemungkinan maksudnya penambahan kalori."
     },
     {
-     "id": "c7",
-     "label": "Aktivitas dan gaya hidup",
+     "id": "c4",
+     "label": "Aktivitas fisik dan lama modifikasi gaya hidup",
      "isi": `**Aktivitas fisik** 30–60 menit, 3–5 x/minggu, intensitas sedang
 **Modifikasi gaya hidup** 3 bulan`,
      "poin": [
@@ -848,43 +852,35 @@
     {
      "id": "c1",
      "label": "Lini pertama",
-     "isi": `- 1st line: metformin 500/850 mg (500–3000 mg) 1–3x/hari
-**Tabel tulisan tangan (gambar)**
-- Metformin 3 x 500 mg pc; ES dispepsia, asidosis laktat; KI GFR < 30, CHF, liver`,
+     "isi": `- 1st line: metformin 500/850 mg (500–3000 mg) 1–3x/hari`,
      "poin": [
-      "p1",
-      "p10"
+      "p1"
      ]
     },
     {
      "id": "c2",
-     "label": "SU",
+     "label": "Sulfonilurea",
      "isi": `- Sulfonilurea
   - 6–8 jam: gliquidone 30 mg (harian 15–120 mg) 1–3x/hari
   - 12–24 jam: glibenclamide 2,5–5 mg (harian 2,5–20 mg) 1–2x/hari
-  - 24 jam: glimepiride 1, 2, 3, 4 mg (harian 1–8 mg) 1x/hari
-- Glibenclamide 5–20 mg, glimepiride 1 mg, gliclazide 1–2 x 80 mg, glipizide 5–20 mg, gliquidone 1–3 x 30 mg (ac); ES hipoglikemia, BB naik`,
+  - 24 jam: glimepiride 1, 2, 3, 4 mg (harian 1–8 mg) 1x/hari`,
      "poin": [
       "p2",
       "p3",
       "p4"
-     ],
-     "catatan": "Dosis pioglitazone '1–3 x 15 mg' dan glibenclamide '5–20 mg' di tabel tangan berbeda dari kebiasaan/teks ketik."
+     ]
     },
     {
      "id": "c3",
-     "label": "Golongan lain",
-     "isi": `- Acarbose: 50/100 mg (harian 100–300 mg)
-- Pioglitazone 1–3 x 15 mg; ES edema, CHF, jatuh, anemia
-- Sitagliptin 1 x 25 mg`,
+     "label": "Penghambat glukosidase alfa",
+     "isi": `- Acarbose: 50/100 mg (harian 100–300 mg)`,
      "poin": [
-      "p5",
-      "p11"
+      "p5"
      ]
     },
     {
      "id": "c4",
-     "label": "Obat penyerta",
+     "label": "Obat lipid",
      "isi": `- Simvastatin 1 x 10 mg`,
      "poin": [
       "p6"
@@ -892,9 +888,8 @@
     },
     {
      "id": "c5",
-     "label": "Algoritma",
-     "isi": `**Algoritme Perkeni 2015 (gambar), semua dengan modifikasi gaya hidup sehat**
-- HbA1c < 7,5%: monoterapi (bila dalam 3 bulan HbA1c > 7%, naik ke 2 obat)
+     "label": "Algoritme menurut HbA1c",
+     "isi": `- HbA1c < 7,5%: monoterapi (bila dalam 3 bulan HbA1c > 7%, naik ke 2 obat)
 - HbA1c ≥ 7,5%: kombinasi 2 obat beda mekanisme; bila 3 bulan belum tercapai, 3 obat; lalu insulin/intensifikasi
 - HbA1c > 9%: gejala (−) kombinasi 2 atau 3 obat; gejala (+) insulin ± obat lain`,
      "poin": [
@@ -905,8 +900,21 @@
      "catatan": "Algoritme bertahun 2015."
     },
     {
-     "id": "c10",
-     "label": "Insulin",
+     "id": "c6",
+     "label": "Obat oral lain: dosis dan efek samping",
+     "isi": `- Metformin 3 x 500 mg pc; ES dispepsia, asidosis laktat; KI GFR < 30, CHF, liver
+- Pioglitazone 1–3 x 15 mg; ES edema, CHF, jatuh, anemia
+- Glibenclamide 5–20 mg, glimepiride 1 mg, gliclazide 1–2 x 80 mg, glipizide 5–20 mg, gliquidone 1–3 x 30 mg (ac); ES hipoglikemia, BB naik
+- Sitagliptin 1 x 25 mg`,
+     "poin": [
+      "p10",
+      "p11"
+     ],
+     "catatan": "Dosis pioglitazone '1–3 x 15 mg' dan glibenclamide '5–20 mg' di tabel tangan berbeda dari kebiasaan/teks ketik."
+    },
+    {
+     "id": "c7",
+     "label": "Jenis insulin",
      "isi": `- Insulin: glargine (long acting, 24 jam), Humulin NPH (intermediate), Humulin regular (short), lispro/aspart (rapid, 4–6 jam)`,
      "poin": [
       "p12"
@@ -978,68 +986,35 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "IMT",
-     "isi": `**Tabel sasaran pengendalian DM (gambar)**
-| Parameter | Sasaran |
-| IMT (kg/m²) | 18,5 – < 23 |`,
+     "label": "Target berat badan dan tekanan darah",
+     "isi": `| Parameter | Sasaran |
+| IMT (kg/m²) | 18,5 – < 23 |
+| TD sistolik / diastolik (mmHg) | < 140 / < 90 |`,
      "poin": [
+      "p3",
       "p6"
      ]
     },
     {
      "id": "c2",
-     "label": "Tekanan darah",
-     "isi": `| TD sistolik / diastolik (mmHg) | < 140 / < 90 |`,
+     "label": "Target glikemik",
+     "isi": `| Glukosa preprandial kapiler (mg/dL) | 80–130 |
+| Glukosa 1–2 jam PP kapiler (mg/dL) | < 180 |
+| HbA1c (%) | < 7 (atau individual) |`,
      "poin": [
-      "p3"
-     ]
-    },
-    {
-     "id": "c3",
-     "label": "Glukosa preprandial",
-     "isi": `| Glukosa preprandial kapiler (mg/dL) | 80–130 |`,
-     "poin": [
+      "p1",
       "p2"
-     ]
-    },
-    {
-     "id": "c4",
-     "label": "Glukosa postprandial",
-     "isi": `| Glukosa 1–2 jam PP kapiler (mg/dL) | < 180 |`,
-     "poin": [
-      "p2"
-     ]
-    },
-    {
-     "id": "c5",
-     "label": "HbA1c",
-     "isi": `| HbA1c (%) | < 7 (atau individual) |`,
-     "poin": [
-      "p1"
      ],
      "catatan": "Tabel tulisan tangan di hlm. 12 menulis target HbA1c < 6,5% (usia lanjut 7,5–8,5%), berbeda dari tabel ini (< 7%)."
     },
     {
-     "id": "c6",
-     "label": "LDL",
-     "isi": `| LDL (mg/dL) | < 100 (< 70 bila risiko KV sangat tinggi) |`,
+     "id": "c3",
+     "label": "Target lipid",
+     "isi": `| LDL (mg/dL) | < 100 (< 70 bila risiko KV sangat tinggi) |
+| HDL (mg/dL) | laki-laki > 40, perempuan > 50 |
+| Trigliserida (mg/dL) | < 150 |`,
      "poin": [
-      "p4"
-     ]
-    },
-    {
-     "id": "c7",
-     "label": "HDL",
-     "isi": `| HDL (mg/dL) | laki-laki > 40, perempuan > 50 |`,
-     "poin": [
-      "p5"
-     ]
-    },
-    {
-     "id": "c8",
-     "label": "Trigliserida",
-     "isi": `| Trigliserida (mg/dL) | < 150 |`,
-     "poin": [
+      "p4",
       "p5"
      ]
     }
@@ -1112,18 +1087,18 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Stadium permulaan: terapi awal",
-     "isi": `**Stadium permulaan (sadar)**
-- Gula murni 2 sdm (30 gram), BUKAN pengganti gula / gula diabetes`,
+     "label": "Pasien sadar",
+     "isi": `- Gula murni 2 sdm (30 gram), BUKAN pengganti gula / gula diabetes
+- Hentikan obat hipoglikemik sementara`,
      "poin": [
-      "p1"
+      "p1",
+      "p2"
      ]
     },
     {
      "id": "c2",
-     "label": "Stadium permulaan: lanjutan",
-     "isi": `- Hentikan obat hipoglikemik sementara
-- Pantau GDS tiap 1–2 jam. Pertahankan GD sekitar 200 mg/dL (bila sebelumnya tidak sadar)
+     "label": "Pemantauan dan cari penyebab",
+     "isi": `- Pantau GDS tiap 1–2 jam. Pertahankan GD sekitar 200 mg/dL (bila sebelumnya tidak sadar)
 - Cari penyebab dengan auto/alo anamnesis: makan terakhir, penggunaan OHO/insulin, riwayat sebelumnya`,
      "poin": [
       "p2"
@@ -1132,33 +1107,30 @@
     },
     {
      "id": "c3",
-     "label": "Stadium lanjut: terapi awal",
-     "isi": `**Stadium lanjut (koma hipoglikemia / tidak sadar, curiga hipoglikemia)**
-- D40% 2 flakon (50 mL total; sediaan 1 flakon 25 mL) bolus IV
+     "label": "Pasien tidak sadar: langkah awal",
+     "isi": `- D40% 2 flakon (50 mL total; sediaan 1 flakon 25 mL) bolus IV
 - Lanjut D10% infus 1 kolf / 6 jam`,
      "poin": [
       "p3",
       "p4"
-     ],
-     "catatan": "Ada coretan tangan tentang D40 di slide yang tidak jelas maksudnya, tidak disalin."
+     ]
     },
     {
      "id": "c4",
-     "label": "Stadium lanjut: evaluasi ulang",
+     "label": "Bolus ulang menurut GDS",
      "isi": `- Periksa GDS setelah 1 jam
   - GDS < 50 mg/dL: bolus D40% 50 mL IV (2 flakon)
   - GDS < 100 mg/dL: bolus D40% 25 mL IV (1 flakon)
   - GDS 100–200 mg/dL: lanjut infus, tidak perlu bolus
   - GDS > 200 mg/dL: turunkan kecepatan infus`,
      "poin": [
-      "p4",
       "p5",
       "p6"
      ]
     },
     {
      "id": "c5",
-     "label": "Penghentian protokol",
+     "label": "Pemantauan lanjutan dan penghentian",
      "isi": `- Bila GDS > 100 mg/dL 3x berturut-turut, pantau tiap 2 jam dengan protokol di atas. Bila GDS > 200 mg/dL, ganti infus D5% atau NaCl 0,9%
 - Bila setelah itu GDS > 100 mg/dL 3x berturut-turut (6 jam), protokol dihentikan`,
      "poin": [
@@ -1222,7 +1194,7 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Penyakit",
+     "label": "Perjalanan penyakit",
      "isi": `- Penyakit: tidak bisa sembuh namun dapat dikontrol, pantau gula darah`,
      "poin": [
       "p1"
@@ -1230,7 +1202,7 @@
     },
     {
      "id": "c2",
-     "label": "Komplikasi",
+     "label": "Edukasi komplikasi",
      "isi": `- Komplikasi: makroangiopati (stroke, ACS, PAD) dan mikroangiopati (retinopati, nefropati, neuropati)`,
      "poin": [
       "p2"
@@ -1246,7 +1218,7 @@
     },
     {
      "id": "c4",
-     "label": "Pola hidup",
+     "label": "Pola hidup sehat",
      "isi": `- Pola hidup sehat: diet, olahraga, jangan merokok. Makan tinggi serat (banyak sayur dan buah), hindari karbohidrat sederhana (kue, biskuit, snack), hindari lemak jenuh, lemak trans, kolesterol (gorengan)`,
      "poin": [
       "p4",
@@ -1255,7 +1227,7 @@
     },
     {
      "id": "c5",
-     "label": "Kepatuhan",
+     "label": "Kepatuhan minum obat dan kontrol",
      "isi": `- Rutin minum obat dan kontrol`,
      "poin": [
       "p6"
@@ -1263,7 +1235,7 @@
     },
     {
      "id": "c6",
-     "label": "Perawatan diri",
+     "label": "Perawatan kaki",
      "isi": `- Perawatan kaki`,
      "poin": [
       "p7"
@@ -1271,7 +1243,7 @@
     },
     {
      "id": "c7",
-     "label": "Edukasi pengobatan",
+     "label": "Cara minum obat",
      "isi": `- Pengobatan:
   - Metformin sebelum/saat/sesudah makan
   - SU: 15/30 menit sebelum makan

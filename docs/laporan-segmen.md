@@ -1,0 +1,55 @@
+# Laporan segmen
+
+Pembagian jawaban tiap bagian menjadi segmen (komponen) dan temuan, mengikuti aturan *Segmen* di `CLAUDE.md`. Per kasus: daftar segmen per bagian (label; "+temuan" = punya temuan pasien), jumlah baris yang dipindah ke temuan, dan catatan keputusan. **⚠ = masih meragukan, mohon dicek.**
+
+Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, perubahan dari pembagian lama dicatat di bawah kasusnya.
+
+<!-- k02 -->
+### k02: Laki-laki 47 tahun, tekanan darah tinggi saat cek kesehatan rutin
+
+64 segmen, 16 baris temuan.
+
+- ⚠ Id komponen k02 berubah arti; kartu Hafalan komponen k02 yang sudah pernah dinilai mulai dari jadwal yang tidak sesuai isi baru.
+- Dibagi ulang. Label lama "Hasil: keluhan utama", "Hasil: kebiasaan", "Hasil: RPK", "Hasil: sosial dan lain-lain", "Hasil pemeriksaan", "Hasil", "Diagnosis 1–5", "Temuan lain 1–3" dihapus; isinya jadi temuan atau segmen berlabel spesifik.
+- **anamnesis**: Gejala hipertensi (+temuan) · Gaya hidup (+temuan) · Riwayat berat badan · Riwayat keluarga (+temuan) · Sindrom metabolik · Kerusakan organ target · Faktor risiko aterosklerotik (+temuan) · Riwayat penyakit dahulu · Penyakit dan obat penyerta · Riwayat sosial dan pembiayaan (+temuan)
+  - Hasil anamnesis (baris 1–8, 10) dipindah ke temuan: keluhan nyeri kepala → Gejala hipertensi; makan/olahraga → Gaya hidup; merokok/alkohol → Faktor risiko aterosklerotik; RPK ayah → Riwayat keluarga; kebiasaan menyetir, keluarga, kegiatan sosial → Riwayat sosial.
+  - ⚠ Baris "RPSos: pekerjaan, stressor di pekerjaan? BPJS" ada di blok hasil tetapi berbentuk pertanyaan; dijadikan kunci segmen Riwayat sosial dan pembiayaan. "Merokok? Iya, berapa banyak, sejak kapan" dan "Usia berapa? Ada jantung juga kah?" campuran hasil dan pertanyaan; dijadikan temuan.
+- **pf**: Keadaan umum dan tanda vital (+temuan) · Antropometri (+temuan) · Jantung dan tiroid · Neurologis · Ekstremitas · Pembuluh darah leher · Tanda penyebab sekunder · temuanBagian 1 baris
+  - TD, BB/TB, IMT, LP dipindah ke temuan (Tanda vital, Antropometri); "Lain-lain DBN" jadi temuanBagian.
+  - ⚠ Sumber tidak punya kunci "ukur BB/TB/IMT"; BB/TB dan IMT pasien ditempel ke segmen Antropometri (kuncinya lingkar perut).
+- **pp**: Hematologi · Profil lipid (+temuan) · Gula darah (+temuan) · Hemostasis · Fungsi ginjal, urin, elektrolit · Pemeriksaan jantung · Pencitraan · Penanda risiko kardiovaskular
+  - Segmen "Hasil" dihapus: TG 250 → temuan Profil lipid, GDP 125 → temuan Gula darah.
+- **holistik**: Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **diagnosis**: Tekanan darah · Profil lipid · Gula darah puasa · Nyeri kepala · Status gizi · Penegakan hipertensi · Klasifikasi derajat hipertensi · Data pendukung lipid · Kriteria nyeri kepala · Kriteria bentuk kronik
+  - Label "Diagnosis 1–5" diganti label masalah (Tekanan darah, Profil lipid, Gula darah puasa, Nyeri kepala, Status gizi) supaya tidak membocorkan diagnosis. Judul "Temuan lain: …" di sumber sebenarnya berisi kriteria, jadi tetap kunci.
+  - ⚠ Angka pasien di alasan diagnosis (TG 250, GDP 125, IMT 24,8, LP 92) tetap di kunci karena pertanyaannya "beserta alasannya".
+- **pencegahan**: Health promotion · Specific protection · Diet hipertensi · Diet dislipidemia · Kriteria skrining lipid keluarga · Early diagnosis & prompt treatment · Disability limitation dan rehabilitasi
+  - Rehabilitation (isi "-") digabung dengan Disability limitation.
+- **tatalaksana**: Obat tekanan darah · Obat penurun lipid · Penilaian risiko kardiovaskular · Obat nyeri kepala · Terapi inisial hipertensi · Langkah lanjut hipertensi · Indikasi beta bloker · Intensitas statin
+- **edukasi**: Edukasi keluarga · Diet dan berat badan · Kebiasaan merokok · Aktivitas fisik · Edukasi komplikasi
+- **skdi** (tambahan, privat): Tekanan darah · Lipid · Nyeri kepala · Status gizi
+<!-- /k02 -->
+
+<!-- k01 -->
+### k01: Perempuan 55 tahun, lemas sejak 3 bulan
+
+70 segmen, 0 baris temuan.
+
+- ⚠ Id komponen k01 berubah arti; kartu Hafalan komponen k01 yang sudah pernah dinilai mulai dari jadwal yang tidak sesuai isi baru.
+- Dibagi ulang. Sumber k01 tidak memuat hasil pemeriksaan pasien, jadi tidak ada temuan. Label lama "Tabel klasifikasi", "Alur dengan gejala", "Penyerta dan kelengkapan", "Fungsi organ dan profil lain", "Komplikasi lain", "Kebiasaan" diganti label spesifik; "Onset keluhan" digabung ke gejala klasik; komplikasi kronik dipisah jadi makro- dan mikrovaskular.
+- **anamnesis**: Onset dan gejala klasik · Gejala tambahan · Komplikasi akut hiperglikemia · Komplikasi makrovaskular · Komplikasi mikrovaskular · Gejala hipoglikemia · Pola makan dan aktivitas · Riwayat penyakit dahulu · Riwayat obstetri · Riwayat keluarga · Sosial ekonomi · Riwayat pengobatan
+- **pf**: Keadaan umum dan tanda vital · Mata · Leher · Paru dan jantung · Abdomen · Ekstremitas
+- **pp**: Hematologi · Profil gula darah · Fungsi ginjal dan hati · Profil lipid · Urin · Pemeriksaan mata · Jantung dan radiologi · Vaskular dan saraf tepi
+- **diagnosis**: Alur dengan gejala klasik · Alur tanpa gejala klasik · Rumusan diagnosis lengkap · Sindrom metabolik · Kriteria diagnosis · Klasifikasi nilai glukosa
+- **tata-nonfarmako**: Komposisi makanan · Kebutuhan kalori dasar · Penyesuaian kalori · Aktivitas fisik dan lama modifikasi gaya hidup
+  - "Modifikasi gaya hidup 3 bulan" (satu baris) digabung ke aktivitas fisik.
+- **tata-farmako**: Lini pertama · Sulfonilurea · Penghambat glukosidase alfa · Obat lipid · Algoritme menurut HbA1c · Obat oral lain: dosis dan efek samping · Jenis insulin
+  - ⚠ Label golongan obat (Sulfonilurea, Penghambat glukosidase alfa) memberi tahu golongan yang ada di kunci; dibiarkan karena penguji biasa bertanya per golongan.
+- **tata-target**: Target berat badan dan tekanan darah · Target glikemik · Target lipid
+- **hipoglikemia**: Pasien sadar · Pemantauan dan cari penyebab · Pasien tidak sadar: langkah awal · Bolus ulang menurut GDS · Pemantauan lanjutan dan penghentian
+- **edukasi**: Perjalanan penyakit · Edukasi komplikasi · Efek samping obat · Pola hidup sehat · Kepatuhan minum obat dan kontrol · Perawatan kaki · Cara minum obat
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+  - ⚠ Kalimat pengantar "Kerangka jawaban…" ikut di segmen Aspek personal karena bukan data pasien dan bukan judul.
+- **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
+- **skdi** (tambahan, privat): Penyakit utama · Hipoglikemia
+<!-- /k01 -->
