@@ -1,0 +1,1189 @@
+// UI for Kompre Lisan. Pure logic lives in js/core.js (window.KL); this file renders views and talks to the browser.
+(function () {
+  "use strict";
+  const KL = window.KL;
+  const $ = (sel, el = document) => el.querySelector(sel);
+  const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const pad3 = (n) => String(n).padStart(3, "0");
+  const app = $("#app");
+  const reduceMotion = () => window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const isHttp = /^https?:$/.test(location.protocol);
+
+  // ----- clock (?now=+2d / +3h / +30m shifts time for testing) -----
+  const clockOffset = (() => {
+    const m = (new URLSearchParams(location.search).get("now") || "").trim().match(/^\+?(\d+)([dhm])$/);
+    return m ? Number(m[1]) * { d: 864e5, h: 36e5, m: 6e4 }[m[2]] : 0;
+  })();
+  const now = () => Date.now() + clockOffset;
+
+  // ----- storage -----
+  function safeStorage() {
+    try { const k = "__kl"; localStorage.setItem(k, "1"); localStorage.removeItem(k); return localStorage; } catch (e) { return null; }
+  }
+  const LS = safeStorage();
+  const lsGet = (k) => { try { return LS ? LS.getItem(k) : null; } catch (e) { return null; } };
+  const lsSet = (k, v) => { try { if (LS) { if (v == null) LS.removeItem(k); else LS.setItem(k, v); } } catch (e) {} };
+  const store = KL.createStore(LS, "kompre_v1");
+  let S = store.load();
+  function save() {
+    store.save(S);
+    psyncNote();
+    const w = $("#storeWarn");
+    if (w) w.hidden = store.ok;
+  }
+
+  // ----- data -----
+  let CASES = [], BYID = new Map(), LENGKAP = false, SLIDES = false, CARDS = [];
+  const tambahanOn = () => LENGKAP && S.set.tambahan !== false;
+  const JENIS = { anamnesis: "Anamnesis", pf: "Pemeriksaan fisik", pp: "Pemeriksaan penunjang", diagnosis: "Diagnosis", holistik: "Diagnosis holistik",
+    tatalaksana: "Tata laksana", edukasi: "Edukasi", pencegahan: "Pencegahan", skdi: "SKDI", lain: "Pertanyaan lain" };
+  const JENIS_POIN = { dosis: "Dosis", kriteria: "Kriteria", algoritma: "Algoritma" };
+
+  function loadScript(src) {
+    return new Promise((res) => {
+      const s = document.createElement("script");
+      s.src = src; s.async = false;
+      s.onload = () => res(true);
+      s.onerror = () => { console.warn("Kasus gagal dimuat:", src); res(false); };
+      document.head.appendChild(s);
+    });
+  }
+  async function loadCases() {
+    window.KASUS = [];
+    const ids = Array.isArray(window.CASE_FILES) ? window.CASE_FILES : [];
+    await Promise.all(ids.map((id) => loadScript(`data/cases/${encodeURIComponent(id)}.js?v=${APP_VERSION}`)));
+    let cases = KL.usableCases(window.KASUS);
+    // Full mode: private additions exist next to the site (local server or private deploy). One probe decides it.
+    const withPrivat = cases.filter((c) => Array.isArray(c.bagianPrivat) && c.bagianPrivat.length);
+    if (isHttp && withPrivat.length) {
+      const probe = await fetchJson(`data-private/tambahan/${withPrivat[0].id}.json`);
+      if (probe) {
+        LENGKAP = true;
+        const priv = { [withPrivat[0].id]: probe };
+        await Promise.all(withPrivat.slice(1).map(async (c) => { priv[c.id] = await fetchJson(`data-private/tambahan/${c.id}.json`); }));
+        cases = cases.map((c) => (priv[c.id] ? KL.gabungTambahan(c, priv[c.id]) : c));
+        try { SLIDES = (await fetch("slides-private/p001.jpg", { method: "HEAD", cache: "no-store" })).ok; } catch (e) { SLIDES = false; }
+      }
+    }
+    CASES = cases;
+    BYID = new Map(cases.map((c) => [c.id, c]));
+    CARDS = KL.cardsFromCases(cases);
+  }
+  async function fetchJson(url) {
+    try { const r = await fetch(url + "?v=" + APP_VERSION, { cache: "no-store" }); return r.ok ? await r.json() : null; } catch (e) { return null; }
+  }
+
+  // ----- small helpers -----
+  const ICON = {
+    warn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></svg>',
+    book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14zM20 17v4H6.5A2.5 2.5 0 0 1 4 18.5"/></svg>',
+    mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg>',
+    cards: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>',
+    chat: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
+    slides: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>',
+    left: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>',
+    right: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>',
+    x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>',
+    check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>',
+  };
+  const short = (t, n = 48) => (t && t.length > n ? t.slice(0, n - 1) + "…" : t || "");
+  const dupJenis = (k, b) => b.jenis === "lain" || k.bagian.filter((x) => x.jenis === b.jenis).length > 1;
+  const badgeTambahan = (b) => (b.tambahan ? `<span class="chip chip-amber">${b.ditinjau ? "Tambahan, bukan dari sumber" : "Tambahan, belum ditinjau"}</span>` : "");
+  const fmtTgl = (t) => new Date(t).toLocaleString("id-ID", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+  const fmtDur = (ms) => { const m = Math.round(ms / 60000); return m < 1 ? "< 1 menit" : m + " menit"; };
+  const scoreColor = (p) => (p >= 80 ? "#10b981" : p >= 60 ? "#0ea5e9" : p >= 40 ? "#f59e0b" : "#ef4444");
+
+  function toast(msg) {
+    let t = $("#toast");
+    if (!t) {
+      t = document.createElement("div");
+      t.id = "toast";
+      t.setAttribute("role", "status");
+      t.style.cssText = "position:fixed;left:50%;top:calc(64px + env(safe-area-inset-top));transform:translateX(-50%);z-index:80;background:rgb(var(--p-600));color:var(--surface);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 8px 24px -8px rgb(0 0 0 / .35);transition:opacity .2s;max-width:calc(100vw - 32px)";
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    t.style.opacity = "1";
+    clearTimeout(t._h);
+    t._h = setTimeout(() => (t.style.opacity = "0"), 2400);
+  }
+
+  // Markdown-light: escape first, then lines, 2-level bullets, numbered lists, **bold**, pipe tables.
+  function renderIsi(md) {
+    const inl = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    let out = "", tbl = [];
+    const stack = [];
+    const closeTo = (n) => { while (stack.length > n) out += `</${stack.pop()}>`; };
+    const flushTbl = () => {
+      if (!tbl.length) return;
+      out += '<div class="tbl"><table>' + tbl.map((r) => "<tr>" + r.map((c) => `<td>${inl(c)}</td>`).join("") + "</tr>").join("") + "</table></div>";
+      tbl = [];
+    };
+    for (const raw of String(md || "").split("\n")) {
+      const l = raw.replace(/\s+$/, "");
+      if (/^\s*\|/.test(l)) {
+        closeTo(0);
+        const cells = l.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((s) => s.trim());
+        if (!cells.every((c) => /^:?-{2,}:?$/.test(c))) tbl.push(cells);
+        continue;
+      }
+      flushTbl();
+      const m = l.match(/^(\s*)([-*•]|\d+[.)])\s+(.*)$/);
+      if (m) {
+        const level = m[1].length >= 2 ? 2 : 1, tag = /\d/.test(m[2]) ? "ol" : "ul";
+        if (stack.length > level) closeTo(level);
+        if (stack.length === level && stack[level - 1] !== tag) closeTo(level - 1);
+        while (stack.length < level) { out += `<${tag}>`; stack.push(tag); }
+        out += `<li>${inl(m[3])}</li>`;
+        continue;
+      }
+      closeTo(0);
+      if (l.trim()) out += `<p>${inl(l)}</p>`;
+    }
+    flushTbl(); closeTo(0);
+    return out;
+  }
+
+  function renderFigs(b) {
+    const g = (b.gambar || []).filter((x) => x.asal === "senior" || LENGKAP);
+    if (!g.length) return "";
+    return `<div class="figs">${g.map((x, i) => `<figure><button type="button" data-fig="${i}" aria-label="Perbesar gambar"><img src="${esc(x.src)}" alt="${esc(x.ket)}" loading="lazy" onerror="this.closest('figure').remove()"></button><figcaption>${esc(x.ket)}</figcaption></figure>`).join("")}</div>`;
+  }
+  function bindFigs(el, b) {
+    const g = (b.gambar || []).filter((x) => x.asal === "senior" || LENGKAP);
+    $$("[data-fig]", el).forEach((btn) => btn.addEventListener("click", () => openViewer(g.map((x) => ({ src: x.src, label: x.ket })), Number(btn.dataset.fig))));
+  }
+  const renderCatatan = (b) => (b.catatan ? `<div class="warn">${ICON.warn}<div><b>Catatan:</b> ${esc(b.catatan)}</div></div>` : "");
+  const renderSumberHal = (b) => (b.sumberHal && b.sumberHal.length ? `<p class="tiny muted">Disusun ulang dari slide hlm. ${b.sumberHal.join(", ")}.</p>` : "");
+
+  // ===== Views =====
+  let route = { view: "home", arg: "" }, cleanup = [];
+  function onLeave(fn) { cleanup.push(fn); }
+  function go(hash) { if (location.hash === hash) render(); else location.hash = hash; }
+  function parseRoute() {
+    const p = location.hash.replace(/^#\/?/, "").split("/");
+    return { view: p[0] || "home", arg: decodeURIComponent(p[1] || "") };
+  }
+  function render() {
+    cleanup.forEach((f) => { try { f(); } catch (e) {} });
+    cleanup = [];
+    route = parseRoute();
+    const exam = route.view === "ujian";
+    $("#hdr").hidden = exam;
+    $$("[data-nav]").forEach((a) => a.setAttribute("aria-current", a.dataset.nav === route.view || (route.view === "hasil" && a.dataset.nav === "simulasi") ? "page" : "false"));
+    const v = { home: vHome, belajar: vBelajar, simulasi: vSimulasi, ujian: vUjian, hasil: vHasil, hafalan: vHafalan, tinjau: vTinjau }[route.view] || vHome;
+    app.innerHTML = "";
+    const wrap = document.createElement("div");
+    wrap.className = "view";
+    app.appendChild(wrap);
+    if (!exam) wrap.insertAdjacentHTML("beforeend", miniDisclaimer());
+    v(wrap, route.arg);
+    if (!exam) bindDisclaimer(wrap);
+  }
+
+  const DISC = "Kunci jawaban berasal dari catatan kasus angkatan sebelumnya. Isinya bisa berbeda dengan penguji atau guideline terbaru.";
+  const DISC_AI = " Bagian berlabel “Tambahan” dibuat AI dan belum diverifikasi.";
+  function miniDisclaimer() {
+    const ditutup = lsGet("kompre_disc") === "1";
+    const full = !ditutup && route.view === "home";
+    return `<div id="storeWarn" class="err" style="margin-bottom:10px" ${store.ok ? "hidden" : ""}>Penyimpanan browser diblokir atau penuh. Progres hanya bertahan selama tab ini terbuka.</div>` +
+      (full
+        ? `<div class="card disc" style="margin-bottom:14px"><span style="color:rgb(var(--y-500));width:18px;flex:none;margin-top:2px">${ICON.warn}</span><div class="grow small">${esc(DISC)}${LENGKAP ? esc(DISC_AI) : ""}</div><button type="button" class="btn btn-ghost btn-icon btn-sm" data-disc="tutup" aria-label="Tutup disclaimer">${ICON.x}</button></div>`
+        : `<div class="disc-mini"><span style="width:13px;display:inline-flex;color:rgb(var(--y-500))">${ICON.warn}</span><span>Kunci dari catatan angkatan sebelumnya, bisa berbeda dengan penguji atau guideline terbaru.</span>${ditutup && route.view === "home" ? '<button type="button" data-disc="buka">Baca</button>' : ""}</div>`);
+  }
+  function bindDisclaimer(wrap) {
+    $$("[data-disc]", wrap).forEach((b) => b.addEventListener("click", () => { lsSet("kompre_disc", b.dataset.disc === "tutup" ? "1" : null); render(); }));
+  }
+
+  // ----- Beranda -----
+  function progres() {
+    const t = now();
+    const dipelajari = CASES.filter((c) => S.belajar[c.id] && S.belajar[c.id].selesai).length;
+    const r = S.riwayat;
+    const rata = r.length ? Math.round(r.reduce((a, e) => a + ((e.skor && e.skor.sumber && e.skor.sumber.persen) || 0), 0) / r.length) : 0;
+    const cards = CARDS.filter((c) => S.set.kartuTambahan || !c.tambahan);
+    const due = cards.filter((c) => S.srs[c.id] && S.srs[c.id].due <= t).length;
+    const dihafal = cards.filter((c) => S.srs[c.id]).length;
+    return { dipelajari, ujian: r.length, rata, due, dihafal, totalKartu: cards.length };
+  }
+  function vHome(el) {
+    const p = progres();
+    const ses = loadSesi();
+    el.insertAdjacentHTML("beforeend", `
+      <div style="margin:6px 0 16px"><h1>Kompre Lisan</h1><p class="muted" style="margin-top:4px">Latihan ujian komprehensif lisan berbasis ${CASES.length} kasus.</p></div>
+      ${ses ? `<div class="info row" style="margin-bottom:12px"><span class="grow">Ada simulasi ujian yang belum selesai.</span><a class="btn btn-primary btn-sm" href="#/ujian">Lanjutkan ujian</a></div>` : ""}
+      <div class="tiles">
+        <a class="card tile" href="#/belajar"><span class="ic" style="background:rgb(var(--a-100));color:rgb(var(--a-700))">${ICON.book}</span><h2>Belajar</h2><p class="small muted" style="margin-top:4px">Baca kasus, coba jawab dulu, lalu buka kunci per bagian.</p></a>
+        <a class="card tile" href="#/simulasi"><span class="ic" style="background:rgb(var(--g-100));color:rgb(var(--g-700))">${ICON.chat}</span><h2>Simulasi Ujian</h2><p class="small muted" style="margin-top:4px">Kasus acak seperti penguji: jawab, buka kunci, centang poin yang tersebut.</p></a>
+        <a class="card tile" href="#/hafalan"><span class="ic" style="background:rgb(var(--y-100));color:rgb(var(--y-700))">${ICON.cards}</span><h2>Hafalan</h2><p class="small muted" style="margin-top:4px">Kartu dosis, kriteria, dan poin kunci dengan pengulangan berjarak.</p></a>
+      </div>
+      <div class="card" style="margin-top:14px">
+        <div class="label" style="margin-bottom:10px">Progres</div>
+        <div class="stats">
+          <div class="stat"><div class="v num">${p.dipelajari}<span class="muted" style="font-size:.9rem">/${CASES.length}</span></div><div class="small muted">kasus dipelajari</div></div>
+          <div class="stat"><div class="v num">${p.ujian}</div><div class="small muted">simulasi${p.ujian ? ` · rata-rata ${p.rata}%` : ""}</div></div>
+          <div class="stat"><div class="v num">${p.due}</div><div class="small muted">kartu jatuh tempo</div></div>
+          <div class="stat"><div class="v num">${p.dihafal}<span class="muted" style="font-size:.9rem">/${p.totalKartu}</span></div><div class="small muted">kartu pernah diulang</div></div>
+        </div>
+        <div class="bar" style="margin-top:12px"><i style="width:${CASES.length ? (p.dipelajari / CASES.length) * 100 : 0}%"></i></div>
+      </div>
+      ${LENGKAP ? `<div class="card row" style="margin-top:12px"><div class="grow"><b>Mode lengkap</b><p class="small muted">Bagian tambahan, gambar eksternal, dan slide asli tersedia di perangkat ini.</p></div><a class="btn btn-soft btn-sm" href="#/tinjau">Mode tinjau</a></div>` : ""}`);
+  }
+
+  // ----- Belajar -----
+  let belajarQ = "", belajarStase = "";
+  const staseList = () => [...new Set(CASES.map((c) => c.stase))].sort((a, b) => a.localeCompare(b, "id"));
+  function vBelajar(el, id) {
+    const kasus = id ? BYID.get(id) : null;
+    el.insertAdjacentHTML("beforeend", `
+      <div class="split ${kasus ? "open" : ""}">
+        <aside class="side">
+          <div class="filters">
+            <input type="search" id="q" placeholder="Cari kasus, keluhan, atau isi…" value="${esc(belajarQ)}" autocomplete="off" aria-label="Cari" />
+            <select id="stase" aria-label="Filter stase"><option value="">Semua stase</option>${staseList().map((s) => `<option ${s === belajarStase ? "selected" : ""}>${esc(s)}</option>`).join("")}</select>
+          </div>
+          <div class="tiny muted" id="count" style="margin-top:8px"></div>
+          <div class="list" id="list"></div>
+        </aside>
+        <section class="detail" id="detail">${kasus ? "" : '<div class="card muted small">Pilih kasus dari daftar.</div>'}</section>
+      </div>`);
+    const listEl = $("#list", el);
+    const drawList = () => {
+      const res = KL.searchCases(CASES, belajarQ, { stase: belajarStase });
+      $("#count", el).textContent = `${res.length} dari ${CASES.length} kasus`;
+      listEl.innerHTML = res.map((c) => {
+        const done = S.belajar[c.id] && S.belajar[c.id].selesai;
+        return `<a class="item" href="#/belajar/${c.id}" aria-current="${c.id === id}"><div class="t">${esc(c.judul)}</div><div class="m">${done ? '<span class="done-dot" title="Sudah dipelajari"></span>' : ""}<span>${esc(c.stase)}</span></div></a>`;
+      }).join("") || '<p class="small muted" style="padding:8px">Tidak ada kasus yang cocok.</p>';
+    };
+    drawList();
+    $("#q", el).addEventListener("input", (e) => {
+      const v = e.target.value;
+      if (v.trim().toLowerCase() === "syncdevice") { e.target.value = ""; belajarQ = ""; drawList(); openPsync(); return; }
+      belajarQ = v; drawList();
+    });
+    $("#stase", el).addEventListener("change", (e) => { belajarStase = e.target.value; drawList(); });
+    if (kasus) renderKasus($("#detail", el), kasus);
+    else if (id) $("#detail", el).innerHTML = '<div class="err">Kasus tidak ditemukan.</div>';
+  }
+
+  function belajarOf(id) { return S.belajar[id] || { buka: {}, selesai: false, t: 0 }; }
+  function setBelajar(id, f) { const b = { ...belajarOf(id), buka: { ...belajarOf(id).buka } }; f(b); b.t = now(); S.belajar[id] = b; save(); }
+
+  function renderKasus(el, kasus) {
+    const bag = KL.bagianTampil(kasus, tambahanOn());
+    const st = belajarOf(kasus.id);
+    el.innerHTML = `
+      <div class="row" style="margin-bottom:10px"><a class="btn btn-ghost btn-sm" href="#/belajar">${ICON.left}<span>Daftar kasus</span></a></div>
+      <div class="card">
+        <div class="row" style="margin-bottom:6px"><span class="chip">${esc(kasus.stase)}</span>${(kasus.topik || []).map((t) => `<span class="chip">${esc(t)}</span>`).join("")}${kasus.noSumber ? `<span class="tiny muted">No. sumber ${esc(kasus.noSumber)}</span>` : ""}</div>
+        <h2 style="font-size:1.3rem">${esc(kasus.judul)}</h2>
+        <p class="vignette" style="margin-top:10px">${esc(kasus.vignette)}</p>
+        ${kasus.catatan ? `<div style="margin-top:10px">${renderCatatan(kasus)}</div>` : ""}
+        ${kasus.pertanyaanSumber && kasus.pertanyaanSumber.length ? `<div class="soft small" style="margin-top:12px"><div class="label" style="margin-bottom:4px">Pertanyaan di sumber</div>${kasus.pertanyaanSumber.map((q) => esc(q)).join(" · ")}</div>` : ""}
+        <div class="row" style="margin-top:14px">
+          <button type="button" class="btn ${st.selesai ? "btn-green" : "btn-soft"} btn-sm" id="selesaiBtn">${st.selesai ? ICON.check + "<span>Sudah dipelajari</span>" : "<span>Tandai sudah dipelajari</span>"}</button>
+          <button type="button" class="btn btn-soft btn-sm" id="bukaSemua">Buka semua</button>
+          <button type="button" class="btn btn-soft btn-sm" id="tutupSemua">Tutup semua</button>
+          ${SLIDES ? `<button type="button" class="btn btn-soft btn-sm" id="slideBtn">${ICON.slides}<span>Lihat slide asli</span></button>` : ""}
+        </div>
+      </div>
+      <div id="secs"></div>`;
+    const secs = $("#secs", el);
+    bag.forEach((b) => {
+      const card = document.createElement("div");
+      card.className = "card sec";
+      card.id = "b-" + b.id;
+      secs.appendChild(card);
+      drawSec(card, kasus, b, !!belajarOf(kasus.id).buka[b.id], false);
+    });
+    $("#selesaiBtn", el).addEventListener("click", () => { setBelajar(kasus.id, (b) => (b.selesai = !b.selesai)); renderKasus(el, kasus); refreshListDots(); });
+    $("#bukaSemua", el).addEventListener("click", () => { setBelajar(kasus.id, (s) => bag.forEach((b) => (s.buka[b.id] = true))); renderKasus(el, kasus); });
+    $("#tutupSemua", el).addEventListener("click", () => { setBelajar(kasus.id, (s) => (s.buka = {})); renderKasus(el, kasus); });
+    if (SLIDES) $("#slideBtn", el).addEventListener("click", () => openSlides(kasus));
+    if (window.innerWidth < 1000) window.scrollTo(0, 0);
+  }
+  function refreshListDots() {
+    $$("#list .item").forEach((a) => {
+      const id = a.getAttribute("href").split("/").pop();
+      const m = $(".m", a);
+      const has = !!$(".done-dot", m), done = !!(S.belajar[id] && S.belajar[id].selesai);
+      if (done && !has) m.insertAdjacentHTML("afterbegin", '<span class="done-dot" title="Sudah dipelajari"></span>');
+      if (!done && has) $(".done-dot", m).remove();
+    });
+  }
+  function drawSec(card, kasus, b, open, animate) {
+    card.innerHTML = `
+      <div class="sec-h"><span class="label">${esc(JENIS[b.jenis] || b.jenis)}</span>${badgeTambahan(b)}</div>
+      <p class="sec-tanya">${esc(b.tanya)}</p>
+      ${open ? `<div class="reveal ${animate ? "in" : ""} stack" style="margin-top:12px">
+          ${b.isi ? `<div class="isi">${renderIsi(b.isi)}</div>` : ""}
+          ${(b.poin || []).length ? `<div><div class="label" style="margin-bottom:6px">Poin kunci</div><ul class="poin">${b.poin.map((p) => `<li><span class="bullet"></span><span>${esc(p.t)}${p.jenis ? ` <span class="chip chip-blue" style="font-size:11px">${JENIS_POIN[p.jenis] || p.jenis}</span>` : ""}</span></li>`).join("")}</ul></div>` : ""}
+          ${renderFigs(b)}
+          ${renderSumberHal(b)}
+          ${renderCatatan(b)}
+          <div><button type="button" class="btn btn-ghost btn-sm" data-act="tutup">Tutup jawaban</button></div>
+        </div>`
+        : `<div class="row" style="margin-top:10px"><span class="small muted grow">Coba jawab dulu, lalu buka jawaban.</span><button type="button" class="btn btn-primary btn-sm" data-act="buka">Buka jawaban</button></div>`}`;
+    const act = $("[data-act]", card);
+    act.addEventListener("click", () => {
+      const o = act.dataset.act === "buka";
+      setBelajar(kasus.id, (s) => (s.buka[b.id] = o));
+      drawSec(card, kasus, b, o, o);
+    });
+    bindFigs(card, b);
+  }
+
+  // ----- Simulasi: setup, history -----
+  const SESI_KEY = "kompre_sesi";
+  let ses = null, sesKasus = null;
+  function loadSesi() { return KL.restoreSesi(lsGet(SESI_KEY), CASES); }
+  function saveSesi() { lsSet(SESI_KEY, ses ? JSON.stringify(ses) : null); }
+  let simOpt = null;
+  function vSimulasi(el) {
+    simOpt = simOpt || { stase: "", caseId: "", timer: S.set.timer || 0, tambahan: tambahanOn() };
+    const pending = loadSesi();
+    const riw = S.riwayat.slice(0, 30);
+    el.insertAdjacentHTML("beforeend", `
+      <div style="margin:6px 0 14px"><h1>Simulasi Ujian</h1><p class="muted" style="margin-top:4px">Penguji memberi kasus, lalu bertanya per bagian. Selama ujian hanya vignette dan stase yang tampil.</p></div>
+      ${pending ? `<div class="info row" style="margin-bottom:12px"><span class="grow">Ada ujian yang belum selesai (${esc(pending.idx)}/${pending.bagianIds.length} bagian).</span><a class="btn btn-primary btn-sm" href="#/ujian">Lanjutkan</a><button type="button" class="btn btn-soft btn-sm" id="buang">Buang</button></div>` : ""}
+      <div class="card">
+        <button type="button" class="btn btn-primary btn-lg btn-block" id="mulai">Mulai ujian</button>
+        <p class="tiny muted" style="margin-top:8px;text-align:center" id="mulaiInfo"></p>
+        <details style="margin-top:12px" ${simOpt.stase || simOpt.caseId ? "open" : ""}>
+          <summary class="small" style="cursor:pointer;font-weight:600">Atur ujian (opsional)</summary>
+          <div class="stack" style="margin-top:12px">
+            <div class="filters" style="grid-template-columns:1fr 1fr">
+              <label class="small">Stase<select id="sStase"><option value="">Semua stase</option>${staseList().map((s) => `<option ${s === simOpt.stase ? "selected" : ""}>${esc(s)}</option>`).join("")}</select></label>
+              <label class="small">Timer per bagian<select id="sTimer">${[[0, "Mati"], [60, "60 detik"], [120, "120 detik"], [180, "180 detik"]].map(([v, l]) => `<option value="${v}" ${v === simOpt.timer ? "selected" : ""}>${l}</option>`).join("")}</select></label>
+            </div>
+            ${LENGKAP ? `<label class="switch"><input type="checkbox" id="sTamb" ${simOpt.tambahan ? "checked" : ""}/> Ikutkan bagian tambahan (skor terpisah)</label>` : ""}
+            <div><div class="label">Pilih kasus</div><div class="pick" id="pick"></div></div>
+          </div>
+        </details>
+      </div>
+      <div class="card"><div class="label" style="margin-bottom:8px">Riwayat ujian</div>
+        ${riw.length ? `<div class="list" style="margin:0">${riw.map((e) => {
+          const c = BYID.get(e.caseId), p = (e.skor && e.skor.sumber && e.skor.sumber.persen) || 0;
+          return `<a class="item row" href="#/hasil/${esc(e.id)}"><span class="num" style="font-weight:700;width:46px;color:${scoreColor(p)}">${p}%</span><span class="grow"><span class="t" style="display:block">${esc(c ? c.judul : e.caseId)}</span><span class="m">${esc(fmtTgl(e.t))}${c ? " · " + esc(c.stase) : ""}</span></span></a>`;
+        }).join("")}</div>` : '<p class="small muted">Belum ada ujian.</p>'}
+      </div>`);
+    const pool = () => CASES.filter((c) => !simOpt.stase || c.stase === simOpt.stase);
+    const drawPick = () => {
+      $("#pick", el).innerHTML = `<label><input type="radio" name="pk" value="" ${!simOpt.caseId ? "checked" : ""}/><span><b>Acak</b> <span class="muted">(belum pernah dulu, lalu yang paling lama)</span></span></label>` +
+        pool().map((c) => `<label><input type="radio" name="pk" value="${c.id}" ${simOpt.caseId === c.id ? "checked" : ""}/><span><span class="chip" style="margin-bottom:3px">${esc(c.stase)}</span><br>${esc(c.vignette.length > 150 ? c.vignette.slice(0, 150) + "…" : c.vignette)}</span></label>`).join("");
+      $$('input[name="pk"]', el).forEach((r) => r.addEventListener("change", () => { simOpt.caseId = r.value; info(); }));
+      info();
+    };
+    const info = () => { $("#mulaiInfo", el).textContent = simOpt.caseId ? "Kasus pilihan" : `Kasus acak dari ${pool().length} kasus${simOpt.stase ? " stase " + simOpt.stase : ""}`; };
+    drawPick();
+    $("#sStase", el).addEventListener("change", (e) => { simOpt.stase = e.target.value; if (simOpt.caseId && !pool().some((c) => c.id === simOpt.caseId)) simOpt.caseId = ""; drawPick(); });
+    $("#sTimer", el).addEventListener("change", (e) => { simOpt.timer = Number(e.target.value); S.set.timer = simOpt.timer; S.setT = now(); save(); });
+    if (LENGKAP) $("#sTamb", el).addEventListener("change", (e) => (simOpt.tambahan = e.target.checked));
+    if (pending) $("#buang", el).addEventListener("click", async () => { if (await confirmBox("Buang ujian yang belum selesai?", "Centang dan jawaban di sesi itu hilang.", "Buang", true)) { lsSet(SESI_KEY, null); render(); } });
+    $("#mulai", el).addEventListener("click", async () => {
+      if (pending && !(await confirmBox("Mulai ujian baru?", "Ujian yang belum selesai akan dibuang.", "Mulai baru", true))) return;
+      const kasus = simOpt.caseId ? BYID.get(simOpt.caseId) : KL.pickCase(pool(), S.riwayat, Math.random);
+      if (!kasus) { toast("Tidak ada kasus untuk filter ini."); return; }
+      startUjian(kasus, { timer: simOpt.timer, tambahan: !!(LENGKAP && simOpt.tambahan) });
+      simOpt.caseId = "";
+    });
+  }
+
+  function startUjian(kasus, opsi) {
+    const bagianIds = KL.bagianTampil(kasus, opsi.tambahan).map((b) => b.id);
+    ses = { id: "u" + now().toString(36) + Math.random().toString(36).slice(2, 6), caseId: kasus.id, bagianIds, idx: 0, tahap: "tanya", centang: {}, lanjutan: [], jawab: {}, mulai: now(), opsi };
+    saveSesi();
+    tBagian = now(); liShow = false;
+    go("#/ujian");
+  }
+
+  // ----- Simulasi: running exam (no title, topic, number or diagnosis shown) -----
+  let tBagian = 0, liShow = false, dikte = null;
+  function vUjian(el) {
+    if (!ses || !BYID.get(ses.caseId)) ses = loadSesi();
+    if (!ses) { go("#/simulasi"); return; }
+    sesKasus = BYID.get(ses.caseId);
+    tBagian = tBagian || now();
+    drawUjian(el);
+    const tick = setInterval(updTimer, 1000);
+    onLeave(() => { clearInterval(tick); if (dikte) dikte.stop(); });
+  }
+  const curBagian = () => sesKasus.bagian.find((b) => b.id === ses.bagianIds[ses.idx]);
+  function updTimer() {
+    const t = $("#timer");
+    if (!t || !ses || !ses.opsi.timer || ses.tahap !== "tanya") return;
+    const left = Math.round(ses.opsi.timer - (now() - tBagian) / 1000);
+    t.textContent = left > 0 ? `${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}` : "Waktu habis";
+    t.classList.toggle("out", left <= 0);
+  }
+  function drawUjian(el) {
+    const n = ses.bagianIds.length;
+    const inLanjut = ses.tahap === "lanjutan";
+    const b = inLanjut ? null : curBagian();
+    const li = inLanjut ? ses.lanjutan.findIndex((x) => !x.hasil) : -1;
+    let mid, act, actDisabled = false;
+    if (inLanjut) { mid = `<b>Pertanyaan lanjutan</b>${li + 1} dari ${ses.lanjutan.length}`; act = liShow ? "Pilih Tahu/Belum" : "Lihat jawaban"; actDisabled = liShow; }
+    else { mid = `<b>${esc(JENIS[b.jenis] || b.jenis)}</b>Bagian ${ses.idx + 1} dari ${n}`; act = ses.tahap === "tanya" ? "Buka kunci" : ses.idx + 1 < n ? "Lanjut" : "Lanjut ke pertanyaan lanjutan"; }
+    if (!inLanjut && ses.tahap === "kunci" && ses.idx + 1 >= n) act = "Selesai bagian";
+    el.innerHTML = `
+      <div class="exambar"><div class="hdr-in">
+        <button type="button" class="btn btn-soft btn-sm" id="keluar">Keluar</button>
+        <div class="mid">${mid}${ses.opsi.timer && !inLanjut ? ` · <span class="timer num" id="timer"></span>` : ""}</div>
+        <button type="button" class="btn btn-primary btn-sm act" id="aksi" ${actDisabled ? "disabled" : ""}>${act}</button>
+      </div></div>
+      <div style="max-width:780px;margin:14px auto 0">
+        <div class="steps">${ses.bagianIds.map((_, i) => `<i class="${i < ses.idx || inLanjut ? "done" : i === ses.idx ? "cur" : ""}"></i>`).join("")}</div>
+        <div class="card"><div class="row" style="margin-bottom:6px"><span class="chip">${esc(sesKasus.stase)}</span></div><p class="vignette">${esc(sesKasus.vignette)}</p></div>
+        <div class="card" id="ujiBody"></div>
+      </div>`;
+    const body = $("#ujiBody", el);
+    if (inLanjut) drawLanjutan(body, ses.lanjutan[li]);
+    else drawBagianUjian(body, b);
+    $("#keluar", el).addEventListener("click", async () => {
+      if (await confirmBox("Keluar dari ujian?", "Ujian ini tidak disimpan ke riwayat.", "Keluar", true)) { ses = null; saveSesi(); go("#/simulasi"); }
+    });
+    $("#aksi", el).addEventListener("click", () => aksiUjian(el));
+    updTimer();
+  }
+  function drawBagianUjian(body, b) {
+    const kunci = ses.tahap === "kunci";
+    const on = new Set(ses.centang[b.id] || []);
+    body.innerHTML = `
+      <div class="sec-h"><span class="label">Penguji</span>${badgeTambahan(b)}</div>
+      <p class="sec-tanya" style="font-size:16px">${esc(b.tanya)}</p>
+      <div style="margin-top:12px">
+        <textarea id="jawab" placeholder="Jawab lisan, ketik, atau pakai dikte…" aria-label="Jawaban">${esc(ses.jawab[b.id] || "")}</textarea>
+        <div class="row" style="margin-top:8px"><button type="button" class="btn btn-soft btn-sm" id="dikteBtn" hidden>${ICON.mic}<span>Dikte</span></button><span class="tiny muted" id="dikteMsg"></span></div>
+      </div>
+      ${kunci ? `<div class="reveal in stack" style="margin-top:16px">
+        <div><div class="row" style="margin-bottom:6px"><span class="label grow">Centang poin yang tersebut</span><span class="tiny muted num" id="cnt">${on.size}/${(b.poin || []).length}</span></div>
+          <ul class="poin check">${(b.poin || []).map((p) => `<li class="${on.has(p.id) ? "on" : ""}" data-p="${esc(p.id)}" role="checkbox" aria-checked="${on.has(p.id)}" tabindex="0"><input type="checkbox" class="k" tabindex="-1" ${on.has(p.id) ? "checked" : ""}/><span>${esc(p.t)}</span></li>`).join("")}</ul></div>
+        <details><summary class="small" style="cursor:pointer;font-weight:600">Kunci lengkap</summary><div class="isi" style="margin-top:8px">${renderIsi(b.isi)}</div>${renderFigs(b)}${renderSumberHal(b)}</details>
+        ${renderCatatan(b)}
+      </div>` : ""}`;
+    const ta = $("#jawab", body);
+    ta.addEventListener("input", () => { ses.jawab[b.id] = ta.value; saveSesi(); });
+    setupDikte(body, ta, b);
+    if (kunci) {
+      bindFigs(body, b);
+      $$("[data-p]", body).forEach((li) => {
+        const toggle = () => {
+          const id = li.dataset.p, arr = new Set(ses.centang[b.id] || []);
+          arr.has(id) ? arr.delete(id) : arr.add(id);
+          ses.centang[b.id] = [...arr];
+          saveSesi();
+          const v = arr.has(id);
+          li.classList.toggle("on", v); li.setAttribute("aria-checked", v); $("input", li).checked = v;
+          $("#cnt", body).textContent = `${arr.size}/${(b.poin || []).length}`;
+        };
+        li.addEventListener("click", toggle);
+        li.addEventListener("keydown", (e) => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); toggle(); } });
+      });
+    }
+  }
+  function setupDikte(body, ta, b) {
+    if (dikte) { dikte.stop(); dikte = null; }
+    const btn = $("#dikteBtn", body), msg = $("#dikteMsg", body);
+    let aktif = false;
+    dikte = KL.createDictation(window, {
+      onText: (t) => { ta.value = (ta.value ? ta.value.replace(/\s*$/, " ") : "") + t; ses.jawab[b.id] = ta.value; saveSesi(); },
+      onError: (m) => { msg.textContent = m; },
+      onEnd: () => { aktif = false; btn.classList.remove("btn-red"); btn.classList.add("btn-soft"); $("span", btn).textContent = "Dikte"; },
+    });
+    if (!dikte) return;
+    btn.hidden = false;
+    btn.addEventListener("click", () => {
+      if (aktif) { dikte.stop(); return; }
+      aktif = true; msg.textContent = "Mendengarkan…";
+      btn.classList.add("btn-red"); btn.classList.remove("btn-soft"); $("span", btn).textContent = "Berhenti";
+      dikte.start();
+    });
+  }
+  function drawLanjutan(body, item) {
+    body.innerHTML = `
+      <div class="sec-h"><span class="label">Pertanyaan lanjutan</span><span class="tiny muted">tidak masuk skor</span></div>
+      <p class="sec-tanya" style="font-size:16px">${esc(item.q)}</p>
+      ${liShow ? `<div class="reveal in" style="margin-top:12px"><div class="soft">${esc(item.a)}</div>
+        <div class="fc-grade" style="grid-template-columns:1fr 1fr;margin-top:12px"><button type="button" class="btn btn-soft" data-h="belum">Belum</button><button type="button" class="btn btn-green" data-h="tahu">Tahu</button></div></div>`
+        : `<p class="small muted" style="margin-top:10px">Jawab dulu, lalu ketuk “Lihat jawaban”.</p>`}`;
+    $$("[data-h]", body).forEach((x) => x.addEventListener("click", () => {
+      item.hasil = x.dataset.h;
+      liShow = false;
+      saveSesi();
+      if (ses.lanjutan.every((l) => l.hasil)) selesaiUjian();
+      else drawUjian(app.firstElementChild);
+    }));
+  }
+  function aksiUjian(el) {
+    if (ses.tahap === "tanya") { ses.tahap = "kunci"; if (dikte) dikte.stop(); }
+    else if (ses.tahap === "kunci") {
+      ses.idx += 1; ses.tahap = "tanya"; tBagian = now();
+      if (ses.idx >= ses.bagianIds.length) {
+        ses.lanjutan = KL.pickLanjutan(sesKasus, ses.centang, 4, Math.random, ses.bagianIds);
+        if (!ses.lanjutan.length) { selesaiUjian(); return; }
+        ses.tahap = "lanjutan"; liShow = false;
+      }
+    } else if (ses.tahap === "lanjutan") { liShow = true; }
+    saveSesi();
+    drawUjian(el);
+    window.scrollTo({ top: 0, behavior: reduceMotion() ? "auto" : "smooth" });
+  }
+  function selesaiUjian() {
+    const t = now();
+    const skor = KL.scoreSesi(sesKasus, ses.centang, ses.bagianIds);
+    const entry = { id: ses.id, t, caseId: ses.caseId, skor, durasi: t - ses.mulai, bagianIds: ses.bagianIds,
+      centang: ses.centang, lanjutan: ses.lanjutan.map((l) => ({ bagianId: l.bagianId, poinId: l.poinId, hasil: l.hasil })) };
+    const lemah = new Set(skor.terlewat.map((x) => { const [b, p] = x.split("/"); return KL.cardIdFor(sesKasus, b, p); }));
+    ses.lanjutan.filter((l) => l.hasil === "belum").forEach((l) => lemah.add(KL.cardIdFor(sesKasus, l.bagianId, l.poinId)));
+    for (const id of lemah) S.srs[id] = KL.review(S.srs[id], "lagi", t);
+    S.riwayat = [entry, ...S.riwayat.filter((e) => e.id !== entry.id)].slice(0, 100);
+    ses = null; saveSesi(); save();
+    go("#/hasil/" + entry.id);
+  }
+
+  // ----- Simulasi: result -----
+  function vHasil(el, id) {
+    const e = S.riwayat.find((x) => x.id === id), kasus = e && BYID.get(e.caseId);
+    if (!e || !kasus) { el.insertAdjacentHTML("beforeend", '<div class="err">Hasil tidak ditemukan.</div>'); return; }
+    const sk = e.skor || KL.scoreSesi(kasus, e.centang || {}, e.bagianIds);
+    const p = sk.sumber.persen;
+    const lemahCards = new Set(sk.terlewat.map((x) => { const [b, q] = x.split("/"); return KL.cardIdFor(kasus, b, q); }));
+    (e.lanjutan || []).filter((l) => l.hasil === "belum").forEach((l) => lemahCards.add(KL.cardIdFor(kasus, l.bagianId, l.poinId)));
+    const byB = {};
+    sk.terlewat.forEach((x) => { const [b, q] = x.split("/"); (byB[b] = byB[b] || []).push(q); });
+    el.insertAdjacentHTML("beforeend", `
+      <div class="row" style="margin-bottom:10px"><a class="btn btn-ghost btn-sm" href="#/simulasi">${ICON.left}<span>Simulasi</span></a></div>
+      <div class="card">
+        <div class="row" style="gap:18px;align-items:center">
+          <div class="ring" style="--p:${p};--c:${scoreColor(p)}" role="img" aria-label="Skor ${p} persen"><div><b class="num">${p}%</b><span class="tiny muted">${sk.sumber.kena}/${sk.sumber.total} poin</span></div></div>
+          <div class="grow">
+            <div class="row" style="margin-bottom:6px"><span class="chip">${esc(kasus.stase)}</span>${(kasus.topik || []).map((t) => `<span class="chip">${esc(t)}</span>`).join("")}${kasus.noSumber ? `<span class="tiny muted">No. sumber ${esc(kasus.noSumber)}</span>` : ""}</div>
+            <h2>${esc(kasus.judul)}</h2>
+            <p class="small muted" style="margin-top:4px">${esc(fmtTgl(e.t))} · ${esc(fmtDur(e.durasi || 0))}</p>
+            ${sk.tambahan.total ? `<p class="small" style="margin-top:6px"><span class="chip chip-amber">Tambahan</span> ${sk.tambahan.kena}/${sk.tambahan.total} poin (${sk.tambahan.persen}%), tidak masuk skor utama</p>` : ""}
+          </div>
+        </div>
+        <div class="row" style="margin-top:14px">
+          ${lemahCards.size ? `<button type="button" class="btn btn-primary btn-sm" id="hafalTerlewat">${ICON.cards}<span>Hafalkan ${lemahCards.size} kartu terlewat</span></button>` : ""}
+          ${SLIDES ? `<button type="button" class="btn btn-soft btn-sm" id="slideBtn">${ICON.slides}<span>Lihat slide asli</span></button>` : ""}
+          <a class="btn btn-soft btn-sm" href="#/belajar/${kasus.id}">Buka di Belajar</a>
+          <a class="btn btn-soft btn-sm" href="#/simulasi">Ujian lagi</a>
+        </div>
+      </div>
+      <div class="card"><div class="label" style="margin-bottom:10px">Skor per bagian</div>
+        <div class="stack">${sk.perBagian.map((x) => {
+          const pp = x.total ? Math.round((x.kena / x.total) * 100) : 0;
+          const bb = kasus.bagian.find((q) => q.id === x.id);
+          return `<div><div class="row small"><span class="grow">${esc(JENIS[x.jenis] || x.jenis)} ${bb && dupJenis(kasus, bb) ? `<span class="muted">· ${esc(short(bb.tanya))}</span>` : ""} ${x.tambahan ? '<span class="chip chip-amber" style="font-size:11px">Tambahan</span>' : ""}</span><span class="num muted">${x.kena}/${x.total}</span></div><div class="bar" style="margin-top:4px"><i style="width:${pp}%;background:${scoreColor(pp)}"></i></div></div>`;
+        }).join("")}</div>
+      </div>
+      ${sk.terlewat.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Poin terlewat</div><div class="stack">${Object.keys(byB).map((bid) => {
+        const b = kasus.bagian.find((x) => x.id === bid);
+        if (!b) return "";
+        return `<div><div class="small" style="font-weight:600">${esc(JENIS[b.jenis] || b.jenis)}</div><ul class="poin">${byB[bid].map((pid) => { const pt = (b.poin || []).find((q) => q.id === pid); return pt ? `<li><span class="bullet" style="background:rgb(var(--r-500))"></span><span>${esc(pt.t)}</span></li>` : ""; }).join("")}</ul></div>`;
+      }).join("")}</div></div>` : ""}
+      ${(e.lanjutan || []).length ? `<div class="card"><div class="label" style="margin-bottom:8px">Pertanyaan lanjutan</div><ul class="poin">${e.lanjutan.map((l) => {
+        const b = kasus.bagian.find((x) => x.id === l.bagianId), pt = b && (b.poin || []).find((q) => q.id === l.poinId);
+        return pt ? `<li><span class="chip ${l.hasil === "tahu" ? "chip-green" : "chip-amber"}">${l.hasil === "tahu" ? "Tahu" : "Belum"}</span><span><b>${esc(pt.q)}</b><span class="q">${esc(pt.t)}</span></span></li>` : "";
+      }).join("")}</ul></div>` : ""}`);
+    if (lemahCards.size) $("#hafalTerlewat", el).addEventListener("click", () => { hafalCustom = [...lemahCards]; go("#/hafalan/sesi"); });
+    if (SLIDES) $("#slideBtn", el).addEventListener("click", () => openSlides(kasus));
+  }
+
+  // ----- Hafalan -----
+  let hafOpt = { caseId: "", stase: "", jenis: "" }, hafalCustom = null, hq = [], hShow = false, hDone = 0;
+  const hafCards = () => CARDS.filter((c) => S.set.kartuTambahan || !c.tambahan);
+  function hafQueue() {
+    return KL.queue(CARDS, S.srs, now(), { ...hafOpt, tambahan: !!(LENGKAP && S.set.kartuTambahan), baruPerHari: S.set.baruPerHari, baruHariIni: S.baru[KL.dayKey(now())] || 0 });
+  }
+  function vHafalan(el, arg) {
+    if (arg === "sesi") return vHafalSesi(el);
+    const q = hafQueue();
+    const nDue = q.filter((c) => S.srs[c.id]).length, nBaru = q.length - nDue;
+    const filtered = KL.queue(CARDS, {}, now(), { ...hafOpt, tambahan: !!(LENGKAP && S.set.kartuTambahan), baruPerHari: 1e9 }).length;
+    el.insertAdjacentHTML("beforeend", `
+      <div style="margin:6px 0 14px"><h1>Hafalan</h1><p class="muted" style="margin-top:4px">Satu kartu per poin bertanya; sisa poin satu bagian menjadi kartu “Sebutkan…”. Nilai: Lagi, Sulit, Bisa.</p></div>
+      <div class="card">
+        <div class="stats" style="margin-bottom:14px">
+          <div class="stat"><div class="v num">${nDue}</div><div class="small muted">jatuh tempo</div></div>
+          <div class="stat"><div class="v num">${nBaru}</div><div class="small muted">kartu baru hari ini</div></div>
+          <div class="stat"><div class="v num">${filtered}</div><div class="small muted">kartu sesuai filter</div></div>
+        </div>
+        <button type="button" class="btn btn-primary btn-lg btn-block" id="mulaiH" ${q.length ? "" : "disabled"}>${q.length ? `Mulai hafalan (${q.length} kartu)` : "Tidak ada kartu jatuh tempo"}</button>
+        <details style="margin-top:12px" ${hafOpt.caseId || hafOpt.stase || hafOpt.jenis ? "open" : ""}>
+          <summary class="small" style="cursor:pointer;font-weight:600">Filter</summary>
+          <div class="stack" style="margin-top:12px">
+            <label class="small">Kasus<select id="hKasus"><option value="">Semua kasus</option>${CASES.map((c) => `<option value="${c.id}" ${c.id === hafOpt.caseId ? "selected" : ""}>${esc(c.judul)}</option>`).join("")}</select></label>
+            <div class="filters" style="grid-template-columns:1fr 1fr">
+              <label class="small">Stase<select id="hStase"><option value="">Semua stase</option>${staseList().map((s) => `<option ${s === hafOpt.stase ? "selected" : ""}>${esc(s)}</option>`).join("")}</select></label>
+              <label class="small">Jenis poin<select id="hJenis"><option value="">Semua</option>${Object.entries(JENIS_POIN).map(([k, v]) => `<option value="${k}" ${k === hafOpt.jenis ? "selected" : ""}>${v}</option>`).join("")}</select></label>
+            </div>
+            ${LENGKAP ? `<label class="switch"><input type="checkbox" id="hTamb" ${S.set.kartuTambahan ? "checked" : ""}/> Ikutkan kartu dari bagian tambahan</label>` : ""}
+            <p class="tiny muted">Kartu baru per hari: ${S.set.baruPerHari} (ubah di Pengaturan).</p>
+          </div>
+        </details>
+      </div>`);
+    const upd = (k) => (e) => { hafOpt[k] = e.target.value; if (k === "caseId" && e.target.value) hafOpt.stase = ""; render(); };
+    $("#hKasus", el).addEventListener("change", upd("caseId"));
+    $("#hStase", el).addEventListener("change", upd("stase"));
+    $("#hJenis", el).addEventListener("change", upd("jenis"));
+    if (LENGKAP) $("#hTamb", el).addEventListener("change", (e) => { S.set.kartuTambahan = e.target.checked; S.setT = now(); save(); render(); });
+    $("#mulaiH", el).addEventListener("click", () => { hafalCustom = null; hq = q.slice(); hShow = false; hDone = 0; go("#/hafalan/sesi"); });
+  }
+  function vHafalSesi(el) {
+    if (hafalCustom) {
+      const want = new Set(hafalCustom);
+      hq = CARDS.filter((c) => want.has(c.id));
+      hafalCustom = null; hShow = false; hDone = 0;
+    }
+    const card = hq[0];
+    if (!card) {
+      el.insertAdjacentHTML("beforeend", `<div class="card" style="max-width:640px;margin:20px auto;text-align:center"><h2>${hDone ? "Selesai" : "Tidak ada kartu"}</h2><p class="muted small" style="margin-top:6px">${hDone ? `${hDone} kartu diulang di sesi ini.` : "Tidak ada kartu jatuh tempo untuk filter ini."}</p><div class="row" style="justify-content:center;margin-top:14px"><a class="btn btn-primary" href="#/hafalan">Kembali ke Hafalan</a></div></div>`);
+      return;
+    }
+    const kasus = BYID.get(card.caseId), b = kasus && kasus.bagian.find((x) => x.id === card.bagianId);
+    el.insertAdjacentHTML("beforeend", `
+      <div style="max-width:680px;margin:0 auto">
+        <div class="row" style="margin-bottom:10px"><a class="btn btn-ghost btn-sm" href="#/hafalan">${ICON.left}<span>Hafalan</span></a><span class="grow"></span><span class="tiny muted num">${hq.length} tersisa · ${hDone} selesai</span></div>
+        <div class="card">
+          <div class="row" style="margin-bottom:8px"><span class="chip">${esc(card.stase)}</span>${b ? `<span class="chip">${esc(JENIS[b.jenis] || b.jenis)}</span>` : ""}${card.jenis ? `<span class="chip chip-blue">${JENIS_POIN[card.jenis] || card.jenis}</span>` : ""}${b ? badgeTambahan(b) : ""}</div>
+          ${kasus ? `<details><summary class="small muted" style="cursor:pointer">${esc(kasus.judul)}</summary><p class="small" style="margin-top:6px">${esc(kasus.vignette)}</p></details>` : ""}
+          <p class="fc-front" style="margin-top:12px">${esc(card.front)}</p>
+          <div id="back" style="margin-top:14px">${hShow ? `<div class="reveal in"><ul class="poin">${card.back.map((t) => `<li><span class="bullet"></span><span>${esc(t)}</span></li>`).join("")}</ul>${b && b.catatan ? `<div style="margin-top:10px">${renderCatatan(b)}</div>` : ""}</div>` : ""}</div>
+        </div>
+        <div class="card">
+          ${hShow ? `<div class="fc-grade"><button type="button" class="btn btn-red" data-g="lagi">Lagi<small>10 menit</small></button><button type="button" class="btn btn-soft" data-g="sulit">Sulit<small>${ivlLabel(card, "sulit")}</small></button><button type="button" class="btn btn-green" data-g="bisa">Bisa<small>${ivlLabel(card, "bisa")}</small></button></div>`
+            : `<button type="button" class="btn btn-primary btn-block" style="min-height:52px" id="tampil">Tampilkan jawaban</button>`}
+          <p class="tiny muted" style="margin-top:8px;text-align:center">Keyboard: <kbd>Spasi</kbd> buka · <kbd>1</kbd> Lagi · <kbd>2</kbd> Sulit · <kbd>3</kbd> Bisa</p>
+        </div>
+      </div>`);
+    const tampil = () => { hShow = true; render(); };
+    const nilai = (g) => {
+      const t = now();
+      if (!S.srs[card.id]) { const k = KL.dayKey(t); S.baru[k] = (S.baru[k] || 0) + 1; }
+      S.srs[card.id] = KL.review(S.srs[card.id], g, t);
+      save();
+      hq.shift();
+      if (g === "lagi") hq.push(card);
+      else hDone += 1;
+      hShow = false;
+      render();
+    };
+    if (!hShow) $("#tampil", el).addEventListener("click", tampil);
+    $$("[data-g]", el).forEach((x) => x.addEventListener("click", () => nilai(x.dataset.g)));
+    const key = (e) => {
+      if ((e.target.closest && e.target.closest("input,textarea,select,button,summary")) || document.querySelector(".modal,.viewer")) return;
+      if (!hShow && (e.key === " " || e.key === "Enter")) { e.preventDefault(); tampil(); }
+      else if (hShow && ["1", "2", "3"].includes(e.key)) nilai(["lagi", "sulit", "bisa"][Number(e.key) - 1]);
+    };
+    document.addEventListener("keydown", key);
+    onLeave(() => document.removeEventListener("keydown", key));
+  }
+  function ivlLabel(card, g) {
+    const d = KL.review(S.srs[card.id], g, 0).ivl;
+    return d + " hari";
+  }
+
+  // ----- Mode tinjau (full mode only) -----
+  function vTinjau(el) {
+    if (!LENGKAP) { el.insertAdjacentHTML("beforeend", '<div class="card"><h2>Mode tinjau</h2><p class="small muted" style="margin-top:6px">Hanya tersedia di mode lengkap (folder data-private ada di samping situs).</p></div>'); return; }
+    const groups = CASES.map((c) => ({ c, b: c.bagian.filter(KL.isTambahanBaru) })).filter((g) => g.b.length);
+    const total = groups.reduce((a, g) => a + g.b.length, 0);
+    const done = () => groups.reduce((a, g) => a + g.b.filter((b) => S.tinjau[`${g.c.id}/${b.id}`]).length, 0);
+    el.insertAdjacentHTML("beforeend", `
+      <div style="margin:6px 0 14px"><h1>Mode tinjau</h1><p class="muted" style="margin-top:4px">Bagian tambahan yang belum ditinjau. Setujui atau tandai perlu diubah, lalu ekspor <span class="mono">tinjauan.json</span> dan jalankan <span class="mono">node tools/terapkan-tinjauan.mjs tinjauan.json</span>.</p></div>
+      <div class="card row"><span class="grow small"><b class="num" id="tDone">${done()}</b> dari <b class="num">${total}</b> bagian sudah diputuskan</span><button type="button" class="btn btn-primary btn-sm" id="ekspor">Ekspor tinjauan.json</button></div>
+      <div id="tList"></div>`);
+    const list = $("#tList", el);
+    groups.forEach((g) => {
+      list.insertAdjacentHTML("beforeend", `<h2 style="margin:20px 2px 8px">${esc(g.c.judul)} <span class="tiny muted mono">${g.c.id}</span></h2>`);
+      g.b.forEach((b) => {
+        const key = `${g.c.id}/${b.id}`;
+        const card = document.createElement("div");
+        card.className = "card";
+        list.appendChild(card);
+        const draw = () => {
+          const d = S.tinjau[key];
+          card.innerHTML = `
+            <div class="sec-h"><span class="label">${esc(JENIS[b.jenis] || b.jenis)}</span>${badgeTambahan(b)}${d ? `<span class="chip ${d.status === "setuju" ? "chip-green" : "chip-amber"}">${d.status === "setuju" ? "Disetujui" : "Perlu diubah"}</span>` : ""}</div>
+            <p class="sec-tanya">${esc(b.tanya)}</p>
+            <div class="isi" style="margin-top:8px">${renderIsi(b.isi)}</div>
+            <ul class="poin" style="margin-top:8px">${(b.poin || []).map((p) => `<li><span class="bullet"></span><span>${esc(p.t)}${p.q ? `<span class="q">${esc(p.q)}</span>` : ""}</span></li>`).join("")}</ul>
+            ${renderCatatan(b)}
+            <textarea data-c placeholder="Catatan (opsional)" style="min-height:64px;margin-top:10px">${esc((d && d.catatan) || "")}</textarea>
+            <div class="row" style="margin-top:8px"><button type="button" class="btn ${d && d.status === "setuju" ? "btn-green" : "btn-soft"} btn-sm" data-s="setuju">Setujui</button><button type="button" class="btn ${d && d.status === "ubah" ? "btn-red" : "btn-soft"} btn-sm" data-s="ubah">Tandai perlu diubah</button>${d ? '<button type="button" class="btn btn-ghost btn-sm" data-s="">Batal</button>' : ""}</div>`;
+          const ta = $("[data-c]", card);
+          $$("[data-s]", card).forEach((x) => x.addEventListener("click", () => {
+            if (x.dataset.s) S.tinjau[key] = { status: x.dataset.s, catatan: ta.value.trim(), t: now() };
+            else delete S.tinjau[key];
+            save(); draw(); $("#tDone", el).textContent = done();
+          }));
+          ta.addEventListener("change", () => { if (S.tinjau[key]) { S.tinjau[key] = { ...S.tinjau[key], catatan: ta.value.trim(), t: now() }; save(); } });
+        };
+        draw();
+      });
+    });
+    $("#ekspor", el).addEventListener("click", () => {
+      const out = KL.buildTinjauan(CASES, S.tinjau, now());
+      if (!out.items.length) { toast("Belum ada keputusan untuk diekspor."); return; }
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: "application/json" }));
+      a.download = "tinjauan.json";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+      toast(`${out.items.length} keputusan diekspor.`);
+    });
+  }
+
+  // ===== Modals =====
+  function openModal(html, { onClose } = {}) {
+    const m = document.createElement("div");
+    m.className = "modal";
+    m.innerHTML = `<div class="card panel" role="dialog" aria-modal="true">${html}</div>`;
+    const prev = document.activeElement;
+    let closed = false;
+    const close = () => {
+      if (closed) return;
+      closed = true;
+      document.removeEventListener("keydown", esc_);
+      m.classList.add("closing");
+      setTimeout(() => m.remove(), reduceMotion() ? 0 : 160);
+      if (prev && prev.focus) prev.focus();
+      onClose && onClose();
+    };
+    const esc_ = (e) => { if (e.key === "Escape") close(); };
+    m.addEventListener("click", (e) => { if (e.target === m) close(); });
+    document.addEventListener("keydown", esc_);
+    document.body.appendChild(m);
+    $$("[data-close]", m).forEach((b) => b.addEventListener("click", close));
+    const f = $("input,button:not([data-close]),select,textarea", m.firstElementChild);
+    if (f && window.matchMedia("(pointer: fine)").matches) f.focus();
+    return { el: m.firstElementChild, close };
+  }
+  const modalHead = (title, sub) => `<div class="modal-h"><div><h2>${esc(title)}</h2>${sub ? `<p class="small muted" style="margin-top:2px">${esc(sub)}</p>` : ""}</div><button type="button" class="btn btn-ghost btn-icon btn-sm" data-close aria-label="Tutup">${ICON.x}</button></div>`;
+  function confirmBox(title, body, ok, danger) {
+    return new Promise((res) => {
+      let v = false;
+      const m = openModal(`${modalHead(title)}<p class="small">${esc(body)}</p><div class="row" style="justify-content:flex-end;margin-top:16px"><button type="button" class="btn btn-soft" data-close>Batal</button><button type="button" class="btn ${danger ? "btn-red" : "btn-primary"}" id="okBtn">${esc(ok)}</button></div>`, { onClose: () => res(v) });
+      $("#okBtn", m.el).addEventListener("click", () => { v = true; m.close(); });
+    });
+  }
+
+  // ----- Settings -----
+  function openSettings() {
+    const m = openModal(`${modalHead("Pengaturan")}
+      <div class="stack">
+        <div class="row"><span class="grow small"><b>Tema</b></span><button type="button" class="btn btn-soft btn-sm" id="setTheme">${document.documentElement.classList.contains("dark") ? "Gelap" : "Terang"}</button></div>
+        ${LENGKAP ? `<label class="switch"><input type="checkbox" id="setTamb" ${tambahanOn() ? "checked" : ""}/> <span>Tampilkan bagian tambahan <span class="tiny muted">(belum ditinjau)</span></span></label>
+          <label class="switch"><input type="checkbox" id="setKartuTamb" ${S.set.kartuTambahan ? "checked" : ""}/> <span>Kartu hafalan dari bagian tambahan</span></label>` : ""}
+        <label class="row small"><span class="grow"><b>Kartu baru per hari</b></span><input type="number" id="setBaru" min="0" max="500" value="${S.set.baruPerHari}" style="width:96px" /></label>
+        ${LENGKAP ? `<a class="btn btn-soft btn-block" href="#/tinjau" id="setTinjau">Mode tinjau bagian tambahan</a>` : ""}
+        <div class="soft small"><b>Mode:</b> ${LENGKAP ? "lengkap (data privat tersedia)" : "publik"}${SLIDES ? " · slide asli tersedia" : ""}<br><b>Penyimpanan:</b> ${store.ok ? "browser ini" : "diblokir, progres tidak tersimpan"}${psyncCfg ? `<br><b>Sync pribadi:</b> ${esc(psyncStatus.text)}` : ""}<br><span class="tiny muted mono">Versi ${APP_VERSION}</span></div>
+        <div id="resetBox"><button type="button" class="btn btn-ghost btn-sm" id="reset1" style="color:rgb(var(--r-600))">Reset progres…</button></div>
+      </div>`);
+    const el = m.el;
+    $("#setTheme", el).addEventListener("click", (e) => { toggleTheme(); e.target.textContent = document.documentElement.classList.contains("dark") ? "Gelap" : "Terang"; });
+    if (LENGKAP) {
+      $("#setTamb", el).addEventListener("change", (e) => { S.set.tambahan = e.target.checked; S.setT = now(); save(); render(); });
+      $("#setKartuTamb", el).addEventListener("change", (e) => { S.set.kartuTambahan = e.target.checked; S.setT = now(); save(); render(); });
+      $("#setTinjau", el).addEventListener("click", () => m.close());
+    }
+    $("#setBaru", el).addEventListener("change", (e) => { const v = Math.max(0, Math.min(500, Math.round(Number(e.target.value) || 0))); e.target.value = v; S.set.baruPerHari = v; S.setT = now(); save(); render(); });
+    $("#reset1", el).addEventListener("click", () => {
+      $("#resetBox", el).innerHTML = `<div class="err"><p><b>Hapus semua progres?</b> Kasus dipelajari, kartu hafalan, riwayat ujian, dan keputusan tinjau di perangkat ini dihapus. Perangkat lain yang tersinkron juga ikut tereset.</p><div class="row" style="margin-top:10px"><button type="button" class="btn btn-soft btn-sm" id="reset0">Batal</button><button type="button" class="btn btn-red btn-sm" id="reset2">Ya, hapus semua progres</button></div></div>`;
+      $("#reset0", el).addEventListener("click", () => { m.close(); });
+      $("#reset2", el).addEventListener("click", () => {
+        const set = S.set, setT = S.setT;
+        S = KL.emptyState(); S.set = set; S.setT = setT; S.resetAt = now();
+        lsSet(SESI_KEY, null); ses = null;
+        save(); m.close(); render(); toast("Progres direset.");
+      });
+    });
+  }
+
+  // ----- Theme -----
+  function toggleTheme() {
+    const dark = document.documentElement.classList.toggle("dark");
+    lsSet("kompre_theme", dark ? "dark" : "light");
+    const meta = $("#themeColorMeta");
+    if (meta) meta.setAttribute("content", dark ? "#07080a" : "#f5f5f6");
+  }
+
+  // ----- Pindah Device (short code via Worker /s, link #p= + QR as fallback) -----
+  const SHORT_API = "https://recall-sync.farelldwipa.workers.dev/s";
+  const SHORT_ABC = "23456789ABCDEFGHJKMNPQRSTUVWXYZ";
+  const fmtShort = (c) => c.slice(0, 4) + "-" + c.slice(4);
+  function parseShort(raw) {
+    const m = String(raw || "").match(/[#&?]s=([A-Za-z0-9-]+)/);
+    const c = (m ? m[1] : String(raw || "").trim()).toUpperCase().replace(/[-\s]/g, "");
+    return c.length === 8 && [...c].every((ch) => SHORT_ABC.includes(ch)) ? c : null;
+  }
+  async function fetchT(url, opts = {}, ms = 8000) {
+    const ctl = typeof AbortController === "function" ? new AbortController() : null;
+    const t = ctl ? setTimeout(() => ctl.abort(), ms) : null;
+    try { return await fetch(url, { ...opts, cache: "no-store", signal: ctl ? ctl.signal : undefined }); } finally { if (t) clearTimeout(t); }
+  }
+  async function sha(s) {
+    try { const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)); return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, "0")).join(""); }
+    catch (e) { return s.length + ":" + s.slice(-64); }
+  }
+  async function getShort(long) {
+    if (!isHttp) return null;
+    const fp = await sha(long);
+    try { const c = JSON.parse(lsGet("kompre_short") || "null"); if (c && c.fp === fp && c.code && c.expires - Date.now() > 864e5) return c; } catch (e) {}
+    try {
+      const r = await fetchT(SHORT_API, { method: "POST", headers: { "Content-Type": "text/plain" }, body: long });
+      if (!r.ok) return null;
+      const j = await r.json();
+      if (!j || !parseShort(j.code)) return null;
+      const out = { fp, code: j.code, expires: j.expires || Date.now() + 7 * 864e5 };
+      lsSet("kompre_short", JSON.stringify(out));
+      return out;
+    } catch (e) { return null; }
+  }
+  async function resolveShort(code) {
+    let r;
+    try { r = await fetchT(SHORT_API + "/" + code); } catch (e) { throw new Error("offline"); }
+    if (r.status === 404) throw new Error("expired");
+    if (!r.ok) throw new Error("offline");
+    const j = await r.json().catch(() => null);
+    if (!j || typeof j.data !== "string") throw new Error("expired");
+    return j.data;
+  }
+  const baseUrl = () => location.href.split("#")[0].split("?")[0];
+  function qrSvg(text) {
+    try { const q = qrcode(0, "L"); q.addData(text); q.make(); return q.createSvgTag({ cellSize: 4, margin: 0, scalable: true }); } catch (e) { return null; }
+  }
+  function openPindah() {
+    const m = openModal(`${modalHead("Pindah Device", "Pindahkan progres ke perangkat lain tanpa login akun")}
+      <div class="soft" style="margin-bottom:12px">
+        <div class="label" style="margin-bottom:4px">1. Buat kode dari perangkat ini</div>
+        <p class="tiny muted" style="margin-bottom:10px">Scan QR dengan kamera HP, atau ketik kodenya di perangkat lain.</p>
+        <div class="row" style="align-items:flex-start;gap:14px">
+          <div id="qrBox">Membuat kode…</div>
+          <div class="grow stack" style="min-width:180px">
+            <div><div class="code" id="shortCode">…</div><p class="tiny muted" id="shortInfo"></p></div>
+            <button type="button" class="btn btn-primary btn-sm btn-block" id="shareBtn" hidden>Bagikan link</button>
+            <button type="button" class="btn btn-soft btn-sm btn-block" id="copyBtn" disabled>Salin link</button>
+          </div>
+        </div>
+      </div>
+      <div class="warn" style="margin-bottom:12px">${ICON.warn}<div>Kode berisi progres <b>saat dibuat</b> dan berlaku 7 hari. Di perangkat tujuan, progres <b>digabung</b> (yang terbaru menang), tidak ditimpa.</div></div>
+      <div class="soft">
+        <label class="label" for="impIn">2. Punya kode atau link?</label>
+        <p class="tiny muted" style="margin:4px 0 8px">Ketik kode 8 karakter (misalnya K7P2-QX9M) atau tempel link Pindah Device.</p>
+        <div class="row" style="flex-wrap:nowrap"><input type="text" id="impIn" class="mono" placeholder="Kode atau link…" autocomplete="off" autocapitalize="characters" spellcheck="false" /><button type="button" class="btn btn-green" id="impBtn">Gabungkan</button></div>
+        <p class="tiny" id="impMsg" style="margin-top:6px"></p>
+      </div>`);
+    const el = m.el;
+    let link = "";
+    (async () => {
+      const long = await encodeTransfer();
+      const longLink = baseUrl() + "#p=" + long;
+      const sh = await getShort(long);
+      if (!el.isConnected) return;
+      link = sh ? baseUrl() + "#s=" + sh.code : longLink;
+      $("#shortCode", el).textContent = sh ? fmtShort(sh.code) : "—";
+      $("#shortInfo", el).textContent = sh ? "Berlaku sampai " + new Date(sh.expires).toLocaleDateString("id-ID", { day: "numeric", month: "long" }) + "." : isHttp ? "Server kode pendek tidak terjangkau. Pakai link atau QR." : "Kode pendek butuh situs dibuka lewat http(s). Pakai link.";
+      const svg = qrSvg(link);
+      $("#qrBox", el).innerHTML = svg || "Progres terlalu besar untuk QR. Pakai kode atau link.";
+      $("#copyBtn", el).disabled = false;
+      if (navigator.share) $("#shareBtn", el).hidden = false;
+    })();
+    $("#copyBtn", el).addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(link); toast("Link disalin."); } catch (e) { window.prompt("Salin link ini:", link); }
+    });
+    $("#shareBtn", el).addEventListener("click", () => navigator.share({ title: "Progres Kompre Lisan", url: link }).catch(() => {}));
+    const imp = async () => {
+      const msg = $("#impMsg", el);
+      msg.style.color = ""; msg.textContent = "Memuat…";
+      try {
+        await importTransfer($("#impIn", el).value);
+        m.close();
+      } catch (e) { msg.style.color = "rgb(var(--r-600))"; msg.textContent = transferErr(e); }
+    };
+    $("#impBtn", el).addEventListener("click", imp);
+    $("#impIn", el).addEventListener("keydown", (e) => { if (e.key === "Enter") imp(); });
+  }
+  const transferErr = (e) => e && e.message === "offline" ? "Server kode pendek tidak terjangkau. Pastikan perangkat terhubung ke internet, lalu coba lagi."
+    : e && e.message === "expired" ? "Kode sudah kedaluwarsa (berlaku 7 hari) atau salah ketik. Buat kode baru dari perangkat yang progresnya paling baru."
+    : e && e.message === "batal" ? "Dibatalkan." : "Kode atau link tidak dikenali.";
+  const encodeTransfer = () => KL.encodeTransfer(S);
+  async function importTransfer(raw) {
+    raw = String(raw || "").trim();
+    let long = null;
+    const p = raw.match(/[#&]p=(KL[01]\.[A-Za-z0-9_-]+)/);
+    if (p) long = p[1];
+    else if (/^KL[01]\./.test(raw)) long = raw;
+    else { const c = parseShort(raw); if (!c) throw new Error("format"); long = await resolveShort(c); }
+    const inc = await KL.decodeTransfer(long);
+    const n = (o) => Object.keys(o).length;
+    const ok = await confirmBox("Gabungkan progres?", `Progres masuk: ${Object.values(inc.belajar).filter((b) => b.selesai).length} kasus dipelajari, ${n(inc.srs)} kartu, ${inc.riwayat.length} riwayat ujian. Progres di perangkat ini tetap ada; yang terbaru menang.`, "Gabungkan");
+    if (!ok) throw new Error("batal");
+    S = KL.mergeState(S, inc);
+    save(); render();
+    toast("Progres digabung.");
+  }
+
+  // ----- Private sync (hidden; type "syncdevice" in the search box) -----
+  const PSYNC_LS = "kompre_psync", PSYNC_PATH = "/kompre", PSYNC_DEFAULT = "https://recall-sync.farelldwipa.workers.dev";
+  let psyncCfg = null, psyncBusy = false, psyncAgain = false, psyncTimer = null, psyncApplying = false, psyncStatus = { kind: "off", text: "Belum diaktifkan" };
+  try { const c = JSON.parse(lsGet(PSYNC_LS) || "null"); psyncCfg = c && c.url && c.token ? c : null; } catch (e) {}
+  if (psyncCfg) psyncStatus = { kind: "idle", text: "Aktif" };
+  const psyncSave = () => lsSet(PSYNC_LS, psyncCfg ? JSON.stringify(psyncCfg) : null);
+  const canon = (v) => Array.isArray(v) ? "[" + v.map(canon).join(",") + "]" : v && typeof v === "object" ? "{" + Object.keys(v).sort().map((k) => JSON.stringify(k) + ":" + canon(v[k])).join(",") + "}" : JSON.stringify(v === undefined ? null : v);
+  function psyncSet(kind, text) { psyncStatus = { kind, text }; const s = $("#psyncStatus"); if (s) s.textContent = text; }
+  async function gz(str) {
+    const u8 = new TextEncoder().encode(str);
+    if (typeof CompressionStream === "undefined") return { body: u8, enc: "none" };
+    return { body: new Uint8Array(await new Response(new Blob([u8]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer()), enc: "gzip" };
+  }
+  async function gunz(buf, enc) {
+    let u8 = new Uint8Array(buf);
+    if (enc === "gzip") u8 = new Uint8Array(await new Response(new Blob([u8]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer());
+    return new TextDecoder().decode(u8);
+  }
+  async function psyncFetch(method, body, enc, keepalive) {
+    const ctl = new AbortController();
+    const to = setTimeout(() => ctl.abort(), 20000);
+    try {
+      const headers = { Authorization: "Bearer " + psyncCfg.token };
+      if (method === "PUT") { headers["Content-Type"] = "application/octet-stream"; headers["X-Enc"] = enc; }
+      return await fetch(psyncCfg.url + PSYNC_PATH, { method, headers, body, signal: ctl.signal, cache: "no-store", keepalive: !!keepalive && body && body.byteLength < 60000 });
+    } finally { clearTimeout(to); }
+  }
+  async function psyncRun(reason) {
+    if (!psyncCfg) return;
+    if (psyncBusy) { psyncAgain = true; return; }
+    if (route.view === "ujian") { psyncSet("wait", "Ditunda sampai ujian selesai"); return; }
+    psyncBusy = true;
+    psyncSet("busy", "Menyinkronkan…");
+    try {
+      const r = await psyncFetch("GET");
+      if (r.status === 401) throw Object.assign(new Error("Token salah."), { fatal: true });
+      if (r.status === 404) throw Object.assign(new Error("Worker belum diperbarui (path /kompre tidak dikenal)."), { fatal: true });
+      if (r.status !== 200 && r.status !== 204) throw new Error("Server membalas " + r.status);
+      let remote = null;
+      if (r.status === 200) {
+        remote = JSON.parse(await gunz(await r.arrayBuffer(), r.headers.get("X-Enc") || "none"));
+        if (!remote || remote.v !== 1) throw new Error("Format data di server tidak dikenali.");
+      }
+      const local = KL.normState(S);
+      const merged = KL.mergeState(local, remote || local);
+      const mSig = canon(merged);
+      if (mSig !== canon(local)) { psyncApplying = true; S = merged; store.save(S); psyncApplying = false; if (route.view !== "ujian") render(); }
+      if (!remote || mSig !== canon(KL.normState(remote))) {
+        const { body, enc } = await gz(JSON.stringify(merged));
+        const p = await psyncFetch("PUT", body, enc, reason === "hide");
+        if (!p.ok) throw new Error(p.status === 503 ? "Batas harian KV tercapai, coba lagi besok." : "Gagal menyimpan (" + p.status + ").");
+      }
+      psyncCfg.last = Date.now(); psyncSave();
+      psyncSet("ok", "Tersinkron " + new Date().toLocaleTimeString("id-ID", { hour: "2-digit", minute: "2-digit" }));
+    } catch (e) {
+      psyncSet("err", e && e.name === "AbortError" ? "Server tidak merespons." : e && e.fatal ? e.message : navigator.onLine === false ? "Sedang offline." : (e && e.message) || "Gagal.");
+    } finally {
+      psyncBusy = false;
+      if (psyncAgain) { psyncAgain = false; psyncSchedule(1500); }
+    }
+  }
+  function psyncSchedule(ms) { if (!psyncCfg) return; clearTimeout(psyncTimer); psyncTimer = setTimeout(() => psyncRun("change"), ms == null ? 5000 : ms); }
+  function psyncNote() { if (psyncCfg && !psyncApplying) psyncSchedule(); }
+  function openPsync() {
+    const m = openModal(`${modalHead("Sync Pribadi")}
+      <div class="soft">
+        <div class="row" style="margin-bottom:6px"><span class="label grow">Sync pribadi (opsional)</span><span class="tiny" id="psyncStatus" style="font-weight:600">${esc(psyncStatus.text)}</span></div>
+        <div id="psOff" ${psyncCfg ? "hidden" : ""}>
+          <p class="tiny muted" style="margin-bottom:10px">Khusus pemilik Worker. Setelah aktif, progres tersinkron otomatis antar perangkat (path ${PSYNC_PATH}).</p>
+          <div class="stack"><input type="text" id="psUrl" class="mono" value="${esc(PSYNC_DEFAULT)}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Alamat Worker" />
+          <input type="password" id="psTok" class="mono" placeholder="Token" autocomplete="off" spellcheck="false" aria-label="Token" />
+          <button type="button" class="btn btn-green btn-block" id="psOn">Aktifkan</button></div>
+        </div>
+        <div id="psOnBox" ${psyncCfg ? "" : "hidden"}>
+          <p class="tiny muted" style="margin-bottom:10px">Sinkron saat aplikasi dibuka, 5 detik setelah ada perubahan, dan saat tab disembunyikan. Ditunda selama ujian berjalan.</p>
+          <div class="row"><button type="button" class="btn btn-soft btn-sm" id="psNow">Sinkronkan sekarang</button><button type="button" class="btn btn-ghost btn-sm" id="psOffBtn" style="color:rgb(var(--r-600))">Matikan di perangkat ini</button></div>
+        </div>
+      </div>`);
+    const el = m.el;
+    $("#psOn", el).addEventListener("click", () => {
+      let u = $("#psUrl", el).value.trim().replace(/\/+$/, "").replace(/\/kompre$/i, "");
+      if (!/^https?:\/\//i.test(u)) u = "https://" + u;
+      const tok = $("#psTok", el).value.trim();
+      if (!tok) { psyncSet("err", "Token wajib diisi."); return; }
+      psyncCfg = { url: u, token: tok }; psyncSave();
+      $("#psOff", el).hidden = true; $("#psOnBox", el).hidden = false;
+      psyncRun("activate");
+    });
+    $("#psNow", el).addEventListener("click", () => psyncRun("manual"));
+    $("#psOffBtn", el).addEventListener("click", () => { psyncCfg = null; psyncSave(); psyncSet("off", "Belum diaktifkan"); $("#psOff", el).hidden = false; $("#psOnBox", el).hidden = true; });
+  }
+
+  // ----- Viewer: slides and images (lazy, swipe with momentum, arrows, pinch zoom, page number) -----
+  function openSlides(kasus) {
+    const [a, b] = kasus.hal || [];
+    if (!a) return;
+    const items = [];
+    for (let p = a; p <= (b || a); p++) items.push({ src: `slides-private/p${pad3(p)}.jpg`, label: `hlm. ${p}` });
+    openViewer(items, 0, "Slide asli");
+  }
+  function openViewer(items, start, title) {
+    const v = document.createElement("div");
+    v.className = "viewer";
+    v.setAttribute("role", "dialog");
+    v.setAttribute("aria-modal", "true");
+    v.innerHTML = `<div class="vbar"><button type="button" class="btn btn-soft btn-sm" data-x>${ICON.x}<span>Tutup</span></button><div class="vpage"><b>${esc(title || "Gambar")}</b> <span class="num" data-pg></span></div><button type="button" class="btn btn-soft btn-icon btn-sm" data-prev aria-label="Sebelumnya">${ICON.left}</button><button type="button" class="btn btn-soft btn-icon btn-sm" data-next aria-label="Berikutnya">${ICON.right}</button></div>
+      <div class="stage"><button type="button" class="side-arrow prev" data-prev aria-label="Sebelumnya">${ICON.left}</button><button type="button" class="side-arrow next" data-next aria-label="Berikutnya">${ICON.right}</button>
+      <div class="track">${items.map((it) => `<div class="slide"><img alt="${esc(it.label)}" draggable="false" /></div>`).join("")}</div></div>`;
+    document.body.appendChild(v);
+    document.documentElement.style.overflow = "hidden";
+    const stage = $(".stage", v), track = $(".track", v), imgs = $$(".slide img", v);
+    let idx = Math.max(0, Math.min(items.length - 1, start || 0)), W = stage.clientWidth, x = -idx * W, stopAnim = null;
+    let zs = 1, zx = 0, zy = 0;
+    const setX = (val) => { x = val; track.style.transform = `translate3d(${val}px,0,0)`; };
+    const zoomApply = () => { const im = imgs[idx]; if (im) im.style.transform = zs === 1 ? "" : `translate(${zx}px,${zy}px) scale(${zs})`; };
+    const zoomReset = () => { zs = 1; zx = 0; zy = 0; imgs.forEach((im) => (im.style.transform = "")); };
+    imgs.forEach((im) => { im.style.transformOrigin = "50% 50%"; im.addEventListener("error", () => im.replaceWith(Object.assign(document.createElement("div"), { className: "ph", textContent: "Slide tidak tersedia" }))); });
+    const load = (i) => { for (let j = i - 1; j <= i + 1; j++) if (imgs[j] && !imgs[j].getAttribute("src")) imgs[j].src = items[j].src; };
+    const label = () => { $("[data-pg]", v).textContent = `${items[idx].label} · ${idx + 1}/${items.length}`; $$("[data-prev]", v).forEach((b) => (b.disabled = idx === 0)); $$("[data-next]", v).forEach((b) => (b.disabled = idx === items.length - 1)); };
+    // Critically damped spring from the current on-screen value, carrying release velocity.
+    function springTo(target, v0) {
+      if (stopAnim) stopAnim();
+      if (reduceMotion()) { setX(target); return; }
+      const w = (2 * Math.PI) / 0.38;
+      let pos = x - target, vel = v0 || 0, last = performance.now(), raf = 0;
+      const step = (t) => {
+        const dt = Math.min(0.032, (t - last) / 1000); last = t;
+        vel += (-w * w * pos - 2 * w * vel) * dt; pos += vel * dt;
+        if (Math.abs(pos) < 0.4 && Math.abs(vel) < 4) { setX(target); stopAnim = null; return; }
+        setX(target + pos); raf = requestAnimationFrame(step);
+      };
+      raf = requestAnimationFrame(step);
+      stopAnim = () => { cancelAnimationFrame(raf); stopAnim = null; };
+    }
+    function goTo(i, v0) {
+      i = Math.max(0, Math.min(items.length - 1, i));
+      if (i !== idx) zoomReset();
+      idx = i; load(i); label(); springTo(-i * W, v0);
+    }
+    load(idx); label(); setX(x);
+    // gestures
+    const pts = new Map();
+    let drag = null, pinch = null, hist = [];
+    const rubber = (o, d) => (o * d * 0.55) / (d + 0.55 * Math.abs(o));
+    stage.addEventListener("pointerdown", (e) => {
+      if (e.target.closest("button")) return;
+      stage.setPointerCapture(e.pointerId);
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (stopAnim) stopAnim();
+      if (pts.size === 2) {
+        const [p1, p2] = [...pts.values()];
+        pinch = { d0: Math.hypot(p1.x - p2.x, p1.y - p2.y) || 1, s0: zs };
+        drag = null;
+      } else if (pts.size === 1) {
+        drag = { sx: e.clientX, sy: e.clientY, x0: x, zx0: zx, zy0: zy, dir: null };
+        hist = [{ x: e.clientX, t: e.timeStamp }];
+      }
+    });
+    stage.addEventListener("pointermove", (e) => {
+      if (!pts.has(e.pointerId)) return;
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pinch && pts.size >= 2) {
+        const [p1, p2] = [...pts.values()];
+        zs = Math.max(1, Math.min(4, pinch.s0 * (Math.hypot(p1.x - p2.x, p1.y - p2.y) / pinch.d0)));
+        if (zs === 1) { zx = 0; zy = 0; }
+        zoomApply();
+        return;
+      }
+      if (!drag) return;
+      const dx = e.clientX - drag.sx, dy = e.clientY - drag.sy;
+      if (zs > 1) { zx = drag.zx0 + dx; zy = drag.zy0 + dy; zoomApply(); return; }
+      if (!drag.dir && Math.hypot(dx, dy) > 8) drag.dir = Math.abs(dx) > Math.abs(dy) ? "h" : "v";
+      if (drag.dir !== "h") return;
+      let nx = drag.x0 + dx;
+      const min = -(items.length - 1) * W;
+      if (nx > 0) nx = rubber(nx, W);
+      else if (nx < min) nx = min - rubber(min - nx, W);
+      setX(nx);
+      hist.push({ x: e.clientX, t: e.timeStamp });
+      if (hist.length > 6) hist.shift();
+    });
+    const up = (e) => {
+      if (!pts.has(e.pointerId)) return;
+      pts.delete(e.pointerId);
+      if (pinch) { if (pts.size < 2) pinch = null; if (pts.size === 1) { const p = [...pts.values()][0]; drag = { sx: p.x, sy: p.y, x0: x, zx0: zx, zy0: zy, dir: "z" }; } return; }
+      if (!drag) return;
+      const d = drag; drag = null;
+      if (d.dir !== "h") return;
+      const a = hist[0], b = hist[hist.length - 1];
+      const vel = b && a && b.t > a.t ? ((b.x - a.x) / (b.t - a.t)) * 1000 : 0;
+      const projected = x + ((vel / 1000) * 0.998) / (1 - 0.998);
+      const target = Math.max(idx - 1, Math.min(idx + 1, Math.round(-projected / W)));
+      goTo(target, vel);
+    };
+    stage.addEventListener("pointerup", up);
+    stage.addEventListener("pointercancel", up);
+    stage.addEventListener("dblclick", () => { if (zs > 1) zoomReset(); else { zs = 2; zoomApply(); } });
+    stage.addEventListener("wheel", (e) => { if (!e.ctrlKey) return; e.preventDefault(); zs = Math.max(1, Math.min(4, zs * (e.deltaY < 0 ? 1.1 : 0.9))); if (zs === 1) { zx = 0; zy = 0; } zoomApply(); }, { passive: false });
+    $$("[data-prev]", v).forEach((b) => b.addEventListener("click", () => goTo(idx - 1, 0)));
+    $$("[data-next]", v).forEach((b) => b.addEventListener("click", () => goTo(idx + 1, 0)));
+    const onKey = (e) => { if (e.key === "Escape") close(); else if (e.key === "ArrowLeft") goTo(idx - 1, 0); else if (e.key === "ArrowRight") goTo(idx + 1, 0); };
+    const onResize = () => { W = stage.clientWidth; if (stopAnim) stopAnim(); setX(-idx * W); };
+    document.addEventListener("keydown", onKey);
+    window.addEventListener("resize", onResize);
+    const prevFocus = document.activeElement;
+    function close() {
+      if (stopAnim) stopAnim();
+      document.removeEventListener("keydown", onKey);
+      window.removeEventListener("resize", onResize);
+      document.documentElement.style.overflow = "";
+      v.remove();
+      if (prevFocus && prevFocus.focus) prevFocus.focus();
+    }
+    $("[data-x]", v).addEventListener("click", close);
+    $("[data-x]", v).focus();
+  }
+
+  // ----- Version banner (same flow as pt-study) -----
+  let lastVer = 0, verDismissed = false;
+  async function checkForUpdate(force) {
+    if (!isHttp) return;
+    const t = Date.now();
+    if (!force && t - lastVer < 60000) return;
+    lastVer = t;
+    try {
+      const r = await fetch("version.json?t=" + t, { cache: "no-store" });
+      if (!r.ok) return;
+      const d = await r.json();
+      if (d && d.version && d.version !== APP_VERSION && !verDismissed) $("#updateBanner").classList.add("show");
+    } catch (e) {}
+  }
+
+  // ===== Init =====
+  async function init() {
+    $("#verLabel").textContent = "v" + APP_VERSION;
+    $("#themeBtn").addEventListener("click", toggleTheme);
+    $("#setBtn").addEventListener("click", openSettings);
+    $("#pindahBtn").addEventListener("click", openPindah);
+    $("#updateReload").addEventListener("click", () => { const u = new URL(location.href); u.searchParams.set("r", Date.now()); location.replace(u.toString()); });
+    $("#updateClose").addEventListener("click", () => { verDismissed = true; $("#updateBanner").classList.remove("show"); });
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) { if (psyncCfg && psyncTimer) { clearTimeout(psyncTimer); psyncTimer = null; psyncRun("hide"); } }
+      else checkForUpdate();
+    });
+    await loadCases();
+    if (!CASES.length) { app.innerHTML = '<div class="err">Data kasus tidak dapat dimuat.</div>'; return; }
+    window.addEventListener("hashchange", () => { if (/^#[sp]=/.test(location.hash)) handleImportHash(); else render(); });
+    if (/^#[sp]=/.test(location.hash)) handleImportHash();
+    else render();
+    checkForUpdate(true);
+    if (psyncCfg) psyncRun("open");
+  }
+  function handleImportHash() {
+    const raw = location.hash;
+    history.replaceState(null, "", location.pathname + location.search + "#/");
+    render();
+    importTransfer(raw).catch((e) => { if (e.message !== "batal") toast(transferErr(e)); });
+  }
+  init();
+})();

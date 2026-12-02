@@ -70,7 +70,7 @@ export function muatKasus(root) {
   return { cases: window.KASUS || [], files: window.CASE_FILES || [] };
 }
 
-function keJs(kasus) {
+export function keJs(kasus) {
   const isi = [];
   const json = JSON.stringify(kasus, (k, v) => (k === "isi" ? `@@${isi.push(v) - 1}@@` : v), 1);
   const lit = (s) => "`" + s.replace(/\\/g, "\\\\").replace(/`/g, "\\`").replace(/\$\{/g, "\\${") + "`";
