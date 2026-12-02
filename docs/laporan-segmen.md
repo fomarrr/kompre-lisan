@@ -444,3 +444,23 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Penyakit utama
 <!-- /k21 -->
+
+<!-- k22 -->
+### k22: Anak laki-laki 15 bulan, diare berulang dan tampak sangat kurus
+
+40 segmen, 0 baris temuan.
+
+- **anamnesis**: Penyakit dasar · Riwayat diet
+- **pf**: Tanda klinis · Pengukuran antropometri · Interpretasi z-skor
+  - ⚠ Interpretasi z-skor dengan angka pasien tetap kunci karena pertanyaannya meminta temuan antropometri (mahasiswa yang menghitung, bukan penguji yang memberi).
+- **pp**: Indikasi laboratorium · Dehidrasi berat · Infeksi
+- **diagnosis**: Status gizi · Keluhan penyerta
+- **tatalaksana**: Langkah 1–3 · Langkah 4–6 · Langkah 7–10 · Fase dan waktunya · Kegawatan dan penyakit dasar
+- **energi**: Kebutuhan ideal menurut height age · Kebutuhan cairan · Kebutuhan energi awal · Formula dan volume · Frekuensi pemberian · Transisi · Target per fase · Pencegahan refeeding
+  - ⚠ Hitungan dengan angka pasien tetap kunci karena pertanyaannya "hitung kebutuhan energi dan cairan".
+- **mikro**: Jenis mikronutrien · Dosis vitamin A dan folat · Pemantauan
+- **edukasi** (tambahan, privat): Pemberian makan · Higiene · Kontrol, imunisasi, stimulasi
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Masalah utama
+<!-- /k22 -->

@@ -43,7 +43,25 @@
     }
    ],
    "gambar": [],
-   "catatan": "Slide hanya menyebut dua hal ini."
+   "catatan": "Slide hanya menyebut dua hal ini.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Penyakit dasar",
+     "isi": `- Elaborasi penyakit medis yang mendasari`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Riwayat diet",
+     "isi": `- Riwayat diet`,
+     "poin": [
+      "p2"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -89,7 +107,35 @@
      "ket": "Asesmen dan antropometri"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Tanda klinis",
+     "isi": `- Klinis: old man face, baggy pants, wasting, iga menonjol; terlihat sangat kurus`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Pengukuran antropometri",
+     "isi": `- Antropometri: berat menurut panjang (BB 6,5 kg, PB 75 cm)`,
+     "poin": []
+    },
+    {
+     "id": "c3",
+     "label": "Interpretasi z-skor",
+     "isi": `- BB/U di bawah −3 (severely underweight)
+- TB/U antara 0 dan −2
+- BB/TB di bawah −3 (gizi buruk)`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -120,7 +166,33 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Indikasi laboratorium",
+     "isi": `- Laboratorium bila ada indikasi`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Dehidrasi berat",
+     "isi": `- Dehidrasi berat: elektrolit dan analisis gas darah`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Infeksi",
+     "isi": `- Penanda infeksi (bila ada, berikan antibiotik)`,
+     "poin": [
+      "p3"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -146,7 +218,26 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Status gizi",
+     "isi": `- Gizi buruk (BB/TB < −3) dengan severely underweight`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Keluhan penyerta",
+     "isi": `- Datang dengan diare berulang`,
+     "poin": [
+      "p3"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -199,7 +290,48 @@
      "ket": "Fase dan langkah tata laksana"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Langkah 1–3",
+     "isi": `1. Hipoglikemia; 2. Hipotermia; 3. Dehidrasi (hari 1–2)`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Langkah 4–6",
+     "isi": `4. Elektrolit; 5. Infeksi; 6. Mikronutrien (tanpa besi di stabilisasi, dengan besi di rehabilitasi)`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Langkah 7–10",
+     "isi": `7. Pemberian makan hati-hati; 8. Tumbuh kejar; 9. Stimulasi sensorik; 10. Persiapan tindak lanjut`,
+     "poin": []
+    },
+    {
+     "id": "c4",
+     "label": "Fase dan waktunya",
+     "isi": `- Stabilisasi: hari 1–2 dan 3–7; rehabilitasi: minggu 2–6`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Kegawatan dan penyakit dasar",
+     "isi": `- Cari dan atasi kegawatan: hipotermia, hipoglikemia, dehidrasi, gangguan elektrolit; cari penyakit dasar: infeksi`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "energi",
@@ -284,7 +416,75 @@ Fase stabilisasi jangan langsung 100% kebutuhan (cegah refeeding syndrome)`,
      "ket": "Hitungan kasus dan mikronutrien"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Kebutuhan ideal menurut height age",
+     "isi": `- Height age 11 bulan; kebutuhan ideal 9,5 x 110 = 1045 ≈ 1000 kkal`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Kebutuhan cairan",
+     "isi": `- Cairan (berat aktual): 6,5 x 130 mL = 845 mL sebagai F-75`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kebutuhan energi awal",
+     "isi": `- Energi cara I: 6,5 x (80–100) = 520–650 kkal; cara II: 50–75% x 1000 = 500–750 kkal`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Formula dan volume",
+     "isi": `- F-75 = 75 kkal/100 mL (susu skim, minyak kelapa, gula): volume 693–866 mL`,
+     "poin": []
+    },
+    {
+     "id": "c5",
+     "label": "Frekuensi pemberian",
+     "isi": `- Tiap 2–3 jam sesuai toleransi: 8 x 100 mL`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Transisi",
+     "isi": `- Transisi/rehabilitasi: naikkan volume atau konsentrasi: hari 2 F-75 8 x 125 mL (154 mL/kg/hari), hari 3 F-100 8 x 125 mL`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Target per fase",
+     "isi": `| Fase | Cara I | Cara II |
+| Awal | F-75, 80–100 kkal/kg, cairan 130 mL/kg | F-75, 50–75% RDA, 130 |
+| Transisi | F-100, 100–150 kkal/kg, 150 | F-100, > 75 sampai < 100% RDA, 150 |
+| Rehabilitasi | F-100/135, 150–220 kkal/kg, protein 4–6 g/kg, 150 | F-100/135, 100% RDA, 150 |`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c8",
+     "label": "Pencegahan refeeding",
+     "isi": `Fase stabilisasi jangan langsung 100% kebutuhan (cegah refeeding syndrome)`,
+     "poin": [
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "mikro",
@@ -329,7 +529,36 @@ Fase stabilisasi jangan langsung 100% kebutuhan (cegah refeeding syndrome)`,
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Jenis mikronutrien",
+     "isi": `- Mineral mix, vitamin A, asam folat, suplementasi besi`,
+     "poin": [
+      "p1",
+      "p4"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Dosis vitamin A dan folat",
+     "isi": `- Vitamin A 200.000 IU; asam folat 5 mg hari pertama lalu 1 mg/hari`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Pemantauan",
+     "isi": `- Pantau: akseptabilitas, toleransi, kenaikan berat: 5 g/kg/hari cukup, 10 g/kg/hari memuaskan`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   }
  ]
 });
