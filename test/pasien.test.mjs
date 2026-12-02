@@ -13,21 +13,21 @@ const kasus = () => ({ id: "kx", stase: "IPD", judul: "J", vignette: "V", bagian
 const pasien = () => ({
   id: "kx", setting: "IGD", akut: true, identitas: "Tn. A, 50 tahun", keluhan: "Nyeri dada", pembuka: "Dok, dada saya sakit.",
   anamnesis: [
-    { id: "a1", grup: "RPS", tanya: "Sejak kapan?", jawab: "Sejak tadi pagi.", kunci: true, segmen: ["anamnesis/c1"] },
-    { id: "a2", grup: "Penyerta", tanya: "Sesak?", jawab: "Sedikit.", kunci: true, segmen: ["anamnesis/c2"] },
-    { id: "a3", grup: "Kebiasaan", tanya: "Suka kopi?", jawab: "Iya.", kunci: false },
+    { id: "a1", label: "Onset", aksi: "Tanyakan onset", grup: "RPS", tanya: "Sejak kapan?", jawab: "Sejak tadi pagi.", kunci: true, segmen: ["anamnesis/c1"] },
+    { id: "a2", label: "Sesak", aksi: "Tanyakan sesak", grup: "Penyerta", tanya: "Sesak?", jawab: "Sedikit.", kunci: true, segmen: ["anamnesis/c2"] },
+    { id: "a3", label: "Kopi", aksi: "Tanyakan kebiasaan minum", grup: "Kebiasaan", tanya: "Suka kopi?", jawab: "Iya.", kunci: false },
   ],
-  pf: [{ id: "f1", grup: "Umum", nama: "Tanda vital", temuan: "TD 150/90", kunci: true, segmen: ["pf/c1"] }],
+  pf: [{ id: "f1", label: "Tanda vital", aksi: "Ukur tanda vital", grup: "Umum", nama: "Tanda vital", temuan: "TD 150/90", kunci: true, segmen: ["pf/c1"] }],
   pp: [
-    { id: "ekg", tes: "EKG", tersedia: true, waktuMenit: 5, hasil: "ST elevasi II, III, aVF", kunci: true, segmen: ["pp/c1"] },
-    { id: "ct", tes: "CT scan kepala", tersedia: false, waktuMenit: 60, hasil: "Normal", kunci: false },
-    { id: "lab", tes: "Darah", tersedia: true, waktuMenit: 30, hasil: "Hb 15,7; Ht 48,1; GDP 110; HbA1c 6,0", kunci: false },
+    { id: "ekg", label: "EKG", aksi: "Pesan EKG", grup: "EKG", tes: "EKG", tersedia: true, waktuMenit: 5, hasil: "ST elevasi II, III, aVF", kunci: true, segmen: ["pp/c1"] },
+    { id: "ct", label: "CT kepala", aksi: "Pesan CT kepala", grup: "Pencitraan", tes: "CT scan kepala", tersedia: false, waktuMenit: 60, hasil: "Normal", kunci: false },
+    { id: "lab", label: "Darah", aksi: "Pesan darah", grup: "Lab", tes: "Darah", tersedia: true, waktuMenit: 30, hasil: "Hb 15,7; Ht 48,1; GDP 110; HbA1c 6,0", kunci: false },
   ],
   tindakan: [
-    { id: "o2", nama: "Oksigen", jenis: "prosedur", dosisOpsi: [], nilai: "benar", alasan: "SpO2 < 95%." },
-    { id: "asa", nama: "Aspirin", jenis: "obat", dosisOpsi: [{ teks: "160–325 mg dikunyah", benar: true }, { teks: "80 mg", benar: false }], nilai: "benar", alasan: "Antiplatelet." },
-    { id: "nsaid", nama: "Ketorolak IV", jenis: "obat", dosisOpsi: [{ teks: "30 mg", benar: false }], nilai: "berbahaya", alasan: "NSAID pada infark." },
-    { id: "vit", nama: "Vitamin B", jenis: "obat", dosisOpsi: [], nilai: "netral", alasan: "Tidak perlu." },
+    { id: "o2", label: "Oksigen", aksi: "Berikan oksigen", nama: "Oksigen", jenis: "prosedur", dosisOpsi: [], nilai: "benar", alasan: "SpO2 < 95%." },
+    { id: "asa", label: "Aspirin", aksi: "Berikan aspirin", nama: "Aspirin", jenis: "obat", dosisOpsi: [{ teks: "160–325 mg dikunyah", benar: true }, { teks: "80 mg", benar: false }], nilai: "benar", alasan: "Antiplatelet." },
+    { id: "nsaid", label: "Ketorolak", aksi: "Berikan ketorolak", nama: "Ketorolak IV", jenis: "obat", dosisOpsi: [{ teks: "30 mg", benar: false }], nilai: "berbahaya", alasan: "NSAID pada infark." },
+    { id: "vit", label: "Vitamin B", aksi: "Berikan vitamin b", nama: "Vitamin B", jenis: "obat", dosisOpsi: [], nilai: "netral", alasan: "Tidak perlu." },
   ],
   status: [
     { id: "awal", vital: { td: "150/90", nadi: 100, napas: 24, suhu: 36.8, spo2: 93 }, deskripsi: "Nyeri dada hebat.",
@@ -146,6 +146,32 @@ for (const [nama, f] of Object.entries(rusak)) {
     assert.ok(KL.cekPasien(p, kasus()).errors.length >= 1, nama);
   });
 }
+
+test("aksiPasien: a treatment that moves the patient records the new status for its response", () => {
+  const p = pasien(), s = KL.mulaiPasien(p, 0);
+  KL.aksiPasien(s, p, "tindakan", "o2");
+  assert.equal(s.tindakan[0].statusKe, undefined);
+  KL.aksiPasien(s, p, "tindakan", "asa", { dosis: 0 });
+  assert.equal(s.tindakan[1].statusKe, "membaik");
+});
+
+test("cekPasien: rows need a short label (≤ 3 words) and an action; tests need a group", () => {
+  const a = pasien(); delete a.anamnesis[0].label;
+  assert.match(KL.cekPasien(a, kasus()).errors.join(), /a1: label/);
+  const b = pasien(); b.pf[0].label = "Tanda vital lengkap sekali";
+  assert.match(KL.cekPasien(b, kasus()).errors.join(), /f1: label/);
+  const c = pasien(); c.tindakan[0].aksi = "";
+  assert.match(KL.cekPasien(c, kasus()).errors.join(), /o2: aksi/);
+  const d = pasien(); delete d.pp[0].grup;
+  assert.match(KL.cekPasien(d, kasus()).errors.join(), /ekg: grup/);
+});
+
+test("hitungJatuhTempo: due cards per case, hidden AI additions left out", () => {
+  const cards = [{ id: "k1/a/p1", caseId: "k1" }, { id: "k1/a/p2", caseId: "k1" }, { id: "k2/a/p1", caseId: "k2", tambahan: true }, { id: "k2/a/p2", caseId: "k2" }];
+  const srs = { "k1/a/p1": { due: 5, t: 1 }, "k1/a/p2": { due: 50, t: 1 }, "k2/a/p1": { due: 1, t: 1 }, "k2/a/p2": { due: 2, t: 1 } };
+  assert.deepEqual(KL.hitungJatuhTempo(cards, srs, 10, false), { k1: 1, k2: 1 });
+  assert.deepEqual(KL.hitungJatuhTempo(cards, srs, 10, true), { k1: 1, k2: 2 });
+});
 
 test("cekPasien: a chronic case without a status graph needs vitalAwal", () => {
   const p = pasien(); p.akut = false; p.status = []; p.tindakan.forEach((t) => (t.efek = undefined));

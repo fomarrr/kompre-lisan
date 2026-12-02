@@ -9,6 +9,8 @@
  "anamnesis": [
   {
    "id": "a-onset",
+   "label": "Onset, frekuensi",
+   "aksi": "Tanyakan onset dan frekuensi",
    "grup": "Keluhan utama",
    "tanya": "Sejak kapan diarenya, sehari berapa kali?",
    "jawab": "Dari dua hari lalu, Dok. Sehari sekitar lima kali.",
@@ -19,6 +21,8 @@
   },
   {
    "id": "a-feses",
+   "label": "Konsistensi feses",
+   "aksi": "Tanyakan bentuk feses",
    "grup": "Keluhan utama",
    "tanya": "BAB-nya seperti apa? Ada ampas, lendir, atau darah?",
    "jawab": "Cair tapi masih ada ampasnya, baunya busuk. Tidak ada lendir atau darah.",
@@ -29,6 +33,8 @@
   },
   {
    "id": "a-ulang",
+   "label": "Riwayat serupa",
+   "aksi": "Tanyakan riwayat serupa",
    "grup": "Keluhan utama",
    "tanya": "Pernah sakit seperti ini sebelumnya?",
    "jawab": "Tiga bulan ini sudah dua kali, Dok.",
@@ -39,6 +45,8 @@
   },
   {
    "id": "a-muntah",
+   "label": "Muntah",
+   "aksi": "Tanyakan muntah",
    "grup": "Keluhan penyerta",
    "tanya": "Muntahnya bagaimana? Isinya apa?",
    "jawab": "Tiap dikasih susu langsung muntah, isinya ya susu sama makanan tadi.",
@@ -49,6 +57,8 @@
   },
   {
    "id": "a-demam",
+   "label": "Demam",
+   "aksi": "Tanyakan demam",
    "grup": "Keluhan penyerta",
    "tanya": "Ada demam?",
    "jawab": "Agak hangat, Dok, tidak terlalu tinggi.",
@@ -59,6 +69,8 @@
   },
   {
    "id": "a-batuk",
+   "label": "Sesak, batuk",
+   "aksi": "Tanyakan sesak dan batuk",
    "grup": "Keluhan penyerta",
    "tanya": "Ada batuk pilek atau sesak?",
    "jawab": "Tidak ada sesak, Dok. Batuk pilek juga tidak.",
@@ -69,6 +81,8 @@
   },
   {
    "id": "a-minum",
+   "label": "Minum, BAK",
+   "aksi": "Tanyakan minum dan BAK terakhir",
    "grup": "Keluhan penyerta",
    "tanya": "Masih mau makan dan minum? Kapan terakhir kencing?",
    "jawab": "Minumnya malah rakus, Dok. Makan tidak mau. Kencing terakhir tiga jam lalu, sedikit.",
@@ -80,6 +94,8 @@
   },
   {
    "id": "a-obat",
+   "label": "Obat di rumah",
+   "aksi": "Tanyakan obat yang diberikan",
    "grup": "Obat",
    "tanya": "Sudah diberi obat atau cairan apa di rumah?",
    "jawab": "Cuma saya kasih teh sama garam, Dok.",
@@ -90,6 +106,8 @@
   },
   {
    "id": "a-kejang",
+   "label": "Kejang",
+   "aksi": "Tanyakan kejang",
    "grup": "Keluhan penyerta",
    "tanya": "Pernah kejang?",
    "jawab": "Tidak pernah, Dok.",
@@ -97,6 +115,8 @@
   },
   {
    "id": "a-makan",
+   "label": "Makan, air",
+   "aksi": "Tanyakan makanan dan air minum",
    "grup": "Riwayat lain",
    "tanya": "Biasanya makan apa? Air minumnya dari mana?",
    "jawab": "Masih ASI sama bubur. Air minum dari air sumur, kadang tidak dimasak.",
@@ -107,6 +127,8 @@
   },
   {
    "id": "a-rpk",
+   "label": "Keluarga diare",
+   "aksi": "Tanyakan keluarga yang diare",
    "grup": "Riwayat lain",
    "tanya": "Di rumah ada yang diare juga?",
    "jawab": "Tidak ada, Dok.",
@@ -117,6 +139,8 @@
   },
   {
    "id": "a-perinatal",
+   "label": "Perinatal, imunisasi",
+   "aksi": "Tanyakan kehamilan dan imunisasi",
    "grup": "Riwayat lain",
    "tanya": "Waktu hamil dan lahir ada masalah? Imunisasinya lengkap?",
    "jawab": "Lahir normal di bidan, cukup bulan. Imunisasi ada yang belum, Dok, campak belum.",
@@ -127,6 +151,8 @@
   },
   {
    "id": "a-kembang",
+   "label": "Tumbuh kembang",
+   "aksi": "Tanyakan perkembangan",
    "grup": "Riwayat lain",
    "tanya": "Sudah bisa jalan dan bicara?",
    "jawab": "Sudah jalan, bicara baru beberapa kata.",
@@ -137,6 +163,8 @@
   },
   {
    "id": "a-mainan",
+   "label": "Bermain",
+   "aksi": "Tanyakan kebiasaan bermain",
    "grup": "Riwayat lain",
    "tanya": "Suka main di luar rumah?",
    "jawab": "Iya, sering main di tanah sama kakaknya.",
@@ -144,6 +172,8 @@
   },
   {
    "id": "a-alergi",
+   "label": "Alergi",
+   "aksi": "Tanyakan alergi",
    "grup": "Obat",
    "tanya": "Ada alergi obat atau makanan?",
    "jawab": "Setahu saya tidak ada.",
@@ -153,6 +183,8 @@
  "pf": [
   {
    "id": "f-ku",
+   "label": "KU, TTV, antropometri",
+   "aksi": "Periksa KU, tanda vital, BB",
    "grup": "Umum",
    "nama": "Keadaan umum, tanda vital, antropometri",
    "temuan": "Gelisah, rewel. Nadi 130 x/menit, napas 32 x/menit, suhu 38,0 °C. BB 10,5 kg, PB 80 cm.",
@@ -163,6 +195,8 @@
   },
   {
    "id": "f-uub",
+   "label": "Ubun-ubun",
+   "aksi": "Periksa ubun-ubun",
    "grup": "Kepala",
    "nama": "Ubun-ubun",
    "temuan": "Ubun-ubun besar sudah menutup.",
@@ -170,6 +204,8 @@
   },
   {
    "id": "f-mata",
+   "label": "Mata",
+   "aksi": "Periksa mata",
    "grup": "Kepala",
    "nama": "Mata",
    "temuan": "Mata cekung, air mata berkurang saat menangis.",
@@ -180,6 +216,8 @@
   },
   {
    "id": "f-mulut",
+   "label": "Mulut",
+   "aksi": "Periksa mukosa mulut",
    "grup": "Kepala",
    "nama": "Mulut",
    "temuan": "Mukosa bibir dan lidah kering.",
@@ -190,6 +228,8 @@
   },
   {
    "id": "f-dada",
+   "label": "Paru, jantung",
+   "aksi": "Periksa paru dan jantung",
    "grup": "Dada",
    "nama": "Paru dan jantung",
    "temuan": "Napas vesikuler, tidak ada ronki. BJ I–II reguler, tidak ada gallop.",
@@ -200,6 +240,8 @@
   },
   {
    "id": "f-abd",
+   "label": "Abdomen, turgor",
+   "aksi": "Periksa abdomen dan turgor",
    "grup": "Abdomen",
    "nama": "Abdomen dan turgor",
    "temuan": "Datar, bising usus meningkat. Cubitan kulit perut kembali lambat.",
@@ -210,6 +252,8 @@
   },
   {
    "id": "f-eks",
+   "label": "Ekstremitas",
+   "aksi": "Periksa ekstremitas",
    "grup": "Ekstremitas",
    "nama": "Ekstremitas",
    "temuan": "Akral hangat, CRT < 2 detik.",
@@ -217,6 +261,8 @@
   },
   {
    "id": "f-bokong",
+   "label": "Bokong",
+   "aksi": "Periksa bokong dan perianal",
    "grup": "Bokong",
    "nama": "Bokong dan perianal",
    "temuan": "Eritema natum di sekitar anus, feses di popok berbau asam.",
@@ -227,6 +273,8 @@
   },
   {
    "id": "f-telinga",
+   "label": "Telinga",
+   "aksi": "Periksa telinga",
    "grup": "Kepala",
    "nama": "Telinga",
    "temuan": "Membran timpani intak, tidak hiperemis.",
@@ -236,6 +284,8 @@
  "pp": [
   {
    "id": "dpl",
+   "label": "DPL, hitung jenis",
+   "aksi": "Pesan DPL dan hitung jenis",
    "tes": "Darah perifer lengkap dan hitung jenis",
    "tersedia": true,
    "waktuMenit": 30,
@@ -243,10 +293,13 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "grup": "Lab"
   },
   {
    "id": "urin",
+   "label": "Urinalisis",
+   "aksi": "Pesan urinalisis",
    "tes": "Urinalisis",
    "tersedia": true,
    "waktuMenit": 30,
@@ -254,10 +307,13 @@
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "grup": "Lab"
   },
   {
    "id": "feses",
+   "label": "Feses lengkap",
+   "aksi": "Pesan feses lengkap",
    "tes": "Feses lengkap",
    "tersedia": true,
    "waktuMenit": 45,
@@ -265,10 +321,13 @@
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "grup": "Lab"
   },
   {
    "id": "elektrolit",
+   "label": "Elektrolit",
+   "aksi": "Pesan elektrolit",
    "tes": "Elektrolit",
    "tersedia": false,
    "waktuMenit": 60,
@@ -276,39 +335,51 @@
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "grup": "Lab"
   },
   {
    "id": "kultur",
+   "label": "Kultur feses",
+   "aksi": "Pesan kultur feses",
    "tes": "Kultur feses",
    "tersedia": false,
    "waktuMenit": 2880,
    "hasil": "Tidak tumbuh kuman patogen.",
    "kunci": false,
-   "alasan": "Tidak ada darah atau lendir; bukan indikasi kultur."
+   "alasan": "Tidak ada darah atau lendir; bukan indikasi kultur.",
+   "grup": "Lab"
   },
   {
    "id": "widal",
+   "label": "Widal",
+   "aksi": "Pesan tes Widal",
    "tes": "Tes Widal",
    "tersedia": true,
    "waktuMenit": 60,
    "hasil": "Negatif",
    "kunci": false,
-   "alasan": "Demam baru 2 hari dan klinis diare akut; Widal tidak membantu."
+   "alasan": "Demam baru 2 hari dan klinis diare akut; Widal tidak membantu.",
+   "grup": "Lab"
   },
   {
    "id": "bno",
+   "label": "Foto abdomen",
+   "aksi": "Pesan foto polos abdomen",
    "tes": "Foto polos abdomen",
    "tersedia": true,
    "waktuMenit": 30,
    "hasil": "Tidak tampak tanda obstruksi.",
    "kunci": false,
-   "alasan": "Tidak ada distensi atau tanda obstruksi."
+   "alasan": "Tidak ada distensi atau tanda obstruksi.",
+   "grup": "Pencitraan"
   }
  ],
  "tindakan": [
   {
    "id": "kaen",
+   "label": "Rehidrasi IV",
+   "aksi": "Berikan KaEN 3B",
    "nama": "Rehidrasi IV KaEN 3B",
    "jenis": "cairan",
    "dosisOpsi": [
@@ -336,6 +407,8 @@
   },
   {
    "id": "zinc",
+   "label": "Zinc",
+   "aksi": "Berikan zinc",
    "nama": "Zinc",
    "jenis": "obat",
    "dosisOpsi": [
@@ -358,10 +431,13 @@
    "alasan": "Berat > 10 kg: zinc 10 mg selama 14 hari (slide).",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "respons": "Diberikan."
   },
   {
    "id": "mpasi",
+   "label": "Nutrisi",
+   "aksi": "Lanjutkan ASI dan MPASI",
    "nama": "Lanjutkan ASI dan MPASI, sedikit tapi sering",
    "jenis": "prosedur",
    "dosisOpsi": [],
@@ -369,55 +445,74 @@
    "alasan": "Nutrisi tetap diberikan (slide).",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "respons": "Ibu mulai menyusui lagi."
   },
   {
    "id": "loperamid",
+   "label": "Loperamid",
+   "aksi": "Berikan loperamid",
    "nama": "Loperamid",
    "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "berbahaya",
-   "alasan": "Antimotilitas dikontraindikasikan pada anak di bawah 2 tahun: risiko ileus dan depresi SSP."
+   "alasan": "Antimotilitas dikontraindikasikan pada anak di bawah 2 tahun: risiko ileus dan depresi SSP.",
+   "respons": "Diberikan."
   },
   {
    "id": "kotri",
+   "label": "Kotrimoksazol",
+   "aksi": "Berikan kotrimoksazol",
    "nama": "Kotrimoksazol",
    "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "salah",
-   "alasan": "Anak ini tidak perlu antibiotik: tidak ada darah, kolera, atau faktor risiko (slide)."
+   "alasan": "Anak ini tidak perlu antibiotik: tidak ada darah, kolera, atau faktor risiko (slide).",
+   "respons": "Diberikan."
   },
   {
    "id": "metro",
+   "label": "Metronidazol",
+   "aksi": "Berikan metronidazol",
    "nama": "Metronidazol",
    "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "salah",
-   "alasan": "Tidak ada trofozoit E. histolytica atau Giardia; diare belum 14 hari (slide)."
+   "alasan": "Tidak ada trofozoit E. histolytica atau Giardia; diare belum 14 hari (slide).",
+   "respons": "Diberikan."
   },
   {
    "id": "puasa",
+   "label": "Puasakan",
+   "aksi": "Puasakan anak",
    "nama": "Puasakan anak sampai diare berhenti",
    "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "salah",
-   "alasan": "Nutrisi harus dilanjutkan; puasa memperlambat pemulihan mukosa."
+   "alasan": "Nutrisi harus dilanjutkan; puasa memperlambat pemulihan mukosa.",
+   "respons": "Anak rewel dan haus."
   },
   {
    "id": "probiotik",
+   "label": "Probiotik",
+   "aksi": "Berikan probiotik",
    "nama": "Probiotik",
    "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "netral",
-   "alasan": "Tidak ada di kunci slide; tidak mengganti rehidrasi dan zinc."
+   "alasan": "Tidak ada di kunci slide; tidak mengganti rehidrasi dan zinc.",
+   "respons": "Diberikan."
   },
   {
    "id": "parasetamol",
+   "label": "Parasetamol",
+   "aksi": "Berikan parasetamol",
    "nama": "Parasetamol sirup",
    "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "netral",
-   "alasan": "Boleh untuk demam, tetapi bukan prinsip utama tata laksana diare."
+   "alasan": "Boleh untuk demam, tetapi bukan prinsip utama tata laksana diare.",
+   "respons": "Suhu turun sedikit."
   }
  ],
  "status": [

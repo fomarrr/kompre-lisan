@@ -319,6 +319,13 @@
     return [...due, ...baru];
   }
 
+  // Due cards per case (for the per-case flashcard badge)
+  function hitungJatuhTempo(cards, srs, t, tambahan) {
+    const out = {};
+    for (const c of cards) if ((tambahan || !c.tambahan) && srs[c.id] && num(srs[c.id].due) <= t) out[c.caseId] = (out[c.caseId] || 0) + 1;
+    return out;
+  }
+
   // Put a card in today's queue without grading it
   function jatuhTempo(st, now) {
     return { ...(isObj(st) ? st : { ivl: 0, ease: 2.5, n: 0, lapses: 0 }), due: now, t: now };
@@ -526,8 +533,13 @@
     } else if (jenis === "tindakan") {
       if (diberi(ses, id)) return ses;
       ses.jam += BIAYA_PASIEN.tindakan;
-      const d = Number.isInteger(extra.dosis) ? extra.dosis : -1;
-      ses.tindakan.push({ id, dosis: d, t: ses.jam });
+      const d = Number.isInteger(extra.dosis) ? extra.dosis : -1, sebelum = ses.status;
+      const entri = { id, dosis: d, t: ses.jam };
+      ses.tindakan.push(entri);
+      evaluasiStatus(ses, p);
+      // the row shows how the patient responded: the new status when this treatment moved it
+      if (ses.status !== sebelum) entri.statusKe = ses.status;
+      return ses;
     }
     evaluasiStatus(ses, p);
     return ses;
@@ -656,6 +668,13 @@
     for (const x of p.edukasi || []) for (const s of x.segmen || []) if (!segAda.has(s)) e(`${x.id}: segmen tak dikenal: ${s}`);
     for (const b of kasus.bagian || []) if (["anamnesis", "pf", "pp"].includes(b.jenis))
       for (const k of b.komponen || []) if (!terpetakan.has(`${b.id}/${k.id}`)) e(`segmen kunci tak terwakili item kunci: ${b.id}/${k.id} (${k.label})`);
+    // every row shows a short label (1–3 words) and an action text
+    for (const x of [...(p.anamnesis || []), ...(p.pf || []), ...(p.pp || []), ...(p.tindakan || [])]) {
+      const kata = String(x.label || "").trim().split(/\s+/).filter(Boolean).length;
+      if (kata < 1 || kata > 3) e(`${x.id}: label harus 1–3 kata`);
+      if (!String(x.aksi || "").trim()) e(`${x.id}: aksi kosong`);
+    }
+    for (const x of p.pp || []) if (!String(x.grup || "").trim()) e(`${x.id}: grup penunjang kosong`);
     for (const x of p.anamnesis || []) if (!x.tanya || !x.jawab || !x.grup) e(`${x.id}: anamnesis butuh grup, tanya, jawab`);
     for (const x of p.pf || []) if (!x.nama || !x.temuan || !x.grup) e(`${x.id}: pf butuh grup, nama, temuan`);
     for (const x of p.pp || []) {
@@ -898,7 +917,7 @@
     siapSimulasi, bagianUjian, antreanStase, ambilAntrean, lanjutanBagian, biayaSegmen, fmtJam, fmtBiaya, isiSegmen, tambahWaktu, jamBagian, jamTotal,
     bukaSegmen, cekSegmen, sudahCek, statusSegmen, belumDikerjakan, nilaiSegmen, ringkasVignette,
     emptyState, normState, mergeState, bersihkanProgres, jalankanMigrasi,
-    BIAYA_PASIEN, mulaiPasien, aksiPasien, majuJam, evaluasiStatus, vitalPasien, statusPasien, hasilPP, cocokDiagnosis, skorPasien, labBertentangan, cekPasien, createStore, dayKey, encodeTransfer, decodeTransfer,
+    hitungJatuhTempo, BIAYA_PASIEN, mulaiPasien, aksiPasien, majuJam, evaluasiStatus, vitalPasien, statusPasien, hasilPP, cocokDiagnosis, skorPasien, labBertentangan, cekPasien, createStore, dayKey, encodeTransfer, decodeTransfer,
     utcDay, syncTotal, bumpSync, syncPlan,
     createDictation,
   };

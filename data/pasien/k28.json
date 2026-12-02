@@ -9,6 +9,8 @@
  "anamnesis": [
   {
    "id": "a-onset",
+   "label": "Onset, lateralitas",
+   "aksi": "Tanyakan onset dan mata yang sakit",
    "grup": "Keluhan utama",
    "tanya": "Sejak kapan? Terus-menerus atau hilang timbul? Satu atau dua mata?",
    "jawab": "Sejak kemarin malam, Dok, terus-menerus. Cuma mata kiri.",
@@ -19,6 +21,8 @@
   },
   {
    "id": "a-merah",
+   "label": "Merah, visus",
+   "aksi": "Tanyakan merah dan penglihatan",
    "grup": "Keluhan utama",
    "tanya": "Merahnya seluruh mata? Pandangan turun mendadak? Ada lingkaran pelangi di sekitar lampu?",
    "jawab": "Merah semua yang kiri. Kaburnya mendadak, Dok, kayak berkabut. Lampu kelihatan ada lingkaran warna-warni.",
@@ -29,6 +33,8 @@
   },
   {
    "id": "a-nyeri",
+   "label": "Karakter nyeri",
+   "aksi": "Tanyakan sifat nyeri",
    "grup": "Keluhan utama",
    "tanya": "Nyerinya seperti apa, menjalar ke mana?",
    "jawab": "Seperti dibor, Dok, sampai ke kepala sebelah kiri.",
@@ -39,6 +45,8 @@
   },
   {
    "id": "a-demam",
+   "label": "Demam",
+   "aksi": "Tanyakan demam",
    "grup": "Keluhan penyerta",
    "tanya": "Ada demam?",
    "jawab": "Tidak ada, Dok.",
@@ -46,6 +54,8 @@
   },
   {
    "id": "a-mual",
+   "label": "Gejala penyerta",
+   "aksi": "Tanyakan mual, silau, kotoran",
    "grup": "Keluhan penyerta",
    "tanya": "Ada mual atau muntah? Silau? Keluar kotoran mata atau gatal?",
    "jawab": "Mual, sudah muntah dua kali. Silau juga. Tidak ada kotoran, tidak gatal.",
@@ -56,6 +66,8 @@
   },
   {
    "id": "a-trauma",
+   "label": "Riwayat mata",
+   "aksi": "Tanyakan trauma, operasi, kacamata",
    "grup": "Riwayat mata",
    "tanya": "Pernah kelilipan, trauma, atau operasi mata? Pakai lensa kontak atau kacamata?",
    "jawab": "Tidak pernah kelilipan atau operasi. Tidak pakai lensa kontak. Kacamata baca plus dua setengah.",
@@ -67,6 +79,8 @@
   },
   {
    "id": "a-gigi",
+   "label": "Gigi, sinus",
+   "aksi": "Tanyakan sakit gigi atau sinus",
    "grup": "Keluhan penyerta",
    "tanya": "Ada sakit gigi atau sinusitis?",
    "jawab": "Tidak ada, Dok.",
@@ -74,6 +88,8 @@
   },
   {
    "id": "a-pencetus",
+   "label": "Pencetus",
+   "aksi": "Tanyakan aktivitas sebelum sakit",
    "grup": "Pencetus",
    "tanya": "Sebelum sakit habis melakukan apa? Ada pakai tetes mata atau obat baru?",
    "jawab": "Habis nonton film di bioskop, Dok, gelap lama. Tidak pakai tetes atau obat baru.",
@@ -84,6 +100,8 @@
   },
   {
    "id": "a-rpd",
+   "label": "RPD, obat",
+   "aksi": "Tanyakan penyakit dan obat",
    "grup": "Riwayat penyakit dan obat",
    "tanya": "Ada darah tinggi, kencing manis, alergi? Rutin minum obat apa?",
    "jawab": "Darah tinggi, minum amlodipin. Gula tidak ada. Alergi tidak ada.",
@@ -94,6 +112,8 @@
   },
   {
    "id": "a-rpk",
+   "label": "RPK",
+   "aksi": "Tanyakan penyakit mata keluarga",
    "grup": "Riwayat keluarga",
    "tanya": "Di keluarga ada yang sakit mata seperti ini atau glaukoma?",
    "jawab": "Ibu saya dulu katanya ada tekanan bola mata tinggi.",
@@ -105,6 +125,8 @@
   },
   {
    "id": "a-sosial",
+   "label": "Pekerjaan",
+   "aksi": "Tanyakan pekerjaan",
    "grup": "Sosial",
    "tanya": "Bekerja sebagai apa?",
    "jawab": "Guru SD, Dok.",
@@ -115,6 +137,8 @@
   },
   {
    "id": "a-hp",
+   "label": "Begadang",
+   "aksi": "Tanyakan kebiasaan begadang",
    "grup": "Sosial",
    "tanya": "Sering begadang main HP?",
    "jawab": "Kadang-kadang, Dok.",
@@ -124,6 +148,8 @@
  "pf": [
   {
    "id": "f-ku",
+   "label": "KU dan TTV",
+   "aksi": "Periksa KU dan tanda vital",
    "grup": "Umum",
    "nama": "Keadaan umum dan tanda vital",
    "temuan": "Tampak kesakitan, kompos mentis. TD 150/90 mmHg, nadi 96 x/menit, napas 20 x/menit, suhu 36,7 °C. BB 60 kg.",
@@ -134,6 +160,8 @@
   },
   {
    "id": "f-visus",
+   "label": "Visus",
+   "aksi": "Periksa visus",
    "grup": "Mata",
    "nama": "Visus",
    "temuan": "OD 6/6. OS 1/60, tidak membaik dengan pinhole.",
@@ -144,6 +172,8 @@
   },
   {
    "id": "f-tio",
+   "label": "TIO",
+   "aksi": "Ukur tekanan intraokular",
    "grup": "Mata",
    "nama": "Tekanan intraokular (tonometri dengan propakain 0,5%)",
    "temuan": "OD 16 mmHg. OS 58 mmHg.",
@@ -154,6 +184,8 @@
   },
   {
    "id": "f-lp",
+   "label": "Lapang pandang",
+   "aksi": "Periksa lapang pandang",
    "grup": "Mata",
    "nama": "Lapang pandang (konfrontasi)",
    "temuan": "OS menyempit; OD normal.",
@@ -164,6 +196,8 @@
   },
   {
    "id": "f-konj",
+   "label": "Palpebra, konjungtiva",
+   "aksi": "Periksa palpebra dan konjungtiva",
    "grup": "Mata",
    "nama": "Palpebra dan konjungtiva",
    "temuan": "OS palpebra edema, konjungtiva hiperemis, kemosis, injeksi siliar.",
@@ -174,6 +208,8 @@
   },
   {
    "id": "f-ka",
+   "label": "Segmen anterior",
+   "aksi": "Periksa kornea, BMD, iris, pupil",
    "grup": "Mata",
    "nama": "Kornea, bilik mata depan, iris, pupil",
    "temuan": "OS kornea edema dan keruh, BMD dangkal, pupil middilatasi lonjong, refleks cahaya negatif. OD dalam batas normal.",
@@ -184,6 +220,8 @@
   },
   {
    "id": "f-fundus",
+   "label": "Funduskopi",
+   "aksi": "Lakukan funduskopi",
    "grup": "Mata",
    "nama": "Funduskopi",
    "temuan": "OS kabur karena edema kornea; samar tampak CDR membesar (0,7). OD CDR 0,3.",
@@ -195,6 +233,8 @@
   },
   {
    "id": "f-banding",
+   "label": "Tanda pembeda",
+   "aksi": "Cari tanda keratitis, uveitis, endoftalmitis",
    "grup": "Mata",
    "nama": "Tanda pembeda (sel-flare, sinekia, infiltrat, hipopion)",
    "temuan": "Tidak tampak infiltrat atau ulkus kornea, tidak ada hipopion, refleks fundus ada. Sinekia posterior tidak tampak.",
@@ -209,6 +249,8 @@
   },
   {
    "id": "f-thx",
+   "label": "Paru, jantung",
+   "aksi": "Periksa paru dan jantung",
    "grup": "Umum",
    "nama": "Paru dan jantung",
    "temuan": "Dalam batas normal.",
@@ -218,6 +260,8 @@
  "pp": [
   {
    "id": "fundus",
+   "label": "Funduskopi",
+   "aksi": "Lakukan funduskopi oftalmoskop",
    "tes": "Funduskopi (oftalmoskop)",
    "tersedia": true,
    "waktuMenit": 10,
@@ -225,10 +269,13 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "grup": "Mata"
   },
   {
    "id": "slit",
+   "label": "Slit lamp",
+   "aksi": "Rujuk untuk slit lamp",
    "tes": "Slit lamp",
    "tersedia": false,
    "waktuMenit": 30,
@@ -236,10 +283,13 @@
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "grup": "Mata"
   },
   {
    "id": "gonio",
+   "label": "Gonioskopi",
+   "aksi": "Rujuk untuk gonioskopi",
    "tes": "Gonioskopi",
    "tersedia": false,
    "waktuMenit": 30,
@@ -247,48 +297,63 @@
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "grup": "Mata"
   },
   {
    "id": "fluo",
+   "label": "Fluoresein",
+   "aksi": "Lakukan uji fluoresein",
    "tes": "Uji fluoresein",
    "tersedia": true,
    "waktuMenit": 10,
    "hasil": "Tidak ada defek epitel.",
    "kunci": false,
-   "alasan": "Tidak ada tanda keratitis (tanpa infiltrat, ulkus, atau riwayat lensa kontak)."
+   "alasan": "Tidak ada tanda keratitis (tanpa infiltrat, ulkus, atau riwayat lensa kontak).",
+   "grup": "Mata"
   },
   {
    "id": "ana",
+   "label": "ANA, RF, sifilis",
+   "aksi": "Pesan ANA, RF, serologi",
    "tes": "ANA, RF, serologi sifilis",
    "tersedia": true,
    "waktuMenit": 1440,
    "hasil": "Negatif.",
    "kunci": false,
-   "alasan": "Tidak ada tanda uveitis; pemeriksaan ini hanya bila curiga uveitis."
+   "alasan": "Tidak ada tanda uveitis; pemeriksaan ini hanya bila curiga uveitis.",
+   "grup": "Lab"
   },
   {
    "id": "ct",
+   "label": "CT kepala",
+   "aksi": "Pesan CT scan kepala",
    "tes": "CT scan kepala",
    "tersedia": true,
    "waktuMenit": 60,
    "hasil": "Tidak tampak kelainan.",
    "kunci": false,
-   "alasan": "Nyeri kepala berasal dari TIO tinggi; tidak ada defisit neurologis."
+   "alasan": "Nyeri kepala berasal dari TIO tinggi; tidak ada defisit neurologis.",
+   "grup": "Pencitraan"
   },
   {
    "id": "gds",
+   "label": "GDS",
+   "aksi": "Pesan gula darah sewaktu",
    "tes": "Gula darah sewaktu",
    "tersedia": true,
    "waktuMenit": 10,
    "hasil": "GDS 118 mg/dL",
    "kunci": false,
-   "alasan": "Tidak mengubah tata laksana akut; boleh sebelum manitol tetapi tidak wajib."
+   "alasan": "Tidak mengubah tata laksana akut; boleh sebelum manitol tetapi tidak wajib.",
+   "grup": "Lab"
   }
  ],
  "tindakan": [
   {
    "id": "aseta",
+   "label": "Asetazolamid",
+   "aksi": "Berikan asetazolamid",
    "nama": "Asetazolamid IV",
    "jenis": "obat",
    "dosisOpsi": [
@@ -312,10 +377,13 @@
    "alasan": "Penghambat karbonik anhidrase menurunkan produksi akueous; target TIO < 21 (slide).",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "respons": "Diberikan."
   },
   {
    "id": "kcl",
+   "label": "KCl",
+   "aksi": "Berikan KCl",
    "nama": "KCl oral",
    "jenis": "obat",
    "dosisOpsi": [
@@ -334,10 +402,13 @@
    "alasan": "Mencegah hipokalemia akibat asetazolamid (slide).",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "respons": "Diberikan."
   },
   {
    "id": "timolol",
+   "label": "Timolol",
+   "aksi": "Berikan timolol tetes",
    "nama": "Timolol tetes",
    "jenis": "obat",
    "dosisOpsi": [
@@ -360,10 +431,13 @@
    "alasan": "Menurunkan produksi akueous (slide).",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "respons": "Diteteskan."
   },
   {
    "id": "pilo",
+   "label": "Pilokarpin",
+   "aksi": "Berikan pilokarpin tetes",
    "nama": "Pilokarpin tetes",
    "jenis": "obat",
    "dosisOpsi": [
@@ -387,10 +461,13 @@
    "alasan": "Menambah outflow, diberikan 30–60 menit kemudian setelah TIO < 40 (slide).",
    "segmen": [
     "tatalaksana/c3"
-   ]
+   ],
+   "respons": "Diteteskan."
   },
   {
    "id": "manitol",
+   "label": "Manitol",
+   "aksi": "Berikan manitol IV",
    "nama": "Manitol 20% IV",
    "jenis": "cairan",
    "dosisOpsi": [
@@ -414,10 +491,13 @@
    "alasan": "TIO > 40–50 mmHg (OS 58): agen hiperosmotik (slide).",
    "segmen": [
     "tatalaksana/c4"
-   ]
+   ],
+   "respons": "Infus berjalan."
   },
   {
    "id": "deksa",
+   "label": "Deksametason tetes",
+   "aksi": "Berikan deksametason tetes",
    "nama": "Deksametason tetes mata",
    "jenis": "obat",
    "dosisOpsi": [
@@ -436,10 +516,13 @@
    "alasan": "Antiinflamasi tetes 3–4x/hari (slide).",
    "segmen": [
     "tatalaksana/c5"
-   ]
+   ],
+   "respons": "Diteteskan."
   },
   {
    "id": "suportif",
+   "label": "Analgetik, antiemetik",
+   "aksi": "Berikan analgetik dan antiemetik",
    "nama": "Analgetik dan antiemetik",
    "jenis": "obat",
    "dosisOpsi": [],
@@ -447,31 +530,41 @@
    "alasan": "Suportif: analgetik, antiemetik, batasi cairan (slide).",
    "segmen": [
     "tatalaksana/c6"
-   ]
+   ],
+   "respons": "Mual dan nyeri berkurang sedikit."
   },
   {
    "id": "tropik",
+   "label": "Tropikamid",
+   "aksi": "Teteskan tropikamid",
    "nama": "Tropikamid tetes untuk melebarkan pupil",
    "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "berbahaya",
-   "alasan": "Midriatikum memperberat penutupan sudut dan menaikkan TIO pada glaukoma sudut tertutup (pencetus di slide)."
+   "alasan": "Midriatikum memperberat penutupan sudut dan menaikkan TIO pada glaukoma sudut tertutup (pencetus di slide).",
+   "respons": "Nyeri bertambah berat."
   },
   {
    "id": "antibiotik",
+   "label": "Tetes antibiotik",
+   "aksi": "Berikan tetes antibiotik",
    "nama": "Tetes antibiotik saja",
    "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "salah",
-   "alasan": "Bukan infeksi; tidak menurunkan TIO."
+   "alasan": "Bukan infeksi; tidak menurunkan TIO.",
+   "respons": "Tidak ada perubahan."
   },
   {
    "id": "kompres",
+   "label": "Kompres hangat",
+   "aksi": "Kompres hangat",
    "nama": "Kompres hangat",
    "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "netral",
-   "alasan": "Tidak menurunkan TIO; bukan prioritas."
+   "alasan": "Tidak menurunkan TIO; bukan prioritas.",
+   "respons": "Tidak ada perubahan."
   }
  ],
  "status": [

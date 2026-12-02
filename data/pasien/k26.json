@@ -9,6 +9,8 @@
  "anamnesis": [
   {
    "id": "a-paparan",
+   "label": "Paparan, onset",
+   "aksi": "Tanyakan paparan dan awal gejala",
    "grup": "Keluhan utama",
    "tanya": "Makan apa dan kapan? Gejalanya mulai bagaimana?",
    "jawab": "Makan udang goreng di acara keluarga, setengah jam lalu. Lalu gatal, bentol-bentol, mata dan bibir bengkak.",
@@ -19,6 +21,8 @@
   },
   {
    "id": "a-serangga",
+   "label": "Pencetus lain",
+   "aksi": "Tanyakan serangga atau obat",
    "grup": "Keluhan utama",
    "tanya": "Ada digigit serangga atau minum obat sebelum bengkak?",
    "jawab": "Tidak ada, Dok. Cuma makan udang.",
@@ -30,6 +34,8 @@
   },
   {
    "id": "a-organ",
+   "label": "Gejala organ",
+   "aksi": "Tanyakan serak, sesak, pingsan, muntah",
    "grup": "Keluhan penyerta",
    "tanya": "Suaranya serak? Sesak? Pernah pingsan, muntah, atau sakit perut?",
    "jawab": "Suaranya biasa. Agak sesak, tadi lemas seperti mau pingsan. Tidak muntah.",
@@ -40,6 +46,8 @@
   },
   {
    "id": "a-demam",
+   "label": "Demam",
+   "aksi": "Tanyakan demam",
    "grup": "Keluhan penyerta",
    "tanya": "Ada demam beberapa hari ini?",
    "jawab": "Tidak ada, Dok.",
@@ -47,6 +55,8 @@
   },
   {
    "id": "a-bak",
+   "label": "Kencing",
+   "aksi": "Tanyakan kencing",
    "grup": "Keluhan penyerta",
    "tanya": "Kencingnya berkurang atau berbusa akhir-akhir ini?",
    "jawab": "Tidak, Dok, biasa saja.",
@@ -54,6 +64,8 @@
   },
   {
    "id": "a-alergi",
+   "label": "Riwayat alergi",
+   "aksi": "Tanyakan alergi dan asma",
    "grup": "Riwayat penyakit dahulu",
    "tanya": "Pernah alergi, asma, atau kejadian seperti ini sebelumnya?",
    "jawab": "Dulu pernah gatal-gatal setelah makan kepiting, tapi tidak separah ini. Asma tidak ada.",
@@ -64,6 +76,8 @@
   },
   {
    "id": "a-imun",
+   "label": "Imunisasi",
+   "aksi": "Tanyakan imunisasi",
    "grup": "Riwayat penyakit dahulu",
    "tanya": "Imunisasinya lengkap?",
    "jawab": "Lengkap, Dok.",
@@ -71,6 +85,8 @@
   },
   {
    "id": "a-obat",
+   "label": "Obat, keluarga",
+   "aksi": "Tanyakan obat dan riwayat keluarga",
    "grup": "Obat dan keluarga",
    "tanya": "Sudah diberi obat apa? Ada keluarga yang alergi atau asma?",
    "jawab": "Belum dikasih apa-apa, langsung kami bawa ke sini. Ayahnya alergi makanan laut.",
@@ -81,6 +97,8 @@
   },
   {
    "id": "a-sekolah",
+   "label": "Sekolah",
+   "aksi": "Tanyakan sekolah dan jajan",
    "grup": "Sosial",
    "tanya": "Kelas berapa dan sering jajan di sekolah?",
    "jawab": "Kelas 2 SD, Dok. Jajan di kantin sekolah.",
@@ -90,6 +108,8 @@
  "pf": [
   {
    "id": "f-pat",
+   "label": "PAT",
+   "aksi": "Nilai pediatric assessment triangle",
    "grup": "Penilaian awal",
    "nama": "Penilaian awal (PAT)",
    "temuan": "Appearance: sadar, gelisah, menangis, suara tidak serak. Work of breathing: napas cepat, retraksi ringan, tidak ada stridor atau mengi. Circulation: kulit pucat, mottling di tungkai.",
@@ -102,6 +122,8 @@
   },
   {
    "id": "f-a",
+   "label": "Airway",
+   "aksi": "Nilai airway",
    "grup": "Survei primer",
    "nama": "Airway",
    "temuan": "Jalan napas bebas, tidak serak, tidak ada stridor. Bibir bengkak.",
@@ -112,6 +134,8 @@
   },
   {
    "id": "f-b",
+   "label": "Breathing",
+   "aksi": "Nilai breathing",
    "grup": "Survei primer",
    "nama": "Breathing",
    "temuan": "Napas 30 x/menit, retraksi ringan, vesikuler tanpa mengi, SpO2 94%.",
@@ -122,6 +146,8 @@
   },
   {
    "id": "f-c",
+   "label": "Circulation",
+   "aksi": "Nilai circulation",
    "grup": "Survei primer",
    "nama": "Circulation",
    "temuan": "TD 90/60, nadi 120, napas 30. Nadi teraba lemah, akral dingin, CRT 3 detik.",
@@ -132,6 +158,8 @@
   },
   {
    "id": "f-bb",
+   "label": "Berat badan",
+   "aksi": "Timbang berat badan",
    "grup": "Umum",
    "nama": "Berat badan",
    "temuan": "BB 25 kg.",
@@ -143,6 +171,8 @@
   },
   {
    "id": "f-kulit",
+   "label": "Kulit",
+   "aksi": "Periksa kulit",
    "grup": "Kulit",
    "nama": "Kulit",
    "temuan": "Urtikaria luas di badan dan ekstremitas; angioedema kelopak mata dan bibir.",
@@ -154,6 +184,8 @@
   },
   {
    "id": "f-abd",
+   "label": "Abdomen",
+   "aksi": "Periksa abdomen",
    "grup": "Abdomen",
    "nama": "Abdomen",
    "temuan": "Datar, supel, bising usus normal.",
@@ -161,6 +193,8 @@
   },
   {
    "id": "f-edema",
+   "label": "Edema tungkai",
+   "aksi": "Periksa edema tungkai",
    "grup": "Ekstremitas",
    "nama": "Edema tungkai",
    "temuan": "Tidak ada edema pitting di tungkai.",
@@ -170,6 +204,8 @@
  "pp": [
   {
    "id": "spt",
+   "label": "Skin prick test",
+   "aksi": "Rujuk untuk skin prick test",
    "tes": "Skin prick test (rujuk Sp. kulit)",
    "tersedia": false,
    "waktuMenit": 60,
@@ -177,10 +213,13 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "grup": "Alergi"
   },
   {
    "id": "ige",
+   "label": "IgE spesifik",
+   "aksi": "Rujuk untuk IgE spesifik",
    "tes": "IgE spesifik",
    "tersedia": false,
    "waktuMenit": 1440,
@@ -188,39 +227,51 @@
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "grup": "Alergi"
   },
   {
    "id": "dpl",
+   "label": "DPL",
+   "aksi": "Pesan darah perifer lengkap",
    "tes": "Darah perifer lengkap",
    "tersedia": true,
    "waktuMenit": 30,
    "hasil": "Hb 12,4; Ht 37; leukosit 9.800; eosinofil 6%; trombosit 290.000",
    "kunci": false,
-   "alasan": "Tidak mengubah tata laksana akut; epinefrin tidak boleh ditunda."
+   "alasan": "Tidak mengubah tata laksana akut; epinefrin tidak boleh ditunda.",
+   "grup": "Lab"
   },
   {
    "id": "triptase",
+   "label": "Triptase",
+   "aksi": "Pesan triptase serum",
    "tes": "Triptase serum",
    "tersedia": false,
    "waktuMenit": 1440,
    "hasil": "Meningkat.",
    "kunci": false,
-   "alasan": "Tidak ada di kunci slide dan tidak tersedia; diagnosis anafilaksis bersifat klinis."
+   "alasan": "Tidak ada di kunci slide dan tidak tersedia; diagnosis anafilaksis bersifat klinis.",
+   "grup": "Lab"
   },
   {
    "id": "urin",
+   "label": "Urinalisis",
+   "aksi": "Pesan urinalisis",
    "tes": "Urinalisis",
    "tersedia": true,
    "waktuMenit": 30,
    "hasil": "Protein negatif.",
    "kunci": false,
-   "alasan": "Bengkak muncul mendadak setelah makan udang dengan urtikaria; bukan sindrom nefrotik."
+   "alasan": "Bengkak muncul mendadak setelah makan udang dengan urtikaria; bukan sindrom nefrotik.",
+   "grup": "Lab"
   }
  ],
  "tindakan": [
   {
    "id": "stop",
+   "label": "Paparan",
+   "aksi": "Hentikan paparan alergen",
    "nama": "Hentikan paparan alergen",
    "jenis": "prosedur",
    "dosisOpsi": [],
@@ -228,10 +279,13 @@
    "alasan": "Stop antigen adalah langkah pertama (slide).",
    "segmen": [
     "awal/c1"
-   ]
+   ],
+   "respons": "Sisa makanan dijauhkan."
   },
   {
    "id": "posisi",
+   "label": "Posisi",
+   "aksi": "Baringkan, angkat tungkai",
    "nama": "Baringkan dan angkat tungkai (Trendelenburg)",
    "jenis": "prosedur",
    "dosisOpsi": [],
@@ -240,10 +294,13 @@
    "segmen": [
     "awal/c1",
     "lengkap/c1"
-   ]
+   ],
+   "respons": "Pasien dibaringkan, tungkai diangkat."
   },
   {
    "id": "epi",
+   "label": "Epinefrin",
+   "aksi": "Berikan epinefrin",
    "nama": "Epinefrin 1:1000 IM",
    "jenis": "obat",
    "dosisOpsi": [
@@ -276,6 +333,8 @@
   },
   {
    "id": "o2",
+   "label": "Oksigen",
+   "aksi": "Berikan oksigen",
    "nama": "Oksigen 6–8 L/menit",
    "jenis": "prosedur",
    "dosisOpsi": [],
@@ -283,10 +342,13 @@
    "alasan": "Oksigen 6–8 L/menit (slide).",
    "segmen": [
     "lengkap/c1"
-   ]
+   ],
+   "respons": "SpO2 naik sedikit."
   },
   {
    "id": "cairan",
+   "label": "Kristaloid",
+   "aksi": "Berikan kristaloid IV",
    "nama": "Kristaloid IV",
    "jenis": "cairan",
    "dosisOpsi": [
@@ -314,6 +376,8 @@
   },
   {
    "id": "difen",
+   "label": "Difenhidramin",
+   "aksi": "Berikan difenhidramin",
    "nama": "Difenhidramin IM",
    "jenis": "obat",
    "dosisOpsi": [
@@ -337,10 +401,13 @@
    "alasan": "Antihistamin 1–2 mg/kg, maks 50 mg (slide).",
    "segmen": [
     "emergensi/c3"
-   ]
+   ],
+   "respons": "Gatal berkurang."
   },
   {
    "id": "mp",
+   "label": "Metilprednisolon",
+   "aksi": "Berikan metilprednisolon",
    "nama": "Metilprednisolon IV",
    "jenis": "obat",
    "dosisOpsi": [
@@ -364,55 +431,74 @@
    "alasan": "Mencegah reaksi bifasik: 1–2 mg/kg, maks 125 mg (slide).",
    "segmen": [
     "lengkap/c2"
-   ]
+   ],
+   "respons": "Diberikan."
   },
   {
    "id": "duduk",
+   "label": "Posisi tegak",
+   "aksi": "Dudukkan pasien",
    "nama": "Dudukkan atau berdirikan pasien",
    "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "berbahaya",
-   "alasan": "Pada syok anafilaksis posisi tegak dapat memicu henti jantung; berbaringkan dan angkat tungkai (slide)."
+   "alasan": "Pada syok anafilaksis posisi tegak dapat memicu henti jantung; berbaringkan dan angkat tungkai (slide).",
+   "respons": "Pasien makin lemas, hampir pingsan."
   },
   {
    "id": "steroidsaja",
+   "label": "Steroid saja",
+   "aksi": "Berikan steroid tanpa epinefrin",
    "nama": "Kortikosteroid saja tanpa epinefrin",
    "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "salah",
-   "alasan": "Steroid bekerja lambat dan bukan lini pertama; epinefrin IM adalah lini pertama (slide)."
+   "alasan": "Steroid bekerja lambat dan bukan lini pertama; epinefrin IM adalah lini pertama (slide).",
+   "respons": "Tidak ada perubahan."
   },
   {
    "id": "amox",
+   "label": "Amoksisilin",
+   "aksi": "Berikan amoksisilin",
    "nama": "Amoksisilin oral",
    "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "salah",
-   "alasan": "Tidak ada infeksi; antibiotik justru dapat menjadi pencetus alergi."
+   "alasan": "Tidak ada infeksi; antibiotik justru dapat menjadi pencetus alergi.",
+   "respons": "Diberikan."
   },
   {
    "id": "salbu",
+   "label": "Salbutamol",
+   "aksi": "Berikan salbutamol nebulisasi",
    "nama": "Salbutamol nebulisasi",
    "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "netral",
-   "alasan": "Diberikan bila ada bronkospasme; pasien ini tidak mengi."
+   "alasan": "Diberikan bila ada bronkospasme; pasien ini tidak mengi.",
+   "respons": "Tidak ada perubahan."
   },
   {
    "id": "dopamin",
+   "label": "Dopamin",
+   "aksi": "Mulai dopamin drip",
    "nama": "Dopamin drip",
    "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "netral",
-   "alasan": "Hanya bila hipotensi menetap setelah epinefrin dan cairan (slide)."
+   "alasan": "Hanya bila hipotensi menetap setelah epinefrin dan cairan (slide).",
+   "respons": "Diberikan."
   },
   {
    "id": "ranitidin",
+   "label": "Ranitidin",
+   "aksi": "Berikan ranitidin",
    "nama": "Ranitidin",
    "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "netral",
-   "alasan": "Untuk gejala gastrointestinal; pasien ini tidak muntah atau nyeri perut."
+   "alasan": "Untuk gejala gastrointestinal; pasien ini tidak muntah atau nyeri perut.",
+   "respons": "Diberikan."
   }
  ],
  "status": [

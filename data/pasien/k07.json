@@ -9,6 +9,8 @@
  "anamnesis": [
   {
    "id": "a-onset",
+   "label": "Onset",
+   "aksi": "Tanyakan onset",
    "grup": "Keluhan utama (OPQRST)",
    "tanya": "Sejak kapan nyerinya? Muncul saat apa?",
    "jawab": "Sekitar 4 jam lalu, Dok. Tiba-tiba, waktu saya lagi duduk nonton TV.",
@@ -19,6 +21,8 @@
   },
   {
    "id": "a-kerja",
+   "label": "Pekerjaan",
+   "aksi": "Tanyakan pekerjaan",
    "grup": "Sosial dan kebiasaan",
    "tanya": "Bapak bekerja sebagai apa?",
    "jawab": "Sopir truk antarkota, Dok.",
@@ -26,6 +30,8 @@
   },
   {
    "id": "a-rasa",
+   "label": "Kualitas nyeri",
+   "aksi": "Tanyakan sifat nyeri",
    "grup": "Keluhan utama (OPQRST)",
    "tanya": "Nyerinya seperti apa rasanya?",
    "jawab": "Berat sekali, kayak dada saya ditimpa beban.",
@@ -36,6 +42,8 @@
   },
   {
    "id": "a-lokasi",
+   "label": "Lokasi dan penjalaran",
+   "aksi": "Tanyakan lokasi dan penjalaran",
    "grup": "Keluhan utama (OPQRST)",
    "tanya": "Di bagian mana, dan menjalar ke mana?",
    "jawab": "Di tengah dada, tembus ke punggung belakang. Lengan kiri juga terasa pegal.",
@@ -46,6 +54,8 @@
   },
   {
    "id": "a-durasi",
+   "label": "Durasi",
+   "aksi": "Tanyakan lama nyeri",
    "grup": "Keluhan utama (OPQRST)",
    "tanya": "Berapa lama nyerinya? Hilang kalau istirahat?",
    "jawab": "Tadi sekitar setengah jam tidak hilang walau saya diam saja. Sekarang masih sakit.",
@@ -56,6 +66,8 @@
   },
   {
    "id": "a-skala",
+   "label": "Skala nyeri",
+   "aksi": "Tanyakan skala nyeri",
    "grup": "Keluhan utama (OPQRST)",
    "tanya": "Kalau 0 sampai 10, seberapa sakit?",
    "jawab": "Delapan, Dok.",
@@ -66,6 +78,8 @@
   },
   {
    "id": "a-otonom",
+   "label": "Gejala otonom",
+   "aksi": "Tanyakan keringat, mual, muntah",
    "grup": "Keluhan penyerta",
    "tanya": "Ada keringat dingin, mual, atau muntah?",
    "jawab": "Iya, keringat dingin terus. Mual, tadi sempat muntah sekali.",
@@ -76,6 +90,8 @@
   },
   {
    "id": "a-batuk",
+   "label": "Batuk pilek",
+   "aksi": "Tanyakan batuk pilek",
    "grup": "Keluhan penyerta",
    "tanya": "Ada batuk atau pilek belakangan ini?",
    "jawab": "Tidak ada, Dok.",
@@ -83,6 +99,8 @@
   },
   {
    "id": "a-sesak",
+   "label": "Sesak, sinkop",
+   "aksi": "Tanyakan sesak dan pingsan",
    "grup": "Keluhan penyerta",
    "tanya": "Sesak napas atau sempat mau pingsan?",
    "jawab": "Agak sesak, Dok. Pingsan tidak.",
@@ -93,6 +111,8 @@
   },
   {
    "id": "a-bab",
+   "label": "BAB/BAK",
+   "aksi": "Tanyakan BAB dan BAK",
    "grup": "Keluhan penyerta",
    "tanya": "BAB dan BAK lancar?",
    "jawab": "Lancar, Dok.",
@@ -100,6 +120,8 @@
   },
   {
    "id": "a-rokok",
+   "label": "Merokok",
+   "aksi": "Tanyakan kebiasaan merokok",
    "grup": "Sosial dan kebiasaan",
    "tanya": "Bapak merokok?",
    "jawab": "Iya, sebungkus sehari sejak SMA.",
@@ -110,6 +132,8 @@
   },
   {
    "id": "a-olahraga",
+   "label": "Olahraga",
+   "aksi": "Tanyakan olahraga",
    "grup": "Sosial dan kebiasaan",
    "tanya": "Sering olahraga?",
    "jawab": "Jarang, Dok. Kerjanya duduk nyetir terus.",
@@ -117,6 +141,8 @@
   },
   {
    "id": "a-ht",
+   "label": "HT, DM, kolesterol",
+   "aksi": "Tanyakan riwayat metabolik",
    "grup": "Riwayat penyakit dahulu",
    "tanya": "Punya darah tinggi, kencing manis, atau kolesterol?",
    "jawab": "Kata dokter tensi saya tinggi, tapi obatnya jarang diminum. Gula dan kolesterol belum pernah cek.",
@@ -128,6 +154,8 @@
   },
   {
    "id": "a-rpd",
+   "label": "Riwayat jantung",
+   "aksi": "Tanyakan riwayat jantung dan stroke",
    "grup": "Riwayat penyakit dahulu",
    "tanya": "Pernah nyeri seperti ini, sakit jantung, atau stroke sebelumnya?",
    "jawab": "Belum pernah, Dok.",
@@ -140,6 +168,8 @@
   },
   {
    "id": "a-kuning",
+   "label": "Sakit kuning",
+   "aksi": "Tanyakan riwayat sakit kuning",
    "grup": "Riwayat penyakit dahulu",
    "tanya": "Pernah sakit kuning?",
    "jawab": "Tidak pernah.",
@@ -147,6 +177,8 @@
   },
   {
    "id": "a-rpk",
+   "label": "RPK jantung",
+   "aksi": "Tanyakan penyakit jantung keluarga",
    "grup": "Riwayat keluarga",
    "tanya": "Ada keluarga yang sakit jantung di usia muda?",
    "jawab": "Bapak saya meninggal serangan jantung, umurnya sekitar 50.",
@@ -158,6 +190,8 @@
   },
   {
    "id": "a-rpk2",
+   "label": "RPK paru",
+   "aksi": "Tanyakan penyakit paru keluarga",
    "grup": "Riwayat keluarga",
    "tanya": "Ada keluarga yang sakit paru?",
    "jawab": "Tidak ada, Dok.",
@@ -165,6 +199,8 @@
   },
   {
    "id": "a-obat",
+   "label": "Obat, alergi",
+   "aksi": "Tanyakan obat dan alergi",
    "grup": "Obat dan alergi",
    "tanya": "Sudah minum obat apa untuk nyerinya? Ada alergi obat?",
    "jawab": "Belum minum apa-apa. Alergi tidak ada.",
@@ -175,6 +211,8 @@
   },
   {
    "id": "a-pde5",
+   "label": "Obat kuat",
+   "aksi": "Tanyakan obat kuat",
    "grup": "Obat dan alergi",
    "tanya": "Dalam dua hari ini minum obat kuat seperti sildenafil?",
    "jawab": "Tidak, Dok.",
@@ -186,6 +224,8 @@
   },
   {
    "id": "a-diseksi",
+   "label": "Nyeri merobek",
+   "aksi": "Tanyakan nyeri merobek",
    "grup": "Menyingkirkan penyebab lain",
    "tanya": "Nyerinya tajam seperti disobek, menembus ke punggung?",
    "jawab": "Bukan tajam, Dok. Lebih kayak ditekan berat.",
@@ -196,6 +236,8 @@
   },
   {
    "id": "a-emboli",
+   "label": "Imobilisasi, trauma",
+   "aksi": "Tanyakan imobilisasi dan trauma",
    "grup": "Menyingkirkan penyebab lain",
    "tanya": "Ada operasi, lama tidak bergerak, atau perjalanan jauh baru-baru ini? Ada trauma dada?",
    "jawab": "Tidak ada, Dok.",
@@ -206,6 +248,8 @@
   },
   {
    "id": "a-pleura",
+   "label": "Posisi, napas",
+   "aksi": "Tanyakan pengaruh napas dan posisi",
    "grup": "Menyingkirkan penyebab lain",
    "tanya": "Nyeri berubah saat tarik napas, atau membaik kalau duduk condong ke depan?",
    "jawab": "Tidak berubah, Dok.",
@@ -216,6 +260,8 @@
   },
   {
    "id": "a-makan",
+   "label": "Hubungan makan",
+   "aksi": "Tanyakan hubungan dengan makan",
    "grup": "Menyingkirkan penyebab lain",
    "tanya": "Nyerinya berhubungan dengan makan? Sering sakit maag?",
    "jawab": "Tidak ada hubungannya sama makan. Maag jarang.",
@@ -228,6 +274,8 @@
  "pf": [
   {
    "id": "f-ab",
+   "label": "Airway, breathing",
+   "aksi": "Nilai airway dan breathing",
    "grup": "Survei primer",
    "nama": "Airway dan breathing",
    "temuan": "Jalan napas bebas, bicara lancar. Napas spontan 24 x/menit, reguler.",
@@ -239,6 +287,8 @@
   },
   {
    "id": "f-c",
+   "label": "Circulation",
+   "aksi": "Nilai circulation",
    "grup": "Survei primer",
    "nama": "Circulation",
    "temuan": "Nadi 60 x/menit reguler, isi cukup. Akral dingin dan berkeringat, CRT 2 detik.",
@@ -250,6 +300,8 @@
   },
   {
    "id": "f-ku",
+   "label": "KU dan TTV",
+   "aksi": "Periksa KU dan tanda vital",
    "grup": "Umum",
    "nama": "Keadaan umum dan tanda vital",
    "temuan": "Tampak sakit berat, gelisah, berkeringat. TD 140/90 mmHg, nadi 60 x/menit, napas 24 x/menit, suhu 36,7 °C, SpO2 93% udara ruang.",
@@ -260,6 +312,8 @@
   },
   {
    "id": "f-leher",
+   "label": "Leher",
+   "aksi": "Periksa leher",
    "grup": "Umum",
    "nama": "Leher",
    "temuan": "JVP 5+2 cmH2O, tidak ada bruit.",
@@ -267,6 +321,8 @@
   },
   {
    "id": "f-insp",
+   "label": "Inspeksi-palpasi",
+   "aksi": "Inspeksi dan palpasi dada",
    "grup": "Jantung",
    "nama": "Inspeksi dan palpasi dada",
    "temuan": "Dada simetris, tidak ada jejas. Iktus kordis teraba di ICS V linea midklavikularis kiri.",
@@ -277,6 +333,8 @@
   },
   {
    "id": "f-perk",
+   "label": "Perkusi jantung",
+   "aksi": "Perkusi batas jantung",
    "grup": "Jantung",
    "nama": "Perkusi jantung",
    "temuan": "Batas jantung dalam batas normal.",
@@ -287,6 +345,8 @@
   },
   {
    "id": "f-ausk",
+   "label": "Auskultasi jantung",
+   "aksi": "Auskultasi jantung",
    "grup": "Jantung",
    "nama": "Auskultasi jantung",
    "temuan": "BJ I–II reguler, terdengar S3 gallop. Tidak ada murmur.",
@@ -297,6 +357,8 @@
   },
   {
    "id": "f-paru",
+   "label": "Paru",
+   "aksi": "Auskultasi paru",
    "grup": "Paru",
    "nama": "Auskultasi paru",
    "temuan": "Vesikuler, ronki basah halus di kedua basal paru.",
@@ -308,6 +370,8 @@
   },
   {
    "id": "f-abd",
+   "label": "Abdomen",
+   "aksi": "Periksa abdomen",
    "grup": "Abdomen",
    "nama": "Pemeriksaan abdomen",
    "temuan": "Datar, supel, nyeri tekan epigastrium tidak ada, bising usus normal.",
@@ -315,6 +379,8 @@
   },
   {
    "id": "f-eks",
+   "label": "Ekstremitas",
+   "aksi": "Periksa ekstremitas dan pulsasi",
    "grup": "Ekstremitas",
    "nama": "Ekstremitas dan pulsasi",
    "temuan": "Akral dingin, tidak edema. Pulsasi radialis kanan dan kiri sama kuat.",
@@ -326,6 +392,8 @@
   },
   {
    "id": "f-neuro",
+   "label": "Neurologis",
+   "aksi": "Periksa status neurologis",
    "grup": "Neurologis",
    "nama": "Status neurologis",
    "temuan": "GCS 15, tidak ada defisit neurologis fokal.",
@@ -335,6 +403,8 @@
  "pp": [
   {
    "id": "ekg",
+   "label": "EKG",
+   "aksi": "Pesan EKG 12 sadapan",
    "tes": "EKG 12 sadapan",
    "tersedia": true,
    "waktuMenit": 5,
@@ -350,10 +420,13 @@
     {
      "src": "img/k07/p113.jpg"
     }
-   ]
+   ],
+   "grup": "EKG"
   },
   {
    "id": "ekgpost",
+   "label": "EKG posterior",
+   "aksi": "Pesan sadapan V7–V9",
    "tes": "EKG sadapan posterior (V7–V9)",
    "tersedia": true,
    "waktuMenit": 5,
@@ -367,10 +440,13 @@
     {
      "src": "img/k07/p114.jpg"
     }
-   ]
+   ],
+   "grup": "EKG"
   },
   {
    "id": "trop",
+   "label": "hs-Troponin",
+   "aksi": "Pesan hs-troponin T",
    "tes": "hs-Troponin T",
    "tersedia": true,
    "waktuMenit": 60,
@@ -378,10 +454,13 @@
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "grup": "Lab"
   },
   {
    "id": "dpl",
+   "label": "DPL",
+   "aksi": "Pesan darah perifer lengkap",
    "tes": "Darah perifer lengkap",
    "tersedia": true,
    "waktuMenit": 30,
@@ -389,10 +468,13 @@
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "grup": "Lab"
   },
   {
    "id": "ginjal",
+   "label": "Ur/Cr",
+   "aksi": "Pesan ureum dan kreatinin",
    "tes": "Ureum dan kreatinin",
    "tersedia": true,
    "waktuMenit": 45,
@@ -400,10 +482,13 @@
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "grup": "Lab"
   },
   {
    "id": "gds",
+   "label": "GDS",
+   "aksi": "Pesan gula darah sewaktu",
    "tes": "Gula darah sewaktu",
    "tersedia": true,
    "waktuMenit": 10,
@@ -411,10 +496,13 @@
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "grup": "Lab"
   },
   {
    "id": "hemo",
+   "label": "PT/aPTT",
+   "aksi": "Pesan PT/aPTT",
    "tes": "PT/aPTT",
    "tersedia": true,
    "waktuMenit": 45,
@@ -422,10 +510,13 @@
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "grup": "Lab"
   },
   {
    "id": "lipid",
+   "label": "Profil lipid",
+   "aksi": "Pesan profil lipid",
    "tes": "Profil lipid",
    "tersedia": true,
    "waktuMenit": 120,
@@ -433,10 +524,13 @@
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "grup": "Lab"
   },
   {
    "id": "cxr",
+   "label": "Foto toraks",
+   "aksi": "Pesan foto toraks",
    "tes": "Foto toraks",
    "tersedia": true,
    "waktuMenit": 30,
@@ -449,57 +543,75 @@
     {
      "src": "img/k07/p117.jpg"
     }
-   ]
+   ],
+   "grup": "Pencitraan"
   },
   {
    "id": "ckmb",
+   "label": "CK-MB",
+   "aksi": "Pesan CK-MB",
    "tes": "CK-MB",
    "tersedia": true,
    "waktuMenit": 60,
    "hasil": "CK-MB 48 U/L (N < 10)",
    "kunci": false,
-   "alasan": "Slide hanya meminta hs-troponin; reperfusi tidak menunggu marker."
+   "alasan": "Slide hanya meminta hs-troponin; reperfusi tidak menunggu marker.",
+   "grup": "Lab"
   },
   {
    "id": "eko",
+   "label": "Ekokardiografi",
+   "aksi": "Pesan ekokardiografi",
    "tes": "Ekokardiografi",
    "tersedia": false,
    "waktuMenit": 60,
    "hasil": "Hipokinetik dinding inferior dan posterolateral.",
    "kunci": false,
-   "alasan": "Tidak tersedia di IGD ini dan tidak boleh menunda reperfusi."
+   "alasan": "Tidak tersedia di IGD ini dan tidak boleh menunda reperfusi.",
+   "grup": "Pencitraan"
   },
   {
    "id": "ddimer",
+   "label": "D-dimer",
+   "aksi": "Pesan D-dimer",
    "tes": "D-dimer",
    "tersedia": true,
    "waktuMenit": 60,
    "hasil": "D-dimer 0,3 mg/L (normal)",
    "kunci": false,
-   "alasan": "EKG sudah menunjukkan STEMI; emboli paru tidak dicurigai."
+   "alasan": "EKG sudah menunjukkan STEMI; emboli paru tidak dicurigai.",
+   "grup": "Lab"
   },
   {
    "id": "amilase",
+   "label": "Amilase, lipase",
+   "aksi": "Pesan amilase dan lipase",
    "tes": "Amilase dan lipase",
    "tersedia": true,
    "waktuMenit": 60,
    "hasil": "Amilase 60 U/L; lipase 40 U/L (normal)",
    "kunci": false,
-   "alasan": "Tidak ada keluhan pankreatitis; bukan prioritas pada nyeri dada iskemik."
+   "alasan": "Tidak ada keluhan pankreatitis; bukan prioritas pada nyeri dada iskemik.",
+   "grup": "Lab"
   },
   {
    "id": "cta",
+   "label": "CT angiografi",
+   "aksi": "Pesan CT angiografi aorta",
    "tes": "CT angiografi aorta",
    "tersedia": false,
    "waktuMenit": 90,
    "hasil": "Tidak ada diseksi.",
    "kunci": false,
-   "alasan": "Klinis tidak mengarah ke diseksi (nyeri tidak tajam, pulsasi sama); tidak tersedia di sini."
+   "alasan": "Klinis tidak mengarah ke diseksi (nyeri tidak tajam, pulsasi sama); tidak tersedia di sini.",
+   "grup": "Pencitraan"
   }
  ],
  "tindakan": [
   {
    "id": "mon",
+   "label": "Monitor, IV",
+   "aksi": "Pasang monitor dan akses IV",
    "nama": "Pasang monitor EKG dan akses IV",
    "jenis": "prosedur",
    "dosisOpsi": [],
@@ -507,10 +619,13 @@
    "alasan": "Monitor, oksigen, dan IV line adalah langkah awal terapi (slide).",
    "segmen": [
     "tata-mona/c2"
-   ]
+   ],
+   "respons": "Monitor terpasang: irama sinus 60 x/menit. IV line terpasang."
   },
   {
    "id": "o2",
+   "label": "Oksigen",
+   "aksi": "Berikan oksigen",
    "nama": "Oksigen nasal kanul",
    "jenis": "prosedur",
    "dosisOpsi": [],
@@ -522,6 +637,8 @@
   },
   {
    "id": "isdn",
+   "label": "ISDN",
+   "aksi": "Berikan ISDN",
    "nama": "ISDN sublingual",
    "jenis": "obat",
    "dosisOpsi": [
@@ -546,6 +663,8 @@
   },
   {
    "id": "asa",
+   "label": "Aspirin",
+   "aksi": "Berikan aspirin",
    "nama": "Aspirin",
    "jenis": "obat",
    "dosisOpsi": [
@@ -566,10 +685,13 @@
    "alasan": "Antiplatelet loading dikunyah (slide).",
    "segmen": [
     "tata-mona/c4"
-   ]
+   ],
+   "respons": "Diberikan, dikunyah."
   },
   {
    "id": "clopi",
+   "label": "Clopidogrel",
+   "aksi": "Berikan clopidogrel",
    "nama": "Clopidogrel",
    "jenis": "obat",
    "dosisOpsi": [
@@ -590,10 +712,13 @@
    "alasan": "Loading 300 mg; 600 mg hanya bila direncanakan PCI (slide).",
    "segmen": [
     "tata-mona/c4"
-   ]
+   ],
+   "respons": "Diberikan."
   },
   {
    "id": "morfin",
+   "label": "Morfin",
+   "aksi": "Berikan morfin",
    "nama": "Morfin IV",
    "jenis": "obat",
    "dosisOpsi": [
@@ -614,10 +739,13 @@
    "alasan": "Diencerkan, beri 2 mg pelan; pantau depresi napas dan hipotensi (slide).",
    "segmen": [
     "tata-mona/c5"
-   ]
+   ],
+   "respons": "Nyeri berkurang sedikit."
   },
   {
    "id": "strepto",
+   "label": "Streptokinase",
+   "aksi": "Berikan streptokinase",
    "nama": "Streptokinase (fibrinolitik)",
    "jenis": "obat",
    "dosisOpsi": [
@@ -643,6 +771,8 @@
   },
   {
    "id": "fonda",
+   "label": "Fondaparinux",
+   "aksi": "Berikan fondaparinux",
    "nama": "Fondaparinux",
    "jenis": "obat",
    "dosisOpsi": [
@@ -659,47 +789,63 @@
    "alasan": "Antikoagulan setelah streptokinase (slide).",
    "segmen": [
     "reperfusi/c3"
-   ]
+   ],
+   "respons": "Diberikan; tidak ada perdarahan."
   },
   {
    "id": "ketorolak",
+   "label": "Ketorolak",
+   "aksi": "Berikan ketorolak",
    "nama": "Ketorolak 30 mg IV",
    "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "berbahaya",
-   "alasan": "NSAID dihindari pada infark akut: menambah risiko kejadian kardiovaskular dan perdarahan bersama antiplatelet/fibrinolitik. Nyeri diatasi nitrat dan morfin."
+   "alasan": "NSAID dihindari pada infark akut: menambah risiko kejadian kardiovaskular dan perdarahan bersama antiplatelet/fibrinolitik. Nyeri diatasi nitrat dan morfin.",
+   "respons": "Nyeri sedikit berkurang."
   },
   {
    "id": "guyur",
+   "label": "NaCl guyur",
+   "aksi": "Guyur NaCl 0,9%",
    "nama": "NaCl 0,9% 1.000 mL diguyur",
    "jenis": "cairan",
    "dosisOpsi": [],
    "nilai": "salah",
-   "alasan": "Ada tanda kongesti (ronki basal, S3; Killip II): cairan bolus memperberat edema paru."
+   "alasan": "Ada tanda kongesti (ronki basal, S3; Killip II): cairan bolus memperberat edema paru.",
+   "respons": "Sesak bertambah, ronki makin luas."
   },
   {
    "id": "tunda",
+   "label": "Tunda reperfusi",
+   "aksi": "Tunggu troponin dulu",
    "nama": "Tunda reperfusi sampai hasil troponin keluar",
    "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "salah",
-   "alasan": "Reperfusi STEMI < 12 jam tidak menunggu marker; door-to-needle < 30 menit (slide)."
+   "alasan": "Reperfusi STEMI < 12 jam tidak menunggu marker; door-to-needle < 30 menit (slide).",
+   "respons": "Menunggu hasil; nyeri tetap."
   },
   {
    "id": "antasida",
+   "label": "Antasida",
+   "aksi": "Berikan antasida",
    "nama": "Antasida 15 mL",
    "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "netral",
-   "alasan": "Tidak mengatasi iskemia; bukan prioritas."
+   "alasan": "Tidak mengatasi iskemia; bukan prioritas.",
+   "respons": "Tidak ada perubahan."
   },
   {
    "id": "kateter",
+   "label": "Kateter urin",
+   "aksi": "Pasang kateter urin",
    "nama": "Pasang kateter urin",
    "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "netral",
-   "alasan": "Tidak wajib pada keadaan ini; tidak memengaruhi reperfusi."
+   "alasan": "Tidak wajib pada keadaan ini; tidak memengaruhi reperfusi.",
+   "respons": "Urin 50 mL, jernih."
   }
  ],
  "status": [
