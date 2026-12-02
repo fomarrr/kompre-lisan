@@ -76,7 +76,52 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Prioritas sebelum anamnesis",
+     "isi": `Sebelum anamnesis, karena ada perdarahan pervaginam pastikan ABCDE aman.`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Karakteristik perdarahan",
+     "isi": `**Perdarahan**: sejak kapan; jumlah (banyak/flek); jaringan keluar; gelembung seperti anggur → mola; nyeri atau tidak (tanpa nyeri: komplit, missed; nyeri: iminens, insipiens, inkomplit, mola, KET)`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Keluhan penyerta",
+     "isi": `**Keluhan lain**: demam, trauma, perut mengecil`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Riwayat kehamilan",
+     "isi": `**Kehamilan**: usia kehamilan (abortus < 20 minggu), bila tidak tahu tanya HPHT; riwayat abortus; obat; gangguan pembekuan darah`,
+     "poin": [
+      "p6",
+      "p7"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Faktor risiko",
+     "isi": `**Faktor risiko**: kelainan genetik; infeksi, imunokompromais, malnutrisi; endokrin (hipotiroid, DM); rokok, alkohol`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -135,7 +180,82 @@
      "ket": "Pemeriksaan fisik"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Survei primer",
+     "isi": ``,
+     "poin": [],
+     "temuan": "- ABCDE clear"
+    },
+    {
+     "id": "c2",
+     "label": "Tanda vital",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- TD 118/80, HR 88, RR 21, SpO2 96%, suhu 38,4 °C"
+    },
+    {
+     "id": "c3",
+     "label": "Mata",
+     "isi": ``,
+     "poin": [
+      "p2"
+     ],
+     "temuan": "- Mata: konjungtiva pucat, sklera anikterik"
+    },
+    {
+     "id": "c4",
+     "label": "Pemeriksaan kepala sampai kaki",
+     "isi": ``,
+     "poin": [],
+     "temuan": "- Head to toe normal (perut buncit)"
+    },
+    {
+     "id": "c5",
+     "label": "Tanda syok",
+     "isi": `- Ekstremitas: akral hangat? CRT? (singkirkan syok)`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Tinggi fundus",
+     "isi": `- Tinggi fundus: pusat = 20 minggu, simfisis pubis = 12 minggu`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Leopold dan DJJ",
+     "isi": `- Leopold: 1 TFU, TBJ, bagian atas; 2 punggung dan bagian kecil; 3 presentasi; 4 penurunan (__/5)
+- DJJ`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c8",
+     "label": "Inspeksi jalan lahir",
+     "isi": `- Inspeksi jalan lahir: perdarahan, bau; serviks terbuka (terbuka); jaringan konsepsi (ada)`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c9",
+     "label": "Inspekulo dan VT",
+     "isi": `- Inspekulo dan VT`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -200,7 +320,50 @@
      "ket": "Tabel dan ilustrasi jenis abortus"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- Diagnosis kerja: **abortus inkomplit**`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Diagnosis banding",
+     "isi": `- DD: abortus komplit, mola hidatidosa, kehamilan ektopik terganggu`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Ciri pembeda tiap jenis",
+     "isi": `| Abortus | Perdarahan | Nyeri | Uterus | Serviks | Khas |
+| Iminens | sedikit | sedang | sesuai gestasi | tertutup | tanpa ekspulsi |
+| Insipiens | sedang–banyak | sedang–hebat | sesuai | terbuka | tanpa ekspulsi |
+| Inkomplit | sedang–banyak | sedang–hebat | sesuai | terbuka | ekspulsi sebagian |
+| Komplit | sedikit | tanpa/sedikit | lebih kecil | terbuka/tertutup | ekspulsi seluruh |
+| Missed | tidak ada | tidak ada | lebih kecil | tertutup | janin mati tanpa ekspulsi |`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Ciri diagnosis banding lain",
+     "isi": `**Mola hidatidosa**: bercak sampai banyak, uterus lebih besar dari usia kehamilan, nyeri perut, jaringan seperti anggur, serviks terbuka, USG snowstorm
+**KET**: kehamilan di luar rahim (tersering tuba), akut abdomen, nyeri goyang portio, hemodinamik tidak stabil, serviks tertutup, USG hemoperitoneum (cavum Douglas) dan cairan bebas Morison`,
+     "poin": [
+      "p6",
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "syok",
@@ -266,7 +429,50 @@
     }
    ],
    "gambar": [],
-   "catatan": "Slide menulis 'Apabila pasien sepsis tata laksana syok'."
+   "catatan": "Slide menulis 'Apabila pasien sepsis tata laksana syok'.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Syok: langkah awal",
+     "isi": `- Call for help → miringkan ke kiri → hangatkan ibu`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Syok: resusitasi cairan",
+     "isi": `- 2 jalur IV → kateter → kristaloid 2 liter dalam 1 jam pertama
+- Transfusi bila Hb < 7 atau anemia berat klinis`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Syok: pemantauan",
+     "isi": `- Pantau TTV. Perbaikan: SBP > 100, HR < 90, urin > 30 mL/jam`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Sepsis: antibiotik dan lamanya",
+     "isi": `- Ampicillin 2 g IV pada 6 jam pertama → 1 g tiap 6 jam
+- Gentamicin 5 mg/kg IV tiap 24 jam
+- Metronidazole 500 mg IV tiap 8 jam
+- Sampai bebas demam 48 jam; pantau syok`,
+     "poin": [
+      "p5",
+      "p6",
+      "p7",
+      "p8"
+     ],
+     "catatan": "Slide menulis 'Apabila pasien sepsis tata laksana syok'."
+    }
+   ]
   },
   {
    "id": "abortus",
@@ -324,7 +530,62 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Prinsip rujukan",
+     "isi": `Rujuk untuk tata laksana sesuai jenis abortus dan penyulit (darah/cairan vagina bau, demam), setelah stabil.`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Iminens",
+     "isi": `| Jenis | Tata laksana |
+| Iminens | pertahankan kehamilan; kontrol dan USG serial tiap 4 minggu |`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Insipiens",
+     "isi": `| Insipiens < 16 mgg | evakuasi isi uterus (+ ergometrin 0,2 mg IM) |
+| Insipiens > 16 mgg | tunggu pengeluaran spontan → evakuasi (+ infus oksitosin 40 IU dalam 1 L NaCl 0,9%) |`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Inkomplit",
+     "isi": `| Inkomplit | perdarahan ringan < 16 mgg: jari/forsep cincin; berat < 16 mgg: AVM, bila tidak ada kuret |`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Komplit",
+     "isi": `| Komplit | dukungan emosional, tidak perlu evakuasi |`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Missed",
+     "isi": `| Missed < 12 mgg | AVM/kuret |
+| Missed 12–16 mgg | pastikan serviks terbuka, tang abortus dan kuret |
+| Missed 16–22 mgg | pematangan serviks, evakuasi dengan oksitosin 20 U |`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "pencegahan",
@@ -358,7 +619,49 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Health promotion",
+     "isi": `- Health promotion: PHBS`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Specific protection",
+     "isi": `- Specific protection: ANC rutin; tangani anemia (zat besi dan folat); makanan bergizi; kebersihan diri; hindari rokok (nikotin vasoaktif)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Early diagnosis and prompt treatment",
+     "isi": `- Early diagnosis and prompt treatment: abortus → stabilisasi → rujuk`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Disability limitation",
+     "isi": `- Disability limitation: tata laksana definitif abortus`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Rehabilitation",
+     "isi": `- Rehabilitation: dukungan emosional, kontrasepsi, program hamil`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "skdi",
@@ -388,7 +691,33 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Jenis mengancam",
+     "isi": `- Abortus mengancam: 3B`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Jenis inkomplit",
+     "isi": `- Abortus spontan inkomplit: 3B`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Jenis komplit",
+     "isi": `- Abortus spontan komplit: 4A`,
+     "poin": [
+      "p3"
+     ]
+    }
+   ]
   }
  ]
 });

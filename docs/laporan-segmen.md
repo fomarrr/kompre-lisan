@@ -184,3 +184,23 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **skdi**: Masalah utama
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 <!-- /k08 -->
+
+<!-- k09 -->
+### k09: Perempuan 35 tahun G2P0A1, perdarahan banyak pada kehamilan muda
+
+48 segmen, 4 baris temuan.
+
+- **anamnesis**: Prioritas sebelum anamnesis · Karakteristik perdarahan · Keluhan penyerta · Riwayat kehamilan · Faktor risiko
+- **pf**: Survei primer (+temuan) · Tanda vital (+temuan) · Mata (+temuan) · Pemeriksaan kepala sampai kaki (+temuan) · Tanda syok · Tinggi fundus · Leopold dan DJJ · Inspeksi jalan lahir · Inspekulo dan VT
+  - ABCDE, TTV (suhu 38,4), konjungtiva pucat, dan head to toe pasien dipindah ke temuan (segmen tanpa teks kunci).
+  - ⚠ "serviks terbuka (terbuka); jaringan konsepsi (ada)" memuat hasil di dalam baris kunci; tetap kunci.
+- **diagnosis**: Diagnosis utama · Diagnosis banding · Ciri pembeda tiap jenis · Ciri diagnosis banding lain
+  - Ciri mola dan KET digabung jadi satu segmen supaya label tidak menyebut diagnosis banding.
+- **syok**: Syok: langkah awal · Syok: resusitasi cairan · Syok: pemantauan · Sepsis: antibiotik dan lamanya
+- **abortus**: Prinsip rujukan · Iminens · Insipiens · Inkomplit · Komplit · Missed
+- **pencegahan**: Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **skdi**: Jenis mengancam · Jenis inkomplit · Jenis komplit
+- **pp** (tambahan, privat): Darah dan golongan darah · Tes kehamilan · Pencitraan · Infeksi dan hemostasis
+- **edukasi** (tambahan, privat): Diagnosis dan rujukan · Tanda bahaya · Dukungan dan kontrasepsi
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+<!-- /k09 -->
