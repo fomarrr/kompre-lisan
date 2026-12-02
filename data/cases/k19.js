@@ -108,7 +108,91 @@
      "ket": "IPSS"
     }
    ],
-   "catatan": "Vignette menyebut nyeri pinggang kanan 1 minggu, satu slide menyebut keluhan utama sulit berkemih 1 bulan."
+   "catatan": "Vignette menyebut nyeri pinggang kanan 1 minggu, satu slide menyebut keluhan utama sulit berkemih 1 bulan.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Karakteristik keluhan utama",
+     "isi": `**Keluhan utama**: lama, pertama kali atau tidak, keparahan, terus-menerus, pemicu`,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "**Catatan slide**: keluhan utama sulit berkemih sejak 1 bulan SMRS",
+     "catatan": "Vignette menyebut nyeri pinggang kanan 1 minggu, satu slide menyebut keluhan utama sulit berkemih 1 bulan."
+    },
+    {
+     "id": "c2",
+     "label": "Keluhan berkemih fase penyimpanan",
+     "isi": `**LUTS storage (FUNDI)**: frekuensi, urgensi, nokturia, disuria, inkontinensia`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Keluhan berkemih fase pengosongan",
+     "isi": `**LUTS voiding (SHIELD)**: straining, hesitancy, intermitensi, weak stream, lampias, dribbling`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Keluhan penyerta",
+     "isi": `**Penyerta**: BAK keruh, hematuria, berpasir, nyeri, BAB, nyeri pinggang, demam, mual muntah, BB turun, sesak, nyeri tulang; fungsi seksual`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Faktor risiko",
+     "isi": `**Faktor risiko**: usia, kurang aktivitas, rendah serat, vitamin E, daging merah, obesitas, sindrom metabolik, radang kronik prostat, penyakit jantung`,
+     "poin": [
+      "p7"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Penyingkir diagnosis banding",
+     "isi": `**Eksklusi DD**: demam, retensi berulang, BAK bercabang, urin berpasir, trauma/operasi, nyeri suprapubik, hematuria`,
+     "poin": []
+    },
+    {
+     "id": "c7",
+     "label": "Obat yang memperberat",
+     "isi": `**Obat**: antidepresan, antihistamin, bronkodilator (menaikkan IPSS 2–3)`,
+     "poin": [
+      "p9"
+     ]
+    },
+    {
+     "id": "c8",
+     "label": "Riwayat penyakit dahulu dan keluarga",
+     "isi": `**RPD**: DM, HT, batu ginjal, ISK berulang, keganasan, penyakit/operasi urogenital; **RPK**: batu, keganasan, BPH`,
+     "poin": [
+      "p8"
+     ]
+    },
+    {
+     "id": "c9",
+     "label": "Riwayat sosial",
+     "isi": `**Sosial**: pekerjaan, rokok, alkohol, kopi, aktivitas seksual, jumlah minum`,
+     "poin": [
+      "p10"
+     ]
+    },
+    {
+     "id": "c10",
+     "label": "Skor gejala berkemih",
+     "isi": `**IPSS**: pengosongan tidak tuntas, frekuensi, intermitensi, urgensi, pancaran lemah, mengedan, nokturia, kualitas hidup; ringan 0–7, sedang 8–19, berat 20–35`,
+     "poin": [
+      "p11"
+     ]
+    }
+   ]
   },
   {
    "id": "dd",
@@ -179,7 +263,43 @@
      "ket": "Diagnosis banding dan jenis batu"
     }
    ],
-   "catatan": "Slide juga menulis bahwa pada pasien tidak ditemukan gejala batu saluran kemih sehingga perlu pemeriksaan lanjutan."
+   "catatan": "Slide juga menulis bahwa pada pasien tidak ditemukan gejala batu saluran kemih sehingga perlu pemeriksaan lanjutan.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Lokasi ginjal dan ureter",
+     "isi": `- Nefrolitiasis: tersering di vesikoureter, pelvikoureter, bifurkasio a. iliaka; kolik, gangguan kemih, nyeri ketok kostovertebra, ginjal teraba
+- Ureterolitiasis: kolik hilang timbul, mual, nyeri alih`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Lokasi kandung kemih dan uretra",
+     "isi": `- Vesikolitiasis: keluhan berubah dengan posisi, nyeri suprapubik menetap
+- Uretrolitiasis: dribbling, miksi terhenti tiba-tiba`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Jenis batu dan penyebabnya",
+     "isi": `- Kalsium oksalat (plak Randall): daging, susu, sayur hijau, soda
+- Asam urat: kacang, jeroan, DM, Lesch-Nyhan, limfoma/leukemia (kemoterapi)
+- Struvit (staghorn): urease Klebsiella/Enterobacter, urin basa
+- Sistin: genetik resesif
+- Kalsium fosfat: gangguan metabolik, RTA, hiperparatiroid`,
+     "poin": [
+      "p5",
+      "p6",
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -228,7 +348,53 @@
     }
    ],
    "gambar": [],
-   "catatan": "Slide memberi tanda tanya pada RT ('tidak usah?')."
+   "catatan": "Slide memberi tanda tanya pada RT ('tidak usah?').",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Tanda vital dan status generalis",
+     "isi": `- TTV, BB, TB, IMT; status generalis`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Ginjal",
+     "isi": `- Ginjal: flank/CVA (obstruksi, infeksi)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Kandung kemih",
+     "isi": `- Kandung kemih: palpasi dan perkusi suprasimfisis (isi, nyeri)`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Genitalia eksterna",
+     "isi": `- Genitalia eksterna: stenosis meatus, fimosis, tumor penis, duh uretra`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Colok dubur",
+     "isi": `- Rectal touche: ukuran, konsistensi, nodul prostat; tonus sfingter; refleks bulbokavernosus
+**Cara RT**: informed consent, sarung tangan, lubrikan; inspeksi (fistula, abses, massa); tonus; ampula; mukosa; nyeri; massa; prostat (pool atas, permukaan, konsistensi, simetri, nyeri); lihat sarung tangan (feses, darah)`,
+     "poin": [
+      "p5",
+      "p6",
+      "p7"
+     ],
+     "catatan": "Slide memberi tanda tanya pada RT ('tidak usah?')."
+    }
+   ]
   },
   {
    "id": "pp",
@@ -269,7 +435,51 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Darah",
+     "isi": `- DPL: Hb (CKD), hitung jenis (ISK)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Fungsi ginjal dan asam urat",
+     "isi": `- Ureum, kreatinin; asam urat`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Urin",
+     "isi": `- Urinalisis, kultur urin`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Radiologi konvensional",
+     "isi": `- Rontgen abdomen, pielografi intravena`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Pencitraan potong lintang dan USG",
+     "isi": `- CT urografi kontras bila tidak kolik dan eGFR > 30 (gold standard)
+- USG`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -288,7 +498,25 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Keluhan berkemih dan penyebabnya",
+     "isi": `- LUTS ec batu saluran kemih (nefrolitiasis)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Fungsi ginjal",
+     "isi": `- AKI dd CKD`,
+     "poin": [
+      "p2"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -356,7 +584,52 @@
      "ket": "Intervensi menurut ukuran"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Pilihan menurut ukuran",
+     "isi": `- < 5 mm konservatif; 5–10 mm ESWL; > 10 mm URS`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Konservatif",
+     "isi": `**Konservatif 6 minggu**: air 2–3 L/hari; alpha blocker (tamsulosin 0,2–0,4 mg); analgetik NSAID supositoria; natrium bikarbonat 2 x 5 g PO`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Intervensi ureter dan ginjal",
+     "isi": `**Intervensi**: ureter: ESWL/URS menurut ukuran dan letak; > 2 cm open surgery/ureterolitotomi. Ginjal: > 20 mm PNL/RIRS; 10–20 mm SWL/RIRS/PNL; < 10 mm SWL/RIRS/PNL`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Antibiotik",
+     "isi": `**Antibiotik**: empiris kotrimoksazol; pielonefritis kuinolon`,
+     "poin": [
+      "p8"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Batu di kandung kemih",
+     "isi": `**Batu buli**: < 2,5 cm endoskopi; > 2,5 cm open surgery`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "pencegahan",
@@ -391,7 +664,35 @@
     }
    ],
    "gambar": [],
-   "catatan": "Sumber hanya memuat pencegahan batu, tidak per lima tingkat."
+   "catatan": "Sumber hanya memuat pencegahan batu, tidak per lima tingkat.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Batu asam urat",
+     "isi": `- Batu asam urat: diet dan allopurinol 1 x 100 mg`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Batu kalsium fosfat",
+     "isi": `- Kalsium fosfat: periksa ekskresi kalsium urin`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Batu kalsium oksalat",
+     "isi": `- Kalsium oksalat: dari makanan (kopi, teh, cokelat, bayam), hiperparatiroidisme, kelebihan vitamin D`,
+     "poin": [
+      "p3",
+      "p4"
+     ],
+     "catatan": "Sumber hanya memuat pencegahan batu, tidak per lima tingkat."
+    }
+   ]
   }
  ]
 });

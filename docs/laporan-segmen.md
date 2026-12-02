@@ -387,3 +387,21 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Penyakit utama
 <!-- /k18 -->
+
+<!-- k19 -->
+### k19: Laki-laki 57 tahun, nyeri pinggang kanan memberat 1 minggu
+
+44 segmen, 1 baris temuan.
+
+- **anamnesis**: Karakteristik keluhan utama (+temuan) · Keluhan berkemih fase penyimpanan · Keluhan berkemih fase pengosongan · Keluhan penyerta · Faktor risiko · Penyingkir diagnosis banding · Obat yang memperberat · Riwayat penyakit dahulu dan keluarga · Riwayat sosial · Skor gejala berkemih
+  - "Catatan slide: keluhan utama sulit berkemih sejak 1 bulan SMRS" = data pasien → temuan Karakteristik keluhan utama.
+- **dd**: Lokasi ginjal dan ureter · Lokasi kandung kemih dan uretra · Jenis batu dan penyebabnya
+- **pf**: Tanda vital dan status generalis · Ginjal · Kandung kemih · Genitalia eksterna · Colok dubur
+- **pp**: Darah · Fungsi ginjal dan asam urat · Urin · Radiologi konvensional · Pencitraan potong lintang dan USG
+- **diagnosis**: Keluhan berkemih dan penyebabnya · Fungsi ginjal
+- **tatalaksana**: Pilihan menurut ukuran · Konservatif · Intervensi ureter dan ginjal · Antibiotik · Batu di kandung kemih
+- **pencegahan**: Batu asam urat · Batu kalsium fosfat · Batu kalsium oksalat
+- **edukasi** (tambahan, privat): Asupan cairan dan berkemih · Saring urin · Tanda bahaya · Kontrol berkala
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Kondisi tanpa kolik · Kolik
+<!-- /k19 -->
