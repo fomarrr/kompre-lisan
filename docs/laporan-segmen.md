@@ -367,3 +367,23 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 <!-- /k17 -->
+
+<!-- k18 -->
+### k18: Wanita 32 tahun, nyeri perut kanan bawah yang makin berat
+
+42 segmen, 6 baris temuan.
+
+- **anamnesis**: Karakteristik nyeri (+temuan) · Gejala penyerta · Riwayat ginekologi dan kehamilan · Riwayat penyakit, keluarga, kebiasaan · Sosial dan harapan
+  - Baris lokasi, karakter, waktu, dan skala nyeri berisi jawaban pasien (kanan bawah, awalnya epigastrium, 1 hari, VAS 7) → temuan; segmen Karakteristik nyeri tanpa teks kunci.
+  - ⚠ Baris-baris itu berpola SOCRATES (site/karakter/waktu/severity) sehingga bisa juga dibaca sebagai kunci; dipilih temuan karena isinya jawaban pasien.
+- **pf**: Tanda vital (+temuan) · Status generalis (+temuan) · Inspeksi abdomen · Palpasi abdomen · Manuver provokasi nyeri · Perkusi dan auskultasi
+  - TTV (suhu 38,4) dan status generalis normal → temuan.
+- **pp**: Darah dan LED · Tes kehamilan · Pencitraan
+- **diagnosis**: Diagnosis utama · Diagnosis banding · Ciri pembeda diagnosis banding
+- **tatalaksana**: Survei primer dan riwayat singkat · Analgetik dan antipiretik · Antibiotik · Terapi definitif · Regimen alternatif · Tata laksana nyeri menurut skala
+- **resep**: Resep analgetik · Resep antibiotik dan pelarut · Resep antiemetik · Kelengkapan resep
+- **edukasi**: Alur rujukan · Penyampaian kegawatan · Risiko bila ditunda · Jangan pulang dan bila menolak
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Penyakit utama
+<!-- /k18 -->

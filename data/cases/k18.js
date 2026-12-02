@@ -83,7 +83,55 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Karakteristik nyeri",
+     "isi": ``,
+     "poin": [
+      "p1",
+      "p2",
+      "p4"
+     ],
+     "temuan": "- Site: kanan bawah (awalnya epigastrium); onset 1 hari, memberat 5 jam\n- Karakter: dari epigastrium pindah ke kanan bawah, makin nyeri; menjalar\n- Waktu: terus-menerus; semua aktivitas menyakitkan, enak bila paha difleksikan\n- Severity 7/10"
+    },
+    {
+     "id": "c2",
+     "label": "Gejala penyerta",
+     "isi": `- Penyerta: demam, mual, muntah
+- Demam: pola, obat; BAB (konstipasi/diare), BAK`,
+     "poin": [
+      "p3",
+      "p5"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Riwayat ginekologi dan kehamilan",
+     "isi": `- Menstruasi, kemungkinan hamil, KB; duh vagina abnormal (IMS); KET (IUD), endometriosis; malaise`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Riwayat penyakit, keluarga, kebiasaan",
+     "isi": `- RPD: trauma, operasi; RPK: apendisitis; kebiasaan jajan, rokok, alkohol, aktivitas, nutrisi`,
+     "poin": [
+      "p7",
+      "p8"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Sosial dan harapan",
+     "isi": `- Sosial: pekerjaan, BPJS, tinggal dengan siapa, harapan, persepsi, kekhawatiran`,
+     "poin": [
+      "p9"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -142,7 +190,60 @@
     }
    ],
    "gambar": [],
-   "catatan": "Slide menyebut Kocher sign sebagai 'epigastric → umbilikus'."
+   "catatan": "Slide menyebut Kocher sign sebagai 'epigastric → umbilikus'.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Tanda vital",
+     "isi": ``,
+     "poin": [
+      "p1"
+     ],
+     "temuan": "- TD 118/80, HR 88, RR 20, SpO2 96%, suhu 38,4 °C"
+    },
+    {
+     "id": "c2",
+     "label": "Status generalis",
+     "isi": ``,
+     "poin": [],
+     "temuan": "- Mata, leher, paru, jantung, ekstremitas dalam batas normal"
+    },
+    {
+     "id": "c3",
+     "label": "Inspeksi abdomen",
+     "isi": `- Inspeksi abdomen: buncit, massa, venektasi`,
+     "poin": []
+    },
+    {
+     "id": "c4",
+     "label": "Palpasi abdomen",
+     "isi": `- Palpasi: nyeri tekan McBurney, nyeri lepas (Blumberg), defans muskular (peritoneum), nyeri seluruh perut`,
+     "poin": [
+      "p2",
+      "p7"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Manuver provokasi nyeri",
+     "isi": `- Rovsing: tekan kiri bawah; Psoas: ekstensi panggul nyeri; Obturator: rotasi internal panggul; Dunphy: batuk nyeri di RLQ; Kocher: pindah epigastrium → kanan bawah`,
+     "poin": [
+      "p3",
+      "p4",
+      "p5",
+      "p6"
+     ],
+     "catatan": "Slide menyebut Kocher sign sebagai 'epigastric → umbilikus'."
+    },
+    {
+     "id": "c6",
+     "label": "Perkusi dan auskultasi",
+     "isi": `- Perkusi asites; auskultasi bising usus menurun`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -175,7 +276,35 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Darah dan LED",
+     "isi": `- DPL: leukositosis, shift to the left
+- LED`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tes kehamilan",
+     "isi": `- Beta-hCG urin`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Pencitraan",
+     "isi": `- USG abdomen`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -234,7 +363,38 @@
      "ket": "Divertikulosis"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- Diagnosis: **apendisitis akut**`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Diagnosis banding",
+     "isi": `- DD: kehamilan ektopik terganggu/PID; kolitis ulseratif (berdarah); divertikulosis`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Ciri pembeda diagnosis banding",
+     "isi": `**KET**: kehamilan di luar rahim (tersering tuba), akut abdomen, nyeri goyang portio, hemodinamik tidak stabil, kesadaran turun, serviks tertutup; USG hemoperitoneum (cavum Douglas) dan cairan bebas Morison
+**Kolitis**: radang kronik lapisan dalam kolon (UC mulai dari rektum, kontinu; Crohn patchy, semua lapisan)
+**Divertikulosis**: kantong pada dinding saluran cerna`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -303,7 +463,60 @@
      "ket": "Algoritma nyeri akut"
     }
    ],
-   "catatan": "Dua slide memberi regimen analgetik dan antibiotik yang berbeda."
+   "catatan": "Dua slide memberi regimen analgetik dan antibiotik yang berbeda.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Survei primer dan riwayat singkat",
+     "isi": `- Primary survey ABCD; AMPLE (alergi, medikasi, riwayat, makan terakhir, kejadian)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Analgetik dan antipiretik",
+     "isi": `- Nyeri VAS 7: tramadol 3 x 50 mg
+- Antipiretik: parasetamol 3 x 500 mg`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Antibiotik",
+     "isi": `- Antibiotik: seftriakson IV 2 g dosis tunggal`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Terapi definitif",
+     "isi": `- Definitif: operasi; puasa, tirah baring; rujuk dengan informed consent`,
+     "poin": [
+      "p6",
+      "p7",
+      "p8"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Regimen alternatif",
+     "isi": `**Versi slide lain**: ketorolak 30 mg IV tiap 8 jam; antibiotik profilaksis seftriakson 1 g tiap 12 jam`,
+     "poin": [
+      "p5"
+     ],
+     "catatan": "Dua slide memberi regimen analgetik dan antibiotik yang berbeda."
+    },
+    {
+     "id": "c6",
+     "label": "Tata laksana nyeri menurut skala",
+     "isi": `**Nyeri akut di IGD**: ringan (1–3) analgetik oral; sedang (4–6) oral ditambah NSAID/kodein; berat (7–10) opioid IV atau NSAID rektal; evaluasi ulang 30–60 menit`,
+     "poin": []
+    }
+   ]
   },
   {
    "id": "resep",
@@ -351,7 +564,45 @@
      "ket": "Contoh penulisan resep"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Resep analgetik",
+     "isi": `- R/ Ketorolac inj 30 mg/mL amp No. I, S pro inj`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Resep antibiotik dan pelarut",
+     "isi": `- R/ Ceftriaxone inj 1 g vial No. II, S pro inj
+- R/ WFI 25 cc flc No. II, S pro inj
+- R/ Spuit 10 cc No. III, S pro inj`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Resep antiemetik",
+     "isi": `- R/ Ondansetron inj 2 mg/mL amp No. I, S pro inj prn mual`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Kelengkapan resep",
+     "isi": `- Cantumkan identitas dokter, SIP, tempat, tanggal, paraf tiap obat`,
+     "poin": [
+      "p1",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -393,7 +644,43 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Alur rujukan",
+     "isi": `- Rujukan tetap berjenjang walau bukan peserta BPJS; ke RS tipe B bila bisa ditangani di sana`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Penyampaian kegawatan",
+     "isi": `- Sampaikan rujukan dalam kondisi gawat dengan bahasa awam`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Risiko bila ditunda",
+     "isi": `- Risiko bila tidak segera: perforasi → peritonitis, abses, sepsis, syok, kematian`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Jangan pulang dan bila menolak",
+     "isi": `- Jangan pulang walau nyeri berkurang karena analgetik
+- Bila minta pulang: informed refusal`,
+     "poin": [
+      "p4",
+      "p5"
+     ]
+    }
+   ]
   }
  ]
 });
