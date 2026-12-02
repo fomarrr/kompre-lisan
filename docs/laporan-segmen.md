@@ -247,3 +247,20 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Kondisi sebelum kejang · Kondisi dengan kejang
 <!-- /k11 -->
+
+<!-- k12 -->
+### k12: Anak 8 tahun, bersin-bersin dan hidung mampet sejak 1 tahun
+
+35 segmen, 1 baris temuan.
+
+- **anamnesis**: Gejala hidung, mata, dan riwayat alergi (+temuan) · Lama keluhan dan gejala sinus · Tanda infeksi bakteri
+  - "Cerita kasus" (bersin pagi-malam, AC, mainan dan komik, TV dikeraskan) = jawaban pasien → temuan segmen pertama.
+- **pf**: Hidung, wajah, dan rongga mulut · Tanda radang sinus
+- **pp**: Darah dan imunologi · Pencitraan sinus
+- **diagnosis**: Masalah hidung · Masalah nasofaring · Masalah telinga · Klasifikasi menurut waktu · Klasifikasi menurut berat
+- **tatalaksana**: Prinsip pada alergi · Prinsip pada sinus · Simtomatik · Pasca-virus · Bakterial · Alergi: obat oral · Rinorea hebat
+- **edukasi** (tambahan, privat): Hindari pencetus · Cara pakai obat hidung · Kontrol
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Masalah hidung · Masalah sinus · Masalah telinga
+<!-- /k12 -->

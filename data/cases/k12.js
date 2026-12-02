@@ -75,7 +75,40 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Gejala hidung, mata, dan riwayat alergi",
+     "isi": `**Rhinitis**: bersin berulang, kontak debu, ingus encer, mata dan hidung gatal (+ mata merah), lakrimasi, tanda atopi, riwayat alergi, obat yang diminum, riwayat keluarga alergi
+**Alergi**: gatal, bersin, berair, shiner`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ],
+     "temuan": "**Cerita kasus**: bersin tiap pagi dan malam; tidur dengan AC; kamar banyak mainan dan buku komik; saat menonton TV suara harus dikeraskan"
+    },
+    {
+     "id": "c2",
+     "label": "Lama keluhan dan gejala sinus",
+     "isi": `**Rhinosinusitis**: akut < 4 minggu, subakut 4 minggu–3 bulan, kronis > 3 bulan; etiologi akut S. pneumoniae, H. influenzae; 2 gejala dari: hidung tersumbat, sekret, nyeri/tekanan wajah, hiposmia`,
+     "poin": [
+      "p6",
+      "p7"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Tanda infeksi bakteri",
+     "isi": `**Bakteri (3 dari)**: nyeri wajah unilateral, VAS 7–10, perubahan warna sekret, demam > 38, double sickening, ESR/CRP naik`,
+     "poin": [
+      "p8"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -122,7 +155,30 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Hidung, wajah, dan rongga mulut",
+     "isi": `**Rhinitis alergi**: rinoskopi anterior mukosa edema, basah, pucat atau livide, sekret encer, hipertrofi mukosa; allergic shiner (stasis vena akibat obstruksi), allergic salute, allergic crease di dorsum nasi; cobblestone dinding posterior faring; facies adenoid (mulut terbuka, langit-langit tinggi, gangguan gigi); geographic tongue`,
+     "poin": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tanda radang sinus",
+     "isi": `**Rhinosinusitis**: hiperemis, bengkak, post nasal drip; rinoskopi anterior dan posterior: pus di meatus medius/superior, mukosa edema hiperemis; pada anak bengkak dan merah di kantus medius`,
+     "poin": [
+      "p6",
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "pp",
@@ -153,7 +209,27 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Darah dan imunologi",
+     "isi": `- Eosinofil, IgE`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Pencitraan sinus",
+     "isi": `- Rhinosinusitis: foto polos (Waters, PA, lateral: perselubungan, air fluid level, penebalan mukosa maksila/frontal) atau CT scan (gold standard)`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -195,7 +271,52 @@
     }
    ],
    "gambar": [],
-   "catatan": "Slide menulis intermiten '< 4 hari/minggu atau < 4x/minggu'; pasangannya di persisten '> 4 minggu'."
+   "catatan": "Slide menulis intermiten '< 4 hari/minggu atau < 4x/minggu'; pasangannya di persisten '> 4 minggu'.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Masalah hidung",
+     "isi": `- Rhinitis alergi kronik`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Masalah nasofaring",
+     "isi": `- Hipertrofi adenoid`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Masalah telinga",
+     "isi": `- Otitis media`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Klasifikasi menurut waktu",
+     "isi": `- Intermiten: < 4 hari/minggu atau < 4 minggu
+- Persisten: > 4 hari/minggu atau > 4 minggu`,
+     "poin": [
+      "p4"
+     ],
+     "catatan": "Slide menulis intermiten '< 4 hari/minggu atau < 4x/minggu'; pasangannya di persisten '> 4 minggu'."
+    },
+    {
+     "id": "c5",
+     "label": "Klasifikasi menurut berat",
+     "isi": `- Ringan: tidak mengganggu aktivitas, tidur, olahraga, pekerjaan
+- Sedang-berat: ada > 1 gangguan tersebut`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -268,7 +389,67 @@
      "ket": "Slide tata laksana"
     }
    ],
-   "catatan": "Pasien anak 8 tahun, tetapi sebagian dosis tampak dosis dewasa. 'Amoxiclav tab 3 dd 62,5 mg' hanya menyebut satu angka."
+   "catatan": "Pasien anak 8 tahun, tetapi sebagian dosis tampak dosis dewasa. 'Amoxiclav tab 3 dd 62,5 mg' hanya menyebut satu angka.",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Prinsip pada alergi",
+     "isi": `**Rhinitis alergi**: avoidance, eliminasi alergen, antihistamin H1`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Prinsip pada sinus",
+     "isi": `**Rhinosinusitis**: tujuan mempercepat sembuh, cegah komplikasi dan kronik; prinsip membuka sumbatan kompleks ostiomeatal; antibiotik + dekongestan, amoksisilin-klavulanat atau sefalosporin gen 2 selama 10–14 hari`,
+     "poin": []
+    },
+    {
+     "id": "c3",
+     "label": "Simtomatik",
+     "isi": `**Simtomatik (< 10 hari)**: parasetamol 3 x 500 mg; oksimetazolin HCl 0,05% 2–3x atau pseudoefedrin 3 x 120 mg PO / efedrin HCl tetes hidung 2 x 1 tetes; cuci hidung NaCl 0,9%`,
+     "poin": [
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pasca-virus",
+     "isi": `**Post viral**: mometason furoat spray 2 x 2 puff; beklometason dipropionat`,
+     "poin": [
+      "p4"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Bakterial",
+     "isi": `**Bakterial**: amoksisilin 3 x 500 mg; amoksiklav 3 x 62,5 mg; klindamisin 3 x 300 mg; 10–14 hari`,
+     "poin": [
+      "p7",
+      "p8"
+     ],
+     "catatan": "'Amoxiclav tab 3 dd 62,5 mg' hanya menyebut satu angka."
+    },
+    {
+     "id": "c6",
+     "label": "Alergi: obat oral",
+     "isi": `**Alergi**: setirizin 1 x 10 mg; loratadin 1 x 10 mg; difenhidramin 2 x 25 mg; CTM 1 x 4 mg`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c7",
+     "label": "Rinorea hebat",
+     "isi": `**Rinorea hebat**: ipratropium (Atrovent) 2 x 2 puff; Nasonex 1 x 2 puff`,
+     "poin": [
+      "p9"
+     ]
+    }
+   ]
   }
  ]
 });
