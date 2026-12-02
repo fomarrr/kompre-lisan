@@ -129,6 +129,18 @@ Navigasi tiga mode ada di **header atas**. Tidak ada elemen menempel di bawah, t
 
 Ease awal 2,5, minimum 1,3. Kartu baru maks 20/hari (bisa diubah). Filter stase dan jenis (dosis/kriteria/algoritma).
 
+## Mode Pasien (data/pasien)
+
+Simulasi pasien interaktif ala Full Code, dipilih di setup Simulasi ("Ujian lisan (segmen)" / "Pasien (interaktif)"). Isi pasien dibuat AI dari kunci slide; header berlabel "Kasus simulasi AI" dan setup memuat disclaimer.
+
+- **File**: `data/pasien/index.js` (`window.PASIEN_FILES`) + `data/pasien/kXX.json`, dimuat dengan `fetch` saat Mode Pasien dibuka. Sesi di localStorage `kompre_pasien`, riwayat di `kompre_pasien_riwayat` (perangkat ini saja, tidak ikut sync).
+- **Skema**: `id`, `setting` (puskesmas/poli/IGD/bangsal), `keterangan`, `akut`, `identitas`, `keluhan`, `pembuka`, `vitalAwal` (kasus tanpa status), `anamnesis[{id, grup, tanya, jawab, kunci, segmen[], alasan?}]`, `pf[{id, grup, nama, temuan, kunci, segmen[], gambar?[{src}]}]`, `pp[{id, tes, tersedia, waktuMenit, hasil, kunci, segmen[], gambar?, alasan?}]`, `tindakan[{id, nama, jenis: obat|cairan|prosedur, dosisOpsi[{teks, benar, label?}], nilai: benar|netral|salah|berbahaya, alasan, segmen?}]`, `status[{id, vital{td,nadi,napas,suhu,spo2}, deskripsi, akhir?, transisi[{ke, menit?, tanpa?[], dengan?[]}]}]`, `diagnosis{kerja, sinonim[], dd[], pengecoh[], segmen[]}`, `edukasi[{id, teks, kunci, segmen?}]`, `disposisi{benar: pulang|kontrol|rawat|rujuk, alasanOpsi[{teks, benar}]}`, `targetWaktu[{id, label, jenis: pp|tindakan, ref, menit}]`, `catatan[]` (catatan slide yang tampil di debrief). `segmen` berbentuk `bagianId/komponenId` dari `data/cases`.
+- **Jam**: detik simulasi; anamnesis +15 dtk, PF +30 dtk, pesan penunjang +30 dtk (rujuk tidak memakan waktu), tindakan +1 mnt, sekali per item; layar terbuka juga menambah waktu; "Tunggu 5 menit". Hasil penunjang muncul setelah `waktuMenit` berlalu.
+- **Status**: transisi pertama yang syaratnya terpenuhi dijalankan, diulang sampai stabil (`menit`: jam ≥ menit; `tanpa`: belum diberi; `dengan`: sudah diberi). Status `akhir` tidak berubah lagi.
+- **Skor**: per area = item kunci yang dikerjakan / total kunci (tindakan benar dengan dosis salah bernilai 0,5; tindakan salah/berbahaya dicatat di debrief); diagnosis = kerja (cocok lewat sinonim) + tiap DD; disposisi = pilihan + alasan. Debrief: terlewat beserta alasan/segmen dan tautan Belajar, pemeriksaan tidak perlu, tindakan buruk, target waktu, perjalanan pasien, catatan slide, satu tap memasukkan kartu segmen terkait ke Hafalan.
+- **Aturan isi**: diagnosis, tata laksana, dan dosis "benar" sesuai `data/cases`; temuan slide dipakai persis, sisanya buatan AI dan konsisten; tiap segmen kunci anamnesis/PF/PP terwakili item kunci; obat berbahaya harus kontraindikasi nyata untuk pasien itu.
+- **Validator** (`cekPasien` + `validatePasien`): rujukan id, segmen kunci terpetakan, pp kunci punya hasil, graf status tercapai dan punya akhir, dosis benar muncul di jawaban kasus, pasangan lab tidak bertentangan (GDP–HbA1c, Hb–Ht), gambar ada.
+
 ## Progres, pindah device, versi
 
 - `localStorage`: `kompre_v1` (progres), `kompre_sesi` (sesi berjalan, tidak disinkron), `kompre_theme`, `kompre_psync`, `kompre_short`.

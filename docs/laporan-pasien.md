@@ -1,0 +1,49 @@
+# Laporan Mode Pasien
+
+Lima kasus contoh. Semua isi pasien buatan AI dari kunci slide; **⚠ = keputusan yang perlu dicek pemilik.**
+
+## Umum
+- ⚠ Data pasien dimuat dengan `fetch`, jadi Mode Pasien hanya jalan lewat http(s) (Pages atau server lokal), tidak lewat `file://`.
+- ⚠ Riwayat pasien disimpan di perangkat ini saja (tidak ikut Pindah Device/sync).
+- ⚠ Jam simulasi juga bertambah selama layar terbuka (seperti Full Code), selain biaya tiap aksi; status akut bisa memburuk saat membaca.
+- ⚠ Skor tindakan: obat benar dengan dosis salah dihitung 0,5; tindakan salah/berbahaya tidak mengurangi angka, hanya dicatat di debrief.
+- ⚠ Opsi dosis boleh punya `label` tampilan (mis. "175 mL/kg/hari") sementara `teks` mencocokkan kalimat slide untuk validator.
+- ⚠ Status pasien tidak memperhitungkan urutan atau dosis (mis. pilokarpin sebelum TIO turun tetap dihitung).
+
+## k07: nyeri dada, IGD (akut)
+- ⚠ Skenario dibuat "IGD RS tanpa cath lab, RS PCI > 2 jam" supaya fibrinolitik streptokinase (slide) menjadi tindakan benar; alteplase tidak dimasukkan sebagai pilihan.
+- ⚠ TTV (TD 140/90, nadi 60, napas 24, SpO2 93%), S3 dan ronki basal dibuat AI agar sesuai Killip II; EKG, gambar EKG/CXR, dan lab (Hb, Ht, hs-troponin T 143, dst.) dari slide.
+- ⚠ Target "EKG ≤ 10 menit" bukan dari slide; "door-to-needle < 30 menit" dari slide.
+- ⚠ Ketorolak sebagai "berbahaya" dan NaCl guyur sebagai "salah" adalah penilaian AI.
+- ⚠ DD (diseksi aorta, emboli paru) diambil dari daftar penyingkir di slide; pengecoh NSTEMI/angina stabil/kolik bilier buatan AI.
+- Status: tanpa O2 5 menit → hipoksia; tanpa fibrinolitik 30 menit → syok kardiogenik (akhir); O2 + aspirin + clopidogrel + streptokinase → membaik (akhir).
+
+## k01: DM, poli (kronik)
+- ⚠ Lab dibuat AI dan konsisten: GDS 262, GDP 186, HbA1c 8,2% (dipilih < 9% agar sesuai algoritme slide "≥ 7,5% → kombinasi 2 obat"), sehingga metformin + glimepiride benar dan insulin "salah".
+- ⚠ Pasien dibuat obesitas (IMT 32,5) dan hipertensi agar diagnosis lengkap sesuai format slide ("DM, HT, obesitas").
+- ⚠ Simvastatin 1 x 10 mg benar karena dislipidemia buatan AI (LDL 154, TG 220).
+- ⚠ DD (diabetes insipidus, hipertiroidisme) buatan AI; slide tidak memberi DD.
+- Disposisi kontrol (rawat jalan, evaluasi HbA1c 3 bulan).
+
+## k21: diare anak, puskesmas (akut)
+- ⚠ BB 10,5 kg dipilih agar dosis KaEN 3B (175 mL/kg/hari) dan zinc 10 mg (slide: berat > 10 kg) berlaku.
+- ⚠ Setting puskesmas rawat inap; elektrolit dan kultur "tidak tersedia, rujuk".
+- ⚠ Loperamid "berbahaya" (kontraindikasi < 2 tahun) dan target "rehidrasi ≤ 30 menit" buatan AI.
+- ⚠ DD intoleransi laktosa (feses asam, eritema natum di slide PF) dan ISK buatan AI; disposisi "rawat" karena slide memakai rehidrasi IV.
+- Status: tanpa rehidrasi 30 menit → lemas; 60 menit → dehidrasi berat (akhir).
+
+## k26: anafilaksis, puskesmas (akut)
+- TTV dari slide (TD 90/60, nadi 120, napas 30, BB 25 kg); SpO2 94% buatan AI.
+- ⚠ Menurut batas hipotensi di slide (70 + 2 x usia = 86), TD 90 belum hipotensi; diagnosis tetap "syok anafilaksis" mengikuti slide.
+- ⚠ "Dudukkan pasien" sebagai berbahaya dan target "epinefrin ≤ 5 menit" buatan AI.
+- ⚠ Skin prick test dan IgE spesifik (kunci slide) dibuat "tidak tersedia, rujuk"; tetap dihitung sebagai item kunci.
+- ⚠ DD (urtikaria akut dengan angioedema, asma eksaserbasi) dan pengecoh buatan AI.
+- Status: tanpa epinefrin 10 menit → berat (stridor); 25 menit → henti napas (akhir); epinefrin + cairan → membaik (akhir).
+
+## k28: mata merah, IGD (akut)
+- ⚠ Setting IGD RS tanpa dokter spesialis mata: slit lamp dan gonioskopi "rujuk".
+- ⚠ TIO 58 mmHg, visus 1/60, funduskopi CDR 0,7 buatan AI sesuai kriteria slide.
+- ⚠ Segmen penunjang "bila keratitis/uveitis/endoftalmitis" diwakili item PF "tanda pembeda" (bukan pemeriksaan wajib); uji fluoresein dan ANA dibuat tidak perlu.
+- ⚠ Tropikamid "berbahaya" dan target "asetazolamid ≤ 30 menit" buatan AI.
+- ⚠ Edukasi hanya satu butir kunci (slide memang hanya satu).
+- Status: asetazolamid + timolol atau manitol → TIO turun; lalu pilokarpin → terkendali (akhir); tanpa asetazolamid 60 menit → buruk (akhir).
