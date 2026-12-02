@@ -417,7 +417,7 @@
      "id": "p3",
      "t": "Aktivitas fisik 6 x 30 menit/minggu; turun 10 kg menurunkan TD 5–10 mmHg",
      "q": "Target aktivitas fisik dan efek penurunan BB pada TD?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p4",
@@ -451,7 +451,7 @@
    "tanya": "Bagaimana tatalaksana farmakologinya? Sebutkan obat, dosis, dan efek samping.",
    "isi": `- Hipertensi: captopril 2 x 6,25 mg (SE: batuk, angioedema)
 - Dislipidemia: simvastatin 1 x 20 mg (SE: miopati, OT/PT meningkat); lini 2: asam nikotinik, ezetimibe
-- Hitung cardiovascular risk (skor Framingham); slide juga menampilkan bagan SCORE 10-year cardiovascular risk
+- Hitung cardiovascular risk (skor Framingham)
 - TTH: ibuprofen 200–400 mg prn nyeri, NSAID lain juga bisa; kalau kronik amitriptilin 10–25 mg/hari 3–4 minggu
 
 **Algoritma hipertensi (gambar)**
@@ -565,7 +565,7 @@
      "ket": "Tabel intensitas statin"
     }
    ],
-   "catatan": "Teks menulis captopril tunggal, sedangkan algoritma di gambar menganjurkan kombinasi dua obat sebagai terapi inisial. Sumber tidak punya slide tatalaksana tersendiri; isi diambil dari tabel pencegahan dan slide sesudahnya.",
+   "catatan": "Teks menulis captopril tunggal, sedangkan algoritma di gambar menganjurkan kombinasi dua obat sebagai terapi inisial. Sumber tidak punya slide tatalaksana tersendiri; isi diambil dari tabel pencegahan dan slide sesudahnya. Slide juga menampilkan bagan SCORE 10-year cardiovascular risk.",
    "sumberHal": [
     27,
     28,

@@ -227,7 +227,7 @@
    "tanya": "Bagaimana tata laksana menurut etiologi? Sebutkan dosis.",
    "isi": `- Gatal dominan: antihistamin dahulu
 - Bakteri: ofloksasin tetes 0,3% 4 x 1 tetes (10 hari) + kloramfenikol salep 1% malam
-- Virus: kompres hangat; asiklovir salep 3% 5x/hari 10 hari bila HSV; (slide lain: cetirizine 10 mg + fluorometolon 0,1% 2 x 1 tetes)
+- Virus: kompres hangat; asiklovir salep 3% 5x/hari 10 hari bila HSV; cetirizine 10 mg + fluorometolon 0,1% 2 x 1 tetes
 - Alergi: cetirizine 10 mg; fluorometolon 0,1% 2 x 1 tetes 2 minggu; kompres dingin
 - Gonore: kloramfenikol tetes 1% tiap jam + suntikan 50.000 U/kg/hari sampai kuman negatif 3 hari berturut-turut
 - Air mata buatan`,
@@ -278,7 +278,7 @@
     }
    ],
    "gambar": [],
-   "catatan": "Penulis menyatakan sumber tidak lengkap dan bagian ini disusun dengan perkiraan. Steroid tetes dicantumkan juga untuk etiologi virus."
+   "catatan": "Penulis menyatakan sumber tidak lengkap dan bagian ini disusun dengan perkiraan. Steroid tetes dicantumkan juga untuk etiologi virus. Cetirizine + fluorometolon untuk virus berasal dari slide lain kasus ini."
   },
   {
    "id": "edukasi",

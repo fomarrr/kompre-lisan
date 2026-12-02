@@ -199,7 +199,7 @@
      "id": "p1",
      "t": "Oksigen bila SaO2 < 95%",
      "q": "Kapan memberi oksigen?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p2",

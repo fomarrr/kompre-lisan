@@ -439,19 +439,19 @@
      "id": "p1",
      "t": "(25 kkal x kgBB) + (40 kkal x %TBSA)",
      "q": "Rumus kebutuhan kalori 24 jam?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p2",
      "t": "Protein 2,5–3 g/kg/hari",
      "q": "Kebutuhan protein?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p3",
      "t": "Karbohidrat 30–40%; lemak 15–25 g/hari",
      "q": "Kebutuhan karbohidrat dan lemak?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p4",

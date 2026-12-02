@@ -157,7 +157,7 @@
     },
     {
      "id": "p4",
-     "t": "Waktu penutupan: trimester 1, minggu ke-5 (slide)",
+     "t": "Waktu penutupan: trimester 1, minggu ke-5",
      "q": "Kapan seharusnya celah menutup?",
      "jenis": "kriteria"
     },

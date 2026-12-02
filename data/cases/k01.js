@@ -83,7 +83,7 @@
     },
     {
      "id": "p10",
-     "t": "Riwayat melahirkan bayi > 4000 g atau PCOS"
+     "t": "Riwayat melahirkan bayi BBL > 4000 atau PCOS"
     },
     {
      "id": "p11",
@@ -221,7 +221,7 @@
 - **Sindrom metabolik**: HT (>130/80 mmHg), obesitas sentral, dislipidemia, gula
 - Jangan lupa tulis diagnosis lengkap: DM, HT, obesitas, dll.
 
-**Kriteria diagnosis (tabel di slide)**
+**Kriteria diagnosis**
 - GDP ≥ 126 mg/dL (puasa = tidak ada asupan kalori minimal 8 jam), atau
 - Glukosa plasma 2 jam setelah TTGO beban 75 g ≥ 200 mg/dL, atau
 - GDS ≥ 200 mg/dL dengan keluhan klasik, atau
@@ -305,7 +305,7 @@
      "ket": "Catatan tangan batas sindrom metabolik"
     }
    ],
-   "catatan": "Teks ketik menulis HT sindrom metabolik >130/80 mmHg, coretan tangan 130/85. Batas lingkar pinggang di coretan (102/88 cm) berbeda dari batas Asia yang dipakai kasus lain di sumber (90/80 cm). Alur 'normal → ulang 2x normal → OGTT' pada teks ketik tidak persis sama dengan gambar algoritma."
+   "catatan": "Teks ketik menulis HT sindrom metabolik >130/80 mmHg, coretan tangan 130/85. Batas lingkar pinggang di coretan (102/88 cm) berbeda dari batas Asia yang dipakai kasus lain di sumber (90/80 cm). Alur 'normal → ulang 2x normal → OGTT' pada teks ketik tidak persis sama dengan gambar algoritma. Kriteria diagnosis disalin dari tabel di slide."
   },
   {
    "id": "tata-nonfarmako",
@@ -325,7 +325,7 @@
 - Penyesuaian kalori
   - Status gizi: gemuk −20%, lebih −10%, kurang +20%
   - Usia > 40 tahun: −5% (40–59), −10% (60–69), −20% (>70)
-  - Stres metabolik (sepsis, operasi, trauma): +10–30% (sumber: 10–30%)
+  - Stres metabolik (sepsis, operasi, trauma): 10–30%
   - Aktivitas fisik: ringan +10%, sedang +20%, berat +30–50%
   - Hamil: trimester I, II +300 kkal; trimester III dan laktasi +500 kkal
 
@@ -336,19 +336,19 @@
      "id": "p1",
      "t": "Komposisi: KH 45–65%, protein 15–20%, lemak 20–25%",
      "q": "Komposisi makronutrien diet DM?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p2",
      "t": "Kolesterol < 300 mg/hari, serat 25 g/hari",
      "q": "Batas kolesterol dan target serat harian?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p3",
      "t": "Kebutuhan kalori: pria 30, wanita 25 kkal/kg BB ideal",
      "q": "Kalori basal per kg BB ideal pada pria dan wanita?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p4",
@@ -360,25 +360,25 @@
      "id": "p5",
      "t": "Koreksi status gizi: gemuk −20%, lebih −10%, kurang +20%",
      "q": "Penyesuaian kalori menurut status gizi?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p6",
      "t": "Koreksi usia: −5% (40–59), −10% (60–69), −20% (>70)",
      "q": "Penyesuaian kalori menurut usia?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p7",
      "t": "Koreksi aktivitas (+10/+20/+30–50%) dan stres metabolik (10–30%)",
      "q": "Penyesuaian kalori untuk aktivitas dan stres metabolik?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p8",
      "t": "Aktivitas fisik 30–60 menit, 3–5x/minggu, intensitas sedang",
      "q": "Anjuran aktivitas fisik?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p9",
@@ -386,7 +386,7 @@
     }
    ],
    "gambar": [],
-   "catatan": "Slide tidak menulis tanda +/− untuk stres metabolik; ditulis 10–30%."
+   "catatan": "Slide tidak menulis tanda +/− untuk stres metabolik; ditulis 10–30%. Stres metabolik di slide ditulis 10–30% tanpa tanda +; kemungkinan maksudnya penambahan kalori."
   },
   {
    "id": "tata-farmako",

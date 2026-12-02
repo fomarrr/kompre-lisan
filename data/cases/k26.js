@@ -145,8 +145,8 @@
    ],
    "tanya": "Sebutkan prinsip tata laksana lengkap termasuk terapi tambahan.",
    "isi": `1. Elevasi kaki, hindari paparan
-2. Epinefrin 1:1000 0,01 mg/kg, maks 0,3 mL, ulang 10–15 menit, 2–3x (slide lain: tiap 5–15 menit; dewasa maks 0,5 mL)
-3. Cairan 20 mL/kg dalam 1 jam (slide lain: bolus ulang sampai total 60 mL/kg); oksigen 6–8 L/menit
+2. Epinefrin 1:1000 0,01 mg/kg, maks 0,3 mL, ulang 10–15 menit, 2–3x
+3. Cairan 20 mL/kg dalam 1 jam; oksigen 6–8 L/menit
 4. Difenhidramin 1–2 mg/kg maks 50 mg IV/IM
 5. Metilprednisolon 1–2 mg/kg maks 125 mg IV (cegah reaksi bifasik sampai 3 hari)
 6. Salbutamol 2,5 mg dalam NaCl 0,9% 4 mL (?) nebulisasi; adrenalin nebulisasi untuk airway
@@ -215,7 +215,7 @@
      "ket": "Prinsip tata laksana"
     }
    ],
-   "catatan": "Dosis maksimal ranitidin ditulis '50 cc'. Salbutamol dalam 4 mL diberi tanda tanya di sumber."
+   "catatan": "Dosis maksimal ranitidin ditulis '50 cc'. Salbutamol dalam 4 mL diberi tanda tanya di sumber. Slide lain menulis epinefrin tiap 5–15 menit, dewasa maks 0,5 mL. Slide lain menulis bolus cairan diulang sampai total 60 mL/kg."
   },
   {
    "id": "diagnosis",

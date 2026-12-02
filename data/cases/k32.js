@@ -137,7 +137,7 @@
      "id": "p3",
      "t": "Needle decompression ICS 2 garis midklavikula",
      "q": "Tindakan segera tension pneumothorax dan lokasinya?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p4",

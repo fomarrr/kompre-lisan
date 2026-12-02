@@ -413,7 +413,7 @@
    ],
    "tanya": "Obat apa saat demam? Kapan profilaksis intermiten dan rumatan?",
    "isi": `- Parasetamol 10–15 mg/kg/kali tiap 4–6 jam; ibuprofen 5–10 mg/kg/kali 3–4x
-- Diazepam oral 0,3 mg/kg tiap 8 jam atau rektal 0,5 mg/kg (5 mg < 12 kg; 10 mg ≥ 12 kg), maks 7,5 mg/kali (slide), 48 jam pertama demam bila suhu > 38,5 °C; ES ataksia, iritabel, sedasi
+- Diazepam oral 0,3 mg/kg tiap 8 jam atau rektal 0,5 mg/kg (5 mg < 12 kg; 10 mg ≥ 12 kg), maks 7,5 mg/kali, 48 jam pertama demam bila suhu > 38,5 °C; ES ataksia, iritabel, sedasi
 - Indikasi intermiten: kelainan neurologis berat (palsi serebral), ≥ 4x setahun, usia < 6 bulan, kejang pada suhu < 39 °C, suhu naik cepat pada episode sebelumnya
 - Rumatan (salah satu): kejang > 15 menit, kelainan neurologis (hemiparesis, Todd, CP, RM, hidrosefalus), fokal; pertimbangkan bila berulang ≥ 2x/24 jam, usia < 12 bulan, ≥ 4x/tahun
 - Fenobarbital 3–4 mg/kg/hari 1–2 dosis; asam valproat 15–40 mg/kg/hari 2–3 dosis (hati); 1 tahun bebas kejang lalu turun bertahap 1–2 bulan`,

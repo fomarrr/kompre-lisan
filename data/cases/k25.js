@@ -429,7 +429,7 @@
     },
     {
      "id": "p2",
-     "t": "BCG, hepatitis B, polio, DTP-Hib, PCV pada usia < 8 bulan",
+     "t": "HB lahir, 2, 3, 4 bulan; polio 0–4; BCG sekali; DTP-Hib 2, 3, 4 bulan; PCV 2, 4, 6",
      "q": "Imunisasi yang seharusnya sudah didapat?",
      "jenis": "kriteria"
     },
@@ -475,13 +475,13 @@
      "id": "p1",
      "t": "6–8 bulan: 2–3x makan, sampai 125 mL, ASI:MPASI 70:30",
      "q": "MPASI usia 6–8 bulan?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p2",
      "t": "9–11 bulan: 3–4x, 50:50",
      "q": "MPASI usia 9–11 bulan?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p3",
@@ -528,19 +528,19 @@
      "id": "p1",
      "t": "Awal: 80–100 kkal, protein 1–1,5 g, cairan 130 mL/kg",
      "q": "Kebutuhan fase awal?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p2",
      "t": "Transisi: 100–150 kkal, protein 2–3 g",
      "q": "Kebutuhan fase transisi?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p3",
      "t": "Rehabilitasi: 150–220 kkal, protein 3–4 g",
      "q": "Kebutuhan fase rehabilitasi?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p4",

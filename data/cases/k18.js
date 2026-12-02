@@ -277,7 +277,7 @@
     },
     {
      "id": "p5",
-     "t": "Ketorolak 30 mg IV/8 jam; seftriakson 1 g/12 jam (versi slide lain)",
+     "t": "Ketorolak 30 mg IV/8 jam; seftriakson 1 g/12 jam",
      "q": "Alternatif yang tercantum di slide lain?",
      "jenis": "dosis"
     },

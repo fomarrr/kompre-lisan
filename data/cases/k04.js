@@ -596,7 +596,7 @@ R/ Cotrimoxazole 480 mg tab No. XXVIII — S 1 dd tab 2`,
      "id": "p5",
      "t": "Monitor minggu 2, 4, 8, 12, 24",
      "q": "Jadwal monitoring setelah mulai ARV?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p6",

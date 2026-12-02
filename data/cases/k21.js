@@ -239,7 +239,7 @@
     },
     {
      "id": "p4",
-     "t": "Zinc 10 mg 14 hari (tertulis untuk > 10 kg)",
+     "t": "Zinc 10 mg 14 hari untuk berat > 10 kg",
      "q": "Dosis dan lama zinc pada slide?",
      "jenis": "dosis"
     },
@@ -405,7 +405,7 @@
     },
     {
      "id": "p6",
-     "t": "Proteksi tidak 100%"
+     "t": "Proteksi sekitar 90%, bila sakit lebih ringan"
     }
    ],
    "gambar": [

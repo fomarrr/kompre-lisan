@@ -44,7 +44,7 @@
     },
     {
      "id": "p2",
-     "t": "TFU 20–36 minggu = usia kehamilan + 2 cm (slide)",
+     "t": "TFU 20–36 minggu = usia kehamilan + 2 cm",
      "q": "Bagaimana menafsirkan TFU 28 cm?",
      "jenis": "kriteria"
     },
@@ -259,7 +259,7 @@
    "id": "tatalaksana",
    "jenis": "tatalaksana",
    "tanya": "Bagaimana tata laksananya?",
-   "isi": `- Klotrimazol 1 g per vaginam (slide mencantumkan: klotrimazol 1 g per vaginam)
+   "isi": `- Klotrimazol 1 g per vaginam
 - Itraconazole 2 x 200 mg selama 2 hari (sediaan 100 mg)
 - Kontraindikasi: fluconazole 150 mg tab tunggal
 - Notifikasi pasangan
@@ -274,7 +274,7 @@
     },
     {
      "id": "p2",
-     "t": "Itraconazole 2 x 200 mg 2 hari (tercantum di slide)",
+     "t": "Itraconazole 2 x 200 mg 2 hari",
      "q": "Dosis itraconazole yang tercantum?",
      "jenis": "dosis"
     },

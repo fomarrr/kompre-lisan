@@ -366,7 +366,7 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
      "id": "p5",
      "t": "Diet DASH: Na < 8 g/hari, protein < 2 g/hari",
      "q": "Batas natrium dan protein pada diet DASH di sumber?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p6",
@@ -448,7 +448,7 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
      "id": "p2",
      "t": "Metformin dihentikan/diganti bila eGFR < 30",
      "q": "Kapan metformin diganti?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p3",

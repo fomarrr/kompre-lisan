@@ -286,9 +286,9 @@
    ],
    "tanya": "Bagaimana tata laksana sindrom Cushing pada kasus ini?",
    "isi": `- Prinsip: cari dan atasi penyebab; kasus ini: tapering off
-- Slide: stop kortikosteroid tapering off setelah 2 minggu: 2–4 mg/minggu (cegah krisis adrenal; adrenal atrofi)
+- Stop kortikosteroid tapering off setelah 2 minggu: 2–4 mg/minggu (cegah krisis adrenal; adrenal atrofi)
 - Waspada: insufisiensi adrenal sekunder, perburukan penyakit dasar, gejala withdrawal
-- Ekivalensi (slide): prednison : metilprednisolon : hidrokortison : deksametason = 1 : 0,8 : 4 : 1,6
+- Ekivalensi: prednison : metilprednisolon : hidrokortison : deksametason = 1 : 0,8 : 4 : 1,6
 - Alur: turunkan dosis ke fisiologis → hidrokortison pagi/selang sehari → kortisol pagi: < 3 mcg/dL insufisien (lanjut, ulang 4–6 minggu); 3–20 tes lanjutan; > 20 aksis pulih, boleh stop`,
    "poin": [
     {
@@ -309,7 +309,7 @@
     },
     {
      "id": "p4",
-     "t": "Ekivalensi pred : MP : hidrokortison : dexa = 1 : 0,8 : 4 : 1,6 (slide)",
+     "t": "Ekivalensi pred : MP : hidrokortison : dexa = 1 : 0,8 : 4 : 1,6",
      "q": "Ekivalensi steroid pada slide?",
      "jenis": "kriteria"
     },

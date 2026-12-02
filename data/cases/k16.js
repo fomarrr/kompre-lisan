@@ -426,7 +426,7 @@
    ],
    "tanya": "Apa efek samping OAT dan penanganannya?",
    "isi": `**Mayor (hentikan, rujuk)**: ruam (S, H, R, Z); tuli dan vertigo (S → stop S); ikterus/hepatitis (H, Z, R); bingung; gangguan visus (E → stop E); syok, purpura, gagal ginjal (S)
-**Minor (lanjutkan, cek dosis)**: mual, anoreksia (Z, R, H) → obat dengan sedikit makanan atau sebelum tidur; nyeri sendi (H pada slide) → aspirin/NSAID/parasetamol; kesemutan (H) → piridoksin 50–75 mg/hari; mengantuk (H) → minum sebelum tidur; urin merah (R) → jelaskan normal; sindrom flu (R intermiten) → ubah jadi harian`,
+**Minor (lanjutkan, cek dosis)**: mual, anoreksia (Z, R, H) → obat dengan sedikit makanan atau sebelum tidur; nyeri sendi (H) → aspirin/NSAID/parasetamol; kesemutan (H) → piridoksin 50–75 mg/hari; mengantuk (H) → minum sebelum tidur; urin merah (R) → jelaskan normal; sindrom flu (R intermiten) → ubah jadi harian`,
    "poin": [
     {
      "id": "p1",

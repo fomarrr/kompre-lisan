@@ -319,7 +319,6 @@
       <p class="sec-tanya">${esc(b.tanya)}</p>
       ${open ? `<div class="reveal ${animate ? "in" : ""} stack" style="margin-top:12px">
           ${b.isi ? `<div class="isi">${renderIsi(b.isi)}</div>` : ""}
-          ${(b.poin || []).length ? `<div><div class="label" style="margin-bottom:6px">Poin kunci</div><ul class="poin">${b.poin.map((p) => `<li><span class="bullet"></span><span>${esc(p.t)}${p.jenis ? ` <span class="chip chip-blue" style="font-size:11px">${JENIS_POIN[p.jenis] || p.jenis}</span>` : ""}</span></li>`).join("")}</ul></div>` : ""}
           ${renderFigs(b)}
           ${renderSumberHal(b)}
           ${renderCatatan(b)}
@@ -460,7 +459,7 @@
       ${kunci ? `<div class="reveal in stack" style="margin-top:16px">
         <div><div class="row" style="margin-bottom:6px"><span class="label grow">Centang poin yang tersebut</span><span class="tiny muted num" id="cnt">${on.size}/${(b.poin || []).length}</span></div>
           <ul class="poin check">${(b.poin || []).map((p) => `<li class="${on.has(p.id) ? "on" : ""}" data-p="${esc(p.id)}" role="checkbox" aria-checked="${on.has(p.id)}" tabindex="0"><input type="checkbox" class="k" tabindex="-1" ${on.has(p.id) ? "checked" : ""}/><span>${esc(p.t)}</span></li>`).join("")}</ul></div>
-        <details><summary class="small" style="cursor:pointer;font-weight:600">Kunci lengkap</summary><div class="isi" style="margin-top:8px">${renderIsi(b.isi)}</div>${renderFigs(b)}${renderSumberHal(b)}</details>
+        <details><summary class="small" style="cursor:pointer;font-weight:600">Lihat jawaban lengkap</summary><div class="isi" style="margin-top:8px">${renderIsi(b.isi)}</div>${renderFigs(b)}${renderSumberHal(b)}</details>
         ${renderCatatan(b)}
       </div>` : ""}`;
     const ta = $("#jawab", body);

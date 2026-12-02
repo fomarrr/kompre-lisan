@@ -153,7 +153,7 @@
      "id": "p2",
      "t": "ASI tiap 3 jam, 10–30 menit",
      "q": "Frekuensi dan durasi menyusui?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p3",
@@ -363,13 +363,13 @@
      "id": "p2",
      "t": "8,5 kg x 110 = 935 kkal/hari",
      "q": "Kebutuhan kalori anak ini?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p3",
      "t": "RDA 0–6 bln 120; 6–12 bln 110; 1–3 th 100",
      "q": "RDA menurut usia?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p4",
@@ -411,25 +411,25 @@
      "id": "p1",
      "t": "9–11 bulan ASI : MPASI = 50 : 50",
      "q": "Komposisi pada usia 9 bulan?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p2",
      "t": "ASI 470 kkal ≈ 700 mL (0,67 kkal/mL)",
      "q": "Berapa mL ASI per hari?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p3",
      "t": "MPASI 470 kkal: 3 makan + 1 selingan",
      "q": "Pemberian MPASI pada kasus?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p4",
      "t": "9–11 bulan: ½–¾ mangkuk 250 mL, 3–4x",
      "q": "Porsi dan frekuensi MPASI 9–11 bulan?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p5",
@@ -473,7 +473,7 @@
      "id": "p3",
      "t": "< 3 bln 750 g; 4–6 bln 600 g; trimester 3 400 g per bulan",
      "q": "Target kenaikan berat per bulan?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p4",
@@ -524,19 +524,19 @@
      "id": "p4",
      "t": "Suhu ruang 3–4 jam optimal",
      "q": "Daya tahan ASI perah di suhu ruang?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p5",
      "t": "Kulkas ≤ 4 °C: 72 jam optimal",
      "q": "Daya tahan ASI perah di kulkas?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p6",
      "t": "Freezer: 6 bulan optimal",
      "q": "Daya tahan ASI perah di freezer?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p7",

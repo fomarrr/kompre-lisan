@@ -234,7 +234,7 @@ Fase stabilisasi jangan langsung 100% kebutuhan (cegah refeeding syndrome)`,
      "id": "p2",
      "t": "Energi awal 80–100 kkal/kg (520–650 kkal)",
      "q": "Energi fase awal cara I?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p3",
@@ -246,13 +246,13 @@ Fase stabilisasi jangan langsung 100% kebutuhan (cegah refeeding syndrome)`,
      "id": "p4",
      "t": "Fase transisi F-100, 100–150 kkal/kg",
      "q": "Energi fase transisi?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p5",
      "t": "Rehabilitasi 150–220 kkal/kg, protein 4–6 g/kg",
      "q": "Energi dan protein fase rehabilitasi?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p6",

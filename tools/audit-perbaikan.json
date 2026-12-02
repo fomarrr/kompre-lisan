@@ -1,0 +1,49 @@
+{
+ "perbaikan": [
+  { "kasus": "k01", "bagian": "anamnesis", "poin": "p10", "t": "Riwayat melahirkan bayi BBL > 4000 atau PCOS" },
+  { "kasus": "k13", "bagian": "stadium", "poin": "p4", "t": "Hiperemis: penisilin/ampisilin 7 hari (alergi: eritromisin), analgetik, tetes hidung", "q": "Terapi stadium hiperemis?", "jenis": "" },
+  { "kasus": "k21", "bagian": "imunisasi", "poin": "p6", "t": "Proteksi sekitar 90%, bila sakit lebih ringan" },
+  { "kasus": "k25", "bagian": "imunisasi", "poin": "p2", "t": "HB lahir, 2, 3, 4 bulan; polio 0–4; BCG sekali; DTP-Hib 2, 3, 4 bulan; PCV 2, 4, 6" },
+
+  { "kasus": "k10", "bagian": "hamil", "poin": "p2", "t": "TFU 20–36 minggu = usia kehamilan + 2 cm", "masalah": "komentar" },
+  { "kasus": "k10", "bagian": "tatalaksana", "poin": "p2", "t": "Itraconazole 2 x 200 mg 2 hari", "masalah": "komentar" },
+  { "kasus": "k13", "bagian": "tatalaksana", "poin": "p1", "t": "Penisilin 4 x 50–100 mg/kgBB, 7 hari", "masalah": "komentar" },
+  { "kasus": "k18", "bagian": "tatalaksana", "poin": "p5", "t": "Ketorolak 30 mg IV/8 jam; seftriakson 1 g/12 jam", "masalah": "komentar" },
+  { "kasus": "k20", "bagian": "diagnosis", "poin": "p4", "t": "Waktu penutupan: trimester 1, minggu ke-5", "masalah": "komentar" },
+  { "kasus": "k21", "bagian": "tatalaksana", "poin": "p4", "t": "Zinc 10 mg 14 hari untuk berat > 10 kg", "masalah": "komentar" },
+  { "kasus": "k30", "bagian": "tatalaksana", "poin": "p4", "t": "Ekivalensi pred : MP : hidrokortison : dexa = 1 : 0,8 : 4 : 1,6", "masalah": "komentar" },
+
+  { "kasus": "k01", "bagian": "diagnosis", "ganti": ["**Kriteria diagnosis (tabel di slide)**", "**Kriteria diagnosis**"], "catatan": "Kriteria diagnosis disalin dari tabel di slide." },
+  { "kasus": "k01", "bagian": "tata-nonfarmako", "ganti": ["+10–30% (sumber: 10–30%)", "10–30%"], "catatan": "Stres metabolik di slide ditulis 10–30% tanpa tanda +; kemungkinan maksudnya penambahan kalori." },
+  { "kasus": "k02", "bagian": "tatalaksana", "ganti": ["; slide juga menampilkan bagan SCORE 10-year cardiovascular risk", ""], "catatan": "Slide juga menampilkan bagan SCORE 10-year cardiovascular risk." },
+  { "kasus": "k10", "bagian": "tatalaksana", "ganti": ["Klotrimazol 1 g per vaginam (slide mencantumkan: klotrimazol 1 g per vaginam)", "Klotrimazol 1 g per vaginam"] },
+  { "kasus": "k11", "bagian": "bpjs", "ganti": ["Bisa daring atau luring (slide: saat pandemi utamakan daring)", "Bisa online, bisa offline (karena masih pandemi ya utamain online ya)"] },
+  { "kasus": "k16", "bagian": "efek", "ganti": ["nyeri sendi (H pada slide)", "nyeri sendi (H)"] },
+  { "kasus": "k24", "bagian": "obatdemam", "ganti": ["maks 7,5 mg/kali (slide)", "maks 7,5 mg/kali"] },
+  { "kasus": "k26", "bagian": "lengkap", "ganti": [" (slide lain: tiap 5–15 menit; dewasa maks 0,5 mL)", ""], "catatan": "Slide lain menulis epinefrin tiap 5–15 menit, dewasa maks 0,5 mL." },
+  { "kasus": "k26", "bagian": "lengkap", "ganti": [" (slide lain: bolus ulang sampai total 60 mL/kg)", ""], "catatan": "Slide lain menulis bolus cairan diulang sampai total 60 mL/kg." },
+  { "kasus": "k28", "bagian": "tatalaksana", "ganti": ["Asetazolamid 500 mg (slide: IV)", "Asetazolamid 500 mg IV"] },
+  { "kasus": "k28", "bagian": "tatalaksana", "ganti": [" (slide kuliah: 3 x 250 mg)", ""], "catatan": "Slide kuliah menulis asetazolamid 3 x 250 mg." },
+  { "kasus": "k28", "bagian": "tatalaksana", "ganti": [" (slide kuliah: 2 tetes)", ""], "catatan": "Slide kuliah menulis pilokarpin 2 tetes." },
+  { "kasus": "k29", "bagian": "tatalaksana", "ganti": ["(slide lain: cetirizine 10 mg + fluorometolon 0,1% 2 x 1 tetes)", "cetirizine 10 mg + fluorometolon 0,1% 2 x 1 tetes"], "catatan": "Cetirizine + fluorometolon untuk virus berasal dari slide lain kasus ini." },
+  { "kasus": "k30", "bagian": "tatalaksana", "ganti": ["- Slide: stop kortikosteroid", "- Stop kortikosteroid"] },
+  { "kasus": "k30", "bagian": "tatalaksana", "ganti": ["Ekivalensi (slide):", "Ekivalensi:"] }
+ ],
+ "dibiarkan": [
+  { "at": "k03/diagnosis", "detail": "(FC di soal tidak diketahui kelasnya karena tidak jelas)", "alasan": "keterangan ini tertulis di slide" },
+  { "at": "k26/lengkap", "detail": "(?)", "alasan": "tanda tanya tertulis di slide" },
+  { "at": "k08/pf", "detail": "± 2", "alasan": "dari slide gambar" },
+  { "at": "k08/pf", "detail": "± 32", "alasan": "dari slide gambar" },
+  { "at": "k08/tatalaksana", "detail": "+ 60", "alasan": "penghubung (besi + vitamin C), bukan tanda" },
+  { "at": "k20/edukasi", "detail": "± 35", "alasan": "dari slide gambar" },
+  { "at": "k23/pf", "detail": "+2", "alasan": "z-score WHO dari slide gambar" },
+  { "at": "k23/pf", "detail": "+3", "alasan": "z-score WHO dari slide gambar" },
+  { "at": "k23/regimen", "detail": "± 700", "alasan": "slide: 701 ml (dibulatkan jadi 700 ml)" },
+  { "at": "k23/regimen", "detail": "+ 2", "alasan": "penghubung (3 x 150 + 2 x 125 mL), bukan tanda" },
+  { "at": "k23/regimen", "detail": "+ 1", "alasan": "penghubung (3 makan + 1 selingan), bukan tanda" },
+  { "at": "k25/gizi", "detail": "+ 2", "alasan": "penghubung (3 makan + 2 selingan), bukan tanda" },
+  { "at": "k26/diagnosis", "detail": "+ 2", "alasan": "rumus 70 + 2x usia dari tulisan tangan" },
+  { "at": "k28/anamnesis", "detail": "± 60", "alasan": "dari slide gambar" },
+  { "at": "k28/diagnosis", "detail": "+ 3", "alasan": "penghubung (2 gejala + 3 tanda), bukan tanda" }
+ ]
+}

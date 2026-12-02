@@ -314,7 +314,7 @@
      "id": "p2",
      "t": "Air 2–3 L/hari",
      "q": "Target minum?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p3",

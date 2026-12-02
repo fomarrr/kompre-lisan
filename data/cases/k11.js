@@ -429,7 +429,7 @@
    "id": "bpjs",
    "jenis": "lain",
    "tanya": "Jelaskan cara pendaftaran BPJS.",
-   "isi": `- Bisa daring atau luring (slide: saat pandemi utamakan daring)
+   "isi": `- Bisa online, bisa offline (karena masih pandemi ya utamain online ya)
 - KTP dan KK (fotokopi bila luring)
 - Foto 3x4 terbaru (luring)
 - Iuran pertama (luring)

@@ -325,9 +325,9 @@
     476
    ],
    "tanya": "Apa tata laksana emergensinya? Sebutkan dosis dan mekanisme.",
-   "isi": `- Asetazolamid 500 mg (slide: IV), setelah 1 jam 4 x 250 mg (slide kuliah: 3 x 250 mg); target TIO < 21; KCl 500 mg (hipokalemia)
+   "isi": `- Asetazolamid 500 mg IV, setelah 1 jam 4 x 250 mg; target TIO < 21; KCl 500 mg (hipokalemia)
 - Timolol 0,5% 2 x 1 tetes (atau betaksolol 0,5%): menurunkan produksi akueous
-- 30–60 menit kemudian pilokarpin 2% (slide kuliah: 2 tetes) tiap 30 menit selama 1–2 jam lalu tiap 6 jam: menambah outflow (setelah TIO < 40)
+- 30–60 menit kemudian pilokarpin 2% tiap 30 menit selama 1–2 jam lalu tiap 6 jam: menambah outflow (setelah TIO < 40)
 - Manitol 20% 2 g/kg atau gliserin 50% 1–1,5 g/kg bila TIO > 40–50 atau tidak respons asetazolamid; pantau lab, toraks, ekokardiografi
 - Deksametason/betametason tetes 3–4x/hari
 - Analgetik, antiemetik, batasi cairan`,
@@ -386,7 +386,7 @@
      "ket": "Tata laksana medikamentosa"
     }
    ],
-   "catatan": "Dosis lanjutan asetazolamid berbeda antar slide (4 x 250 mg dan 3 x 250 mg)."
+   "catatan": "Dosis lanjutan asetazolamid berbeda antar slide (4 x 250 mg dan 3 x 250 mg). Slide kuliah menulis asetazolamid 3 x 250 mg. Slide kuliah menulis pilokarpin 2 tetes."
   },
   {
    "id": "bedah",

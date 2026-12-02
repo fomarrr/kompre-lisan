@@ -332,9 +332,8 @@
     },
     {
      "id": "p4",
-     "t": "Penisilin 50–100 mg/kgBB/hari (4 dosis); amoksisilin 40 mg/kgBB/hari (3 dosis); eritromisin 40 mg/kgBB/hari",
-     "q": "Dosis antibiotik stadium hiperemis?",
-     "jenis": "dosis"
+     "t": "Hiperemis: penisilin/ampisilin 7 hari (alergi: eritromisin), analgetik, tetes hidung",
+     "q": "Terapi stadium hiperemis?"
     },
     {
      "id": "p5",
@@ -389,7 +388,7 @@
    "poin": [
     {
      "id": "p1",
-     "t": "Penisilin 4 x 50–100 mg/kgBB, 7 hari (tertulis)",
+     "t": "Penisilin 4 x 50–100 mg/kgBB, 7 hari",
      "q": "Antibiotik OMA pada slide tata laksana?",
      "jenis": "dosis"
     },

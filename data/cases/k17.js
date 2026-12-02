@@ -370,13 +370,13 @@
      "id": "p1",
      "t": "Serat 25–30 g/hari",
      "q": "Kebutuhan serat harian?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p2",
      "t": "Air 30–40 mL/kgBB/hari",
      "q": "Kebutuhan cairan?",
-     "jenis": "dosis"
+     "jenis": "kriteria"
     },
     {
      "id": "p3",
