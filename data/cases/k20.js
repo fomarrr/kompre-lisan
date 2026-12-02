@@ -73,7 +73,52 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Identitas bayi dan orang tua",
+     "isi": `- Identitas pasien dan orang tua (ibu 17 tahun, ayah awal 20-an, ojek)`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Pengantar dan kondisi psikososial",
+     "isi": `- Mengapa ibu/ayah tidak mengantar (ibu malu)`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Urutan anak dan riwayat keluarga",
+     "isi": `- Anak ke berapa; riwayat keluarga (sumbing di keluarga ayah); kondisi keluarga`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Riwayat kehamilan dan kelahiran",
+     "isi": `- Kehamilan: ANC 2x di bidan; sumbing terdeteksi USG 16 minggu; gangguan trimester 1; obesitas; asam folat; obat, rokok, alkohol
+- Riwayat kelahiran`,
+     "poin": [
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Masalah setelah lahir",
+     "isi": `- Pascalahir: kesulitan menyusu, pendengaran, gigi, bicara/menangis (2 hari tidak menyusu karena ASI tidak keluar)`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "pf",
@@ -123,7 +168,34 @@
      "ket": "Contoh klinis untuk latihan"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Inspeksi celah",
+     "isi": `- Inspeksi celah: bibir, langit-langit keras, lunak, uvula`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Lokasi dan luas celah",
+     "isi": `- Unilateral/bilateral; bibir saja, dengan palatum anterior, atau palatum penuh; celah palatum saja; uvula bifida`,
+     "poin": [
+      "p2",
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Klasifikasi celah wajah",
+     "isi": `- Klasifikasi Tessier untuk celah wajah (nomor 0–14 dan 30)`,
+     "poin": [
+      "p4"
+     ]
+    }
+   ]
   },
   {
    "id": "diagnosis",
@@ -169,7 +241,43 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Diagnosis utama",
+     "isi": `- **Cleft lip and palate**`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Etiologi",
+     "isi": `- Etiologi belum pasti: genetik; teratogen, rokok, obat, alkohol; obesitas hamil; kurang asam folat`,
+     "poin": [
+      "p2"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Patogenesis dan waktu penutupan",
+     "isi": `- Seharusnya menutup pada trimester 1 minggu ke-5
+- Patogenesis: mesoderm daerah labio-gnato-palatum tidak terbentuk sehingga prosesus nasalis dan maksilaris tidak menyatu`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Angka kejadian",
+     "isi": `- Angka kejadian 1/1000`,
+     "poin": [
+      "p5"
+     ]
+    }
+   ]
   },
   {
    "id": "masalah",
@@ -210,7 +318,29 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Jenis masalah",
+     "isi": `- Masalah: psikis (termasuk keluarga), fungsi, estetik`,
+     "poin": [
+      "p1"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Komplikasi",
+     "isi": `- Komplikasi: fungsi muara tuba Eustachius tidak normal → otitis media; gizi buruk; aspirasi; hipoplasia maksila; gangguan pertumbuhan gigi; suara sengau; mudah infeksi`,
+     "poin": [
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6"
+     ]
+    }
+   ]
   },
   {
    "id": "tatalaksana",
@@ -280,7 +410,48 @@
      "ket": "Tahapan tata laksana"
     }
    ],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Tahap bayi (0–6 bulan)",
+     "isi": `| Usia | Tindakan |
+| neonatus, 1–3 bulan | mouth feeder / nasoalveolar molding (ortodontis) |
+| 3–6 bulan | labioplasti |`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tahap 1–5 tahun",
+     "isi": `| 12–24 bulan | palatoplasti |
+| 2–4 tahun | terapi wicara |
+| 4–5 tahun | asesmen wicara dan bedah |`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Tahap usia sekolah",
+     "isi": `| 10–11 tahun | alveolar bone graft bila garis gusi terlibat |`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Syarat operasi",
+     "isi": `**Rule of 10**: usia ≥ 10 minggu; ≥ 10 pon/5 kg; leukosit < 10.000; Hb > 10. Sebaiknya sebelum 10 bulan agar bicara masih bisa dilatih`,
+     "poin": [
+      "p6",
+      "p7"
+     ]
+    }
+   ]
   },
   {
    "id": "edukasi",
@@ -333,7 +504,59 @@
     }
    ],
    "gambar": [],
-   "catatan": ""
+   "catatan": "",
+   "komponen": [
+    {
+     "id": "c1",
+     "label": "Nutrisi dan alat bantu minum",
+     "isi": `- Nutrisi biasa (tidak perlu NGT); bila tidak bisa menyusu langsung pakai dot Haberman; timbang BB tiap minggu`,
+     "poin": [
+      "p1",
+      "p2"
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Teknik menyusui",
+     "isi": `- Posisi bayi tegak; jari manis di bawah dagu untuk irama isapan; botol miring, dot di atas lidah; gusi atas-bawah bertemu`,
+     "poin": [
+      "p3"
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Setelah minum",
+     "isi": `- Tegakkan 20 menit; sering sendawakan; tepuk punggung`,
+     "poin": [
+      "p3",
+      "p4"
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Bila tersedak atau susu keluar hidung",
+     "isi": `- Siapkan alat isap hidung bila susu keluar dari hidung; hati-hati tersedak`,
+     "poin": [
+      "p5"
+     ]
+    },
+    {
+     "id": "c5",
+     "label": "Lama dan frekuensi minum",
+     "isi": `- Catat lama dan frekuensi: ± 35 menit tiap 3–4 jam`,
+     "poin": [
+      "p6"
+     ]
+    },
+    {
+     "id": "c6",
+     "label": "Waktu terapi",
+     "isi": `- Penting terapi sebelum 10 bulan; lewat itu operasi cenderung kosmetik`,
+     "poin": [
+      "p7"
+     ]
+    }
+   ]
   }
  ]
 });

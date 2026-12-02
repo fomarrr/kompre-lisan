@@ -405,3 +405,21 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 - **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 - **skdi** (tambahan, privat): Kondisi tanpa kolik · Kolik
 <!-- /k19 -->
+
+<!-- k20 -->
+### k20: Bayi usia 2 hari dengan kelainan pada bibir
+
+38 segmen, 0 baris temuan.
+
+- **anamnesis**: Identitas bayi dan orang tua · Pengantar dan kondisi psikososial · Urutan anak dan riwayat keluarga · Riwayat kehamilan dan kelahiran · Masalah setelah lahir
+  - ⚠ Hampir tiap baris anamnesis memuat jawaban keluarga dalam kurung (ibu 17 tahun, ibu malu, sumbing di keluarga ayah, ANC 2x, USG 16 minggu, ASI tidak keluar); tidak bisa dipisah tanpa mengubah teks, jadi tetap kunci.
+- **pf**: Inspeksi celah · Lokasi dan luas celah · Klasifikasi celah wajah
+- **diagnosis**: Diagnosis utama · Etiologi · Patogenesis dan waktu penutupan · Angka kejadian
+- **masalah**: Jenis masalah · Komplikasi
+- **tatalaksana**: Tahap bayi (0–6 bulan) · Tahap 1–5 tahun · Tahap usia sekolah · Syarat operasi
+- **edukasi**: Nutrisi dan alat bantu minum · Teknik menyusui · Setelah minum · Bila tersedak atau susu keluar hidung · Lama dan frekuensi minum · Waktu terapi
+- **pp** (tambahan, privat): Darah pra-operasi · Skrining pendengaran · Kelainan penyerta
+- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan, privat): Kelainan utama
+<!-- /k20 -->
