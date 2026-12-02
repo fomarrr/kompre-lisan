@@ -1,0 +1,636 @@
+{
+ "id": "k28",
+ "setting": "IGD",
+ "akut": true,
+ "keterangan": "IGD RS umum tanpa dokter spesialis mata; tersedia tonometer dan oftalmoskop, slit lamp dan gonioskopi harus dirujuk.",
+ "identitas": "Ny. W, 52 tahun",
+ "keluhan": "Nyeri mata kiri sejak 1 hari, mata merah, pandangan turun",
+ "pembuka": "Dok, mata kiri saya sakit sekali sampai ke kepala, merah, dan pandangannya kabur.",
+ "anamnesis": [
+  {
+   "id": "a-onset",
+   "grup": "Keluhan utama",
+   "tanya": "Sejak kapan? Terus-menerus atau hilang timbul? Satu atau dua mata?",
+   "jawab": "Sejak kemarin malam, Dok, terus-menerus. Cuma mata kiri.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-merah",
+   "grup": "Keluhan utama",
+   "tanya": "Merahnya seluruh mata? Pandangan turun mendadak? Ada lingkaran pelangi di sekitar lampu?",
+   "jawab": "Merah semua yang kiri. Kaburnya mendadak, Dok, kayak berkabut. Lampu kelihatan ada lingkaran warna-warni.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-nyeri",
+   "grup": "Keluhan utama",
+   "tanya": "Nyerinya seperti apa, menjalar ke mana?",
+   "jawab": "Seperti dibor, Dok, sampai ke kepala sebelah kiri.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-demam",
+   "grup": "Keluhan penyerta",
+   "tanya": "Ada demam?",
+   "jawab": "Tidak ada, Dok.",
+   "kunci": false
+  },
+  {
+   "id": "a-mual",
+   "grup": "Keluhan penyerta",
+   "tanya": "Ada mual atau muntah? Silau? Keluar kotoran mata atau gatal?",
+   "jawab": "Mual, sudah muntah dua kali. Silau juga. Tidak ada kotoran, tidak gatal.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  {
+   "id": "a-trauma",
+   "grup": "Riwayat mata",
+   "tanya": "Pernah kelilipan, trauma, atau operasi mata? Pakai lensa kontak atau kacamata?",
+   "jawab": "Tidak pernah kelilipan atau operasi. Tidak pakai lensa kontak. Kacamata baca plus dua setengah.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4",
+    "anamnesis/c7"
+   ]
+  },
+  {
+   "id": "a-gigi",
+   "grup": "Keluhan penyerta",
+   "tanya": "Ada sakit gigi atau sinusitis?",
+   "jawab": "Tidak ada, Dok.",
+   "kunci": false
+  },
+  {
+   "id": "a-pencetus",
+   "grup": "Pencetus",
+   "tanya": "Sebelum sakit habis melakukan apa? Ada pakai tetes mata atau obat baru?",
+   "jawab": "Habis nonton film di bioskop, Dok, gelap lama. Tidak pakai tetes atau obat baru.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c6"
+   ]
+  },
+  {
+   "id": "a-rpd",
+   "grup": "Riwayat penyakit dan obat",
+   "tanya": "Ada darah tinggi, kencing manis, alergi? Rutin minum obat apa?",
+   "jawab": "Darah tinggi, minum amlodipin. Gula tidak ada. Alergi tidak ada.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5"
+   ]
+  },
+  {
+   "id": "a-rpk",
+   "grup": "Riwayat keluarga",
+   "tanya": "Di keluarga ada yang sakit mata seperti ini atau glaukoma?",
+   "jawab": "Ibu saya dulu katanya ada tekanan bola mata tinggi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5",
+    "anamnesis/c7"
+   ]
+  },
+  {
+   "id": "a-sosial",
+   "grup": "Sosial",
+   "tanya": "Bekerja sebagai apa?",
+   "jawab": "Guru SD, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5"
+   ]
+  },
+  {
+   "id": "a-hp",
+   "grup": "Sosial",
+   "tanya": "Sering begadang main HP?",
+   "jawab": "Kadang-kadang, Dok.",
+   "kunci": false
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-ku",
+   "grup": "Umum",
+   "nama": "Keadaan umum dan tanda vital",
+   "temuan": "Tampak kesakitan, kompos mentis. TD 150/90 mmHg, nadi 96 x/menit, napas 20 x/menit, suhu 36,7 °C. BB 60 kg.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-visus",
+   "grup": "Mata",
+   "nama": "Visus",
+   "temuan": "OD 6/6. OS 1/60, tidak membaik dengan pinhole.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-tio",
+   "grup": "Mata",
+   "nama": "Tekanan intraokular (tonometri dengan propakain 0,5%)",
+   "temuan": "OD 16 mmHg. OS 58 mmHg.",
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  {
+   "id": "f-lp",
+   "grup": "Mata",
+   "nama": "Lapang pandang (konfrontasi)",
+   "temuan": "OS menyempit; OD normal.",
+   "kunci": true,
+   "segmen": [
+    "pf/c4"
+   ]
+  },
+  {
+   "id": "f-konj",
+   "grup": "Mata",
+   "nama": "Palpebra dan konjungtiva",
+   "temuan": "OS palpebra edema, konjungtiva hiperemis, kemosis, injeksi siliar.",
+   "kunci": true,
+   "segmen": [
+    "pf/c5"
+   ]
+  },
+  {
+   "id": "f-ka",
+   "grup": "Mata",
+   "nama": "Kornea, bilik mata depan, iris, pupil",
+   "temuan": "OS kornea edema dan keruh, BMD dangkal, pupil middilatasi lonjong, refleks cahaya negatif. OD dalam batas normal.",
+   "kunci": true,
+   "segmen": [
+    "pf/c6"
+   ]
+  },
+  {
+   "id": "f-fundus",
+   "grup": "Mata",
+   "nama": "Funduskopi",
+   "temuan": "OS kabur karena edema kornea; samar tampak CDR membesar (0,7). OD CDR 0,3.",
+   "kunci": true,
+   "segmen": [
+    "pf/c7",
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "f-banding",
+   "grup": "Mata",
+   "nama": "Tanda pembeda (sel-flare, sinekia, infiltrat, hipopion)",
+   "temuan": "Tidak tampak infiltrat atau ulkus kornea, tidak ada hipopion, refleks fundus ada. Sinekia posterior tidak tampak.",
+   "kunci": true,
+   "segmen": [
+    "pf/c8",
+    "pp/c4",
+    "pp/c5",
+    "pp/c6"
+   ],
+   "alasan": "Menyingkirkan keratitis, uveitis, dan endoftalmitis menentukan perlu tidaknya pemeriksaan lanjutan."
+  },
+  {
+   "id": "f-thx",
+   "grup": "Umum",
+   "nama": "Paru dan jantung",
+   "temuan": "Dalam batas normal.",
+   "kunci": false
+  }
+ ],
+ "pp": [
+  {
+   "id": "fundus",
+   "tes": "Funduskopi (oftalmoskop)",
+   "tersedia": true,
+   "waktuMenit": 10,
+   "hasil": "OS CDR membesar 0,7, sulit dinilai karena edema kornea; OD CDR 0,3.",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "slit",
+   "tes": "Slit lamp",
+   "tersedia": false,
+   "waktuMenit": 30,
+   "hasil": "OS edema epitel kornea, BMD dangkal, tidak ada sel-flare.",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  {
+   "id": "gonio",
+   "tes": "Gonioskopi",
+   "tersedia": false,
+   "waktuMenit": 30,
+   "hasil": "OS sudut tertutup 360°.",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "fluo",
+   "tes": "Uji fluoresein",
+   "tersedia": true,
+   "waktuMenit": 10,
+   "hasil": "Tidak ada defek epitel.",
+   "kunci": false,
+   "alasan": "Tidak ada tanda keratitis (tanpa infiltrat, ulkus, atau riwayat lensa kontak)."
+  },
+  {
+   "id": "ana",
+   "tes": "ANA, RF, serologi sifilis",
+   "tersedia": true,
+   "waktuMenit": 1440,
+   "hasil": "Negatif.",
+   "kunci": false,
+   "alasan": "Tidak ada tanda uveitis; pemeriksaan ini hanya bila curiga uveitis."
+  },
+  {
+   "id": "ct",
+   "tes": "CT scan kepala",
+   "tersedia": true,
+   "waktuMenit": 60,
+   "hasil": "Tidak tampak kelainan.",
+   "kunci": false,
+   "alasan": "Nyeri kepala berasal dari TIO tinggi; tidak ada defisit neurologis."
+  },
+  {
+   "id": "gds",
+   "tes": "Gula darah sewaktu",
+   "tersedia": true,
+   "waktuMenit": 10,
+   "hasil": "GDS 118 mg/dL",
+   "kunci": false,
+   "alasan": "Tidak mengubah tata laksana akut; boleh sebelum manitol tetapi tidak wajib."
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "aseta",
+   "nama": "Asetazolamid IV",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "500 mg IV, setelah 1 jam 4 x 250 mg",
+     "benar": true,
+     "label": "500 mg IV, lalu 4 x 250 mg setelah 1 jam"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "125 mg IV dosis tunggal"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "2 g IV"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Penghambat karbonik anhidrase menurunkan produksi akueous; target TIO < 21 (slide).",
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  },
+  {
+   "id": "kcl",
+   "nama": "KCl oral",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "KCl 500 mg",
+     "benar": true,
+     "label": "500 mg"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "5 g"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Mencegah hipokalemia akibat asetazolamid (slide).",
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  },
+  {
+   "id": "timolol",
+   "nama": "Timolol tetes",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "0,5% 2 x 1 tetes",
+     "benar": true
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "2% tiap jam"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "0,5% 6 x 2 tetes"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Menurunkan produksi akueous (slide).",
+   "segmen": [
+    "tatalaksana/c2"
+   ]
+  },
+  {
+   "id": "pilo",
+   "nama": "Pilokarpin tetes",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "2% tiap 30 menit selama 1–2 jam lalu tiap 6 jam",
+     "benar": true,
+     "label": "2% tiap 30 menit 1–2 jam, lalu tiap 6 jam"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "4% 1 x sehari"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "2% 1 tetes saja"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Menambah outflow, diberikan 30–60 menit kemudian setelah TIO < 40 (slide).",
+   "segmen": [
+    "tatalaksana/c3"
+   ]
+  },
+  {
+   "id": "manitol",
+   "nama": "Manitol 20% IV",
+   "jenis": "cairan",
+   "dosisOpsi": [
+    {
+     "teks": "20% 2 g/kg",
+     "benar": true,
+     "label": "2 g/kg (BB 60 kg)"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "0,1 g/kg"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "5 g/kg"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "TIO > 40–50 mmHg (OS 58): agen hiperosmotik (slide).",
+   "segmen": [
+    "tatalaksana/c4"
+   ]
+  },
+  {
+   "id": "deksa",
+   "nama": "Deksametason tetes mata",
+   "jenis": "obat",
+   "dosisOpsi": [
+    {
+     "teks": "tetes 3–4x/hari",
+     "benar": true,
+     "label": "1 tetes 3–4x/hari"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "1 tetes tiap 10 menit"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Antiinflamasi tetes 3–4x/hari (slide).",
+   "segmen": [
+    "tatalaksana/c5"
+   ]
+  },
+  {
+   "id": "suportif",
+   "nama": "Analgetik dan antiemetik",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "benar",
+   "alasan": "Suportif: analgetik, antiemetik, batasi cairan (slide).",
+   "segmen": [
+    "tatalaksana/c6"
+   ]
+  },
+  {
+   "id": "tropik",
+   "nama": "Tropikamid tetes untuk melebarkan pupil",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "berbahaya",
+   "alasan": "Midriatikum memperberat penutupan sudut dan menaikkan TIO pada glaukoma sudut tertutup (pencetus di slide)."
+  },
+  {
+   "id": "antibiotik",
+   "nama": "Tetes antibiotik saja",
+   "jenis": "obat",
+   "dosisOpsi": [],
+   "nilai": "salah",
+   "alasan": "Bukan infeksi; tidak menurunkan TIO."
+  },
+  {
+   "id": "kompres",
+   "nama": "Kompres hangat",
+   "jenis": "prosedur",
+   "dosisOpsi": [],
+   "nilai": "netral",
+   "alasan": "Tidak menurunkan TIO; bukan prioritas."
+  }
+ ],
+ "status": [
+  {
+   "id": "awal",
+   "vital": {
+    "td": "150/90",
+    "nadi": 96,
+    "napas": 20,
+    "suhu": 36.7,
+    "spo2": 98
+   },
+   "deskripsi": "Kesakitan hebat, mual. TIO OS 58 mmHg, kornea keruh.",
+   "transisi": [
+    {
+     "ke": "turun",
+     "dengan": [
+      "aseta",
+      "timolol"
+     ]
+    },
+    {
+     "ke": "turun",
+     "dengan": [
+      "manitol"
+     ]
+    },
+    {
+     "ke": "buruk",
+     "menit": 60,
+     "tanpa": [
+      "aseta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "turun",
+   "vital": {
+    "td": "140/88",
+    "nadi": 88,
+    "napas": 18,
+    "suhu": 36.7,
+    "spo2": 98
+   },
+   "deskripsi": "Nyeri berkurang, TIO OS sekitar 38 mmHg. Kornea mulai jernih.",
+   "transisi": [
+    {
+     "ke": "terkendali",
+     "dengan": [
+      "pilo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terkendali",
+   "akhir": true,
+   "vital": {
+    "td": "135/85",
+    "nadi": 82,
+    "napas": 18,
+    "suhu": 36.7,
+    "spo2": 98
+   },
+   "deskripsi": "TIO OS sekitar 22 mmHg, pupil mulai mengecil. Siap dirujuk untuk iridotomi.",
+   "transisi": []
+  },
+  {
+   "id": "buruk",
+   "akhir": true,
+   "vital": {
+    "td": "160/95",
+    "nadi": 104,
+    "napas": 22,
+    "suhu": 36.7,
+    "spo2": 98
+   },
+   "deskripsi": "TIO OS 70 mmHg, visus tinggal persepsi cahaya. Penurunan TIO terlambat.",
+   "transisi": []
+  }
+ ],
+ "diagnosis": {
+  "kerja": "Glaukoma sudut tertutup akut OS",
+  "sinonim": [
+   "Glaukoma sudut tertutup akut",
+   "Glaukoma akut sudut tertutup",
+   "Glaukoma sudut tertutup primer akut",
+   "Glaukoma akut",
+   "Glaukoma sudut tertutup akut mata kiri",
+   "Acute angle closure glaucoma"
+  ],
+  "dd": [
+   "Uveitis anterior",
+   "Keratitis"
+  ],
+  "pengecoh": [
+   "Konjungtivitis bakteri",
+   "Migrain",
+   "Perdarahan subkonjungtiva"
+  ],
+  "segmen": [
+   "diagnosis/c1",
+   "diagnosis/c2"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "Jelaskan bahwa ini kondisi gawat darurat yang harus segera ditangani",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Cukup istirahat di rumah, besok juga membaik",
+   "kunci": false
+  },
+  {
+   "id": "e3",
+   "teks": "Pakai tetes mata merah dari warung bila masih merah",
+   "kunci": false
+  }
+ ],
+ "disposisi": {
+  "benar": "rujuk",
+  "alasanOpsi": [
+   {
+    "teks": "Setelah TIO diturunkan, rujuk ke dokter spesialis mata untuk iridotomi perifer/terapi definitif",
+    "benar": true
+   },
+   {
+    "teks": "Pulang dengan tetes mata, kontrol bila keluhan menetap",
+    "benar": false
+   },
+   {
+    "teks": "Rawat di bangsal penyakit dalam karena hipertensi",
+    "benar": false
+   },
+   {
+    "teks": "Rujuk tanpa menurunkan TIO lebih dulu",
+    "benar": false
+   }
+  ]
+ },
+ "targetWaktu": [
+  {
+   "id": "t-aseta",
+   "label": "Asetazolamid ≤ 30 menit",
+   "jenis": "tindakan",
+   "ref": "aseta",
+   "menit": 30
+  }
+ ],
+ "catatan": [
+  "Dosis lanjutan asetazolamid berbeda antar slide (4 x 250 mg dan 3 x 250 mg).",
+  "Slide kuliah menulis pilokarpin 2 tetes.",
+  "Sumber hanya memuat satu butir edukasi."
+ ]
+}
