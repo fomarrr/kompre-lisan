@@ -284,14 +284,18 @@
   },
   "diazepam": {
    "nilai": "benar",
-   "alasan": "Resep pulang: diazepam rectal tube 5 mg prn kejang > 5 menit (slide).",
-   "dosis": "5 mg",
+   "alasan": "Diazepam rektal prn kejang > 5 menit untuk dibawa pulang (slide).",
+   "dosis": "10 mg",
    "respons": "Orang tua diajari cara pakai.",
    "segmen": [
     "resep/c2",
     "edukasi/c4"
    ],
-   "rute": "rektal"
+   "rute": "rektal",
+   "dosisDiterima": [
+    "5 mg"
+   ],
+   "catatanDosis": "Aturan berat badan di slide: diazepam rektal 5 mg bila BB < 12 kg, 10 mg bila BB ≥ 12 kg. Pasien BB 12 kg, jadi 10 mg; 5 mg (resep tube 5 mg di slide) juga diterima."
   },
   "mon-ttv": {
    "nilai": "benar",

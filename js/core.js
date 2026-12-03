@@ -999,6 +999,8 @@
     return sisa.length ? Math.min(...sisa) : 0;
   }
 
+  // konsul urgency: "urgensi" ("cito"/"elektif") wins over the older boolean "cito"; undefined = not graded
+  const citoKonsul = (o) => (o.urgensi ? o.urgensi === "cito" : o.cito === undefined ? undefined : !!o.cito);
   const kurangi = (a, n) => { a.kena = Math.max(0, a.kena - n); a.persen = pct(a.kena, a.total); };
   function skorKatalog(ses, p, kat) {
     const ix = indeksKatalog(kat);
@@ -1018,7 +1020,8 @@
       const g = ses.tindakan.find((y) => y.id === id);
       if (!g) { terlewat.push({ jenis: "tindakan", id, nama: nama("tindakan", id), segmen: o.segmen || [] }); continue; }
       let n = 1;
-      if (o.dosis && normDosis(g.dosis) !== normDosis(o.dosis)) { n *= 0.5; dosisSalah.push({ id, masalah: "dosis", dipilih: g.dosis, benar: o.dosis }); }
+      const dosisOk = !o.dosis || [o.dosis, ...(o.dosisDiterima || [])].some((d) => normDosis(d) === normDosis(g.dosis));
+      if (!dosisOk) { n *= 0.5; dosisSalah.push({ id, masalah: "dosis", dipilih: g.dosis, benar: o.dosis }); }
       else if (o.rute && g.rute !== o.rute) { n *= 0.5; dosisSalah.push({ id, masalah: "rute", dipilih: g.rute, benar: o.rute }); }
       if (!tepatWaktu(ses, o, g)) { n *= 0.5; waktuSalah.push({ id, alasan: (o.waktu && o.waktu.alasan) || "" }); }
       kena += n;
@@ -1037,9 +1040,9 @@
     const konsul = [];
     for (const [id, o] of kb) {
       const g = ses.konsul.find((y) => y.id === id);
-      const ok = !!g && (o.cito === undefined || g.cito === !!o.cito);
+      const cito = citoKonsul(o), ok = !!g && (cito === undefined || g.cito === cito);
       kk += g ? (ok ? 1 : 0.5) : 0;
-      konsul.push({ id, nama: nama("konsul", id), diminta: !!g, ok, cito: !!o.cito, alasan: o.alasan || "" });
+      konsul.push({ id, nama: nama("konsul", id), diminta: !!g, ok, cito: !!cito, urgensi: cito === undefined ? "" : cito ? "cito" : "elektif", alasan: o.alasan || "" });
     }
     for (const g of ses.konsul) {
       const o = ovr(p, "konsul", g.id);
@@ -1188,7 +1191,15 @@
         if (o.nilai !== "benar") e(`${id}: dosis benar hanya untuk tindakan benar`);
         const chips = (it && it.dosis && (anak ? it.dosis.anak || [] : it.dosis.dewasa || [])) || [];
         if (it && !chips.some((c) => normDosis(c) === normDosis(o.dosis))) e(`${id}: dosis "${o.dosis}" tidak ada di opsi dosis katalog`);
-        if (!teksKasus.includes(normDosis(o.dosis))) e(`${id}: dosis "${o.dosis}" tidak ada di jawaban kasus`);
+        if (!teksKasus.includes(normDosis(o.dosis))) {
+          // an explicit, reasoned exception turns the "not in the slide" error into a warning
+          if (String(o.dosisDiluarSlide || "").trim()) w(`${id}: dosis "${o.dosis}" di luar teks slide (${o.dosisDiluarSlide})`);
+          else e(`${id}: dosis "${o.dosis}" tidak ada di jawaban kasus`);
+        }
+        if (o.dosisDiterima !== undefined) {
+          if (!Array.isArray(o.dosisDiterima)) e(`${id}: dosisDiterima harus berupa daftar`);
+          else for (const d of o.dosisDiterima) if (it && !chips.some((c) => normDosis(c) === normDosis(d))) e(`${id}: dosis diterima "${d}" tidak ada di opsi dosis katalog`);
+        }
       } else if (o.nilai === "benar" && it && it.tab === "obat") w(`${id}: obat benar tanpa dosis benar`);
       if (o.rute && it && !(it.rute || []).includes(o.rute)) e(`${id}: rute "${o.rute}" tidak ada di katalog`);
       if (o.waktu) {
@@ -1211,6 +1222,7 @@
     for (const [id, o] of Object.entries(p.konsul || {})) {
       if (!["benar", "netral", "salah", "berbahaya"].includes(o.nilai)) e(`konsul ${id}: nilai tidak dikenal`);
       if (!String(o.alasan || "").trim()) e(`konsul ${id}: tanpa alasan`);
+      if (o.urgensi !== undefined && !["cito", "elektif"].includes(o.urgensi)) e(`konsul ${id}: urgensi harus cito atau elektif`);
     }
     // status graph: transitions only use treatments that exist in the catalog; every state reachable; an end state
     const graf = p.status || [];

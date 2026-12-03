@@ -1566,9 +1566,12 @@
     const buruk = [
       ...sk.berbahaya.map((x) => li(x.jenis === "edukasi" ? "Edukasi berbahaya" : "Berbahaya", "chip-red", x.nama, x.alasan)),
       ...sk.salah.map((x) => li(x.jenis === "edukasi" ? "Edukasi keliru" : "Salah", "chip-amber", x.nama, x.alasan)),
-      ...sk.dosisSalah.map((x) => li(x.masalah === "rute" ? "Rute" : "Dosis", "chip-amber", nmT(x.id), `Kamu memilih ${x.dipilih || "(kosong)"}. Sesuai kunci: ${x.benar}.`)),
+      ...sk.dosisSalah.map((x) => li(x.masalah === "rute" ? "Rute" : "Dosis", "chip-amber", nmT(x.id), `Kamu memilih ${x.dipilih || "(kosong)"}. Sesuai kunci: ${x.benar}${(p.tindakan[x.id] || {}).dosisDiterima ? ` (juga diterima: ${p.tindakan[x.id].dosisDiterima.join(", ")})` : ""}.${x.masalah === "dosis" && (p.tindakan[x.id] || {}).catatanDosis ? " " + p.tindakan[x.id].catatanDosis : ""}`)),
       ...sk.waktuSalah.map((x) => li("Waktu", "chip-amber", nmT(x.id), x.alasan)),
     ];
+    // dose notes for treatments given with a correct dose where the case explains the dosing rule
+    const catDosis = (e.ses.tindakan || []).filter((g) => { const o = p.tindakan[g.id] || {}; return o.catatanDosis && !sk.dosisSalah.some((x) => x.id === g.id && x.masalah === "dosis"); })
+      .map((g) => li("Dosis", "chip-green", `${nmT(g.id)} ${g.dosis || ""}`.trim(), p.tindakan[g.id].catatanDosis));
     const netral = [
       ...(e.ses.tindakan || []).filter((g) => (p.tindakan[g.id] || {}).nilai === "netral").map((g) => li("Tidak dinilai", "", nmT(g.id), p.tindakan[g.id].alasan)),
       ...(e.ses.konsul || []).filter((g) => ((p.konsul || {})[g.id] || {}).nilai === "netral").map((g) => li("Tidak dinilai", "", namaKat("konsul", g.id), p.konsul[g.id].alasan)),
@@ -1599,7 +1602,8 @@
       ${buruk.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Tindakan atau edukasi yang berbahaya, salah, atau tidak tepat dosis/waktu</div><ul class="poin">${buruk.join("")}</ul></div>` : ""}
       ${sk.tidakPerlu.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Tidak perlu (penalti kecil)</div><ul class="poin">${sk.tidakPerlu.map((x) => li(NAMA2[x.jenis] || x.jenis, "", x.nama, x.alasan || "")).join("")}</ul></div>` : ""}
       ${netral.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Boleh, tetapi tidak dinilai</div><ul class="poin">${netral.join("")}</ul></div>` : ""}
-      ${sk.konsul.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Konsul</div><ul class="poin">${sk.konsul.map((k) => li(k.ok ? "Tepat" : k.diminta ? "Urgensi salah" : "Terlewat", k.ok ? "chip-green" : k.diminta ? "chip-amber" : "chip-red", `${k.nama} (${k.cito ? "cito" : "elektif"})`, k.alasan)).join("")}</ul></div>` : ""}
+      ${sk.konsul.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Konsul</div><ul class="poin">${sk.konsul.map((k) => li(k.ok ? "Tepat" : k.diminta ? "Urgensi salah" : "Terlewat", k.ok ? "chip-green" : k.diminta ? "chip-amber" : "chip-red", `${k.nama}${k.urgensi ? ` (${k.urgensi})` : ""}`, k.alasan)).join("")}</ul></div>` : ""}
+      ${catDosis.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Catatan dosis</div><ul class="poin">${catDosis.join("")}</ul></div>` : ""}
       <div class="card"><div class="label" style="margin-bottom:8px">Disposisi</div>
         <p class="small">${dsp ? '<span class="chip chip-red">Belum tepat</span>' : e.ses.disposisi ? '<span class="chip chip-green">Benar</span>' : '<span class="chip chip-red">Belum dipilih</span>'} Pilihanmu: <b>${esc(e.ses.disposisi ? namaKat("disposisi", e.ses.disposisi) : "(kosong)")}</b>; kunci: <b>${esc(namaKat("disposisi", sk.disposisiBenar))}</b>${dsp && dsp.alasan ? `<span class="q">${esc(dsp.alasan)}</span>` : ""}</p></div>
       ${sk.target.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Target waktu</div><ul class="poin">${sk.target.map((t) => `<li><span class="chip ${t.ok ? "chip-green" : "chip-red"}">${t.ok ? "Tercapai" : "Terlewat"}</span><span>${esc(t.label)} <span class="muted">(${t.menit === null ? "tidak dilakukan" : "menit ke-" + t.menit})</span></span></li>`).join("")}</ul></div>` : ""}

@@ -204,7 +204,7 @@
   "epinefrin": {
    "nilai": "benar",
    "alasan": "Lini pertama: 0,01 mg/kg, maks 0,3 mg, IM paha anterolateral; boleh diulang tiap 10–15 menit (slide).",
-   "dosis": "0,01 mg/kg",
+   "dosis": "0,3 mg (0,3 mL sediaan 1:1000)",
    "segmen": [
     "emergensi/c1"
    ],
@@ -212,7 +212,12 @@
     "maksMenit": 5,
     "alasan": "Epinefrin IM adalah obat pertama dan diberikan secepatnya; keterlambatan meningkatkan kematian anafilaksis."
    },
-   "rute": "IM"
+   "rute": "IM",
+   "dosisDiterima": [
+    "0,01 mg/kg"
+   ],
+   "dosisDiluarSlide": "ditulis eksplisit atas permintaan pemilik; slide: 0,01 mg/kg/kali, maks 0,3 mg (1 ampul = 1 mL)",
+   "catatanDosis": "Slide: epinefrin 1:1000 0,01 mg/kg/kali, maks 0,3 mg, IM paha anterolateral, boleh diulang tiap 10–15 menit (maks 2–3x). Kunci ditulis 0,3 mg (0,3 mL sediaan 1:1000); 0,01 mg/kg juga diterima."
   },
   "o2-sm": {
    "nilai": "benar",

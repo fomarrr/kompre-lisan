@@ -408,3 +408,46 @@ test("cekPasien2: status yang dicapai lewat status perantara dianggap tercapai",
   ];
   assert.doesNotMatch(cekPasien2(p, KAT(), KASUS()).errors.join("\n"), /tidak bisa dicapai/);
 });
+
+test("skor: dosis alternatif yang diterima (dosisDiterima) dinilai benar", () => {
+  const { p, kat, ses } = run();
+  p.tindakan.aspirin.dosisDiterima = ["80 mg ditelan"];
+  main(ses, p, kat, { dosisAsa: "80 mg ditelan" });
+  const s = skorKatalog(ses, p, kat);
+  assert.deepEqual(s.dosisSalah, []);
+  assert.equal(s.area.tindakan.kena, s.area.tindakan.total);
+});
+
+test("cekPasien2: dosisDiterima harus ada di opsi dosis katalog dan hanya untuk dosis benar", () => {
+  const p = PAS();
+  p.tindakan.aspirin.dosisDiterima = ["40 mg"];
+  p.tindakan.isdn.dosisDiterima = "5 mg SL";
+  const e = cekPasien2(p, KAT(), KASUS()).errors.join("\n");
+  assert.match(e, /aspirin: dosis diterima "40 mg" tidak ada di opsi dosis katalog/);
+  assert.match(e, /isdn: dosisDiterima harus berupa daftar/);
+});
+
+test("skor konsul: urgensi cito/elektif di override dinilai; elektif yang diminta cito = urgensi salah", () => {
+  const { p, kat, ses } = run();
+  p.konsul["sp-kardio"] = { nilai: "benar", urgensi: "elektif", alasan: "Stabil." };
+  main(ses, p, kat);
+  const s = skorKatalog(ses, p, kat);
+  assert.deepEqual(s.konsul.map((k) => [k.id, k.ok, k.urgensi]), [["sp-kardio", false, "elektif"]]);
+  assert.equal(s.area.konsul.kena, 0.5);
+});
+
+test("cekPasien2: urgensi konsul hanya cito atau elektif", () => {
+  const p = PAS();
+  p.konsul["sp-kardio"] = { nilai: "benar", urgensi: "segera", alasan: "STEMI." };
+  assert.match(cekPasien2(p, KAT(), KASUS()).errors.join("\n"), /konsul sp-kardio: urgensi harus cito atau elektif/);
+});
+
+test("cekPasien2: dosis di luar teks slide boleh bila diberi dosisDiluarSlide (jadi peringatan)", () => {
+  const p = PAS(), kat = KAT();
+  kat.tindakan.obat.find((x) => x.id === "aspirin").dosis.dewasa.push("320 mg dikunyah");
+  p.tindakan.aspirin.dosis = "320 mg dikunyah";
+  p.tindakan.aspirin.dosisDiluarSlide = "Ditulis eksplisit atas permintaan pemilik.";
+  const r = cekPasien2(p, kat, KASUS());
+  assert.doesNotMatch(r.errors.join("\n"), /tidak ada di jawaban kasus/);
+  assert.match(r.warnings.join("\n"), /aspirin: dosis "320 mg dikunyah" di luar teks slide/);
+});

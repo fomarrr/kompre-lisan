@@ -170,11 +170,11 @@
  ],
  "k24": [
   "dosis benar parasetamol: \"10–15 mg/kg/kali (± 150 mg) tiap 4–6 jam\" → \"10–15 mg/kg/kali\" (mengikuti teks jawaban)",
-  "dosis benar diazepam: \"5 mg rektal prn kejang > 5 menit, sekali\" → \"5 mg\" (mengikuti teks jawaban)",
+  "dosis benar diazepam: \"5 mg rektal prn kejang > 5 menit, sekali\" → \"10 mg\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: pg5 Menggigil (rigor) | pg8 Hiperpireksia",
   "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 11,8",
-  "⚠ Diazepam rektal 5 mg mengikuti slide, padahal BB 12 kg biasanya 10 mg (BB ≥ 10 kg); chip 10 mg dinilai salah.",
+  "Diazepam rektal: 10 mg dinilai benar (aturan BB ≥ 12 kg di slide, BB pasien 12 kg); 5 mg (contoh resep tube 5 mg di slide) juga diterima. Debrief menjelaskan aturan BB.",
   "Opsi lama dibuang: diazepam IV sekarang (bertabrakan dengan diazepam rektal yang benar), pungsi lumbal dan EEG sebagai tindakan (diwakili penunjang), edukasi \"beri kopi\" (tidak ada butir katalog)."
  ],
  "k25": [
@@ -185,13 +185,14 @@
   "Skoring TB anak dijadikan item penunjang skor-tb (hasil = rincian skor)."
  ],
  "k26": [
-  "dosis benar epinefrin: \"0,25 mg (0,25 mL) IM paha anterolateral\" → \"0,01 mg/kg\" (mengikuti teks jawaban)",
+  "dosis benar epinefrin: \"0,25 mg (0,25 mL) IM paha anterolateral\" → \"0,3 mg (0,3 mL sediaan 1:1000)\" (mengikuti teks jawaban)",
   "dosis benar cr-nacl: \"500 mL (20 mL/kg) dalam 1 jam\" → \"20 mL/kg dalam 1 jam\" (mengikuti teks jawaban)",
   "dosis benar difenhidramin: \"25–50 mg IM (1–2 mg/kg)\" → \"1–2 mg/kg\" (mengikuti teks jawaban)",
   "dosis benar metilprednisolon: \"25–50 mg IV (1–2 mg/kg)\" → \"1–2 mg/kg\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: pg1 Urtikaria akut | pg7 Edema laring | pg8 Reaksi anafilaksis bifasik",
   "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 12,4",
+  "⚠ Epinefrin ditulis \"0,3 mg (0,3 mL sediaan 1:1000)\" atas permintaan pemilik (di luar teks slide); hitungan 0,01 mg/kg x 25 kg = 0,25 mg. 0,01 mg/kg juga diterima.",
   "Opsi lama dibuang: kortikosteroid tanpa epinefrin (pengecoh epinefrin yang sama) dan rujuk sebelum epinefrin (konsul tidak bisa membawa aturan waktu); keduanya tercakup oleh target waktu epinefrin ≤ 5 menit.",
   "Chip anak epinefrin/difenhidramin/metilprednisolon/NaCl diseragamkan dengan teks slide (0,01 mg/kg; 1–2 mg/kg; 20 mL/kg dalam 1 jam)."
  ],
