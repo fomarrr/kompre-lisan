@@ -1,4 +1,6 @@
-# Laporan Mode Pasien
+# Laporan Mode Pasien (arsip format lama)
+
+> Arsip. Format lama dihapus 2026-12-03; semua kasus kini format katalog (`docs/laporan-katalog.md`). Keputusan isi klinis di bawah tetap berlaku karena isi pasien dibawa saat migrasi; catatan tentang opsi, chip dosis, dan tampilan format lama tidak berlaku lagi.
 
 Lima kasus contoh. Semua isi pasien buatan AI dari kunci slide; **⚠ = keputusan yang perlu dicek pemilik.**
 

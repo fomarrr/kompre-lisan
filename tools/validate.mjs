@@ -81,7 +81,7 @@ export function validateCases(cases, { root, files, namaTerlarang }) {
 }
 
 // Mode Pasien files: data/pasien/index.js lists ids, each with data/pasien/<id>.json checked against its case
-const { cekPasien, cekJumlahPasien, cekKatalog, cekPasien2 } = createRequire(import.meta.url)("../js/core.js");
+const { cekKatalog, cekPasien2 } = createRequire(import.meta.url)("../js/core.js");
 export const MODUL_KATALOG = ["anamnesis", "pf", "penunjang", "tindakan", "konsul", "diagnosis", "disposisi", "edukasi"];
 // The universal catalog (data/katalog/*.json), or null when it has not been built
 export function muatKatalog(root) {
@@ -89,15 +89,11 @@ export function muatKatalog(root) {
   if (!fs.existsSync(path.join(dir, "anamnesis.json"))) return null;
   return Object.fromEntries(MODUL_KATALOG.map((m) => [m, JSON.parse(fs.readFileSync(path.join(dir, `${m}.json`), "utf8"))]));
 }
-// Format 2 overrides catalog ids; format 1 (old) files carry their own options
+// Patient files override catalog ids (format 2)
 export function cekSatuPasien(p, kasus, kat) {
-  if (p.format === 2) return kat ? cekPasien2(p, kat, kasus) : { errors: ["katalog belum dibangun (node tools/katalog/bangun.mjs)"], warnings: [] };
-  const r = cekPasien(p, kasus), j = cekJumlahPasien(p);
-  return { errors: [...r.errors, ...j.errors], warnings: [...r.warnings, ...j.warnings] };
+  return kat ? cekPasien2(p, kat, kasus) : { errors: ["katalog belum dibangun (node tools/katalog/bangun.mjs)"], warnings: [] };
 }
-const gambarPasien = (p) => (p.format === 2
-  ? ["pf", "penunjang"].flatMap((a) => Object.values(p[a] || {}))
-  : [...(p.pf || []), ...(p.pp || [])]).flatMap((x) => x.gambar || []);
+const gambarPasien = (p) => ["pf", "penunjang"].flatMap((a) => Object.values(p[a] || {})).flatMap((x) => x.gambar || []);
 export function validatePasien(root, cases) {
   const errors = [], warnings = [];
   const kat = muatKatalog(root);

@@ -124,6 +124,6 @@ test("validatePasien: file terdaftar dicek terhadap kasusnya; file tak terdaftar
   fs.writeFileSync(path.join(r, "data/pasien/k01.json"), JSON.stringify({ id: "k01" }));
   fs.writeFileSync(path.join(r, "data/pasien/k09.json"), "{}");
   const e = validatePasien(r, [kasusValid()]).errors.join("\n");
-  assert.match(e, /pasien k01: field setting kosong/);
+  assert.match(e, /pasien k01: katalog belum dibangun/);
   assert.match(e, /k09.json: tidak terdaftar/);
 });

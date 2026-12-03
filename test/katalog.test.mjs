@@ -454,3 +454,9 @@ test("cekPasien2: dosis di luar teks slide boleh bila diberi dosisDiluarSlide (j
   assert.doesNotMatch(r.errors.join("\n"), /tidak ada di jawaban kasus/);
   assert.match(r.warnings.join("\n"), /aspirin: dosis "320 mg dikunyah" di luar teks slide/);
 });
+
+test("cekPasien2: file tanpa format 2 (format lama) ditolak", () => {
+  const p = PAS();
+  delete p.format;
+  assert.deepEqual(cekPasien2(p, KAT(), KASUS()).errors, ["format harus 2 (katalog)"]);
+});

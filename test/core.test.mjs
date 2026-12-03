@@ -229,3 +229,11 @@ test("progresBerubah: write counters from sync are not progress", () => {
   const c = { ...b, srs: { ...b.srs, c2: { due: 9, t: 2 } } };
   assert.equal(KL.progresBerubah(a, c), true);
 });
+
+test("hitungJatuhTempo: due cards per case, hidden AI additions left out", () => {
+  const cards = [{ id: "k1/a/p1", caseId: "k1" }, { id: "k1/a/p2", caseId: "k1" }, { id: "k2/a/p1", caseId: "k2", tambahan: true }, { id: "k2/a/p2", caseId: "k2" }];
+  const srs = { "k1/a/p1": { due: 5, t: 1 }, "k1/a/p2": { due: 50, t: 1 }, "k2/a/p1": { due: 1, t: 1 }, "k2/a/p2": { due: 2, t: 1 } };
+  assert.deepEqual(KL.hitungJatuhTempo(cards, srs, 10, false), { k1: 1, k2: 1 });
+  assert.deepEqual(KL.hitungJatuhTempo(cards, srs, 10, true), { k1: 1, k2: 2 });
+});
+
