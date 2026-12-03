@@ -357,8 +357,8 @@
    "pulang": "Perlu tindak lanjut: konsul mata, psikiatri, dan klinik pemulihan.",
    "rawat-inap": "Luka ringan tanpa tanda bahaya.",
    "rujuk": "Sp.M dan psikiatri tersedia di RS ini.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kondisi stabil; tidak perlu ICU.",
+   "operasi": "Hematom kelopak tanpa fraktur orbita; tidak ada indikasi bedah."
   }
  },
  "targetWaktu": [],

@@ -441,8 +441,8 @@
    "pulang": "Tanpa kontrol, keberhasilan diet dan kenaikan BB tidak terpantau.",
    "rawat-inap": "Tidak ada komplikasi; rawat jalan.",
    "rujuk": "Tanpa red flag atau gizi buruk, ditangani di layanan primer.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kondisi stabil; tidak perlu ICU.",
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [],

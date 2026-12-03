@@ -457,8 +457,8 @@
    "pulang": "Tanpa kontrol, respons terapi, TT2, dan ANC berikutnya tidak terpantau.",
    "rawat-inap": "Tidak ada kegawatan; rawat inap berlebihan.",
    "rujuk": "SKDI 4A dan kehamilan tanpa penyulit: tuntas di puskesmas.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kondisi stabil; tidak perlu ICU.",
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [],

@@ -492,8 +492,8 @@
    "pulang": "Gizi buruk dengan hipoglikemia, hipotermia, dan diare berisiko meninggal bila dipulangkan.",
    "pulang-kontrol": "Rawat jalan hanya untuk gizi buruk tanpa komplikasi dengan nafsu makan baik.",
    "rujuk": "RS ini mampu menjalankan 10 langkah; rujukan tidak perlu.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Gizi buruk dengan komplikasi dirawat inap fase stabilisasi; tidak ada syok atau gagal napas yang perlu ICU.",
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [

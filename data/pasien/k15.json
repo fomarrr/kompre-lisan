@@ -506,8 +506,8 @@
    "pulang": "Mimisan berhenti, tetapi massa nasofaring dan KGB leher harus dievaluasi THT.",
    "pulang-kontrol": "SKDI 2: dokter umum merujuk, tidak menunggu.",
    "rawat-inap": "Tidak ada indikasi rawat; diagnosis dan terapi di RS rujukan.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kondisi stabil; tidak perlu ICU.",
+   "operasi": "Suspek KNF perlu biopsi dan staging oleh SpTHT; terapi utama radioterapi, bukan operasi."
   }
  },
  "targetWaktu": [],

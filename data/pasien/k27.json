@@ -647,8 +647,8 @@
    "pulang": "Penurunan kesadaran dan ensefalitis berisiko meninggal bila pulang.",
    "pulang-kontrol": "Rawat jalan tidak mungkin pada GCS 8.",
    "rujuk": "RS tipe B ini memiliki CT dan dokter spesialis; pasien dirawat di sini.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "GCS 8 dengan napas spontan dan jalan napas bisa dijaga: rawat inap dengan pemantauan ketat; intubasi dan ICU bila memburuk.",
+   "operasi": "Lesi ring enhancement ditangani terapi toksoplasma empiris; biopsi atau operasi hanya bila tidak respons."
   }
  },
  "targetWaktu": [

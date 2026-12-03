@@ -2,14 +2,12 @@
  "k02": [
   "dosis benar ibuprofen: \"200–400 mg bila nyeri\" → \"200–400 mg prn\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: pg0 Hipertensi grade II, dislipidemia, GDPT, tension type headache, overweight | pg5 Hipertensi, dislipidemia, GDPT, tension type headache kronik, overweight",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 15,1",
   "GDS 142 mg/dL ditambahkan agar konsisten dengan GDP 125 (tidak ada di slide)."
  ],
  "k03": [
   "dosis benar furosemid: \"1 x 40 mg oral\" → \"1 x 40 mg\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: pg2 Hipertensi resisten tanpa gagal jantung | pg3 Obstructive sleep apnea | pg4 Anemia",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 13,1",
   "Opsi lama dibuang: \"hentikan semua obat 1 minggu\" (waktu), \"kirim ke IGD untuk furosemid IV\", \"rujuk ekokardiografi\" (diwakili ekokardiografi tidak tersedia)."
  ],
@@ -17,7 +15,6 @@
   "dosis benar flukonazol: \"1 x 50 mg/hari, 1–2 minggu\" → \"1 x 50 mg/hari\" (mengikuti teks jawaban)",
   "dosis benar arv-azt: \"AZT 2 x 300 mg + 3TC 2 x 150 mg + EFV 1 x 600 mg\" → \"AZT+3TC+EFV\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: dd0 Gangguan sistem imun | dd1 IBD | dd2 Keganasan | pg1 HIV stadium klinis 2 | pg3 Herpes esofagitis | pg4 Akalasia | pg6 Pneumocystis pneumonia",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 10,2",
   "⚠ ARV benar mengikuti slide (AZT + 3TC + EFV); TLE dinilai netral.",
   "Opsi lama dibuang: tunda ARV sampai CD4 < 50, ARV dulu baru OAT (diwakili aturan waktu ARV setelah OAT dan kotrimoksazol), tes HIV tanpa persetujuan, herbal pengganti ARV (diwakili edukasi), rujuk ke RS pusat."
@@ -25,7 +22,6 @@
  "k05": [
   "dosis benar capsaicin: \"Krim 0,1% 3x/hari\" → \"0,1% 3x/hari\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: pg0 Osteoarthritis genu sinistra | pg1 Osteoarthritis genu bilateral | pg3 Pseudogout | pg4 Bursitis prepatela | pg5 Ruptur meniskus | pg6 Artritis reaktif | pg7 Efusi sendi lutut",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 12,6",
   "Opsi lama dibuang: cek SGOT/SGPT tiap minggu karena parasetamol."
  ],
@@ -33,7 +29,6 @@
   "dosis benar ntg: \"10–20 /menit (dititrasi, slide: mg)\" → \"10–20 mg/menit\" (mengikuti teks jawaban)",
   "dosis benar morfin: \"2–4 mg IV\" → \"2–4 mg\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: pg3 ADHF ec infeksi | pg5 Sindrom obesitas hipoventilasi",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 13,8",
   "⚠ Oksigen: slide tidak menyebut alat; NRM dipakai sebagai jawaban benar (sungkup sederhana netral).",
   "Rujuk untuk angiografi menjadi konsul kardiologi cito; aturan \"stabilkan dulu sebelum rujuk\" dan opsi \"rujuk sebelum stabilisasi\" tidak terbawa (konsul tidak punya aturan waktu)."
@@ -42,7 +37,6 @@
   "dosis benar asamfolat: \"250 mcg/hari\" → \"250 mcg\" (mengikuti teks jawaban)",
   "dosis benar vitc: \"60 mg bersama besi\" → \"60 mg\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: dd2 Infeksi menular seksual | pg1 Anemia fisiologis kehamilan | pg2 Anemia defisiensi besi ringan",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 6,8",
   "Rujuk ke RS untuk transfusi PRC menjadi konsul SpOG (puskesmas).",
   "Tablet tambah darah 1 tablet/hari (dosis pencegahan) dinilai salah; besi terapi memakai sulfas ferosus dengan dosis slide.",
@@ -52,7 +46,6 @@
   "dosis benar ampisilin: \"2 g IV, lalu 1 g tiap 6 jam\" → \"2 g IV\" (mengikuti teks jawaban)",
   "dosis benar gentamisin: \"5 mg/kgBB IV tiap 24 jam\" → \"5 mg/kg IV\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: pg4 Perforasi uterus | pg6 Polip serviks",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 9,2",
   "Rujuk untuk evakuasi sisa konsepsi menjadi konsul SpOG cito; aturan waktu rujuk setelah IV line dan antibiotik, serta opsi \"langsung rujuk tanpa IV line\", tidak terbawa.",
   "Kristaloid 2 L dalam 1 jam dipetakan ke Ringer laktat (netral)."
@@ -60,7 +53,6 @@
  "k10": [
   "dosis benar ttd: \"Besi 60 mg + folat 400 mcg, 1x/hari\" → \"60 mg elemental\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: pg1 Keputihan fisiologis kehamilan | pg4 Kandidosis vulvovaginal rekuren | pg5 Korioamnionitis",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 11,6",
   "DPL: slide hanya menulis Hb 11,6; Ht, leukosit, trombosit diisi nilai normal.",
   "Opsi lama dibuang: antijamur rutin untuk suami tanpa keluhan, tunda TT sampai setelah melahirkan."
@@ -69,7 +61,6 @@
   "dosis benar mgso4: \"4 g (10 mL MgSO4 40%) + 10 mL akuades IV pelan 20 menit\" → \"4 g (10 mL MgSO4 40%)\" (mengikuti teks jawaban)",
   "dosis benar mgso4-rumatan: \"6 g (15 mL) dalam 500 mL RL, 28 tpm 6 jam\" → \"6 g (15 mL) dalam 500 mL RL\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: dd2 Hipertensi kronik superimposed preeklampsia | pg2 Kardiomiopati peripartum | pg3 Sindrom nefrotik pada kehamilan",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 11,8",
   "MgSO4 rumatan menjadi item katalog tersendiri (mgso4-rumatan) agar dosis awal dan rumatan dinilai terpisah.",
   "Rujuk ke RS dengan SpOG menjadi konsul SpOG cito; aturan waktu dan opsi \"langsung rujuk tanpa MgSO4\" tidak terbawa."
@@ -77,7 +68,6 @@
  "k12": [
   "dosis benar mometason-nasal: \"1 x 2 puff tiap lubang\" → \"1 x 2 puff\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: pg1 Common cold | pg2 Polip nasi | pg3 Deviasi septum | pg4 Benda asing hidung | pg5 Rhinosinusitis bakterial akut | pg9 Rhinitis medikamentosa",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 12,5",
   "DPL: slide hanya menulis leukosit dan eosinofil (dipindah ke hitung jenis); Hb, Ht, trombosit diisi nilai normal anak.",
   "Opsi lama dibuang: adenoidektomi tanpa terapi medis (bertabrakan dengan konsul THT), pantang susu-telur-ikan (diwakili edukasi)."
@@ -85,20 +75,17 @@
  "k13": [
   "dosis benar ampisilin: \"50–100 mg/kgBB/hari dibagi 4 dosis, 7 hari\" → \"4 x 50–100 mg/kgBB\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: dd1 Furunkel liang telinga | dd2 Miringitis bulosa | pg0 OMA bilateral | pg1 OMA stadium perforasi | pg4 Herpes zoster otikus",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 12,4",
   "Opsi lama dibuang: adenotonsilektomi segera (bertabrakan dengan konsul THT), tetes minyak kelapa dan cotton bud (diwakili edukasi jangan memasukkan benda ke telinga)."
  ],
  "k14": [
   "dosis benar flutikason-nasal: \"Anak 1 x 1 puff tiap lubang\" → \"1 x 1 puff\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: dd1 Rinitis medikamentosa | dd3 Rinitis simpleks | dd4 Deviasi septum | pg1 Polip nasi | pg2 Rinitis alergi intermiten",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "Opsi lama dibuang: pantang telur-susu-ikan-ayam (diwakili edukasi), cuci hidung dengan air keran.",
   "Imunoterapi sublingual dipetakan ke imunoterapi alergen (katalog hanya subkutan)."
  ],
  "k15": [
   "diagnosis lama tidak dibawa: dd0 Polip nasal | pg0 Angiofibroma nasofaring juvenil | pg2 Epistaksis ec hipertensi | pg4 KNF dengan metastasis jauh | pg5 Anemia akibat perdarahan",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 12,8",
   "Opsi lama dibuang: eksisi KGB leher (bertabrakan dengan biopsi di puskesmas), observasi benjolan 3 bulan, edukasi \"benjolan dikempiskan dengan pijat atau tusuk jarum\" (tidak ada butir katalog)."
  ],
@@ -106,7 +93,6 @@
   "dosis benar oat-kdt: \"4KDT 3 tablet/hari (BB 48 kg), intensif 56 hari\" → \"38–54 kg 3\" (mengikuti teks jawaban)",
   "dosis oat-kdt tidak dinilai: dosis slide tidak bisa dijadikan chip yang terbaca",
   "diagnosis lama tidak dibawa: dd1 Bronkitis kronis | pg3 TB paru terkonfirmasi klinis",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 11,6",
   "⚠ Dosis OAT (slide: \"38–54 kg 3\") tidak dinilai karena teks slide tidak cocok dengan chip \"3 tablet (BB 38–54 kg)\".",
   "Opsi lama dibuang: rawat isolasi di RS (diwakili disposisi), pantang ikan-telur-ayam (diwakili edukasi)."
@@ -115,14 +101,12 @@
   "dosis benar diosmin: \"500 mg 2x/hari, 8 minggu\" → \"500 mg 2x/hari\" (mengikuti teks jawaban)",
   "dosis benar supp-hemoroid: \"Supositoria 2 g per rektal\" → \"2 g\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: dd1 Divertikulosis berdarah | dd2 Angiodisplasia | dd3 Kolitis infeksius | dd4 Penyakit Crohn | pg1 Hemoroid eksterna | pg2 Hemoroid eksterna trombosis | pg3 Prolaps rekti",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 12,6",
   "Hemoroidektomi menjadi konsul bedah (netral); rujuk kolonoskopi menjadi konsul gastroenterologi (netral). Opsi lama dibuang: oles daun sirih dan balsem."
  ],
  "k18": [
   "dosis benar seftriakson: \"2 g IV dosis tunggal\" → \"2 g dosis tunggal\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: dd2 Kolitis ulseratif | dd3 Divertikulosis | pg1 Abses periapendikular",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 12,9",
   "⚠ Status: \"perforasi bila 180 menit tanpa rujuk\" diganti \"tanpa seftriakson\" karena rujukan menjadi konsul bedah cito (konsul tidak bisa menjadi syarat status).",
   "Opsi lama dibuang: observasi 24 jam sebelum rujuk, pulang dengan analgetik oral (diwakili disposisi), RL 2 L diguyur (bertabrakan dengan IV line RL)."
@@ -130,20 +114,17 @@
  "k19": [
   "dosis benar tamsulosin: \"0,4 mg 1x/hari\" → \"0,2–0,4 mg\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: dd0 Ureterolitiasis | dd1 Vesikolitiasis | dd2 Uretrolitiasis | pg2 Striktur uretra | pg3 Batu staghorn struvit | pg5 CKD stadium 5",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 13,4",
   "Opsi lama dibuang: CT urografi kontras sekarang (diwakili penunjang tidak tersedia), ESWL sekarang dan pielolitotomi (bertabrakan dengan konsul urologi), pantang susu dan kalsium, minum bir."
  ],
  "k20": [
   "diagnosis lama tidak dibawa: pg2 Uvula bifida | pg3 Celah palatum submukosa | pg5 Celah wajah Tessier | pg6 Sindrom Patau",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 16,8",
   "Opsi lama dibuang: labioplasti segera usia 2 hari dan tunda operasi sampai 2 tahun (jadwal operasi dinilai lewat edukasi \"terapi sebelum 10 bulan\" dan konsul bedah plastik)."
  ],
  "k21": [
   "dosis benar cr-kaen3b: \"175 mL/kg/hari (± 1.840 mL/hari)\" → \"10–15 kg 175\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: dd0 Intoleransi laktosa | pg1 Diare akut tanpa dehidrasi | pg2 Diare persisten",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 11,6",
   "Opsi lama dibuang: rujuk ke rumah sakit (diwakili disposisi).",
   "Dosis KaEN 3B mengikuti teks slide \"10–15 kg 175\" (mL/kg/hari)."
@@ -153,7 +134,6 @@
   "dosis benar vita: \"200.000 IU oral\" → \"200.000 IU\" (mengikuti teks jawaban)",
   "dosis benar asamfolat: \"5 mg hari pertama, lalu 1 mg/hari\" → \"5 mg hari pertama\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: pg1 Marasmik-kwashiorkor | pg5 Intoleransi laktosa | pg9 Xeroftalmia",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 9,8",
   "⚠ Antibiotik: slide hanya menulis \"antibiotik spektrum luas\"; ampisilin dipakai sebagai jawaban benar tanpa dosis.",
   "Formula gizi buruk (glukosa oral, ReSoMal, F-75, F-100, mineral mix) menjadi golongan obat baru \"Nutrisi khusus\" agar dosis bisa dinilai.",
@@ -163,7 +143,6 @@
   "dosis benar nf-gizi: \"8,5 kg x 110 = 935 kkal/hari\" → \"935 kkal/hari\" (mengikuti teks jawaban)",
   "dosis nf-gizi tidak dinilai: dosis slide tidak bisa dijadikan chip yang terbaca",
   "diagnosis lama tidak dibawa: pg2 Gizi baik | pg4 Gangguan makan struktural",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 11,2",
   "⚠ Hitungan kalori (8,5 kg x 110 = 935 kkal/hari) tidak bisa menjadi chip dosis pada terapi gizi; tetap ada di alasan.",
   "Opsi lama dibuang: rawat inap untuk tata laksana gizi (diwakili disposisi)."
@@ -172,14 +151,12 @@
   "dosis benar parasetamol: \"10–15 mg/kg/kali (± 150 mg) tiap 4–6 jam\" → \"10–15 mg/kg/kali\" (mengikuti teks jawaban)",
   "dosis benar diazepam: \"5 mg rektal prn kejang > 5 menit, sekali\" → \"10 mg\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: pg5 Menggigil (rigor) | pg8 Hiperpireksia",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 11,8",
   "Diazepam rektal: 10 mg dinilai benar (aturan BB ≥ 12 kg di slide, BB pasien 12 kg); 5 mg (contoh resep tube 5 mg di slide) juga diterima. Debrief menjelaskan aturan BB.",
   "Opsi lama dibuang: diazepam IV sekarang (bertabrakan dengan diazepam rektal yang benar), pungsi lumbal dan EEG sebagai tindakan (diwakili penunjang), edukasi \"beri kopi\" (tidak ada butir katalog)."
  ],
  "k25": [
   "diagnosis lama tidak dibawa: pg1 TB terkonfirmasi bakteriologis",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 8,9",
   "Rujuk ke SpA dinilai lewat konsul sp-anak; rawat inap puskesmas diwakili disposisi.",
   "Skoring TB anak dijadikan item penunjang skor-tb (hasil = rincian skor)."
@@ -190,7 +167,6 @@
   "dosis benar difenhidramin: \"25–50 mg IM (1–2 mg/kg)\" → \"1–2 mg/kg\" (mengikuti teks jawaban)",
   "dosis benar metilprednisolon: \"25–50 mg IV (1–2 mg/kg)\" → \"1–2 mg/kg\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: pg1 Urtikaria akut | pg7 Edema laring | pg8 Reaksi anafilaksis bifasik",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 12,4",
   "⚠ Epinefrin ditulis \"0,3 mg (0,3 mL sediaan 1:1000)\" atas permintaan pemilik (di luar teks slide); hitungan 0,01 mg/kg x 25 kg = 0,25 mg. 0,01 mg/kg juga diterima.",
   "Opsi lama dibuang: kortikosteroid tanpa epinefrin (pengecoh epinefrin yang sama) dan rujuk sebelum epinefrin (konsul tidak bisa membawa aturan waktu); keduanya tercakup oleh target waktu epinefrin ≤ 5 menit.",
@@ -199,7 +175,6 @@
  "k27": [
   "dosis benar pirimetamin: \"Loading 200 mg, lalu 3 x 25 mg (BB 60 kg)\" → \"3 x 25 mg\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: dd3 Ensefalitis bakterial | pg5 Herniasi otak",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 10,8",
   "Dosis pirimetamin dinilai \"3 x 25 mg\" (BB 60 kg, > 50 kg); loading 200 mg tetap di alasan.",
   "Rawat inap dinilai lewat disposisi; konsultasi PD dan saraf lewat konsul. Rawat jalan dengan obat oral diwakili disposisi."
@@ -212,13 +187,11 @@
   "dosis benar deksametason-mata: \"1 tetes 3–4x/hari\" → \"3–4x/hari\" (mengikuti teks jawaban)",
   "dosis metoklopramid tidak dinilai: dosis slide tidak bisa dijadikan chip yang terbaca",
   "diagnosis lama tidak dibawa: pg1 Glaukoma sudut tertutup akut OD | pg7 Glaukoma absolut",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "Rujuk ke SpM untuk iridotomi dinilai lewat konsul sp-mata; urutan (turunkan TIO dulu) hilang, opsi \"rujuk tanpa menurunkan TIO\" dibuang.",
   "Analgetik dan antiemetik (slide tanpa nama obat) dipecah: metoklopramid dan ketorolak benar tanpa dosis.",
   "Lateralitas OS dipindah ke klasifikasi (pengecoh lama \"glaukoma OD\")."
  ],
  "k29": [
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "Rujuk segera ke SpM (netral, berlebihan) dinilai lewat konsul sp-mata.",
   "Tetes vasokonstriktor (tetrahidrozolin) diwakili nafazolin."
  ],
@@ -229,7 +202,6 @@
   "dosis benar betametason: \"Betametason dipropionat 0,05% krim 2x sehari, hanya pada plak\" → \"betametason dipropionat\" (mengikuti teks jawaban)",
   "dosis betametason tidak dinilai: dosis slide tidak bisa dijadikan chip yang terbaca",
   "diagnosis lama tidak dibawa: pg8 Insufisiensi adrenal primer (Addison)",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "⚠ Dosis setirizin 5 mg dan betametason dipropionat 0,05% dari opsi lama tidak ada di teks slide; tidak dinilai.",
   "Rujuk SpA endokrin dinilai lewat konsul sp-anak (aturan waktu hilang). CT adrenal (netral, berlebihan) dibuang; diwakili penunjang hddst."
  ],
@@ -237,7 +209,6 @@
   "dosis benar parasetamol: \"Parasetamol 500 mg 3x sehari bila nyeri\" → \"Analgetik bila nyeri\" (mengikuti teks jawaban)",
   "dosis parasetamol tidak dinilai: dosis slide tidak bisa dijadikan chip yang terbaca",
   "diagnosis lama tidak dibawa: pg5 Kecelakaan rumah tangga (jatuh) | pg8 Assault by sharp object | pg9 Request for medical certificate only, tanpa mekanisme",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "Dosis parasetamol (500 mg 3x sehari) tidak ada di teks slide; tidak dinilai.",
   "Rawat inap observasi diwakili disposisi."
  ],
@@ -247,7 +218,6 @@
   "dosis benar hti: \"3000 unit IM\" → \"3000 unit IM\" (mengikuti teks jawaban)",
   "dosis benar amoksiklav: \"1 g IV bolus lambat tiap 8 jam\" → \"3 x 1 g bolus lambat\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: pg7 Luka tembak tembus dada | pg8 Luka tembak jarak dekat",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 11,8",
   "⚠ Slide: imunoglobulin tetanus 3000 unit IM (dosis ATS); HTIG lazimnya 250–500 IU. Kunci mengikuti slide.",
   "Rujuk bedah toraks dinilai lewat konsul sp-btkv (cito); opsi \"rujuk tanpa WSD\" dibuang, diwakili target WSD ≤ 30 menit.",
@@ -257,7 +227,6 @@
   "dosis benar cr-rl: \"3–4 mL × 20 kg × 18% = 1080–1440 mL/24 jam, separuh dalam 8 jam sejak trauma + rumatan 1500 mL/24 jam\" → \"3–4 ml/kgBB/% luas luka bakar\" (mengikuti teks jawaban)",
   "dosis benar morfin: \"0,05–0,1 mg/kg IV (1–2 mg), titrasi\" → \"0,05–0,1 mg/kg\" (mengikuti teks jawaban)",
   "diagnosis lama tidak dibawa: pg0 Luka bakar derajat I 18% | pg1 Luka bakar derajat IIb 18% | pg2 Luka bakar derajat III 18% | pg3 Luka bakar derajat IIa 27% | pg9 Infeksi luka bakar",
-  "penjelasan disposisi umum (otomatis): icu, operasi",
   "hb-poct otomatis dari DPL: Hb 13,9",
   "Rujuk ke unit luka bakar dinilai lewat konsul sp-bplastik (cito); opsi \"rujuk tanpa infus\" dibuang, diwakili target RL ≤ 30 menit.",
   "Pengecoh derajat/luas lama dipindah ke klasifikasi kedalaman dan luas."
@@ -265,5 +234,8 @@
  "_urgensi": [
   "Konsul benar kini punya urgensi cito/elektif. Cito: k06, k07, k09, k11, k18, k32, k33 (dari opsi lama), ditambah k08 (Hb < 7, rujuk setelah transfusi), k25 (TB milier dengan gizi buruk), k27 (PD dan saraf: penurunan kesadaran), k28 (slide: gawat darurat, iridotomi). Elektif: k12, k13, k15, k19, k20, k30, k31.",
   "⚠ k08, k25, k27 diubah ke cito atas pertimbangan klinis; slide tidak menulis kata cito/segera."
+ ],
+ "_disposisi": [
+  "Alasan disposisi ICU dan operasi ditulis per kasus (tools/mig/disposisi.json); kasus rawat jalan tanpa kegawatan memakai teks pendek yang sama."
  ]
 }

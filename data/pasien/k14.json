@@ -420,8 +420,8 @@
    "pulang": "Tanpa evaluasi, respons terapi dan kepatuhan tidak dinilai.",
    "rawat-inap": "Tidak ada kegawatan; rinitis alergi rawat jalan.",
    "rujuk": "SKDI 4A; rujuk hanya bila gagal step up, kelainan anatomi, atau perlu imunoterapi.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kondisi stabil; tidak perlu ICU.",
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [],

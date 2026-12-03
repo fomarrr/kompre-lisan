@@ -435,8 +435,8 @@
    "pulang": "Tanpa kontrol, keberhasilan terapi dan tanda bahaya tidak terpantau.",
    "rawat-inap": "Perdarahan ringan dengan Hb normal tidak perlu rawat.",
    "rujuk": "Hemoroid derajat 1 tuntas di layanan primer (SKDI 4A).",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kondisi stabil; tidak perlu ICU.",
+   "operasi": "Hemoroid derajat ini ditangani konservatif; operasi bila gagal atau derajat lanjut."
   }
  },
  "targetWaktu": [],

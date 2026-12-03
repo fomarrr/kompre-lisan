@@ -589,8 +589,8 @@
    "pulang": "Luka bakar 18% pada anak berisiko syok hipovolemik.",
    "pulang-kontrol": "Butuh resusitasi cairan dan perawatan di unit luka bakar.",
    "rawat-inap": "Memenuhi kriteria rujuk ke pusat luka bakar.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Tanpa trauma inhalasi dan hemodinamik stabil; rujuk ke unit luka bakar, bukan ICU.",
+   "operasi": "Eskarotomi atau skin graft belum diindikasikan (tanpa eskar melingkar); perawatan luka di unit luka bakar."
   }
  },
  "targetWaktu": [

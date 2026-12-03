@@ -787,9 +787,9 @@
   "penjelasan": {
    "pulang": "Pulang tanpa jadwal kontrol membuat target HbA1c dan efek samping obat tidak terpantau; evaluasi HbA1c setelah 3 bulan (slide).",
    "rawat-inap": "Tidak ada komplikasi akut (sadar, tidak dehidrasi, tidak ketosis): rawat inap berlebihan.",
-   "icu": "Tidak ada kegawatan; ICU sama sekali tidak diindikasikan.",
+   "icu": "Kondisi stabil; tidak perlu ICU.",
    "rujuk": "DM tipe 2 tanpa komplikasi berat ditangani di layanan ini; HbA1c > 7% bukan indikasi rujuk.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [],

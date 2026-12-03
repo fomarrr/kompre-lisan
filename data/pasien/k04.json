@@ -754,8 +754,8 @@
    "pulang": "Pulang tanpa jadwal kontrol berisiko putus OAT/ARV dan efek samping tidak terpantau.",
    "rawat-inap": "Dehidrasi ringan dan masih bisa minum: rawat jalan cukup. Rawat inap baru dipertimbangkan bila asupan oral gagal.",
    "rujuk": "Layanan PDP RSUD mampu menangani; tidak perlu dirujuk.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kondisi stabil; tidak perlu ICU.",
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [],

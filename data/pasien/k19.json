@@ -462,8 +462,8 @@
    "pulang": "Batu dengan hidronefrosis dan kreatinin naik tidak boleh dipulangkan tanpa rencana.",
    "pulang-kontrol": "Konservatif boleh dimulai, tetapi fungsi ginjal yang menurun perlu evaluasi urologi.",
    "rawat-inap": "Tidak ada kegawatan atau infeksi; rawat inap berlebihan.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kondisi stabil; tidak perlu ICU.",
+   "operasi": "Intervensi urologi (URS/ESWL/nefrostomi) diputuskan SpU setelah evaluasi, bukan operasi segera."
   }
  },
  "targetWaktu": [],

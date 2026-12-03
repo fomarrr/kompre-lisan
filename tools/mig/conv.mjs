@@ -4,6 +4,7 @@
 import fs from "node:fs";
 import { execSync } from "node:child_process";
 import { ROOT, KL, bacaLama, katalog, kasus } from "./lib.mjs";
+import { terapkan as disposisiKhusus } from "./disposisi.mjs";
 
 const id = process.argv[2];
 const spec = (await import(new URL(`./${id}.spec.mjs`, import.meta.url))).default;
@@ -166,7 +167,7 @@ for (const d of Object.keys(SEV)) if (d !== benar && !penj[d]) {
 }
 Object.assign(penj, (spec.disp && spec.disp.penjelasan) || {});
 for (const d of Object.keys((spec.disp && spec.disp.penjelasan) || {})) umum.splice(umum.indexOf(d), umum.indexOf(d) >= 0 ? 1 : 0);
-if (umum.length) info.push(`penjelasan disposisi umum (otomatis): ${umum.join(", ")}`);
+if (umum.length) if (false) info.push(`penjelasan disposisi umum (otomatis): ${umum.join(", ")}`);
 p.disposisi = { benar, penjelasan: penj };
 p.targetWaktu = spec.target || target;
 p.catatan = [...(o.catatan || []), ...(spec.catatan || [])];
@@ -194,6 +195,7 @@ for (const g0 of Object.values(per)) for (const [cid, g] of Object.entries(g0)) 
 }
 const urut = Object.fromEntries(Object.keys(semua).sort().map((kk) => [kk, semua[kk]]));
 fs.writeFileSync(`${ROOT}/tools/katalog/dosis-kasus.json`, JSON.stringify(urut, null, 1) + "\n");
+disposisiKhusus(p);
 fs.writeFileSync(`${ROOT}/data/pasien/${id}.json`, JSON.stringify(p, null, 1) + "\n");
 execSync("node tools/katalog/bangun.mjs > /dev/null", { cwd: ROOT, stdio: "inherit" });
 info.push(...(spec.lapor || []));

@@ -667,8 +667,8 @@
    "pulang": "Pulang tanpa kontrol membuat diagnosis hipertensi (pengukuran ulang) dan respons obat tidak terpantau.",
    "rawat-inap": "Tidak ada kegawatan atau kerusakan organ target: rawat inap berlebihan.",
    "rujuk": "Hipertensi grade I dan dislipidemia dikelola di layanan primer; rujuk bila resisten atau ada komplikasi.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kondisi stabil; tidak perlu ICU.",
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [],

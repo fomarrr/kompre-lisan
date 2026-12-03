@@ -557,8 +557,8 @@
    "pulang": "Hb 6,8 dengan gejala adalah indikasi transfusi; pulang menunda koreksi dan membahayakan ibu dan janin.",
    "pulang-kontrol": "Kontrol rawat jalan dengan besi oral terlalu lambat untuk Hb < 7 bergejala.",
    "rawat-inap": "Transfusi tidak tersedia di puskesmas; perlu dirujuk ke RS.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Anemia berat tanpa syok; perlu transfusi dan evaluasi di RS, bukan perawatan intensif.",
+   "operasi": "Tidak ada perdarahan aktif yang perlu dioperasi."
   }
  },
  "targetWaktu": [],

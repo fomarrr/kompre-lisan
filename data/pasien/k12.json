@@ -411,8 +411,8 @@
    "pulang": "Gejala persisten dengan gangguan dengar dan tidur tidak boleh hanya dipulangkan.",
    "pulang-kontrol": "Rinitis alergi bisa dikelola, tetapi hipertrofi adenoid dan otitis media efusi dengan gangguan dengar perlu evaluasi THT.",
    "rawat-inap": "Tidak ada kegawatan.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kondisi stabil; tidak perlu ICU.",
+   "operasi": "Indikasi adenoidektomi dinilai SpTHT setelah evaluasi, bukan operasi langsung."
   }
  },
  "targetWaktu": [],

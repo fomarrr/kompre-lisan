@@ -542,8 +542,8 @@
    "pulang": "Apendisitis akut harus dioperasi; pulang berisiko perforasi.",
    "pulang-kontrol": "Rawat jalan tidak tepat untuk akut abdomen bedah.",
    "rawat-inap": "Puskesmas tidak bisa operasi; apendisitis SKDI 3B harus dirujuk.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Apendisitis akut tanpa syok septik: tidak perlu ICU.",
+   "operasi": "Apendektomi adalah terapi definitif, tetapi dikerjakan SpB di RS rujukan; dari IGD ini pasien dirujuk."
   }
  },
  "targetWaktu": [

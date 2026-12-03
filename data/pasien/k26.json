@@ -508,8 +508,8 @@
    "pulang": "Syok anafilaksis tidak boleh langsung pulang: risiko reaksi bifasik, observasi 12–24 jam.",
    "pulang-kontrol": "Rawat jalan terlalu ringan untuk syok anafilaksis yang baru ditangani.",
    "rujuk": "Puskesmas 24 jam mampu menangani dan mengobservasi; rujuk hanya bila tidak respons. Tes alergi menyusul setelah pulih.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Syok membaik setelah epinefrin dan cairan; cukup observasi rawat inap untuk reaksi bifasik.",
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [

@@ -524,8 +524,8 @@
    "pulang": "Tanpa kontrol, respons parasetamol dan latihan tidak dievaluasi; bila gagal, rencana berikutnya (injeksi, operasi) tidak tersusun.",
    "rawat-inap": "Tidak ada kegawatan: rawat inap berlebihan.",
    "rujuk": "Rujuk operasi baru bila terapi medis gagal; saat ini kelola rawat jalan.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kondisi stabil; tidak perlu ICU.",
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [],

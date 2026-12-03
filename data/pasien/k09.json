@@ -589,8 +589,8 @@
    "pulang": "Perdarahan dan demam dengan sisa konsepsi tidak boleh dipulangkan.",
    "pulang-kontrol": "Kontrol rawat jalan terlambat; sisa konsepsi terinfeksi perlu dievakuasi segera.",
    "rawat-inap": "Klinik tidak memiliki AVM/kuret dan antibiotik lanjutan; rujuk ke RS setelah stabil.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Hemodinamik stabil setelah resusitasi; dirujuk untuk evakuasi sisa konsepsi, bukan ICU.",
+   "operasi": "Evakuasi (AVM/kuret) dikerjakan SpOG di RS rujukan setelah stabil, bukan operasi segera di sini."
   }
  },
  "targetWaktu": [

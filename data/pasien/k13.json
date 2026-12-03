@@ -484,8 +484,8 @@
    "pulang": "OMA supurasi tanpa antibiotik dan drainase berisiko perforasi dan mastoiditis.",
    "pulang-kontrol": "Antibiotik bisa dimulai di puskesmas, tetapi miringotomi dan evaluasi adenoid dilakukan THT.",
    "rawat-inap": "Anak stabil tanpa komplikasi; rawat inap berlebihan.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kondisi stabil; tidak perlu ICU.",
+   "operasi": "Miringotomi dan penilaian adenoidektomi dikerjakan SpTHT di RS rujukan, bukan di puskesmas."
   }
  },
  "targetWaktu": [],

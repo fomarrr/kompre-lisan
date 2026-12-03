@@ -662,8 +662,8 @@
    "pulang": "Preeklampsia berat berisiko kejang dan kematian ibu-janin; tidak boleh pulang.",
    "pulang-kontrol": "Rawat jalan hanya untuk PE tanpa gejala berat.",
    "rawat-inap": "Puskesmas tidak bisa memantau janin dan melakukan terminasi; rujuk setelah MgSO4.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "PEB tanpa eklamsia, edema paru, atau HELLP berat: rujuk ke SpOG setelah MgSO4; ICU belum diindikasikan.",
+   "operasi": "Terminasi kehamilan diputuskan di RS rujukan setelah stabilisasi, bukan operasi segera di IGD ini."
   }
  },
  "targetWaktu": [

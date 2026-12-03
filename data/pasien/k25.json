@@ -495,8 +495,8 @@
    "pulang": "TB milier dan gizi buruk berisiko meninggal; harus dirujuk.",
    "pulang-kontrol": "Kontrol rawat jalan tidak cukup; langkah pertama rujuk (slide).",
    "rawat-inap": "Puskesmas tidak memiliki fasilitas untuk TB milier anak dan gizi buruk dengan komplikasi.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "TB milier dengan gizi buruk tanpa gagal napas atau penurunan kesadaran; rujuk ke SpA, bukan ICU.",
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [],

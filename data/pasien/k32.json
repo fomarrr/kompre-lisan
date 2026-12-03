@@ -552,8 +552,8 @@
    "pulang": "Trauma tembus toraks dengan proyektil tertinggal tidak boleh dipulangkan.",
    "pulang-kontrol": "Butuh torakotomi cito, bukan rawat jalan.",
    "rawat-inap": "RS ini tidak memiliki bedah toraks.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Setelah WSD hemodinamik stabil; pasien perlu torakotomi di RS dengan bedah toraks, bukan ICU di sini.",
+   "operasi": "Torakotomi dikerjakan SpBTKV di RS rujukan (RS ini tanpa bedah toraks)."
   }
  },
  "targetWaktu": [

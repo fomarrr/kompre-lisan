@@ -352,8 +352,8 @@
    "pulang": "Sindrom Cushing iatrogenik perlu tapering terpantau dan evaluasi aksis HPA.",
    "pulang-kontrol": "Kortisol pagi dan pemantauan pemulihan aksis tidak tersedia di puskesmas.",
    "rawat-inap": "Anak stabil; tidak perlu rawat inap.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Tidak ada tanda krisis adrenal; tidak perlu ICU.",
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [],

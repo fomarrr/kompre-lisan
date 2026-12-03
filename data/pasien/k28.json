@@ -563,8 +563,8 @@
    "pulang": "Serangan glaukoma akut tidak boleh dipulangkan tanpa terapi definitif: risiko buta.",
    "pulang-kontrol": "Rawat jalan terlalu ringan; butuh iridotomi oleh dokter mata.",
    "rawat-inap": "RS ini tanpa dokter mata; setelah TIO turun pasien harus dirujuk untuk iridotomi.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Glaukoma akut tidak mengancam nyawa; perlu penurunan TIO dan iridotomi, bukan ICU.",
+   "operasi": "Iridotomi laser perifer oleh SpM di RS rujukan setelah TIO turun, bukan operasi di IGD ini."
   }
  },
  "targetWaktu": [

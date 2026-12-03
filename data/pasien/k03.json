@@ -594,8 +594,8 @@
    "pulang": "Pulang tanpa jadwal kontrol membuat titrasi obat dan pemantauan kalium-ginjal (spironolakton, ACEi) tidak terjadi.",
    "rawat-inap": "Pasien stabil, paru bersih: rawat inap berlebihan.",
    "rujuk": "Gagal jantung kronik stabil dapat dikelola di poli ini; rujuk bila tidak respons atau butuh terapi alat.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kondisi stabil; tidak perlu ICU.",
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [],

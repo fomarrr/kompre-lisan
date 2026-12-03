@@ -469,8 +469,8 @@
    "pulang-kontrol": "KDS tanpa komplikasi tidak memerlukan jadwal kontrol khusus; cukup kembali bila tanda bahaya atau demam menetap.",
    "rawat-inap": "Tidak ada indikasi rawat: bukan KDK, tidak hiperpireksia, usia > 6 bulan, tidak ada defisit.",
    "rujuk": "SKDI 4A; tidak perlu rujukan.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kejang demam sederhana berhenti spontan dan anak sadar baik; tidak perlu ICU.",
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [],

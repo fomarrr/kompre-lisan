@@ -845,8 +845,8 @@
    "pulang": "Gagal jantung akut dengan ACS tidak boleh pulang.",
    "pulang-kontrol": "Rawat jalan terlalu ringan untuk pasien somnolen dengan edema paru.",
    "rawat-inap": "RS ini tanpa cath lab dan ekokardiografi; setelah stabil perlu dirujuk untuk monitor gagal jantung dan angiografi (slide).",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Edema paru membaik dengan oksigen, furosemid, dan nitrat; pasien dirujuk untuk pemantauan gagal jantung, bukan ICU di RS ini.",
+   "operasi": "Gagal jantung akut ditangani medikamentosa; tidak ada indikasi bedah."
   }
  },
  "targetWaktu": [

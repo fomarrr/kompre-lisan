@@ -600,8 +600,8 @@
    "pulang": "Anak masih dehidrasi ringan-sedang dan kunci slide memakai rehidrasi IV: belum boleh pulang.",
    "pulang-kontrol": "Menunda rehidrasi sampai besok berisiko jatuh ke dehidrasi berat.",
    "rujuk": "Puskesmas rawat inap mampu memberi rehidrasi IV; tidak ada indikasi rujuk.",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Dehidrasi teratasi dengan rehidrasi; tidak ada syok atau penurunan kesadaran yang perlu ICU.",
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [

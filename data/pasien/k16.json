@@ -595,8 +595,8 @@
    "pulang": "TB terkonfirmasi tanpa OAT terus menularkan dan memburuk.",
    "rawat-inap": "Tanpa kegawatan; rawat jalan dengan PMO.",
    "rujuk": "Tidak memenuhi kriteria rujuk (gagal, kambuh, MDR, kegawatan, curiga keganasan).",
-   "icu": "Tidak ada indikasi perawatan intensif.",
-   "operasi": "Tidak ada indikasi tindakan bedah."
+   "icu": "Kondisi stabil; tidak perlu ICU.",
+   "operasi": "Tidak ada indikasi operasi."
   }
  },
  "targetWaktu": [],
