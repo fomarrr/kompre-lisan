@@ -361,6 +361,11 @@
    "nama": "Log roll dan alas keras"
   },
   {
+   "id": "ps-hangat",
+   "grup": "Posisi",
+   "nama": "Baringkan dan hangatkan pasien"
+  },
+  {
    "id": "kt-urin",
    "grup": "Kateter dan selang",
    "nama": "Pasang kateter urin"
@@ -700,7 +705,9 @@
    "dosis": {
     "dewasa": [
      "4 x 1 g IV",
-     "4 x 2 g IV"
+     "4 x 2 g IV",
+     "2 g IV",
+     "2 g oral"
     ],
     "anak": [
      "50 mg/kg/kali tiap 6 jam",
@@ -842,7 +849,9 @@
    "dosis": {
     "dewasa": [
      "5 mg/kg/hari IV",
-     "2 x 80 mg IV"
+     "2 x 80 mg IV",
+     "5 mg/kg IV",
+     "5 mg/kgBB IV tiap 8 jam"
     ],
     "anak": [
      "7,5 mg/kg/hari"
@@ -981,7 +990,9 @@
     "dewasa": [
      "3 x 500 mg",
      "2 g dosis tunggal",
-     "3 x 500 mg IV"
+     "3 x 500 mg IV",
+     "500 mg IV tiap 8 jam",
+     "500 mg IV sekali sehari"
     ],
     "anak": [
      "7,5 mg/kg/kali tiap 8 jam"
@@ -3395,6 +3406,20 @@
    }
   },
   {
+   "id": "progesteron",
+   "golongan": "Obstetri",
+   "nama": "Progesteron (penguat kandungan)",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 200 mg",
+     "3 x 10 mg"
+    ]
+   }
+  },
+  {
    "id": "mgso4",
    "golongan": "Obstetri",
    "nama": "Magnesium sulfat (preeklamsia)",
@@ -4368,6 +4393,11 @@
    "id": "pr-akdr",
    "grup": "Prosedur",
    "nama": "Pemasangan AKDR"
+  },
+  {
+   "id": "pr-kuret",
+   "grup": "Prosedur",
+   "nama": "Kuretase/aspirasi vakum manual (AVM)"
   },
   {
    "id": "pr-injeksi-ia",

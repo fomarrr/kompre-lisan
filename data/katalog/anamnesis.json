@@ -957,6 +957,13 @@
   }
  },
  {
+  "id": "og-jaringan",
+  "grup": "Obstetri-ginekologi",
+  "label": "Keluar jaringan",
+  "aksi": "Tanyakan keluar jaringan atau gumpalan dari jalan lahir",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
   "id": "og-anc",
   "grup": "Obstetri-ginekologi",
   "label": "Antenatal",

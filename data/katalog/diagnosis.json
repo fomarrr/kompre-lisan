@@ -2107,6 +2107,26 @@
   "sinonim": []
  },
  {
+  "id": "abortus-komplit",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Abortus komplit",
+  "sinonim": []
+ },
+ {
+  "id": "abortus-insipiens",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Abortus insipiens",
+  "sinonim": []
+ },
+ {
+  "id": "missed-abortion",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Missed abortion",
+  "sinonim": [
+   "abortus tertunda"
+  ]
+ },
+ {
   "id": "kehamilan-ektopik",
   "grup": "Obstetri dan ginekologi",
   "nama": "Kehamilan ektopik terganggu",

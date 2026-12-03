@@ -311,6 +311,9 @@ kandidiasis-vulvovagina | Kandidiasis vulvovaginal | keputihan jamur
 hamil-normal | Kehamilan normal |
 abortus-iminens | Abortus iminens |
 abortus-inkomplit | Abortus inkomplit |
+abortus-komplit | Abortus komplit |
+abortus-insipiens | Abortus insipiens |
+missed-abortion | Missed abortion | abortus tertunda
 kehamilan-ektopik | Kehamilan ektopik terganggu | KET
 mola | Mola hidatidosa | hamil anggur
 hiperemesis | Hiperemesis gravidarum |

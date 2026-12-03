@@ -1,4 +1,10 @@
 {
+ "ampisilin": {
+  "dewasa": [
+   "2 g IV",
+   "2 g oral"
+  ]
+ },
  "arv-azt": {
   "dewasa": [
    "AZT+3TC+EFV",
@@ -49,6 +55,12 @@
    "400 mg IV bolus"
   ]
  },
+ "gentamisin": {
+  "dewasa": [
+   "5 mg/kg IV",
+   "5 mg/kgBB IV tiap 8 jam"
+  ]
+ },
  "ibuprofen": {
   "dewasa": [
    "200–400 mg prn",
@@ -71,6 +83,12 @@
    "960 mg/hari dosis tunggal",
    "480 mg/hari",
    "2 x 960 mg/hari"
+  ]
+ },
+ "metronidazol": {
+  "dewasa": [
+   "500 mg IV tiap 8 jam",
+   "500 mg IV sekali sehari"
   ]
  },
  "morfin": {

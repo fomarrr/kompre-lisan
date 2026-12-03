@@ -146,6 +146,7 @@ og-paritas | Paritas | Tanyakan jumlah kehamilan, persalinan, keguguran | Anak d
 og-bblahir | BB bayi dilahirkan | Tanyakan berat bayi yang pernah dilahirkan | Berat anak-anak saya sekitar 3 kilo, Dok. ;; Belum relevan. ;; Belum relevan.
 og-kb | Kontrasepsi | Tanyakan kontrasepsi | Pakai KB suntik, Dok. ;; Belum relevan. ;; Belum relevan.
 og-perdarahan | Perdarahan vagina | Tanyakan perdarahan di luar haid | Tidak, Dok. ;; Belum relevan. ;; Belum relevan.
+og-jaringan | Keluar jaringan | Tanyakan keluar jaringan atau gumpalan dari jalan lahir | Tidak ada, Dok.
 og-anc | Antenatal | Tanyakan pemeriksaan kehamilan (ANC) | Tidak sedang hamil, Dok. ;; Belum relevan. ;; Ibu rutin periksa ke bidan waktu hamil, Dok.
 og-gerakjanin | Gerak janin | Tanyakan gerak janin | Tidak sedang hamil, Dok. ;; Belum relevan. ;; Belum relevan.
 og-kelahiran | Riwayat kelahiran | Tanyakan riwayat kelahiran (cukup bulan, cara, BBL) | Lahir normal cukup bulan, Dok. ;; Lahir normal cukup bulan, berat 3 kilo, langsung menangis, Dok.

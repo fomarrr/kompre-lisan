@@ -1,113 +1,104 @@
 {
  "id": "k09",
- "setting": "IGD",
+ "format": 2,
+ "setting": "igd",
  "akut": true,
  "keterangan": "Klinik dokter umum di kabupaten; tes kehamilan, Hb, dan USG sederhana tersedia; kuret, AVM, dan transfusi harus di RS.",
- "identitas": "Ny. R, 35 tahun, G2P0A1 (diantar suami)",
+ "laporanAwal": {
+  "sumber": "Triase IGD",
+  "teks": "Perempuan, 35 tahun, G2P0A1, perdarahan banyak pada kehamilan muda, diantar suami ke dokter di sebuah klinik di suatu kabupaten."
+ },
+ "identitas": {
+  "nama": "Ny. R",
+  "umur": 35,
+  "jk": "P"
+ },
  "keluhan": "Perdarahan banyak dari jalan lahir saat hamil muda",
  "pembuka": "Dok, istri saya keluar darah banyak dari bawah sejak tadi pagi. Dia lagi hamil sekitar 3 bulan.",
- "anamnesis": [
-  {
-   "id": "a-onset",
-   "label": "Onset, jumlah",
-   "aksi": "Tanyakan onset dan jumlah",
-   "grup": "Perdarahan",
-   "tanya": "Darahnya keluar sejak kapan? Sudah ganti pembalut berapa kali?",
+ "anamnesis": {
+  "ku-onset": {
    "jawab": "Sejak subuh, Dok, sudah 4 kali ganti pembalut, penuh semua.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-jaringan",
-   "label": "Jaringan",
-   "aksi": "Tanyakan jaringan keluar",
-   "grup": "Perdarahan",
-   "tanya": "Ada yang keluar seperti gumpalan daging atau gelembung seperti anggur?",
+  "og-perdarahan": {
+   "jawab": "Sejak subuh, Dok, sudah 4 kali ganti pembalut, penuh semua.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  "og-jaringan": {
    "jawab": "Tadi keluar gumpalan seperti daging, Dok. Tidak ada gelembung.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-nyeri",
-   "label": "Nyeri",
-   "aksi": "Tanyakan nyeri perut",
-   "grup": "Perdarahan",
-   "tanya": "Perutnya nyeri? Seperti apa?",
+  "gi-nyeriperut": {
    "jawab": "Mulas-mulas hebat di perut bawah, hilang timbul.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-penyerta",
-   "label": "Demam, trauma",
-   "aksi": "Tanyakan demam dan trauma",
-   "grup": "Penyerta",
-   "tanya": "Ada demam, jatuh, atau dipijat perutnya? Perut terasa mengecil?",
+  "um-demam": {
    "jawab": "Badan terasa meriang sejak semalam. Tidak jatuh, tidak dipijat. Perut rasanya sama.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-hpht",
-   "label": "HPHT",
-   "aksi": "Tanyakan HPHT dan usia hamil",
-   "grup": "Kehamilan",
-   "tanya": "Haid terakhir kapan? Sudah periksa kehamilan?",
+  "ms-trauma": {
+   "jawab": "Badan terasa meriang sejak semalam. Tidak jatuh, tidak dipijat. Perut rasanya sama.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "og-haid": {
    "jawab": "Haid terakhir sekitar 12 minggu lalu. Tes pack positif, belum sempat USG.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-abortus",
-   "label": "Riwayat abortus",
-   "aksi": "Tanyakan riwayat keguguran",
-   "grup": "Kehamilan",
-   "tanya": "Kehamilan pertama bagaimana? Ada minum obat atau jamu? Ada gangguan pembekuan darah?",
+  "og-hamil": {
+   "jawab": "Haid terakhir sekitar 12 minggu lalu. Tes pack positif, belum sempat USG.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  "og-paritas": {
    "jawab": "Dua tahun lalu keguguran umur 2 bulan, dikuret. Tidak minum obat atau jamu. Tidak ada kelainan darah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-risiko",
-   "label": "Faktor risiko",
-   "aksi": "Tanyakan faktor risiko",
-   "grup": "Faktor risiko",
-   "tanya": "Ada sakit gula, gondok, atau tiroid? Merokok, minum alkohol? Keluarga ada kelainan bawaan?",
+  "ob-jamu": {
+   "jawab": "Dua tahun lalu keguguran umur 2 bulan, dikuret. Tidak minum obat atau jamu. Tidak ada kelainan darah.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  "kb-rokok": {
    "jawab": "Tidak ada, Dok. Suami merokok di rumah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
    ]
   },
-  {
-   "id": "a-keputihan",
-   "label": "Keputihan",
-   "aksi": "Tanyakan keputihan berbau",
-   "grup": "Penyerta",
-   "tanya": "Sebelumnya ada keputihan berbau?",
-   "jawab": "Tidak ada.",
-   "kunci": false
+  "gu-keputihan": {
+   "jawab": "Tidak ada."
   }
- ],
- "pf": [
-  {
-   "id": "f-abcde",
-   "label": "Survei primer",
-   "aksi": "Nilai ABCDE dulu",
-   "grup": "Survei primer",
-   "nama": "Survei primer ABCDE",
+ },
+ "pf": {
+  "ku-airway": {
    "temuan": "Jalan napas bebas, napas spontan, nadi kuat, sadar penuh: ABCDE aman.",
    "kunci": true,
    "segmen": [
@@ -115,84 +106,102 @@
     "pf/c1"
    ]
   },
-  {
-   "id": "f-ttv",
-   "label": "Tanda vital",
-   "aksi": "Ukur tanda vital",
-   "grup": "Umum",
-   "nama": "Tanda vital",
-   "temuan": "TD 118/80 mmHg, nadi 88 x/menit, napas 21 x/menit, SpO2 96%, suhu 38,4 °C.",
+  "ku-breathing": {
+   "temuan": "Jalan napas bebas, napas spontan, nadi kuat, sadar penuh: ABCDE aman.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1",
+    "pf/c1"
+   ]
+  },
+  "ku-circulation": {
+   "temuan": "Jalan napas bebas, napas spontan, nadi kuat, sadar penuh: ABCDE aman.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1",
+    "pf/c1"
+   ]
+  },
+  "ttv-td": {
    "kunci": true,
    "segmen": [
     "pf/c2"
    ]
   },
-  {
-   "id": "f-mata",
-   "label": "Mata",
-   "aksi": "Periksa mata",
-   "grup": "Kepala",
-   "nama": "Mata",
+  "ttv-nadi": {
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  "ttv-napas": {
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  "ttv-suhu": {
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  "ttv-spo2": {
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  "mt-konj": {
    "temuan": "Konjungtiva pucat, sklera anikterik.",
    "kunci": true,
    "segmen": [
     "pf/c3"
    ]
   },
-  {
-   "id": "f-umum",
-   "label": "Head to toe",
-   "aksi": "Periksa kepala sampai kaki",
-   "grup": "Umum",
-   "nama": "Pemeriksaan umum",
+  "mt-sklera": {
+   "temuan": "Konjungtiva pucat, sklera anikterik.",
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  "ku-umum": {
    "temuan": "Dalam batas normal, perut sedikit membuncit.",
    "kunci": true,
    "segmen": [
     "pf/c4"
    ]
   },
-  {
-   "id": "f-syok",
-   "label": "Akral, CRT",
-   "aksi": "Periksa akral dan CRT",
-   "grup": "Ekstremitas",
-   "nama": "Tanda syok",
+  "ek-akral": {
    "temuan": "Akral hangat, CRT < 2 detik.",
    "kunci": true,
    "segmen": [
     "pf/c5"
    ]
   },
-  {
-   "id": "f-tfu",
-   "label": "TFU",
-   "aksi": "Ukur tinggi fundus",
-   "grup": "Obstetri",
-   "nama": "Tinggi fundus",
+  "ob-tfu": {
    "temuan": "Fundus teraba 2 jari di atas simfisis, sesuai ± 12 minggu.",
    "kunci": true,
    "segmen": [
     "pf/c6"
    ]
   },
-  {
-   "id": "f-leopold",
-   "label": "Leopold, DJJ",
-   "aksi": "Lakukan Leopold dan DJJ",
-   "grup": "Obstetri",
-   "nama": "Leopold dan DJJ",
+  "ob-leopold": {
    "temuan": "Leopold belum dapat dinilai (uterus masih di bawah pusat). DJJ dengan Doppler tidak terdengar.",
    "kunci": true,
    "segmen": [
     "pf/c7"
    ]
   },
-  {
-   "id": "f-inspeksi",
-   "label": "Jalan lahir",
-   "aksi": "Inspeksi jalan lahir",
-   "grup": "Obstetri",
-   "nama": "Inspeksi jalan lahir",
+  "ob-djj": {
+   "temuan": "Leopold belum dapat dinilai (uterus masih di bawah pusat). DJJ dengan Doppler tidak terdengar.",
+   "kunci": true,
+   "segmen": [
+    "pf/c7"
+   ]
+  },
+  "gn-eksterna": {
    "temuan": "Darah segar mengalir, sedikit berbau. Tampak jaringan di ostium.",
    "kunci": true,
    "segmen": [
@@ -204,377 +213,246 @@
     }
    ]
   },
-  {
-   "id": "f-vt",
-   "label": "Inspekulo, VT",
-   "aksi": "Lakukan inspekulo dan VT",
-   "grup": "Obstetri",
-   "nama": "Inspekulo dan periksa dalam",
+  "gn-inspekulo": {
    "temuan": "Ostium serviks terbuka, tampak jaringan konsepsi sebagian keluar. Nyeri goyang porsio tidak ada, adneksa tidak teraba massa.",
    "kunci": true,
    "segmen": [
     "pf/c9"
    ]
   },
-  {
-   "id": "f-abd",
-   "label": "Abdomen",
-   "aksi": "Palpasi abdomen",
-   "grup": "Abdomen",
-   "nama": "Abdomen",
-   "temuan": "Nyeri tekan suprapubik ringan, tidak ada defans muskular.",
-   "kunci": false
+  "ob-vt": {
+   "temuan": "Ostium serviks terbuka, tampak jaringan konsepsi sebagian keluar. Nyeri goyang porsio tidak ada, adneksa tidak teraba massa.",
+   "kunci": true,
+   "segmen": [
+    "pf/c9"
+   ]
+  },
+  "ab-palpasi": {
+   "temuan": "Nyeri tekan suprapubik ringan, tidak ada defans muskular."
   }
- ],
- "pp": [
-  {
-   "id": "dpl",
-   "label": "DPL, golongan",
-   "aksi": "Pesan DPL dan golongan darah",
-   "grup": "Lab",
-   "tes": "DPL, golongan darah, rhesus",
-   "tersedia": true,
-   "waktuMenit": 30,
+ },
+ "penunjang": {
+  "dpl": {
    "hasil": "Hb 9,2; leukosit 16.400; trombosit 210.000; golongan darah B rhesus positif",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "hcg",
-   "label": "Tes kehamilan",
-   "aksi": "Pesan tes kehamilan",
-   "grup": "Lab",
-   "tes": "Beta-hCG urin",
-   "tersedia": true,
-   "waktuMenit": 10,
+  "goldar": {
+   "hasil": "Hb 9,2; leukosit 16.400; trombosit 210.000; golongan darah B rhesus positif",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "hcg": {
    "hasil": "Positif",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "usg",
-   "label": "USG",
-   "aksi": "Pesan USG",
-   "grup": "Pencitraan",
-   "tes": "USG transabdominal",
-   "tersedia": true,
-   "waktuMenit": 15,
+  "usg-obs": {
    "hasil": "Kavum uteri berisi sisa jaringan heterogen, tidak tampak kantong gestasi utuh atau janin. Tidak ada cairan bebas di kavum Douglas. Tidak ada gambaran badai salju.",
    "kunci": true,
    "segmen": [
     "pp/c3"
    ]
   },
-  {
-   "id": "kultur",
-   "label": "Kultur, PT/APTT",
-   "aksi": "Pesan kultur dan hemostasis",
-   "grup": "Lab",
-   "tes": "Kultur darah, PT/APTT",
-   "tersedia": false,
-   "waktuMenit": 1440,
+  "kulturdarah": {
    "hasil": "Kultur menunggu; PT/APTT normal",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "ct",
-   "label": "CT abdomen",
-   "aksi": "Pesan CT abdomen",
-   "grup": "Pencitraan",
-   "tes": "CT scan abdomen",
-   "tersedia": false,
-   "waktuMenit": 120,
+  "hemostasis": {
+   "hasil": "Kultur menunggu; PT/APTT normal",
+   "kunci": true,
+   "segmen": [
+    "pp/c4"
+   ],
+   "tersedia": false
+  },
+  "ct-abd": {
    "hasil": "Tidak tersedia di klinik.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tidak perlu; USG cukup untuk sisa konsepsi, KET, dan mola."
+   "tersedia": false
+  },
+  "hb-poct": {
+   "hasil": "Hb 9,2 g/dL"
   }
- ],
- "tindakan": [
-  {
-   "id": "ivline",
-   "label": "IV line",
-   "aksi": "Pasang IV line",
-   "nama": "IV line kristaloid",
-   "grup": "cairan",
+ },
+ "tindakan": {
+  "iv-perifer": {
    "nilai": "benar",
    "alasan": "Perdarahan pervaginam: akses IV untuk stabilisasi sebelum rujuk; hemodinamik stabil, belum perlu 2 L.",
-   "dosisOpsi": [],
    "respons": "IV line terpasang, RL tetes rumatan.",
    "segmen": [
     "syok/c2"
    ]
   },
-  {
-   "id": "ampi",
-   "label": "Ampisilin",
-   "aksi": "Berikan ampisilin",
-   "nama": "Ampisilin IV",
-   "grup": "obat",
+  "ampisilin": {
    "nilai": "benar",
    "alasan": "Demam dengan sisa konsepsi berbau: antibiotik sebelum rujuk (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "Ampicillin 2 g IV",
-     "benar": true,
-     "label": "2 g IV, lalu 1 g tiap 6 jam"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "2 g oral",
-     "alasan": "Rute oral tidak cukup untuk infeksi pascaabortus yang memerlukan rujukan.",
-     "jebakan": "rute"
-    }
-   ],
+   "dosis": "2 g IV",
    "respons": "Diberikan.",
    "segmen": [
     "syok/c4"
    ]
   },
-  {
-   "id": "genta",
-   "label": "Gentamisin",
-   "aksi": "Berikan gentamisin",
-   "nama": "Gentamisin IV",
-   "grup": "obat",
+  "gentamisin": {
    "nilai": "benar",
    "alasan": "Gentamisin 5 mg/kg IV tiap 24 jam (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "Gentamicin 5 mg/kg IV",
-     "benar": true,
-     "label": "5 mg/kgBB IV tiap 24 jam"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "5 mg/kgBB IV tiap 8 jam",
-     "alasan": "5 mg/kg adalah dosis sehari; tiap 8 jam = tiga kali lipat, nefrotoksik dan ototoksik.",
-     "jebakan": "frekuensi"
-    }
-   ],
+   "dosis": "5 mg/kg IV",
    "respons": "Diberikan.",
    "segmen": [
     "syok/c4"
    ]
   },
-  {
-   "id": "metro",
-   "label": "Metronidazol",
-   "aksi": "Berikan metronidazol",
-   "nama": "Metronidazol IV",
-   "grup": "obat",
+  "metronidazol": {
    "nilai": "benar",
    "alasan": "Metronidazol 500 mg IV tiap 8 jam untuk anaerob (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "Metronidazole 500 mg IV",
-     "benar": true,
-     "label": "500 mg IV tiap 8 jam"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "500 mg IV sekali sehari",
-     "alasan": "Sekali sehari tidak mencapai kadar terapeutik.",
-     "jebakan": "frekuensi"
-    }
-   ],
+   "dosis": "500 mg IV tiap 8 jam",
    "respons": "Diberikan.",
    "segmen": [
     "syok/c4"
    ]
   },
-  {
-   "id": "ttv",
-   "label": "Pantau TTV",
-   "aksi": "Pantau TTV dan perdarahan",
-   "nama": "Pantau TTV dan jumlah perdarahan",
-   "grup": "monitoring",
+  "mon-ttv": {
    "nilai": "benar",
    "alasan": "Pantau TTV; target SBP > 100, HR < 90 (slide).",
-   "dosisOpsi": [],
    "respons": "TTV dicatat tiap 15 menit.",
    "segmen": [
     "syok/c3"
    ]
   },
-  {
-   "id": "rujuk",
-   "label": "Rujuk",
-   "aksi": "Rujuk ke RS",
-   "nama": "Rujuk ke RS untuk evakuasi sisa konsepsi (AVM/kuret)",
-   "grup": "rujukan",
-   "nilai": "benar",
-   "alasan": "Abortus inkomplit dengan penyulit demam dan bau: rujuk setelah stabil untuk AVM/kuret (slide).",
-   "dosisOpsi": [],
-   "waktu": {
-    "setelah": [
-     "ivline"
-    ],
-    "alasan": "Pasang IV line dan mulai antibiotik sebelum transportasi."
-   },
-   "respons": "RS menerima rujukan.",
-   "segmen": [
-    "abortus/c1",
-    "abortus/c4"
-   ]
-  },
-  {
-   "id": "kiri",
-   "label": "Miring kiri",
-   "aksi": "Posisikan dan hangatkan",
-   "nama": "Baringkan, hangatkan ibu",
-   "grup": "prosedur",
+  "ps-hangat": {
    "nilai": "benar",
    "alasan": "Langkah awal: baringkan dan hangatkan, cegah syok (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien dibaringkan dan diselimuti.",
    "segmen": [
     "syok/c1"
    ]
   },
-  {
-   "id": "kuret",
-   "label": "Kuret di klinik",
-   "aksi": "Kuret tajam di klinik",
-   "nama": "Kuretase tajam di klinik sekarang",
-   "grup": "prosedur",
+  "pr-kuret": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Klinik tanpa fasilitas dan pasien demam: risiko perforasi dan perdarahan; evakuasi di RS dengan AVM (slide).",
-   "dosisOpsi": [],
    "respons": "Perdarahan bertambah banyak, pasien pucat dan lemas."
   },
-  {
-   "id": "progesteron",
-   "label": "Progesteron",
-   "aksi": "Berikan penguat kandungan",
-   "nama": "Progesteron oral (penguat kandungan)",
-   "grup": "obat",
+  "progesteron": {
    "nilai": "salah",
-   "tipe": "kontraindikasi",
    "alasan": "Untuk abortus iminens; pada inkomplit serviks sudah terbuka dan jaringan keluar, kehamilan tidak bisa dipertahankan.",
-   "dosisOpsi": [],
    "respons": "Perdarahan berlanjut."
   },
-  {
-   "id": "tirahbaring",
-   "label": "Tirah baring",
-   "aksi": "Tirah baring saja",
-   "nama": "Tirah baring di rumah dan tunggu",
-   "grup": "prosedur",
+  "nf-tirah": {
    "nilai": "salah",
-   "tipe": "usang",
    "alasan": "Tirah baring untuk iminens dan tidak terbukti; sisa konsepsi terinfeksi harus dievakuasi.",
-   "dosisOpsi": [],
    "respons": "Perdarahan berlanjut, demam naik."
   },
-  {
-   "id": "ergometrin",
-   "label": "Ergometrin",
-   "aksi": "Berikan ergometrin",
-   "nama": "Ergometrin 0,2 mg IM",
-   "grup": "obat",
+  "metilergometrin": {
    "nilai": "netral",
-   "tipe": "segolongan",
    "alasan": "Slide memakai ergometrin untuk evakuasi insipiens < 16 minggu; pada pasien ini evakuasi di RS.",
-   "dosisOpsi": [],
    "respons": "Mulas bertambah."
   },
-  {
-   "id": "oksi",
-   "label": "Oksitosin drip",
-   "aksi": "Berikan oksitosin drip",
-   "nama": "Infus oksitosin 40 IU dalam 1 L NaCl 0,9%",
-   "grup": "obat",
+  "oksitosin": {
    "nilai": "netral",
-   "tipe": "segolongan",
    "alasan": "Untuk insipiens > 16 minggu; kehamilan ini 12 minggu.",
-   "dosisOpsi": [],
    "respons": "Infus berjalan."
   },
-  {
-   "id": "cipro",
-   "label": "Siprofloksasin",
-   "aksi": "Berikan siprofloksasin",
-   "nama": "Siprofloksasin 2 x 500 mg oral",
-   "grup": "obat",
+  "siprofloksasin": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Bukan regimen slide; kuinolon dihindari dan tidak mencakup anaerob.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "guyur",
-   "label": "Kristaloid 2 L",
-   "aksi": "Guyur kristaloid 2 L",
-   "nama": "Kristaloid 2 L dalam 1 jam",
-   "grup": "cairan",
+  "cr-rl": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Regimen syok; pasien hemodinamik stabil (TD 118/80, nadi 88).",
-   "dosisOpsi": [],
    "respons": "Cairan masuk cepat."
   },
-  {
-   "id": "transfusi",
-   "label": "Transfusi",
-   "aksi": "Transfusi PRC di klinik",
-   "nama": "Transfusi PRC sekarang",
-   "grup": "cairan",
+  "cr-prc": {
    "nilai": "salah",
-   "tipe": "berlebihan",
    "alasan": "Hb 9,2 tanpa syok: belum indikasi (slide Hb < 7); klinik tanpa bank darah.",
-   "dosisOpsi": [],
    "respons": "Tidak tersedia."
   },
-  {
-   "id": "kateter",
-   "label": "Kateter urin",
-   "aksi": "Pasang kateter urin",
-   "nama": "Kateter urin",
-   "grup": "monitoring",
+  "kt-urin": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Pada syok untuk pantau urin; pasien stabil.",
-   "dosisOpsi": [],
    "respons": "Kateter terpasang."
   },
-  {
-   "id": "o2",
-   "label": "Oksigen",
-   "aksi": "Berikan oksigen",
-   "nama": "Oksigen nasal kanul",
-   "grup": "oksigen",
+  "o2-nk": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "SpO2 96% tanpa sesak.",
-   "dosisOpsi": [],
    "respons": "Dipasang."
-  },
-  {
-   "id": "rujukdini",
-   "label": "Rujuk langsung",
-   "aksi": "Rujuk tanpa IV line",
-   "nama": "Langsung rujuk naik kendaraan pribadi tanpa IV line",
-   "grup": "rujukan",
-   "nilai": "salah",
-   "tipe": "waktu",
-   "alasan": "Perdarahan aktif: stabilisasi dulu (IV line, antibiotik) agar tidak syok di perjalanan.",
-   "dosisOpsi": [],
-   "respons": "Pasien berangkat; di jalan makin pucat."
   }
- ],
+ },
+ "konsul": {
+  "sp-og": {
+   "nilai": "benar",
+   "cito": true,
+   "alasan": "Abortus inkomplit dengan penyulit demam dan bau: rujuk setelah stabil untuk AVM/kuret (slide)."
+  }
+ },
+ "edukasi": {
+  "peny-diagnosis": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Jelaskan diagnosis serta perlunya rujukan dan tindakan"
+  },
+  "rujuk-perlu": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  "peny-tindakan": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  "bahaya-perdarahan": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ],
+   "detail": "Tanda bahaya: perdarahan banyak, demam, nyeri hebat, cairan berbau"
+  },
+  "bahaya-infeksi": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  "peny-emosional": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ],
+   "detail": "Dukungan emosional, kontrasepsi, perencanaan kehamilan berikutnya"
+  },
+  "rawat-kb": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  "m-makanan-penyebab": {
+   "nilai": "salah",
+   "alasan": "Abortus spontan tersering karena kelainan kromosom, bukan makanan tertentu."
+  },
+  "m-tanpa-tindakan": {
+   "nilai": "salah",
+   "alasan": "Sisa konsepsi terinfeksi harus dievakuasi; jamu menunda dan berbahaya."
+  },
+  "m-tidak-boleh-hamil": {
+   "nilai": "salah",
+   "alasan": "Kehamilan berikutnya bisa direncanakan dengan kontrasepsi dan program hamil."
+  }
+ },
  "status": [
   {
    "id": "awal",
@@ -590,29 +468,29 @@
     {
      "ke": "stabil",
      "dengan": [
-      "ivline",
-      "ampi",
-      "genta",
-      "metro"
+      "iv-perifer",
+      "ampisilin",
+      "gentamisin",
+      "metronidazol"
      ]
     },
     {
      "ke": "syok",
      "dengan": [
-      "kuret"
+      "pr-kuret"
      ]
     },
     {
      "ke": "syok",
      "menit": 60,
      "tanpa": [
-      "ivline"
+      "iv-perifer"
      ]
     },
     {
      "ke": "infus",
      "dengan": [
-      "ivline"
+      "iv-perifer"
      ]
     }
    ]
@@ -631,23 +509,23 @@
     {
      "ke": "stabil",
      "dengan": [
-      "ivline",
-      "ampi",
-      "genta",
-      "metro"
+      "iv-perifer",
+      "ampisilin",
+      "gentamisin",
+      "metronidazol"
      ]
     },
     {
      "ke": "syok",
      "dengan": [
-      "kuret"
+      "pr-kuret"
      ]
     },
     {
      "ke": "syok",
      "menit": 60,
      "tanpa": [
-      "ivline"
+      "iv-perifer"
      ]
     }
    ]
@@ -680,153 +558,39 @@
   }
  ],
  "diagnosis": {
-  "kerja": "Abortus inkomplit",
-  "sinonim": [
-   "Abortus spontan inkomplit",
-   "Abortus inkomplit terinfeksi",
-   "Incomplete abortion",
-   "G2P0A1 hamil 12 minggu dengan abortus inkomplit"
-  ],
+  "final": "abortus-inkomplit",
   "dd": [
    {
-    "teks": "Abortus komplit",
+    "id": "abortus-komplit",
     "alasan": "Masih ada jaringan di ostium dan sisa di kavum uteri (USG), perdarahan banyak."
    },
    {
-    "teks": "Mola hidatidosa",
+    "id": "mola",
     "alasan": "Tidak ada jaringan seperti anggur, uterus sesuai usia hamil, USG tanpa badai salju."
    },
    {
-    "teks": "Kehamilan ektopik terganggu",
+    "id": "kehamilan-ektopik",
     "alasan": "Serviks terbuka dengan jaringan, hemodinamik stabil, tanpa nyeri goyang porsio dan cairan bebas."
    }
   ],
-  "pengecoh": [
-   {
-    "teks": "Abortus iminens",
-    "jenis": "derajat",
-    "alasan": "Serviks terbuka dengan ekspulsi sebagian; iminens serviks tertutup."
-   },
-   {
-    "teks": "Abortus insipiens",
-    "jenis": "derajat",
-    "alasan": "Sudah ada jaringan keluar; insipiens tanpa ekspulsi."
-   },
-   {
-    "teks": "Missed abortion",
-    "jenis": "derajat",
-    "alasan": "Missed tanpa perdarahan dan serviks tertutup."
-   },
-   {
-    "teks": "Syok hemoragik",
-    "jenis": "komplikasi",
-    "alasan": "TD 118/80, nadi 88, akral hangat."
-   },
-   {
-    "teks": "Perforasi uterus",
-    "jenis": "komplikasi",
-    "alasan": "Tanpa riwayat tindakan, tanpa tanda peritonitis."
-   },
-   {
-    "teks": "Plasenta previa",
-    "jenis": "lookalike",
-    "alasan": "Perdarahan trimester 3; kehamilan ini 12 minggu."
-   },
-   {
-    "teks": "Polip serviks",
-    "jenis": "lookalike",
-    "alasan": "Ostium terbuka dengan jaringan konsepsi, bukan lesi serviks."
-   }
-  ],
-  "segmen": [
-   "diagnosis/c1",
-   "diagnosis/c2"
-  ]
+  "penyerta": [],
+  "pengecoh": {
+   "abortus-iminens": "Serviks terbuka dengan ekspulsi sebagian; iminens serviks tertutup.",
+   "abortus-insipiens": "Sudah ada jaringan keluar; insipiens tanpa ekspulsi.",
+   "missed-abortion": "Missed tanpa perdarahan dan serviks tertutup.",
+   "syok-hipovolemik": "TD 118/80, nadi 88, akral hangat.",
+   "plasenta-previa": "Perdarahan trimester 3; kehamilan ini 12 minggu."
+  },
+  "klasifikasi": []
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Jelaskan diagnosis serta perlunya rujukan dan tindakan",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c1"
-   ]
-  },
-  {
-   "id": "e2",
-   "teks": "Tanda bahaya: perdarahan banyak, demam, nyeri hebat, cairan berbau",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c2"
-   ]
-  },
-  {
-   "id": "e3",
-   "teks": "Dukungan emosional, kontrasepsi, perencanaan kehamilan berikutnya",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c3"
-   ]
-  },
-  {
-   "id": "e4",
-   "teks": "Keguguran karena ibu banyak bekerja dan makan nanas",
-   "kunci": false,
-   "jenis": "mitos",
-   "alasan": "Abortus spontan tersering karena kelainan kromosom, bukan makanan tertentu."
-  },
-  {
-   "id": "e5",
-   "teks": "Tidak perlu kuret, sisa jaringan akan keluar sendiri dengan jamu",
-   "kunci": false,
-   "jenis": "keliru",
-   "alasan": "Sisa konsepsi terinfeksi harus dievakuasi; jamu menunda dan berbahaya."
-  },
-  {
-   "id": "e6",
-   "teks": "Setelah keguguran tidak boleh hamil lagi selamanya",
-   "kunci": false,
-   "jenis": "keliru",
-   "alasan": "Kehamilan berikutnya bisa direncanakan dengan kontrasepsi dan program hamil."
-  }
- ],
  "disposisi": {
   "benar": "rujuk",
-  "alasanOpsi": [
-   {
-    "teks": "Setelah IV line dan antibiotik, rujuk ke RS untuk evakuasi sisa konsepsi",
-    "benar": true,
-    "jenis": "tepat"
-   },
-   {
-    "teks": "Pulang, perdarahan akan berhenti sendiri",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Sisa konsepsi menyebabkan perdarahan berlanjut dan infeksi."
-   },
-   {
-    "teks": "Observasi di klinik sampai jaringan keluar sendiri",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Demam dan berbau: perlu evakuasi dan antibiotik IV di RS."
-   },
-   {
-    "teks": "Kuret di klinik lalu pulang",
-    "benar": false,
-    "jenis": "lain",
-    "alasan": "Klinik tanpa fasilitas; pasien demam (slide: rujuk setelah stabil)."
-   },
-   {
-    "teks": "Rujuk untuk histerektomi",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Cukup evakuasi sisa konsepsi."
-   }
-  ],
   "penjelasan": {
    "pulang": "Perdarahan dan demam dengan sisa konsepsi tidak boleh dipulangkan.",
-   "kontrol": "Kontrol rawat jalan terlambat; sisa konsepsi terinfeksi perlu dievakuasi segera.",
-   "rawat": "Klinik tidak memiliki AVM/kuret dan antibiotik lanjutan; rujuk ke RS setelah stabil."
+   "pulang-kontrol": "Kontrol rawat jalan terlambat; sisa konsepsi terinfeksi perlu dievakuasi segera.",
+   "rawat-inap": "Klinik tidak memiliki AVM/kuret dan antibiotik lanjutan; rujuk ke RS setelah stabil.",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
  "targetWaktu": [
@@ -834,14 +598,14 @@
    "id": "t-iv",
    "label": "IV line ≤ 15 menit",
    "jenis": "tindakan",
-   "ref": "ivline",
+   "ref": "iv-perifer",
    "menit": 15
   },
   {
    "id": "t-ab",
    "label": "Antibiotik ≤ 60 menit",
    "jenis": "tindakan",
-   "ref": "ampi",
+   "ref": "ampisilin",
    "menit": 60
   }
  ],

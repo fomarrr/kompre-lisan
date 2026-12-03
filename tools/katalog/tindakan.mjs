@@ -54,6 +54,7 @@ ps-recovery | Posisi recovery
 ps-tungkai | Posisi syok (tungkai diangkat)
 ps-miringkiri | Posisi miring kiri
 ps-logroll | Log roll dan alas keras
+ps-hangat | Baringkan dan hangatkan pasien
 == Kateter dan selang
 kt-urin | Pasang kateter urin
 kt-ngt | Pasang NGT
@@ -263,6 +264,7 @@ lorazepam | Lorazepam | PO, IV | 1 x 1 mg; 2 mg IV
 oksitosin | Oksitosin | IM, IV | 10 IU IM (manajemen aktif kala III); 20 IU dalam 500 mL drip 40 tpm; 10 IU dalam 500 mL drip mulai 8 tpm (induksi)
 misoprostol | Misoprostol | PO, SL, pervaginam | 600 mcg PO; 800 mcg SL; 25 mcg pervaginam tiap 6 jam
 metilergometrin | Metilergometrin | IM | 0,2 mg IM
+progesteron | Progesteron (penguat kandungan) | PO | 2 x 200 mg; 3 x 10 mg
 mgso4 | Magnesium sulfat (preeklamsia) | IV, IM | 4 g IV dalam 15–20 menit lalu 1 g/jam; 4 g IV lalu 10 g IM (5 g tiap bokong); 2 g IV bolus cepat
 asamfolat | Asam folat | PO | 1 x 400 mcg; 1 x 1 mg; 1 x 5 mg
 ttd | Tablet tambah darah (Fe + folat) | PO | 1 x 1 tablet; 2 x 1 tablet
@@ -352,6 +354,7 @@ pr-kbi | Kompresi bimanual interna
 pr-manualplasenta | Manual plasenta
 pr-terminasi | Terminasi kehamilan (induksi)
 pr-akdr | Pemasangan AKDR
+pr-kuret | Kuretase/aspirasi vakum manual (AVM)
 pr-injeksi-ia | Injeksi kortikosteroid intraartikular
 == Nonfarmakologis
 nf-gizi | Terapi gizi medis (diet sesuai kebutuhan kalori)
