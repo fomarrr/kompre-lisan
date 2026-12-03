@@ -1,0 +1,1043 @@
+{
+ "id": "k01",
+ "setting": "poli",
+ "akut": false,
+ "keterangan": "Poli penyakit dalam RS tipe C; laboratorium dan konsul mata tersedia.",
+ "identitas": "Ny. S, 55 tahun",
+ "keluhan": "Lemas sejak 3 bulan",
+ "pembuka": "Dok, sudah tiga bulan ini badan saya lemas terus, rasanya cepat capek.",
+ "vitalAwal": {
+  "td": "140/90",
+  "nadi": 84,
+  "napas": 18,
+  "suhu": 36.6,
+  "spo2": 98
+ },
+ "anamnesis": [
+  {
+   "id": "a-onset",
+   "label": "Onset",
+   "aksi": "Tanyakan onset",
+   "grup": "Keluhan utama",
+   "tanya": "Sejak kapan lemasnya? Terus-menerus atau hilang timbul?",
+   "jawab": "Sudah sekitar tiga bulan, Dok. Hampir tiap hari, makin lama makin terasa.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-klasik",
+   "label": "Gejala klasik",
+   "aksi": "Tanyakan haus, kencing, lapar",
+   "grup": "Keluhan utama",
+   "tanya": "Sering haus, sering kencing, atau cepat lapar?",
+   "jawab": "Iya, Dok. Haus terus, malam bisa bangun kencing tiga kali. Makan juga cepat lapar lagi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-bb",
+   "label": "Berat badan",
+   "aksi": "Tanyakan perubahan berat badan",
+   "grup": "Keluhan utama",
+   "tanya": "Berat badan turun tanpa sebab?",
+   "jawab": "Turun sekitar lima kilo, padahal makan banyak.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-kepala",
+   "label": "Sakit kepala",
+   "aksi": "Tanyakan sakit kepala",
+   "grup": "Keluhan penyerta",
+   "tanya": "Sering sakit kepala?",
+   "jawab": "Kadang-kadang saja, Dok, kalau kurang tidur.",
+   "kunci": false
+  },
+  {
+   "id": "a-tambahan",
+   "label": "Gejala lain",
+   "aksi": "Tanyakan kesemutan, gatal, mata",
+   "grup": "Keluhan penyerta",
+   "tanya": "Ada kesemutan, gatal, pandangan kabur, atau luka yang lama sembuh?",
+   "jawab": "Kaki sering kesemutan dan baal, Dok. Mata kadang agak buram. Gatal di kemaluan juga.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-batuk",
+   "label": "Batuk lama",
+   "aksi": "Tanyakan batuk lama",
+   "grup": "Keluhan penyerta",
+   "tanya": "Ada batuk lama atau keringat malam?",
+   "jawab": "Tidak ada, Dok.",
+   "kunci": false
+  },
+  {
+   "id": "a-akut",
+   "label": "Komplikasi akut",
+   "aksi": "Tanyakan riwayat dirawat atau tidak sadar",
+   "grup": "Keluhan penyerta",
+   "tanya": "Pernah sampai dirawat, sesak, atau tidak sadar karena gula?",
+   "jawab": "Belum pernah, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-makro",
+   "label": "Makrovaskular",
+   "aksi": "Tanyakan gejala stroke, jantung, tungkai",
+   "grup": "Keluhan penyerta",
+   "tanya": "Pernah lemah separuh badan, bicara pelo, nyeri dada, atau nyeri tungkai saat berjalan?",
+   "jawab": "Tidak pernah, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  {
+   "id": "a-mikro",
+   "label": "Mikrovaskular",
+   "aksi": "Tanyakan gejala ginjal dan mata",
+   "grup": "Keluhan penyerta",
+   "tanya": "Kencingnya berbusa atau ada gangguan berkemih? Pandangan makin kabur?",
+   "jawab": "Kencing tidak berbusa. Mata cuma kadang buram tadi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5"
+   ]
+  },
+  {
+   "id": "a-hipo",
+   "label": "Hipoglikemia",
+   "aksi": "Tanyakan gejala gula rendah",
+   "grup": "Keluhan penyerta",
+   "tanya": "Pernah tiba-tiba gemetar, keringat dingin, berdebar, dan lapar sekali?",
+   "jawab": "Tidak pernah, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c6"
+   ]
+  },
+  {
+   "id": "a-bab",
+   "label": "BAB",
+   "aksi": "Tanyakan BAB",
+   "grup": "Keluhan penyerta",
+   "tanya": "BAB ada darah atau hitam?",
+   "jawab": "Tidak, Dok, normal.",
+   "kunci": false
+  },
+  {
+   "id": "a-makan",
+   "label": "Pola makan",
+   "aksi": "Tanyakan makan dan aktivitas",
+   "grup": "Kebiasaan",
+   "tanya": "Bagaimana pola makan dan aktivitas sehari-hari?",
+   "jawab": "Nasi saya banyak, Dok, teh manis tiga kali sehari. Olahraga hampir tidak pernah.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c7"
+   ]
+  },
+  {
+   "id": "a-rpd",
+   "label": "RPD",
+   "aksi": "Tanyakan penyakit dahulu",
+   "grup": "Riwayat penyakit dahulu",
+   "tanya": "Pernah dibilang darah tinggi atau kencing manis? Pernah cek gula atau dirawat?",
+   "jawab": "Kata bidan tensi saya tinggi, tapi tidak minum obat. Gula belum pernah dicek. Belum pernah dirawat.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c8"
+   ]
+  },
+  {
+   "id": "a-haid",
+   "label": "Haid",
+   "aksi": "Tanyakan haid",
+   "grup": "Riwayat penyakit dahulu",
+   "tanya": "Haid masih teratur?",
+   "jawab": "Sudah berhenti sejak umur 50, Dok.",
+   "kunci": false
+  },
+  {
+   "id": "a-obstetri",
+   "label": "Obstetri",
+   "aksi": "Tanyakan berat lahir anak",
+   "grup": "Riwayat penyakit dahulu",
+   "tanya": "Waktu melahirkan, ada anak yang beratnya lebih dari 4 kilo?",
+   "jawab": "Anak kedua 4,2 kilo, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c9"
+   ]
+  },
+  {
+   "id": "a-rpk",
+   "label": "RPK",
+   "aksi": "Tanyakan penyakit keluarga",
+   "grup": "Riwayat keluarga",
+   "tanya": "Di keluarga ada yang kencing manis, darah tinggi, stroke, atau sakit jantung?",
+   "jawab": "Ibu saya kencing manis, Dok. Bapak darah tinggi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c10"
+   ]
+  },
+  {
+   "id": "a-sosial",
+   "label": "Sosial",
+   "aksi": "Tanyakan pekerjaan dan kebiasaan",
+   "grup": "Sosial",
+   "tanya": "Sehari-hari bekerja apa, tinggal dengan siapa? Merokok atau minum alkohol?",
+   "jawab": "Ibu rumah tangga, tinggal sama suami. Tidak merokok, tidak minum. Pakai BPJS.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c11"
+   ]
+  },
+  {
+   "id": "a-obat",
+   "label": "Obat, alergi",
+   "aksi": "Tanyakan obat dan alergi",
+   "grup": "Obat dan alergi",
+   "tanya": "Sedang minum obat atau jamu apa? Ada alergi obat?",
+   "jawab": "Cuma jamu pegal linu kadang-kadang. Alergi tidak ada.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c12"
+   ]
+  },
+  {
+   "id": "a-kuning",
+   "label": "Sakit kuning",
+   "aksi": "Tanyakan riwayat sakit kuning",
+   "grup": "Riwayat penyakit dahulu",
+   "tanya": "Pernah sakit kuning?",
+   "jawab": "Tidak pernah.",
+   "kunci": false
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-ku",
+   "label": "KU, TTV, gizi",
+   "aksi": "Periksa KU, tanda vital, status gizi",
+   "grup": "Umum",
+   "nama": "Keadaan umum, tanda vital, status gizi",
+   "temuan": "Tampak sakit ringan, kompos mentis. TD 140/90 mmHg, nadi 84 x/menit, napas 18 x/menit, suhu 36,6 °C, SpO2 98%. BB 78 kg, TB 155 cm, IMT 32,5 kg/m².",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-mata",
+   "label": "Mata",
+   "aksi": "Periksa mata",
+   "grup": "Kepala dan leher",
+   "nama": "Mata",
+   "temuan": "Konjungtiva tidak pucat. Visus 6/12 ODS, lensa jernih.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-leher",
+   "label": "Leher",
+   "aksi": "Periksa leher",
+   "grup": "Kepala dan leher",
+   "nama": "Leher",
+   "temuan": "JVP 5−2 cmH2O, tiroid tidak membesar.",
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  {
+   "id": "f-kulit",
+   "label": "Kulit",
+   "aksi": "Periksa kulit",
+   "grup": "Kulit",
+   "nama": "Kulit",
+   "temuan": "Akantosis nigrikans di lipat leher.",
+   "kunci": false
+  },
+  {
+   "id": "f-jantung",
+   "label": "Paru, jantung",
+   "aksi": "Periksa paru dan jantung",
+   "grup": "Dada",
+   "nama": "Paru dan jantung",
+   "temuan": "Paru vesikuler, tidak ada ronki atau mengi. BJ I–II reguler, tidak ada murmur, jantung tidak membesar.",
+   "kunci": true,
+   "segmen": [
+    "pf/c4"
+   ]
+  },
+  {
+   "id": "f-abd",
+   "label": "Abdomen",
+   "aksi": "Periksa abdomen dan lingkar perut",
+   "grup": "Abdomen",
+   "nama": "Abdomen dan lingkar perut",
+   "temuan": "Buncit, supel, tidak ada nyeri tekan. Lingkar perut 96 cm.",
+   "kunci": true,
+   "segmen": [
+    "pf/c5"
+   ]
+  },
+  {
+   "id": "f-eks",
+   "label": "Ekstremitas",
+   "aksi": "Periksa ekstremitas dan kaki",
+   "grup": "Ekstremitas",
+   "nama": "Ekstremitas dan kaki",
+   "temuan": "Akral hangat, CRT < 2 detik. Pulsasi dorsalis pedis teraba kuat. Sensasi raba berkurang di ujung jari kedua kaki. Tidak ada luka atau deformitas.",
+   "kunci": true,
+   "segmen": [
+    "pf/c6"
+   ]
+  },
+  {
+   "id": "f-neuro",
+   "label": "Saraf kranial",
+   "aksi": "Periksa saraf kranial",
+   "grup": "Neurologis",
+   "nama": "Saraf kranial",
+   "temuan": "Dalam batas normal.",
+   "kunci": false
+  }
+ ],
+ "pp": [
+  {
+   "id": "dpl",
+   "label": "DPL",
+   "aksi": "Pesan darah perifer lengkap",
+   "tes": "Darah perifer lengkap",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Hb 12,8; Ht 38; leukosit 7.800; trombosit 260.000",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ],
+   "grup": "Lab"
+  },
+  {
+   "id": "gds",
+   "label": "GDS",
+   "aksi": "Pesan gula darah sewaktu",
+   "tes": "Gula darah sewaktu",
+   "tersedia": true,
+   "waktuMenit": 10,
+   "hasil": "GDS 262 mg/dL",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ],
+   "grup": "Lab"
+  },
+  {
+   "id": "gdp",
+   "label": "GDP",
+   "aksi": "Pesan gula darah puasa",
+   "tes": "Gula darah puasa",
+   "tersedia": true,
+   "waktuMenit": 15,
+   "hasil": "GDP 186 mg/dL",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ],
+   "grup": "Lab"
+  },
+  {
+   "id": "a1c",
+   "label": "HbA1c",
+   "aksi": "Pesan HbA1c",
+   "tes": "HbA1c",
+   "tersedia": true,
+   "waktuMenit": 60,
+   "hasil": "HbA1c 8,2%",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ],
+   "grup": "Lab"
+  },
+  {
+   "id": "ttgo",
+   "label": "TTGO",
+   "aksi": "Pesan TTGO",
+   "tes": "TTGO",
+   "tersedia": true,
+   "waktuMenit": 150,
+   "hasil": "Glukosa 2 jam 310 mg/dL",
+   "kunci": false,
+   "alasan": "Gejala klasik dengan GDS ≥ 200 dan GDP ≥ 126 sudah memenuhi kriteria; TTGO tidak perlu.",
+   "grup": "Lab"
+  },
+  {
+   "id": "faal",
+   "label": "Ginjal, hati",
+   "aksi": "Pesan fungsi ginjal dan hati",
+   "tes": "Fungsi ginjal dan hati",
+   "tersedia": true,
+   "waktuMenit": 45,
+   "hasil": "Ureum 28; kreatinin 0,8; eGFR 82; SGOT 24; SGPT 30",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ],
+   "grup": "Lab"
+  },
+  {
+   "id": "lipid",
+   "label": "Profil lipid",
+   "aksi": "Pesan profil lipid",
+   "tes": "Profil lipid",
+   "tersedia": true,
+   "waktuMenit": 60,
+   "hasil": "Kolesterol total 232; LDL 154; HDL 38; TG 220",
+   "kunci": true,
+   "segmen": [
+    "pp/c4"
+   ],
+   "grup": "Lab"
+  },
+  {
+   "id": "urin",
+   "label": "Urinalisis",
+   "aksi": "Pesan urinalisis",
+   "tes": "Urinalisis",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Glukosa urin +2, protein negatif, keton negatif",
+   "kunci": true,
+   "segmen": [
+    "pp/c5"
+   ],
+   "grup": "Lab"
+  },
+  {
+   "id": "mata",
+   "label": "Mata",
+   "aksi": "Konsul mata",
+   "tes": "Pemeriksaan mata (konsul): visus, tonometri, funduskopi",
+   "tersedia": true,
+   "waktuMenit": 60,
+   "hasil": "Visus 6/12 ODS, TIO normal, funduskopi belum tampak retinopati.",
+   "kunci": true,
+   "segmen": [
+    "pp/c6"
+   ],
+   "grup": "Lain"
+  },
+  {
+   "id": "ekg",
+   "label": "EKG",
+   "aksi": "Pesan EKG",
+   "tes": "EKG (stress test bila perlu)",
+   "tersedia": true,
+   "waktuMenit": 10,
+   "hasil": "Irama sinus 84 x/menit, tidak ada tanda iskemia.",
+   "kunci": true,
+   "segmen": [
+    "pp/c7"
+   ],
+   "grup": "EKG"
+  },
+  {
+   "id": "cxr",
+   "label": "Foto toraks",
+   "aksi": "Pesan foto toraks",
+   "tes": "Foto toraks",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "CTR < 50%, paru dalam batas normal.",
+   "kunci": true,
+   "segmen": [
+    "pp/c7"
+   ],
+   "grup": "Pencitraan"
+  },
+  {
+   "id": "abi",
+   "label": "ABI",
+   "aksi": "Ukur ABI",
+   "tes": "ABI",
+   "tersedia": true,
+   "waktuMenit": 15,
+   "hasil": "ABI 1,0 kanan dan kiri.",
+   "kunci": true,
+   "segmen": [
+    "pp/c8"
+   ],
+   "grup": "Lain"
+  },
+  {
+   "id": "mono",
+   "label": "Monofilamen",
+   "aksi": "Lakukan tes monofilamen",
+   "tes": "Tes monofilamen",
+   "tersedia": true,
+   "waktuMenit": 10,
+   "hasil": "Sensasi berkurang pada 3 dari 10 titik di kedua kaki.",
+   "kunci": true,
+   "segmen": [
+    "pp/c8"
+   ],
+   "grup": "Lain"
+  },
+  {
+   "id": "ct",
+   "label": "CT kepala",
+   "aksi": "Pesan CT scan kepala",
+   "tes": "CT scan kepala",
+   "tersedia": true,
+   "waktuMenit": 60,
+   "hasil": "Tidak tampak kelainan.",
+   "kunci": false,
+   "alasan": "Tidak ada defisit neurologis atau tanda stroke.",
+   "grup": "Pencitraan"
+  },
+  {
+   "id": "kultur",
+   "label": "Kultur darah",
+   "aksi": "Pesan kultur darah",
+   "tes": "Kultur darah",
+   "tersedia": true,
+   "waktuMenit": 1440,
+   "hasil": "Tidak ada pertumbuhan kuman.",
+   "kunci": false,
+   "alasan": "Tidak ada demam atau tanda infeksi sistemik.",
+   "grup": "Lab"
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "tgm",
+   "label": "Terapi gizi",
+   "aksi": "Berikan terapi gizi medis",
+   "nama": "Terapi gizi medis (diet DM sesuai hitungan kalori)",
+   "dosisOpsi": [],
+   "nilai": "benar",
+   "alasan": "Komposisi KH 45–65%, kalori wanita 25 kkal/kg BB ideal dengan koreksi usia, status gizi, aktivitas (slide).",
+   "segmen": [
+    "tata-nonfarmako/c1",
+    "tata-nonfarmako/c2",
+    "tata-nonfarmako/c3"
+   ],
+   "respons": "Pasien mengerti rencana diet.",
+   "grup": "prosedur"
+  },
+  {
+   "id": "aktivitas",
+   "label": "Aktivitas fisik",
+   "aksi": "Berikan program aktivitas",
+   "nama": "Program aktivitas fisik",
+   "dosisOpsi": [],
+   "nilai": "benar",
+   "alasan": "30–60 menit, 3–5 x/minggu, intensitas sedang (slide).",
+   "segmen": [
+    "tata-nonfarmako/c4"
+   ],
+   "respons": "Pasien bersedia jalan pagi.",
+   "grup": "prosedur"
+  },
+  {
+   "id": "metformin",
+   "label": "Metformin",
+   "aksi": "Resepkan metformin",
+   "nama": "Metformin",
+   "dosisOpsi": [
+    {
+     "teks": "3 x 500 mg pc",
+     "benar": true
+    },
+    {
+     "teks": "3 x 1.000 mg ac",
+     "benar": false,
+     "alasan": "Metformin diminum bersama/sesudah makan (pc) untuk mengurangi dispepsia, dan dimulai dosis kecil.",
+     "jebakan": "dosis"
+    },
+    {
+     "teks": "1 x 3.000 mg",
+     "benar": false,
+     "alasan": "3.000 mg adalah dosis harian maksimal, bukan dosis sekali minum; mulai 500 mg.",
+     "jebakan": "harian-perkali"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Lini pertama (slide).",
+   "segmen": [
+    "tata-farmako/c1",
+    "tata-farmako/c6"
+   ],
+   "respons": "Diresepkan.",
+   "grup": "obat"
+  },
+  {
+   "id": "glimepiride",
+   "label": "Glimepiride",
+   "aksi": "Resepkan glimepiride",
+   "nama": "Glimepiride",
+   "dosisOpsi": [
+    {
+     "teks": "1 mg",
+     "benar": true
+    },
+    {
+     "teks": "8 mg",
+     "benar": false,
+     "alasan": "8 mg adalah dosis harian maksimal; mulai 1 mg untuk menghindari hipoglikemia.",
+     "jebakan": "dosis"
+    },
+    {
+     "teks": "3 x 4 mg",
+     "benar": false,
+     "alasan": "Glimepiride kerja 24 jam, diberikan 1x/hari; 3 x 4 mg melebihi dosis maksimal.",
+     "jebakan": "frekuensi"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "HbA1c ≥ 7,5%: kombinasi 2 obat beda mekanisme (slide); sulfonilurea kerja 24 jam.",
+   "segmen": [
+    "tata-farmako/c2",
+    "tata-farmako/c5"
+   ],
+   "respons": "Diresepkan.",
+   "grup": "obat"
+  },
+  {
+   "id": "simva",
+   "label": "Simvastatin",
+   "aksi": "Resepkan simvastatin",
+   "nama": "Simvastatin",
+   "dosisOpsi": [
+    {
+     "teks": "1 x 10 mg",
+     "benar": true
+    },
+    {
+     "teks": "1 x 80 mg",
+     "benar": false,
+     "alasan": "Dosis tinggi berisiko miopati; slide 1 x 10 mg.",
+     "jebakan": "dosis"
+    },
+    {
+     "teks": "3 x 10 mg",
+     "benar": false,
+     "alasan": "Statin diberikan sekali sehari (malam), bukan tiga kali.",
+     "jebakan": "frekuensi"
+    }
+   ],
+   "nilai": "benar",
+   "alasan": "Dislipidemia (LDL 154, TG 220) pada DM; dosis sesuai slide.",
+   "segmen": [
+    "tata-farmako/c4"
+   ],
+   "respons": "Diresepkan.",
+   "grup": "obat"
+  },
+  {
+   "id": "acarbose",
+   "label": "Acarbose",
+   "aksi": "Resepkan acarbose",
+   "nama": "Acarbose",
+   "dosisOpsi": [],
+   "nilai": "netral",
+   "alasan": "Alternatif obat kedua; tidak perlu bila sudah memakai sulfonilurea.",
+   "respons": "Diresepkan.",
+   "grup": "obat",
+   "tipe": "segolongan"
+  },
+  {
+   "id": "insulin",
+   "label": "Insulin basal",
+   "aksi": "Mulai insulin basal",
+   "nama": "Insulin basal",
+   "dosisOpsi": [],
+   "nilai": "salah",
+   "alasan": "HbA1c 8,2% (< 9%) belum indikasi insulin menurut algoritme slide; mulai kombinasi 2 obat oral.",
+   "respons": "Diresepkan.",
+   "grup": "obat",
+   "tipe": "segolongan"
+  },
+  {
+   "id": "dexa",
+   "label": "Deksametason",
+   "aksi": "Berikan deksametason",
+   "nama": "Deksametason untuk lemas",
+   "dosisOpsi": [],
+   "nilai": "berbahaya",
+   "alasan": "Kortikosteroid menaikkan gula darah dan memperburuk kontrol glikemik.",
+   "respons": "Diberikan.",
+   "grup": "obat",
+   "tipe": "kontraindikasi"
+  },
+  {
+   "id": "d40",
+   "label": "D40%",
+   "aksi": "Berikan infus D40%",
+   "nama": "Infus D40%",
+   "dosisOpsi": [],
+   "nilai": "berbahaya",
+   "alasan": "Pasien hiperglikemia, bukan hipoglikemia; dekstrosa memperberat hiperglikemia.",
+   "respons": "Diberikan.",
+   "grup": "cairan",
+   "tipe": "kontraindikasi"
+  },
+  {
+   "id": "amox",
+   "label": "Amoksisilin",
+   "aksi": "Resepkan amoksisilin",
+   "nama": "Amoksisilin 3 x 500 mg",
+   "dosisOpsi": [],
+   "nilai": "salah",
+   "alasan": "Tidak ada tanda infeksi bakteri.",
+   "respons": "Diresepkan.",
+   "grup": "obat",
+   "tipe": "berlebihan"
+  },
+  {
+   "id": "vitb",
+   "label": "Vitamin B",
+   "aksi": "Resepkan vitamin B",
+   "nama": "Vitamin B kompleks",
+   "dosisOpsi": [],
+   "nilai": "netral",
+   "alasan": "Tidak mengatasi penyebab lemas; tidak wajib.",
+   "respons": "Diresepkan.",
+   "grup": "obat",
+   "tipe": "berlebihan"
+  },
+  {
+   "id": "evala1c",
+   "label": "Evaluasi HbA1c",
+   "aksi": "Jadwalkan evaluasi HbA1c",
+   "nama": "Evaluasi HbA1c setelah 3 bulan terapi",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Algoritme slide: bila target belum tercapai dalam 3 bulan, naik ke 3 obat lalu insulin; evaluasi dengan HbA1c 3 bulan.",
+   "dosisOpsi": [],
+   "respons": "Jadwal kontrol HbA1c 3 bulan lagi dicatat.",
+   "segmen": [
+    "tata-farmako/c5"
+   ]
+  },
+  {
+   "id": "a1c2",
+   "label": "HbA1c berkala",
+   "aksi": "Cek HbA1c tiap 2 minggu",
+   "nama": "Pemeriksaan HbA1c tiap 2 minggu",
+   "grup": "monitoring",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "HbA1c mencerminkan rata-rata glukosa sekitar 3 bulan; diperiksa ulang tiap 3 bulan, bukan 2 minggu.",
+   "dosisOpsi": [],
+   "respons": "Dicatat."
+  },
+  {
+   "id": "glib",
+   "label": "Glibenklamid",
+   "aksi": "Tambahkan glibenklamid",
+   "nama": "Glibenklamid 5 mg di samping glimepiride",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Dua sulfonilurea sekaligus tidak menambah manfaat dan melipatgandakan risiko hipoglikemia; kombinasi harus beda mekanisme (slide).",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "aspirin",
+   "label": "Aspirin",
+   "aksi": "Berikan aspirin",
+   "nama": "Aspirin 1 x 80 mg pencegahan primer",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Belum ada penyakit kardiovaskular (EKG dan ABI normal); aspirin bukan bagian kunci slide untuk kasus ini.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "dietmitos",
+   "label": "Diet tanpa nasi",
+   "aksi": "Larang nasi total",
+   "nama": "Larang nasi sama sekali, ganti dengan madu dan singkong",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Mitos: madu tetap gula sederhana; diet DM mengatur jumlah kalori dan komposisi (karbohidrat 45–65%), bukan melarang nasi.",
+   "dosisOpsi": [],
+   "respons": "Pasien bingung harus makan apa."
+  },
+  {
+   "id": "tundaoho",
+   "label": "Tunda obat",
+   "aksi": "Gaya hidup dulu 3 bulan",
+   "nama": "Tunda OHO, coba modifikasi gaya hidup saja 3 bulan",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "HbA1c 8,2% (≥ 7,5%): algoritme slide langsung kombinasi 2 obat bersama gaya hidup; menunda obat membiarkan glukosa tinggi.",
+   "dosisOpsi": [],
+   "respons": "Dicatat; gula darah tetap tinggi."
+  },
+  {
+   "id": "rujukspd",
+   "label": "Rujuk",
+   "aksi": "Rujuk ke spesialis",
+   "nama": "Rujuk ke spesialis penyakit dalam karena HbA1c > 7%",
+   "grup": "rujukan",
+   "nilai": "salah",
+   "tipe": "berlebihan",
+   "alasan": "DM tipe 2 tanpa komplikasi akut ditangani rawat jalan dengan OHO; HbA1c > 7% bukan indikasi rujuk.",
+   "dosisOpsi": [],
+   "respons": "Surat rujukan dibuat."
+  }
+ ],
+ "status": [],
+ "diagnosis": {
+  "kerja": "DM tipe 2 obesitas, gula darah belum terkontrol, hipertensi",
+  "sinonim": [
+   "DM tipe 2",
+   "Diabetes melitus tipe 2",
+   "Diabetes mellitus tipe 2",
+   "DMT2",
+   "DM tipe 2 obesitas",
+   "DM tipe 2 obesitas gula darah belum terkontrol",
+   "DM tipe 2 dengan hipertensi"
+  ],
+  "dd": [
+   {
+    "teks": "Diabetes insipidus",
+    "alasan": "Poliuria pada diabetes insipidus tanpa hiperglikemia; di sini GDP 186, HbA1c 8,2%, glukosuria +2."
+   },
+   {
+    "teks": "Hipertiroidisme",
+    "alasan": "Tiroid tidak membesar, nadi 84, tidak tremor; BB justru berlebih (IMT 32,5)."
+   }
+  ],
+  "pengecoh": [
+   {
+    "teks": "DM tipe 1",
+    "jenis": "lookalike",
+    "alasan": "Usia 55 tahun, obesitas dengan akantosis nigrikans, keton urin negatif: profil resistensi insulin (tipe 2)."
+   },
+   {
+    "teks": "Sindrom Cushing",
+    "jenis": "lookalike",
+    "alasan": "Tidak ada moon face, striae lebar, atau buffalo hump; obesitas sentral dengan akantosis."
+   },
+   {
+    "teks": "Prediabetes",
+    "jenis": "derajat",
+    "alasan": "HbA1c 8,2% dan GDP 186 sudah di atas batas diabetes (≥ 6,5% dan ≥ 126)."
+   },
+   {
+    "teks": "DM tipe 2 terkontrol",
+    "jenis": "derajat",
+    "alasan": "HbA1c 8,2% di atas target < 7%: belum terkontrol."
+   },
+   {
+    "teks": "Hiperglikemia hiperosmolar",
+    "jenis": "komplikasi",
+    "alasan": "Kompos mentis, tidak dehidrasi berat, GDS 262 (HHS biasanya > 600)."
+   },
+   {
+    "teks": "Nefropati diabetik",
+    "jenis": "komplikasi",
+    "alasan": "Protein urin negatif, kreatinin 0,8, eGFR 82: belum ada bukti nefropati."
+   },
+   {
+    "teks": "Retinopati diabetik",
+    "jenis": "komplikasi",
+    "alasan": "Funduskopi belum tampak retinopati."
+   },
+   {
+    "teks": "Penyakit arteri perifer",
+    "jenis": "komplikasi",
+    "alasan": "Pulsasi dorsalis pedis kuat dan ABI 1,0."
+   },
+   {
+    "teks": "Gagal ginjal kronik",
+    "jenis": "komplikasi",
+    "alasan": "Kreatinin 0,8 dan eGFR 82: fungsi ginjal baik."
+   }
+  ],
+  "klasifikasi": {
+   "tanya": "Status gizi (IMT kriteria Asia-Pasifik)?",
+   "opsi": [
+    {
+     "teks": "Normoweight",
+     "benar": false,
+     "alasan": "IMT 32,5 jauh di atas 18,5–22,9."
+    },
+    {
+     "teks": "Berat badan lebih",
+     "benar": false,
+     "alasan": "Berat badan lebih adalah IMT 23–24,9; pasien 32,5."
+    },
+    {
+     "teks": "Obesitas I",
+     "benar": false,
+     "alasan": "Obesitas I adalah IMT 25–29,9; pasien 32,5."
+    },
+    {
+     "teks": "Obesitas II",
+     "benar": true
+    }
+   ]
+  },
+  "segmen": [
+   "diagnosis/c3",
+   "diagnosis/c5"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "Penyakit tidak bisa sembuh tetapi dapat dikontrol; pantau gula darah",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Komplikasi makro- dan mikroangiopati (stroke, jantung, mata, ginjal, saraf)",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e3",
+   "teks": "Efek samping obat: gangguan lambung dan tanda hipoglikemia",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "e4",
+   "teks": "Pola hidup sehat: diet tinggi serat, hindari karbohidrat sederhana dan lemak jenuh, olahraga",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ]
+  },
+  {
+   "id": "e5",
+   "teks": "Rutin minum obat dan kontrol",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c5"
+   ]
+  },
+  {
+   "id": "e6",
+   "teks": "Perawatan kaki",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c6"
+   ]
+  },
+  {
+   "id": "e7",
+   "teks": "Cara minum obat: metformin bersama makan, sulfonilurea 15–30 menit sebelum makan",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c7"
+   ]
+  },
+  {
+   "id": "e8",
+   "teks": "Obat boleh dihentikan bila gula sudah normal",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "DM tidak sembuh; obat dihentikan sendiri membuat gula naik lagi. Penyesuaian obat hanya oleh dokter."
+  },
+  {
+   "id": "e9",
+   "teks": "Gula aren aman, boleh dikonsumsi bebas",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Gula aren tetap gula sederhana yang menaikkan glukosa darah."
+  },
+  {
+   "id": "e10",
+   "teks": "Kaki kesemutan cukup direndam air panas",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Kaki dengan sensasi berkurang mudah melepuh karena air panas tanpa terasa; periksa kaki setiap hari, jangan rendam air panas."
+  },
+  {
+   "id": "e11",
+   "teks": "Makan sebanyak-banyaknya buah karena manis alami tidak menaikkan gula",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Buah tetap mengandung gula; porsi diatur dalam jatah kalori."
+  }
+ ],
+ "disposisi": {
+  "benar": "kontrol",
+  "alasanOpsi": [
+   {
+    "teks": "Tanpa komplikasi akut: rawat jalan, modifikasi gaya hidup dan OHO, evaluasi HbA1c dalam 3 bulan",
+    "benar": true,
+    "jenis": "tepat"
+   },
+   {
+    "teks": "Perlu rawat inap untuk mulai insulin",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "HbA1c 8,2% tanpa gejala berat: OHO kombinasi cukup, tidak perlu insulin atau rawat inap."
+   },
+   {
+    "teks": "Pulang tanpa kontrol karena keluhan ringan",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "DM butuh pemantauan berkala dan penyesuaian obat."
+   },
+   {
+    "teks": "Rujuk ke spesialis karena HbA1c di atas 7%",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "HbA1c > 7% tanpa komplikasi bukan indikasi rujuk."
+   },
+   {
+    "teks": "Kontrol bila ada keluhan saja",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "DM sering tanpa gejala; kontrol harus terjadwal, bukan menunggu keluhan."
+   }
+  ],
+  "penjelasan": {
+   "pulang": "Pulang tanpa jadwal kontrol membuat target HbA1c dan efek samping obat tidak terpantau.",
+   "rawat": "Tidak ada komplikasi akut (sadar, tidak dehidrasi, tidak ketosis): rawat inap berlebihan.",
+   "rujuk": "DM tipe 2 tanpa komplikasi berat ditangani di layanan ini; tidak perlu dirujuk."
+  }
+ },
+ "targetWaktu": [],
+ "catatan": [
+  "Algoritme di slide bertahun 2015.",
+  "Tabel tulisan tangan menulis target HbA1c < 6,5%, berbeda dari tabel sasaran (< 7%).",
+  "Slide menulis HT sindrom metabolik > 130/80 mmHg, coretan tangan 130/85."
+ ]
+}

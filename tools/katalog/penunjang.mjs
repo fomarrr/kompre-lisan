@@ -135,6 +135,7 @@ usg-mammae | USG mammae | 30 | o | Tidak tampak massa. ;; Tidak relevan. ;; Tida
 eko | Ekokardiografi | 60 | oi | Dimensi ruang jantung normal, fungsi sistolik baik (EF 65%), tidak ada gangguan gerak dinding, katup normal. ;; Struktur dan fungsi jantung normal, tidak ada pirau. ;; Struktur dan fungsi jantung normal, tidak ada pirau. | EF ≥ 55%
 == Pencitraan / CT dan MRI
 ct-kepala | CT scan kepala tanpa kontras | 60 | oi | Tidak tampak perdarahan, infark, massa, atau pergeseran garis tengah. | –
+foto-orbita | Foto polos orbita (Waters) | 60 | oi | Tidak tampak fraktur tulang orbita. | Normal
 ct-kepala-kontras | CT scan kepala dengan kontras | 90 | oi | Tidak tampak lesi menyangat kontras, tidak ada edema atau pergeseran garis tengah. | Normal
 ct-abd | CT scan abdomen | 90 | oi | Organ intraabdomen dalam batas normal. | –
 ct-toraks | CT scan toraks | 90 | oi | Parenkim paru dan mediastinum normal. | –

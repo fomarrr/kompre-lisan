@@ -7,6 +7,27 @@
   "jawab": "Sudah saya sebutkan di pendaftaran, Dok."
  },
  {
+  "id": "ku-kronologi",
+  "grup": "Keluhan utama",
+  "label": "Kronologi kejadian",
+  "aksi": "Tanyakan waktu, tempat, pelaku, dan mekanisme kekerasan",
+  "jawab": "Tidak ada kejadian kekerasan, Dok."
+ },
+ {
+  "id": "ku-kekerasan",
+  "grup": "Keluhan utama",
+  "label": "Riwayat kekerasan",
+  "aksi": "Tanyakan kekerasan sebelumnya (fisik, seksual, psikis)",
+  "jawab": "Tidak pernah, Dok."
+ },
+ {
+  "id": "ku-aman",
+  "grup": "Keluhan utama",
+  "label": "Rasa aman",
+  "aksi": "Tanyakan rasa aman dan tempat tinggal yang aman",
+  "jawab": "Aman, Dok."
+ },
+ {
   "id": "ku-onset",
   "grup": "Keluhan utama",
   "label": "Onset",

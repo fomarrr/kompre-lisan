@@ -5,6 +5,9 @@ import { baris, perUsia } from "./bangun.mjs";
 const T = `
 == Keluhan utama
 ku-identitas | Identitas | Tanyakan nama, usia, alamat, pekerjaan, pembiayaan | Sudah saya sebutkan di pendaftaran, Dok.
+ku-kronologi | Kronologi kejadian | Tanyakan waktu, tempat, pelaku, dan mekanisme kekerasan | Tidak ada kejadian kekerasan, Dok.
+ku-kekerasan | Riwayat kekerasan | Tanyakan kekerasan sebelumnya (fisik, seksual, psikis) | Tidak pernah, Dok.
+ku-aman | Rasa aman | Tanyakan rasa aman dan tempat tinggal yang aman | Aman, Dok.
 ku-onset | Onset | Tanyakan sejak kapan keluhan muncul | Seperti yang tadi saya ceritakan, Dok.
 ku-lokasi | Lokasi | Tanyakan lokasi keluhan | Seperti yang tadi saya ceritakan, Dok.
 ku-kualitas | Kualitas | Tanyakan sifat keluhan | Susah dijelaskan, Dok.

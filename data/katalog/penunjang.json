@@ -1827,6 +1827,20 @@
   "rujukan": ""
  },
  {
+  "id": "foto-orbita",
+  "grup": "Pencitraan",
+  "sub": "CT dan MRI",
+  "label": "Foto polos orbita (Waters)",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak tampak fraktur tulang orbita.",
+  "rujukan": "Normal"
+ },
+ {
   "id": "ct-kepala-kontras",
   "grup": "Pencitraan",
   "sub": "CT dan MRI",

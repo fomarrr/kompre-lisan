@@ -1,0 +1,478 @@
+{
+ "k02": {
+  "kaptopril": {
+   "dewasa": [
+    "2 x 6,25 mg",
+    "2 x 50 mg",
+    "1 x 6,25 mg",
+    "6,25 mg sublingual"
+   ]
+  },
+  "simvastatin": {
+   "dewasa": [
+    "1 x 20 mg",
+    "1 x 80 mg",
+    "3 x 20 mg"
+   ]
+  },
+  "ibuprofen": {
+   "dewasa": [
+    "200–400 mg prn",
+    "3 x 800 mg rutin",
+    "400 mg tiap 2 jam"
+   ]
+  }
+ },
+ "k03": {
+  "kaptopril": {
+   "dewasa": [
+    "3 x 6,25 mg",
+    "3 x 50 mg",
+    "1 x 6,25 mg"
+   ]
+  },
+  "bisoprolol": {
+   "dewasa": [
+    "1 x 5 mg",
+    "1 x 5 mcg",
+    "3 x 5 mg"
+   ]
+  },
+  "furosemid": {
+   "dewasa": [
+    "1 x 40 mg",
+    "40 mg IV tiap 6 jam",
+    "1 x 400 mg"
+   ]
+  },
+  "spironolakton": {
+   "dewasa": [
+    "2 x 25 mg",
+    "2 x 250 mg"
+   ]
+  }
+ },
+ "k04": {
+  "flukonazol": {
+   "dewasa": [
+    "1 x 50 mg/hari",
+    "150 mg dosis tunggal",
+    "1 x 50 mcg/hari"
+   ]
+  },
+  "kotrimoksazol": {
+   "dewasa": [
+    "960 mg/hari dosis tunggal",
+    "480 mg/hari",
+    "2 x 960 mg/hari"
+   ]
+  },
+  "arv-azt": {
+   "dewasa": [
+    "AZT+3TC+EFV",
+    "AZT 2 x 300 mg + 3TC 2 x 150 mg saja",
+    "AZT + 3TC + nevirapin 2 x 200 mg"
+   ]
+  }
+ },
+ "k05": {
+  "parasetamol": {
+   "dewasa": [
+    "3–4 x 1 g/hari",
+    "4 x 2 g/hari",
+    "4 g sekali minum"
+   ]
+  },
+  "capsaicin": {
+   "dewasa": [
+    "0,1% 3x/hari",
+    "Krim 0,1% tiap jam",
+    "Kapsul capsaicin per oral"
+   ]
+  }
+ },
+ "k06": {
+  "cr-rl": {
+   "dewasa": [
+    "RL 500 cc/8 jam",
+    "RL 500 cc/jam"
+   ]
+  },
+  "furosemid": {
+   "dewasa": [
+    "2 x 40 mg IV",
+    "2 x 40 mg oral",
+    "400 mg IV bolus"
+   ]
+  },
+  "ntg": {
+   "dewasa": [
+    "10–20 mg/menit",
+    "Bolus 200 IV sekaligus"
+   ]
+  },
+  "morfin": {
+   "dewasa": [
+    "2–4 mg",
+    "10 mg IV bolus"
+   ]
+  }
+ },
+ "k08": {
+  "sf": {
+   "anak": [
+    "180 mg/hari (3 tablet)",
+    "180 mg 3 x sehari",
+    "60 mg/hari"
+   ]
+  },
+  "asamfolat": {
+   "anak": [
+    "250 mcg",
+    "250 mg/hari"
+   ]
+  },
+  "vitc": {
+   "anak": [
+    "60 mg",
+    "2 g/hari"
+   ]
+  }
+ },
+ "k09": {
+  "ampisilin": {
+   "dewasa": [
+    "2 g IV",
+    "2 g oral"
+   ]
+  },
+  "gentamisin": {
+   "dewasa": [
+    "5 mg/kg IV",
+    "5 mg/kgBB IV tiap 8 jam"
+   ]
+  },
+  "metronidazol": {
+   "dewasa": [
+    "500 mg IV tiap 8 jam",
+    "500 mg IV sekali sehari"
+   ]
+  }
+ },
+ "k10": {
+  "klotrimazol-vag": {
+   "dewasa": [
+    "1 g per vaginam",
+    "1 g oral"
+   ]
+  },
+  "ttd": {
+   "dewasa": [
+    "60 mg elemental",
+    "Besi 60 mg + folat 400 mg, 1x/hari",
+    "Besi 180 mg/hari"
+   ]
+  },
+  "tt": {
+   "dewasa": [
+    "0,5 mL IM lengan atas",
+    "5 mL IM",
+    "0,5 mL IV"
+   ]
+  }
+ },
+ "k11": {
+  "mgso4": {
+   "dewasa": [
+    "4 g (10 mL MgSO4 40%)",
+    "4 g IV bolus cepat",
+    "40 g IV"
+   ]
+  },
+  "mgso4-rumatan": {
+   "dewasa": [
+    "6 g (15 mL) dalam 500 mL RL",
+    "6 g/jam"
+   ]
+  },
+  "nifedipin": {
+   "dewasa": [
+    "10 mg oral",
+    "60 mg oral sekaligus"
+   ]
+  }
+ },
+ "k12": {
+  "cetirizin": {
+   "anak": [
+    "1 x 10 mg",
+    "3 x 10 mg"
+   ]
+  },
+  "mometason-nasal": {
+   "anak": [
+    "1 x 2 puff",
+    "2 puff tiap 2 jam"
+   ]
+  }
+ },
+ "k13": {
+  "ampisilin": {
+   "anak": [
+    "4 x 50–100 mg/kgBB",
+    "50–100 mg/kgBB tiap dosis, 4 x sehari",
+    "Hanya 3 hari"
+   ]
+  },
+  "loratadin": {
+   "anak": [
+    "Anak 1 x 2,5 mg sirup (1 mg/mL)",
+    "1 x 10 mg tablet"
+   ]
+  },
+  "dekongestan": {
+   "anak": [
+    "Anak 2 x 1 puff",
+    "Dewasa 2 x 2 puff",
+    "1 puff tiap 2 jam"
+   ]
+  }
+ },
+ "k14": {
+  "loratadin": {
+   "anak": [
+    "Anak 1 x 2,5 mg sirup (1 mg/mL)",
+    "Dewasa 1 x 10 mg",
+    "3 x 2,5 mg"
+   ]
+  },
+  "flutikason-nasal": {
+   "anak": [
+    "1 x 1 puff",
+    "Dewasa 1 x 2 puff"
+   ]
+  }
+ },
+ "k15": {},
+ "k16": {},
+ "k17": {
+  "diosmin": {
+   "dewasa": [
+    "500 mg 2x/hari",
+    "2 g 2x/hari",
+    "500 mg 2x/hari, 3 hari"
+   ]
+  },
+  "supp-hemoroid": {
+   "dewasa": [
+    "2 g",
+    "2 g diminum"
+   ]
+  }
+ },
+ "k18": {
+  "seftriakson": {
+   "dewasa": [
+    "2 g dosis tunggal",
+    "2 g oral"
+   ]
+  },
+  "tramadol": {
+   "dewasa": [
+    "3 x 50 mg",
+    "3 x 500 mg"
+   ]
+  },
+  "parasetamol": {
+   "dewasa": [
+    "3 x 500 mg",
+    "3 x 500 mcg"
+   ]
+  }
+ },
+ "k19": {
+  "tamsulosin": {
+   "dewasa": [
+    "0,2–0,4 mg",
+    "0,4 g 1x/hari",
+    "0,4 mg 3x/hari"
+   ]
+  },
+  "bikarbonat": {
+   "dewasa": [
+    "2 x 5 g PO",
+    "5 g IV bolus"
+   ]
+  },
+  "alopurinol": {
+   "dewasa": [
+    "1 x 100 mg",
+    "1 x 900 mg"
+   ]
+  }
+ },
+ "k20": {},
+ "k21": {
+  "cr-kaen3b": {
+   "anak": [
+    "10–15 kg 175",
+    "200 mL/kg/hari",
+    "135 mL/kg/hari",
+    "1.840 mL dalam 1 jam"
+   ]
+  },
+  "zinc": {
+   "anak": [
+    "10 mg selama 14 hari",
+    "20 mg selama 3 hari",
+    "10 mg selama 3 hari",
+    "50 mg zinc sulfat"
+   ]
+  }
+ },
+ "k22": {
+  "f75": {
+   "anak": [
+    "8 x 100 mL",
+    "8 x 200 mL",
+    "2 x 400 mL"
+   ]
+  },
+  "vita": {
+   "anak": [
+    "200.000 IU",
+    "2.000.000 IU oral"
+   ]
+  },
+  "asamfolat": {
+   "anak": [
+    "5 mg hari pertama",
+    "5 mcg hari pertama"
+   ]
+  }
+ },
+ "k23": {},
+ "k24": {
+  "parasetamol": {
+   "anak": [
+    "10–15 mg/kg/kali",
+    "10–15 mg/kg/hari dibagi 4",
+    "500 mg tiap 4 jam"
+   ]
+  },
+  "diazepam": {
+   "anak": [
+    "5 mg",
+    "20 mg rektal",
+    "5 mg rektal tiap 8 jam rutin"
+   ]
+  }
+ },
+ "k25": {},
+ "k26": {
+  "epinefrin": {
+   "anak": [
+    "0,01 mg/kg",
+    "0,25 mg IV bolus cepat",
+    "1 mg IM",
+    "0,25 mg SC lengan atas",
+    "0,25 mcg IM"
+   ]
+  },
+  "cr-nacl": {
+   "anak": [
+    "20 mL/kg dalam 1 jam",
+    "250 mL (10 mL/kg) dalam 8 jam",
+    "1.500 mL diguyur dalam 5 menit"
+   ]
+  },
+  "difenhidramin": {
+   "anak": [
+    "1–2 mg/kg",
+    "5 mg IM",
+    "100 mg IV"
+   ]
+  },
+  "metilprednisolon": {
+   "anak": [
+    "1–2 mg/kg",
+    "500 mg IV",
+    "5 mg oral"
+   ]
+  }
+ },
+ "k27": {
+  "pirimetamin": {
+   "dewasa": [
+    "3 x 25 mg",
+    "200 mg tiap hari",
+    "Loading 200 mcg"
+   ]
+  },
+  "klindamisin": {
+   "dewasa": [
+    "4 x 600 mg",
+    "4 x 60 mg"
+   ]
+  },
+  "leukovorin": {
+   "dewasa": [
+    "10–20 mg/hari",
+    "Asam folat 1 mg/hari"
+   ]
+  }
+ },
+ "k28": {
+  "asetazolamid": {
+   "dewasa": [
+    "500 mg IV, setelah 1 jam 4 x 250 mg",
+    "125 mg IV dosis tunggal",
+    "2 g IV"
+   ]
+  },
+  "kcl": {
+   "dewasa": [
+    "500 mg",
+    "5 g"
+   ]
+  },
+  "timolol": {
+   "dewasa": [
+    "2 x 1 tetes",
+    "2% tiap jam",
+    "0,5% 6 x 2 tetes"
+   ]
+  },
+  "pilokarpin": {
+   "dewasa": [
+    "tiap 30 menit selama 1–2 jam lalu tiap 6 jam",
+    "4% 1 x sehari",
+    "2% 1 tetes saja"
+   ]
+  },
+  "manitol": {
+   "dewasa": [
+    "20% 2 g/kg",
+    "0,1 g/kg",
+    "5 g/kg"
+   ]
+  },
+  "deksametason-mata": {
+   "dewasa": [
+    "3–4x/hari",
+    "1 tetes tiap 10 menit"
+   ]
+  }
+ },
+ "k29": {},
+ "k30": {
+  "prednison": {
+   "anak": [
+    "2–4 mg/minggu",
+    "Turunkan 2–4 mg/hari",
+    "Turunkan 20 mg/minggu"
+   ]
+  }
+ },
+ "k31": {}
+}

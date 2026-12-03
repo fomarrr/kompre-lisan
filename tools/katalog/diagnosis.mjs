@@ -406,6 +406,12 @@ trauma-toraks | Trauma toraks tumpul |
 trauma-abdomen | Trauma abdomen tumpul |
 vulnus-laceratum | Vulnus laseratum | luka robek
 vulnus-punctum | Vulnus punctum | luka tusuk
+kdrt-fisik | Kekerasan fisik dalam rumah tangga (permintaan visum) | KDRT; assault by bodily force; request for expert evidence; kekerasan tumpul
+fraktur-blowout | Fraktur dasar orbita (blow-out) |
+hifema | Hifema traumatik |
+fraktur-basis-kranii | Fraktur basis kranii | raccoon eyes
+selulitis-preseptal | Selulitis preseptal |
+kekerasan-seksual | Kekerasan seksual |
 kostokondritis | Kostokondritis / nyeri dinding dada | sindrom Tietze
 `;
 

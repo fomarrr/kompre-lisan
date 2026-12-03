@@ -428,6 +428,7 @@ nf-ruang-gelap | Tempatkan pasien di ruang gelap
 nf-apd | Wajibkan APD (kacamata pelindung) saat bekerja
 nf-sirih-mata | Bilas mata dengan air rebusan daun sirih
 nf-kuku | Potong kuku pendek, hindari menggaruk, pakai pelembap
+nf-kompres-hangat | Kompres hangat segera
 nf-stop-steroid | Hentikan steroid oral mendadak
 nf-lanjut-steroid | Lanjutkan steroid warung tanpa tapering
 nf-sendok | Masukkan sendok atau jari ke mulut saat kejang
@@ -469,6 +470,13 @@ ev-resume | Isi resume klinis dan formulir rujukan
 ev-rencana-alergi | Resepkan epinefrin auto-injector dan rencana aksi alergi
 ev-k3 | Koordinasi dengan K3 tempat kerja (ventilasi, APD)
 ev-surat-sakit | Buat surat keterangan sakit
+ev-skm | Lengkapi rekam medis dan surat keterangan medis
+ev-psikoterapi | Psikoterapi suportif
+ev-ppt | Hubungkan ke PPT/unit PPA dan pendampingan korban
+ev-visum | Buat visum et repertum atas permintaan pasien
+ev-panggil-pelaku | Telepon pelaku untuk menjemput pasien
+ev-damai | Sarankan memaafkan pelaku dan tidak melapor
+ev-lapor-tanpa-izin | Laporkan pelaku ke polisi tanpa persetujuan pasien
 ev-dahak | Evaluasi dahak sesuai jadwal pengobatan TB
 ev-timbang | Timbang berat badan berkala
 ev-psikososial | Konseling psikososial pasien dan keluarga

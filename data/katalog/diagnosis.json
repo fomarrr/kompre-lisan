@@ -2723,6 +2723,49 @@
   ]
  },
  {
+  "id": "kdrt-fisik",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Kekerasan fisik dalam rumah tangga (permintaan visum)",
+  "sinonim": [
+   "KDRT",
+   "assault by bodily force",
+   "request for expert evidence",
+   "kekerasan tumpul"
+  ]
+ },
+ {
+  "id": "fraktur-blowout",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Fraktur dasar orbita (blow-out)",
+  "sinonim": []
+ },
+ {
+  "id": "hifema",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Hifema traumatik",
+  "sinonim": []
+ },
+ {
+  "id": "fraktur-basis-kranii",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Fraktur basis kranii",
+  "sinonim": [
+   "raccoon eyes"
+  ]
+ },
+ {
+  "id": "selulitis-preseptal",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Selulitis preseptal",
+  "sinonim": []
+ },
+ {
+  "id": "kekerasan-seksual",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Kekerasan seksual",
+  "sinonim": []
+ },
+ {
   "id": "kostokondritis",
   "grup": "Kegawatdaruratan dan lainnya",
   "nama": "Kostokondritis / nyeri dinding dada",

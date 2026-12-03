@@ -1,0 +1,703 @@
+{
+ "id": "k23",
+ "setting": "puskesmas",
+ "akut": false,
+ "keterangan": "Poli MTBS/gizi puskesmas; timbangan, length board, kurva WHO, KPSP/PrimaKu, dan DPL tersedia.",
+ "identitas": "An. G, laki-laki, 9 bulan (diantar ibu)",
+ "keluhan": "Berat badan sulit naik",
+ "pembuka": "(Ibu) Dok, berat anak saya susah naik, sudah 3 bulan segitu-segitu saja.",
+ "vitalAwal": {
+  "td": "—",
+  "nadi": 116,
+  "napas": 30,
+  "suhu": 36.7,
+  "spo2": 99
+ },
+ "anamnesis": [
+  {
+   "id": "a-identitas",
+   "label": "Identitas, onset",
+   "aksi": "Tanyakan identitas dan onset",
+   "grup": "Identitas",
+   "tanya": "Siapa nama dan usia anak? Orang tua kerja apa, pendidikan? Sejak kapan BB tidak naik?",
+   "jawab": "Anak G, 9 bulan. Saya karyawan pabrik lulusan SMP, suami buruh. BB tidak naik sejak umur 6 bulan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-asi",
+   "label": "Riwayat ASI",
+   "aksi": "Tanyakan riwayat ASI",
+   "grup": "ASI",
+   "tanya": "ASI sejak lahir? Berapa kali sehari, berapa lama? Ada masalah menyusu, tersedak, berkeringat, cepat tertidur?",
+   "jawab": "ASI dari lahir. Sejak kerja umur 6 bulan hanya pagi dan malam, 3–4 kali sehari, sebentar-sebentar. Tidak tersedak, tidak berkeringat, tidak biru.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-mpasi",
+   "label": "Riwayat MPASI",
+   "aksi": "Tanyakan MPASI",
+   "grup": "MPASI",
+   "tanya": "MPASI mulai kapan? Jenisnya apa, berapa kali? Ada lauk hewani?",
+   "jawab": "Mulai umur 8 bulan, bubur tepung instan encer 1–2 kali sehari dari nenek. Belum pernah diberi telur atau daging.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-sulit",
+   "label": "Kesulitan makan",
+   "aksi": "Tanyakan kesulitan makan",
+   "grup": "Kesulitan makan",
+   "tanya": "Anaknya susah makan? Muntah, tersedak, atau hanya mau satu tekstur?",
+   "jawab": "Kalau disuapi mau, tidak muntah atau tersedak. Neneknya hanya beri sedikit.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  {
+   "id": "a-formula",
+   "label": "Susu formula",
+   "aksi": "Tanyakan susu formula",
+   "grup": "Susu",
+   "tanya": "Diberi susu formula? Merek, berapa banyak?",
+   "jawab": "Tidak, kadang teh manis di botol siang hari.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5"
+   ]
+  },
+  {
+   "id": "a-bb",
+   "label": "BB, BAK, BAB",
+   "aksi": "Tanyakan BB lahir, BAK, BAB",
+   "grup": "Pertumbuhan",
+   "tanya": "Berat lahir berapa? Kencing dan BAB berapa kali?",
+   "jawab": "Lahir 3.000 gram. Kencing 5 kali sehari. BAB 1 kali, lembek.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c6"
+   ]
+  },
+  {
+   "id": "a-redflag",
+   "label": "Tanda bahaya",
+   "aksi": "Tanyakan tanda bahaya",
+   "grup": "Tanda bahaya",
+   "tanya": "Ada demam lama, diare, batuk pilek, sesak, atau biru?",
+   "jawab": "Tidak ada.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c7"
+   ]
+  },
+  {
+   "id": "a-kembang",
+   "label": "Perkembangan",
+   "aksi": "Tanyakan perkembangan",
+   "grup": "Perkembangan",
+   "tanya": "Sudah bisa apa? Berdiri berpegangan? Menggenggam, memasukkan benda ke mulut? Mengoceh?",
+   "jawab": "Sudah merangkak, belajar berdiri pegangan. Menggenggam dan suka memasukkan mainan ke mulut. Mengoceh ma-ma, ba-ba.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c8"
+   ]
+  },
+  {
+   "id": "a-riwayat",
+   "label": "Riwayat lain",
+   "aksi": "Tanyakan RPD, imunisasi, sosial",
+   "grup": "Riwayat",
+   "tanya": "Pernah dirawat, diare berulang, kejang? Kontak TB? Imunisasi? Kehamilan dan kelahiran?",
+   "jawab": "Belum pernah dirawat. Tidak ada kontak TB. Imunisasi lengkap sampai 9 bulan. Lahir normal cukup bulan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c9"
+   ]
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-klinis",
+   "label": "Pemeriksaan klinis",
+   "aksi": "Periksa kelainan struktural dan neurologis",
+   "grup": "Umum",
+   "nama": "Pemeriksaan klinis",
+   "temuan": "Aktif, tampak kurus, tidak ada edema. Tidak ada celah palatum atau kelainan struktural. Jantung tanpa murmur. Tonus dan refleks normal, milestone sesuai usia.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-antro",
+   "label": "Antropometri",
+   "aksi": "Ukur BB, PB, LK",
+   "grup": "Antropometri",
+   "nama": "BB, PB, lingkar kepala",
+   "temuan": "BB 6,8 kg, PB 70 cm, LK 44 cm.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-kurva",
+   "label": "Plot kurva",
+   "aksi": "Plot di kurva WHO 2006",
+   "grup": "Antropometri",
+   "nama": "Plot WAZ, LAZ, WHZ (WHO 2006)",
+   "temuan": "BB/U antara −2 dan −3 SD; PB/U antara −2 dan 0 SD; BB/PB antara −2 dan −3 SD. BB ideal untuk PB 70 cm 8,5 kg; height age 7,5 bulan.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2",
+    "pf/c3",
+    "kebutuhan/c2"
+   ],
+   "gambar": [
+    {
+     "src": "img/k23/p354.jpg"
+    },
+    {
+     "src": "img/k23/p356.jpg"
+    },
+    {
+     "src": "img/k23/p358.jpg"
+    }
+   ]
+  },
+  {
+   "id": "f-waterlow",
+   "label": "Waterlow",
+   "aksi": "Hitung persen median BB/TB",
+   "grup": "Antropometri",
+   "nama": "Waterlow",
+   "temuan": "6,8/8,5 x 100% = 80%: gizi kurang.",
+   "kunci": true,
+   "segmen": [
+    "pf/c4"
+   ]
+  },
+  {
+   "id": "f-mata",
+   "label": "Mata, kulit",
+   "aksi": "Periksa mata dan kulit",
+   "grup": "Umum",
+   "nama": "Konjungtiva dan kulit",
+   "temuan": "Konjungtiva tidak pucat, kulit tanpa dermatosis.",
+   "kunci": false
+  }
+ ],
+ "pp": [
+  {
+   "id": "albumin",
+   "label": "Albumin",
+   "aksi": "Pesan albumin",
+   "grup": "Lab",
+   "tes": "Albumin",
+   "tersedia": false,
+   "waktuMenit": 120,
+   "hasil": "Tidak diperiksa: tanpa edema dan bukan gizi buruk.",
+   "kunci": true,
+   "segmen": [
+    "pp/c1",
+    "pp/c2"
+   ]
+  },
+  {
+   "id": "dpl",
+   "label": "DPL",
+   "aksi": "Pesan DPL dan indeks eritrosit",
+   "grup": "Lab",
+   "tes": "DPL, indeks eritrosit",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Hb 11,2; MCV 76; leukosit 9.000",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Lab tidak rutin pada gizi kurang tanpa tanda anemia atau infeksi (slide); boleh tetapi tidak dinilai."
+  },
+  {
+   "id": "crp",
+   "label": "Penanda infeksi",
+   "aksi": "Pesan LED/CRP dan kultur feses",
+   "grup": "Lab",
+   "tes": "LED/CRP, kultur feses",
+   "tersedia": false,
+   "waktuMenit": 120,
+   "hasil": "Tidak diperiksa: tidak ada tanda infeksi.",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "anemia",
+   "label": "Indeks eritrosit",
+   "aksi": "Cari tanda anemia",
+   "grup": "Lab",
+   "tes": "Indikasi pemeriksaan anemia",
+   "tersedia": true,
+   "waktuMenit": 5,
+   "hasil": "Tidak pucat: pemeriksaan anemia tidak diindikasikan.",
+   "kunci": true,
+   "segmen": [
+    "pp/c4"
+   ]
+  },
+  {
+   "id": "tsh",
+   "label": "TSH",
+   "aksi": "Pesan TSH",
+   "grup": "Lab",
+   "tes": "TSH, fT4",
+   "tersedia": false,
+   "waktuMenit": 1440,
+   "hasil": "Tidak tersedia.",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Perkembangan dan PB normal; hipotiroid tidak dicurigai."
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "diet",
+   "label": "Rencana kalori",
+   "aksi": "Tentukan kebutuhan kalori",
+   "nama": "Kebutuhan kalori = BB ideal x RDA height age",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Requirement: 8,5 x 110 = 935 kkal/hari (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "935 kkal/hari",
+     "benar": true,
+     "label": "8,5 kg x 110 = 935 kkal/hari"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "6,8 kg x 110 = 748 kkal/hari",
+     "alasan": "Memakai BB aktual (6,8 kg) membuat kebutuhan kurang; slide memakai BB ideal.",
+     "jebakan": "dosis"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "8,5 kg x 150 = 1.275 kkal/hari",
+     "alasan": "RDA 150 tidak sesuai height age 7,5 bulan (110 kkal/kg).",
+     "jebakan": "dosis"
+    }
+   ],
+   "respons": "Target 935 kkal/hari dicatat.",
+   "segmen": [
+    "kebutuhan/c1",
+    "kebutuhan/c3"
+   ]
+  },
+  {
+   "id": "oral",
+   "label": "Rute oral",
+   "aksi": "Pilih rute oral",
+   "nama": "Optimalkan rute oral",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Gizi kurang: optimalkan oral (slide).",
+   "dosisOpsi": [],
+   "respons": "Rute oral dipilih.",
+   "segmen": [
+    "kebutuhan/c5"
+   ]
+  },
+  {
+   "id": "asi",
+   "label": "ASI 50%",
+   "aksi": "Atur ASI separuh kalori",
+   "nama": "ASI ± 700 mL/hari (± 470 kkal), tiap 2–3 jam",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "9–11 bulan ASI:MPASI 50:50; ASI ± 700 mL (slide).",
+   "dosisOpsi": [],
+   "respons": "Ibu akan memerah ASI untuk siang hari.",
+   "segmen": [
+    "regimen/c1",
+    "regimen/c4"
+   ]
+  },
+  {
+   "id": "mpasi",
+   "label": "MPASI",
+   "aksi": "Susun MPASI",
+   "nama": "MPASI cincang 3x + 1 selingan, protein hewani, besi-zinc",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "MPASI 9–11 bulan: cincang/finger food 3–4x, ½–¾ mangkuk, protein hewani (slide).",
+   "dosisOpsi": [],
+   "respons": "Contoh menu diberikan.",
+   "segmen": [
+    "regimen/c2",
+    "regimen/c4"
+   ]
+  },
+  {
+   "id": "jadwal",
+   "label": "Jadwal makan",
+   "aksi": "Buat jadwal harian",
+   "nama": "Jadwal makan dan ASI harian",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Jadwal harian (slide).",
+   "dosisOpsi": [],
+   "respons": "Jadwal ditempel untuk nenek.",
+   "segmen": [
+    "regimen/c5"
+   ]
+  },
+  {
+   "id": "perah",
+   "label": "ASI perah",
+   "aksi": "Ajarkan memerah ASI",
+   "nama": "Ajarkan memerah dan menyimpan ASI",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Ibu bekerja: memerah dan menyimpan ASI (slide).",
+   "dosisOpsi": [],
+   "respons": "Ibu mempraktikkan.",
+   "segmen": [
+    "edukasi/c3",
+    "edukasi/c4"
+   ]
+  },
+  {
+   "id": "monitor",
+   "label": "Monitoring",
+   "aksi": "Pantau BB dan toleransi",
+   "nama": "Timbang ulang 2 minggu; akseptabilitas, toleransi, kenaikan BB",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Monitoring dan evaluasi (slide).",
+   "dosisOpsi": [],
+   "respons": "Jadwal timbang dicatat.",
+   "segmen": [
+    "monitor/c1",
+    "monitor/c2"
+   ]
+  },
+  {
+   "id": "madu",
+   "label": "Madu",
+   "aksi": "Beri madu penambah nafsu makan",
+   "nama": "Madu 1 sendok tiap hari",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Madu pada bayi < 12 bulan berisiko botulisme.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "ngt",
+   "label": "NGT",
+   "aksi": "Pasang NGT",
+   "nama": "Nutrisi enteral lewat NGT",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "berlebihan",
+   "alasan": "NGT untuk gizi buruk atau tidak bisa makan oral (slide); anak bisa makan.",
+   "dosisOpsi": [],
+   "respons": "NGT terpasang, anak rewel."
+  },
+  {
+   "id": "parenteral",
+   "label": "Parenteral",
+   "aksi": "Nutrisi parenteral",
+   "nama": "Nutrisi parenteral perifer",
+   "grup": "cairan",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Saluran cerna berfungsi; parenteral berisiko infeksi dan tidak perlu.",
+   "dosisOpsi": [],
+   "respons": "Infus dipasang."
+  },
+  {
+   "id": "formula",
+   "label": "Ganti formula",
+   "aksi": "Hentikan ASI, ganti formula",
+   "nama": "Hentikan ASI dan ganti susu formula",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "ASI tetap 50% kalori; masalahnya frekuensi ASI dan MPASI kurang.",
+   "dosisOpsi": [],
+   "respons": "Produksi ASI turun."
+  },
+  {
+   "id": "teh",
+   "label": "Teh manis",
+   "aksi": "Lanjutkan teh manis",
+   "nama": "Teh manis di botol siang hari",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Teh menghambat penyerapan besi dan mengganjal tanpa gizi.",
+   "dosisOpsi": [],
+   "respons": "Nafsu makan turun."
+  },
+  {
+   "id": "siproheptadin",
+   "label": "Perangsang nafsu",
+   "aksi": "Berikan siproheptadin",
+   "nama": "Siproheptadin perangsang nafsu makan",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Tidak dianjurkan pada bayi; masalah utama asupan kurang, bukan nafsu makan.",
+   "dosisOpsi": [],
+   "respons": "Anak mengantuk."
+  },
+  {
+   "id": "albendazol",
+   "label": "Obat cacing",
+   "aksi": "Berikan albendazol",
+   "nama": "Albendazol 400 mg",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "kontraindikasi",
+   "alasan": "Obat cacing massal mulai usia 1 tahun; tanpa bukti cacingan.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "rawat",
+   "label": "Rawat inap",
+   "aksi": "Rawat inap",
+   "nama": "Rawat inap untuk tata laksana gizi",
+   "grup": "rujukan",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Gizi kurang tanpa komplikasi ditangani rawat jalan.",
+   "dosisOpsi": [],
+   "respons": "Tidak perlu."
+  },
+  {
+   "id": "mpasilembut",
+   "label": "Bubur saring terus",
+   "aksi": "Tetap bubur saring encer",
+   "nama": "Bubur saring encer 2x sehari",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "Usia 9 bulan perlu tekstur cincang/finger food dan frekuensi 3–4x; tekstur lumat untuk 6–8 bulan (slide).",
+   "dosisOpsi": [],
+   "respons": "BB tetap."
+  },
+  {
+   "id": "o2",
+   "label": "Oksigen",
+   "aksi": "Berikan oksigen",
+   "nama": "Oksigen nasal kanul",
+   "grup": "oksigen",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Tidak sesak.",
+   "dosisOpsi": [],
+   "respons": "Dipasang."
+  }
+ ],
+ "diagnosis": {
+  "kerja": "Gizi kurang dengan underweight",
+  "sinonim": [
+   "Gizi kurang",
+   "Wasted dengan underweight",
+   "Malnutrisi energi-protein ringan-sedang",
+   "Gizi kurang (BB/TB −2 sampai −3)"
+  ],
+  "dd": [],
+  "pengecoh": [
+   {
+    "teks": "Gizi buruk",
+    "jenis": "derajat",
+    "alasan": "BB/PB antara −2 dan −3 SD, Waterlow 80%."
+   },
+   {
+    "teks": "Stunting",
+    "jenis": "derajat",
+    "alasan": "PB/U antara −2 dan 0 SD: normal."
+   },
+   {
+    "teks": "Gizi baik",
+    "jenis": "derajat",
+    "alasan": "BB/PB di bawah −2 SD."
+   },
+   {
+    "teks": "Penyakit jantung bawaan",
+    "jenis": "lookalike",
+    "alasan": "Menyusu tidak terputus, tanpa keringat atau biru, jantung tanpa murmur."
+   },
+   {
+    "teks": "Gangguan makan struktural",
+    "jenis": "lookalike",
+    "alasan": "Tidak tersedak atau muntah; tidak ada celah palatum."
+   },
+   {
+    "teks": "Hipotiroid kongenital",
+    "jenis": "lookalike",
+    "alasan": "Perkembangan dan panjang badan normal."
+   },
+   {
+    "teks": "GERD",
+    "jenis": "lookalike",
+    "alasan": "Tidak muntah setelah minum."
+   },
+   {
+    "teks": "TB anak",
+    "jenis": "komplikasi",
+    "alasan": "Tanpa kontak TB, demam atau batuk lama."
+   },
+   {
+    "teks": "Anemia defisiensi besi",
+    "jenis": "komplikasi",
+    "alasan": "Tidak pucat; belum terbukti."
+   },
+   {
+    "teks": "Infeksi saluran kemih",
+    "jenis": "komplikasi",
+    "alasan": "Tanpa demam atau gejala; belum terbukti."
+   }
+  ],
+  "klasifikasi": {
+   "tanya": "Status gizi berdasarkan BB/PB?",
+   "opsi": [
+    {
+     "teks": "Gizi baik",
+     "benar": false,
+     "alasan": "BB/PB < −2 SD."
+    },
+    {
+     "teks": "Gizi kurang",
+     "benar": true
+    },
+    {
+     "teks": "Gizi buruk",
+     "benar": false,
+     "alasan": "BB/PB tidak < −3 SD."
+    },
+    {
+     "teks": "Berisiko gizi lebih",
+     "benar": false,
+     "alasan": "BB/PB rendah."
+    }
+   ]
+  },
+  "segmen": [
+   "diagnosis/c1",
+   "diagnosis/c2",
+   "diagnosis/c3"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "Posisi dan pelekatan menyusui",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Kenali tanda lapar, kosongkan payudara, nilai kecukupan ASI",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e3",
+   "teks": "Memerah dan menyimpan ASI perah sesuai daya tahan",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3",
+    "edukasi/c4"
+   ]
+  },
+  {
+   "id": "e4",
+   "teks": "Dukungan keluarga dan tempat kerja",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c5"
+   ]
+  },
+  {
+   "id": "e5",
+   "teks": "ASI ibu bekerja sudah tidak bergizi, ganti formula",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "ASI tetap bergizi; perah dan berikan saat ibu bekerja."
+  },
+  {
+   "id": "e6",
+   "teks": "Telur dan ikan membuat bayi alergi dan cacingan, tunda sampai 2 tahun",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Protein hewani dianjurkan sejak MPASI untuk besi dan zinc."
+  },
+  {
+   "id": "e7",
+   "teks": "Anak harus makan 6 kali makan besar agar cepat gemuk",
+   "kunci": false,
+   "jenis": "berlebihan",
+   "alasan": "9–11 bulan cukup 3–4 kali makan + selingan sesuai kebutuhan."
+  }
+ ],
+ "disposisi": {
+  "benar": "kontrol",
+  "alasanOpsi": [
+   {
+    "teks": "Rawat jalan: ASI-MPASI 935 kkal/hari, timbang ulang 2 minggu",
+    "benar": true,
+    "jenis": "tepat"
+   },
+   {
+    "teks": "Pulang tanpa kontrol, nanti naik sendiri",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Gizi kurang perlu evaluasi kenaikan BB."
+   },
+   {
+    "teks": "Hanya diberi vitamin, tanpa perbaikan pola makan",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Masalah utama asupan ASI dan MPASI kurang."
+   },
+   {
+    "teks": "Rawat inap untuk NGT",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Gizi kurang dengan oral baik tidak perlu NGT."
+   },
+   {
+    "teks": "Rujuk ke dokter spesialis anak segera",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Gizi kurang tanpa red flag SKDI 4A di puskesmas."
+   }
+  ],
+  "penjelasan": {
+   "pulang": "Tanpa kontrol, keberhasilan diet dan kenaikan BB tidak terpantau.",
+   "rawat": "Tidak ada komplikasi; rawat jalan.",
+   "rujuk": "Tanpa red flag atau gizi buruk, ditangani di layanan primer."
+  }
+ },
+ "catatan": [
+  "Rentang kenaikan BB '< 3 bulan' dan 'sampai 1 tahun' pada slide saling tumpang tindih."
+ ]
+}

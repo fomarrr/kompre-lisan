@@ -5155,6 +5155,11 @@
    "nama": "Potong kuku pendek, hindari menggaruk, pakai pelembap"
   },
   {
+   "id": "nf-kompres-hangat",
+   "grup": "Nonfarmakologis",
+   "nama": "Kompres hangat segera"
+  },
+  {
    "id": "nf-stop-steroid",
    "grup": "Nonfarmakologis",
    "nama": "Hentikan steroid oral mendadak"
@@ -5348,6 +5353,41 @@
    "id": "ev-surat-sakit",
    "grup": "Evaluasi dan skrining",
    "nama": "Buat surat keterangan sakit"
+  },
+  {
+   "id": "ev-skm",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Lengkapi rekam medis dan surat keterangan medis"
+  },
+  {
+   "id": "ev-psikoterapi",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Psikoterapi suportif"
+  },
+  {
+   "id": "ev-ppt",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Hubungkan ke PPT/unit PPA dan pendampingan korban"
+  },
+  {
+   "id": "ev-visum",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Buat visum et repertum atas permintaan pasien"
+  },
+  {
+   "id": "ev-panggil-pelaku",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Telepon pelaku untuk menjemput pasien"
+  },
+  {
+   "id": "ev-damai",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Sarankan memaafkan pelaku dan tidak melapor"
+  },
+  {
+   "id": "ev-lapor-tanpa-izin",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Laporkan pelaku ke polisi tanpa persetujuan pasien"
   },
   {
    "id": "ev-dahak",

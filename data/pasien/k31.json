@@ -1,9 +1,19 @@
 {
  "id": "k31",
- "setting": "IGD",
+ "format": 2,
+ "setting": "igd",
  "akut": false,
  "keterangan": "IGD RS tipe B; rontgen dan CT tersedia; ada dokter spesialis mata dan psikiatri; datang sendiri tanpa surat permintaan visum dari polisi.",
- "identitas": "Ny. S, 23 tahun, ibu rumah tangga",
+ "laporanAwal": {
+  "sumber": "Triase IGD",
+  "teks": "Seorang perempuan, ibu rumah tangga berusia 23 tahun, datang dengan keluhan dipukul suaminya 7 jam SMRS."
+ },
+ "identitas": {
+  "nama": "Ny. S",
+  "umur": 23,
+  "jk": "P",
+  "pekerjaan": "Ibu rumah tangga"
+ },
  "keluhan": "Dipukul suami 7 jam yang lalu",
  "pembuka": "Dok, mata kiri saya sakit. Tadi pagi dipukul suami.",
  "vitalAwal": {
@@ -13,86 +23,113 @@
   "suhu": 36.6,
   "spo2": 99
  },
- "anamnesis": [
-  {
-   "id": "a-id",
-   "label": "Identitas",
-   "aksi": "Lengkapi identitas",
-   "grup": "Identitas",
-   "tanya": "Boleh saya catat nama lengkap, tanggal lahir, agama, pekerjaan, kewarganegaraan, dan alamat?",
+ "anamnesis": {
+  "ku-identitas": {
    "jawab": "Ny. S, lahir 23 tahun lalu, Islam, ibu rumah tangga, WNI, tinggal bersama suami di rumah kontrakan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-kronologi",
-   "label": "Kronologis",
-   "aksi": "Tanyakan kronologis kejadian",
-   "grup": "Kejadian",
-   "tanya": "Kapan, di mana, oleh siapa, dengan apa, berapa kali, kena di mana? Apa pemicunya?",
+  "ku-kronologi": {
    "jawab": "Pukul 7 pagi di rumah. Suami memukul sekali dengan kepalan tangan ke mata kiri setelah bertengkar soal uang belanja. Sakit, tidak berdarah. Kami belum punya anak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-keluhan",
-   "label": "Keluhan sekarang",
-   "aksi": "Tanyakan keluhan setelah kejadian",
-   "grup": "Keluhan",
-   "tanya": "Ada penglihatan kabur atau ganda, telinga berdenging, pusing, mual, muntah, pingsan, perdarahan?",
+  "mt-nyeri": {
    "jawab": "Mata kiri bengkak dan nyeri, penglihatan tidak kabur. Tidak pusing, mual, muntah, pingsan, atau perdarahan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-riwayat",
-   "label": "Riwayat kekerasan",
-   "aksi": "Tanyakan kekerasan sebelumnya",
-   "grup": "Riwayat",
-   "tanya": "Apakah ini pertama kali? Pernah dipaksa berhubungan? Apa yang biasanya memicu?",
+  "mt-buram": {
+   "jawab": "Mata kiri bengkak dan nyeri, penglihatan tidak kabur. Tidak pusing, mual, muntah, pingsan, atau perdarahan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "nr-sakitkepala": {
+   "jawab": "Mata kiri bengkak dan nyeri, penglihatan tidak kabur. Tidak pusing, mual, muntah, pingsan, atau perdarahan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "gi-muntah": {
+   "jawab": "Mata kiri bengkak dan nyeri, penglihatan tidak kabur. Tidak pusing, mual, muntah, pingsan, atau perdarahan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "kv-sinkop": {
+   "jawab": "Mata kiri bengkak dan nyeri, penglihatan tidak kabur. Tidak pusing, mual, muntah, pingsan, atau perdarahan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "ku-kekerasan": {
    "jawab": "Sudah ketiga kali tahun ini, terakhir 2 bulan lalu ditampar. Tidak ada kekerasan seksual. Suami minta maaf lalu baik lagi, kemudian marah lagi kalau uang kurang.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-aman",
-   "label": "Keamanan",
-   "aksi": "Tanyakan rasa aman",
-   "grup": "Psikososial",
-   "tanya": "Apakah Ibu merasa aman pulang hari ini? Ada keluarga yang bisa dituju?",
-   "jawab": "Takut pulang. Kakak tinggal di kota yang sama.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Penilaian keamanan penting untuk rencana keselamatan; tidak dinilai di kunci."
+  "ku-aman": {
+   "jawab": "Takut pulang. Kakak tinggal di kota yang sama."
   }
- ],
- "pf": [
-  {
-   "id": "f-gen",
-   "label": "Status generalis",
-   "aksi": "Periksa status generalis",
-   "grup": "Umum",
-   "nama": "KU, kesadaran, TTV",
+ },
+ "pf": {
+  "ttv-td": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-nadi": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-napas": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-suhu": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-spo2": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ku-umum": {
    "temuan": "Tampak sakit ringan, compos mentis, GCS 15. TD 118/76, nadi 92x, napas 18x, suhu 36,6 °C.",
    "kunci": true,
    "segmen": [
     "pf/c1"
    ]
   },
-  {
-   "id": "f-lok",
-   "label": "Status lokalis",
-   "aksi": "Periksa dan dokumentasikan luka",
-   "grup": "Lokalis",
-   "nama": "Luka/memar: lokasi, jenis kekerasan, foto dengan skala",
+  "ku-gcs": {
+   "temuan": "Tampak sakit ringan, compos mentis, GCS 15. TD 118/76, nadi 92x, napas 18x, suhu 36,6 °C.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "sl-lokalis": {
    "temuan": "Satu-satunya luka di regio orbita kiri, akibat kekerasan tumpul. Didokumentasikan dengan foto berskala.",
    "kunci": true,
    "segmen": [
@@ -104,476 +141,227 @@
     }
    ]
   },
-  {
-   "id": "f-deskripsi",
-   "label": "Deskripsi luka",
-   "aksi": "Deskripsikan luka",
-   "grup": "Lokalis",
-   "nama": "Lokasi, bentuk, warna, ukuran",
+  "sl-luka": {
    "temuan": "Tepat pada kelopak mata kiri atas dan bawah terdapat memar berwarna ungu kehijauan berukuran 5 x 4 cm, disertai bengkak.",
    "kunci": true,
    "segmen": [
     "pf/c3"
    ]
   },
-  {
-   "id": "f-mata",
-   "label": "Mata kiri",
-   "aksi": "Periksa visus dan gerak bola mata",
-   "grup": "Mata",
-   "nama": "Visus, gerak bola mata, perdarahan subkonjungtiva",
-   "temuan": "Visus 6/6 kedua mata, gerak bola mata bebas tanpa diplopia, tidak ada perdarahan subkonjungtiva.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Menyingkirkan cedera bola mata dan fraktur dasar orbita; dirinci oleh Sp.M."
+  "mt-visus": {
+   "temuan": "Visus 6/6 kedua mata, gerak bola mata bebas tanpa diplopia, tidak ada perdarahan subkonjungtiva."
+  },
+  "mt-gerak": {
+   "temuan": "Visus 6/6 kedua mata, gerak bola mata bebas tanpa diplopia, tidak ada perdarahan subkonjungtiva."
+  },
+  "mt-kornea": {
+   "temuan": "Visus 6/6 kedua mata, gerak bola mata bebas tanpa diplopia, tidak ada perdarahan subkonjungtiva."
   }
- ],
- "pp": [
-  {
-   "id": "foto",
-   "label": "Foto orbita",
-   "aksi": "Pesan rontgen orbita bila perlu",
-   "grup": "Pencitraan",
-   "tes": "Foto polos orbita / CT bila curiga fraktur",
-   "tersedia": true,
-   "waktuMenit": 60,
+ },
+ "penunjang": {
+  "foto-orbita": {
    "hasil": "Tidak tampak fraktur tulang orbita.",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "ct",
-   "label": "CT kepala",
-   "aksi": "Pesan CT kepala",
-   "grup": "Pencitraan",
-   "tes": "CT scan kepala",
-   "tersedia": true,
-   "waktuMenit": 60,
-   "hasil": "Normal. (Tanpa defisit neurologis, sebenarnya tidak diindikasikan.)",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tanpa penurunan kesadaran atau defisit neurologis; tidak dinilai."
+  "ct-kepala": {
+   "hasil": "Normal. (Tanpa defisit neurologis, sebenarnya tidak diindikasikan.)"
   }
- ],
- "tindakan": [
-  {
-   "id": "analgetik",
-   "label": "Analgetik",
-   "aksi": "Berikan analgetik",
-   "nama": "Parasetamol oral",
-   "grup": "obat",
+ },
+ "tindakan": {
+  "parasetamol": {
    "nilai": "benar",
    "alasan": "Analgetik bila nyeri (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "Analgetik bila nyeri",
-     "benar": true,
-     "label": "Parasetamol 500 mg 3x sehari bila nyeri"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "Parasetamol 500 mg tiap 1 jam",
-     "alasan": "Tiap jam melebihi dosis maksimum harian: hepatotoksik.",
-     "jebakan": "frekuensi"
-    }
-   ],
    "respons": "Nyeri berkurang.",
    "segmen": [
     "tatalaksana/c2"
    ]
   },
-  {
-   "id": "kompres",
-   "label": "Kompres dingin",
-   "aksi": "Kompres dingin mata kiri",
-   "nama": "Kompres dingin 24 jam pertama",
-   "grup": "prosedur",
+  "pr-kompres": {
    "nilai": "benar",
    "alasan": "Mengurangi bengkak memar awal.",
-   "dosisOpsi": [],
    "respons": "Bengkak sedikit berkurang."
   },
-  {
-   "id": "skm",
-   "label": "Surat keterangan",
-   "aksi": "Buat surat keterangan medis",
-   "nama": "Rekam medis lengkap dan surat keterangan medis; arahkan lapor polisi untuk SPV",
-   "grup": "prosedur",
+  "ev-skm": {
    "nilai": "benar",
    "alasan": "Tanpa surat permintaan visum dari polisi, dokter hanya membuat surat keterangan medis (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien diberi informasi cara lapor ke unit PPA kepolisian.",
    "segmen": [
     "tatalaksana/c1"
    ]
   },
-  {
-   "id": "psikoterapi",
-   "label": "Psikoterapi suportif",
-   "aksi": "Berikan dukungan psikologis",
-   "nama": "Psikoterapi suportif",
-   "grup": "prosedur",
+  "ev-psikoterapi": {
    "nilai": "benar",
    "alasan": "Psikoterapi suportif (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien tampak lebih tenang.",
    "segmen": [
     "tatalaksana/c2"
    ]
   },
-  {
-   "id": "konsulmata",
-   "label": "Konsul Sp.M",
-   "aksi": "Konsul dokter mata",
-   "nama": "Konsul spesialis mata",
-   "grup": "rujukan",
-   "nilai": "benar",
-   "alasan": "Konsul dokter mata (slide).",
-   "dosisOpsi": [],
-   "respons": "Sp.M: kontusio palpebra, bola mata baik.",
-   "segmen": [
-    "tatalaksana/c3"
-   ]
-  },
-  {
-   "id": "konsuljiwa",
-   "label": "Konsul psikiatri",
-   "aksi": "Konsul psikiatri",
-   "nama": "Konsul psikiatri",
-   "grup": "rujukan",
-   "nilai": "benar",
-   "alasan": "Konsul psikiatri (slide).",
-   "dosisOpsi": [],
-   "respons": "Jadwal konsultasi dibuat.",
-   "segmen": [
-    "tatalaksana/c3"
-   ]
-  },
-  {
-   "id": "ppt",
-   "label": "Klinik pemulihan",
-   "aksi": "Atur kontrol klinik pemulihan",
-   "nama": "Kontrol klinik pemulihan stres pascatrauma; hubungkan ke pendamping korban",
-   "grup": "monitoring",
+  "ev-ppt": {
    "nilai": "benar",
    "alasan": "Kontrol klinik pemulihan stres (slide).",
-   "dosisOpsi": [],
    "respons": "Kontak pendamping diberikan.",
    "segmen": [
     "tatalaksana/c4",
     "edukasi/c3"
    ]
   },
-  {
-   "id": "keluarga",
-   "label": "Pendekatan keluarga",
-   "aksi": "Rencanakan pendekatan keluarga",
-   "nama": "Pendekatan keluarga, ajak suami datang bila aman",
-   "grup": "rujukan",
+  "ev-psikososial": {
    "nilai": "benar",
    "alasan": "Pendekatan keluarga (slide), setelah keselamatan korban terjamin.",
-   "dosisOpsi": [],
    "respons": "Direncanakan pada kontrol berikutnya.",
    "segmen": [
     "tatalaksana/c4"
    ]
   },
-  {
-   "id": "visum",
-   "label": "Visum langsung",
-   "aksi": "Buat visum et repertum",
-   "nama": "Buat visum et repertum atas permintaan pasien",
-   "grup": "prosedur",
+  "ev-visum": {
    "nilai": "salah",
-   "tipe": "kontraindikasi",
    "alasan": "VeR hanya dibuat atas surat permintaan penyidik (polisi).",
-   "dosisOpsi": [],
    "respons": "Dokumen tidak sah sebagai VeR."
   },
-  {
-   "id": "suami",
-   "label": "Pulang bersama suami",
-   "aksi": "Panggil suami jemput",
-   "nama": "Telepon suami untuk menjemput dan pulangkan",
-   "grup": "rujukan",
+  "ev-panggil-pelaku": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Tanpa penilaian keamanan dan persetujuan korban: risiko kekerasan berulang, melanggar kerahasiaan.",
-   "dosisOpsi": [],
    "respons": "Pasien ketakutan dan menolak."
   },
-  {
-   "id": "damai",
-   "label": "Sarankan damai",
-   "aksi": "Sarankan berdamai",
-   "nama": "Sarankan pasien memaafkan dan tidak melapor",
-   "grup": "prosedur",
+  "ev-damai": {
    "nilai": "salah",
-   "tipe": "usang",
    "alasan": "Menormalkan KDRT; keputusan melapor adalah hak korban.",
-   "dosisOpsi": [],
    "respons": "Pasien diam dan menunduk."
   },
-  {
-   "id": "dilaporkan",
-   "label": "Lapor tanpa izin",
-   "aksi": "Laporkan ke polisi sendiri",
-   "nama": "Dokter melaporkan suami ke polisi tanpa persetujuan korban",
-   "grup": "rujukan",
+  "ev-lapor-tanpa-izin": {
    "nilai": "salah",
-   "tipe": "waktu",
    "alasan": "Korban dewasa berhak memutuskan sendiri; dokter memberi informasi dan mendukung.",
-   "dosisOpsi": [],
    "respons": "Pasien merasa tidak dihargai."
   },
-  {
-   "id": "mefenamat",
-   "label": "Asam mefenamat",
-   "aksi": "Berikan asam mefenamat",
-   "nama": "Asam mefenamat 500 mg",
-   "grup": "obat",
+  "mefenamat": {
    "nilai": "netral",
-   "tipe": "segolongan",
    "alasan": "Analgetik lain yang bisa dipakai, tetapi bukan yang dipilih untuk nyeri ringan ini.",
-   "dosisOpsi": [],
    "respons": "Nyeri berkurang."
   },
-  {
-   "id": "tramadol",
-   "label": "Tramadol",
-   "aksi": "Berikan tramadol",
-   "nama": "Tramadol injeksi",
-   "grup": "obat",
+  "tramadol": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Nyeri ringan; opioid tidak perlu.",
-   "dosisOpsi": [],
    "respons": "Pasien mengantuk."
   },
-  {
-   "id": "rawat",
-   "label": "Rawat inap",
-   "aksi": "Rawat inap",
-   "nama": "Rawat inap untuk observasi",
-   "grup": "rujukan",
-   "nilai": "netral",
-   "tipe": "berlebihan",
-   "alasan": "Luka ringan tanpa tanda bahaya; kecuali tidak ada tempat aman (rumah aman/keluarga).",
-   "dosisOpsi": [],
-   "respons": "Ruangan disiapkan."
-  },
-  {
-   "id": "hangat",
-   "label": "Kompres hangat",
-   "aksi": "Kompres hangat segera",
-   "nama": "Kompres hangat sekarang",
-   "grup": "prosedur",
+  "nf-kompres-hangat": {
    "nilai": "salah",
-   "tipe": "waktu",
    "alasan": "Kompres hangat untuk memar lama (> 48 jam); fase awal memperberat bengkak.",
-   "dosisOpsi": [],
    "respons": "Bengkak bertambah."
   },
-  {
-   "id": "infus",
-   "label": "Infus",
-   "aksi": "Pasang infus",
-   "nama": "Infus RL",
-   "grup": "cairan",
+  "cr-rl": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Hemodinamik stabil.",
-   "dosisOpsi": [],
    "respons": "Terpasang."
   },
-  {
-   "id": "o2",
-   "label": "Oksigen",
-   "aksi": "Berikan oksigen",
-   "nama": "Oksigen nasal kanul",
-   "grup": "oksigen",
+  "o2-nk": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Tidak ada gangguan napas.",
-   "dosisOpsi": [],
    "respons": "Dipasang."
   }
- ],
- "diagnosis": {
-  "kerja": "Request for expert evidence; multiple hematoma et soft tissue swelling; assault by bodily force",
-  "sinonim": [
-   "Hematoma dan pembengkakan jaringan lunak periorbita kiri akibat kekerasan tumpul (KDRT)",
-   "Memar palpebra kiri akibat kekerasan tumpul",
-   "Assault by bodily force dengan hematoma periorbita",
-   "Kontusio palpebra kiri akibat KDRT"
-  ],
-  "dd": [],
-  "pengecoh": [
-   {
-    "teks": "Fraktur dasar orbita (blow-out)",
-    "jenis": "komplikasi",
-    "alasan": "Gerak bola mata bebas, tanpa diplopia, foto tanpa fraktur."
-   },
-   {
-    "teks": "Hifema traumatik",
-    "jenis": "komplikasi",
-    "alasan": "Visus 6/6, BMD tidak dinilai berdarah oleh Sp.M."
-   },
-   {
-    "teks": "Cedera kepala ringan",
-    "jenis": "komplikasi",
-    "alasan": "Tanpa pingsan, pusing, muntah, GCS 15."
-   },
-   {
-    "teks": "Trauma tajam (vulnus laceratum)",
-    "jenis": "lookalike",
-    "alasan": "Tidak ada robekan kulit; memar akibat benda tumpul."
-   },
-   {
-    "teks": "Raccoon eyes (fraktur basis kranii)",
-    "jenis": "lookalike",
-    "alasan": "Memar unilateral di lokasi pukulan, tanpa rinore atau penurunan kesadaran."
-   },
-   {
-    "teks": "Kecelakaan rumah tangga (jatuh)",
-    "jenis": "lookalike",
-    "alasan": "Anamnesis jelas dipukul suami; pola cedera dan riwayat berulang mendukung KDRT."
-   },
-   {
-    "teks": "Selulitis preseptal",
-    "jenis": "lookalike",
-    "alasan": "Tanpa demam; onset langsung setelah pukulan, warna memar."
-   },
-   {
-    "teks": "Kekerasan seksual",
-    "jenis": "lain",
-    "alasan": "Disangkal; tidak ada temuan."
-   },
-   {
-    "teks": "Assault by sharp object",
-    "jenis": "derajat",
-    "alasan": "Mekanisme pukulan tangan, bukan benda tajam."
-   },
-   {
-    "teks": "Request for medical certificate only, tanpa mekanisme",
-    "jenis": "derajat",
-    "alasan": "Diagnosis forensik tetap memuat mekanisme kejadian."
-   }
-  ],
-  "klasifikasi": {
-   "tanya": "Derajat luka (medikolegal)?",
-   "opsi": [
-    {
-     "teks": "Luka ringan (tidak menimbulkan halangan pekerjaan)",
-     "benar": true
-    },
-    {
-     "teks": "Luka sedang (halangan pekerjaan sementara)",
-     "benar": false,
-     "alasan": "Memar kelopak tanpa gangguan fungsi; ibu rumah tangga tetap bisa beraktivitas."
-    },
-    {
-     "teks": "Luka berat (KUHP 90)",
-     "benar": false,
-     "alasan": "Tidak ada kehilangan fungsi indera, cacat, atau bahaya maut."
-    }
-   ]
-  },
-  "segmen": [
-   "diagnosis/c1",
-   "diagnosis/c2",
-   "diagnosis/c3"
-  ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Ibu berhak melapor ke polisi (unit PPA) dan mendapat perlindungan sebagai korban KDRT",
+ "konsul": {
+  "sp-mata": {
+   "nilai": "benar",
+   "cito": false,
+   "alasan": "Konsul dokter mata (slide)."
+  },
+  "sp-jiwa": {
+   "nilai": "benar",
+   "cito": false,
+   "alasan": "Konsul psikiatri (slide)."
+  }
+ },
+ "edukasi": {
+  "rujuk-lapor": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "detail": "Ibu berhak melapor ke polisi (unit PPA) dan mendapat perlindungan sebagai korban KDRT"
   },
-  {
-   "id": "e2",
-   "teks": "Buat rencana keselamatan: tempat aman (rumah kakak), kontak darurat",
+  "rujuk-aman": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "detail": "Buat rencana keselamatan: tempat aman (rumah kakak), kontak darurat"
   },
-  {
-   "id": "e3",
-   "teks": "Tersedia pendampingan korban; rekam medis dijaga kerahasiaannya",
+  "rujuk-dampingan": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ],
+   "detail": "Tersedia pendampingan korban; rekam medis dijaga kerahasiaannya"
+  },
+  "cegah-rahasia": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ]
   },
-  {
-   "id": "e4",
-   "teks": "KDRT adalah urusan pribadi suami-istri, tidak perlu dibicarakan",
-   "kunci": false,
-   "jenis": "mitos",
+  "m-kdrt-pribadi": {
+   "nilai": "salah",
    "alasan": "KDRT adalah tindak pidana (UU PKDRT); korban berhak dilindungi."
   },
-  {
-   "id": "e5",
-   "teks": "Visum bisa langsung dibuat dokter sekarang tanpa ke polisi",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-visum-langsung": {
+   "nilai": "salah",
    "alasan": "VeR hanya atas surat permintaan penyidik."
   },
-  {
-   "id": "e6",
-   "teks": "Ibu harus segera bercerai hari ini juga",
-   "kunci": false,
-   "jenis": "berlebihan",
+  "b-cerai": {
+   "nilai": "berlebihan",
    "alasan": "Keputusan ada pada korban; dokter memberi informasi dan dukungan."
   }
- ],
- "disposisi": {
-  "benar": "kontrol",
-  "alasanOpsi": [
+ },
+ "diagnosis": {
+  "final": "kdrt-fisik",
+  "dd": [],
+  "penyerta": [],
+  "pengecoh": {
+   "fraktur-blowout": "Gerak bola mata bebas, tanpa diplopia, foto tanpa fraktur.",
+   "hifema": "Visus 6/6, BMD tidak dinilai berdarah oleh Sp.M.",
+   "cedera-kepala-ringan": "Tanpa pingsan, pusing, muntah, GCS 15.",
+   "vulnus-laceratum": "Tidak ada robekan kulit; memar akibat benda tumpul.",
+   "fraktur-basis-kranii": "Memar unilateral di lokasi pukulan, tanpa rinore atau penurunan kesadaran.",
+   "selulitis-preseptal": "Tanpa demam; onset langsung setelah pukulan, warna memar.",
+   "kekerasan-seksual": "Disangkal; tidak ada temuan."
+  },
+  "klasifikasi": [
    {
-    "teks": "Rawat jalan: analgetik, surat keterangan medis, info lapor polisi, rencana keselamatan, konsul mata dan psikiatri, kontrol klinik pemulihan",
-    "benar": true,
-    "jenis": "tepat"
-   },
-   {
-    "teks": "Pulang dengan analgetik saja",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Aspek medikolegal, keselamatan, dan psikologis terabaikan."
-   },
-   {
-    "teks": "Pulang dijemput suami",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Korban kembali ke pelaku tanpa rencana keselamatan."
-   },
-   {
-    "teks": "Rawat inap untuk observasi memar",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Luka ringan; rawat inap hanya bila tidak ada tempat aman."
-   },
-   {
-    "teks": "Rujuk ke RS lain untuk visum",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Bisa ditangani di sini; visum menunggu permintaan polisi."
+    "tanya": "Derajat luka (medikolegal)?",
+    "opsi": [
+     {
+      "teks": "Luka ringan (tidak menimbulkan halangan pekerjaan)",
+      "benar": true
+     },
+     {
+      "teks": "Luka sedang (halangan pekerjaan sementara)",
+      "benar": false,
+      "alasan": "Memar kelopak tanpa gangguan fungsi; ibu rumah tangga tetap bisa beraktivitas."
+     },
+     {
+      "teks": "Luka berat (KUHP 90)",
+      "benar": false,
+      "alasan": "Tidak ada kehilangan fungsi indera, cacat, atau bahaya maut."
+     }
+    ]
    }
-  ],
+  ]
+ },
+ "disposisi": {
+  "benar": "pulang-kontrol",
   "penjelasan": {
    "pulang": "Perlu tindak lanjut: konsul mata, psikiatri, dan klinik pemulihan.",
-   "rawat": "Luka ringan tanpa tanda bahaya.",
-   "rujuk": "Sp.M dan psikiatri tersedia di RS ini."
+   "rawat-inap": "Luka ringan tanpa tanda bahaya.",
+   "rujuk": "Sp.M dan psikiatri tersedia di RS ini.",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
+ "targetWaktu": [],
  "catatan": [
   "Slide forensik tidak memberi DD; diagnosis berupa format medikolegal sehingga pengecoh disusun dari mekanisme dan komplikasi."
  ]
