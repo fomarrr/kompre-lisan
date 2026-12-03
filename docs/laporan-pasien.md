@@ -173,3 +173,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Unilateral kiri komplet buatan AI (slide tidak menyebut sisi/luas pasien); dipakai sebagai klasifikasi.
 - ⚠ DD kosong karena slide tidak memuat DD; madu dan minum telentang sebagai berbahaya. TD bayi tidak diukur ("—").
 - ⚠ BB 2.850 g, GDS 58, DPL neonatus buatan AI.
+
+### k22: gizi buruk marasmik dengan diare berulang, IGD RS (akut)
+- ⚠ Hipoglikemia (GDS 48), hipotermia (35,4 °C), dan K 2,9 buatan AI agar langkah 1–4 bisa dinilai; glukosa 10% 50 mL dan ReSoMal bukan dari slide (slide hanya menyebut langkahnya).
+- ⚠ Antibiotik dinilai benar karena penanda infeksi buatan AI (leukosit 14.200, CRP 18); jenis antibiotik tidak disebut di slide.
+- ⚠ Cairan IV cepat dan F-100 penuh hari pertama sebagai berbahaya; disposisi "rawat" (RS punya ruang gizi buruk).
+- ⚠ DD kosong (slide tidak memuat DD); marasmus dipilih karena tanpa edema.
