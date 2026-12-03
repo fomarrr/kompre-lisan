@@ -112,3 +112,8 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Jenis abortus lain dijadikan pengecoh derajat, bukan klasifikasi terpisah (diagnosis kerja sudah jenisnya).
 - ⚠ Usia hamil 12 minggu, Hb 9,2, leukosit 16.400, USG buatan AI; TTV dan temuan serviks dari slide.
 - ⚠ Ergometrin dan oksitosin drip (untuk insipiens di slide) dinilai netral.
+
+### k10: kandidosis vulvovaginalis pada kehamilan, puskesmas (kronik)
+- ⚠ Itrakonazol 2 x 200 mg (tercantum di slide) dinilai **salah** karena azol oral dihindari pada kehamilan; flukonazol dan ketokonazol berbahaya.
+- ⚠ Usia kehamilan 26 minggu dari coretan slide (28 − 2); status TT "tidak diketahui" dibuat AI agar TT 0,5 mL IM menjadi tindakan benar.
+- ⚠ Suplemen besi 60 mg + folat 400 mcg dinilai benar (ANC rutin slide); Hb 11,6 dan lab ANC lain buatan AI.
