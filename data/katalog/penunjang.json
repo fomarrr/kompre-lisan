@@ -1313,6 +1313,20 @@
   "rujukan": "< 4 ng/mL"
  },
  {
+  "id": "cea",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "CEA",
+  "waktuMenit": 1440,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "CEA 1,8 ng/mL",
+  "rujukan": "< 5 ng/mL"
+ },
+ {
   "id": "kortisol",
   "grup": "Lab lain",
   "sub": "Hormon dan imunologi",
@@ -1874,6 +1888,20 @@
    "igd": false
   },
   "normal": "Mukosa kolon normal.",
+  "rujukan": ""
+ },
+ {
+  "id": "anoskopi",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Anoskopi",
+  "waktuMenit": 15,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Mukosa anus dan rektum distal normal, tidak tampak benjolan vaskular.",
   "rujukan": ""
  },
  {

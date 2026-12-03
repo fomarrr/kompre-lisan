@@ -96,6 +96,7 @@ elektroforesis-hb | Elektroforesis hemoglobin | 4320 | o | HbA 97%; HbA2 2,5%; H
 ana | ANA dan anti-dsDNA | 1440 | o | ANA negatif; anti-dsDNA negatif. | Negatif
 rf | RF dan anti-CCP | 120 | o | RF negatif; anti-CCP negatif. | Negatif
 psa | PSA | 120 | o | L: PSA 1,0 ng/mL // P: Tidak relevan untuk perempuan. ;; Tidak relevan untuk anak. | < 4 ng/mL
+cea | CEA | 1440 | o | CEA 1,8 ng/mL | < 5 ng/mL
 kortisol | Kortisol pagi | 120 | o | Kortisol pagi 12 µg/dL. | 5–25 µg/dL
 == Lab lain / Cairan tubuh
 lcs | Analisis LCS (pungsi lumbal) | 120 | i | Jernih; tekanan normal; sel 2/µL; protein 30 mg/dL; glukosa 60 mg/dL (rasio LCS/darah 0,6); Gram dan BTA negatif. ;; Jernih; sel 3/µL; protein 25 mg/dL; glukosa 60 mg/dL; Gram negatif. ;; Jernih; sel 5/µL; protein 40 mg/dL; glukosa 55 mg/dL; Gram negatif. | Sel < 5/µL; protein 15–45 mg/dL; rasio glukosa > 0,6
@@ -139,6 +140,7 @@ treadmill | Uji latih jantung (treadmill) | 60 | o | Uji latih negatif untuk isk
 holter | Holter monitoring | 1440 | o | Irama sinus sepanjang perekaman, tidak ada aritmia bermakna. | –
 endoskopi | Endoskopi saluran cerna atas | 120 | o | Esofagus, gaster, duodenum dalam batas normal. | –
 kolonoskopi | Kolonoskopi | 180 | o | Mukosa kolon normal. | –
+anoskopi | Anoskopi | 15 | o | Mukosa anus dan rektum distal normal, tidak tampak benjolan vaskular. | –
 eeg | EEG | 120 | o | Gelombang dasar normal, tidak ada gelombang epileptiform. | –
 tonometri | Tonometri | 10 | oi | TIO 15 mmHg kanan dan kiri. | 10–21 mmHg
 funduskopi | Funduskopi (konsul mata) | 60 | o | Retina dan papil normal, tidak ada retinopati. | –

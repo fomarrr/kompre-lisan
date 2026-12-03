@@ -1,9 +1,19 @@
 {
  "id": "k17",
+ "format": 2,
  "setting": "puskesmas",
  "akut": false,
  "keterangan": "Poli umum puskesmas; anoskop dan DPL tersedia; kolonoskopi di RS.",
- "identitas": "Ny. N, 42 tahun, pegawai kantor",
+ "laporanAwal": {
+  "sumber": "Pendaftaran puskesmas",
+  "teks": "Wanita, 42 tahun, keluhan BAB perih."
+ },
+ "identitas": {
+  "nama": "Ny. N",
+  "umur": 42,
+  "jk": "P",
+  "pekerjaan": "Pegawai kantor"
+ },
  "keluhan": "BAB perih",
  "pembuka": "Dok, sudah 2 minggu tiap BAB perih dan gatal di dubur. Kadang ada darah merah di tisu.",
  "vitalAwal": {
@@ -13,174 +23,199 @@
   "suhu": 36.6,
   "spo2": 99
  },
- "anamnesis": [
-  {
-   "id": "a-keluhan",
-   "label": "Karakteristik",
-   "aksi": "Tanyakan karakteristik perih",
-   "grup": "Keluhan",
-   "tanya": "Perihnya sejak kapan? Kapan muncul? Gatal? Seberapa sakit?",
+ "anamnesis": {
+  "ku-kualitas": {
    "jawab": "Dua minggu, muncul saat BAB, gatal juga. Skalanya 5.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-toilet",
-   "label": "Kebiasaan toilet",
-   "aksi": "Tanyakan kebiasaan di toilet",
-   "grup": "Kebiasaan",
-   "tanya": "Pakai kloset duduk atau jongkok? Lama di toilet?",
+  "ku-skala": {
+   "jawab": "Dua minggu, muncul saat BAB, gatal juga. Skalanya 5.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  "gi-bab": {
    "jawab": "Kloset duduk, sering sambil main HP, bisa 20 menit.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-darah",
-   "label": "Perdarahan",
-   "aksi": "Tanyakan darah dari anus",
-   "grup": "Perdarahan",
-   "tanya": "Darahnya warna apa? Banyak? Tiap BAB? Bercampur feses?",
+  "gi-darah": {
    "jawab": "Merah segar, sedikit menetes di tisu dan kloset, hampir tiap BAB. Tidak bercampur feses.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-benjolan",
-   "label": "Benjolan",
-   "aksi": "Tanyakan benjolan dan sulit BAB",
-   "grup": "Keluhan hemoroid",
-   "tanya": "Ada benjolan keluar dari dubur? Dubur panas? Sulit BAB?",
+  "gi-konstipasi": {
    "jawab": "Tidak ada benjolan keluar. Dubur terasa panas. BAB keras, harus mengedan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-anemia",
-   "label": "Gejala anemia",
-   "aksi": "Tanyakan pusing, lemas",
-   "grup": "Komplikasi",
-   "tanya": "Sering pusing, lemas, atau pucat?",
+  "hm-pucat": {
    "jawab": "Tidak, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
    ]
   },
-  {
-   "id": "a-risiko",
-   "label": "Faktor risiko",
-   "aksi": "Tanyakan pola makan, minum, kerja",
-   "grup": "Faktor risiko",
-   "tanya": "Makan sayur-buah? Minum berapa gelas? Sering diare? Kerja angkat berat? Suka makanan pedas?",
+  "um-lemas": {
+   "jawab": "Tidak, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5"
+   ]
+  },
+  "kb-makan": {
    "jawab": "Jarang sayur, minum 2 gelas sehari. Tidak diare. Kerja duduk di kantor seharian. Suka sambal.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
    ]
   },
-  {
-   "id": "a-alarm",
-   "label": "Tanda bahaya",
-   "aksi": "Tanyakan BB dan pola BAB",
-   "grup": "Penyingkir",
-   "tanya": "Ada perubahan pola BAB, BAB kecil seperti pensil, berat badan turun, nyeri perut, keluarga kanker usus?",
+  "so-pekerjaan": {
+   "jawab": "Jarang sayur, minum 2 gelas sehari. Tidak diare. Kerja duduk di kantor seharian. Suka sambal.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c6"
+   ]
+  },
+  "um-bb": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "dd/c2"
    ]
   },
-  {
-   "id": "a-obat",
-   "label": "Obat",
-   "aksi": "Tanyakan obat pengencer",
-   "grup": "Riwayat",
-   "tanya": "Minum obat pengencer darah atau obat nyeri rutin?",
-   "jawab": "Tidak.",
-   "kunci": false
+  "rpk-kanker": {
+   "jawab": "Tidak ada.",
+   "kunci": true,
+   "segmen": [
+    "dd/c2"
+   ]
+  },
+  "ob-rutin": {
+   "jawab": "Tidak."
   }
- ],
- "pf": [
-  {
-   "id": "f-umum",
-   "label": "KU, TTV",
-   "aksi": "Nilai KU, TTV, BB, TB",
-   "grup": "Umum",
-   "nama": "Keadaan umum, tanda vital, antropometri",
+ },
+ "pf": {
+  "ttv-td": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-nadi": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-napas": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-suhu": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-spo2": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ku-umum": {
    "temuan": "Tampak sakit sedang. TD 120/80, nadi 78, napas 18, suhu 36,6 °C. BB 50 kg, TB 155 cm.",
    "kunci": true,
    "segmen": [
     "pf/c1"
    ]
   },
-  {
-   "id": "f-mata",
-   "label": "Mata, abdomen",
-   "aksi": "Periksa mata dan abdomen",
-   "grup": "Umum",
-   "nama": "Konjungtiva dan abdomen",
+  "mt-konj": {
    "temuan": "Konjungtiva tidak anemis. Abdomen tanpa nyeri tekan atau massa.",
    "kunci": true,
    "segmen": [
     "pf/c2"
    ]
   },
-  {
-   "id": "f-inspeksi",
-   "label": "Inspeksi anus",
-   "aksi": "Inspeksi perianal",
-   "grup": "Anorektal",
-   "nama": "Inspeksi anus",
+  "ab-palpasi": {
+   "temuan": "Konjungtiva tidak anemis. Abdomen tanpa nyeri tekan atau massa.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  "ab-anus": {
    "temuan": "Tidak tampak benjolan prolaps, tidak ada fisura atau skin tag, tidak ada fistel. Saat mengedan tidak ada yang keluar.",
    "kunci": true,
    "segmen": [
     "pf/c3"
    ]
   },
-  {
-   "id": "f-rt",
-   "label": "Colok dubur",
-   "aksi": "Lakukan colok dubur",
-   "grup": "Anorektal",
-   "nama": "Colok dubur",
+  "ab-rt": {
    "temuan": "Tonus sfingter baik, tidak teraba pembengkakan atau massa, nyeri minimal; sarung tangan: sedikit darah merah segar, feses keras.",
    "kunci": true,
    "segmen": [
     "pf/c4"
    ]
   }
- ],
- "pp": [
-  {
-   "id": "dpl",
-   "label": "Lab darah",
-   "aksi": "Pesan DPL, koagulasi, golongan darah",
-   "grup": "Lab",
-   "tes": "DPL, apusan, elektrolit, PT/aPTT, golongan darah, LED",
-   "tersedia": true,
-   "waktuMenit": 60,
+ },
+ "penunjang": {
+  "dpl": {
    "hasil": "Hb 12,6; MCV 84; trombosit 280.000; PT/aPTT normal; elektrolit normal; LED 12",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "anoskopi",
-   "label": "Anoskopi",
-   "aksi": "Lakukan anoskopi",
-   "grup": "Prosedur",
-   "tes": "Anoskopi",
-   "tersedia": true,
-   "waktuMenit": 15,
+  "apusan": {
+   "hasil": "Hb 12,6; MCV 84; trombosit 280.000; PT/aPTT normal; elektrolit normal; LED 12",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "elektrolit": {
+   "hasil": "Hb 12,6; MCV 84; trombosit 280.000; PT/aPTT normal; elektrolit normal; LED 12",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "hemostasis": {
+   "hasil": "Hb 12,6; MCV 84; trombosit 280.000; PT/aPTT normal; elektrolit normal; LED 12",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "goldar": {
+   "hasil": "Hb 12,6; MCV 84; trombosit 280.000; PT/aPTT normal; elektrolit normal; LED 12",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "led": {
+   "hasil": "Hb 12,6; MCV 84; trombosit 280.000; PT/aPTT normal; elektrolit normal; LED 12",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "anoskopi": {
    "hasil": "Benjolan vaskular di atas linea dentata posisi jam 3, 7, 11, tidak prolaps; bekuan kecil melekat dan kemerahan di atasnya.",
    "kunci": true,
    "segmen": [
@@ -192,476 +227,219 @@
     }
    ]
   },
-  {
-   "id": "kolonoskopi",
-   "label": "Kolonoskopi",
-   "aksi": "Pesan kolonoskopi",
-   "grup": "Prosedur",
-   "tes": "Kolonoskopi",
-   "tersedia": false,
-   "waktuMenit": 1440,
+  "kolonoskopi": {
    "hasil": "Tidak dilakukan: tanpa tanda bahaya, sumber perdarahan jelas di anoskopi.",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "fobt",
-   "label": "Darah samar",
-   "aksi": "Pesan darah samar feses",
-   "grup": "Lab",
-   "tes": "Darah samar feses",
-   "tersedia": true,
-   "waktuMenit": 60,
-   "hasil": "Positif (sumber hemoroid).",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tidak membantu karena perdarahan sudah jelas terlihat."
+  "fobt": {
+   "hasil": "Positif (sumber hemoroid)."
   },
-  {
-   "id": "cea",
-   "label": "CEA",
-   "aksi": "Pesan CEA",
-   "grup": "Lab",
-   "tes": "CEA",
-   "tersedia": false,
-   "waktuMenit": 1440,
+  "cea": {
    "hasil": "Tidak tersedia.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Bukan alat diagnosis; tanpa tanda bahaya keganasan."
+   "tersedia": false
+  },
+  "hb-poct": {
+   "hasil": "Hb 12,6 g/dL"
   }
- ],
- "tindakan": [
-  {
-   "id": "diosmin",
-   "label": "Diosmin",
-   "aksi": "Berikan diosmin-hesperidin",
-   "nama": "Diosmin 90% + hesperidin 10%",
-   "grup": "obat",
+ },
+ "tindakan": {
+  "diosmin": {
    "nilai": "benar",
    "alasan": "Perdarahan hemoroid: diosmin-hesperidin 500 mg 2x/hari 8 minggu (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "500 mg 2x/hari",
-     "benar": true,
-     "label": "500 mg 2x/hari, 8 minggu"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "2 g 2x/hari",
-     "alasan": "Empat kali dosis; tidak menambah manfaat.",
-     "jebakan": "dosis"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "500 mg 2x/hari, 3 hari",
-     "alasan": "Terlalu singkat; slide 8 minggu.",
-     "jebakan": "frekuensi"
-    }
-   ],
+   "dosis": "500 mg 2x/hari",
    "respons": "Resep diberikan.",
    "segmen": [
     "tatalaksana/c4"
    ]
   },
-  {
-   "id": "supp",
-   "label": "Supositoria",
-   "aksi": "Berikan supositoria antihemoroid",
-   "nama": "Supositoria antihemoroid",
-   "grup": "obat",
+  "supp-hemoroid": {
    "nilai": "benar",
    "alasan": "Hemoroid interna: supositoria (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "supositoria antihemoroid 2 g",
-     "benar": true,
-     "label": "Supositoria 2 g per rektal"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "2 g diminum",
-     "alasan": "Supositoria dimasukkan ke anus, bukan diminum.",
-     "jebakan": "rute"
-    }
-   ],
+   "dosis": "2 g",
    "respons": "Diajari cara pakai.",
    "segmen": [
     "tatalaksana/c1",
     "tatalaksana/c3"
    ]
   },
-  {
-   "id": "serat",
-   "label": "Serat",
-   "aksi": "Berikan suplemen serat",
-   "nama": "Psyllium / ispaghula husk",
-   "grup": "obat",
+  "psyllium": {
    "nilai": "benar",
    "alasan": "Melancarkan defekasi dengan suplemen serat (slide).",
-   "dosisOpsi": [],
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c2"
    ]
   },
-  {
-   "id": "lido",
-   "label": "Lidokain topikal",
-   "aksi": "Berikan lidokain topikal",
-   "nama": "Lidokain topikal",
-   "grup": "obat",
+  "lidokain-top": {
    "nilai": "benar",
    "alasan": "Derajat 1: analgesik lidokain topikal (slide).",
-   "dosisOpsi": [],
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c1",
     "tatalaksana/c5"
    ]
   },
-  {
-   "id": "rendam",
-   "label": "Rendam duduk",
-   "aksi": "Ajarkan rendam duduk",
-   "nama": "Rendam duduk air hangat 10–15 menit 2–3x/hari",
-   "grup": "prosedur",
+  "nf-rendam": {
    "nilai": "benar",
    "alasan": "Terapi nonfarmakologis (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien mengerti.",
    "segmen": [
     "edukasi/c4"
    ]
   },
-  {
-   "id": "kontrol",
-   "label": "Kontrol",
-   "aksi": "Jadwalkan kontrol",
-   "nama": "Kontrol 2–4 minggu",
-   "grup": "monitoring",
+  "ev-kontrol": {
    "nilai": "benar",
    "alasan": "Evaluasi perdarahan dan keluhan; bila gagal terapi medis pertimbangkan tindakan.",
-   "dosisOpsi": [],
    "respons": "Jadwal dicatat."
   },
-  {
-   "id": "ketorolak",
-   "label": "Ketorolak",
-   "aksi": "Suntik ketorolak",
-   "nama": "Ketorolak 30 mg IM untuk nyeri",
-   "grup": "obat",
+  "ketorolak": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "NSAID dihindari (slide) dan mengganggu fungsi trombosit pada hemoroid berdarah.",
-   "dosisOpsi": [],
    "respons": "Perdarahan bertambah."
   },
-  {
-   "id": "asmef",
-   "label": "Asam mefenamat",
-   "aksi": "Berikan asam mefenamat",
-   "nama": "Asam mefenamat 3 x 500 mg",
-   "grup": "obat",
+  "mefenamat": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "NSAID oral juga dihindari (slide); gunakan lidokain topikal.",
-   "dosisOpsi": [],
    "respons": "Perdarahan bertambah."
   },
-  {
-   "id": "steroidlama",
-   "label": "Steroid topikal lama",
-   "aksi": "Krim steroid 3 bulan",
-   "nama": "Krim kortikosteroid topikal terus 3 bulan",
-   "grup": "obat",
+  "hidrokortison-top": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Steroid topikal hanya singkat; pemakaian lama menipiskan kulit perianal.",
-   "dosisOpsi": [],
    "respons": "Kulit perianal menipis."
   },
-  {
-   "id": "rbl",
-   "label": "Ligasi",
-   "aksi": "Rujuk ligasi karet",
-   "nama": "Rubber band ligation sekarang",
-   "grup": "prosedur",
+  "pr-rbl": {
    "nilai": "salah",
-   "tipe": "waktu",
    "alasan": "Tindakan untuk derajat lanjut atau gagal terapi medis (slide); derajat 1 terapi medis dulu.",
-   "dosisOpsi": [],
    "respons": "Ditunda."
   },
-  {
-   "id": "hemoroidektomi",
-   "label": "Hemoroidektomi",
-   "aksi": "Rujuk hemoroidektomi",
-   "nama": "Hemoroidektomi",
-   "grup": "rujukan",
-   "nilai": "netral",
-   "tipe": "berlebihan",
-   "alasan": "Untuk derajat 4 atau gagal medis (slide).",
-   "dosisOpsi": [],
-   "respons": "Tidak perlu."
-  },
-  {
-   "id": "rujukkolon",
-   "label": "Kolonoskopi segera",
-   "aksi": "Rujuk kolonoskopi segera",
-   "nama": "Rujuk kolonoskopi segera",
-   "grup": "rujukan",
-   "nilai": "netral",
-   "tipe": "berlebihan",
-   "alasan": "Tanpa tanda bahaya, usia < 50, sumber perdarahan jelas di anoskopi.",
-   "dosisOpsi": [],
-   "respons": "Dijadwalkan."
-  },
-  {
-   "id": "loperamid",
-   "label": "Loperamid",
-   "aksi": "Berikan loperamid",
-   "nama": "Loperamid 2 mg",
-   "grup": "obat",
+  "loperamid": {
    "nilai": "salah",
-   "tipe": "kontraindikasi",
    "alasan": "Antidiare memperberat konstipasi dan mengedan.",
-   "dosisOpsi": [],
    "respons": "BAB makin keras."
   },
-  {
-   "id": "pedas",
-   "label": "Ramuan",
-   "aksi": "Oles ramuan daun sirih",
-   "nama": "Oles daun sirih dan balsem ke anus",
-   "grup": "prosedur",
-   "nilai": "salah",
-   "tipe": "usang",
-   "alasan": "Iritasi mukosa dan kulit perianal; tidak mengobati.",
-   "dosisOpsi": [],
-   "respons": "Dubur makin panas."
-  },
-  {
-   "id": "pektin",
-   "label": "Pektin kaolin",
-   "aksi": "Berikan pektin kaolin",
-   "nama": "Pektin kaolin",
-   "grup": "obat",
+  "attapulgit": {
    "nilai": "netral",
-   "tipe": "usang",
    "alasan": "Antidiare; tidak bermanfaat pada konstipasi (slide memberi tanda tanya).",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "transfusi",
-   "label": "Transfusi",
-   "aksi": "Rujuk transfusi",
-   "nama": "Transfusi PRC",
-   "grup": "cairan",
+  "cr-prc": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Hb 12,6 tanpa gejala anemia.",
-   "dosisOpsi": [],
    "respons": "Tidak perlu."
   },
-  {
-   "id": "antibiotik",
-   "label": "Antibiotik",
-   "aksi": "Berikan metronidazol",
-   "nama": "Metronidazol 3 x 500 mg",
-   "grup": "obat",
+  "metronidazol": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Tidak ada infeksi atau abses.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   }
- ],
- "diagnosis": {
-  "kerja": "Hemoroid interna derajat 1",
-  "sinonim": [
-   "Hemoroid interna grade I",
-   "Hemoroid interna",
-   "Hemorrhoid interna derajat I",
-   "Wasir interna derajat 1"
-  ],
-  "dd": [
-   {
-    "teks": "Karsinoma kolorektal",
-    "alasan": "Tanpa perubahan pola BAB, BB turun, atau anemia; usia 42; sumber perdarahan terlihat di anoskopi."
-   },
-   {
-    "teks": "Divertikulosis berdarah",
-    "alasan": "Perdarahan sedikit menetes saat BAB, bukan masif tanpa nyeri."
-   },
-   {
-    "teks": "Angiodisplasia",
-    "alasan": "Tidak rekuren dengan anemia defisiensi besi; Hb normal."
-   },
-   {
-    "teks": "Kolitis infeksius",
-    "alasan": "Tanpa demam atau diare."
-   },
-   {
-    "teks": "Penyakit Crohn",
-    "alasan": "Tanpa BB turun atau nyeri perut rekuren."
-   }
-  ],
-  "pengecoh": [
-   {
-    "teks": "Fisura ani",
-    "jenis": "lookalike",
-    "alasan": "Tidak ada robekan atau skin tag pada inspeksi; nyeri fisura hebat dan tajam."
-   },
-   {
-    "teks": "Hemoroid eksterna",
-    "jenis": "derajat",
-    "alasan": "Benjolan di atas linea dentata (anoskopi): interna."
-   },
-   {
-    "teks": "Hemoroid eksterna trombosis",
-    "jenis": "derajat",
-    "alasan": "Tidak ada benjolan biru nyeri di tepi anus."
-   },
-   {
-    "teks": "Prolaps rekti",
-    "jenis": "lookalike",
-    "alasan": "Tidak ada yang keluar saat mengedan."
-   },
-   {
-    "teks": "Anemia defisiensi besi ec hemoroid",
-    "jenis": "komplikasi",
-    "alasan": "Hb 12,6, MCV 84, tanpa gejala anemia."
-   }
-  ],
-  "klasifikasi": {
-   "tanya": "Derajat hemoroid interna?",
-   "opsi": [
-    {
-     "teks": "Derajat 1",
-     "benar": true
-    },
-    {
-     "teks": "Derajat 2",
-     "benar": false,
-     "alasan": "Tidak ada prolaps yang masuk spontan dan tidak teraba pembengkakan."
-    },
-    {
-     "teks": "Derajat 3",
-     "benar": false,
-     "alasan": "Tidak ada prolaps yang perlu dimasukkan dengan jari."
-    },
-    {
-     "teks": "Derajat 4",
-     "benar": false,
-     "alasan": "Tidak ada prolaps menetap."
-    }
-   ]
-  },
-  "segmen": [
-   "diagnosis/c1"
-  ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Serat 25–30 g/hari: jagung, buncis, kacang, brokoli",
+ "konsul": {
+  "sp-bedah": {
+   "nilai": "netral",
+   "alasan": "Untuk derajat 4 atau gagal medis (slide)."
+  },
+  "sp-gastro": {
+   "nilai": "netral",
+   "alasan": "Tanpa tanda bahaya, usia < 50, sumber perdarahan jelas di anoskopi."
+  }
+ },
+ "edukasi": {
+  "gh-serat": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "detail": "Serat 25–30 g/hari: jagung, buncis, kacang, brokoli"
   },
-  {
-   "id": "e2",
-   "teks": "Minum air 6–8 gelas sehari",
+  "gh-minum-cukup": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "detail": "Minum air 6–8 gelas sehari"
   },
-  {
-   "id": "e3",
-   "teks": "Jangan menahan BAB, hindari mengedan dan duduk lama di toilet",
+  "gh-bab": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "detail": "Jangan menahan BAB, hindari mengedan dan duduk lama di toilet"
   },
-  {
-   "id": "e4",
-   "teks": "Rendam duduk air hangat 10–15 menit, 2–3x/hari",
+  "rawat-rendam": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
-   ]
+   ],
+   "detail": "Rendam duduk air hangat 10–15 menit, 2–3x/hari"
   },
-  {
-   "id": "e5",
-   "teks": "Wasir karena sering duduk di lantai dingin",
-   "kunci": false,
-   "jenis": "mitos",
+  "m-duduk-dingin": {
+   "nilai": "salah",
    "alasan": "Penyebab utamanya konstipasi, mengedan, dan duduk lama di toilet."
   },
-  {
-   "id": "e6",
-   "teks": "Wasir pasti harus dioperasi",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-pasti-operasi": {
+   "nilai": "salah",
    "alasan": "Derajat 1 ditangani dengan obat dan perubahan gaya hidup."
   },
-  {
-   "id": "e7",
-   "teks": "Berhenti bekerja kantor dan tirah baring",
-   "kunci": false,
-   "jenis": "berlebihan",
+  "b-berhenti-kerja": {
+   "nilai": "berlebihan",
    "alasan": "Cukup sering berdiri dan bergerak; tidak perlu berhenti bekerja."
   }
- ],
- "disposisi": {
-  "benar": "kontrol",
-  "alasanOpsi": [
+ },
+ "diagnosis": {
+  "final": "hemoroid",
+  "dd": [
    {
-    "teks": "Rawat jalan: serat, cairan, diosmin, supositoria, rendam duduk; kontrol 2–4 minggu",
-    "benar": true,
-    "jenis": "tepat"
-   },
-   {
-    "teks": "Pulang tanpa obat dan tanpa kontrol",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Perdarahan perlu diterapi dan dievaluasi."
-   },
-   {
-    "teks": "Cukup beli salep di warung",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Perubahan pola makan dan BAB adalah kunci; perdarahan perlu dievaluasi."
-   },
-   {
-    "teks": "Rujuk bedah untuk hemoroidektomi",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Derajat 1 SKDI 4A, terapi medis."
-   },
-   {
-    "teks": "Rawat inap untuk observasi perdarahan",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Perdarahan sedikit, Hb normal."
+    "id": "ca-kolorektal",
+    "alasan": "Tanpa perubahan pola BAB, BB turun, atau anemia; usia 42; sumber perdarahan terlihat di anoskopi."
    }
   ],
+  "penyerta": [],
+  "pengecoh": {
+   "fisura-ani": "Tidak ada robekan atau skin tag pada inspeksi; nyeri fisura hebat dan tajam.",
+   "anemia-defisiensi-besi": "Hb 12,6, MCV 84, tanpa gejala anemia."
+  },
+  "klasifikasi": [
+   {
+    "tanya": "Derajat hemoroid interna?",
+    "opsi": [
+     {
+      "teks": "Derajat 1",
+      "benar": true
+     },
+     {
+      "teks": "Derajat 2",
+      "benar": false,
+      "alasan": "Tidak ada prolaps yang masuk spontan dan tidak teraba pembengkakan."
+     },
+     {
+      "teks": "Derajat 3",
+      "benar": false,
+      "alasan": "Tidak ada prolaps yang perlu dimasukkan dengan jari."
+     },
+     {
+      "teks": "Derajat 4",
+      "benar": false,
+      "alasan": "Tidak ada prolaps menetap."
+     }
+    ]
+   }
+  ]
+ },
+ "disposisi": {
+  "benar": "pulang-kontrol",
   "penjelasan": {
    "pulang": "Tanpa kontrol, keberhasilan terapi dan tanda bahaya tidak terpantau.",
-   "rawat": "Perdarahan ringan dengan Hb normal tidak perlu rawat.",
-   "rujuk": "Hemoroid derajat 1 tuntas di layanan primer (SKDI 4A)."
+   "rawat-inap": "Perdarahan ringan dengan Hb normal tidak perlu rawat.",
+   "rujuk": "Hemoroid derajat 1 tuntas di layanan primer (SKDI 4A).",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
+ "targetWaktu": [],
  "catatan": [
   "Slide PF terpotong setelah derajat 2; pektin kaolin diberi tanda tanya di sumber."
  ]

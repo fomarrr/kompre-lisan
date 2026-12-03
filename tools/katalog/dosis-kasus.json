@@ -56,6 +56,13 @@
    "1 puff tiap 2 jam"
   ]
  },
+ "diosmin": {
+  "dewasa": [
+   "500 mg 2x/hari",
+   "2 g 2x/hari",
+   "500 mg 2x/hari, 3 hari"
+  ]
+ },
  "flukonazol": {
   "dewasa": [
    "1 x 50 mg/hari",
@@ -191,6 +198,12 @@
   "dewasa": [
    "2 x 25 mg",
    "2 x 250 mg"
+  ]
+ },
+ "supp-hemoroid": {
+  "dewasa": [
+   "2 g",
+   "2 g diminum"
   ]
  },
  "tt": {

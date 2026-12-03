@@ -2872,6 +2872,50 @@
    }
   },
   {
+   "id": "diosmin",
+   "golongan": "Gastrointestinal",
+   "nama": "Diosmin-hesperidin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 1.000 mg (4 hari pertama)",
+     "500 mg 2x/hari",
+     "2 g 2x/hari",
+     "500 mg 2x/hari, 3 hari"
+    ]
+   }
+  },
+  {
+   "id": "supp-hemoroid",
+   "golongan": "Gastrointestinal",
+   "nama": "Supositoria antihemoroid",
+   "rute": [
+    "per rektal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 1 supositoria",
+     "2 g",
+     "2 g diminum"
+    ]
+   }
+  },
+  {
+   "id": "psyllium",
+   "golongan": "Gastrointestinal",
+   "nama": "Psyllium (ispaghula husk)",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1–3 x 1 sachet"
+    ]
+   }
+  },
+  {
    "id": "hiosin",
    "golongan": "Gastrointestinal",
    "nama": "Hiosin butilbromida",
@@ -3989,6 +4033,19 @@
    }
   },
   {
+   "id": "lidokain-top",
+   "golongan": "Topikal kulit",
+   "nama": "Lidokain gel/salep topikal",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "Oles 2–3 x sehari"
+    ]
+   }
+  },
+  {
    "id": "kloramfenikol-mata",
    "golongan": "Mata dan THT",
    "nama": "Kloramfenikol tetes mata 0,5%",
@@ -4500,6 +4557,11 @@
    "nama": "Biopsi jaringan di tempat"
   },
   {
+   "id": "pr-rbl",
+   "grup": "Prosedur",
+   "nama": "Ligasi pita karet (rubber band ligation)"
+  },
+  {
    "id": "pr-bidai",
    "grup": "Prosedur",
    "nama": "Pasang bidai/imobilisasi fraktur"
@@ -4653,6 +4715,11 @@
    "id": "nf-tengadah",
    "grup": "Nonfarmakologis",
    "nama": "Kepala ditengadahkan dan berbaring telentang"
+  },
+  {
+   "id": "nf-rendam",
+   "grup": "Nonfarmakologis",
+   "nama": "Rendam duduk air hangat"
   },
   {
    "id": "nf-alergen",

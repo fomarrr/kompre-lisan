@@ -71,6 +71,7 @@ ab-perkusi | Perkusi | Perkusi abdomen, shifting dullness | Timpani, shifting du
 ab-mcburney | Tanda apendisitis | Periksa McBurney, Rovsing, psoas, obturator | McBurney, Rovsing, psoas, dan obturator negatif.
 ab-murphy | Murphy | Periksa tanda Murphy | Murphy negatif.
 ab-rt | Colok dubur | Lakukan colok dubur | Tonus sfingter baik, mukosa licin, ampula tidak kolaps, tidak ada darah atau lendir pada sarung tangan. ;; Tidak dilakukan rutin pada anak. ;; Tidak dilakukan rutin pada bayi.
+ab-anus | Inspeksi anus | Inspeksi regio perianal | Tidak tampak benjolan, fisura, atau skin tag.
 == Genitalia
 gn-eksterna | Genitalia eksterna | Periksa genitalia eksterna | Tidak ada kelainan, tidak ada duh atau lesi.
 gn-inguinal | Inguinal | Periksa inguinal (hernia, KGB) | Tidak ada benjolan, tidak teraba pembesaran KGB.

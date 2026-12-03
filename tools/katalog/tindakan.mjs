@@ -227,6 +227,9 @@ loperamid | Loperamid | PO | 4 mg lalu 2 mg tiap BAB cair (maks 16 mg)
 attapulgit | Attapulgit | PO | 2 tablet tiap BAB cair
 laktulosa | Laktulosa | PO | 3 x 15 mL; 3 x 30 mL | 1 mL/kg/hari
 bisakodil | Bisakodil | PO, rektal | 1 x 5–10 mg PO; 10 mg supositoria | 5 mg supositoria
+diosmin | Diosmin-hesperidin | PO | 3 x 1.000 mg (4 hari pertama)
+supp-hemoroid | Supositoria antihemoroid | per rektal | 2 x 1 supositoria
+psyllium | Psyllium (ispaghula husk) | PO | 1–3 x 1 sachet
 hiosin | Hiosin butilbromida | PO, IV | 3 x 10 mg; 20 mg IV | 0,3–0,6 mg/kg/kali
 ursodeoksikolat | Asam ursodeoksikolat | PO | 2 x 250 mg; 3 x 250 mg | 10–15 mg/kg/hari
 oktreotid | Oktreotid | IV | 50 mcg IV bolus lalu 50 mcg/jam
@@ -304,6 +307,7 @@ silversulfadiazin | Silver sulfadiazin 1% krim | topikal | 1–2 x oles pada luk
 podofilin | Podofilin 25% | topikal | oles lesi, cuci 4 jam kemudian, ulang tiap minggu
 tca | Asam trikloroasetat 80–90% | topikal | oles lesi tiap minggu
 asamsalisilat | Asam salisilat 2% salep | topikal | 2 x oles
+lidokain-top | Lidokain gel/salep topikal | topikal | Oles 2–3 x sehari
 == Mata dan THT
 kloramfenikol-mata | Kloramfenikol tetes mata 0,5% | tetes mata | 4–6 x 1 tetes; 1 tetes tiap 2 jam
 levofloksasin-mata | Levofloksasin tetes mata 0,5% | tetes mata | 4 x 1 tetes; 1 tetes tiap 2 jam
@@ -354,6 +358,7 @@ pr-tampon | Tampon hidung anterior
 pr-tampon-post | Tampon posterior (Bellocq)
 pr-epistaksis | Duduk condong ke depan, tekan cuping hidung 10 menit
 pr-biopsi | Biopsi jaringan di tempat
+pr-rbl | Ligasi pita karet (rubber band ligation)
 pr-bidai | Pasang bidai/imobilisasi fraktur
 pr-reposisi | Reposisi dislokasi
 pr-rawatluka | Rawat luka dan cuci luka
@@ -386,6 +391,7 @@ nf-urut | Pijat/urut keras di area nyeri
 nf-torniket | Rotating tourniquet di keempat tungkai
 nf-douching | Bilas vagina dengan antiseptik atau sabun sirih
 nf-tengadah | Kepala ditengadahkan dan berbaring telentang
+nf-rendam | Rendam duduk air hangat
 nf-alergen | Hindari dan eliminasi alergen
 == Evaluasi dan skrining
 ev-td-ulang | Ukur ulang TD pada kunjungan berikutnya

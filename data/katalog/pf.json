@@ -486,6 +486,13 @@
   }
  },
  {
+  "id": "ab-anus",
+  "grup": "Abdomen",
+  "label": "Inspeksi anus",
+  "aksi": "Inspeksi regio perianal",
+  "temuan": "Tidak tampak benjolan, fisura, atau skin tag."
+ },
+ {
   "id": "gn-eksterna",
   "grup": "Genitalia",
   "label": "Genitalia eksterna",
