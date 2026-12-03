@@ -157,3 +157,8 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Perdarahan merah segar sedikit dibuat ada agar diosmin-hesperidin (slide: untuk perdarahan) menjadi tindakan benar.
 - ⚠ Anoskopi dikerjakan di puskesmas (jam 3, 7, 11) buatan AI; kolonoskopi kunci tetapi tidak dilakukan karena tanpa tanda bahaya.
 - ⚠ Ketorolak sebagai berbahaya berdasarkan "hindari NSAID" di slide; pektin kaolin (bertanda tanya di slide) netral/usang.
+
+### k18: apendisitis akut, IGD puskesmas (akut)
+- ⚠ Regimen pertama slide (tramadol 3 x 50 mg, parasetamol, seftriakson 2 g dosis tunggal) dipakai sebagai kunci; ketorolak 30 mg (slide lain) netral.
+- ⚠ Pencahar dan "pulang dengan analgetik" sebagai berbahaya (slide: jangan pulang walau nyeri berkurang).
+- ⚠ Leukosit 16.200, USG apendiks 9 mm, status "perforasi" bila tidak dirujuk 180 menit: buatan AI.
