@@ -221,3 +221,11 @@ test("mergeState membawa hitungan sync per perangkat, tidak terhapus oleh reset"
   assert.deepEqual(m, mergeState(b, a));
   assert.deepEqual(normState({ v: 1, sync: { x: { d: 5 }, y: { d: "2026-12-03", n: 1, t: 1 } } }).sync, { y: { d: "2026-12-03", n: 1, t: 1 } });
 });
+
+test("progresBerubah: write counters from sync are not progress", () => {
+  const a = normState({ v: 1, srs: { c1: { due: 5, t: 1 } } });
+  const b = KL.bumpSync(a, "dev1", 20000, 123);
+  assert.equal(KL.progresBerubah(a, b), false);
+  const c = { ...b, srs: { ...b.srs, c2: { due: 9, t: 2 } } };
+  assert.equal(KL.progresBerubah(a, c), true);
+});

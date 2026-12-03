@@ -913,6 +913,13 @@
   const SYNC_TIERS = [[30, 20e3], [60, 120e3], [85, 600e3]]; // [writes so far, min gap ms]
   const utcDay = (now) => new Date(now).toISOString().slice(0, 10);
   const syncTotal = (s, day) => Object.values((s && s.sync) || {}).reduce((a, v) => a + (v.d === day ? v.n : 0), 0);
+  // True when two states differ in real progress; the per-device write counters (sync) do not count
+  const kanonik = (v) => Array.isArray(v) ? "[" + v.map(kanonik).join(",") + "]"
+    : v && typeof v === "object" ? "{" + Object.keys(v).sort().map((k) => JSON.stringify(k) + ":" + kanonik(v[k])).join(",") + "}" : JSON.stringify(v);
+  function progresBerubah(a, b) {
+    const tanpaSync = (x) => { const { sync, ...rest } = normState(x); return rest; };
+    return kanonik(tanpaSync(a)) !== kanonik(tanpaSync(b));
+  }
   function bumpSync(s, dev, day, now) {
     const cur = s.sync && s.sync[dev];
     return { ...s, sync: { ...s.sync, [dev]: { d: day, n: (cur && cur.d === day ? cur.n : 0) + 1, t: now } } };
@@ -1030,7 +1037,7 @@
     bukaSegmen, cekSegmen, sudahCek, statusSegmen, belumDikerjakan, nilaiSegmen, ringkasVignette,
     emptyState, normState, mergeState, bersihkanProgres, jalankanMigrasi,
     hitungJatuhTempo, BIAYA_PASIEN, mulaiPasien, aksiPasien, majuJam, evaluasiStatus, vitalPasien, statusPasien, hasilPP, sisaHasilBerikutnya, cocokDiagnosis, skorPasien, labBertentangan, cekPasien, cekJumlahPasien, BATAS_PASIEN, GRUP_TINDAKAN, TIPE_PENGECOH, JEBAKAN_DOSIS, JENIS_PENGECOH_DIAG, opsiDiagnosis, teksOpsi, createStore, dayKey, encodeTransfer, decodeTransfer,
-    utcDay, syncTotal, bumpSync, syncPlan,
+    utcDay, syncTotal, bumpSync, syncPlan, progresBerubah,
     createDictation,
   };
 });

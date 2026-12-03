@@ -342,7 +342,7 @@
       belajarQ = v; drawList();
     });
     $("#stase", el).addEventListener("change", (e) => { belajarStase = e.target.value; drawList(); });
-    if (kasus) renderKasus($("#detail", el), kasus);
+    if (kasus) renderKasus($("#detail", el), kasus, true);
     else if (id) $("#detail", el).innerHTML = '<div class="err" role="alert">Kasus tidak ditemukan. <a href="#/belajar">Kembali ke daftar kasus</a></div>';
   }
 
@@ -364,7 +364,7 @@
     hafalCustom = null; hq = antreKasus(id); hShow = false; hDone = 0; hafBalik = "#/belajar/" + id;
     go("#/hafalan/sesi");
   }
-  function renderKasus(el, kasus) {
+  function renderKasus(el, kasus, awal) {
     const bag = KL.bagianTampil(kasus, tambahanOn());
     const st = belajarOf(kasus.id);
     el.innerHTML = `
@@ -397,7 +397,7 @@
     $("#bukaSemua", el).addEventListener("click", () => { setBelajar(kasus.id, (s) => bag.forEach((b) => bukaBagian(s, b))); renderKasus(el, kasus); });
     $("#tutupSemua", el).addEventListener("click", () => { setBelajar(kasus.id, (s) => (s.buka = {})); renderKasus(el, kasus); });
     if (SLIDES) $("#slideBtn", el).addEventListener("click", () => openSlides(kasus));
-    if (window.innerWidth < 1000) window.scrollTo(0, 0);
+    if (awal && window.innerWidth < 1000) window.scrollTo(0, 0); // only when the case is first opened
   }
   function refreshListDots() {
     $$("#list .item").forEach((a) => {
@@ -1506,7 +1506,11 @@
         if (plan.ok) merged = KL.bumpSync(merged, psyncDev, day, t);
         else blocked = KL.syncPlan(total, t - (psyncCfg.lastPut || 0), "change");
       }
-      if (canon(merged) !== canon(local)) { psyncApplying = true; S = merged; store.save(S); psyncApplying = false; if (route.view !== "ujian") render(); }
+      if (canon(merged) !== canon(local)) {
+        psyncApplying = true; S = merged; store.save(S); psyncApplying = false;
+        // Re-render only for progress from another device (not our own write counters), and keep the scroll position
+        if (KL.progresBerubah(local, merged) && route.view !== "ujian" && route.view !== "pasien-sesi") { const y = window.scrollY; render(); window.scrollTo(0, y); }
+      }
       if (needPut && !blocked) {
         const { body, enc } = await gz(JSON.stringify(merged));
         const p = await psyncFetch("PUT", body, enc, reason === "hide");
