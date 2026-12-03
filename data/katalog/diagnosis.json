@@ -523,6 +523,15 @@
   ]
  },
  {
+  "id": "ome",
+  "grup": "THT",
+  "nama": "Otitis media efusi",
+  "sinonim": [
+   "OME",
+   "otitis media serosa"
+  ]
+ },
+ {
   "id": "omsk",
   "grup": "THT",
   "nama": "Otitis media supuratif kronik",
@@ -549,6 +558,18 @@
   "id": "rinitis-alergi",
   "grup": "THT",
   "nama": "Rinitis alergi",
+  "sinonim": []
+ },
+ {
+  "id": "rinitis-vasomotor",
+  "grup": "THT",
+  "nama": "Rinitis vasomotor",
+  "sinonim": []
+ },
+ {
+  "id": "hipertrofi-adenoid",
+  "grup": "THT",
+  "nama": "Hipertrofi adenoid",
   "sinonim": []
  },
  {

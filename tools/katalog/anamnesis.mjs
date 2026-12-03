@@ -41,6 +41,7 @@ th-suara | Suara serak | Tanyakan suara serak | Tidak, Dok.
 th-sariawan | Bercak mulut | Tanyakan sariawan atau bercak putih di mulut | Tidak ada, Dok.
 th-tinitus | Telinga berdenging | Tanyakan telinga berdenging | Tidak, Dok.
 th-vertigo | Pusing berputar | Tanyakan pusing berputar | Tidak, Dok.
+th-sinus | Nyeri wajah/sinus | Tanyakan nyeri wajah, ingus kental, penciuman | Tidak ada, Dok.
 == Kardiovaskular
 kv-nyeridada | Nyeri dada | Tanyakan nyeri dada | Tidak ada nyeri dada, Dok.
 kv-berdebar | Berdebar | Tanyakan dada berdebar | Tidak, Dok.

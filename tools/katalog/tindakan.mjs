@@ -232,6 +232,8 @@ oktreotid | Oktreotid | IV | 50 mcg IV bolus lalu 50 mcg/jam
 == Alergi dan kortikosteroid
 ctm | Klorfeniramin maleat (CTM) | PO | 3 x 4 mg | 0,35 mg/kg/hari dibagi 3–4
 cetirizin | Cetirizin | PO | 1 x 10 mg | 2 x 2,5 mg (2–6 tahun); 1 x 10 mg (≥ 12 tahun)
+pseudoefedrin | Pseudoefedrin | PO | 3 x 60 mg; 3 x 120 mg
+triamsinolon-im | Triamsinolon injeksi IM | IM | 40 mg IM tiap bulan
 loratadin | Loratadin | PO | 1 x 10 mg | 1 x 5 mg (2–12 tahun, < 30 kg)
 difenhidramin | Difenhidramin | IV, IM | 10–20 mg IV/IM; 50 mg IV | 1 mg/kg IV/IM
 deksametason | Deksametason | IV, IM, PO | 5 mg IV; 10 mg IV; 3 x 0,5 mg PO; 2 x 6 mg IM 2 hari (pematangan paru) | 0,15–0,6 mg/kg IV; 0,6 mg/kg PO dosis tunggal (croup)
@@ -357,6 +359,7 @@ pr-manualplasenta | Manual plasenta
 pr-terminasi | Terminasi kehamilan (induksi)
 pr-akdr | Pemasangan AKDR
 pr-kuret | Kuretase/aspirasi vakum manual (AVM)
+pr-imunoterapi | Imunoterapi alergen subkutan
 pr-injeksi-ia | Injeksi kortikosteroid intraartikular
 == Nonfarmakologis
 nf-gizi | Terapi gizi medis (diet sesuai kebutuhan kalori)
@@ -375,6 +378,7 @@ nf-alatbantu | Alat bantu jalan dan pelindung sendi
 nf-urut | Pijat/urut keras di area nyeri
 nf-torniket | Rotating tourniquet di keempat tungkai
 nf-douching | Bilas vagina dengan antiseptik atau sabun sirih
+nf-alergen | Hindari dan eliminasi alergen
 == Evaluasi dan skrining
 ev-td-ulang | Ukur ulang TD pada kunjungan berikutnya
 ev-skor-kv | Hitung skor risiko kardiovaskular (Framingham/SCORE)
@@ -386,6 +390,7 @@ ev-tes-pasangan | Tawarkan konseling dan tes untuk pasangan
 ev-nyeri | Evaluasi nyeri dan fungsi saat kontrol
 ev-anc | Jadwalkan kontrol ANC sesuai usia kehamilan
 ev-syarat-mg | Cek syarat MgSO4 (refleks patela, urin, siapkan Ca glukonas)
+ev-kontrol | Jadwalkan kontrol untuk evaluasi respons terapi
 `;
 
 export default { stabilisasi: bangun(STABIL, "grup"), obat: bangun(OBAT, "golongan"), prosedur: bangun(PROSEDUR, "grup") };

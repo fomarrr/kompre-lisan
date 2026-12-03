@@ -291,6 +291,13 @@
   }
  },
  {
+  "id": "th-sinus",
+  "grup": "THT",
+  "label": "Nyeri tekan sinus",
+  "aksi": "Tekan sinus maksila dan frontal",
+  "temuan": "Tidak ada nyeri tekan sinus."
+ },
+ {
   "id": "lh-kgb",
   "grup": "Leher",
   "label": "KGB leher",

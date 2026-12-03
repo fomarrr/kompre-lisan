@@ -42,6 +42,7 @@ th-hidung | Hidung | Periksa hidung | Tidak ada sekret, konka tidak hiperemis, s
 th-faring | Faring | Periksa faring | Faring tidak hiperemis, tidak ada eksudat.
 th-tonsil | Tonsil | Periksa tonsil | Tonsil T1–T1, tidak hiperemis, kripta tidak melebar.
 th-garpu | Tes garpu tala | Lakukan tes Rinne, Weber, Schwabach | Rinne positif kedua telinga, Weber tidak ada lateralisasi, Schwabach sama dengan pemeriksa. ;; Rinne positif, Weber tidak lateralisasi. ;; Tidak dilakukan pada bayi.
+th-sinus | Nyeri tekan sinus | Tekan sinus maksila dan frontal | Tidak ada nyeri tekan sinus.
 == Leher
 lh-kgb | KGB leher | Raba kelenjar getah bening | Tidak teraba pembesaran KGB.
 lh-tiroid | Tiroid | Periksa tiroid | Tiroid tidak membesar, tidak ada nodul.

@@ -1159,6 +1159,34 @@
   "rujukan": "TSH 0,4–4,0 mIU/L; FT4 0,8–1,8 ng/dL"
  },
  {
+  "id": "ige",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "IgE total serum",
+  "waktuMenit": 1440,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "IgE total 60 IU/mL",
+  "rujukan": "< 100 IU/mL (dewasa)"
+ },
+ {
+  "id": "skin-prick",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "Skin prick test",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Negatif terhadap alergen yang diuji.",
+  "rujukan": ""
+ },
+ {
   "id": "besi",
   "grup": "Lab lain",
   "sub": "Hormon dan imunologi",
@@ -1610,6 +1638,20 @@
    "igd": true
   },
   "normal": "Parenkim paru dan mediastinum normal.",
+  "rujukan": ""
+ },
+ {
+  "id": "ct-sinus",
+  "grup": "Pencitraan",
+  "sub": "CT dan MRI",
+  "label": "CT scan sinus paranasal",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Sinus paranasal lusen, kompleks ostiomeatal terbuka.",
   "rujukan": ""
  },
  {

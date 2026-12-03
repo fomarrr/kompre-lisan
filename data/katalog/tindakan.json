@@ -2931,7 +2931,36 @@
     ],
     "anak": [
      "2 x 2,5 mg (2–6 tahun)",
-     "1 x 10 mg (≥ 12 tahun)"
+     "1 x 10 mg (≥ 12 tahun)",
+     "1 x 10 mg",
+     "3 x 10 mg"
+    ]
+   }
+  },
+  {
+   "id": "pseudoefedrin",
+   "golongan": "Alergi dan kortikosteroid",
+   "nama": "Pseudoefedrin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 60 mg",
+     "3 x 120 mg"
+    ]
+   }
+  },
+  {
+   "id": "triamsinolon-im",
+   "golongan": "Alergi dan kortikosteroid",
+   "nama": "Triamsinolon injeksi IM",
+   "rute": [
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "40 mg IM tiap bulan"
     ]
    }
   },
@@ -4083,6 +4112,10 @@
    "dosis": {
     "dewasa": [
      "1 x 2 semprot tiap lubang"
+    ],
+    "anak": [
+     "1 x 2 puff",
+     "2 puff tiap 2 jam"
     ]
    }
   },
@@ -4441,6 +4474,11 @@
    "nama": "Kuretase/aspirasi vakum manual (AVM)"
   },
   {
+   "id": "pr-imunoterapi",
+   "grup": "Prosedur",
+   "nama": "Imunoterapi alergen subkutan"
+  },
+  {
    "id": "pr-injeksi-ia",
    "grup": "Prosedur",
    "nama": "Injeksi kortikosteroid intraartikular"
@@ -4526,6 +4564,11 @@
    "nama": "Bilas vagina dengan antiseptik atau sabun sirih"
   },
   {
+   "id": "nf-alergen",
+   "grup": "Nonfarmakologis",
+   "nama": "Hindari dan eliminasi alergen"
+  },
+  {
    "id": "ev-td-ulang",
    "grup": "Evaluasi dan skrining",
    "nama": "Ukur ulang TD pada kunjungan berikutnya"
@@ -4574,6 +4617,11 @@
    "id": "ev-syarat-mg",
    "grup": "Evaluasi dan skrining",
    "nama": "Cek syarat MgSO4 (refleks patela, urin, siapkan Ca glukonas)"
+  },
+  {
+   "id": "ev-kontrol",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Jadwalkan kontrol untuk evaluasi respons terapi"
   }
  ]
 }

@@ -254,6 +254,13 @@
   "jawab": "Tidak, Dok."
  },
  {
+  "id": "th-sinus",
+  "grup": "THT",
+  "label": "Nyeri wajah/sinus",
+  "aksi": "Tanyakan nyeri wajah, ingus kental, penciuman",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
   "id": "kv-nyeridada",
   "grup": "Kardiovaskular",
   "label": "Nyeri dada",

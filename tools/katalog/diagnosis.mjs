@@ -71,10 +71,13 @@ difteri | Difteri |
 laringitis | Laringitis akut |
 otitis-eksterna | Otitis eksterna |
 oma | Otitis media akut | OMA
+ome | Otitis media efusi | OME; otitis media serosa
 omsk | Otitis media supuratif kronik | OMSK; congek
 serumen | Serumen prop | kotoran telinga
 benda-asing-telinga | Benda asing di telinga atau hidung |
 rinitis-alergi | Rinitis alergi |
+rinitis-vasomotor | Rinitis vasomotor |
+hipertrofi-adenoid | Hipertrofi adenoid |
 rinosinusitis | Rinosinusitis akut | sinusitis
 epistaksis | Epistaksis | mimisan
 npc | Karsinoma nasofaring | KNF; kanker nasofaring
