@@ -860,6 +860,20 @@
   "temuan": "Gerak aktif dan pasif penuh, tidak nyeri."
  },
  {
+  "id": "lb-derajat",
+  "grup": "Status lokalis",
+  "label": "Derajat luka bakar",
+  "aksi": "Nilai kedalaman luka bakar (warna, bula, nyeri, CRT)",
+  "temuan": "Tidak ada luka bakar."
+ },
+ {
+  "id": "lb-luas",
+  "grup": "Status lokalis",
+  "label": "Luas luka bakar",
+  "aksi": "Hitung luas luka bakar (rule of nines/telapak tangan)",
+  "temuan": "Tidak ada luka bakar."
+ },
+ {
   "id": "ob-leopold",
   "grup": "Obstetri",
   "label": "Leopold",

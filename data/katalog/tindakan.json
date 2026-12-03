@@ -205,7 +205,11 @@
     "anak": [
      "20 mL/kg bolus",
      "30 mL/kg dalam 1 jam lalu 70 mL/kg dalam 5 jam (rencana C)",
-     "rumatan sesuai Holliday-Segar"
+     "rumatan sesuai Holliday-Segar",
+     "3–4 ml/kgBB/% luas luka bakar",
+     "1080–1440 mL dibagi rata 24 jam",
+     "Parkland saja tanpa rumatan",
+     "4 mL × 20 kg × 27% = 2160 mL"
     ]
    }
   },
@@ -696,7 +700,9 @@
      "10 mg IV bolus"
     ],
     "anak": [
-     "0,05–0,1 mg/kg IV"
+     "0,05–0,1 mg/kg",
+     "10 mg IV bolus",
+     "0,5–1 mg/kg IV"
     ]
    }
   },
@@ -5003,6 +5009,21 @@
    "nama": "Cuci luka dengan sabun di air mengalir 15 menit"
   },
   {
+   "id": "pr-dinginkan",
+   "grup": "Prosedur",
+   "nama": "Dinginkan luka bakar dengan air mengalir suhu ruang 20 menit"
+  },
+  {
+   "id": "pr-balut-lb",
+   "grup": "Prosedur",
+   "nama": "Tutup luka bakar dengan tulle/kasa lembap atau foam dressing"
+  },
+  {
+   "id": "pr-eskarotomi",
+   "grup": "Prosedur",
+   "nama": "Eskarotomi"
+  },
+  {
    "id": "pr-persalinan",
    "grup": "Prosedur",
    "nama": "Pertolongan persalinan normal (APN)"
@@ -5186,6 +5207,21 @@
    "id": "nf-kopi",
    "grup": "Nonfarmakologis",
    "nama": "Taburkan bubuk kopi pada luka"
+  },
+  {
+   "id": "nf-es",
+   "grup": "Nonfarmakologis",
+   "nama": "Tempel es batu langsung di luka"
+  },
+  {
+   "id": "nf-oles-pasta",
+   "grup": "Nonfarmakologis",
+   "nama": "Oles pasta gigi, mentega, atau kecap pada luka"
+  },
+  {
+   "id": "nf-pecah-bula",
+   "grup": "Nonfarmakologis",
+   "nama": "Pecahkan dan kupas semua bula"
   },
   {
    "id": "nf-stop-steroid",

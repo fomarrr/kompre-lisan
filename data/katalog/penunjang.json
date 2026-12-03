@@ -1605,6 +1605,20 @@
   "rujukan": "Normal"
  },
  {
+  "id": "foto-trauma",
+  "grup": "Pencitraan",
+  "sub": "Rontgen",
+  "label": "Foto servikal, toraks, panggul (serial trauma)",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak tampak fraktur atau kelainan.",
+  "rujukan": "Normal"
+ },
+ {
   "id": "bno",
   "grup": "Pencitraan",
   "sub": "Rontgen",

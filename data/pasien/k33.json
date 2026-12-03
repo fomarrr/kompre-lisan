@@ -1,67 +1,74 @@
 {
  "id": "k33",
+ "format": 2,
  "setting": "puskesmas",
  "akut": true,
  "keterangan": "Puskesmas rawat inap; oksigen, infus, kateter, NGT, lab dasar tersedia; tidak ada AGD, rontgen, atau unit luka bakar (rujuk ke RS dengan unit luka bakar).",
- "identitas": "An. B, laki-laki 6 tahun, BB 20 kg, diantar ayah",
+ "laporanAwal": {
+  "sumber": "Pendaftaran puskesmas",
+  "teks": "Seorang pasien datang setelah cedera saat atraksi menyemburkan api. Kulit tampak kemerahan dengan lepuh. Lakukan pendekatan dan tata laksana."
+ },
+ "identitas": {
+  "nama": "An. B",
+  "umur": 6,
+  "jk": "L",
+  "pekerjaan": "BB 20 kg"
+ },
  "keluhan": "Tersambar api saat menonton atraksi semburan api 30 menit lalu",
  "pembuka": "Dok, anak saya kena semburan api waktu nonton atraksi. Perut dan tangannya melepuh, nangis terus.",
- "anamnesis": [
-  {
-   "id": "a-ample",
-   "label": "AMPLE",
-   "aksi": "Tanyakan AMPLE",
-   "grup": "Riwayat trauma",
-   "tanya": "Ada alergi? Minum obat? Penyakit sebelumnya? Makan terakhir? Bagaimana kejadiannya?",
+ "anamnesis": {
+  "ob-alergi": {
    "jawab": "Tidak ada alergi, obat, atau penyakit. Makan siang 2 jam lalu. Berdiri paling depan, semburan api kena perut dan lengan kanan, kausnya sempat terbakar.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-paparan",
-   "label": "Paparan api",
-   "aksi": "Tanyakan detail paparan",
-   "grup": "Paparan",
-   "tanya": "Berapa lama terbakar? Bahan bakar apa? Di ruang tertutup? Pertolongan pertama apa yang sudah diberikan?",
-   "jawab": "Beberapa detik, langsung dipadamkan dengan kain. Bahan bakar minyak tanah, di lapangan terbuka. Lukanya diolesi pasta gigi di jalan.",
+  "ob-rutin": {
+   "jawab": "Tidak ada alergi, obat, atau penyakit. Makan siang 2 jam lalu. Berdiri paling depan, semburan api kena perut dan lengan kanan, kausnya sempat terbakar.",
    "kunci": true,
    "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  "ku-kronologi": {
+   "jawab": "Tidak ada alergi, obat, atau penyakit. Makan siang 2 jam lalu. Berdiri paling depan, semburan api kena perut dan lengan kanan, kausnya sempat terbakar. Beberapa detik, langsung dipadamkan dengan kain. Bahan bakar minyak tanah, di lapangan terbuka. Lukanya diolesi pasta gigi di jalan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1",
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-anak",
-   "label": "Riwayat anak",
-   "aksi": "Tanyakan riwayat anak",
-   "grup": "Riwayat anak",
-   "tanya": "Riwayat kehamilan, lahir, tumbuh kembang, imunisasi?",
+  "og-kelahiran": {
    "jawab": "Lahir cukup bulan normal, tumbuh kembang sesuai usia, imunisasi lengkap termasuk DPT booster.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-napas",
-   "label": "Gejala napas",
-   "aksi": "Tanyakan sesak dan suara serak",
-   "grup": "Inhalasi",
-   "tanya": "Ada batuk, suara serak, sesak, dahak hitam?",
-   "jawab": "Tidak ada.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Menyingkirkan trauma inhalasi; sebagian sudah dinilai di primary survey."
+  "tk-motorik": {
+   "jawab": "Lahir cukup bulan normal, tumbuh kembang sesuai usia, imunisasi lengkap termasuk DPT booster.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "im-dasar": {
+   "jawab": "Lahir cukup bulan normal, tumbuh kembang sesuai usia, imunisasi lengkap termasuk DPT booster.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "th-suara": {
+   "jawab": "Tidak ada."
+  },
+  "rs-sesak": {
+   "jawab": "Tidak ada."
   }
- ],
- "pf": [
-  {
-   "id": "f-airway",
-   "label": "Airway",
-   "aksi": "Nilai airway dan tanda inhalasi",
-   "grup": "Primary survey",
-   "nama": "Luka bakar wajah, bulu hidung, edema mukosa, suara serak, stridor",
+ },
+ "pf": {
+  "ku-airway": {
    "temuan": "Menangis kuat, suara jernih. Wajah, alis, bulu hidung utuh; mukosa mulut normal; tidak ada stridor.",
    "kunci": true,
    "segmen": [
@@ -73,12 +80,7 @@
     }
    ]
   },
-  {
-   "id": "f-breath",
-   "label": "Breathing",
-   "aksi": "Nilai pernapasan",
-   "grup": "Primary survey",
-   "nama": "Usaha napas, otot bantu, eskar dada, saturasi",
+  "ku-breathing": {
    "temuan": "Napas 28x/menit, tanpa retraksi, tanpa eskar melingkar dada, SpO2 99%, kulit tidak merah cherry.",
    "kunci": true,
    "segmen": [
@@ -90,12 +92,7 @@
     }
    ]
   },
-  {
-   "id": "f-circ",
-   "label": "Circulation",
-   "aksi": "Nilai sirkulasi",
-   "grup": "Primary survey",
-   "nama": "TD, nadi, CRT, eskar ekstremitas, perdarahan lain",
+  "ku-circulation": {
    "temuan": "TD 100/65, nadi 130x, CRT < 2 detik, akral hangat, tanpa eskar melingkar lengan, tidak ada perdarahan lain.",
    "kunci": true,
    "segmen": [
@@ -107,24 +104,21 @@
     }
    ]
   },
-  {
-   "id": "f-dis",
-   "label": "Disability",
-   "aksi": "Nilai kesadaran dan pupil",
-   "grup": "Primary survey",
-   "nama": "GCS/AVPU, pupil",
+  "ku-gcs": {
    "temuan": "Alert, GCS 15, pupil isokor refleks cahaya +.",
    "kunci": true,
    "segmen": [
     "primary/c4"
    ]
   },
-  {
-   "id": "f-expo",
-   "label": "Exposure",
-   "aksi": "Lepas pakaian dan nilai seluruh tubuh",
-   "grup": "Primary survey",
-   "nama": "Lepas pakaian/aksesoris, sisi posterior, jaga hangat",
+  "mt-pupil": {
+   "temuan": "Alert, GCS 15, pupil isokor refleks cahaya +.",
+   "kunci": true,
+   "segmen": [
+    "primary/c4"
+   ]
+  },
+  "sl-lokalis": {
    "temuan": "Kaus sisa terbakar dilepas, pasta gigi dibersihkan. Punggung utuh. Anak diselimuti.",
    "kunci": true,
    "segmen": [
@@ -132,12 +126,7 @@
     "pf/c1"
    ]
   },
-  {
-   "id": "f-derajat",
-   "label": "Derajat luka",
-   "aksi": "Nilai kedalaman luka",
-   "grup": "Lokalis",
-   "nama": "Warna, bula, nyeri, capillary refill",
+  "lb-derajat": {
    "temuan": "Kemerahan muda dengan bula, dasar basah, sangat nyeri, pucat bila ditekan lalu kembali merah.",
    "kunci": true,
    "segmen": [
@@ -150,160 +139,91 @@
     }
    ]
   },
-  {
-   "id": "f-luas",
-   "label": "Luas luka",
-   "aksi": "Hitung luas luka",
-   "grup": "Lokalis",
-   "nama": "Rule of nines anak",
-   "temuan": "Seluruh lengan kanan (9%) dan separuh badan depan (9%): 18% TBSA.",
+  "lb-luas": {
+   "temuan": "Seluruh lengan kanan (9%) dan separuh badan depan (9%): 18% TBSA. Derajat II 15–25% tanpa wajah, tangan, kaki, atau genital.",
    "kunci": true,
    "segmen": [
     "pf/c4",
-    "pf/c5"
+    "pf/c5",
+    "pf/c6"
    ],
    "gambar": [
     {
      "src": "img/k33/p542.jpg"
     }
    ]
-  },
-  {
-   "id": "f-berat",
-   "label": "Kategori berat",
-   "aksi": "Tentukan kategori berat",
-   "grup": "Lokalis",
-   "nama": "Ringan, sedang, berat",
-   "temuan": "Derajat II 15–25% tanpa wajah, tangan, kaki, atau genital.",
-   "kunci": true,
-   "segmen": [
-    "pf/c6"
-   ]
   }
- ],
- "pp": [
-  {
-   "id": "darah",
-   "label": "Lab darah",
-   "aksi": "Periksa darah",
-   "grup": "Lab",
-   "tes": "DPL, elektrolit (AGD, laktat di RS rujukan)",
-   "tersedia": true,
-   "waktuMenit": 45,
+ },
+ "penunjang": {
+  "dpl": {
    "hasil": "Hb 13,9, Ht 42%, leukosit 12.800; Na 137, K 4,1. AGD dan laktat tidak tersedia.",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "ekg",
-   "label": "Monitor, oksimetri",
-   "aksi": "Pasang EKG dan oksimetri",
-   "grup": "Monitor",
-   "tes": "EKG monitor dan pulse oximetry",
-   "tersedia": true,
-   "waktuMenit": 5,
+  "elektrolit": {
+   "hasil": "Hb 13,9, Ht 42%, leukosit 12.800; Na 137, K 4,1. AGD dan laktat tidak tersedia.",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "ekg": {
    "hasil": "Sinus takikardi 130x; SpO2 99%.",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "radio",
-   "label": "Rontgen",
-   "aksi": "Pesan rontgen",
-   "grup": "Pencitraan",
-   "tes": "Servikal, toraks, panggul",
-   "tersedia": false,
-   "waktuMenit": 60,
+  "spo2": {
+   "hasil": "Sinus takikardi 130x; SpO2 99%.",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  "foto-trauma": {
    "hasil": "Tidak tersedia; tidak ada mekanisme trauma tumpul.",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tersedia": false
+  },
+  "hb-poct": {
+   "hasil": "Hb 13,9 g/dL"
   }
- ],
- "tindakan": [
-  {
-   "id": "dinginkan",
-   "label": "Dinginkan luka",
-   "aksi": "Dinginkan dengan air mengalir",
-   "nama": "Dinginkan luka dengan air mengalir suhu ruang 20 menit",
-   "grup": "prosedur",
+ },
+ "tindakan": {
+  "pr-dinginkan": {
    "nilai": "benar",
    "alasan": "Pertolongan pertama luka bakar: air mengalir (slide edukasi); masih dalam 3 jam pertama.",
-   "dosisOpsi": [],
    "respons": "Nyeri sedikit berkurang.",
    "segmen": [
     "edukasi/c1"
    ]
   },
-  {
-   "id": "o2",
-   "label": "Oksigen NRM",
-   "aksi": "Berikan oksigen",
-   "nama": "Oksigen 100% 12–15 L/menit NRM",
-   "grup": "oksigen",
+  "o2-nrm": {
    "nilai": "benar",
    "alasan": "Primary survey luka bakar akibat api (slide B).",
-   "dosisOpsi": [],
    "respons": "SpO2 100%.",
    "segmen": [
     "primary/c2"
    ]
   },
-  {
-   "id": "iv",
-   "label": "IV 2 jalur",
-   "aksi": "Pasang 2 jalur IV",
-   "nama": "Pasang 2 jalur IV besar di kulit sehat, ambil darah",
-   "grup": "cairan",
+  "iv-perifer": {
    "nilai": "benar",
    "alasan": "IV 2 jalur besar di area tidak terbakar (slide C).",
-   "dosisOpsi": [],
    "respons": "Dua jalur terpasang di tangan kiri dan kaki kiri.",
    "segmen": [
     "primary/c3"
    ]
   },
-  {
-   "id": "rl",
-   "label": "RL Parkland",
-   "aksi": "Resusitasi cairan RL",
-   "nama": "Ringer laktat dengan rumus Parkland modifikasi, ditambah rumatan",
-   "grup": "cairan",
+  "cr-rl": {
    "nilai": "benar",
    "alasan": "Luas 18% > 10% pada anak: indikasi resusitasi (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "3–4 ml/kgBB/% luas luka bakar",
-     "benar": true,
-     "label": "3–4 mL × 20 kg × 18% = 1080–1440 mL/24 jam, separuh dalam 8 jam sejak trauma + rumatan 1500 mL/24 jam"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "1080–1440 mL dibagi rata 24 jam",
-     "alasan": "Dihitung per hari lalu dibagi rata 24 jam: separuh pertama terlambat.",
-     "jebakan": "harian-perkali"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "Parkland saja tanpa rumatan",
-     "alasan": "Tanpa cairan rumatan; pada anak rumatan harus ditambahkan.",
-     "jebakan": "dewasa-anak"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "4 mL × 20 kg × 27% = 2160 mL",
-     "alasan": "Memakai luas dewasa (lengan 9 + badan depan 18 = 27%): kelebihan cairan.",
-     "jebakan": "dosis"
-    }
-   ],
+   "dosis": "3–4 ml/kgBB/% luas luka bakar",
    "respons": "Cairan berjalan sesuai hitungan.",
    "segmen": [
     "cairan/c1",
@@ -311,239 +231,160 @@
     "cairan/c7"
    ]
   },
-  {
-   "id": "morfin",
-   "label": "Morfin titrasi",
-   "aksi": "Berikan morfin IV",
-   "nama": "Morfin IV titrasi",
-   "grup": "obat",
+  "morfin": {
    "nilai": "benar",
    "alasan": "Analgesia luka bakar (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "0,05–0,1 mg/kg",
-     "benar": true,
-     "label": "0,05–0,1 mg/kg IV (1–2 mg), titrasi"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "10 mg IV bolus",
-     "alasan": "Dosis dewasa pada anak 20 kg: depresi napas.",
-     "jebakan": "dewasa-anak"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "0,5–1 mg/kg IV",
-     "alasan": "Sepuluh kali lipat dosis.",
-     "jebakan": "dosis"
-    }
-   ],
+   "dosis": "0,05–0,1 mg/kg",
    "respons": "Anak berhenti menangis, napas 24x.",
    "segmen": [
     "cairan/c4"
-   ]
+   ],
+   "rute": "IV"
   },
-  {
-   "id": "foley",
-   "label": "Kateter urin",
-   "aksi": "Pasang kateter urin",
-   "nama": "Kateter Foley dan ukur urin tiap jam",
-   "grup": "monitoring",
+  "kt-urin": {
    "nilai": "benar",
    "alasan": "Pantau produksi urin untuk titrasi cairan (slide).",
-   "dosisOpsi": [],
    "respons": "Urin 25 mL/jam (≈ 1 mL/kg/jam).",
    "segmen": [
     "cairan/c3",
     "cairan/c5"
    ]
   },
-  {
-   "id": "ngt",
-   "label": "NGT",
-   "aksi": "Pasang NGT",
-   "nama": "Pasang NGT",
-   "grup": "prosedur",
+  "kt-ngt": {
    "nilai": "benar",
    "alasan": "NGT bila luas > 10% pada anak (slide).",
-   "dosisOpsi": [],
    "respons": "NGT terpasang.",
    "segmen": [
     "cairan/c5"
    ]
   },
-  {
-   "id": "balut",
-   "label": "Balut lembap",
-   "aksi": "Tutup luka dengan balutan",
-   "nama": "Tulle/kasa lembap atau foam dressing",
-   "grup": "prosedur",
+  "pr-balut-lb": {
    "nilai": "benar",
    "alasan": "Derajat IIa–IIb: foam atau tulle/kasa lembap (slide).",
-   "dosisOpsi": [],
    "respons": "Luka tertutup.",
    "segmen": [
     "dressing/c1"
    ]
   },
-  {
-   "id": "hangat",
-   "label": "Jaga hangat",
-   "aksi": "Selimuti anak",
-   "nama": "Selimuti, jaga suhu ruangan hangat",
-   "grup": "monitoring",
+  "ps-hangat": {
    "nilai": "benar",
    "alasan": "Cegah hipotermia (slide E).",
-   "dosisOpsi": [],
    "respons": "Suhu 36,8 °C.",
    "segmen": [
     "primary/c5"
    ]
   },
-  {
-   "id": "rujuk",
-   "label": "Rujuk luka bakar",
-   "aksi": "Rujuk ke unit luka bakar",
-   "nama": "Rujuk ke RS dengan unit luka bakar, didampingi",
-   "grup": "rujukan",
-   "nilai": "benar",
-   "alasan": "Anak > 2 tahun partial thickness > 10% TBSA (slide).",
-   "dosisOpsi": [],
-   "waktu": {
-    "setelah": [
-     "iv",
-     "rl"
-    ],
-    "alasan": "Resusitasi cairan dimulai dahulu sebelum transport."
-   },
-   "respons": "RS rujukan menerima.",
-   "segmen": [
-    "rujuk/c1"
-   ]
-  },
-  {
-   "id": "es",
-   "label": "Kompres es",
-   "aksi": "Kompres es batu",
-   "nama": "Tempel es batu langsung di luka",
-   "grup": "prosedur",
+  "nf-es": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Vasokonstriksi memperdalam luka dan hipotermia pada anak dengan 18% TBSA.",
-   "dosisOpsi": [],
    "respons": "Anak menggigil, suhu 35,2 °C."
   },
-  {
-   "id": "pasta",
-   "label": "Oles pasta gigi",
-   "aksi": "Oles pasta gigi atau mentega",
-   "nama": "Oles pasta gigi/mentega/kecap",
-   "grup": "prosedur",
+  "nf-oles-pasta": {
    "nilai": "salah",
-   "tipe": "usang",
    "alasan": "Mitos; menahan panas dan mencemari luka.",
-   "dosisOpsi": [],
    "respons": "Luka kotor."
   },
-  {
-   "id": "pecah",
-   "label": "Pecahkan bula",
-   "aksi": "Pecahkan semua bula",
-   "nama": "Pecahkan dan kupas semua bula",
-   "grup": "prosedur",
+  "nf-pecah-bula": {
    "nilai": "salah",
-   "tipe": "kontraindikasi",
    "alasan": "Bula utuh melindungi dari infeksi (slide edukasi).",
-   "dosisOpsi": [],
    "respons": "Dasar luka terbuka, makin nyeri."
   },
-  {
-   "id": "ssd",
-   "label": "Silver sulfadiazin",
-   "aksi": "Oles silver sulfadiazin",
-   "nama": "Krim silver sulfadiazin",
-   "grup": "obat",
+  "silversulfadiazin": {
    "nilai": "netral",
-   "tipe": "segolongan",
    "alasan": "Slide memakai SSD untuk derajat III; luka ini IIa.",
-   "dosisOpsi": [],
    "respons": "Krim dioles."
   },
-  {
-   "id": "abprofilaksis",
-   "label": "Antibiotik sistemik",
-   "aksi": "Berikan antibiotik IV",
-   "nama": "Seftriakson IV profilaksis",
-   "grup": "obat",
+  "seftriakson": {
    "nilai": "salah",
-   "tipe": "berlebihan",
    "alasan": "Antibiotik sistemik profilaksis tidak dianjurkan pada luka bakar tanpa infeksi.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "intubasi",
-   "label": "Intubasi",
-   "aksi": "Intubasi profilaksis",
-   "nama": "Intubasi endotrakeal",
-   "grup": "oksigen",
+  "jn-intubasi": {
    "nilai": "salah",
-   "tipe": "berlebihan",
    "alasan": "Tidak ada tanda trauma inhalasi; airway paten.",
-   "dosisOpsi": [],
    "respons": "Anak meronta, SpO2 turun saat percobaan."
   },
-  {
-   "id": "eskarotomi",
-   "label": "Eskarotomi",
-   "aksi": "Lakukan eskarotomi",
-   "nama": "Eskarotomi lengan kanan",
-   "grup": "prosedur",
+  "pr-eskarotomi": {
    "nilai": "salah",
-   "tipe": "berlebihan",
    "alasan": "Hanya pada eskar melingkar derajat III; luka IIa tanpa gangguan perfusi.",
-   "dosisOpsi": [],
    "respons": "Perdarahan dari insisi."
   },
-  {
-   "id": "d5",
-   "label": "Dekstrosa 5%",
-   "aksi": "Resusitasi dengan D5%",
-   "nama": "Resusitasi dengan dekstrosa 5%",
-   "grup": "cairan",
+  "cr-d5": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Resusitasi memakai kristaloid isotonik (RL/Hartmann); D5% hipotonik bila dipakai untuk bolus.",
-   "dosisOpsi": [],
    "respons": "Natrium turun."
   },
-  {
-   "id": "rujukdulu",
-   "label": "Rujuk tanpa infus",
-   "aksi": "Langsung rujuk",
-   "nama": "Langsung rujuk tanpa infus",
-   "grup": "rujukan",
-   "nilai": "salah",
-   "tipe": "waktu",
-   "alasan": "Resusitasi cairan harus dimulai sejak awal; perjalanan memperlambat cairan.",
-   "dosisOpsi": [],
-   "respons": "Tiba di RS takikardi berat dan oliguria."
-  },
-  {
-   "id": "ibuprofen",
-   "label": "Ibuprofen",
-   "aksi": "Berikan ibuprofen",
-   "nama": "Ibuprofen oral",
-   "grup": "obat",
+  "ibuprofen": {
    "nilai": "netral",
-   "tipe": "segolongan",
    "alasan": "Kurang adekuat untuk nyeri luka bakar 18%; slide memakai morfin titrasi.",
-   "dosisOpsi": [],
    "respons": "Masih menangis kesakitan."
+  },
+  "iv-kedua": {
+   "nilai": "benar",
+   "alasan": "Dua jalur IV besar di kulit sehat (slide).",
+   "respons": "Jalur IV kedua terpasang."
   }
- ],
+ },
+ "konsul": {
+  "sp-bplastik": {
+   "nilai": "benar",
+   "cito": true,
+   "alasan": "Anak > 2 tahun partial thickness > 10% TBSA (slide)."
+  }
+ },
+ "edukasi": {
+  "rawat-luka-bakar": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Pertolongan pertama: dinginkan dengan air mengalir, jangan olesi bahan rumah tangga, jangan pecahkan lepuh"
+  },
+  "rawat-luka": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ],
+   "detail": "Jaga balutan tetap bersih, kenali tanda infeksi (demam, bau, nanah), kontrol"
+  },
+  "bahaya-infeksi": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  "kontrol-rutin": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  "gh-diet-gizi": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ],
+   "detail": "Cukupi makan tinggi kalori-protein dan latih gerak lengan agar tidak kaku"
+  },
+  "gh-latih-gerak": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  "m-oles-bahan": {
+   "nilai": "salah",
+   "alasan": "Menahan panas dan mencemari luka."
+  },
+  "m-pecah-lepuh": {
+   "nilai": "salah",
+   "alasan": "Bula utuh melindungi dari infeksi."
+  },
+  "b-tidak-mandi": {
+   "nilai": "berlebihan",
+   "alasan": "Perlu latihan gerak untuk mencegah kontraktur; kebersihan tetap dijaga."
+  }
+ },
  "status": [
   {
    "id": "awal",
@@ -559,22 +400,22 @@
     {
      "ke": "terkendali",
      "dengan": [
-      "iv",
-      "rl",
+      "iv-perifer",
+      "cr-rl",
       "morfin"
      ]
     },
     {
      "ke": "hipotermia",
      "dengan": [
-      "es"
+      "nf-es"
      ]
     },
     {
      "ke": "hipovolemia",
      "menit": 60,
      "tanpa": [
-      "rl"
+      "cr-rl"
      ]
     }
    ]
@@ -593,9 +434,9 @@
     {
      "ke": "terkendali",
      "dengan": [
-      "hangat",
-      "iv",
-      "rl",
+      "ps-hangat",
+      "iv-perifer",
+      "cr-rl",
       "morfin"
      ]
     },
@@ -603,7 +444,7 @@
      "ke": "hipovolemia",
      "menit": 45,
      "tanpa": [
-      "rl"
+      "cr-rl"
      ]
     }
    ]
@@ -622,8 +463,8 @@
     {
      "ke": "terkendali",
      "dengan": [
-      "iv",
-      "rl",
+      "iv-perifer",
+      "cr-rl",
       "morfin"
      ]
     },
@@ -631,7 +472,7 @@
      "ke": "syokberat",
      "menit": 45,
      "tanpa": [
-      "rl"
+      "cr-rl"
      ]
     }
    ]
@@ -664,178 +505,92 @@
   }
  ],
  "diagnosis": {
-  "kerja": "Luka bakar api derajat IIa 18% TBSA pada badan depan dan lengan kanan, kategori sedang",
-  "sinonim": [
-   "Combustio derajat IIa 18% kategori sedang",
-   "Luka bakar api derajat II superfisial 18% TBSA",
-   "Luka bakar partial thickness superfisial 18% TBSA akibat api",
-   "Combustio grade IIa 18% TBSA badan depan dan lengan kanan"
-  ],
+  "final": "luka-bakar",
   "dd": [],
-  "pengecoh": [
-   {
-    "teks": "Luka bakar derajat I 18%",
-    "jenis": "derajat",
-    "alasan": "Ada bula dan dasar basah; derajat I hanya kemerahan kering."
-   },
-   {
-    "teks": "Luka bakar derajat IIb 18%",
-    "jenis": "derajat",
-    "alasan": "Sangat nyeri dan pucat bila ditekan lalu kembali merah; IIb nyeri berkurang dan merah pucat."
-   },
-   {
-    "teks": "Luka bakar derajat III 18%",
-    "jenis": "derajat",
-    "alasan": "Tidak ada eskar putih tanpa sensasi."
-   },
-   {
-    "teks": "Luka bakar derajat IIa 27%",
-    "jenis": "derajat",
-    "alasan": "Salah memakai rule of nines: separuh badan depan 9%, lengan 9%."
-   },
-   {
-    "teks": "Luka bakar kimia",
-    "jenis": "lookalike",
-    "alasan": "Cedera akibat nyala api, bukan kontak langsung bahan kimia."
-   },
-   {
-    "teks": "Staphylococcal scalded skin syndrome",
-    "jenis": "lookalike",
-    "alasan": "Bula muncul mendadak setelah paparan api, tanpa demam atau prodromal."
-   },
-   {
-    "teks": "Trauma inhalasi",
-    "jenis": "komplikasi",
-    "alasan": "Wajah, bulu hidung, suara, dan mukosa normal; di ruang terbuka."
-   },
-   {
-    "teks": "Keracunan CO",
-    "jenis": "komplikasi",
-    "alasan": "Sadar penuh, ruang terbuka, kulit tidak merah cherry."
-   },
-   {
-    "teks": "Syok luka bakar",
-    "jenis": "komplikasi",
-    "alasan": "Belum: TD normal, CRT < 2 detik pada saat datang."
-   },
-   {
-    "teks": "Infeksi luka bakar",
-    "jenis": "komplikasi",
-    "alasan": "Baru 30 menit; tanpa demam atau pus."
-   },
-   {
-    "teks": "Kekerasan pada anak",
-    "jenis": "lain",
-    "alasan": "Mekanisme jelas, saksi banyak, pola sesuai cerita."
-   }
-  ],
-  "klasifikasi": {
-   "tanya": "Kategori berat luka bakar?",
-   "opsi": [
-    {
-     "teks": "Ringan",
-     "benar": false,
-     "alasan": "Ringan bila derajat II < 15%; pasien 18%."
-    },
-    {
-     "teks": "Sedang",
-     "benar": true
-    },
-    {
-     "teks": "Berat",
-     "benar": false,
-     "alasan": "Berat bila II > 25%, III > 10%, atau mengenai wajah/tangan/kaki/genital, listrik, inhalasi."
-    }
-   ]
+  "penyerta": [],
+  "pengecoh": {
+   "luka-bakar-kimia": "Cedera akibat nyala api, bukan kontak langsung bahan kimia.",
+   "ssss": "Bula muncul mendadak setelah paparan api, tanpa demam atau prodromal.",
+   "trauma-inhalasi": "Wajah, bulu hidung, suara, dan mukosa normal; di ruang terbuka.",
+   "keracunan-co": "Sadar penuh, ruang terbuka, kulit tidak merah cherry.",
+   "syok-hipovolemik": "Belum: TD normal, CRT < 2 detik pada saat datang.",
+   "kekerasan-anak": "Mekanisme jelas, saksi banyak, pola sesuai cerita."
   },
-  "segmen": [
-   "diagnosis/c1"
+  "klasifikasi": [
+   {
+    "tanya": "Kategori berat luka bakar?",
+    "opsi": [
+     {
+      "teks": "Ringan",
+      "benar": false,
+      "alasan": "Ringan bila derajat II < 15%; pasien 18%."
+     },
+     {
+      "teks": "Sedang",
+      "benar": true
+     },
+     {
+      "teks": "Berat",
+      "benar": false,
+      "alasan": "Berat bila II > 25%, III > 10%, atau mengenai wajah/tangan/kaki/genital, listrik, inhalasi."
+     }
+    ]
+   },
+   {
+    "tanya": "Kedalaman luka bakar?",
+    "opsi": [
+     {
+      "teks": "Derajat I",
+      "benar": false,
+      "alasan": "Ada bula; derajat I hanya eritema tanpa bula."
+     },
+     {
+      "teks": "Derajat IIa (superfisial)",
+      "benar": true,
+      "alasan": "Merah muda, bula, dasar basah, sangat nyeri, pucat bila ditekan."
+     },
+     {
+      "teks": "Derajat IIb (dalam)",
+      "benar": false,
+      "alasan": "IIb lebih pucat/berbintik, nyeri berkurang, CRT melambat."
+     },
+     {
+      "teks": "Derajat III",
+      "benar": false,
+      "alasan": "Derajat III kering, putih/kecokelatan seperti kulit, tidak nyeri."
+     }
+    ]
+   },
+   {
+    "tanya": "Luas luka bakar (TBSA)?",
+    "opsi": [
+     {
+      "teks": "18%",
+      "benar": true,
+      "alasan": "Lengan kanan 9% + separuh badan depan 9% (rule of nines)."
+     },
+     {
+      "teks": "27%",
+      "benar": false,
+      "alasan": "Badan depan dihitung penuh 18%, padahal hanya separuh yang terbakar."
+     },
+     {
+      "teks": "9%",
+      "benar": false,
+      "alasan": "Hanya menghitung lengan kanan."
+     }
+    ]
+   }
   ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Pertolongan pertama: dinginkan dengan air mengalir, jangan olesi bahan rumah tangga, jangan pecahkan lepuh",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c1"
-   ]
-  },
-  {
-   "id": "e2",
-   "teks": "Jaga balutan tetap bersih, kenali tanda infeksi (demam, bau, nanah), kontrol",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c2"
-   ]
-  },
-  {
-   "id": "e3",
-   "teks": "Cukupi makan tinggi kalori-protein dan latih gerak lengan agar tidak kaku",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c3"
-   ]
-  },
-  {
-   "id": "e4",
-   "teks": "Luka bakar sebaiknya diolesi pasta gigi atau mentega agar dingin",
-   "kunci": false,
-   "jenis": "mitos",
-   "alasan": "Menahan panas dan mencemari luka."
-  },
-  {
-   "id": "e5",
-   "teks": "Lepuh harus dipecahkan supaya cairannya keluar dan cepat kering",
-   "kunci": false,
-   "jenis": "keliru",
-   "alasan": "Bula utuh melindungi dari infeksi."
-  },
-  {
-   "id": "e6",
-   "teks": "Anak tidak boleh mandi dan bergerak sampai luka sembuh total",
-   "kunci": false,
-   "jenis": "berlebihan",
-   "alasan": "Perlu latihan gerak untuk mencegah kontraktur; kebersihan tetap dijaga."
-  }
- ],
  "disposisi": {
   "benar": "rujuk",
-  "alasanOpsi": [
-   {
-    "teks": "Primary survey, dinginkan, IV 2 jalur, RL Parkland + rumatan, morfin titrasi, kateter, NGT, balut lembap, lalu rujuk ke unit luka bakar",
-    "benar": true,
-    "jenis": "tepat"
-   },
-   {
-    "teks": "Pulang dengan salep luka bakar",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Luas 18% pada anak butuh resusitasi cairan."
-   },
-   {
-    "teks": "Rawat inap di puskesmas sampai sembuh",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Anak > 2 tahun partial thickness > 10%: rujuk pusat luka bakar."
-   },
-   {
-    "teks": "Intubasi lalu rujuk ke ICU",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Tidak ada tanda trauma inhalasi."
-   },
-   {
-    "teks": "Rujuk tanpa infus agar cepat sampai",
-    "benar": false,
-    "jenis": "lain",
-    "alasan": "Resusitasi cairan dimulai sebelum transport."
-   }
-  ],
   "penjelasan": {
    "pulang": "Luka bakar 18% pada anak berisiko syok hipovolemik.",
-   "kontrol": "Butuh resusitasi cairan dan perawatan di unit luka bakar.",
-   "rawat": "Memenuhi kriteria rujuk ke pusat luka bakar."
+   "pulang-kontrol": "Butuh resusitasi cairan dan perawatan di unit luka bakar.",
+   "rawat-inap": "Memenuhi kriteria rujuk ke pusat luka bakar.",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
  "targetWaktu": [
@@ -843,7 +598,7 @@
    "id": "t-rl",
    "label": "Mulai resusitasi cairan ≤ 30 menit",
    "jenis": "tindakan",
-   "ref": "rl",
+   "ref": "cr-rl",
    "menit": 30
   }
  ],

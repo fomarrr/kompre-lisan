@@ -177,7 +177,7 @@ for (const [area, key] of [["anamnesis", "xa"], ["pf", "xf"], ["penunjang", "xp"
 // Hb POCT follows the Hb in the blood count
 const dpl = p.penunjang.dpl;
 if (dpl && dpl.hasil && !(p.penunjang["hb-poct"] || {}).hasil) {
-  const m = dpl.hasil.match(/Hb\s*([\d,.]+)/);
+  const m = dpl.hasil.match(/Hb\s*(\d+(?:[,.]\d+)?)/);
   if (m) { p.penunjang["hb-poct"] = { ...(p.penunjang["hb-poct"] || {}), hasil: `Hb ${m[1]} g/dL` }; info.push(`hb-poct otomatis dari DPL: Hb ${m[1]}`); }
 }
 for (const a of ["konsul", "edukasi"]) if (!Object.keys(p[a]).length) delete p[a];

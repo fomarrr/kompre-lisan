@@ -88,7 +88,7 @@ piroksikam | Piroksikam | PO | 1 x 20 mg; 1 x 10 mg
 celecoxib | Celecoxib | PO | 1–2 x 100 mg; 1 x 200 mg
 tramadol | Tramadol | PO, IV | 50 mg PO; 100 mg IV; 3 x 50 mg
 kodein | Kodein | PO | 3 x 10 mg; 3 x 20 mg
-morfin | Morfin | IV, SC | 2 mg dalam 10–30 menit; 1–5 mg IV; 10 mg bolus IV cepat | 0,05–0,1 mg/kg IV
+morfin | Morfin | IV, SC | 2 mg dalam 10–30 menit; 1–5 mg IV; 10 mg bolus IV cepat | 0,05–0,1 mg/kg
 petidin | Petidin | IM, IV | 50 mg IM; 25 mg IV
 fentanil | Fentanil | IV | 1 mcg/kg IV; 50–100 mcg IV | 1 mcg/kg IV
 == Antibiotik
@@ -394,6 +394,9 @@ pr-reposisi | Reposisi dislokasi
 pr-rawatluka | Rawat luka dan cuci luka
 pr-kompres | Kompres (hangat/dingin)
 pr-cuciluka-rabies | Cuci luka dengan sabun di air mengalir 15 menit
+pr-dinginkan | Dinginkan luka bakar dengan air mengalir suhu ruang 20 menit
+pr-balut-lb | Tutup luka bakar dengan tulle/kasa lembap atau foam dressing
+pr-eskarotomi | Eskarotomi
 pr-persalinan | Pertolongan persalinan normal (APN)
 pr-mak3 | Manajemen aktif kala III
 pr-kbi | Kompresi bimanual interna
@@ -432,6 +435,9 @@ nf-kuku | Potong kuku pendek, hindari menggaruk, pakai pelembap
 nf-kompres-hangat | Kompres hangat segera
 nf-probe | Eksplorasi luka tembak dengan jari atau klem
 nf-kopi | Taburkan bubuk kopi pada luka
+nf-es | Tempel es batu langsung di luka
+nf-oles-pasta | Oles pasta gigi, mentega, atau kecap pada luka
+nf-pecah-bula | Pecahkan dan kupas semua bula
 nf-stop-steroid | Hentikan steroid oral mendadak
 nf-lanjut-steroid | Lanjutkan steroid warung tanpa tapering
 nf-sendok | Masukkan sendok atau jari ke mulut saat kejang

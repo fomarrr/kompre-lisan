@@ -123,6 +123,8 @@ sl-luka | Luka | Deskripsikan luka | Tidak ada luka.
 sl-look | Look | Inspeksi lokal (warna, bengkak, deformitas) | Tidak tampak kemerahan, bengkak, atau deformitas.
 sl-feel | Feel | Palpasi lokal (hangat, nyeri tekan, krepitasi) | Tidak hangat, tidak ada nyeri tekan atau krepitasi.
 sl-move | Move | Nilai gerak aktif dan pasif (ROM) | Gerak aktif dan pasif penuh, tidak nyeri.
+lb-derajat | Derajat luka bakar | Nilai kedalaman luka bakar (warna, bula, nyeri, CRT) | Tidak ada luka bakar.
+lb-luas | Luas luka bakar | Hitung luas luka bakar (rule of nines/telapak tangan) | Tidak ada luka bakar.
 == Obstetri
 ob-leopold | Leopold | Lakukan Leopold I–IV | Pasien tidak sedang hamil. ;; Tidak relevan. ;; Tidak relevan.
 ob-djj | DJJ | Dengarkan denyut jantung janin | Pasien tidak sedang hamil. ;; Tidak relevan. ;; Tidak relevan.

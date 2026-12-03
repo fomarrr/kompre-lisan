@@ -2251,6 +2251,42 @@
   "sinonim": []
  },
  {
+  "id": "luka-bakar-kimia",
+  "grup": "Kulit dan kelamin",
+  "nama": "Luka bakar kimia",
+  "sinonim": []
+ },
+ {
+  "id": "ssss",
+  "grup": "Kulit dan kelamin",
+  "nama": "Staphylococcal scalded skin syndrome",
+  "sinonim": [
+   "SSSS"
+  ]
+ },
+ {
+  "id": "trauma-inhalasi",
+  "grup": "Kulit dan kelamin",
+  "nama": "Trauma inhalasi",
+  "sinonim": []
+ },
+ {
+  "id": "keracunan-co",
+  "grup": "Kulit dan kelamin",
+  "nama": "Keracunan CO",
+  "sinonim": [
+   "intoksikasi karbon monoksida"
+  ]
+ },
+ {
+  "id": "kekerasan-anak",
+  "grup": "Kulit dan kelamin",
+  "nama": "Kekerasan pada anak",
+  "sinonim": [
+   "child abuse"
+  ]
+ },
+ {
   "id": "pedikulosis",
   "grup": "Kulit dan kelamin",
   "nama": "Pedikulosis kapitis",

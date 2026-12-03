@@ -330,6 +330,11 @@ akne | Akne vulgaris | jerawat
 veruka | Veruka vulgaris | kutil
 moluskum | Moluskum kontagiosum |
 luka-bakar | Luka bakar |
+luka-bakar-kimia | Luka bakar kimia |
+ssss | Staphylococcal scalded skin syndrome | SSSS
+trauma-inhalasi | Trauma inhalasi |
+keracunan-co | Keracunan CO | intoksikasi karbon monoksida
+kekerasan-anak | Kekerasan pada anak | child abuse
 pedikulosis | Pedikulosis kapitis | kutu rambut
 gonore | Gonore | kencing nanah
 uretritis-ng | Uretritis nongonokokus |

@@ -251,5 +251,14 @@
   "⚠ Slide: imunoglobulin tetanus 3000 unit IM (dosis ATS); HTIG lazimnya 250–500 IU. Kunci mengikuti slide.",
   "Rujuk bedah toraks dinilai lewat konsul sp-btkv (cito); opsi \"rujuk tanpa WSD\" dibuang, diwakili target WSD ≤ 30 menit.",
   "Pengecoh lama tidak dibawa: luka tembak tembus dada, luka tembak jarak dekat (deskripsi luka, bukan diagnosis lain)."
+ ],
+ "k33": [
+  "dosis benar cr-rl: \"3–4 mL × 20 kg × 18% = 1080–1440 mL/24 jam, separuh dalam 8 jam sejak trauma + rumatan 1500 mL/24 jam\" → \"3–4 ml/kgBB/% luas luka bakar\" (mengikuti teks jawaban)",
+  "dosis benar morfin: \"0,05–0,1 mg/kg IV (1–2 mg), titrasi\" → \"0,05–0,1 mg/kg\" (mengikuti teks jawaban)",
+  "diagnosis lama tidak dibawa: pg0 Luka bakar derajat I 18% | pg1 Luka bakar derajat IIb 18% | pg2 Luka bakar derajat III 18% | pg3 Luka bakar derajat IIa 27% | pg9 Infeksi luka bakar",
+  "penjelasan disposisi umum (otomatis): icu, operasi",
+  "hb-poct otomatis dari DPL: Hb 13,9",
+  "Rujuk ke unit luka bakar dinilai lewat konsul sp-bplastik (cito); opsi \"rujuk tanpa infus\" dibuang, diwakili target RL ≤ 30 menit.",
+  "Pengecoh derajat/luas lama dipindah ke klasifikasi kedalaman dan luas."
  ]
 }
