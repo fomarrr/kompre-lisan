@@ -1515,6 +1515,20 @@
   "rujukan": ""
  },
  {
+  "id": "mri-lumbal",
+  "grup": "Pencitraan",
+  "sub": "CT dan MRI",
+  "label": "MRI lumbosakral",
+  "waktuMenit": 240,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Alignment baik, diskus intervertebralis normal, tidak ada penekanan radiks.",
+  "rujukan": ""
+ },
+ {
   "id": "mamografi",
   "grup": "Pencitraan",
   "sub": "CT dan MRI",

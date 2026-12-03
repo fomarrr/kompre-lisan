@@ -1432,6 +1432,20 @@
    }
   },
   {
+   "id": "diltiazem",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Diltiazem",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 30 mg",
+     "1 x 180 mg SR"
+    ]
+   }
+  },
+  {
    "id": "nifedipin",
    "golongan": "Antihipertensi dan diuretik",
    "nama": "Nifedipin",
@@ -1464,7 +1478,9 @@
      "2 x 6,25 mg",
      "2 x 50 mg",
      "1 x 6,25 mg",
-     "6,25 mg sublingual"
+     "6,25 mg sublingual",
+     "3 x 6,25 mg",
+     "3 x 50 mg"
     ],
     "anak": [
      "0,1–0,5 mg/kg/kali"
@@ -1553,7 +1569,9 @@
     "dewasa": [
      "1 x 1,25 mg",
      "1 x 2,5 mg",
-     "1 x 5 mg"
+     "1 x 5 mg",
+     "1 x 5 mcg",
+     "3 x 5 mg"
     ]
    }
   },
@@ -1619,7 +1637,9 @@
    "dosis": {
     "dewasa": [
      "1 x 25 mg",
-     "1 x 100 mg"
+     "1 x 100 mg",
+     "2 x 25 mg",
+     "2 x 250 mg"
     ],
     "anak": [
      "1–3 mg/kg/hari"
@@ -1638,7 +1658,10 @@
     "dewasa": [
      "40 mg IV",
      "2 x 40 mg IV",
-     "1 x 40 mg PO"
+     "1 x 40 mg PO",
+     "1 x 40 mg",
+     "40 mg IV tiap 6 jam",
+     "1 x 400 mg"
     ],
     "anak": [
      "1 mg/kg IV"
@@ -4240,6 +4263,11 @@
    "nama": "Minum air putih cukup"
   },
   {
+   "id": "nf-postur",
+   "grup": "Nonfarmakologis",
+   "nama": "Perbaiki postur, hindari mengangkat beban berat"
+  },
+  {
    "id": "ev-td-ulang",
    "grup": "Evaluasi dan skrining",
    "nama": "Ukur ulang TD pada kunjungan berikutnya"
@@ -4253,6 +4281,11 @@
    "id": "ev-abpm",
    "grup": "Evaluasi dan skrining",
    "nama": "Pemantauan TD ambulatori 24 jam (ABPM)"
+  },
+  {
+   "id": "ev-bb",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Pantau berat badan harian dan kepatuhan obat"
   }
  ]
 }

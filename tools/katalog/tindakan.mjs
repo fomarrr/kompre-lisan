@@ -133,6 +133,7 @@ primakuin | Primakuin | PO | 0,25 mg/kg/hari 14 hari; 0,75 mg/kg dosis tunggal |
 artesunat | Artesunat IV | IV | 2,4 mg/kg IV jam 0, 12, 24 lalu tiap 24 jam | 3 mg/kg IV (BB < 20 kg)
 == Antihipertensi dan diuretik
 amlodipin | Amlodipin | PO | 1 x 5 mg; 1 x 10 mg | 0,1 mg/kg/hari
+diltiazem | Diltiazem | PO | 3 x 30 mg; 1 x 180 mg SR
 nifedipin | Nifedipin | PO, SL | 3 x 10 mg; 1 x 30 mg lepas lambat; 10 mg SL; 10 mg PO tiap 15 menit (tokolitik, maks 40 mg)
 kaptopril | Kaptopril | PO, SL | 2 x 12,5 mg; 3 x 25 mg; 25 mg SL | 0,1–0,5 mg/kg/kali
 lisinopril | Lisinopril | PO | 1 x 5 mg; 1 x 10 mg
@@ -351,10 +352,12 @@ nf-rokok | Konseling berhenti merokok
 nf-fisioterapi | Fisioterapi dada
 nf-elevasi | Elevasi tungkai
 nf-hidrasi | Minum air putih cukup
+nf-postur | Perbaiki postur, hindari mengangkat beban berat
 == Evaluasi dan skrining
 ev-td-ulang | Ukur ulang TD pada kunjungan berikutnya
 ev-skor-kv | Hitung skor risiko kardiovaskular (Framingham/SCORE)
 ev-abpm | Pemantauan TD ambulatori 24 jam (ABPM)
+ev-bb | Pantau berat badan harian dan kepatuhan obat
 `;
 
 export default { stabilisasi: bangun(STABIL, "grup"), obat: bangun(OBAT, "golongan"), prosedur: bangun(PROSEDUR, "grup") };

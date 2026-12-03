@@ -1,4 +1,18 @@
 {
+ "bisoprolol": {
+  "dewasa": [
+   "1 x 5 mg",
+   "1 x 5 mcg",
+   "3 x 5 mg"
+  ]
+ },
+ "furosemid": {
+  "dewasa": [
+   "1 x 40 mg",
+   "40 mg IV tiap 6 jam",
+   "1 x 400 mg"
+  ]
+ },
  "ibuprofen": {
   "dewasa": [
    "200–400 mg prn",
@@ -11,7 +25,9 @@
    "2 x 6,25 mg",
    "2 x 50 mg",
    "1 x 6,25 mg",
-   "6,25 mg sublingual"
+   "6,25 mg sublingual",
+   "3 x 6,25 mg",
+   "3 x 50 mg"
   ]
  },
  "simvastatin": {
@@ -19,6 +35,12 @@
    "1 x 20 mg",
    "1 x 80 mg",
    "3 x 20 mg"
+  ]
+ },
+ "spironolakton": {
+  "dewasa": [
+   "2 x 25 mg",
+   "2 x 250 mg"
   ]
  }
 }

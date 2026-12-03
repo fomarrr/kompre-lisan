@@ -1,9 +1,18 @@
 {
  "id": "k03",
+ "format": 2,
  "setting": "poli",
  "akut": false,
  "keterangan": "Poli penyakit dalam RS tipe C; laboratorium, EKG, dan foto toraks tersedia; EMG dan ekokardiografi harus dirujuk.",
- "identitas": "Ny. P, 54 tahun",
+ "laporanAwal": {
+  "sumber": "Pendaftaran poli",
+  "teks": "Ny. P, 54 tahun, datang dengan keluhan utama mudah lelah dan susah tidur. Ada riwayat hipertensi terkontrol sejak 5 tahun, tapi 2 tahun terakhir tidak terkontrol walaupun sudah diberikan 3 obat. Pasien malas beraktivitas dan obesitas. Lakukan anamnesis tambahan, minta PF, dan minta PP!"
+ },
+ "identitas": {
+  "nama": "Ny. P",
+  "umur": 54,
+  "jk": "P"
+ },
  "keluhan": "Mudah lelah dan susah tidur",
  "pembuka": "Dok, saya gampang capek sekali, malam juga susah tidur. Tensi saya sudah minum tiga macam obat, tapi kok masih tinggi.",
  "vitalAwal": {
@@ -13,13 +22,8 @@
   "suhu": 36.7,
   "spo2": 97
  },
- "anamnesis": [
-  {
-   "id": "a-ortopnea",
-   "label": "Ortopnea",
-   "aksi": "Tanyakan sesak saat berbaring",
-   "grup": "Keluhan jantung-paru",
-   "tanya": "Sesak bertambah kalau berbaring, enak kalau duduk?",
+ "anamnesis": {
+  "kv-ortopnea": {
    "jawab": "Iya, Dok. Kalau tidur harus pakai 3 bantal.",
    "kunci": true,
    "segmen": [
@@ -27,12 +31,7 @@
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-pnd",
-   "label": "Sesak malam",
-   "aksi": "Tanyakan terbangun karena sesak",
-   "grup": "Keluhan jantung-paru",
-   "tanya": "Pernah terbangun malam karena sesak?",
+  "kv-pnd": {
    "jawab": "Sering, Dok. Makanya susah tidur, tiba-tiba bangun megap-megap, harus duduk dulu.",
    "kunci": true,
    "segmen": [
@@ -40,12 +39,7 @@
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-batuk",
-   "label": "Batuk malam",
-   "aksi": "Tanyakan batuk malam",
-   "grup": "Keluhan jantung-paru",
-   "tanya": "Ada batuk-batuk malam hari?",
+  "rs-batuk": {
    "jawab": "Ada, batuk kering kalau malam.",
    "kunci": true,
    "segmen": [
@@ -53,24 +47,14 @@
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-dada",
-   "label": "Nyeri dada",
-   "aksi": "Tanyakan nyeri dada",
-   "grup": "Keluhan jantung-paru",
-   "tanya": "Pernah nyeri dada?",
+  "kv-nyeridada": {
    "jawab": "Tidak pernah, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-edema",
-   "label": "Kaki bengkak",
-   "aksi": "Tanyakan bengkak kaki",
-   "grup": "Keluhan jantung-paru",
-   "tanya": "Kaki pernah bengkak?",
+  "kv-edema": {
    "jawab": "Iya, sore hari pergelangan kaki bengkak.",
    "kunci": true,
    "segmen": [
@@ -78,318 +62,213 @@
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-doe",
-   "label": "Sesak aktivitas",
-   "aksi": "Tanyakan sesak saat aktivitas",
-   "grup": "Keluhan jantung-paru",
-   "tanya": "Kuat jalan berapa jauh sebelum sesak?",
+  "kv-sesakaktivitas": {
    "jawab": "Jalan ke warung depan, sekitar 50 meter, sudah ngos-ngosan. Kalau duduk diam enak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-mata",
-   "label": "Penglihatan",
-   "aksi": "Tanyakan penglihatan",
-   "grup": "Komplikasi hipertensi",
-   "tanya": "Pandangan kabur, ganda, atau berkabut?",
+  "mt-buram": {
    "jawab": "Tidak, Dok. Penglihatan biasa saja.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-kepala",
-   "label": "Nyeri kepala",
-   "aksi": "Tanyakan nyeri kepala",
-   "grup": "Komplikasi hipertensi",
-   "tanya": "Sering sakit kepala?",
+  "nr-sakitkepala": {
    "jawab": "Kadang pusing di tengkuk, tidak hebat.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-bak",
-   "label": "BAK",
-   "aksi": "Tanyakan BAK",
-   "grup": "Komplikasi hipertensi",
-   "tanya": "Kencingnya bagaimana? Berbusa, berdarah, atau berkurang?",
+  "gu-frekuensi": {
    "jawab": "Biasa, Dok. Malam bangun kencing 2 kali.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-dm",
-   "label": "Gula darah",
-   "aksi": "Tanyakan riwayat DM",
-   "grup": "Komorbid dan kebiasaan",
-   "tanya": "Pernah periksa gula darah?",
+  "rpd-dm": {
    "jawab": "Belum pernah, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-paru",
-   "label": "Penyakit paru",
-   "aksi": "Tanyakan penyakit paru",
-   "grup": "Komorbid dan kebiasaan",
-   "tanya": "Ada asma atau sakit paru?",
+  "rpd-asma": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-rokok",
-   "label": "Merokok",
-   "aksi": "Tanyakan merokok",
-   "grup": "Komorbid dan kebiasaan",
-   "tanya": "Merokok?",
+  "rpd-tb": {
+   "jawab": "Tidak ada.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "kb-rokok": {
    "jawab": "Tidak, tapi suami merokok di rumah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-makan",
-   "label": "Pola makan",
-   "aksi": "Tanyakan pola makan",
-   "grup": "Komorbid dan kebiasaan",
-   "tanya": "Makannya bagaimana? Suka asin?",
+  "kb-makan": {
    "jawab": "Suka ikan asin dan kerupuk, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-olahraga",
-   "label": "Aktivitas",
-   "aksi": "Tanyakan olahraga",
-   "grup": "Komorbid dan kebiasaan",
-   "tanya": "Olahraga rutin?",
+  "kb-olahraga": {
    "jawab": "Malas, Dok. Capek terus.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-kerja",
-   "label": "Pekerjaan",
-   "aksi": "Tanyakan pekerjaan",
-   "grup": "Komorbid dan kebiasaan",
-   "tanya": "Sehari-hari bekerja apa?",
+  "so-pekerjaan": {
    "jawab": "Ibu rumah tangga, kadang jualan kue.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-obat",
-   "label": "Obat dan kepatuhan",
-   "aksi": "Tanyakan obat rutin",
-   "grup": "Riwayat pengobatan",
-   "tanya": "Obat apa saja yang diminum? Teratur?",
-   "jawab": "Amlodipin, captopril, dan obat kencing. Sering lupa, Dok, apalagi kalau merasa enak.",
-   "kunci": false,
-   "alasan": "Kepatuhan buruk adalah salah satu alasan hipertensi tidak terkontrol (slide)."
+  "ob-rutin": {
+   "jawab": "Amlodipin, captopril, dan obat kencing. Sering lupa, Dok, apalagi kalau merasa enak."
   },
-  {
-   "id": "a-pinggang",
-   "label": "Nyeri pinggang",
-   "aksi": "Tanyakan nyeri pinggang",
-   "grup": "Keluhan lain",
-   "tanya": "Ada keluhan lain?",
-   "jawab": "Pinggang bawah sering pegal sejak 2 bulan, terutama setelah angkat galon. Tidak menjalar ke kaki.",
-   "kunci": false,
-   "alasan": "Keluhan nyeri pinggang bawah ada di temuan slide."
+  "ob-kepatuhan": {
+   "jawab": "Amlodipin, captopril, dan obat kencing. Sering lupa, Dok, apalagi kalau merasa enak."
   },
-  {
-   "id": "a-redflag",
-   "label": "Tanda bahaya",
-   "aksi": "Tanyakan demam dan BB turun",
-   "grup": "Keluhan lain",
-   "tanya": "Ada demam, BB turun, atau kesemutan di kaki?",
-   "jawab": "Tidak ada, Dok.",
-   "kunci": false
+  "ms-punggung": {
+   "jawab": "Pinggang bawah sering pegal sejak 2 bulan, terutama setelah angkat galon. Tidak menjalar ke kaki."
   },
-  {
-   "id": "a-rpk",
-   "label": "RPK",
-   "aksi": "Tanyakan penyakit keluarga",
-   "grup": "Riwayat keluarga",
-   "tanya": "Ada keluarga dengan darah tinggi atau jantung?",
-   "jawab": "Ibu saya darah tinggi.",
-   "kunci": false
+  "rpk-ht": {
+   "jawab": "Ibu saya darah tinggi."
   }
- ],
- "pf": [
-  {
-   "id": "f-ku",
-   "label": "Tanda vital",
-   "aksi": "Periksa KU dan tanda vital",
-   "grup": "Umum",
-   "nama": "Keadaan umum dan tanda vital",
+ },
+ "pf": {
+  "ttv-td": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-nadi": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-napas": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-suhu": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-spo2": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ku-umum": {
    "temuan": "Tampak sakit ringan. TD 140/90 mmHg, nadi 88 x/menit reguler, napas 20 x/menit, suhu 36,7 °C.",
    "kunci": true,
    "segmen": [
     "pf/c1"
    ]
   },
-  {
-   "id": "f-antro",
-   "label": "Antropometri",
-   "aksi": "Ukur BB dan TB",
-   "grup": "Umum",
-   "nama": "Antropometri",
+  "an-bbtb": {
    "temuan": "TB 160 cm, BB 70 kg, IMT 27,34 kg/m².",
    "kunci": true,
    "segmen": [
     "pf/c2"
    ]
   },
-  {
-   "id": "f-jvp",
-   "label": "JVP",
-   "aksi": "Ukur JVP",
-   "grup": "Leher",
-   "nama": "Tekanan vena jugularis",
+  "lh-jvp": {
    "temuan": "JVP 5 + 2 cmH2O.",
    "kunci": true,
    "segmen": [
     "pf/c3"
    ]
   },
-  {
-   "id": "f-jantung",
-   "label": "Jantung",
-   "aksi": "Periksa jantung",
-   "grup": "Toraks",
-   "nama": "Pemeriksaan jantung",
+  "jt-perkusi": {
    "temuan": "Iktus kordis tidak terlihat dan tidak teraba. Batas kanan ICS IV linea parasternal dekstra, batas kiri ICS VI linea aksilaris sinistra, batas atas ICS II linea parasternal sinistra. BJ I–II murni reguler, murmur (−), gallop (−).",
    "kunci": true,
    "segmen": [
     "pf/c4"
    ]
   },
-  {
-   "id": "f-paru",
-   "label": "Paru",
-   "aksi": "Auskultasi paru",
-   "grup": "Toraks",
-   "nama": "Pemeriksaan paru",
+  "pr-auskultasi": {
    "temuan": "Auskultasi normal.",
    "kunci": true,
    "segmen": [
     "pf/c5"
    ]
   },
-  {
-   "id": "f-mata",
-   "label": "Mata",
-   "aksi": "Periksa visus dan fundus",
-   "grup": "Mata",
-   "nama": "Visus dan oftalmoskopi",
+  "mt-visus": {
    "temuan": "Visus 6/6 ODS. Funduskopi tidak tampak retinopati.",
    "kunci": true,
    "segmen": [
     "pf/c6"
    ]
   },
-  {
-   "id": "f-ginjal",
-   "label": "Ginjal",
-   "aksi": "Periksa ballotement, ketok CVA",
-   "grup": "Abdomen",
-   "nama": "Ballotement dan nyeri ketok CVA",
+  "mt-funduskopi": {
+   "temuan": "Visus 6/6 ODS. Funduskopi tidak tampak retinopati.",
+   "kunci": true,
+   "segmen": [
+    "pf/c6"
+   ]
+  },
+  "pg-cva": {
    "temuan": "Ballotement negatif, nyeri ketok CVA negatif kanan-kiri.",
    "kunci": true,
    "segmen": [
     "pf/c7"
    ]
   },
-  {
-   "id": "f-lbp",
-   "label": "Pinggang",
-   "aksi": "Periksa punggung bawah",
-   "grup": "Muskuloskeletal",
-   "nama": "Pemeriksaan punggung bawah",
+  "pg-vertebra": {
    "temuan": "Nyeri tekan otot paravertebral lumbal. Gerak aktif-pasif terbatas karena nyeri ringan. SLR negatif kanan-kiri. Sensorik dan motorik tungkai normal.",
    "kunci": true,
    "segmen": [
     "pf/c8"
    ]
   },
-  {
-   "id": "f-eks",
-   "label": "Ekstremitas",
-   "aksi": "Periksa ekstremitas",
-   "grup": "Ekstremitas",
-   "nama": "Ekstremitas",
-   "temuan": "Edema pitting pretibial ringan kedua tungkai. Akral hangat.",
-   "kunci": false
+  "ek-edema": {
+   "temuan": "Edema pitting pretibial ringan kedua tungkai. Akral hangat."
   },
-  {
-   "id": "f-abd",
-   "label": "Abdomen",
-   "aksi": "Periksa abdomen",
-   "grup": "Abdomen",
-   "nama": "Pemeriksaan abdomen",
-   "temuan": "Buncit, supel, hepar tidak teraba, refluks hepatojugular negatif.",
-   "kunci": false
+  "ab-palpasi": {
+   "temuan": "Buncit, supel, hepar tidak teraba, refluks hepatojugular negatif."
   }
- ],
- "pp": [
-  {
-   "id": "dpl",
-   "label": "DPL",
-   "aksi": "Pesan darah perifer lengkap",
-   "grup": "Lab",
-   "tes": "Darah perifer lengkap",
-   "tersedia": true,
-   "waktuMenit": 30,
+ },
+ "penunjang": {
+  "dpl": {
    "hasil": "Normal: Hb 13,1; Ht 39; leukosit 7.100; trombosit 250.000",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "lipid",
-   "label": "Profil lipid",
-   "aksi": "Pesan profil lipid",
-   "grup": "Lab",
-   "tes": "Profil lipid",
-   "tersedia": true,
-   "waktuMenit": 120,
+  "lipid": {
    "hasil": "Kolesterol total 196; LDL 118; HDL 46; TG 140",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "ginjal",
-   "label": "Ur/Cr",
-   "aksi": "Pesan ureum dan kreatinin",
-   "grup": "Lab",
-   "tes": "Ureum dan kreatinin",
-   "tersedia": true,
-   "waktuMenit": 45,
+  "ginjal": {
    "hasil": "Ureum 32; kreatinin 1,0; eGFR 64",
    "kunci": true,
    "segmen": [
@@ -397,14 +276,7 @@
     "pp/c9"
    ]
   },
-  {
-   "id": "elektrolit",
-   "label": "Elektrolit",
-   "aksi": "Pesan elektrolit",
-   "grup": "Lab",
-   "tes": "Elektrolit",
-   "tersedia": true,
-   "waktuMenit": 45,
+  "elektrolit": {
    "hasil": "Na 138; K 4,0; Cl 101",
    "kunci": true,
    "segmen": [
@@ -412,14 +284,7 @@
     "pp/c9"
    ]
   },
-  {
-   "id": "gds",
-   "label": "GDS",
-   "aksi": "Pesan gula darah sewaktu",
-   "grup": "Lab",
-   "tes": "Gula darah sewaktu",
-   "tersedia": true,
-   "waktuMenit": 15,
+  "gds": {
    "hasil": "GDS 118 mg/dL",
    "kunci": true,
    "segmen": [
@@ -427,675 +292,313 @@
     "pp/c10"
    ]
   },
-  {
-   "id": "a1c",
-   "label": "HbA1c",
-   "aksi": "Pesan HbA1c",
-   "grup": "Lab",
-   "tes": "HbA1c",
-   "tersedia": true,
-   "waktuMenit": 60,
+  "hba1c": {
    "hasil": "HbA1c 5,6%",
    "kunci": true,
    "segmen": [
     "pp/c10"
    ]
   },
-  {
-   "id": "ekg",
-   "label": "EKG",
-   "aksi": "Pesan EKG",
-   "grup": "EKG",
-   "tes": "EKG 12 sadapan",
-   "tersedia": true,
-   "waktuMenit": 10,
+  "ekg": {
    "hasil": "Irama sinus 88 x/menit, LVH (kriteria voltase), tidak ada gelombang Q patologis atau tanda iskemia akut.",
    "kunci": true,
    "segmen": [
     "pp/c5"
    ]
   },
-  {
-   "id": "emg",
-   "label": "EMG",
-   "aksi": "Pesan EMG",
-   "grup": "Lain",
-   "tes": "Elektromiografi",
-   "tersedia": false,
-   "waktuMenit": 120,
+  "emg": {
    "hasil": "Tidak tampak radikulopati atau neuropati.",
    "kunci": true,
    "segmen": [
     "pp/c6"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "cxr",
-   "label": "Foto toraks",
-   "aksi": "Pesan foto toraks PA",
-   "grup": "Pencitraan",
-   "tes": "Foto toraks PA",
-   "tersedia": true,
-   "waktuMenit": 30,
+  "cxr": {
    "hasil": "Kardiomegali (CTR 60%), tidak tampak edema paru; sefalisasi ringan.",
    "kunci": true,
    "segmen": [
     "pp/c7"
    ]
   },
-  {
-   "id": "bnp",
-   "label": "NT-proBNP",
-   "aksi": "Pesan NT-proBNP",
-   "grup": "Lab",
-   "tes": "NT-proBNP",
-   "tersedia": true,
-   "waktuMenit": 90,
+  "ntprobnp": {
    "hasil": "NT-proBNP 1.250 pg/mL (batas 125)",
    "kunci": true,
    "segmen": [
     "pp/c8"
    ]
   },
-  {
-   "id": "urin",
-   "label": "Urinalisis",
-   "aksi": "Pesan urinalisis",
-   "grup": "Lab",
-   "tes": "Urinalisis",
-   "tersedia": true,
-   "waktuMenit": 30,
-   "hasil": "Protein negatif, eritrosit 0–1/LPB, leukosit 1–2/LPB",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tidak diminta slide; nyeri ketok CVA negatif."
+  "urinalisis": {
+   "hasil": "Protein negatif, eritrosit 0–1/LPB, leukosit 1–2/LPB"
   },
-  {
-   "id": "asamurat",
-   "label": "Asam urat",
-   "aksi": "Pesan asam urat",
-   "grup": "Lab",
-   "tes": "Asam urat",
-   "tersedia": true,
-   "waktuMenit": 30,
-   "hasil": "Asam urat 6,0 mg/dL",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tidak diminta slide; tidak ada keluhan sendi."
+  "asamurat": {
+   "hasil": "Asam urat 6,0 mg/dL"
   },
-  {
-   "id": "eko",
-   "label": "Ekokardiografi",
-   "aksi": "Pesan ekokardiografi",
-   "grup": "Pencitraan",
-   "tes": "Ekokardiografi",
-   "tersedia": false,
-   "waktuMenit": 60,
+  "eko": {
    "hasil": "Dilatasi LV, LVEF 35%, hipertrofi konsentrik.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Bermanfaat menilai LVEF tetapi tidak ada di daftar slide; harus dirujuk."
+   "tersedia": false
   },
-  {
-   "id": "ctlumbal",
-   "label": "MRI lumbal",
-   "aksi": "Pesan MRI lumbal",
-   "grup": "Pencitraan",
-   "tes": "MRI lumbosakral",
-   "tersedia": false,
-   "waktuMenit": 120,
+  "mri-lumbal": {
    "hasil": "Spondilosis ringan, tanpa HNP.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Nyeri pinggang mekanik tanpa defisit neurologis atau tanda bahaya."
+   "tersedia": false
+  },
+  "hb-poct": {
+   "hasil": "Hb 13,1 g/dL"
   }
- ],
- "tindakan": [
-  {
-   "id": "capto",
-   "label": "Captopril",
-   "aksi": "Berikan captopril",
-   "nama": "Captopril",
-   "grup": "obat",
+ },
+ "tindakan": {
+  "kaptopril": {
    "nilai": "benar",
    "alasan": "Penghambat RAAS pada gagal jantung: captopril 3 x 6,25 mg (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "Captopril 3 x 6,25 mg",
-     "benar": true,
-     "label": "3 x 6,25 mg"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "3 x 50 mg",
-     "alasan": "Mulai dosis kecil pada gagal jantung (hipotensi, gangguan ginjal); 3 x 50 mg terlalu besar.",
-     "jebakan": "dosis"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "1 x 6,25 mg",
-     "alasan": "Captopril kerja pendek, perlu 3 kali sehari.",
-     "jebakan": "frekuensi"
-    }
-   ],
+   "dosis": "3 x 6,25 mg",
    "respons": "Resep dibuat.",
    "segmen": [
     "tata-chf/c1"
    ]
   },
-  {
-   "id": "biso",
-   "label": "Bisoprolol",
-   "aksi": "Berikan bisoprolol",
-   "nama": "Bisoprolol",
-   "grup": "obat",
+  "bisoprolol": {
    "nilai": "benar",
    "alasan": "Beta blocker memperbaiki fungsi ventrikel: bisoprolol 1 x 5 mg (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "Bisoprolol 1 x 5 mg",
-     "benar": true,
-     "label": "1 x 5 mg"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "1 x 5 mcg",
-     "alasan": "Satuan salah: 5 mcg tidak berefek.",
-     "jebakan": "mg-mcg"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "3 x 5 mg",
-     "alasan": "Bisoprolol diberikan sekali sehari; 3 x 5 mg berisiko bradikardia dan hipotensi.",
-     "jebakan": "frekuensi"
-    }
-   ],
+   "dosis": "1 x 5 mg",
    "respons": "Resep dibuat.",
    "segmen": [
     "tata-chf/c1"
    ]
   },
-  {
-   "id": "furo",
-   "label": "Furosemid",
-   "aksi": "Berikan furosemid",
-   "nama": "Furosemid",
-   "grup": "obat",
+  "furosemid": {
    "nilai": "benar",
    "alasan": "Diuretik untuk gejala kongesti: furosemid 1 x 40 mg (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "Furosemide 1 x 40 mg",
-     "benar": true,
-     "label": "1 x 40 mg oral"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "40 mg IV tiap 6 jam",
-     "alasan": "Pasien stabil rawat jalan; IV tiap 6 jam untuk gagal jantung akut.",
-     "jebakan": "rute"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "1 x 400 mg",
-     "alasan": "Sepuluh kali dosis slide; risiko dehidrasi dan gangguan elektrolit.",
-     "jebakan": "dosis"
-    }
-   ],
+   "dosis": "1 x 40 mg",
    "respons": "Resep dibuat.",
    "segmen": [
     "tata-chf/c2"
    ]
   },
-  {
-   "id": "spiro",
-   "label": "Spironolakton",
-   "aksi": "Berikan spironolakton",
-   "nama": "Spironolakton",
-   "grup": "obat",
+  "spironolakton": {
    "nilai": "benar",
    "alasan": "Antagonis aldosteron pada gejala sedang–berat: spironolakton 2 x 25 mg (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "Spironolactone 2 x 25 mg",
-     "benar": true,
-     "label": "2 x 25 mg"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "2 x 250 mg",
-     "alasan": "Dosis sepuluh kali lipat berisiko hiperkalemia.",
-     "jebakan": "dosis"
-    }
-   ],
+   "dosis": "2 x 25 mg",
    "respons": "Resep dibuat.",
    "segmen": [
     "tata-chf/c2"
    ]
   },
-  {
-   "id": "diet",
-   "label": "Diet",
-   "aksi": "Atur diet",
-   "nama": "Diet DASH rendah garam",
-   "grup": "prosedur",
+  "nf-rendahgaram": {
    "nilai": "benar",
    "alasan": "Diet DASH (slide: Na < 8 g/hari).",
-   "dosisOpsi": [],
    "respons": "Pasien diberi contoh menu rendah garam.",
    "segmen": [
     "tata-chf/c3"
    ]
   },
-  {
-   "id": "pantaubb",
-   "label": "Pantau BB",
-   "aksi": "Pantau BB dan kepatuhan",
-   "nama": "Pantau berat badan dan kepatuhan obat",
-   "grup": "monitoring",
+  "ev-bb": {
    "nilai": "benar",
    "alasan": "Perawatan diri: kepatuhan obat dan pantau BB (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien diberi buku catatan BB harian.",
    "segmen": [
     "tata-chf/c5"
    ]
   },
-  {
-   "id": "postur",
-   "label": "Postur",
-   "aksi": "Edukasi postur",
-   "nama": "Perbaiki postur, hindari angkat beban, turunkan BB",
-   "grup": "prosedur",
+  "nf-postur": {
    "nilai": "benar",
    "alasan": "Tata laksana nonfarmakologi nyeri pinggang (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien diajari posisi duduk dan cara mengangkat.",
    "segmen": [
     "tata-komorbid/c5"
    ]
   },
-  {
-   "id": "ramipril",
-   "label": "Ramipril",
-   "aksi": "Berikan ramipril",
-   "nama": "Ramipril 1 x 5 mg bersama captopril",
-   "grup": "obat",
+  "ramipril": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Resep slide memakai ramipril sebagai alternatif ACEi; diberikan bersama captopril berarti dua ACEi sekaligus (hipotensi, hiperkalemia).",
-   "dosisOpsi": [],
    "respons": "Resep dibuat."
   },
-  {
-   "id": "valsartan",
-   "label": "Valsartan",
-   "aksi": "Tambahkan valsartan",
-   "nama": "Valsartan 2 x 40 mg bersama captopril",
-   "grup": "obat",
+  "valsartan": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "ACEi + ARB tidak dianjurkan: risiko hiperkalemia dan gangguan ginjal.",
-   "dosisOpsi": [],
    "respons": "Resep dibuat."
   },
-  {
-   "id": "propranolol",
-   "label": "Propranolol",
-   "aksi": "Berikan propranolol",
-   "nama": "Propranolol 3 x 40 mg",
-   "grup": "obat",
+  "propranolol": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Beta blocker non-selektif tidak terbukti pada gagal jantung; pilihan slide bisoprolol.",
-   "dosisOpsi": [],
    "respons": "Pasien makin lemas."
   },
-  {
-   "id": "diklofenak",
-   "label": "Natrium diklofenak",
-   "aksi": "Berikan Na diklofenak",
-   "nama": "Na diklofenak 2 x 25 mg untuk nyeri pinggang",
-   "grup": "obat",
+  "diklofenak": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Slide menulisnya, tetapi NSAID menahan natrium-air, melawan diuretik dan ACEi, dan dapat memicu dekompensasi gagal jantung serta gangguan ginjal.",
-   "dosisOpsi": [],
    "respons": "Nyeri pinggang berkurang; 3 hari kemudian kaki makin bengkak."
   },
-  {
-   "id": "diltiazem",
-   "label": "Diltiazem",
-   "aksi": "Berikan diltiazem",
-   "nama": "Diltiazem 3 x 30 mg",
-   "grup": "obat",
+  "diltiazem": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "CCB non-dihidropiridin inotropik negatif: memperburuk gagal jantung dengan fungsi sistolik turun.",
-   "dosisOpsi": [],
    "respons": "Sesak bertambah."
   },
-  {
-   "id": "pioglitazon",
-   "label": "Pioglitazon",
-   "aksi": "Berikan pioglitazon",
-   "nama": "Pioglitazon 1 x 15 mg",
-   "grup": "obat",
+  "pioglitazon": {
    "nilai": "salah",
-   "tipe": "kontraindikasi",
    "alasan": "Slide: hindari TZD pada gagal jantung (edema, gagal jantung memburuk, BB naik); pasien juga tidak DM.",
-   "dosisOpsi": [],
    "respons": "Resep dibuat."
   },
-  {
-   "id": "digoksin",
-   "label": "Digoksin",
-   "aksi": "Berikan digoksin",
-   "nama": "Digoksin 1 x 0,25 mg rutin",
-   "grup": "obat",
+  "digoksin": {
    "nilai": "salah",
-   "tipe": "usang",
    "alasan": "Digoksin rutin untuk semua gagal jantung sudah ditinggalkan; slide memakainya untuk AF normorespons. Irama pasien sinus.",
-   "dosisOpsi": [],
    "respons": "Resep dibuat."
   },
-  {
-   "id": "allopurinol",
-   "label": "Allopurinol",
-   "aksi": "Berikan allopurinol",
-   "nama": "Allopurinol 1 x 100 mg",
-   "grup": "obat",
+  "alopurinol": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Allopurinol untuk hiperurisemia (slide); asam urat pasien normal.",
-   "dosisOpsi": [],
    "respons": "Resep dibuat."
   },
-  {
-   "id": "metformin",
-   "label": "Metformin",
-   "aksi": "Berikan metformin",
-   "nama": "Metformin 3 x 500 mg",
-   "grup": "obat",
+  "metformin": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Metformin untuk komorbid DM (slide); GDS 118 dan HbA1c 5,6% tidak menunjukkan DM.",
-   "dosisOpsi": [],
    "respons": "Resep dibuat."
   },
-  {
-   "id": "antibiotik",
-   "label": "Antibiotik",
-   "aksi": "Berikan antibiotik",
-   "nama": "Amoksisilin 3 x 500 mg untuk batuk malam",
-   "grup": "obat",
+  "amoksisilin": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Batuk malam adalah gejala kongesti gagal jantung, bukan infeksi.",
-   "dosisOpsi": [],
    "respons": "Batuk tetap."
-  },
-  {
-   "id": "stopobat",
-   "label": "Hentikan obat",
-   "aksi": "Hentikan obat lama dulu",
-   "nama": "Hentikan semua obat 1 minggu sebelum memulai obat baru",
-   "grup": "prosedur",
-   "nilai": "salah",
-   "tipe": "waktu",
-   "alasan": "Obat tidak dihentikan mendadak; penggantian dilakukan langsung agar TD dan kongesti tidak memburuk.",
-   "dosisOpsi": [],
-   "respons": "Seminggu kemudian sesak bertambah."
-  },
-  {
-   "id": "furoiv",
-   "label": "Kirim IGD",
-   "aksi": "Kirim ke IGD",
-   "nama": "Kirim ke IGD untuk furosemid IV",
-   "grup": "rujukan",
-   "nilai": "salah",
-   "tipe": "berlebihan",
-   "alasan": "Pasien stabil tanpa edema paru akut; diuretik oral rawat jalan cukup.",
-   "dosisOpsi": [],
-   "respons": "Pasien menunggu lama di IGD."
-  },
-  {
-   "id": "icd",
-   "label": "Rujuk ICD",
-   "aksi": "Rujuk pemasangan ICD",
-   "nama": "Rujuk untuk pemasangan ICD/CRT",
-   "grup": "rujukan",
-   "nilai": "netral",
-   "tipe": "berlebihan",
-   "alasan": "Terapi alat dipertimbangkan setelah terapi obat optimal dan penilaian LVEF; bukan langkah pertama.",
-   "dosisOpsi": [],
-   "respons": "Surat rujukan dibuat."
-  },
-  {
-   "id": "ekorujuk",
-   "label": "Ekokardiografi",
-   "aksi": "Rujuk ekokardiografi",
-   "nama": "Rujuk ekokardiografi ke RS lain",
-   "grup": "rujukan",
-   "nilai": "netral",
-   "tipe": "lain",
-   "alasan": "Wajar untuk menilai LVEF, tetapi tidak ada di kunci slide dan tidak menunda terapi gagal jantung.",
-   "dosisOpsi": [],
-   "respons": "Jadwal ekokardiografi dibuat."
   }
- ],
- "diagnosis": {
-  "kerja": "CHF ec HHD",
-  "sinonim": [
-   "CHF ec HHD NYHA III",
-   "Gagal jantung kronik ec HHD",
-   "Gagal jantung kongestif et causa penyakit jantung hipertensi",
-   "Gagal jantung kronik",
-   "Congestive heart failure ec hypertensive heart disease",
-   "CHF"
-  ],
-  "dd": [
-   {
-    "teks": "Nefrolitiasis",
-    "alasan": "DD nyeri pinggang di slide: nyeri ketok CVA negatif, tanpa kolik atau hematuria; nyeri berkaitan gerak dan angkat beban."
-   },
-   {
-    "teks": "Nefropati",
-    "alasan": "DD nyeri pinggang di slide: ballotement negatif, kreatinin 1,0, protein urin negatif."
-   }
-  ],
-  "pengecoh": [
-   {
-    "teks": "Gagal jantung akut dekompensasi",
-    "jenis": "derajat",
-    "alasan": "Paru bersih tanpa edema paru akut dan tanda vital stabil: gagal jantung kronik."
-   },
-   {
-    "teks": "CHF ec PJK",
-    "jenis": "lookalike",
-    "alasan": "Tidak ada angina dan EKG tanpa Q patologis atau iskemia; ada LVH dan hipertensi lama."
-   },
-   {
-    "teks": "Hipertensi resisten tanpa gagal jantung",
-    "jenis": "lookalike",
-    "alasan": "Ortopnea, PND, batuk malam, edema, kardiomegali, JVP 5 + 2: memenuhi kriteria Framingham."
-   },
-   {
-    "teks": "Obstructive sleep apnea",
-    "jenis": "lookalike",
-    "alasan": "Susah tidur karena terbangun sesak dan harus duduk (PND), bukan mendengkur dengan henti napas."
-   },
-   {
-    "teks": "Anemia",
-    "jenis": "lookalike",
-    "alasan": "Mudah lelah, tetapi DPL normal (Hb 13,1)."
-   },
-   {
-    "teks": "PPOK",
-    "jenis": "lookalike",
-    "alasan": "Tidak merokok, auskultasi paru normal; sesak membaik saat duduk (ortopnea)."
-   },
-   {
-    "teks": "Sindrom nefrotik",
-    "jenis": "lookalike",
-    "alasan": "Edema ringan dengan protein urin negatif; edema dijelaskan gagal jantung."
-   },
-   {
-    "teks": "HNP lumbal dengan radikulopati",
-    "jenis": "lookalike",
-    "alasan": "Nyeri tidak menjalar, SLR negatif, sensorik-motorik normal."
-   },
-   {
-    "teks": "Nefropati diabetik",
-    "jenis": "komplikasi",
-    "alasan": "GDS 118 dan HbA1c 5,6%: tidak ada DM."
-   },
-   {
-    "teks": "Retinopati hipertensi",
-    "jenis": "komplikasi",
-    "alasan": "Visus 6/6 dan funduskopi tanpa retinopati."
-   }
-  ],
-  "klasifikasi": {
-   "tanya": "Kelas fungsional NYHA?",
-   "opsi": [
-    {
-     "teks": "NYHA I",
-     "benar": false,
-     "alasan": "Pasien bergejala (sesak saat jalan 50 m)."
-    },
-    {
-     "teks": "NYHA II",
-     "benar": false,
-     "alasan": "Sesak muncul pada aktivitas lebih ringan dari biasa (jalan 50 m), bukan hanya aktivitas biasa."
-    },
-    {
-     "teks": "NYHA III",
-     "benar": true
-    },
-    {
-     "teks": "NYHA IV",
-     "benar": false,
-     "alasan": "Nyaman saat duduk istirahat; NYHA IV bergejala saat istirahat."
-    }
-   ]
-  },
-  "segmen": [
-   "diagnosis/c1",
-   "diagnosis/c2",
-   "diagnosis/c3",
-   "diagnosis/c4",
-   "diagnosis/c5"
-  ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Penyakit kronik: obat harus selalu diminum, rajin kontrol",
+ "konsul": {
+  "sp-kardio": {
+   "nilai": "netral",
+   "alasan": "Terapi alat dipertimbangkan setelah terapi obat optimal dan penilaian LVEF; bukan langkah pertama."
+  }
+ },
+ "edukasi": {
+  "peny-kronik": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Penyakit kronik: obat harus selalu diminum, rajin kontrol"
+  },
+  "obat-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
    ]
   },
-  {
-   "id": "e2",
-   "teks": "Diet, olahraga, berhenti merokok",
+  "kontrol-rutin": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  "gh-rendah-garam": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ],
+   "detail": "Diet, olahraga, berhenti merokok"
+  },
+  "gh-olahraga": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ]
   },
-  {
-   "id": "e3",
-   "teks": "Komplikasi hipertensi: otak, mata, jantung, ginjal",
+  "gh-rokok": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  "peny-komplikasi": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "detail": "Komplikasi hipertensi: otak, mata, jantung, ginjal"
   },
-  {
-   "id": "e4",
-   "teks": "Kembali ke dokter bila sesak, batuk malam, makin mudah lelah, atau nyeri kepala hebat",
+  "bahaya-sesak": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
-   ]
+   ],
+   "detail": "Kembali ke dokter bila sesak, batuk malam, makin mudah lelah, atau nyeri kepala hebat"
   },
-  {
-   "id": "e5",
-   "teks": "Minum air sebanyak-banyaknya supaya ginjal bersih",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-minum-banyak": {
+   "nilai": "salah",
    "alasan": "Pada gagal jantung asupan cairan diatur; minum berlebihan memperberat kongesti."
   },
-  {
-   "id": "e6",
-   "teks": "Obat kencing dihentikan saja bila kaki sudah tidak bengkak",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-diuretik-henti": {
+   "nilai": "salah",
    "alasan": "Obat gagal jantung diminum terus; menghentikan sendiri memicu kekambuhan."
   },
-  {
-   "id": "e7",
-   "teks": "Boleh minum obat kuat (sildenafil) bila perlu",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-obat-kuat": {
+   "nilai": "salah",
    "alasan": "Slide: Viagra tidak direkomendasikan pada gagal jantung."
   },
-  {
-   "id": "e8",
-   "teks": "Istirahat total di tempat tidur, jangan bergerak sama sekali",
-   "kunci": false,
-   "jenis": "mitos",
+  "b-tirah-total": {
+   "nilai": "salah",
    "alasan": "Latihan fisik bertahap dianjurkan (slide); tirah baring lama melemahkan otot dan memicu trombosis."
   }
- ],
- "disposisi": {
-  "benar": "kontrol",
-  "alasanOpsi": [
+ },
+ "diagnosis": {
+  "final": "gagal-jantung",
+  "dd": [
    {
-    "teks": "Rawat jalan: obat gagal jantung, diet, pantau BB dan gejala, kontrol berkala",
-    "benar": true,
-    "jenis": "tepat"
+    "id": "urolitiasis",
+    "alasan": "DD nyeri pinggang di slide: nyeri ketok CVA negatif, tanpa kolik atau hematuria; nyeri berkaitan gerak dan angkat beban."
    },
    {
-    "teks": "Tidak perlu kontrol bila tidak sesak",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Gagal jantung kronik perlu titrasi obat dan pemantauan elektrolit-ginjal."
-   },
-   {
-    "teks": "Cukup lanjutkan tiga obat lama",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Regimen lama tidak mengendalikan TD dan tidak mengobati gagal jantung."
-   },
-   {
-    "teks": "Rawat inap untuk diuretik IV",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Tidak ada edema paru akut atau dekompensasi; diuretik oral cukup."
-   },
-   {
-    "teks": "Rawat ICU untuk pemantauan jantung",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Hemodinamik stabil; ICU tidak perlu."
+    "id": "ckd",
+    "alasan": "DD nyeri pinggang di slide: ballotement negatif, kreatinin 1,0, protein urin negatif."
    }
   ],
+  "penyerta": [
+   {
+    "id": "pjh",
+    "alasan": "Etiologi: hipertensi lama tidak terkontrol dengan LVH di EKG dan hipertrofi konsentrik (CHF ec HHD, slide)."
+   }
+  ],
+  "pengecoh": {
+   "gja": "Paru bersih tanpa edema paru akut dan tanda vital stabil: gagal jantung kronik.",
+   "pjk": "Tidak ada angina dan EKG tanpa Q patologis atau iskemia; ada LVH dan hipertensi lama.",
+   "ppok": "Tidak merokok, auskultasi paru normal; sesak membaik saat duduk (ortopnea).",
+   "sindrom-nefrotik": "Edema ringan dengan protein urin negatif; edema dijelaskan gagal jantung.",
+   "hnp": "Nyeri tidak menjalar, SLR negatif, sensorik-motorik normal.",
+   "nefropati-dm": "GDS 118 dan HbA1c 5,6%: tidak ada DM.",
+   "retinopati-ht": "Visus 6/6 dan funduskopi tanpa retinopati."
+  },
+  "klasifikasi": [
+   {
+    "tanya": "Kelas fungsional NYHA?",
+    "opsi": [
+     {
+      "teks": "NYHA I",
+      "benar": false,
+      "alasan": "Pasien bergejala (sesak saat jalan 50 m)."
+     },
+     {
+      "teks": "NYHA II",
+      "benar": false,
+      "alasan": "Sesak muncul pada aktivitas lebih ringan dari biasa (jalan 50 m), bukan hanya aktivitas biasa."
+     },
+     {
+      "teks": "NYHA III",
+      "benar": true
+     },
+     {
+      "teks": "NYHA IV",
+      "benar": false,
+      "alasan": "Nyaman saat duduk istirahat; NYHA IV bergejala saat istirahat."
+     }
+    ]
+   }
+  ]
+ },
+ "disposisi": {
+  "benar": "pulang-kontrol",
   "penjelasan": {
    "pulang": "Pulang tanpa jadwal kontrol membuat titrasi obat dan pemantauan kalium-ginjal (spironolakton, ACEi) tidak terjadi.",
-   "rawat": "Pasien stabil, paru bersih: rawat inap berlebihan.",
-   "rujuk": "Gagal jantung kronik stabil dapat dikelola di poli ini; rujuk bila tidak respons atau butuh terapi alat."
+   "rawat-inap": "Pasien stabil, paru bersih: rawat inap berlebihan.",
+   "rujuk": "Gagal jantung kronik stabil dapat dikelola di poli ini; rujuk bila tidak respons atau butuh terapi alat.",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
+ "targetWaktu": [],
  "catatan": [
   "Slide menulis Na diklofenak 2 x 25 mg untuk nyeri pinggang; di Mode Pasien dinilai berbahaya karena NSAID memperberat gagal jantung.",
   "Resep slide memakai ramipril, sedangkan rencana terapi menulis captopril.",
