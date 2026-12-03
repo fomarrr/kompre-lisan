@@ -397,3 +397,14 @@ test("penunjang: kasus bisa menandai pemeriksaan tidak tersedia (harus dirujuk);
   assert.equal(hasilPenunjang2(ses, p, kat, "gdp").status, "tidak-tersedia");
   assert.ok(!cekPasien2(p, kat, KASUS()).errors.some((m) => /gdp/.test(m)));
 });
+
+test("cekPasien2: status yang dicapai lewat status perantara dianggap tercapai", () => {
+  const p = PAS();
+  p.status = [
+    { id: "awal", vital: V(93), deskripsi: "Nyeri berat.", transisi: [{ ke: "baik", dengan: ["o2-nk", "aspirin"] }, { ke: "mid", dengan: ["o2-nk"] }] },
+    { id: "baik", akhir: true, vital: V(98), deskripsi: "Membaik." },
+    { id: "syok", akhir: true, vital: V(85), deskripsi: "Syok." },
+    { id: "mid", vital: V(95), deskripsi: "Oksigen saja.", transisi: [{ ke: "syok", menit: 30, tanpa: ["aspirin"] }] },
+  ];
+  assert.doesNotMatch(cekPasien2(p, KAT(), KASUS()).errors.join("\n"), /tidak bisa dicapai/);
+});

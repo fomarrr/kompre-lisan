@@ -1229,7 +1229,7 @@
       }
       const capai = new Set([graf[0].id]), antre = [graf[0].id];
       while (antre.length) {
-        const st = graf.find((x) => x.id === antre.shift());
+        const cur = antre.shift(), st = graf.find((x) => x.id === cur);
         for (const tr of (st && st.transisi) || []) if (sid.has(tr.ke) && !capai.has(tr.ke)) { capai.add(tr.ke); antre.push(tr.ke); }
       }
       for (const st of graf) if (!capai.has(st.id)) e(`status ${st.id} tidak bisa dicapai`);
