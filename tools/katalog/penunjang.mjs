@@ -128,6 +128,7 @@ ct-abd | CT scan abdomen | 90 | oi | Organ intraabdomen dalam batas normal. | �
 ct-toraks | CT scan toraks | 90 | oi | Parenkim paru dan mediastinum normal. | –
 ct-sinus | CT scan sinus paranasal | 60 | o | Sinus paranasal lusen, kompleks ostiomeatal terbuka. | –
 ct-nasofaring | CT scan nasofaring dengan kontras | 60 | o | Nasofaring simetris, fossa Rosenmuller terbuka, tidak tampak massa. | –
+ct-urografi | CT urografi kontras | 60 | o | Sistem pelviokalises dan ureter normal, tidak tampak batu. | –
 ct-temporal | CT scan tulang temporal | 60 | o | Mastoid dan telinga tengah terpneumatisasi baik, tidak ada destruksi tulang. | –
 cta | CT angiografi toraks/aorta | 90 | oi | Aorta normal, tidak ada diseksi; arteri pulmonalis tanpa emboli. | –
 mri-kepala | MRI kepala | 240 | o | Tidak tampak kelainan parenkim otak. | –

@@ -2226,12 +2226,15 @@
    "golongan": "Vasoaktif dan resusitasi",
    "nama": "Natrium bikarbonat",
    "rute": [
-    "IV"
+    "IV",
+    "PO"
    ],
    "dosis": {
     "dewasa": [
      "1 mEq/kg IV",
-     "50 mEq IV"
+     "50 mEq IV",
+     "2 x 5 g PO",
+     "5 g IV bolus"
     ],
     "anak": [
      "1 mEq/kg IV"
@@ -4452,7 +4455,36 @@
    "dosis": {
     "dewasa": [
      "1 x 100 mg",
-     "1 x 300 mg"
+     "1 x 300 mg",
+     "1 x 900 mg"
+    ]
+   }
+  },
+  {
+   "id": "tamsulosin",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Tamsulosin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,2–0,4 mg",
+     "0,4 g 1x/hari",
+     "0,4 mg 3x/hari"
+    ]
+   }
+  },
+  {
+   "id": "finasterid",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Finasterid",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 5 mg"
     ]
    }
   },

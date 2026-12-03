@@ -1,4 +1,10 @@
 {
+ "alopurinol": {
+  "dewasa": [
+   "1 x 100 mg",
+   "1 x 900 mg"
+  ]
+ },
  "ampisilin": {
   "dewasa": [
    "2 g IV",
@@ -21,6 +27,12 @@
   "anak": [
    "250 mcg",
    "250 mg/hari"
+  ]
+ },
+ "bikarbonat": {
+  "dewasa": [
+   "2 x 5 g PO",
+   "5 g IV bolus"
   ]
  },
  "bisoprolol": {
@@ -212,6 +224,13 @@
   "dewasa": [
    "2 g",
    "2 g diminum"
+  ]
+ },
+ "tamsulosin": {
+  "dewasa": [
+   "0,2–0,4 mg",
+   "0,4 g 1x/hari",
+   "0,4 mg 3x/hari"
   ]
  },
  "tramadol": {

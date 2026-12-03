@@ -85,6 +85,7 @@ gu-volume | Jumlah kencing | Tanyakan jumlah kencing berkurang | Jumlahnya biasa
 gu-pinggang | Nyeri pinggang | Tanyakan nyeri pinggang | Tidak, Dok.
 gu-keputihan | Keputihan/duh | Tanyakan keputihan atau duh dari kelamin | Tidak ada, Dok.
 gu-ereksi | Disfungsi ereksi | Tanyakan gangguan ereksi | Tidak ada masalah, Dok. ;; Tidak relevan untuk anak. ;; Tidak relevan untuk bayi.
+gu-ipss | Skor IPSS | Tanyakan kuesioner IPSS dan kualitas hidup | Skor IPSS 3, kualitas hidup baik.
 == Neurologi
 nr-sakitkepala | Sakit kepala | Tanyakan sakit kepala | Tidak sakit kepala, Dok.
 nr-kejang | Kejang | Tanyakan kejang | Tidak pernah kejang, Dok.

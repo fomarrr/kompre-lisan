@@ -183,7 +183,7 @@ norepinefrin | Norepinefrin | IV | 0,05–0,5 mcg/kg/menit IV | 0,05–1 mcg/kg/
 dobutamin | Dobutamin | IV | 2–20 mcg/kg/menit IV | 2–20 mcg/kg/menit
 dopamin | Dopamin | IV | 5–20 mcg/kg/menit IV | 5–20 mcg/kg/menit
 lidokain | Lidokain IV | IV | 1–1,5 mg/kg IV; 1 mg/kg IV profilaksis aritmia | 1 mg/kg IV
-bikarbonat | Natrium bikarbonat | IV | 1 mEq/kg IV; 50 mEq IV | 1 mEq/kg IV
+bikarbonat | Natrium bikarbonat | IV, PO | 1 mEq/kg IV; 50 mEq IV | 1 mEq/kg IV
 == Antidiabetik
 metformin | Metformin | PO | 3 x 500 mg pc; 2 x 500 mg; 2 x 850 mg; 3 x 1.000 mg ac; 1 x 3.000 mg
 glibenklamid | Glibenklamid | PO | 1 x 2,5 mg; 1 x 5 mg; 2 x 5 mg
@@ -337,6 +337,8 @@ sabu | Serum antibisa ular (SABU) | IV | 2 vial dalam 100 mL NaCl 0,9% IV | 2 vi
 var | Vaksin antirabies (VAR) | IM | 0,5 mL IM hari 0 (2 dosis), 7, 21 | 0,5 mL IM hari 0 (2 dosis), 7, 21
 sar | Serum antirabies (SAR) | infiltrasi | 40 IU/kg infiltrasi di sekitar luka | 40 IU/kg infiltrasi
 alopurinol | Alopurinol | PO | 1 x 100 mg; 1 x 300 mg
+tamsulosin | Tamsulosin | PO
+finasterid | Finasterid | PO | 1 x 5 mg
 glukosamin | Glukosamin-kondroitin | PO | 1 x 1.500 mg
 kolkisin | Kolkisin | PO | 2 x 0,5 mg; 1,2 mg lalu 0,6 mg 1 jam kemudian
 `;

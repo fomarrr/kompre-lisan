@@ -554,6 +554,13 @@
   }
  },
  {
+  "id": "gu-ipss",
+  "grup": "Genitourinaria",
+  "label": "Skor IPSS",
+  "aksi": "Tanyakan kuesioner IPSS dan kualitas hidup",
+  "jawab": "Skor IPSS 3, kualitas hidup baik."
+ },
+ {
   "id": "nr-sakitkepala",
   "grup": "Neurologi",
   "label": "Sakit kepala",

@@ -1725,6 +1725,20 @@
   "rujukan": ""
  },
  {
+  "id": "ct-urografi",
+  "grup": "Pencitraan",
+  "sub": "CT dan MRI",
+  "label": "CT urografi kontras",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Sistem pelviokalises dan ureter normal, tidak tampak batu.",
+  "rujukan": ""
+ },
+ {
   "id": "ct-temporal",
   "grup": "Pencitraan",
   "sub": "CT dan MRI",
