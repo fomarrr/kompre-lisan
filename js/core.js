@@ -584,6 +584,12 @@
     return sisa > 0 ? { status: "menunggu", sisaDetik: sisa } : { status: "ada", sisaDetik: 0 };
   }
 
+  // Seconds until the nearest pending test result (0 when nothing is waiting): for "wait for the next result"
+  function sisaHasilBerikutnya(ses, p) {
+    const sisa = Object.keys(ses.pp).map((id) => hasilPP(ses, p, id)).filter((h) => h.status === "menunggu").map((h) => h.sisaDetik);
+    return sisa.length ? Math.min(...sisa) : 0;
+  }
+
   const normDiag = (s) => String(s || "").toLocaleLowerCase("id").normalize("NFKD").replace(/[̀-ͯ]/g, "")
     .replace(/[^a-z0-9]+/g, " ").trim();
   function cocokDiagnosis(teks, daftar) {
@@ -917,7 +923,7 @@
     siapSimulasi, bagianUjian, antreanStase, ambilAntrean, lanjutanBagian, biayaSegmen, fmtJam, fmtBiaya, isiSegmen, tambahWaktu, jamBagian, jamTotal,
     bukaSegmen, cekSegmen, sudahCek, statusSegmen, belumDikerjakan, nilaiSegmen, ringkasVignette,
     emptyState, normState, mergeState, bersihkanProgres, jalankanMigrasi,
-    hitungJatuhTempo, BIAYA_PASIEN, mulaiPasien, aksiPasien, majuJam, evaluasiStatus, vitalPasien, statusPasien, hasilPP, cocokDiagnosis, skorPasien, labBertentangan, cekPasien, createStore, dayKey, encodeTransfer, decodeTransfer,
+    hitungJatuhTempo, BIAYA_PASIEN, mulaiPasien, aksiPasien, majuJam, evaluasiStatus, vitalPasien, statusPasien, hasilPP, sisaHasilBerikutnya, cocokDiagnosis, skorPasien, labBertentangan, cekPasien, createStore, dayKey, encodeTransfer, decodeTransfer,
     utcDay, syncTotal, bumpSync, syncPlan,
     createDictation,
   };

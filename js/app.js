@@ -913,6 +913,8 @@
     const j = $("#pJam", el);
     if (j) j.textContent = KL.fmtJam(Math.floor(pas.jam));
     if (statusBerubah) drawVital(el, true);
+    const nx = $("#pNext", el), sisa = KL.sisaHasilBerikutnya(pas, pasData);
+    if (nx) { nx.hidden = !sisa; if (sisa) nx.textContent = `Ke hasil berikutnya · ${KL.fmtJam(Math.ceil(sisa))}`; }
     if (pasTab !== "pp") return;
     $$("[data-sisa]", el).forEach((x) => {
       const h = KL.hasilPP(pas, pasData, x.dataset.sisa);
@@ -937,30 +939,42 @@
           <button type="button" class="btn btn-primary btn-sm" id="pSelesai">Selesai</button>
         </div>
         <div class="mon" id="pMon" aria-label="Monitor tanda vital"></div>
+        <div class="pwait" role="group" aria-label="Majukan jam simulasi"><span class="pwait-l">Tunggu</span><button type="button" class="btn btn-wait btn-sm" data-tunggu="300">5 mnt</button><button type="button" class="btn btn-wait btn-sm" data-tunggu="900">15 mnt</button><button type="button" class="btn btn-wait btn-sm" data-tunggu="1800">30 mnt</button><button type="button" class="btn btn-primary btn-sm" id="pNext" hidden></button></div>
       </div></div>
       <div class="pinfo">
         <div class="row" style="gap:6px"><span class="chip">${esc(c.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span>${p.akut ? '<span class="chip chip-red">Akut</span>' : ""}<span class="grow"></span><span class="tiny muted ai-label">Kasus simulasi AI</span></div>
         <p class="small" style="margin-top:8px"><span class="muted">Keluhan utama:</span> ${esc(p.keluhan)}</p>
         ${p.keterangan ? `<p class="tiny muted" style="margin-top:2px">${esc(p.keterangan)}</p>` : ""}
-        <div class="row" style="margin-top:8px;flex-wrap:nowrap;align-items:flex-start"><p class="small grow" id="pStatus"></p><button type="button" class="btn btn-soft btn-sm" id="pTunggu" style="flex:none">Tunggu 5 menit</button></div>
+        <p class="small" id="pStatus" style="margin-top:8px"></p>
         <blockquote class="pquote">“${esc(p.pembuka)}”</blockquote>
       </div>
       <div class="ptabs" role="tablist">${TABS.map(([id, l]) => `<button type="button" role="tab" data-tab="${id}" aria-selected="${pasTab === id}">${l}</button>`).join("")}</div>
       <div id="pPanel"></div>`;
     drawVital(el);
     drawPanel(el);
+    segarkan(el, false);
     $$("[data-tab]", el).forEach((b) => b.addEventListener("click", () => {
       pasTab = b.dataset.tab; pasPilihDosis = "";
       $$("[data-tab]", el).forEach((x) => x.setAttribute("aria-selected", x === b));
       drawPanel(el);
       b.scrollIntoView({ block: "nearest", inline: "nearest" });
     }));
-    $("#pTunggu", el).addEventListener("click", () => { const st = pas.status; KL.majuJam(pas, pasData, 300); savePas(); segarkan(el, st !== pas.status); drawPanel(el); toast("+5 menit"); });
+    $$("[data-tunggu]", el).forEach((b) => b.addEventListener("click", () => tunggu(el, Number(b.dataset.tunggu))));
+    $("#pNext", el).addEventListener("click", () => { const d = KL.sisaHasilBerikutnya(pas, pasData); if (d > 0) tunggu(el, d, true); });
     $("#pKeluar", el).addEventListener("click", () => go("#/pasien"));
     $("#pSelesai", el).addEventListener("click", async () => {
       if (!(await confirmBox("Selesaikan pasien?", "Skor dan debrief dihitung dari yang sudah dikerjakan.", "Selesai", false, "Kembali"))) return;
       selesaiPasien();
     });
+  }
+  // Move the simulated clock forward; the patient status and pending tests follow
+  function tunggu(el, detik, keHasil) {
+    const st = pas.status;
+    KL.majuJam(pas, pasData, Math.ceil(detik));
+    savePas();
+    segarkan(el, st !== pas.status);
+    drawPanel(el);
+    toast(keHasil ? "Hasil sudah keluar" : `+${Math.round(detik / 60)} menit`);
   }
   function lakukan(el, jenis, id, extra) {
     const st = pas.status;
@@ -987,15 +1001,16 @@
       }).join(""))).join("")}</div>`;
       $$("[data-act]", host).forEach((b) => b.addEventListener("click", () => lakukan(el, jenis, b.dataset.act)));
     } else if (pasTab === "pp") {
-      host.innerHTML = `<div class="card"><p class="tiny muted" style="margin-bottom:6px">Hasil muncul setelah waktu pemeriksaannya berlalu di jam simulasi. Pakai "Tunggu 5 menit" untuk memajukan jam.</p>${grupkan(p.pp, URUT_PP).map(([g, xs]) => grupHtml(g, xs.map((x) => {
+      host.innerHTML = `<div class="card"><p class="tiny muted" style="margin-bottom:6px">Hasil muncul setelah waktu pemeriksaannya berlalu di jam simulasi. Pakai tombol Tunggu di atas, atau "Tunggu hasil ini" di baris yang sedang menunggu.</p>${grupkan(p.pp, URUT_PP).map(([g, xs]) => grupHtml(g, xs.map((x) => {
         const h = KL.hasilPP(pas, p, x.id), tidak = x.tersedia === false;
         const isi = h.status === "belum" ? `<button type="button" class="pact" data-pp="${esc(x.id)}">${esc(x.aksi)}</button>${tidak ? '<span class="pcost">tidak tersedia di sini, rujuk</span>' : `${biaya(KL.BIAYA_PASIEN.pp)}<span class="pcost">hasil ± ${x.waktuMenit} mnt</span>`}`
-          : h.status === "menunggu" ? `<div class="pans muted">Menunggu hasil · <span class="num" data-sisa="${esc(x.id)}">${KL.fmtJam(Math.ceil(h.sisaDetik))}</span></div>`
+          : h.status === "menunggu" ? `<div class="pans muted">Menunggu hasil · <span class="num" data-sisa="${esc(x.id)}">${KL.fmtJam(Math.ceil(h.sisaDetik))}</span> <button type="button" class="btn btn-wait btn-sm" data-tunggu-hasil="${esc(x.id)}">Tunggu hasil ini</button></div>`
           : h.status === "tidak-tersedia" ? '<div class="pans muted">Dirujuk; hasil tidak tersedia di sini.</div>'
           : `<div class="pans">${renderIsi(x.hasil)}${thumbs(x.gambar, "pp:" + x.id)}</div>`;
         return baris(x.id, x.label, isi, h.status !== "belum", baru === `pp:${x.id}`);
       }).join(""))).join("")}</div>`;
       $$("[data-pp]", host).forEach((b) => b.addEventListener("click", () => lakukan(el, "pp", b.dataset.pp)));
+      $$("[data-tunggu-hasil]", host).forEach((b) => b.addEventListener("click", () => { const h = KL.hasilPP(pas, p, b.dataset.tungguHasil); if (h.sisaDetik > 0) tunggu(el, h.sisaDetik, true); }));
     } else if (pasTab === "tindakan") {
       const JN = { prosedur: "Prosedur", cairan: "Cairan", obat: "Obat" };
       const urut = acakTetap(p.tindakan, p.id + "t");

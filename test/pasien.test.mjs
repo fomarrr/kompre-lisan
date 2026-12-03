@@ -179,3 +179,15 @@ test("cekPasien: a chronic case without a status graph needs vitalAwal", () => {
   p.vitalAwal = { td: "120/80", nadi: 80, napas: 18, suhu: 36.6, spo2: 98 };
   assert.deepEqual(KL.cekPasien(p, kasus()).errors, []);
 });
+
+test("sisaHasilBerikutnya: seconds until the nearest pending result, 0 when nothing is waiting", () => {
+  const p = pasien(), s = KL.mulaiPasien(p, 0);
+  assert.equal(KL.sisaHasilBerikutnya(s, p), 0);
+  KL.aksiPasien(s, p, "pp", "lab");
+  KL.aksiPasien(s, p, "pp", "ekg");
+  KL.aksiPasien(s, p, "pp", "ct");
+  assert.equal(KL.sisaHasilBerikutnya(s, p), 5 * 60);
+  KL.majuJam(s, p, KL.sisaHasilBerikutnya(s, p));
+  assert.equal(KL.hasilPP(s, p, "ekg").status, "ada");
+  assert.equal(KL.sisaHasilBerikutnya(s, p), 30 * 60 - 5 * 60 - 30);
+});
