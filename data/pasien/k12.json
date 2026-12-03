@@ -28,91 +28,108 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Bersin dan hidung tersumbat adalah keluhan utama rinitis."
   },
   "mt-merah": {
    "jawab": "Sering gosok-gosok hidung, matanya juga gatal dan berair.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ai-pemicu": {
    "jawab": "Kalau kena debu. Tidur pakai AC, kamarnya banyak mainan boneka dan tumpukan komik.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pemicu debu atau alergen mendukung etiologi alergi."
   },
   "so-lingkungan": {
    "jawab": "Kalau kena debu. Tidur pakai AC, kamarnya banyak mainan boneka dan tumpukan komik.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ai-atopi": {
    "jawab": "Waktu bayi eksim. Bapaknya juga sering bersin-bersin.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-atopi": {
    "jawab": "Waktu bayi eksim. Bapaknya juga sering bersin-bersin.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Riwayat atopi keluarga mendukung rinitis alergi."
   },
   "ob-keluhan": {
    "jawab": "Kadang obat flu dari warung, membaik sebentar lalu kambuh.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-ngorok": {
    "jawab": "Tidur mengorok dan napas lewat mulut, sering terbangun. Nilai sekolah turun.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Mendengkur mengarah ke hipertrofi adenoid penyerta."
   },
   "tk-sekolah": {
    "jawab": "Tidur mengorok dan napas lewat mulut, sering terbangun. Nilai sekolah turun.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-pendengaran": {
    "jawab": "Nonton TV suaranya harus keras. Telinga tidak sakit, tidak keluar cairan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-telinga": {
    "jawab": "Nonton TV suaranya harus keras. Telinga tidak sakit, tidak keluar cairan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-sinus": {
    "jawab": "Tidak ada nyeri wajah. Ingus tidak pernah kental. Penciuman baik.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-demam": {
    "jawab": "Tidak pernah demam.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   }
  },
  "pf": {
@@ -129,7 +146,8 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-hidung": {
    "temuan": "Mukosa konka edema, basah, pucat livide; sekret serosa; tidak ada pus di meatus medius; septum lurus, tidak ada polip.",
@@ -137,7 +155,9 @@
    "segmen": [
     "pf/c1",
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Konka edema pucat livid khas rinitis alergi."
   },
   "kp-mulut": {
    "temuan": "Palatum tinggi; dinding faring belakang tanpa post nasal drip purulen; tonsil T1-T1.",
@@ -145,7 +165,8 @@
    "segmen": [
     "pf/c1",
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-faring": {
    "temuan": "Palatum tinggi; dinding faring belakang tanpa post nasal drip purulen; tonsil T1-T1.",
@@ -153,18 +174,22 @@
    "segmen": [
     "pf/c1",
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-sinus": {
    "temuan": "Tidak ada nyeri tekan atau bengkak di pipi dan dahi.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-telinga": {
    "temuan": "Membran timpani kedua telinga suram, retraksi, tampak gambaran cairan di belakang membran; tidak hiperemis, tidak perforasi.",
-   "kunci": true
+   "kunci": true,
+   "tingkat": "kritis",
+   "alasan": "Membran timpani menilai otitis media efusi."
   },
   "th-garpu": {
    "temuan": "Rinne negatif bilateral, Weber tidak ada lateralisasi: tuli konduktif bilateral."
@@ -176,7 +201,9 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Eosinofilia mendukung alergi."
   },
   "ige": {
    "hasil": "IgE total 420 IU/mL (meningkat)",
@@ -184,7 +211,8 @@
    "segmen": [
     "pp/c1"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "ro-kepala": {
    "hasil": "Sinus paranasal tidak tampak perselubungan atau air fluid level. Lateral: bayangan adenoid membesar menyempitkan jalan napas nasofaring.",
@@ -192,7 +220,8 @@
    "segmen": [
     "pp/c2"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "ct-sinus": {
    "hasil": "Tidak tersedia.",
@@ -216,7 +245,8 @@
    "respons": "Ibu mengerti cara membersihkan kamar.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "cetirizin": {
    "nilai": "benar",
@@ -226,7 +256,8 @@
    "segmen": [
     "tatalaksana/c1",
     "tatalaksana/c6"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "mometason-nasal": {
    "nilai": "benar",
@@ -235,7 +266,8 @@
    "respons": "Diajari cara semprot.",
    "segmen": [
     "tatalaksana/c7"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "nacl-nasal": {
    "nilai": "benar",
@@ -243,12 +275,14 @@
    "respons": "Ibu mencoba dengan spuit.",
    "segmen": [
     "tatalaksana/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-kontrol": {
    "nilai": "benar",
    "alasan": "Evaluasi respons antihistamin dan steroid semprot.",
-   "respons": "Jadwal dicatat."
+   "respons": "Jadwal dicatat.",
+   "tingkat": "rekomendasi"
   },
   "pseudoefedrin": {
    "nilai": "berbahaya",
@@ -300,7 +334,8 @@
   "sp-tht": {
    "nilai": "benar",
    "urgensi": "elektif",
-   "alasan": "Hipertrofi adenoid dan otitis media dengan gangguan dengar perlu evaluasi THT (nasoendoskopi, timpanometri)."
+   "alasan": "Hipertrofi adenoid dan otitis media dengan gangguan dengar perlu evaluasi THT (nasoendoskopi, timpanometri).",
+   "tingkat": "rekomendasi"
   }
  },
  "edukasi": {
@@ -309,33 +344,40 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Hindari pencetus: debu, mainan berbulu, buku berdebu; atur suhu AC dan bersihkan filter"
+   "detail": "Hindari pencetus: debu, mainan berbulu, buku berdebu; atur suhu AC dan bersihkan filter",
+   "tingkat": "kritis",
+   "alasan": "Menghindari alergen adalah dasar terapi."
   },
   "gh-lingkungan": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "obat-semprot": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Cara pakai obat semprot hidung dan cuci hidung"
+   "detail": "Cara pakai obat semprot hidung dan cuci hidung",
+   "tingkat": "kritis",
+   "alasan": "Teknik semprot hidung yang benar menentukan efektivitas."
   },
   "obat-cuci-hidung": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kontrol-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Kontrol, terutama untuk pendengaran"
+   "detail": "Kontrol, terutama untuk pendengaran",
+   "tingkat": "rekomendasi"
   },
   "m-alergi-hilang": {
    "nilai": "salah",
@@ -359,17 +401,20 @@
   "dd": [
    {
     "id": "rinosinusitis",
-    "alasan": "Tanpa nyeri wajah, sekret purulen, atau gangguan penghidu; foto sinus bersih."
+    "alasan": "Tanpa nyeri wajah, sekret purulen, atau gangguan penghidu; foto sinus bersih.",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [
    {
     "id": "hipertrofi-adenoid",
-    "alasan": "Mengorok, napas lewat mulut, palatum tinggi (slide: hipertrofi adenoid)."
+    "alasan": "Mengorok, napas lewat mulut, palatum tinggi (slide: hipertrofi adenoid).",
+    "tingkat": "kritis"
    },
    {
     "id": "ome",
-    "alasan": "Pendengaran turun, membran timpani suram dan retraksi dengan gambaran cairan, Rinne negatif bilateral."
+    "alasan": "Pendengaran turun, membran timpani suram dan retraksi dengan gambaran cairan, Rinne negatif bilateral.",
+    "tingkat": "rekomendasi"
    }
   ],
   "pengecoh": {
@@ -415,7 +460,7 @@
    "operasi": "Indikasi adenoidektomi dinilai SpTHT setelah evaluasi, bukan operasi langsung."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Sebagian dosis slide adalah dosis dewasa (pseudoefedrin 3 x 120 mg); pada anak 8 tahun dinilai berbahaya."
  ]

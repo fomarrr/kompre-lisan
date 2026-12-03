@@ -1,0 +1,13 @@
+anamnesis nr-kejang | Ciri kejang (lama, umum atau fokal, berulang) membedakan sederhana dan kompleks.
+anamnesis um-demam | Kejang harus terjadi saat demam untuk disebut kejang demam.
+anamnesis gi-muntah | Muntah menyaring infeksi susunan saraf pusat.
+anamnesis th-telinga | Nyeri telinga mencari sumber demam.
+pf nr-rangsang | Tanda rangsang meningeal menyingkirkan meningitis.
+pf ttv-suhu | Suhu memastikan demam.
+pf ku-avpu | Kesadaran setelah kejang membedakan dari ensefalitis.
+penunjang dpl | DPL mencari sumber infeksi penyebab demam.
+penunjang gds | GDS menyingkirkan hipoglikemia sebagai penyebab kejang.
+edukasi rawat-kejang | Orang tua harus tahu pertolongan pertama saat kejang.
+edukasi bahaya-kejang | Kejang lama atau fokal perlu segera ke RS.
+tindakan parasetamol
+tindakan diazepam

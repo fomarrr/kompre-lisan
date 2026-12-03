@@ -1,0 +1,13 @@
+anamnesis ms-sendi | Lokasi sendi yang nyeri membedakan OA dari artritis lain.
+anamnesis ms-kaku | Kaku pagi kurang dari 30 menit membedakan OA dari artritis reumatoid.
+anamnesis ku-pemberat | Nyeri yang memberat saat aktivitas khas OA.
+anamnesis gi-ulu | Riwayat keluhan lambung menentukan pilihan analgesik.
+pf sl-feel | Krepitasi dan nyeri tekan adalah temuan khas OA.
+pf sl-move | ROM menilai keterbatasan fungsi sendi.
+pf an-bbtb | Obesitas adalah faktor risiko yang bisa diubah.
+penunjang ro-ekstremitas | Rontgen menunjukkan penyempitan celah sendi dan osteofit.
+edukasi gh-berat-badan | Turun berat badan mengurangi beban sendi.
+edukasi peny-perjalanan | Pasien perlu paham OA bersifat degeneratif.
+tindakan parasetamol
+tindakan nf-latihan
+dd ra

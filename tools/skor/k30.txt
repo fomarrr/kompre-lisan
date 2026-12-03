@@ -1,0 +1,12 @@
+anamnesis ob-keluhan | Pemakaian steroid adalah penyebab Cushing tersering.
+anamnesis ob-jamu | Jamu atau obat warung sering mengandung steroid.
+anamnesis um-bb | Kenaikan berat badan adalah gejala Cushing.
+anamnesis kl-gatal | Gatal kronik adalah alasan pasien memakai steroid.
+pf en-cushing | Moon face, buffalo hump, dan striae adalah stigmata Cushing.
+pf ttv-td | Hipertensi adalah komplikasi kelebihan kortisol.
+pf kl-lesi | Efloresensi menegakkan penyakit kulit yang mendasari.
+penunjang kortisol-urin | Kortisol urin menilai kelebihan kortisol.
+edukasi obat-jangan-henti | Steroid tidak boleh dihentikan mendadak karena risiko krisis adrenal.
+edukasi bahaya-krisis-adrenal | Pasien harus mengenali tanda krisis adrenal.
+tindakan prednison
+dd liken-simpleks

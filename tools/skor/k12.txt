@@ -1,0 +1,13 @@
+anamnesis th-pilek | Bersin dan hidung tersumbat adalah keluhan utama rinitis.
+anamnesis ai-pemicu | Pemicu debu atau alergen mendukung etiologi alergi.
+anamnesis rpk-atopi | Riwayat atopi keluarga mendukung rinitis alergi.
+anamnesis rs-ngorok | Mendengkur mengarah ke hipertrofi adenoid penyerta.
+pf th-hidung | Konka edema pucat livid khas rinitis alergi.
+pf th-telinga | Membran timpani menilai otitis media efusi.
+penunjang hitjenis | Eosinofilia mendukung alergi.
+edukasi gh-pencetus | Menghindari alergen adalah dasar terapi.
+edukasi obat-semprot | Teknik semprot hidung yang benar menentukan efektivitas.
+tindakan nf-alergen
+tindakan cetirizin
+tindakan mometason-nasal
+dd hipertrofi-adenoid

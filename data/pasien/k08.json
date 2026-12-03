@@ -28,133 +28,156 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-rutin": {
    "jawab": "Dapat obat merah dari bidan, tapi jarang diminum karena mual dan susah BAB.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-kepatuhan": {
    "jawab": "Dapat obat merah dari bidan, tapi jarang diminum karena mual dan susah BAB.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kepatuhan minum tablet besi menjelaskan anemia saat hamil."
   },
   "um-bb": {
    "jawab": "Dulu 42 kg, sekarang 48 kg.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-makan": {
    "jawab": "Nasi sama tempe, daging jarang sekali, sayur juga jarang. Tiap habis makan minum teh manis.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Asupan besi yang kurang adalah penyebab tersering."
   },
   "um-lemas": {
    "jawab": "Sebulan ini makin lemas. Sebelum hamil tidak. Kadang berdebar kalau jalan cepat. Tadi pagi sudah makan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Lemas dan mudah lelah adalah gejala utama anemia."
   },
   "kv-berdebar": {
    "jawab": "Sebulan ini makin lemas. Sebelum hamil tidak. Kadang berdebar kalau jalan cepat. Tadi pagi sudah makan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-demam": {
    "jawab": "Tidak ada, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-sakitkepala": {
    "jawab": "Tidak ada. Tensi waktu ke bidan katanya normal.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-muntah": {
    "jawab": "Mual biasa saja, tidak sampai dirawat.",
    "kunci": true,
    "segmen": [
     "anamnesis/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-perdarahan": {
    "jawab": "Tidak pernah, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Perdarahan menyingkirkan penyebab kehilangan darah."
   },
   "rpd-rawat": {
    "jawab": "Tidak ada yang tahu, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-serupa": {
    "jawab": "Tidak ada yang tahu, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-haid": {
    "jawab": "Haid biasa, 5 hari, teratur. Ini hamil pertama.",
    "kunci": true,
    "segmen": [
     "anamnesis/c11"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-paritas": {
    "jawab": "Haid biasa, 5 hari, teratur. Ini hamil pertama.",
    "kunci": true,
    "segmen": [
     "anamnesis/c11"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-kb": {
    "jawab": "Belum pernah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c12"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-pekerjaan": {
    "jawab": "Menikah tahun lalu, suami buruh harian. Makan seadanya. Tidak merokok. Belum punya BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c13"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-biaya": {
    "jawab": "Menikah tahun lalu, suami buruh harian. Makan seadanya. Tidak merokok. Belum punya BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c13"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-rokok": {
    "jawab": "Menikah tahun lalu, suami buruh harian. Makan seadanya. Tidak merokok. Belum punya BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c13"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-lingkungan": {
    "jawab": "Pakai sandal, Dok."
@@ -165,87 +188,103 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Takikardia menilai beratnya anemia."
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Tampak sakit sedang, compos mentis. TD 110/70, nadi 92, napas 18, suhu 36,6 °C.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "BB 48 kg (sebelum hamil 42 kg), TB 150 cm, IMT pra-hamil 18,7.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-konj": {
    "temuan": "Konjungtiva pucat, sklera anikterik.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Konjungtiva pucat adalah tanda klinis anemia."
   },
   "mt-sklera": {
    "temuan": "Konjungtiva pucat, sklera anikterik.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ab-hepar": {
    "temuan": "Tidak ada hepatomegali, tidak ada edema ekstremitas.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ek-edema": {
    "temuan": "Tidak ada hepatomegali, tidak ada edema ekstremitas.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-tfu": {
    "temuan": "TFU 32 cm, DJJ 148 x/menit teratur.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-djj": {
    "temuan": "TFU 32 cm, DJJ 148 x/menit teratur.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "DJJ menilai kesejahteraan janin."
   },
   "ob-leopold": {
    "temuan": "Leopold I 4 jari di atas umbilikus (± 32 cm); II punggung kanan; III presentasi kepala; IV 5/5.",
@@ -257,14 +296,16 @@
     {
      "src": "img/k08/p129.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gn-inspekulo": {
    "temuan": "Tidak tampak darah atau jaringan keluar.",
    "kunci": true,
    "segmen": [
     "pf/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ek-akral": {
    "temuan": "Kuku pucat, tidak koilonikia. Lidah tidak atrofi."
@@ -279,14 +320,17 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Hb dan indeks eritrosit menentukan derajat dan jenis anemia."
   },
   "apusan": {
    "hasil": "Anemia mikrositik hipokrom, sel pensil, tidak ada sel target.",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "besi": {
    "hasil": "Ferritin 8 ng/mL; SI 25; TIBC 480",
@@ -294,21 +338,25 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "kritis",
+   "alasan": "Feritin rendah memastikan defisiensi besi."
   },
   "urinalisis": {
    "hasil": "Protein negatif, leukosit negatif, nitrit negatif.",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gds": {
    "hasil": "GDS 92 mg/dL",
    "kunci": true,
    "segmen": [
     "pp/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hemostasis": {
    "hasil": "PT/APTT normal; SGOT 18, SGPT 15",
@@ -316,7 +364,8 @@
    "segmen": [
     "pp/c6"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "hati": {
    "hasil": "PT/APTT normal; SGOT 18, SGPT 15",
@@ -324,7 +373,8 @@
    "segmen": [
     "pp/c6"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "swab-pcr": {
    "hasil": "Dijadwalkan menjelang persalinan.",
@@ -332,7 +382,8 @@
    "segmen": [
     "pp/c7"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "goldar": {
    "hasil": "Golongan darah O, rhesus positif"
@@ -366,7 +417,8 @@
    "respons": "Resep diberikan.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "asamfolat": {
    "nilai": "benar",
@@ -375,7 +427,8 @@
    "respons": "Resep diberikan.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "vitc": {
    "nilai": "benar",
@@ -384,17 +437,20 @@
    "respons": "Resep diberikan.",
    "segmen": [
     "tatalaksana/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "cr-nacl": {
    "nilai": "benar",
    "alasan": "Akses vena untuk persiapan transfusi selama rujukan.",
-   "respons": "IV line terpasang."
+   "respons": "IV line terpasang.",
+   "tingkat": "rekomendasi"
   },
   "mon-ttv": {
    "nilai": "benar",
    "alasan": "Anemia berat berisiko gawat janin; pantau sebelum rujuk.",
-   "respons": "DJJ 148 x/menit."
+   "respons": "DJJ 148 x/menit.",
+   "tingkat": "rekomendasi"
   },
   "cr-wb": {
    "nilai": "berbahaya",
@@ -438,14 +494,16 @@
   },
   "iv-perifer": {
    "nilai": "benar",
-   "alasan": "Pasang IV line sebelum rujuk (slide)."
+   "alasan": "Pasang IV line sebelum rujuk (slide).",
+   "tingkat": "rekomendasi"
   }
  },
  "konsul": {
   "sp-og": {
    "nilai": "benar",
    "urgensi": "cito",
-   "alasan": "Hb < 7: indikasi transfusi PRC (4 x ΔHb x BB), lalu rujuk (slide)."
+   "alasan": "Hb < 7: indikasi transfusi PRC (4 x ΔHb x BB), lalu rujuk (slide).",
+   "tingkat": "kritis"
   }
  },
  "edukasi": {
@@ -454,34 +512,41 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Minum tablet tambah darah rutin; efek samping mual, muntah, sulit BAB bisa diatasi"
+   "detail": "Minum tablet tambah darah rutin; efek samping mual, muntah, sulit BAB bisa diatasi",
+   "tingkat": "kritis",
+   "alasan": "Kepatuhan tablet besi dan efek sampingnya harus dipahami."
   },
   "obat-efek-samping": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gh-besi": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Makan daging merah, hati, sayur hijau, buah, vitamin C; hindari kopi dan teh"
+   "detail": "Makan daging merah, hati, sayur hijau, buah, vitamin C; hindari kopi dan teh",
+   "tingkat": "kritis",
+   "alasan": "Pola makan sumber besi membantu pemulihan."
   },
   "rawat-anc": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Ikut kelas ibu hamil"
+   "detail": "Ikut kelas ibu hamil",
+   "tingkat": "rekomendasi"
   },
   "rawat-kb": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Kontrasepsi pascasalin dan rencanakan kehamilan berikutnya"
+   "detail": "Kontrasepsi pascasalin dan rencanakan kehamilan berikutnya",
+   "tingkat": "rekomendasi"
   },
   "m-besi-bahaya": {
    "nilai": "salah",
@@ -501,29 +566,35 @@
   "dd": [
    {
     "id": "preeklamsia-berat",
-    "alasan": "TD 110/70, proteinuria negatif, tanpa nyeri kepala atau nyeri ulu hati."
+    "alasan": "TD 110/70, proteinuria negatif, tanpa nyeri kepala atau nyeri ulu hati.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "hipoglikemia",
-    "alasan": "GDS 92 dan sudah makan; konjungtiva pucat dan Hb 6,8 menjelaskan keluhan."
+    "alasan": "GDS 92 dan sudah makan; konjungtiva pucat dan Hb 6,8 menjelaskan keluhan.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "anemia-penyakit-kronik",
-    "alasan": "Ferritin rendah dan TIBC naik; pada penyakit kronis ferritin normal-tinggi dan TIBC turun."
+    "alasan": "Ferritin rendah dan TIBC naik; pada penyakit kronis ferritin normal-tinggi dan TIBC turun.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "talasemia",
-    "alasan": "Ferritin rendah, tidak ada sel target; talasemia dengan ferritin normal."
+    "alasan": "Ferritin rendah, tidak ada sel target; talasemia dengan ferritin normal.",
+    "tingkat": "kritis"
    },
    {
     "id": "leukemia-akut",
-    "alasan": "Leukosit dan trombosit normal, apusan tanpa sel blas."
+    "alasan": "Leukosit dan trombosit normal, apusan tanpa sel blas.",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [
    {
     "id": "hamil-normal",
-    "alasan": "G1P0A0 hamil 30 minggu, janin presentasi kepala tunggal hidup (JPKTH)."
+    "alasan": "G1P0A0 hamil 30 minggu, janin presentasi kepala tunggal hidup (JPKTH).",
+    "tingkat": "rekomendasi"
    }
   ],
   "pengecoh": {
@@ -561,7 +632,7 @@
    "operasi": "Tidak ada perdarahan aktif yang perlu dioperasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Syarat transfusi di slide ditulis 'jika Ht > 20%' (arah tanda janggal).",
   "Dosis vitamin C ditandai ragu oleh penulis sumber (60 mg atau 180 mg)."

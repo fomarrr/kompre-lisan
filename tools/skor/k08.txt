@@ -1,0 +1,14 @@
+anamnesis um-lemas | Lemas dan mudah lelah adalah gejala utama anemia.
+anamnesis ob-kepatuhan | Kepatuhan minum tablet besi menjelaskan anemia saat hamil.
+anamnesis kb-makan | Asupan besi yang kurang adalah penyebab tersering.
+anamnesis og-perdarahan | Perdarahan menyingkirkan penyebab kehilangan darah.
+pf mt-konj | Konjungtiva pucat adalah tanda klinis anemia.
+pf ttv-nadi | Takikardia menilai beratnya anemia.
+pf ob-djj | DJJ menilai kesejahteraan janin.
+penunjang dpl | Hb dan indeks eritrosit menentukan derajat dan jenis anemia.
+penunjang besi | Feritin rendah memastikan defisiensi besi.
+edukasi obat-besi | Kepatuhan tablet besi dan efek sampingnya harus dipahami.
+edukasi gh-besi | Pola makan sumber besi membantu pemulihan.
+tindakan sf
+konsul sp-og
+dd talasemia

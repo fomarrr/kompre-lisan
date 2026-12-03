@@ -1,0 +1,14 @@
+anamnesis gi-darah | Sifat perdarahan saat BAB mengarah ke sumber perdarahan.
+anamnesis gi-konstipasi | Sulit BAB dan mengedan adalah faktor risiko hemoroid.
+anamnesis um-bb | Penurunan berat badan menyaring keganasan kolorektal.
+anamnesis kb-makan | Diet rendah serat adalah faktor risiko.
+pf ab-rt | Colok dubur menilai benjolan dan menyingkirkan massa rektum.
+pf ab-anus | Inspeksi perianal menilai prolaps dan derajat hemoroid.
+pf mt-konj | Konjungtiva pucat menilai anemia akibat perdarahan.
+penunjang dpl | Hb menilai anemia akibat perdarahan kronik.
+penunjang anoskopi | Anoskopi memastikan hemoroid interna dan derajatnya.
+edukasi gh-serat | Diet tinggi serat adalah terapi dasar hemoroid.
+edukasi gh-bab | Kebiasaan mengedan memperburuk hemoroid.
+tindakan diosmin
+tindakan psyllium
+dd ca-kolorektal

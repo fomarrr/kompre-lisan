@@ -1,0 +1,14 @@
+anamnesis ai-pemicu | Paparan alergen sebelum gejala menegakkan anafilaksis.
+anamnesis rs-sesak | Sesak menandakan keterlibatan saluran napas.
+anamnesis ai-bengkak | Angioedema bibir mengancam jalan napas.
+pf ku-airway | Jalan napas harus dinilai pertama karena angioedema.
+pf ku-circulation | Akral dingin dan CRT memanjang menandakan syok.
+pf ku-breathing | Napas cepat dan saturasi menilai beratnya reaksi.
+penunjang skin-prick | Tes kulit setelah stabil memastikan alergen penyebab.
+edukasi gh-pencetus | Menghindari makanan pencetus mencegah serangan ulang.
+edukasi bahaya-anafilaksis | Keluarga harus mengenali tanda anafilaksis dan pertolongan awal.
+tindakan epinefrin
+tindakan cr-nacl
+tindakan ps-tungkai
+tindakan o2-sm
+dd asma-eksaserbasi

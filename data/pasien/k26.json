@@ -22,42 +22,51 @@
    "segmen": [
     "anamnesis/c1",
     "diagnosis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Paparan alergen sebelum gejala menegakkan anafilaksis."
   },
   "ai-gatal": {
    "jawab": "Makan udang goreng di acara keluarga, setengah jam lalu. Lalu gatal, bentol-bentol, mata dan bibir bengkak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ai-bengkak": {
    "jawab": "Makan udang goreng di acara keluarga, setengah jam lalu. Lalu gatal, bentol-bentol, mata dan bibir bengkak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Angioedema bibir mengancam jalan napas."
   },
   "rs-sesak": {
    "jawab": "Suaranya biasa. Agak sesak, tadi lemas seperti mau pingsan. Tidak muntah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Sesak menandakan keterlibatan saluran napas."
   },
   "kv-sinkop": {
    "jawab": "Suaranya biasa. Agak sesak, tadi lemas seperti mau pingsan. Tidak muntah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-muntah": {
    "jawab": "Suaranya biasa. Agak sesak, tadi lemas seperti mau pingsan. Tidak muntah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-demam": {
    "jawab": "Tidak ada, Dok."
@@ -70,14 +79,16 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-asma": {
    "jawab": "Dulu pernah gatal-gatal setelah makan kepiting, tapi tidak separah ini. Asma tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "im-dasar": {
    "jawab": "Lengkap, Dok."
@@ -87,14 +98,16 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-atopi": {
    "jawab": "Belum dikasih apa-apa, langsung kami bawa ke sini. Ayahnya alergi makanan laut.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tk-sekolah": {
    "jawab": "Kelas 2 SD, Dok. Jajan di kantin sekolah."
@@ -107,35 +120,43 @@
    "segmen": [
     "awal/c1",
     "awal/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-airway": {
    "temuan": "Jalan napas bebas, tidak serak, tidak ada stridor. Bibir bengkak.",
    "kunci": true,
    "segmen": [
     "awal/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Jalan napas harus dinilai pertama karena angioedema."
   },
   "ku-breathing": {
    "temuan": "Napas 30 x/menit, retraksi ringan, vesikuler tanpa mengi, SpO2 94%.",
    "kunci": true,
    "segmen": [
     "awal/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Napas cepat dan saturasi menilai beratnya reaksi."
   },
   "ku-circulation": {
    "temuan": "TD 90/60, nadi 120, napas 30. Nadi teraba lemah, akral dingin, CRT 3 detik.",
    "kunci": true,
    "segmen": [
     "awal/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Akral dingin dan CRT memanjang menandakan syok."
   },
   "an-bbtb": {
    "temuan": "BB 25 kg.",
    "kunci": true,
    "segmen": [
     "awal/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kl-lesi": {
    "temuan": "Urtikaria luas di badan dan ekstremitas; angioedema kelopak mata dan bibir.",
@@ -143,7 +164,8 @@
    "segmen": [
     "awal/c2",
     "diagnosis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ab-palpasi": {
    "temuan": "Datar, supel, bising usus normal."
@@ -159,7 +181,9 @@
    "segmen": [
     "pp/c1"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "kritis",
+   "alasan": "Tes kulit setelah stabil memastikan alergen penyebab."
   },
   "ige": {
    "hasil": "IgE spesifik udang meningkat.",
@@ -167,7 +191,8 @@
    "segmen": [
     "pp/c2"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "dpl": {
    "hasil": "Hb 12,4; Ht 37; leukosit 9.800; eosinofil 6%; trombosit 290.000"
@@ -190,7 +215,8 @@
    "respons": "Sisa makanan dijauhkan.",
    "segmen": [
     "awal/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ps-tungkai": {
    "nilai": "benar",
@@ -199,7 +225,8 @@
    "segmen": [
     "awal/c1",
     "lengkap/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "epinefrin": {
    "nilai": "benar",
@@ -209,7 +236,7 @@
     "emergensi/c1"
    ],
    "waktu": {
-    "maksMenit": 5,
+    "maksAksi": 5,
     "alasan": "Epinefrin IM adalah obat pertama dan diberikan secepatnya; keterlambatan meningkatkan kematian anafilaksis."
    },
    "rute": "IM",
@@ -217,7 +244,8 @@
     "0,01 mg/kg"
    ],
    "dosisDiluarSlide": "ditulis eksplisit atas permintaan pemilik; slide: 0,01 mg/kg/kali, maks 0,3 mg (1 ampul = 1 mL)",
-   "catatanDosis": "Slide: epinefrin 1:1000 0,01 mg/kg/kali, maks 0,3 mg, IM paha anterolateral, boleh diulang tiap 10–15 menit (maks 2–3x). Kunci ditulis 0,3 mg (0,3 mL sediaan 1:1000); 0,01 mg/kg juga diterima."
+   "catatanDosis": "Slide: epinefrin 1:1000 0,01 mg/kg/kali, maks 0,3 mg, IM paha anterolateral, boleh diulang tiap 10–15 menit (maks 2–3x). Kunci ditulis 0,3 mg (0,3 mL sediaan 1:1000); 0,01 mg/kg juga diterima.",
+   "tingkat": "kritis"
   },
   "o2-sm": {
    "nilai": "benar",
@@ -225,7 +253,8 @@
    "respons": "SpO2 naik sedikit.",
    "segmen": [
     "lengkap/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "cr-nacl": {
    "nilai": "benar",
@@ -233,7 +262,8 @@
    "dosis": "20 mL/kg dalam 1 jam",
    "segmen": [
     "emergensi/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "difenhidramin": {
    "nilai": "benar",
@@ -243,7 +273,8 @@
    "segmen": [
     "emergensi/c3"
    ],
-   "rute": "IM"
+   "rute": "IM",
+   "tingkat": "rekomendasi"
   },
   "metilprednisolon": {
    "nilai": "benar",
@@ -253,7 +284,8 @@
    "segmen": [
     "lengkap/c2"
    ],
-   "rute": "IV"
+   "rute": "IV",
+   "tingkat": "rekomendasi"
   },
   "ps-tegak": {
    "nilai": "berbahaya",
@@ -286,7 +318,8 @@
    "respons": "TTV dicatat tiap 15 menit.",
    "segmen": [
     "emergensi/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-rencana-alergi": {
    "nilai": "benar",
@@ -300,7 +333,8 @@
      "epinefrin"
     ],
     "alasan": "Auto-injector disiapkan untuk pulang; di IGD epinefrin IM diberikan dulu."
-   }
+   },
+   "tingkat": "rekomendasi"
   },
   "loratadin": {
    "nilai": "salah",
@@ -324,34 +358,41 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Jelaskan penyakit dan komplikasinya, termasuk sesak"
+   "detail": "Jelaskan penyakit dan komplikasinya, termasuk sesak",
+   "tingkat": "rekomendasi"
   },
   "peny-komplikasi": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gh-pencetus": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Hindari udang dan makanan laut pencetus"
+   "detail": "Hindari udang dan makanan laut pencetus",
+   "tingkat": "kritis",
+   "alasan": "Menghindari makanan pencetus mencegah serangan ulang."
   },
   "rawat-dampingi": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Dampingi anak saat olahraga"
+   "detail": "Dampingi anak saat olahraga",
+   "tingkat": "rekomendasi"
   },
   "bahaya-anafilaksis": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Kenali tanda anafilaksis dan pertolongan awalnya"
+   "detail": "Kenali tanda anafilaksis dan pertolongan awalnya",
+   "tingkat": "kritis",
+   "alasan": "Keluarga harus mengenali tanda anafilaksis dan pertolongan awal."
   },
   "m-alergi-hilang": {
    "nilai": "salah",
@@ -393,7 +434,7 @@
     },
     {
      "ke": "berat",
-     "menit": 10,
+     "aksi": 5,
      "tanpa": [
       "epinefrin"
      ]
@@ -445,7 +486,7 @@
     },
     {
      "ke": "henti",
-     "menit": 25,
+     "aksi": 13,
      "tanpa": [
       "epinefrin"
      ]
@@ -484,11 +525,13 @@
   "dd": [
    {
     "id": "urtikaria",
-    "alasan": "Selain kulit ada gangguan sirkulasi (akral dingin, CRT 3 detik, mottling) dan napas cepat: sudah anafilaksis."
+    "alasan": "Selain kulit ada gangguan sirkulasi (akral dingin, CRT 3 detik, mottling) dan napas cepat: sudah anafilaksis.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "asma-eksaserbasi",
-    "alasan": "Tidak ada mengi; ada urtikaria luas dan angioedema setelah makan udang."
+    "alasan": "Tidak ada mengi; ada urtikaria luas dan angioedema setelah makan udang.",
+    "tingkat": "kritis"
    }
   ],
   "penyerta": [],
@@ -512,13 +555,13 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [
+ "targetUrutan": [
   {
    "id": "t-epi",
-   "label": "Epinefrin IM ≤ 5 menit",
+   "label": "Epinefrin sebagai tindakan pertama",
    "jenis": "tindakan",
    "ref": "epinefrin",
-   "menit": 5
+   "dalam": 1
   }
  ],
  "catatan": [

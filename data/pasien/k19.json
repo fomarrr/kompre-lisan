@@ -29,63 +29,76 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Nyeri pinggang adalah keluhan utama batu saluran kemih."
   },
   "ku-kualitas": {
    "jawab": "Pegal sejak sebulan, seminggu ini makin berat, kadang melilit hilang timbul. Baru pertama kali. Kalau banyak duduk nyetir makin sakit.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Nyeri kolik hilang timbul khas obstruksi ureter."
   },
   "gu-frekuensi": {
    "jawab": "Agak sering, malam bangun 2 kali. Tidak sakit saat kencing.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gu-pancaran": {
    "jawab": "Kadang harus menunggu, pancaran agak lemah, sering tidak lampias.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gu-darah": {
    "jawab": "Pernah kencing agak merah sekali. Tidak berpasir. Tidak demam. Mual saat nyeri. Berat badan tetap.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Hematuria mendukung batu."
   },
   "um-demam": {
    "jawab": "Pernah kencing agak merah sekali. Tidak berpasir. Tidak demam. Mual saat nyeri. Berat badan tetap.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Demam menandakan infeksi di atas sumbatan yang perlu tindakan segera."
   },
   "gi-mual": {
    "jawab": "Pernah kencing agak merah sekali. Tidak berpasir. Tidak demam. Mual saat nyeri. Berat badan tetap.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-bb": {
    "jawab": "Pernah kencing agak merah sekali. Tidak berpasir. Tidak demam. Mual saat nyeri. Berat badan tetap.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gu-ipss": {
    "jawab": "Skor IPSS 12; kualitas hidup 3 (campuran).",
    "kunci": true,
    "segmen": [
     "anamnesis/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-makan": {
    "jawab": "Sering makan jeroan dan daging, jarang sayur. Minum sedikit karena nyetir jauh, takut sering berhenti. Tidak olahraga.",
@@ -93,42 +106,49 @@
    "segmen": [
     "anamnesis/c5",
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pola makan dan minum adalah faktor risiko batu."
   },
   "ms-trauma": {
    "jawab": "Tidak pernah. Tidak bercabang. Tidak ada trauma atau operasi. Tidak nyeri di bawah pusar.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-operasi": {
    "jawab": "Tidak pernah. Tidak bercabang. Tidak ada trauma atau operasi. Tidak nyeri di bawah pusar.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-rutin": {
    "jawab": "Tidak ada obat rutin.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-dm": {
    "jawab": "Asam urat tinggi tidak diobati. Gula tidak tahu. Ayah dulu operasi prostat.",
    "kunci": true,
    "segmen": [
     "anamnesis/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-serupa": {
    "jawab": "Asam urat tinggi tidak diobati. Gula tidak tahu. Ayah dulu operasi prostat.",
    "kunci": true,
    "segmen": [
     "anamnesis/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-rokok": {
    "jawab": "Merokok sebungkus sehari, kopi 3 gelas. Tidak minum alkohol. Seksual tidak ada masalah.",
@@ -136,7 +156,8 @@
    "segmen": [
     "anamnesis/c9",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-alkohol": {
    "jawab": "Merokok sebungkus sehari, kopi 3 gelas. Tidak minum alkohol. Seksual tidak ada masalah.",
@@ -144,7 +165,8 @@
    "segmen": [
     "anamnesis/c9",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-seks": {
    "jawab": "Merokok sebungkus sehari, kopi 3 gelas. Tidak minum alkohol. Seksual tidak ada masalah.",
@@ -152,7 +174,8 @@
    "segmen": [
     "anamnesis/c9",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   }
  },
  "pf": {
@@ -160,66 +183,78 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Suhu menyaring pielonefritis obstruktif."
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "TD 138/86, nadi 84, napas 18, suhu 36,8 °C. BB 82 kg, TB 168 cm, IMT 29. Konjungtiva tidak pucat, tidak edema.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pg-cva": {
    "temuan": "Nyeri ketok CVA kanan positif, ginjal tidak teraba.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Nyeri ketok CVA mendukung kelainan ginjal."
   },
   "ab-palpasi": {
    "temuan": "Tidak teraba penuh, tidak nyeri tekan.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gn-eksterna": {
    "temuan": "Meatus normal, tidak fimosis, tidak ada massa atau duh.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ab-rt": {
    "temuan": "Tonus sfingter baik, prostat ± 20 g, kenyal, simetris, tidak bernodul, tidak nyeri; refleks bulbokavernosus positif.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   }
  },
  "penunjang": {
@@ -228,49 +263,59 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ginjal": {
    "hasil": "Ureum 52; kreatinin 1,8 (eGFR ± 42); asam urat 9,4",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Fungsi ginjal menilai gangguan akibat obstruksi."
   },
   "asamurat": {
    "hasil": "Ureum 52; kreatinin 1,8 (eGFR ± 42); asam urat 9,4",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "urinalisis": {
    "hasil": "pH 5,0; eritrosit 15–20/LPB; leukosit 2–4/LPB; nitrit negatif; kristal asam urat +. Kultur steril.",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Hematuria dan pH urin mendukung batu dan jenisnya."
   },
   "kulturuin": {
    "hasil": "pH 5,0; eritrosit 15–20/LPB; leukosit 2–4/LPB; nitrit negatif; kristal asam urat +. Kultur steril.",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "bno": {
    "hasil": "Tidak tampak bayangan radioopak di proyeksi saluran kemih.",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "usg-abd": {
    "hasil": "Batu pelvis renal kanan 4 mm dengan acoustic shadow, hidronefrosis ringan kanan; ginjal kiri normal; prostat 22 mL, residu urin 30 mL.",
    "kunci": true,
    "segmen": [
     "pp/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "USG menunjukkan batu dan hidronefrosis."
   },
   "ct-urografi": {
    "hasil": "Tidak dilakukan: eGFR ± 42; non-kontras di RS rujukan bila perlu.",
@@ -278,7 +323,8 @@
    "segmen": [
     "pp/c5"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "psa": {
    "hasil": "PSA 1,2 ng/mL",
@@ -295,7 +341,8 @@
    "respons": "Pasien setuju membawa botol minum saat nyetir.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "tamsulosin": {
    "nilai": "benar",
@@ -304,7 +351,8 @@
    "respons": "Resep diberikan.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "bikarbonat": {
    "nilai": "benar",
@@ -313,7 +361,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "alopurinol": {
    "nilai": "benar",
@@ -322,12 +371,14 @@
    "respons": "Diberikan.",
    "segmen": [
     "pencegahan/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "parasetamol": {
    "nilai": "benar",
    "alasan": "Analgetik aman ginjal; NSAID dihindari karena kreatinin naik.",
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "tingkat": "rekomendasi"
   },
   "diklofenak": {
    "nilai": "berbahaya",
@@ -364,7 +415,8 @@
   "sp-uro": {
    "nilai": "benar",
    "urgensi": "elektif",
-   "alasan": "Batu dengan hidronefrosis dan kreatinin naik (AKI dd CKD) perlu evaluasi urologi; intervensi bila gagal konservatif."
+   "alasan": "Batu dengan hidronefrosis dan kreatinin naik (AKI dd CKD) perlu evaluasi urologi; intervensi bila gagal konservatif.",
+   "tingkat": "rekomendasi"
   }
  },
  "edukasi": {
@@ -373,34 +425,41 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Minum cukup sesuai anjuran, jangan menahan BAK"
+   "detail": "Minum cukup sesuai anjuran, jangan menahan BAK",
+   "tingkat": "kritis",
+   "alasan": "Asupan cairan cukup mencegah batu berulang."
   },
   "gh-bak": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rawat-saring-urin": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Saring urin untuk analisis batu"
+   "detail": "Saring urin untuk analisis batu",
+   "tingkat": "rekomendasi"
   },
   "bahaya-ginjal": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Tanda bahaya: demam, tidak kencing, nyeri hebat, kencing darah banyak"
+   "detail": "Tanda bahaya: demam, tidak kencing, nyeri hebat, kencing darah banyak",
+   "tingkat": "kritis",
+   "alasan": "Tidak kencing atau demam menandakan komplikasi."
   },
   "kontrol-evaluasi": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Kontrol fungsi ginjal dan pencitraan"
+   "detail": "Kontrol fungsi ginjal dan pencitraan",
+   "tingkat": "rekomendasi"
   },
   "m-jus-ajaib": {
    "nilai": "salah",
@@ -420,13 +479,15 @@
   "dd": [
    {
     "id": "ckd",
-    "alasan": "Slide menulis AKI dd CKD: perlu data kreatinin sebelumnya atau ukuran ginjal untuk membedakan."
+    "alasan": "Slide menulis AKI dd CKD: perlu data kreatinin sebelumnya atau ukuran ginjal untuk membedakan.",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [
    {
     "id": "aki",
-    "alasan": "Ureum 52, kreatinin 1,8 (eGFR ± 42) dengan hidronefrosis kanan (slide: AKI dd CKD)."
+    "alasan": "Ureum 52, kreatinin 1,8 (eGFR ± 42) dengan hidronefrosis kanan (slide: AKI dd CKD).",
+    "tingkat": "kritis"
    }
   ],
   "pengecoh": {
@@ -466,7 +527,7 @@
    "operasi": "Intervensi urologi (URS/ESWL/nefrostomi) diputuskan SpU setelah evaluasi, bukan operasi segera."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Vignette nyeri pinggang kanan 1 minggu, satu slide menulis keluhan utama sulit berkemih 1 bulan; keduanya dimasukkan.",
   "Slide konservatif mencantumkan NSAID supositoria; pada simulasi kreatinin naik sehingga NSAID dinilai berbahaya."

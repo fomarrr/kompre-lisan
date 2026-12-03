@@ -28,49 +28,60 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Gatal kronik adalah alasan pasien memakai steroid."
   },
   "kl-ruam": {
    "jawab": "Awalnya di tungkai bawah. Makin sering digaruk, menyebar ke kulit sehat dan kulitnya menebal.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-keluhan": {
    "jawab": "Pil hijau 5 mg sekali sehari dari warung. Gatalnya berkurang, jadi diteruskan 2 tahun.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pemakaian steroid adalah penyebab Cushing tersering."
   },
   "ob-jamu": {
    "jawab": "Pil hijau 5 mg sekali sehari dari warung. Gatalnya berkurang, jadi diteruskan 2 tahun.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Jamu atau obat warung sering mengandung steroid."
   },
   "um-bb": {
    "jawab": "Wajah makin bulat, perut membuncit dengan garis-garis, berat naik terus. Cepat lelah, kulit gampang memar. Pernah patah tangan karena jatuh ringan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kenaikan berat badan adalah gejala Cushing."
   },
   "um-lemas": {
    "jawab": "Wajah makin bulat, perut membuncit dengan garis-garis, berat naik terus. Cepat lelah, kulit gampang memar. Pernah patah tangan karena jatuh ringan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-serupa": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tk-sekolah": {
    "jawab": "Paling pendek di kelas. Kelas 2 SD, nilai cukup."
@@ -84,45 +95,53 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Hipertensi adalah komplikasi kelebihan kortisol."
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Tampak sakit ringan, CM. TD 120/80 mmHg (tinggi untuk usia), nadi 96x, napas 20x, suhu 36,7 °C.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "BB 45 kg, TB 110 cm.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kl-lesi": {
    "temuan": "Wajah bulat, penumpukan lemak, striae livide di perut. Tungkai bawah dan pergelangan kaki: plak hiperpigmentasi berbatas tegas, likenifikasi, ekskoriasi.",
@@ -134,7 +153,9 @@
     {
      "src": "img/k30/p492-foto.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Efloresensi menegakkan penyakit kulit yang mendasari."
   },
   "en-cushing": {
    "temuan": "Moon face, buffalo hump, otot proksimal lemah, kulit tipis dengan memar, akne di wajah.",
@@ -146,7 +167,9 @@
     {
      "src": "img/k30/p502.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Moon face, buffalo hump, dan striae adalah stigmata Cushing."
   }
  },
  "penunjang": {
@@ -159,7 +182,9 @@
    "segmen": [
     "pp/c1"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "kritis",
+   "alasan": "Kortisol urin menilai kelebihan kortisol."
   },
   "hddst": {
    "hasil": "Tidak diperlukan: penyebab eksogen jelas dari anamnesis.",
@@ -167,7 +192,8 @@
    "segmen": [
     "pp/c2"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "acth": {
    "hasil": "ACTH < 5 pg/mL (tertekan oleh steroid eksogen).",
@@ -175,7 +201,8 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   }
  },
  "tindakan": {
@@ -187,7 +214,8 @@
    "segmen": [
     "tatalaksana/c1",
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "cetirizin": {
    "nilai": "benar",
@@ -195,7 +223,8 @@
    "respons": "Gatal malam berkurang.",
    "segmen": [
     "lsk/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "betametason": {
    "nilai": "benar",
@@ -204,7 +233,8 @@
    "segmen": [
     "lsk/c2",
     "lsk/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nf-kuku": {
    "nilai": "benar",
@@ -212,7 +242,8 @@
    "respons": "Ibu mengerti.",
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-pantau-lab": {
    "nilai": "benar",
@@ -220,7 +251,8 @@
    "respons": "Dicatat di kartu kontrol.",
    "segmen": [
     "tatalaksana/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nf-stop-steroid": {
    "nilai": "berbahaya",
@@ -272,7 +304,8 @@
   "sp-anak": {
    "nilai": "benar",
    "urgensi": "elektif",
-   "alasan": "Sindrom Cushing SKDI 3B; pemeriksaan kortisol pagi dan pemantauan pemulihan aksis di RS."
+   "alasan": "Sindrom Cushing SKDI 3B; pemeriksaan kortisol pagi dan pemantauan pemulihan aksis di RS.",
+   "tingkat": "rekomendasi"
   }
  },
  "edukasi": {
@@ -281,27 +314,33 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Jangan membeli atau meneruskan steroid tanpa resep, dan jangan berhenti mendadak"
+   "detail": "Jangan membeli atau meneruskan steroid tanpa resep, dan jangan berhenti mendadak",
+   "tingkat": "rekomendasi"
   },
   "obat-jangan-henti": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Steroid tidak boleh dihentikan mendadak karena risiko krisis adrenal."
   },
   "rawat-kulit": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Jangan menggaruk, potong kuku pendek, pakai pelembap"
+   "detail": "Jangan menggaruk, potong kuku pendek, pakai pelembap",
+   "tingkat": "rekomendasi"
   },
   "bahaya-krisis-adrenal": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Segera ke IGD bila lemas berat, muntah, atau pingsan (tanda krisis adrenal)"
+   "detail": "Segera ke IGD bila lemas berat, muntah, atau pingsan (tanda krisis adrenal)",
+   "tingkat": "kritis",
+   "alasan": "Pasien harus mengenali tanda krisis adrenal."
   },
   "m-obat-warung": {
    "nilai": "salah",
@@ -321,17 +360,20 @@
   "dd": [
    {
     "id": "psoriasis",
-    "alasan": "Plak likenifikasi tanpa skuama tebal keperakan atau tanda Auspitz."
+    "alasan": "Plak likenifikasi tanpa skuama tebal keperakan atau tanda Auspitz.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "dermatitis-atopik",
-    "alasan": "Tanpa riwayat atopi pribadi/keluarga dan lesi terbatas di tungkai."
+    "alasan": "Tanpa riwayat atopi pribadi/keluarga dan lesi terbatas di tungkai.",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [
    {
     "id": "liken-simpleks",
-    "alasan": "Plak likenifikasi gatal di tungkai sejak 2 tahun, makin tebal karena digaruk."
+    "alasan": "Plak likenifikasi gatal di tungkai sejak 2 tahun, makin tebal karena digaruk.",
+    "tingkat": "kritis"
    }
   ],
   "pengecoh": {
@@ -356,7 +398,7 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Jenis 'pil hijau' tidak disebut slide; dianggap kortikosteroid oral 5 mg.",
   "Dosis setirizin 5 mg anak tidak ada di slide; dipakai sebagai label tampilan."

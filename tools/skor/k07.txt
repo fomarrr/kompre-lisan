@@ -1,0 +1,18 @@
+anamnesis ku-onset | Onset menentukan jendela waktu reperfusi (< 12 jam).
+anamnesis ku-kualitas | Nyeri seperti ditindih khas iskemia miokard.
+anamnesis ku-penjalaran | Penjalaran ke lengan atau rahang mendukung nyeri dada tipikal.
+anamnesis rpd-ht | Hipertensi adalah faktor risiko koroner.
+anamnesis ob-pde5 | Obat kuat dalam 24–48 jam adalah kontraindikasi nitrat.
+pf ttv-td | TD menentukan boleh tidaknya nitrat dan morfin.
+pf ttv-nadi | Bradikardia mengarah ke infark inferior.
+pf pr-auskultasi | Ronki menilai gagal jantung (Killip).
+penunjang ekg | EKG dalam 10 menit menegakkan STEMI.
+penunjang troponin | Troponin memastikan nekrosis miokard.
+edukasi peny-gawat | Pasien dan keluarga harus paham ini gawat darurat.
+edukasi peny-consent | Fibrinolitik dan PCI butuh persetujuan setelah penjelasan risiko.
+tindakan aspirin
+tindakan clopidogrel
+tindakan streptokinase
+tindakan o2-nk
+konsul sp-kardio
+dd diseksi-aorta

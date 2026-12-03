@@ -28,140 +28,165 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "en-leher": {
    "jawab": "Leher kanan, awalnya sebesar telur puyuh, membesar dalam 6 bulan. Tidak nyeri.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hm-benjolan": {
    "jawab": "Leher kanan, awalnya sebesar telur puyuh, membesar dalam 6 bulan. Tidak nyeri.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Benjolan leher adalah metastasis KGB tersering."
   },
   "th-mimisan": {
    "jawab": "Beberapa bulan ini ingus putih kadang bercampur darah, hidung kanan terasa penuh. Mimisan banyak baru sekarang.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Epistaksis berulang adalah gejala dini massa nasofaring."
   },
   "th-pilek": {
    "jawab": "Beberapa bulan ini ingus putih kadang bercampur darah, hidung kanan terasa penuh. Mimisan banyak baru sekarang.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-ganda": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Diplopia menandakan perluasan ke saraf kranial."
   },
   "mt-buram": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-pendengaran": {
    "jawab": "Telinga kanan seperti penuh dan agak budek sebulan ini.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Telinga penuh satu sisi menandakan sumbatan tuba oleh massa."
   },
   "th-telinga": {
    "jawab": "Telinga kanan seperti penuh dan agak budek sebulan ini.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-tenggorok": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-disfagia": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-lemas": {
    "jawab": "Iya, gampang capek, berat turun sekitar 8 kg dalam 6 bulan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-bb": {
    "jawab": "Iya, gampang capek, berat turun sekitar 8 kg dalam 6 bulan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-ht": {
    "jawab": "Tidak ada darah tinggi atau gula. Keluarga tidak ada yang kanker.",
    "kunci": true,
    "segmen": [
     "anamnesis/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-dm": {
    "jawab": "Tidak ada darah tinggi atau gula. Keluarga tidak ada yang kanker.",
    "kunci": true,
    "segmen": [
     "anamnesis/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-kanker": {
    "jawab": "Tidak ada darah tinggi atau gula. Keluarga tidak ada yang kanker.",
    "kunci": true,
    "segmen": [
     "anamnesis/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-rokok": {
    "jawab": "Merokok sebungkus sehari sejak SMA, kadang minum. Hampir tiap hari ikan asin. Kerja di penggergajian kayu. Ngontrak di permukiman padat, pakai BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-alkohol": {
    "jawab": "Merokok sebungkus sehari sejak SMA, kadang minum. Hampir tiap hari ikan asin. Kerja di penggergajian kayu. Ngontrak di permukiman padat, pakai BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-makan": {
    "jawab": "Merokok sebungkus sehari sejak SMA, kadang minum. Hampir tiap hari ikan asin. Kerja di penggergajian kayu. Ngontrak di permukiman padat, pakai BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Konsumsi ikan asin dan makanan awetan adalah faktor risiko utama."
   },
   "so-pekerjaan": {
    "jawab": "Merokok sebungkus sehari sejak SMA, kadang minum. Hampir tiap hari ikan asin. Kerja di penggergajian kayu. Ngontrak di permukiman padat, pakai BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-rutin": {
    "jawab": "Tidak."
@@ -173,93 +198,110 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "Tampak sakit sedang, compos mentis. BB 44 kg, TB 168 cm (IMT 15,6).",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-td": {
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kp-wajah": {
    "temuan": "Wajah tidak simetris, konjungtiva tidak pucat, tidak ada diplopia.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-konj": {
    "temuan": "Wajah tidak simetris, konjungtiva tidak pucat, tidak ada diplopia.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lh-kgb": {
    "temuan": "KGB leher kanan level II membesar 3 cm, keras, terfiksir, tidak nyeri.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "KGB leher keras dan terfiksir mengarah ke metastasis."
   },
   "th-hidung": {
    "temuan": "Kiri lapang, konka eutrofi. Kanan: bekuan darah, tidak ada perdarahan aktif, tidak tampak massa.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-rinoposterior": {
    "temuan": "Massa di fossa Rosenmuller kanan, atap nasofaring kanan tidak rata.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Rinoskopi posterior memperlihatkan massa nasofaring."
   },
   "th-faring": {
    "temuan": "Dinding faring posterior granuler, tidak hiperemis.",
    "kunci": true,
    "segmen": [
     "pf/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-telinga": {
    "temuan": "Kiri: MT utuh, refleks cahaya +. Kanan: MT utuh, refleks cahaya menurun.",
    "kunci": true,
    "segmen": [
     "pf/c8"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Membran timpani retraksi menandakan sumbatan tuba."
   },
   "th-garpu": {
    "temuan": "Rinne kanan negatif, kiri positif; Weber lateralisasi ke kanan; Schwabach memanjang.",
@@ -271,7 +313,8 @@
     {
      "src": "img/k15/p239.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-kranial": {
    "temuan": "Gerak bola mata normal, sensibilitas wajah normal."
@@ -283,21 +326,24 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "led": {
    "hasil": "Hb 12,8; leukosit 7.900; trombosit 260.000; LED 38; PT/aPTT normal",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hemostasis": {
    "hasil": "Hb 12,8; leukosit 7.900; trombosit 260.000; LED 38; PT/aPTT normal",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ct-nasofaring": {
    "hasil": "Massa nasofaring kanan meluas ke fossa Rosenmuller, KGB leher kanan membesar.",
@@ -305,7 +351,9 @@
    "segmen": [
     "pp/c2"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "kritis",
+   "alasan": "CT nasofaring menentukan perluasan tumor dan stadium."
   },
   "cxr": {
    "hasil": "Tidak tampak metastasis.",
@@ -313,7 +361,8 @@
    "segmen": [
     "pp/c2"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "usg-abd": {
    "hasil": "Tidak tampak metastasis.",
@@ -321,7 +370,8 @@
    "segmen": [
     "pp/c2"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "biopsi": {
    "hasil": "Menunggu hasil di RS rujukan.",
@@ -329,7 +379,9 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "kritis",
+   "alasan": "Biopsi adalah baku emas diagnosis."
   },
   "audiometri": {
    "hasil": "Tuli konduktif telinga kanan.",
@@ -337,7 +389,8 @@
    "segmen": [
     "pp/c4"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "bta": {
    "hasil": "Negatif"
@@ -354,7 +407,8 @@
   "pr-epistaksis": {
    "nilai": "benar",
    "alasan": "Pertolongan awal epistaksis; perdarahan sudah berhenti, bekuan dibersihkan.",
-   "respons": "Tidak ada perdarahan baru."
+   "respons": "Tidak ada perdarahan baru.",
+   "tingkat": "kritis"
   },
   "pr-tampon": {
    "nilai": "benar",
@@ -362,7 +416,8 @@
    "respons": "Tampon siap; perdarahan tidak berulang.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "parasetamol": {
    "nilai": "benar",
@@ -370,12 +425,14 @@
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mon-ttv": {
    "nilai": "benar",
    "alasan": "Pastikan tidak berdarah ulang sebelum pulang membawa rujukan.",
-   "respons": "Stabil."
+   "respons": "Stabil.",
+   "tingkat": "rekomendasi"
   },
   "aspirin": {
    "nilai": "berbahaya",
@@ -432,7 +489,8 @@
   "sp-tht": {
    "nilai": "benar",
    "urgensi": "elektif",
-   "alasan": "Suspek KNF: rujuk THT untuk biopsi dan staging, pastikan pasien datang (slide)."
+   "alasan": "Suspek KNF: rujuk THT untuk biopsi dan staging, pastikan pasien datang (slide).",
+   "tingkat": "kritis"
   }
  },
  "edukasi": {
@@ -441,27 +499,33 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Jelaskan penyakit: mimisan dan telinga penuh gejala massa di belakang hidung"
+   "detail": "Jelaskan penyakit: mimisan dan telinga penuh gejala massa di belakang hidung",
+   "tingkat": "kritis",
+   "alasan": "Pasien perlu paham kecurigaan keganasan dan pentingnya biopsi."
   },
   "peny-perjalanan": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gh-awetan": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Hindari ikan asin, makanan asin dan bakar, makanan kaleng"
+   "detail": "Hindari ikan asin, makanan asin dan bakar, makanan kaleng",
+   "tingkat": "kritis",
+   "alasan": "Ikan asin dan makanan awetan adalah faktor risiko."
   },
   "gh-rokok": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Berhenti merokok"
+   "detail": "Berhenti merokok",
+   "tingkat": "rekomendasi"
   },
   "m-benjolan-jinak": {
    "nilai": "salah",
@@ -481,15 +545,18 @@
   "dd": [
    {
     "id": "tb-ekstraparu",
-    "alasan": "Massa nasofaring dan tuli konduktif unilateral; KGB keras tidak nyeri tanpa gejala TB."
+    "alasan": "Massa nasofaring dan tuli konduktif unilateral; KGB keras tidak nyeri tanpa gejala TB.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "parotitis",
-    "alasan": "Benjolan di leher level II, bukan kelenjar parotis; tidak nyeri."
+    "alasan": "Benjolan di leher level II, bukan kelenjar parotis; tidak nyeri.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "limfoma",
-    "alasan": "Ada massa primer di nasofaring dengan gejala hidung dan telinga satu sisi."
+    "alasan": "Ada massa primer di nasofaring dengan gejala hidung dan telinga satu sisi.",
+    "tingkat": "kritis"
    }
   ],
   "penyerta": [],
@@ -510,7 +577,7 @@
    "operasi": "Suspek KNF perlu biopsi dan staging oleh SpTHT; terapi utama radioterapi, bukan operasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Sumber menulis audiometri 'tuli konduktif kiri', sedangkan temuan lain mengarah ke sisi kanan; simulasi memakai kanan."
  ]

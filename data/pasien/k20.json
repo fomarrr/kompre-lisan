@@ -28,56 +28,67 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-tinggal": {
    "jawab": "Ibunya malu dan menangis terus di rumah, ayahnya narik ojek.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ps-stres": {
    "jawab": "Ibunya malu dan menangis terus di rumah, ayahnya narik ojek.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-serupa": {
    "jawab": "Anak pertama. Paman dari pihak ayah juga sumbing.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Riwayat keluarga serupa adalah faktor risiko celah."
   },
   "og-anc": {
    "jawab": "Periksa ke bidan 2 kali, USG umur 16 minggu sudah kelihatan sumbing. Asam folat tidak rutin. Waktu hamil muda sempat demam dan minum obat warung. Tidak merokok, tapi suami merokok di rumah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Riwayat kehamilan menyaring faktor risiko kelainan bawaan."
   },
   "og-kelahiran": {
    "jawab": "Lahir normal di bidan, cukup bulan, langsung menangis. Berat 3.000 gram.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-bblahir": {
    "jawab": "Lahir normal di bidan, cukup bulan, langsung menangis. Berat 3.000 gram.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tk-asi": {
    "jawab": "Belum bisa menyusu langsung, ASI belum keluar, 2 hari hanya diberi sedikit air gula pakai sendok, sering keluar dari hidung. Menangis masih kuat.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Cara dan kecukupan minum menentukan masalah utama bayi celah."
   },
   "gi-bab": {
    "jawab": "BAK 3 kali hari ini, sudah BAB hitam."
@@ -104,7 +115,9 @@
     {
      "src": "img/k20/p311.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pemeriksaan mulut menentukan jenis dan luas celah."
   },
   "kp-wajah": {
    "temuan": "Tidak ada celah wajah lain; mata, hidung, telinga normal.",
@@ -116,7 +129,9 @@
     {
      "src": "img/k20/p309.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Wajah menilai kelainan kraniofasial lain."
   },
   "kp-bentuk": {
    "temuan": "Mandibula normal, tidak ada glossoptosis."
@@ -134,7 +149,8 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "oae": {
    "hasil": "Dirujuk; dijadwalkan di RS.",
@@ -142,7 +158,9 @@
    "segmen": [
     "pp/c2"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "kritis",
+   "alasan": "OAE menyaring gangguan dengar yang sering menyertai celah langit-langit."
   },
   "eko": {
    "hasil": "Tidak diindikasikan: tanpa murmur atau sianosis.",
@@ -150,7 +168,8 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "gds": {
    "hasil": "GDS 58 mg/dL"
@@ -170,7 +189,8 @@
    "respons": "Bayi mulai mengisap ASI perah.",
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "nb-haberman": {
    "nilai": "benar",
@@ -178,12 +198,14 @@
    "respons": "Dot diberikan.",
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "nb-laktasi": {
    "nilai": "benar",
    "alasan": "ASI tetap nutrisi utama; perah agar produksi meningkat.",
-   "respons": "Nenek diajari memijat dan memerah."
+   "respons": "Nenek diajari memijat dan memerah.",
+   "tingkat": "rekomendasi"
   },
   "nb-sendawa": {
    "nilai": "benar",
@@ -191,7 +213,8 @@
    "respons": "Dicontohkan.",
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-timbang": {
    "nilai": "benar",
@@ -200,12 +223,14 @@
    "segmen": [
     "edukasi/c1",
     "tatalaksana/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-psikososial": {
    "nilai": "benar",
    "alasan": "Masalah psikis keluarga (slide); ibu remaja malu.",
-   "respons": "Kunjungan rumah dijadwalkan."
+   "respons": "Kunjungan rumah dijadwalkan.",
+   "tingkat": "rekomendasi"
   },
   "nb-telentang": {
    "nilai": "berbahaya",
@@ -252,7 +277,8 @@
   "sp-bplastik": {
    "nilai": "benar",
    "urgensi": "elektif",
-   "alasan": "Tahapan: mouth feeder/NAM neonatus, labioplasti 3–6 bulan, palatoplasti 12–24 bulan (slide)."
+   "alasan": "Tahapan: mouth feeder/NAM neonatus, labioplasti 3–6 bulan, palatoplasti 12–24 bulan (slide).",
+   "tingkat": "kritis"
   }
  },
  "edukasi": {
@@ -261,48 +287,57 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Nutrisi biasa, dot Haberman bila tidak bisa menyusu langsung, timbang BB tiap minggu"
+   "detail": "Nutrisi biasa, dot Haberman bila tidak bisa menyusu langsung, timbang BB tiap minggu",
+   "tingkat": "rekomendasi"
   },
   "kontrol-bb": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rawat-dot": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Posisi tegak, jari di bawah dagu, dot di atas lidah"
+   "detail": "Posisi tegak, jari di bawah dagu, dot di atas lidah",
+   "tingkat": "kritis",
+   "alasan": "Teknik memberi minum yang benar mencegah tersedak dan gagal tumbuh."
   },
   "rawat-sendawa": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Tegakkan 20 menit dan sendawakan setelah minum"
+   "detail": "Tegakkan 20 menit dan sendawakan setelah minum",
+   "tingkat": "rekomendasi"
   },
   "rawat-tersedak": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Siapkan alat isap bila susu keluar hidung; hati-hati tersedak"
+   "detail": "Siapkan alat isap bila susu keluar hidung; hati-hati tersedak",
+   "tingkat": "rekomendasi"
   },
   "rawat-catat-minum": {
    "kunci": true,
    "segmen": [
     "edukasi/c5"
    ],
-   "detail": "Catat lama dan frekuensi minum: ± 35 menit tiap 3–4 jam"
+   "detail": "Catat lama dan frekuensi minum: ± 35 menit tiap 3–4 jam",
+   "tingkat": "rekomendasi"
   },
   "peny-tindakan": {
    "kunci": true,
    "segmen": [
     "edukasi/c6"
    ],
-   "detail": "Terapi sebaiknya sebelum 10 bulan"
+   "detail": "Terapi sebaiknya sebelum 10 bulan",
+   "tingkat": "kritis",
+   "alasan": "Keluarga perlu paham jadwal operasi bertahap."
   },
   "m-pantangan-hamil": {
    "nilai": "salah",
@@ -366,7 +401,7 @@
    "operasi": "Labioplasti usia 3–6 bulan dan palatoplasti 12–24 bulan oleh SpBP, bukan operasi sekarang."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Tidak ada obat dalam kunci slide; tidak ada jebakan dosis."
  ]

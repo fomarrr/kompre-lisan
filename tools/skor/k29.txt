@@ -1,0 +1,13 @@
+anamnesis mt-merah | Mata merah adalah keluhan utama yang perlu dicirikan.
+anamnesis mt-sekret | Jenis sekret membedakan penyebab konjungtivitis.
+anamnesis mt-pencetus | Pajanan iritan menentukan penyebab non-infeksi.
+anamnesis so-pekerjaan | Pajanan di tempat kerja adalah sumber iritan.
+pf mt-visus | Visus normal membedakan mata merah ringan dari yang berbahaya.
+pf mt-konj | Pola injeksi konjungtiva membedakan konjungtivitis dari kelainan lain.
+pf mt-kornea | Kornea jernih menyingkirkan keratitis.
+penunjang swab-konj | Swab menyingkirkan penyebab infeksi.
+edukasi gh-apd | APD mencegah pajanan iritan berulang.
+edukasi rawat-mata | Tidak mengucek mata mencegah iritasi dan infeksi sekunder.
+tindakan airmata
+tindakan nf-apd
+dd trauma-kimia-mata

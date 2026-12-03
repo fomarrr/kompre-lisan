@@ -21,35 +21,42 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Mekanisme cedera menentukan organ yang mungkin terkena."
   },
   "rs-sesak": {
    "jawab": "Sedikit sesak, nyeri dada kiri saat tarik napas. Tidak batuk darah, tidak pingsan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Sesak menandakan gangguan ventilasi akibat cedera dada."
   },
   "kv-nyeridada": {
    "jawab": "Sedikit sesak, nyeri dada kiri saat tarik napas. Tidak batuk darah, tidak pingsan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-batukdarah": {
    "jawab": "Sedikit sesak, nyeri dada kiri saat tarik napas. Tidak batuk darah, tidak pingsan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kv-sinkop": {
    "jawab": "Sedikit sesak, nyeri dada kiri saat tarik napas. Tidak batuk darah, tidak pingsan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-alergi": {
    "jawab": "Tidak ada alergi atau obat rutin. Makan terakhir 6 jam lalu. Tidak ingat imunisasi tetanus."
@@ -71,7 +78,8 @@
     "primary/c3",
     "primary/c4",
     "primary/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-breathing": {
    "temuan": "A clear. B napas 20x, SpO2 97%. C nadi 100x, TD 110/80, akral hangat, CRT < 2 detik. D GCS 15, tanpa lateralisasi. E luka di dada kiri atas dan lengan atas kiri tertutup kassa.",
@@ -82,7 +90,9 @@
     "primary/c3",
     "primary/c4",
     "primary/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Penilaian breathing menemukan pneumotoraks yang mengancam nyawa."
   },
   "ku-circulation": {
    "temuan": "A clear. B napas 20x, SpO2 97%. C nadi 100x, TD 110/80, akral hangat, CRT < 2 detik. D GCS 15, tanpa lateralisasi. E luka di dada kiri atas dan lengan atas kiri tertutup kassa.",
@@ -93,7 +103,9 @@
     "primary/c3",
     "primary/c4",
     "primary/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Sirkulasi menilai syok hemoragik."
   },
   "ku-gcs": {
    "temuan": "A clear. B napas 20x, SpO2 97%. C nadi 100x, TD 110/80, akral hangat, CRT < 2 detik. D GCS 15, tanpa lateralisasi. E luka di dada kiri atas dan lengan atas kiri tertutup kassa.",
@@ -104,56 +116,67 @@
     "primary/c3",
     "primary/c4",
     "primary/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ek-akral": {
    "temuan": "Belum ada tanda syok: TD 110/80, nadi 100x, akral hangat.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pr-inspeksi": {
    "temuan": "Gerak dada kiri sedikit tertinggal, tanpa flail. Perkusi kiri atas sonor, kiri bawah redup. Vesikuler kiri menurun.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pr-perkusi": {
    "temuan": "Gerak dada kiri sedikit tertinggal, tanpa flail. Perkusi kiri atas sonor, kiri bawah redup. Vesikuler kiri menurun.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Perkusi membedakan darah (redup) dari udara (hipersonor)."
   },
   "pr-auskultasi": {
    "temuan": "Gerak dada kiri sedikit tertinggal, tanpa flail. Perkusi kiri atas sonor, kiri bawah redup. Vesikuler kiri menurun.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Suara napas menurun di sisi cedera mendukung hematopneumotoraks."
   },
   "lh-jvp": {
    "temuan": "JVP tidak meningkat, trakea di tengah, tidak sianosis.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lh-trakea": {
    "temuan": "JVP tidak meningkat, trakea di tengah, tidak sianosis.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Deviasi trakea adalah tanda tension pneumotoraks."
   },
   "pr-palpasi": {
    "temuan": "Tidak ada krepitasi; luka dada tidak mengisap udara.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "sl-luka": {
    "temuan": "Dada kiri: 3 cm dari garis pertengahan depan, 10 cm dari puncak bahu, 15 cm di atas pusar, 130 cm dari tumit; satu luka lubang diameter 0,5 cm dengan kelim lecet, tanpa jelaga atau kelim tato. Tidak ada luka keluar. Tanpa mesiu: tembakan jarak jauh. Luka bulat: arah relatif tegak lurus.",
@@ -169,7 +192,8 @@
     {
      "src": "img/k32/p523.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "sl-lokalis": {
    "temuan": "Lengan atas kiri sisi luar: luka terbuka bulat diameter 4 mm dengan kelim lecet (masuk); sisi dalam luka robek tak beraturan lebih besar (keluar).",
@@ -181,7 +205,8 @@
     {
      "src": "img/k32/p522.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   }
  },
  "penunjang": {
@@ -190,42 +215,50 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Hb menilai perdarahan."
   },
   "cxr": {
    "hasil": "Toraks: proyektil logam di hemitoraks kiri, hematopneumotoraks kiri sedang (garis udara apeks, sudut kostofrenikus tumpul). Humerus: tanpa fraktur.",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Foto toraks menunjukkan hematopneumotoraks dan letak peluru."
   },
   "foto-humerus": {
    "hasil": "Toraks: proyektil logam di hemitoraks kiri, hematopneumotoraks kiri sedang (garis udara apeks, sudut kostofrenikus tumpul). Humerus: tanpa fraktur.",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "agd": {
    "hasil": "pH 7,38, pO2 82, pCO2 38; Na 139, K 3,9.",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "elektrolit": {
    "hasil": "pH 7,38, pO2 82, pCO2 38; Na 139, K 3,9.",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hemostasis": {
    "hasil": "Dalam batas normal.",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ct-toraks": {
    "hasil": "Tidak tersedia di RS ini.",
@@ -239,12 +272,14 @@
   "o2-nk": {
    "nilai": "benar",
    "alasan": "Mempertahankan oksigenasi pada trauma dada.",
-   "respons": "SpO2 98%."
+   "respons": "SpO2 98%.",
+   "tingkat": "kritis"
   },
   "cr-nacl": {
    "nilai": "benar",
    "alasan": "Akses IV dan cairan pada trauma tembus.",
-   "respons": "Infus lancar."
+   "respons": "Infus lancar.",
+   "tingkat": "rekomendasi"
   },
   "cr-siapdarah": {
    "nilai": "benar",
@@ -252,7 +287,8 @@
    "respons": "2 kantong PRC disiapkan.",
    "segmen": [
     "tatalaksana/c4"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "pr-wsd": {
    "nilai": "benar",
@@ -261,7 +297,8 @@
    "segmen": [
     "rujuk/c3",
     "rujuk/c4"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "parasetamol": {
    "nilai": "benar",
@@ -270,7 +307,8 @@
    "respons": "Nyeri berkurang sedikit.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tramadol": {
    "nilai": "benar",
@@ -279,7 +317,8 @@
    "respons": "Nyeri berkurang, pasien lebih tenang.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tt": {
    "nilai": "benar",
@@ -287,7 +326,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hti": {
    "nilai": "benar",
@@ -296,7 +336,8 @@
    "respons": "Diberikan di lengan kanan.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "amoksiklav": {
    "nilai": "benar",
@@ -306,12 +347,14 @@
    "segmen": [
     "tatalaksana/c3"
    ],
-   "rute": "IV"
+   "rute": "IV",
+   "tingkat": "rekomendasi"
   },
   "pr-rawatluka": {
    "nilai": "benar",
    "alasan": "Luka tembak terkontaminasi tidak dijahit primer.",
-   "respons": "Luka tertutup."
+   "respons": "Luka tertutup.",
+   "tingkat": "rekomendasi"
   },
   "ev-bukti": {
    "nilai": "benar",
@@ -319,12 +362,14 @@
    "respons": "Pakaian disegel dan diberi label.",
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mon-ttv": {
    "nilai": "benar",
    "alasan": "Mendeteksi perdarahan masif atau tension.",
-   "respons": "Monitor terpasang."
+   "respons": "Monitor terpasang.",
+   "tingkat": "rekomendasi"
   },
   "nf-probe": {
    "nilai": "berbahaya",
@@ -371,7 +416,8 @@
   "sp-btkv": {
    "nilai": "benar",
    "urgensi": "cito",
-   "alasan": "Peluru tertinggal: rujuk torakotomi cito (slide)."
+   "alasan": "Peluru tertinggal: rujuk torakotomi cito (slide).",
+   "tingkat": "kritis"
   }
  },
  "edukasi": {
@@ -380,33 +426,39 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Jelaskan kondisi, risiko, dan rencana WSD serta rujukan; minta persetujuan tindakan"
+   "detail": "Jelaskan kondisi, risiko, dan rencana WSD serta rujukan; minta persetujuan tindakan",
+   "tingkat": "rekomendasi"
   },
   "peny-consent": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "WSD dan rujukan butuh persetujuan setelah penjelasan."
   },
   "bahaya-sesak": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Segera lapor bila sesak, nyeri dada memberat, atau demam"
+   "detail": "Segera lapor bila sesak, nyeri dada memberat, atau demam",
+   "tingkat": "rekomendasi"
   },
   "bahaya-infeksi": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rujuk-visum": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Kasus ini dilaporkan ke polisi; visum dibuat atas permintaan penyidik"
+   "detail": "Kasus ini dilaporkan ke polisi; visum dibuat atas permintaan penyidik",
+   "tingkat": "rekomendasi"
   },
   "m-benda-keluar": {
    "nilai": "salah",
@@ -441,7 +493,7 @@
     },
     {
      "ke": "tension",
-     "menit": 40,
+     "aksi": 20,
      "tanpa": [
       "pr-wsd"
      ]
@@ -473,7 +525,7 @@
     },
     {
      "ke": "henti",
-     "menit": 15
+     "aksi": 8
     }
    ]
   },
@@ -496,7 +548,7 @@
     },
     {
      "ke": "tension",
-     "menit": 20,
+     "aksi": 10,
      "tanpa": [
       "pr-wsd"
      ]
@@ -556,13 +608,13 @@
    "operasi": "Torakotomi dikerjakan SpBTKV di RS rujukan (RS ini tanpa bedah toraks)."
   }
  },
- "targetWaktu": [
+ "targetUrutan": [
   {
    "id": "t-wsd",
-   "label": "WSD ≤ 30 menit",
+   "label": "Pemasangan WSD dalam 2 tindakan pertama",
    "jenis": "tindakan",
    "ref": "pr-wsd",
-   "menit": 30
+   "dalam": 2
   }
  ],
  "catatan": [

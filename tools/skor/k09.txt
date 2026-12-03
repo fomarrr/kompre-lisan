@@ -1,0 +1,18 @@
+anamnesis og-perdarahan | Jumlah perdarahan menentukan kegawatan.
+anamnesis og-jaringan | Keluarnya jaringan membedakan jenis abortus.
+anamnesis og-haid | HPHT menentukan usia kehamilan.
+anamnesis um-demam | Demam menandakan infeksi pada abortus.
+pf ttv-td | TD menilai syok hemoragik.
+pf ttv-nadi | Takikardia adalah tanda awal syok.
+pf gn-inspekulo | Inspekulo menunjukkan ostium terbuka dengan jaringan.
+pf ob-vt | Pemeriksaan dalam menilai pembukaan serviks dan sisa jaringan.
+penunjang dpl | Hb menilai perdarahan dan leukosit menilai infeksi.
+penunjang usg-obs | USG memastikan sisa konsepsi di kavum uteri.
+edukasi bahaya-perdarahan | Perdarahan banyak harus segera ditangani.
+edukasi rujuk-perlu | Pasien perlu dirujuk untuk evakuasi sisa konsepsi.
+tindakan iv-perifer
+tindakan ampisilin
+tindakan gentamisin
+tindakan metronidazol
+konsul sp-og
+dd kehamilan-ektopik

@@ -29,77 +29,92 @@
    "segmen": [
     "hamil/c1",
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "HPHT menentukan usia kehamilan."
   },
   "og-anc": {
    "jawab": "Baru sekali ke bidan waktu 2 bulan. Mual sudah hilang. Belum pernah suntik TT dan tidak tahu status imunisasinya. Tablet tambah darah belum minum.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "im-tt": {
    "jawab": "Baru sekali ke bidan waktu 2 bulan. Mual sudah hilang. Belum pernah suntik TT dan tidak tahu status imunisasinya. Tablet tambah darah belum minum.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-ht": {
    "jawab": "Tidak ada, Dok. Ibu saya darah tinggi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-ht": {
    "jawab": "Tidak ada, Dok. Ibu saya darah tinggi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-paritas": {
    "jawab": "Hamil pertama, belum pernah keguguran.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-seks": {
    "jawab": "Hanya suami, Dok. Belum pernah sakit kelamin. Suami tidak ada keluhan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Perilaku seksual menentukan risiko IMS."
   },
   "gu-keputihan": {
    "jawab": "Gatal dan panas di bibir kemaluan, perih kalau kencing, sakit kalau berhubungan. Putih menggumpal seperti susu basi, tidak amis.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Sifat keputihan membedakan penyebab infeksi vagina."
   },
   "kl-gatal": {
    "jawab": "Gatal dan panas di bibir kemaluan, perih kalau kencing, sakit kalau berhubungan. Putih menggumpal seperti susu basi, tidak amis.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Gatal hebat khas kandidiasis."
   },
   "gu-nyeri": {
    "jawab": "Gatal dan panas di bibir kemaluan, perih kalau kencing, sakit kalau berhubungan. Putih menggumpal seperti susu basi, tidak amis.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-higiene": {
    "jawab": "Kerja pemotretan seharian pakai celana ketat. Sering pakai sabun sirih.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-gerakjanin": {
    "jawab": "Tidak ada. Gerak bayi aktif."
@@ -110,45 +125,53 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "TD menyaring hipertensi dalam kehamilan."
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "TD 110/70, nadi 84, suhu 36,6 °C. BB 62 kg, TB 168 cm, LILA 25 cm. Tidak pucat, tidak edema; status generalis dalam batas normal.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "TD 110/70, nadi 84, suhu 36,6 °C. BB 62 kg, TB 168 cm, LILA 25 cm. Tidak pucat, tidak edema; status generalis dalam batas normal.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-tfu": {
    "temuan": "TFU 28 cm, DJJ 144 x/menit.",
@@ -161,7 +184,8 @@
     {
      "src": "img/k10/p152.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-djj": {
    "temuan": "TFU 28 cm, DJJ 144 x/menit.",
@@ -174,7 +198,8 @@
     {
      "src": "img/k10/p152.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-leopold": {
    "temuan": "Leopold I bokong; II punggung kiri; III presentasi kepala, belum masuk PAP.",
@@ -187,7 +212,8 @@
     {
      "src": "img/k10/p157.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gn-eksterna": {
    "temuan": "Vulva eritema dan edema, ada lecet garukan; tidak ada kondiloma, varises, atau vesikel.",
@@ -195,7 +221,9 @@
    "segmen": [
     "pf/c2",
     "pf/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Vulva eritem dan edema mendukung kandidiasis."
   },
   "gn-inspekulo": {
    "temuan": "Duh putih susu bergumpal melekat di dinding vagina; serviks tenang, tidak ada strawberry cervix, tidak ada cairan ketuban.",
@@ -203,7 +231,9 @@
    "segmen": [
     "pf/c2",
     "pf/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Inspekulo menunjukkan duh putih bergumpal."
   }
  },
  "penunjang": {
@@ -212,21 +242,26 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "KOH menunjukkan pseudohifa sebagai bukti kandidiasis."
   },
   "gram": {
    "hasil": "PMN sedikit, ragi bertunas dan pseudohifa.",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ph-vagina": {
    "hasil": "pH 4,0",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "pH normal membedakan kandidiasis dari vaginosis bakterial."
   },
   "whiff": {
    "hasil": "Negatif, tidak amis"
@@ -236,42 +271,48 @@
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hiv": {
    "hasil": "Hb 11,6; golongan darah A rhesus positif; HIV, sifilis, HBsAg non-reaktif",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "sifilis": {
    "hasil": "Hb 11,6; golongan darah A rhesus positif; HIV, sifilis, HBsAg non-reaktif",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hbsag": {
    "hasil": "Hb 11,6; golongan darah A rhesus positif; HIV, sifilis, HBsAg non-reaktif",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "dipstik": {
    "hasil": "Protein negatif; GDS 98",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gds": {
    "hasil": "Protein negatif; GDS 98",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "usg-obs": {
    "hasil": "Janin tunggal hidup intrauterin, biometri sesuai 26 minggu, ketuban cukup, plasenta di fundus.",
@@ -279,7 +320,8 @@
    "segmen": [
     "pp/c4"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "kultur-jamur": {
    "hasil": "Candida albicans",
@@ -300,7 +342,8 @@
    "respons": "Resep diberikan dengan cara pakai.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "ev-tes-pasangan": {
    "nilai": "benar",
@@ -308,7 +351,8 @@
    "respons": "Pasien setuju memberi tahu suami.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-vct": {
    "nilai": "benar",
@@ -316,7 +360,8 @@
    "respons": "Pasien setuju diperiksa.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "ttd": {
    "nilai": "benar",
@@ -325,7 +370,8 @@
    "respons": "Diberikan; minum dengan air putih, jangan dengan teh.",
    "segmen": [
     "anc/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tt": {
    "nilai": "benar",
@@ -334,7 +380,8 @@
    "respons": "TT1 diberikan; jadwal TT2 4 minggu lagi.",
    "segmen": [
     "anc/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-anc": {
    "nilai": "benar",
@@ -342,7 +389,8 @@
    "respons": "Jadwal dicatat di buku KIA.",
    "segmen": [
     "anc/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "flukonazol": {
    "nilai": "berbahaya",
@@ -392,20 +440,24 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Perilaku seksual aman ABCD: abstinence, be faithful, condom, drugs"
+   "detail": "Perilaku seksual aman ABCD: abstinence, be faithful, condom, drugs",
+   "tingkat": "rekomendasi"
   },
   "peny-faktor-risiko": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Faktor predisposisi; hindari pakaian ketat dan bahan iritan"
+   "detail": "Faktor predisposisi; hindari pakaian ketat dan bahan iritan",
+   "tingkat": "rekomendasi"
   },
   "gh-pakaian": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pakaian ketat dan lembap adalah faktor predisposisi."
   },
   "m-tanda-janin": {
    "nilai": "salah",
@@ -429,17 +481,20 @@
   "dd": [
    {
     "id": "trikomoniasis",
-    "alasan": "Tidak ada strawberry cervix, duh tidak berbusa, sediaan basah tanpa flagel bergerak."
+    "alasan": "Tidak ada strawberry cervix, duh tidak berbusa, sediaan basah tanpa flagel bergerak.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "vaginosis-bakteri",
-    "alasan": "Duh bergumpal tidak amis, pH 4,0, whiff test negatif, tanpa clue cell."
+    "alasan": "Duh bergumpal tidak amis, pH 4,0, whiff test negatif, tanpa clue cell.",
+    "tingkat": "kritis"
    }
   ],
   "penyerta": [
    {
     "id": "hamil-normal",
-    "alasan": "G1P0A0 hamil 26 minggu, janin tunggal hidup presentasi kepala."
+    "alasan": "G1P0A0 hamil 26 minggu, janin tunggal hidup presentasi kepala.",
+    "tingkat": "rekomendasi"
    }
   ],
   "pengecoh": {
@@ -461,7 +516,7 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Itrakonazol dicantumkan di slide padahal pasien hamil; dinilai salah karena azol oral dihindari.",
   "Rumus TFU di slide '(usia kehamilan + 2) cm', coretan menghitung 28 − 2 = 26 minggu."

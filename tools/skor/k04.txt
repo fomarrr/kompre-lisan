@@ -1,0 +1,20 @@
+anamnesis th-tenggorok | Nyeri telan adalah keluhan utama yang mengarah ke kandidiasis esofagus.
+anamnesis um-bb | Penurunan berat badan bermakna adalah tanda stadium klinis HIV.
+anamnesis gi-diare | Diare kronik termasuk kriteria stadium klinis.
+anamnesis rs-batuk | Batuk lama menyaring TB, infeksi oportunistik tersering pada HIV.
+anamnesis ai-hiv | Perilaku berisiko menentukan kecurigaan HIV.
+anamnesis kb-seks | Perilaku seksual berisiko adalah jalur penularan tersering.
+pf kp-mulut | Plak putih di mulut adalah tanda kandidiasis oral.
+pf lh-kgb | Limfadenopati generalisata mendukung HIV.
+pf ttv-suhu | Demam menyaring infeksi oportunistik aktif.
+penunjang hiv | Tes HIV menegakkan diagnosis.
+penunjang cd4 | CD4 menentukan stadium dan kebutuhan profilaksis.
+penunjang bta | BTA sputum membuktikan TB paru penyerta.
+penunjang cxr | Foto toraks menilai TB paru.
+edukasi obat-rutin | Kepatuhan ARV seumur hidup menentukan keberhasilan terapi.
+edukasi cegah-pasangan | Pasangan berisiko tertular dan perlu dites.
+tindakan ev-vct
+tindakan kotrimoksazol
+tindakan oat-kdt
+tindakan arv-azt
+dd tb-paru

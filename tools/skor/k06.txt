@@ -1,0 +1,18 @@
+anamnesis rs-sesak | Sesak berat adalah keluhan utama yang menentukan kegawatan.
+anamnesis kv-nyeridada | Nyeri dada mengarah ke sindrom koroner akut sebagai pencetus.
+anamnesis kv-ortopnea | Ortopnea mendukung gagal jantung.
+anamnesis ob-kepatuhan | Putus obat adalah pencetus dekompensasi tersering.
+pf ttv-spo2 | Saturasi menentukan kebutuhan oksigen segera.
+pf ttv-td | TD menentukan boleh tidaknya vasodilator.
+pf pr-auskultasi | Ronki basah bilateral menandakan edema paru.
+pf lh-jvp | JVP meningkat menandakan kongesti.
+penunjang ekg | EKG harus segera untuk mencari infark sebagai pencetus.
+penunjang cxr | Foto toraks menunjukkan edema paru dan kardiomegali.
+penunjang troponin | Troponin memastikan infark miokard.
+edukasi obat-jangan-henti | Putus obat memicu kekambuhan.
+tindakan o2-nrm
+tindakan furosemid
+tindakan ps-semifowler
+tindakan ntg
+konsul sp-kardio
+dd stemi

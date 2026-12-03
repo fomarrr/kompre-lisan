@@ -28,84 +28,101 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Batuk lebih dari 2 minggu termasuk skoring TB anak."
   },
   "um-demam": {
    "jawab": "Batuk sejak 5 minggu, demam naik turun 3 minggu, keringat malam. Berat badan tidak naik.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Demam lama termasuk skoring TB anak."
   },
   "um-keringat": {
    "jawab": "Batuk sejak 5 minggu, demam naik turun 3 minggu, keringat malam. Berat badan tidak naik.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-bb": {
    "jawab": "Batuk sejak 5 minggu, demam naik turun 3 minggu, keringat malam. Berat badan tidak naik.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Berat badan turun atau tidak naik termasuk skoring TB anak."
   },
   "rs-kontaktb": {
    "jawab": "Ayahnya sedang minum obat TB, dahaknya positif. Rumah petak satu kamar, jendela jarang dibuka. Belum BCG.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kontak dengan penderita TB dewasa adalah kunci diagnosis TB anak."
   },
   "so-lingkungan": {
    "jawab": "Ayahnya sedang minum obat TB, dahaknya positif. Rumah petak satu kamar, jendela jarang dibuka. Belum BCG.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-tb": {
    "jawab": "Saya dan kakaknya belum diperiksa.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ai-hiv": {
    "jawab": "Belum pernah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-alergi": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-kelahiran": {
    "jawab": "Lahir di rumah dengan dukun, cukup bulan. Imunisasi hanya HB-0. Baru bisa duduk dengan bantuan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "im-dasar": {
    "jawab": "Lahir di rumah dengan dukun, cukup bulan. Imunisasi hanya HB-0. Baru bisa duduk dengan bantuan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Status BCG menentukan interpretasi uji tuberkulin."
   },
   "tk-motorik": {
    "jawab": "Lahir di rumah dengan dukun, cukup bulan. Imunisasi hanya HB-0. Baru bisa duduk dengan bantuan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tk-asi": {
    "jawab": "ASI masih. MPASI bubur tepung encer sekali sehari."
@@ -119,66 +136,78 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Tampak sakit sedang, compos mentis. BB 6,5 kg, PB 70 cm. Nadi 128, napas 36, suhu 37,6 °C, SpO2 96%.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "Tampak sakit sedang, compos mentis. BB 6,5 kg, PB 70 cm. Nadi 128, napas 36, suhu 37,6 °C, SpO2 96%.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-konj": {
    "temuan": "Konjungtiva anemis. KGB leher multipel ≥ 1 cm, tidak nyeri. Ronki halus kedua paru.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lh-kgb": {
    "temuan": "Konjungtiva anemis. KGB leher multipel ≥ 1 cm, tidak nyeri. Ronki halus kedua paru.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pembesaran KGB termasuk skoring TB anak."
   },
   "pr-auskultasi": {
    "temuan": "Konjungtiva anemis. KGB leher multipel ≥ 1 cm, tidak nyeri. Ronki halus kedua paru.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pemeriksaan paru menilai keterlibatan paru."
   },
   "an-zskor": {
    "temuan": "BB/U < −3 SD; PB/U normal; BB/PB < −3 SD (± 75% median): gizi buruk.",
@@ -196,7 +225,9 @@
     {
      "src": "img/k25/p402.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Status gizi menentukan skor dan menemukan gizi buruk penyerta."
   },
   "kl-bcg": {
    "temuan": "Tidak ada parut BCG."
@@ -211,28 +242,33 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "besi": {
    "hasil": "Hb 8,9; MCV 64; MCH 19; MCHC 29; leukosit 10.800; ferritin 9",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tcm": {
    "hasil": "Negatif",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mantoux": {
    "hasil": "Indurasi 14 mm (> 10 mm)",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Uji tuberkulin positif bernilai tinggi pada skoring TB anak."
   },
   "cxr": {
    "hasil": "Gambaran milier di kedua lapang paru, pembesaran hilus.",
@@ -244,21 +280,25 @@
     {
      "src": "img/k25/p406.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Foto toraks gambaran milier menegakkan TB milier."
   },
   "bta": {
    "hasil": "BTA negatif 2x; kultur menunggu.",
    "kunci": true,
    "segmen": [
     "pp/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kultursputum": {
    "hasil": "BTA negatif 2x; kultur menunggu.",
    "kunci": true,
    "segmen": [
     "pp/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "skor-tb": {
    "hasil": "Kontak BTA + 3; tuberkulin + 3; gizi buruk 2; demam ≥ 2 minggu 1; batuk ≥ 3 minggu 1; KGB 1; foto sugestif 1 = 12.",
@@ -273,7 +313,9 @@
     {
      "src": "img/k25/p405.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Skoring TB anak menentukan diagnosis di layanan primer."
   },
   "hiv": {
    "hasil": "Non-reaktif"
@@ -289,7 +331,8 @@
    "respons": "Ibu dan kakak dijadwalkan.",
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "ev-sumber-tb": {
    "nilai": "benar",
@@ -298,7 +341,8 @@
    "segmen": [
     "edukasi/c2",
     "edukasi/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nb-mpasi-gizi": {
    "nilai": "benar",
@@ -307,7 +351,8 @@
    "segmen": [
     "gizi/c1",
     "gizi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-imunisasi-kejar": {
    "nilai": "benar",
@@ -315,12 +360,14 @@
    "respons": "Jadwal kejar dicatat.",
    "segmen": [
     "imunisasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-resume": {
    "nilai": "benar",
    "alasan": "Rujukan disertai data skoring, tuberkulin, foto toraks.",
-   "respons": "Formulir dibuat."
+   "respons": "Formulir dibuat.",
+   "tingkat": "rekomendasi"
   },
   "bcg": {
    "nilai": "berbahaya",
@@ -377,7 +424,8 @@
   "sp-anak": {
    "nilai": "benar",
    "urgensi": "cito",
-   "alasan": "Langkah pertama di layanan primer: RUJUK (slide); TB milier dan gizi buruk."
+   "alasan": "Langkah pertama di layanan primer: RUJUK (slide); TB milier dan gizi buruk.",
+   "tingkat": "kritis"
   }
  },
  "edukasi": {
@@ -386,52 +434,62 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "PHBS, nutrisi, aktivitas fisik"
+   "detail": "PHBS, nutrisi, aktivitas fisik",
+   "tingkat": "rekomendasi"
   },
   "gh-diet-gizi": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "cegah-etika-batuk": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Masker, ventilasi dan sinar matahari"
+   "detail": "Masker, ventilasi dan sinar matahari",
+   "tingkat": "rekomendasi"
   },
   "cegah-ventilasi": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "cegah-kontak": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Skrining anak lain dan BTA orang serumah"
+   "detail": "Skrining anak lain dan BTA orang serumah",
+   "tingkat": "kritis",
+   "alasan": "Kontak serumah harus diskrining untuk menemukan sumber."
   },
   "cegah-skrining": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "obat-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Terapi OAT teratur"
+   "detail": "Terapi OAT teratur",
+   "tingkat": "kritis",
+   "alasan": "OAT harus diminum teratur sampai tuntas."
   },
   "obat-pmo": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "m-tidak-menular": {
    "nilai": "salah",
@@ -452,7 +510,8 @@
   "penyerta": [
    {
     "id": "gizi-buruk",
-    "alasan": "BB/PB < −3 SD (± 75% median): gizi buruk menyertai TB."
+    "alasan": "BB/PB < −3 SD (± 75% median): gizi buruk menyertai TB.",
+    "tingkat": "kritis"
    }
   ],
   "pengecoh": {
@@ -499,7 +558,7 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Tidak ada dosis yang dinilai karena langkah di layanan primer adalah rujuk (slide); OAT diberikan di RS."
  ]

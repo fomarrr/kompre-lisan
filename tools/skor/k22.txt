@@ -1,0 +1,15 @@
+anamnesis kb-makan | Asupan makan menjelaskan penyebab gizi buruk.
+anamnesis gi-diare | Diare berulang memperberat malnutrisi dan dehidrasi.
+anamnesis rs-kontaktb | TB adalah infeksi penyerta tersering pada gizi buruk.
+pf an-zskor | BB/PB < -3 SD menegakkan gizi buruk.
+pf ku-umum | Keadaan umum menilai tanda bahaya (letargi, hipotermia).
+pf an-bbtb | Berat badan menjadi dasar dosis cairan dan formula.
+penunjang gds | GDS menemukan hipoglikemia, langkah pertama tata laksana.
+penunjang elektrolit | Hipokalemia sering terjadi dan harus dikoreksi lewat mineral mix.
+edukasi rawat-makan-anak | Keluarga harus bisa menyiapkan formula dan makanan dengan benar.
+tindakan glukosa-oral
+tindakan ps-hangat
+tindakan resomal
+tindakan f75
+tindakan ampisilin
+dd gea

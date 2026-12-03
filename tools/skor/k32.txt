@@ -1,0 +1,14 @@
+anamnesis ku-kronologi | Mekanisme cedera menentukan organ yang mungkin terkena.
+anamnesis rs-sesak | Sesak menandakan gangguan ventilasi akibat cedera dada.
+pf ku-breathing | Penilaian breathing menemukan pneumotoraks yang mengancam nyawa.
+pf lh-trakea | Deviasi trakea adalah tanda tension pneumotoraks.
+pf pr-perkusi | Perkusi membedakan darah (redup) dari udara (hipersonor).
+pf pr-auskultasi | Suara napas menurun di sisi cedera mendukung hematopneumotoraks.
+pf ku-circulation | Sirkulasi menilai syok hemoragik.
+penunjang cxr | Foto toraks menunjukkan hematopneumotoraks dan letak peluru.
+penunjang dpl | Hb menilai perdarahan.
+edukasi peny-consent | WSD dan rujukan butuh persetujuan setelah penjelasan.
+tindakan pr-wsd
+tindakan o2-nk
+tindakan cr-siapdarah
+konsul sp-btkv

@@ -1,0 +1,13 @@
+anamnesis nr-sakitkepala | Sakit kepala adalah keluhan utama yang perlu dicirikan.
+anamnesis rpk-ht | Riwayat keluarga menunjang hipertensi esensial.
+anamnesis kb-makan | Pola makan tinggi garam dan lemak adalah faktor risiko yang bisa diubah.
+anamnesis kv-nyeridada | Nyeri dada menyaring kerusakan organ target jantung.
+pf ttv-td | Pengukuran TD adalah dasar diagnosis hipertensi.
+pf an-bbtb | IMT menilai berat badan lebih sebagai faktor risiko.
+penunjang lipid | Profil lipid menemukan dislipidemia penyerta.
+penunjang ginjal | Fungsi ginjal menilai kerusakan organ target.
+penunjang ekg | EKG menilai hipertrofi ventrikel kiri.
+edukasi gh-rendah-garam | Diet rendah garam adalah modifikasi gaya hidup utama.
+tindakan ev-td-ulang
+tindakan kaptopril
+dd dislipidemia

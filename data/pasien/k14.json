@@ -28,21 +28,25 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Bersin dan hidung tersumbat adalah keluhan utama rinitis."
   },
   "th-telinga": {
    "jawab": "Tidak ada, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-tenggorok": {
    "jawab": "Kadang terasa lendir di tenggorok pagi hari. Tidak serak, tidak sesak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-durasi": {
    "jawab": "Hampir tiap hari, sudah setahun, dua sisi. Kambuh kalau bersih-bersih kamar dan kena debu. Tidur dan sekolah tidak terganggu.",
@@ -50,7 +54,9 @@
    "segmen": [
     "anamnesis/c4",
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Lama dan pola keluhan menentukan klasifikasi ARIA."
   },
   "ai-pemicu": {
    "jawab": "Hampir tiap hari, sudah setahun, dua sisi. Kambuh kalau bersih-bersih kamar dan kena debu. Tidur dan sekolah tidak terganggu.",
@@ -58,42 +64,50 @@
    "segmen": [
     "anamnesis/c4",
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pemicu menunjukkan alergen penyebab."
   },
   "th-skor": {
    "jawab": "TNSS 6 (tersumbat 2, bersin 2, gatal 1, rinorea 1). NOSE 25. ESS 2.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ai-atopi": {
    "jawab": "Waktu kecil alergi telur, kulit gatal-gatal. Tidak pernah sesak atau mengi. Ibunya rinitis.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-atopi": {
    "jawab": "Waktu kecil alergi telur, kulit gatal-gatal. Tidak pernah sesak atau mengi. Ibunya rinitis.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Riwayat atopi keluarga mendukung alergi."
   },
   "ob-keluhan": {
    "jawab": "Belum pernah.",
    "kunci": true,
    "segmen": [
     "diagnosis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-lingkungan": {
    "jawab": "Kasur kapuk, karpet, banyak boneka. Tidak ada hewan. Ayah merokok di luar rumah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   }
  },
  "pf": {
@@ -101,38 +115,44 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "Dalam batas normal: nadi 86, napas 20, suhu 36,6 °C. BB 26 kg.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kp-wajah": {
    "temuan": "Allergic shiner +, allergic salute +, nasal crease +; tidak ada facies adenoid.",
@@ -144,28 +164,34 @@
     {
      "src": "img/k14/p220.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Allergic shiner dan salute adalah stigmata alergi."
   },
   "th-sinus": {
    "temuan": "Tidak ada nyeri tekan sinus maksila dan frontal.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-hidung": {
    "temuan": "Konka inferior hipertrofi, edema, mukosa pucat; konka media tidak terlihat; sekret encer jernih. Septum lurus, tidak ada polip.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Konka edema pucat livid khas rinitis alergi."
   },
   "th-rinoposterior": {
    "temuan": "Adenoid tidak membesar.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-faring": {
    "temuan": "Cobblestone di dinding faring, post nasal drip jernih, tidak ada geographic tongue atau infeksi gigi. Tonsil T1–T1.",
@@ -177,14 +203,16 @@
     {
      "src": "img/k14/p221.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Afebris, tidak ada sekret mukopurulen.",
    "kunci": true,
    "segmen": [
     "pf/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-telinga": {
    "temuan": "Membran timpani kedua telinga intak, refleks cahaya positif.",
@@ -201,7 +229,8 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ige": {
    "hasil": "IgE total 380 IU/mL",
@@ -209,7 +238,8 @@
    "segmen": [
     "pp/c1"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "skin-prick": {
    "hasil": "D. pteronyssinus +4, D. farinae +4, telur +; kontrol histamin +, kontrol negatif −; lainnya negatif",
@@ -217,7 +247,9 @@
    "segmen": [
     "pp/c2"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "kritis",
+   "alasan": "Skin prick test menunjukkan alergen penyebab."
   },
   "pnif": {
    "hasil": "PNIF 60 L/menit (menurun)",
@@ -225,7 +257,8 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "ro-kepala": {
    "hasil": "Sinus bersih.",
@@ -239,7 +272,8 @@
    "respons": "Ibu setuju mengganti kasur kapuk dan menjemur boneka.",
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "loratadin": {
    "nilai": "benar",
@@ -248,7 +282,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "flutikason-nasal": {
    "nilai": "benar",
@@ -257,7 +292,8 @@
    "respons": "Diajari cara semprot.",
    "segmen": [
     "tatalaksana/c3"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "nacl-nasal": {
    "nilai": "benar",
@@ -265,7 +301,8 @@
    "respons": "Ibu mempraktikkan: kepala menunduk-miring, napas lewat mulut.",
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-kontrol": {
    "nilai": "benar",
@@ -273,7 +310,8 @@
    "respons": "Jadwal kontrol dicatat.",
    "segmen": [
     "tatalaksana/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "dekongestan": {
    "nilai": "salah",
@@ -333,20 +371,24 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Cuci hidung NaCl 0,9% dengan spuit 1–2x/hari"
+   "detail": "Cuci hidung NaCl 0,9% dengan spuit 1–2x/hari",
+   "tingkat": "rekomendasi"
   },
   "gh-lingkungan": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Hindari alergen: tungau debu rumah"
+   "detail": "Hindari alergen: tungau debu rumah",
+   "tingkat": "kritis",
+   "alasan": "Mengurangi tungau debu rumah adalah dasar terapi."
   },
   "gh-pencetus": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "m-steroid-semprot": {
    "nilai": "salah",
@@ -370,15 +412,18 @@
   "dd": [
    {
     "id": "rinitis-vasomotor",
-    "alasan": "Sumbatan dua sisi tidak bergantian, ada atopi, eosinofil dan tes kulit positif."
+    "alasan": "Sumbatan dua sisi tidak bergantian, ada atopi, eosinofil dan tes kulit positif.",
+    "tingkat": "kritis"
    },
    {
     "id": "rinosinusitis",
-    "alasan": "Tanpa nyeri wajah atau gangguan penghidu, sekret jernih."
+    "alasan": "Tanpa nyeri wajah atau gangguan penghidu, sekret jernih.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "hipertrofi-adenoid",
-    "alasan": "Rinoskopi posterior adenoid tidak membesar."
+    "alasan": "Rinoskopi posterior adenoid tidak membesar.",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [],
@@ -424,7 +469,7 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Sumber tidak memuat slide diagnosis akhir maupun klasifikasi ARIA; persisten ringan ditetapkan dari cerita pasien buatan AI."
  ]

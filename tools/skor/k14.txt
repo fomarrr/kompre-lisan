@@ -1,0 +1,11 @@
+anamnesis th-pilek | Bersin dan hidung tersumbat adalah keluhan utama rinitis.
+anamnesis ku-durasi | Lama dan pola keluhan menentukan klasifikasi ARIA.
+anamnesis ai-pemicu | Pemicu menunjukkan alergen penyebab.
+anamnesis rpk-atopi | Riwayat atopi keluarga mendukung alergi.
+pf th-hidung | Konka edema pucat livid khas rinitis alergi.
+pf kp-wajah | Allergic shiner dan salute adalah stigmata alergi.
+penunjang skin-prick | Skin prick test menunjukkan alergen penyebab.
+edukasi gh-lingkungan | Mengurangi tungau debu rumah adalah dasar terapi.
+tindakan nf-alergen
+tindakan flutikason-nasal
+dd rinitis-vasomotor

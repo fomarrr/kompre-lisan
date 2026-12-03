@@ -509,8 +509,10 @@
   const diberi = (ses, id) => ses.tindakan.some((x) => x.id === id);
 
   // A transition fires when all its conditions hold: aksi (at least that many actions done), tanpa (none given), dengan (all given)
+  // tr.aksi counts the actions taken since the patient entered the current status
   function syaratTransisi(ses, tr) {
-    if (tr.aksi !== undefined && num(ses.aksi) < tr.aksi) return false;
+    const r = ses.riwayatStatus || [], masuk = r.length ? num(r[r.length - 1].n) : 0;
+    if (tr.aksi !== undefined && num(ses.aksi) - masuk < tr.aksi) return false;
     if ((tr.tanpa || []).some((id) => diberi(ses, id))) return false;
     if ((tr.dengan || []).some((id) => !diberi(ses, id))) return false;
     return true;
@@ -870,7 +872,7 @@
     });
     const disp = p.disposisi || {}, disposisiOk = !!ses.disposisi && ses.disposisi === disp.benar;
     // order targets ("ECG within the first 3 tests") are shown on their item
-    const target = (p.targetUrutan || []).map((x) => { const ke = urutanKe(ses, x.jenis, x.ref); return { id: x.id, jenis: x.jenis, ref: x.ref, dalam: x.dalam, ok: ke !== null && ke <= x.dalam, ke }; });
+    const target = (p.targetUrutan || []).map((x) => { const ke = urutanKe(ses, x.jenis, x.ref); return { id: x.id, label: x.label || "", jenis: x.jenis, ref: x.ref, dalam: x.dalam, ok: ke !== null && ke <= x.dalam, ke }; });
     let penaltiLepas = 0;
     const kategori = {};
     for (const k of KATEGORI_PASIEN) {

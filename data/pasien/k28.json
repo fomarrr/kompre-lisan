@@ -21,35 +21,43 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Nyeri mata hebat mendadak adalah keluhan khas glaukoma akut."
   },
   "mt-merah": {
    "jawab": "Merah semua yang kiri. Kaburnya mendadak, Dok, kayak berkabut. Lampu kelihatan ada lingkaran warna-warni.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-buram": {
    "jawab": "Merah semua yang kiri. Kaburnya mendadak, Dok, kayak berkabut. Lampu kelihatan ada lingkaran warna-warni.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Penurunan penglihatan menandakan TIO tinggi dan edema kornea."
   },
   "mt-silau": {
    "jawab": "Merah semua yang kiri. Kaburnya mendadak, Dok, kayak berkabut. Lampu kelihatan ada lingkaran warna-warni.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Melihat pelangi di sekitar lampu khas edema kornea akibat TIO tinggi."
   },
   "nr-sakitkepala": {
    "jawab": "Seperti dibor, Dok, sampai ke kepala sebelah kiri.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-demam": {
    "jawab": "Tidak ada, Dok."
@@ -59,21 +67,25 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-muntah": {
    "jawab": "Mual, sudah muntah dua kali. Silau juga. Tidak ada kotoran, tidak gatal.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Mual dan muntah sering menyertai serangan dan bisa menyesatkan."
   },
   "mt-sekret": {
    "jawab": "Mual, sudah muntah dua kali. Silau juga. Tidak ada kotoran, tidak gatal.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-operasi": {
    "jawab": "Tidak pernah kelilipan atau operasi. Tidak pakai lensa kontak. Kacamata baca plus dua setengah.",
@@ -81,7 +93,8 @@
    "segmen": [
     "anamnesis/c4",
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-sinus": {
    "jawab": "Tidak ada, Dok."
@@ -91,28 +104,33 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Ruang gelap atau obat midriatik adalah pencetus serangan."
   },
   "rpd-ht": {
    "jawab": "Darah tinggi, minum amlodipin. Gula tidak ada. Alergi tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-rutin": {
    "jawab": "Darah tinggi, minum amlodipin. Gula tidak ada. Alergi tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-alergi": {
    "jawab": "Darah tinggi, minum amlodipin. Gula tidak ada. Alergi tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-mata": {
    "jawab": "Ibu saya dulu katanya ada tekanan bola mata tinggi.",
@@ -120,14 +138,16 @@
    "segmen": [
     "anamnesis/c5",
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-pekerjaan": {
    "jawab": "Guru SD, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-tidur": {
    "jawab": "Kadang-kadang, Dok."
@@ -138,66 +158,78 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Tampak kesakitan, kompos mentis. TD 150/90 mmHg, nadi 96 x/menit, napas 20 x/menit, suhu 36,7 °C. BB 60 kg.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-visus": {
    "temuan": "OD 6/6. OS 1/60, tidak membaik dengan pinhole.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Visus menentukan beratnya kerusakan."
   },
   "mt-tio": {
    "temuan": "OD 16 mmHg. OS 58 mmHg.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "TIO tinggi menegakkan glaukoma akut."
   },
   "mt-lapang": {
    "temuan": "OS menyempit; OD normal.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-konj": {
    "temuan": "OS palpebra edema, konjungtiva hiperemis, kemosis, injeksi siliar.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-kornea": {
    "temuan": "OS kornea edema dan keruh, BMD dangkal, pupil middilatasi lonjong, refleks cahaya negatif. OD dalam batas normal. Tidak tampak infiltrat atau ulkus kornea, tidak ada hipopion, refleks fundus ada. Sinekia posterior tidak tampak.",
@@ -208,14 +240,18 @@
     "pp/c4",
     "pp/c5",
     "pp/c6"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kornea keruh dan bilik mata depan dangkal mendukung sudut tertutup."
   },
   "mt-pupil": {
    "temuan": "OS kornea edema dan keruh, BMD dangkal, pupil middilatasi lonjong, refleks cahaya negatif. OD dalam batas normal.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pupil middilatasi tanpa refleks cahaya khas glaukoma akut."
   },
   "mt-funduskopi": {
    "temuan": "OS kabur karena edema kornea; samar tampak CDR membesar (0,7). OD CDR 0,3.",
@@ -223,7 +259,8 @@
    "segmen": [
     "pf/c7",
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "jt-auskultasi": {
    "temuan": "Dalam batas normal."
@@ -238,7 +275,8 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "slit-lamp": {
    "hasil": "OS edema epitel kornea, BMD dangkal, tidak ada sel-flare.",
@@ -246,7 +284,8 @@
    "segmen": [
     "pp/c2"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "gonioskopi": {
    "hasil": "OS sudut tertutup 360°.",
@@ -254,7 +293,9 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "kritis",
+   "alasan": "Gonioskopi memastikan sudut tertutup."
   },
   "fluoresein": {
    "hasil": "Tidak ada defek epitel."
@@ -278,7 +319,8 @@
    "segmen": [
     "tatalaksana/c1"
    ],
-   "rute": "IV"
+   "rute": "IV",
+   "tingkat": "kritis"
   },
   "kcl": {
    "nilai": "benar",
@@ -287,7 +329,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "timolol": {
    "nilai": "benar",
@@ -296,7 +339,8 @@
    "respons": "Diteteskan.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "pilokarpin": {
    "nilai": "benar",
@@ -311,7 +355,8 @@
      "asetazolamid"
     ],
     "alasan": "Pilokarpin baru efektif setelah TIO < 40 (30–60 menit setelah penurun produksi akueous); saat TIO sangat tinggi sfingter iris iskemik (slide)."
-   }
+   },
+   "tingkat": "kritis"
   },
   "manitol": {
    "nilai": "benar",
@@ -320,7 +365,8 @@
    "respons": "Infus berjalan.",
    "segmen": [
     "tatalaksana/c4"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "deksametason-mata": {
    "nilai": "benar",
@@ -329,7 +375,8 @@
    "respons": "Diteteskan.",
    "segmen": [
     "tatalaksana/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "metoklopramid": {
    "nilai": "benar",
@@ -337,7 +384,8 @@
    "respons": "Mual dan nyeri berkurang sedikit.",
    "segmen": [
     "tatalaksana/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tropikamid": {
    "nilai": "berbahaya",
@@ -360,7 +408,8 @@
    "respons": "TIO dicatat ulang.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-pantau-lab": {
    "nilai": "benar",
@@ -368,7 +417,8 @@
    "respons": "Sampel elektrolit diambil; diuresis dipantau.",
    "segmen": [
     "tatalaksana/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "latanoprost": {
    "nilai": "netral",
@@ -398,14 +448,16 @@
   "ketorolak": {
    "nilai": "benar",
    "alasan": "Analgetik untuk nyeri hebat (slide: analgetik, antiemetik).",
-   "respons": "Nyeri berkurang."
+   "respons": "Nyeri berkurang.",
+   "tingkat": "rekomendasi"
   }
  },
  "konsul": {
   "sp-mata": {
    "nilai": "benar",
    "urgensi": "cito",
-   "alasan": "Iridotomi perifer adalah terapi definitif (slide); dirujuk setelah TIO diturunkan."
+   "alasan": "Iridotomi perifer adalah terapi definitif (slide); dirujuk setelah TIO diturunkan.",
+   "tingkat": "kritis"
   }
  },
  "edukasi": {
@@ -414,7 +466,9 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Jelaskan bahwa ini kondisi gawat darurat yang harus segera ditangani"
+   "detail": "Jelaskan bahwa ini kondisi gawat darurat yang harus segera ditangani",
+   "tingkat": "kritis",
+   "alasan": "Pasien harus paham penglihatannya bisa hilang permanen bila terlambat."
   },
   "m-cukup-istirahat": {
    "nilai": "salah",
@@ -460,7 +514,7 @@
     },
     {
      "ke": "buruk",
-     "menit": 60,
+     "aksi": 30,
      "tanpa": [
       "asetazolamid"
      ]
@@ -518,11 +572,13 @@
   "dd": [
    {
     "id": "uveitis",
-    "alasan": "Tidak ada sel-flare atau sinekia; pupil middilatasi (uveitis: miosis) dan TIO 58."
+    "alasan": "Tidak ada sel-flare atau sinekia; pupil middilatasi (uveitis: miosis) dan TIO 58.",
+    "tingkat": "kritis"
    },
    {
     "id": "keratitis",
-    "alasan": "Tidak ada infiltrat atau ulkus kornea; edema kornea karena TIO tinggi."
+    "alasan": "Tidak ada infiltrat atau ulkus kornea; edema kornea karena TIO tinggi.",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [],
@@ -567,13 +623,13 @@
    "operasi": "Iridotomi laser perifer oleh SpM di RS rujukan setelah TIO turun, bukan operasi di IGD ini."
   }
  },
- "targetWaktu": [
+ "targetUrutan": [
   {
    "id": "t-aseta",
-   "label": "Asetazolamid ≤ 30 menit",
+   "label": "Asetazolamid dalam 2 tindakan pertama",
    "jenis": "tindakan",
    "ref": "asetazolamid",
-   "menit": 30
+   "dalam": 2
   }
  ],
  "catatan": [

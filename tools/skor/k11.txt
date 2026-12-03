@@ -1,0 +1,18 @@
+anamnesis nr-sakitkepala | Nyeri kepala hebat adalah tanda pemberatan preeklamsia.
+anamnesis mt-buram | Pandangan kabur adalah gejala impending eklamsia.
+anamnesis gi-ulu | Nyeri ulu hati mengarah ke sindrom HELLP.
+anamnesis og-haid | HPHT menentukan usia kehamilan dan rencana terminasi.
+pf ttv-td | TD ≥ 160/110 menegakkan preeklamsia berat.
+pf nr-refleks | Refleks patela adalah syarat pemberian MgSO4.
+pf pr-auskultasi | Ronki menandakan edema paru sebagai komplikasi.
+penunjang dipstik | Proteinuria menegakkan preeklamsia.
+penunjang dpl | Trombosit menyaring sindrom HELLP.
+penunjang hati | Transaminase menyaring sindrom HELLP.
+edukasi bahaya-hamil | Ibu harus mengenali tanda bahaya kehamilan.
+edukasi rujuk-perlu | Preeklamsia berat harus dirujuk ke spesialis.
+tindakan mgso4
+tindakan mgso4-rumatan
+tindakan nifedipin
+tindakan ev-syarat-mg
+konsul sp-og
+dd ht-gestasional

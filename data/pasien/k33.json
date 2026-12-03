@@ -22,14 +22,16 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-rutin": {
    "jawab": "Tidak ada alergi, obat, atau penyakit. Makan siang 2 jam lalu. Berdiri paling depan, semburan api kena perut dan lengan kanan, kausnya sempat terbakar.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-kronologi": {
    "jawab": "Tidak ada alergi, obat, atau penyakit. Makan siang 2 jam lalu. Berdiri paling depan, semburan api kena perut dan lengan kanan, kausnya sempat terbakar. Beberapa detik, langsung dipadamkan dengan kain. Bahan bakar minyak tanah, di lapangan terbuka. Lukanya diolesi pasta gigi di jalan.",
@@ -37,28 +39,34 @@
    "segmen": [
     "anamnesis/c1",
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Mekanisme dan waktu luka bakar menentukan risiko trauma inhalasi dan jadwal cairan."
   },
   "og-kelahiran": {
    "jawab": "Lahir cukup bulan normal, tumbuh kembang sesuai usia, imunisasi lengkap termasuk DPT booster.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tk-motorik": {
    "jawab": "Lahir cukup bulan normal, tumbuh kembang sesuai usia, imunisasi lengkap termasuk DPT booster.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "im-dasar": {
    "jawab": "Lahir cukup bulan normal, tumbuh kembang sesuai usia, imunisasi lengkap termasuk DPT booster.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Status imunisasi menentukan profilaksis tetanus."
   },
   "th-suara": {
    "jawab": "Tidak ada."
@@ -78,7 +86,9 @@
     {
      "src": "img/k33/p534.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Jalan napas dinilai pertama untuk trauma inhalasi."
   },
   "ku-breathing": {
    "temuan": "Napas 28x/menit, tanpa retraksi, tanpa eskar melingkar dada, SpO2 99%, kulit tidak merah cherry.",
@@ -90,7 +100,8 @@
     {
      "src": "img/k33/p535.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-circulation": {
    "temuan": "TD 100/65, nadi 130x, CRT < 2 detik, akral hangat, tanpa eskar melingkar lengan, tidak ada perdarahan lain.",
@@ -102,21 +113,24 @@
     {
      "src": "img/k33/p536.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-gcs": {
    "temuan": "Alert, GCS 15, pupil isokor refleks cahaya +.",
    "kunci": true,
    "segmen": [
     "primary/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-pupil": {
    "temuan": "Alert, GCS 15, pupil isokor refleks cahaya +.",
    "kunci": true,
    "segmen": [
     "primary/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "sl-lokalis": {
    "temuan": "Kaus sisa terbakar dilepas, pasta gigi dibersihkan. Punggung utuh. Anak diselimuti.",
@@ -124,7 +138,8 @@
    "segmen": [
     "primary/c5",
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lb-derajat": {
    "temuan": "Kemerahan muda dengan bula, dasar basah, sangat nyeri, pucat bila ditekan lalu kembali merah.",
@@ -137,7 +152,9 @@
     {
      "src": "img/k33/p540.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kedalaman luka bakar menentukan perawatan luka dan rujukan."
   },
   "lb-luas": {
    "temuan": "Seluruh lengan kanan (9%) dan separuh badan depan (9%): 18% TBSA. Derajat II 15–25% tanpa wajah, tangan, kaki, atau genital.",
@@ -151,7 +168,9 @@
     {
      "src": "img/k33/p542.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Luas luka bakar menentukan kebutuhan resusitasi cairan."
   }
  },
  "penunjang": {
@@ -160,28 +179,34 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Hematokrit menilai hemokonsentrasi."
   },
   "elektrolit": {
    "hasil": "Hb 13,9, Ht 42%, leukosit 12.800; Na 137, K 4,1. AGD dan laktat tidak tersedia.",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Elektrolit dipantau selama resusitasi cairan."
   },
   "ekg": {
    "hasil": "Sinus takikardi 130x; SpO2 99%.",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "spo2": {
    "hasil": "Sinus takikardi 130x; SpO2 99%.",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "foto-trauma": {
    "hasil": "Tidak tersedia; tidak ada mekanisme trauma tumpul.",
@@ -189,7 +214,8 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "hb-poct": {
    "hasil": "Hb 13,9 g/dL"
@@ -202,7 +228,8 @@
    "respons": "Nyeri sedikit berkurang.",
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "o2-nrm": {
    "nilai": "benar",
@@ -210,7 +237,8 @@
    "respons": "SpO2 100%.",
    "segmen": [
     "primary/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "iv-perifer": {
    "nilai": "benar",
@@ -218,7 +246,8 @@
    "respons": "Dua jalur terpasang di tangan kiri dan kaki kiri.",
    "segmen": [
     "primary/c3"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "cr-rl": {
    "nilai": "benar",
@@ -229,7 +258,8 @@
     "cairan/c1",
     "cairan/c2",
     "cairan/c7"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "morfin": {
    "nilai": "benar",
@@ -239,7 +269,8 @@
    "segmen": [
     "cairan/c4"
    ],
-   "rute": "IV"
+   "rute": "IV",
+   "tingkat": "kritis"
   },
   "kt-urin": {
    "nilai": "benar",
@@ -248,7 +279,8 @@
    "segmen": [
     "cairan/c3",
     "cairan/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kt-ngt": {
    "nilai": "benar",
@@ -256,7 +288,8 @@
    "respons": "NGT terpasang.",
    "segmen": [
     "cairan/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pr-balut-lb": {
    "nilai": "benar",
@@ -264,7 +297,8 @@
    "respons": "Luka tertutup.",
    "segmen": [
     "dressing/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ps-hangat": {
    "nilai": "benar",
@@ -272,7 +306,8 @@
    "respons": "Suhu 36,8 °C.",
    "segmen": [
     "primary/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nf-es": {
    "nilai": "berbahaya",
@@ -322,14 +357,16 @@
   "iv-kedua": {
    "nilai": "benar",
    "alasan": "Dua jalur IV besar di kulit sehat (slide).",
-   "respons": "Jalur IV kedua terpasang."
+   "respons": "Jalur IV kedua terpasang.",
+   "tingkat": "rekomendasi"
   }
  },
  "konsul": {
   "sp-bplastik": {
    "nilai": "benar",
    "urgensi": "cito",
-   "alasan": "Anak > 2 tahun partial thickness > 10% TBSA (slide)."
+   "alasan": "Anak > 2 tahun partial thickness > 10% TBSA (slide).",
+   "tingkat": "kritis"
   }
  },
  "edukasi": {
@@ -338,39 +375,47 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Pertolongan pertama: dinginkan dengan air mengalir, jangan olesi bahan rumah tangga, jangan pecahkan lepuh"
+   "detail": "Pertolongan pertama: dinginkan dengan air mengalir, jangan olesi bahan rumah tangga, jangan pecahkan lepuh",
+   "tingkat": "kritis",
+   "alasan": "Keluarga harus tahu pertolongan pertama yang benar."
   },
   "rawat-luka": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Jaga balutan tetap bersih, kenali tanda infeksi (demam, bau, nanah), kontrol"
+   "detail": "Jaga balutan tetap bersih, kenali tanda infeksi (demam, bau, nanah), kontrol",
+   "tingkat": "rekomendasi"
   },
   "bahaya-infeksi": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Tanda infeksi luka harus dikenali."
   },
   "kontrol-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gh-diet-gizi": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Cukupi makan tinggi kalori-protein dan latih gerak lengan agar tidak kaku"
+   "detail": "Cukupi makan tinggi kalori-protein dan latih gerak lengan agar tidak kaku",
+   "tingkat": "rekomendasi"
   },
   "gh-latih-gerak": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "m-oles-bahan": {
    "nilai": "salah",
@@ -413,7 +458,7 @@
     },
     {
      "ke": "hipovolemia",
-     "menit": 60,
+     "aksi": 30,
      "tanpa": [
       "cr-rl"
      ]
@@ -442,7 +487,7 @@
     },
     {
      "ke": "hipovolemia",
-     "menit": 45,
+     "aksi": 23,
      "tanpa": [
       "cr-rl"
      ]
@@ -470,7 +515,7 @@
     },
     {
      "ke": "syokberat",
-     "menit": 45,
+     "aksi": 23,
      "tanpa": [
       "cr-rl"
      ]
@@ -593,13 +638,13 @@
    "operasi": "Eskarotomi atau skin graft belum diindikasikan (tanpa eskar melingkar); perawatan luka di unit luka bakar."
   }
  },
- "targetWaktu": [
+ "targetUrutan": [
   {
    "id": "t-rl",
-   "label": "Mulai resusitasi cairan ≤ 30 menit",
+   "label": "Ringer laktat dalam 3 tindakan pertama",
    "jenis": "tindakan",
    "ref": "cr-rl",
-   "menit": 30
+   "dalam": 3
   }
  ],
  "catatan": [

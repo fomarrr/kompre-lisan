@@ -29,77 +29,92 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-skala": {
    "jawab": "Dua minggu, muncul saat BAB, gatal juga. Skalanya 5.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-bab": {
    "jawab": "Kloset duduk, sering sambil main HP, bisa 20 menit.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-darah": {
    "jawab": "Merah segar, sedikit menetes di tisu dan kloset, hampir tiap BAB. Tidak bercampur feses.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Sifat perdarahan saat BAB mengarah ke sumber perdarahan."
   },
   "gi-konstipasi": {
    "jawab": "Tidak ada benjolan keluar. Dubur terasa panas. BAB keras, harus mengedan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Sulit BAB dan mengedan adalah faktor risiko hemoroid."
   },
   "hm-pucat": {
    "jawab": "Tidak, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-lemas": {
    "jawab": "Tidak, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-makan": {
    "jawab": "Jarang sayur, minum 2 gelas sehari. Tidak diare. Kerja duduk di kantor seharian. Suka sambal.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Diet rendah serat adalah faktor risiko."
   },
   "so-pekerjaan": {
    "jawab": "Jarang sayur, minum 2 gelas sehari. Tidak diare. Kerja duduk di kantor seharian. Suka sambal.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-bb": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "dd/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Penurunan berat badan menyaring keganasan kolorektal."
   },
   "rpk-kanker": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "dd/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-rutin": {
    "jawab": "Tidak."
@@ -110,66 +125,79 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Tampak sakit sedang. TD 120/80, nadi 78, napas 18, suhu 36,6 °C. BB 50 kg, TB 155 cm.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-konj": {
    "temuan": "Konjungtiva tidak anemis. Abdomen tanpa nyeri tekan atau massa.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Konjungtiva pucat menilai anemia akibat perdarahan."
   },
   "ab-palpasi": {
    "temuan": "Konjungtiva tidak anemis. Abdomen tanpa nyeri tekan atau massa.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ab-anus": {
    "temuan": "Tidak tampak benjolan prolaps, tidak ada fisura atau skin tag, tidak ada fistel. Saat mengedan tidak ada yang keluar.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Inspeksi perianal menilai prolaps dan derajat hemoroid."
   },
   "ab-rt": {
    "temuan": "Tonus sfingter baik, tidak teraba pembengkakan atau massa, nyeri minimal; sarung tangan: sedikit darah merah segar, feses keras.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Colok dubur menilai benjolan dan menyingkirkan massa rektum."
   }
  },
  "penunjang": {
@@ -178,42 +206,49 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Hb menilai anemia akibat perdarahan kronik."
   },
   "apusan": {
    "hasil": "Hb 12,6; MCV 84; trombosit 280.000; PT/aPTT normal; elektrolit normal; LED 12",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "elektrolit": {
    "hasil": "Hb 12,6; MCV 84; trombosit 280.000; PT/aPTT normal; elektrolit normal; LED 12",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hemostasis": {
    "hasil": "Hb 12,6; MCV 84; trombosit 280.000; PT/aPTT normal; elektrolit normal; LED 12",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "goldar": {
    "hasil": "Hb 12,6; MCV 84; trombosit 280.000; PT/aPTT normal; elektrolit normal; LED 12",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "led": {
    "hasil": "Hb 12,6; MCV 84; trombosit 280.000; PT/aPTT normal; elektrolit normal; LED 12",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "anoskopi": {
    "hasil": "Benjolan vaskular di atas linea dentata posisi jam 3, 7, 11, tidak prolaps; bekuan kecil melekat dan kemerahan di atasnya.",
@@ -225,7 +260,9 @@
     {
      "src": "img/k17/p272.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Anoskopi memastikan hemoroid interna dan derajatnya."
   },
   "kolonoskopi": {
    "hasil": "Tidak dilakukan: tanpa tanda bahaya, sumber perdarahan jelas di anoskopi.",
@@ -233,7 +270,8 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "fobt": {
    "hasil": "Positif (sumber hemoroid)."
@@ -254,7 +292,8 @@
    "respons": "Resep diberikan.",
    "segmen": [
     "tatalaksana/c4"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "supp-hemoroid": {
    "nilai": "benar",
@@ -264,7 +303,8 @@
    "segmen": [
     "tatalaksana/c1",
     "tatalaksana/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "psyllium": {
    "nilai": "benar",
@@ -272,7 +312,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "lidokain-top": {
    "nilai": "benar",
@@ -281,7 +322,8 @@
    "segmen": [
     "tatalaksana/c1",
     "tatalaksana/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nf-rendam": {
    "nilai": "benar",
@@ -289,12 +331,14 @@
    "respons": "Pasien mengerti.",
    "segmen": [
     "edukasi/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-kontrol": {
    "nilai": "benar",
    "alasan": "Evaluasi perdarahan dan keluhan; bila gagal terapi medis pertimbangkan tindakan.",
-   "respons": "Jadwal dicatat."
+   "respons": "Jadwal dicatat.",
+   "tingkat": "rekomendasi"
   },
   "ketorolak": {
    "nilai": "berbahaya",
@@ -353,28 +397,34 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Serat 25–30 g/hari: jagung, buncis, kacang, brokoli"
+   "detail": "Serat 25–30 g/hari: jagung, buncis, kacang, brokoli",
+   "tingkat": "kritis",
+   "alasan": "Diet tinggi serat adalah terapi dasar hemoroid."
   },
   "gh-minum-cukup": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Minum air 6–8 gelas sehari"
+   "detail": "Minum air 6–8 gelas sehari",
+   "tingkat": "rekomendasi"
   },
   "gh-bab": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Jangan menahan BAB, hindari mengedan dan duduk lama di toilet"
+   "detail": "Jangan menahan BAB, hindari mengedan dan duduk lama di toilet",
+   "tingkat": "kritis",
+   "alasan": "Kebiasaan mengedan memperburuk hemoroid."
   },
   "rawat-rendam": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Rendam duduk air hangat 10–15 menit, 2–3x/hari"
+   "detail": "Rendam duduk air hangat 10–15 menit, 2–3x/hari",
+   "tingkat": "rekomendasi"
   },
   "m-duduk-dingin": {
    "nilai": "salah",
@@ -394,7 +444,8 @@
   "dd": [
    {
     "id": "ca-kolorektal",
-    "alasan": "Tanpa perubahan pola BAB, BB turun, atau anemia; usia 42; sumber perdarahan terlihat di anoskopi."
+    "alasan": "Tanpa perubahan pola BAB, BB turun, atau anemia; usia 42; sumber perdarahan terlihat di anoskopi.",
+    "tingkat": "kritis"
    }
   ],
   "penyerta": [],
@@ -439,7 +490,7 @@
    "operasi": "Hemoroid derajat ini ditangani konservatif; operasi bila gagal atau derajat lanjut."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Slide PF terpotong setelah derajat 2; pektin kaolin diberi tanda tanya di sumber."
  ]

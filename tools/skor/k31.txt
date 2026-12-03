@@ -1,0 +1,11 @@
+anamnesis ku-kronologi | Waktu, tempat, pelaku, dan mekanisme kekerasan wajib dicatat untuk rekam medis.
+anamnesis ku-kekerasan | Kekerasan berulang menentukan risiko keselamatan korban.
+anamnesis mt-buram | Gangguan penglihatan menyaring cedera mata akibat pukulan.
+anamnesis kv-sinkop | Pingsan menandakan cedera kepala yang perlu dievaluasi.
+pf sl-luka | Deskripsi luka yang lengkap menjadi dasar surat keterangan medis.
+pf ku-gcs | Kesadaran menyaring cedera kepala.
+penunjang foto-orbita | Foto orbita menyingkirkan fraktur dinding orbita.
+edukasi rujuk-lapor | Korban perlu tahu haknya melapor dan mendapat perlindungan.
+edukasi rujuk-aman | Rencana keselamatan melindungi korban dari kekerasan berulang.
+tindakan ev-skm
+tindakan ev-ppt

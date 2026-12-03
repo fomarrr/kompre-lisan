@@ -21,91 +21,108 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-alergi": {
    "jawab": "Anak K, 15 bulan. Tidak ada alergi. Sudah diberi parasetamol, ambroksol, dan puyer dari warung. Susah makan, terakhir menyusu sebelum tidur.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-keluhan": {
    "jawab": "Anak K, 15 bulan. Tidak ada alergi. Sudah diberi parasetamol, ambroksol, dan puyer dari warung. Susah makan, terakhir menyusu sebelum tidur.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-kejang": {
    "jawab": "Sekali, setengah jam lalu, kurang dari 1 menit. Mata mendelik ke atas, tangan kaku seluruhnya. Setelahnya sadar, menyusu, lalu tidur. Baru pertama kali.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Ciri kejang (lama, umum atau fokal, berulang) membedakan sederhana dan kompleks."
   },
   "um-demam": {
    "jawab": "Demam sejak kemarin, tertinggi 39,6 °C. Tidak muntah, tidak lumpuh, perkembangan biasa.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kejang harus terjadi saat demam untuk disebut kejang demam."
   },
   "gi-muntah": {
    "jawab": "Demam sejak kemarin, tertinggi 39,6 °C. Tidak muntah, tidak lumpuh, perkembangan biasa.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Muntah menyaring infeksi susunan saraf pusat."
   },
   "nr-lemahsisi": {
    "jawab": "Demam sejak kemarin, tertinggi 39,6 °C. Tidak muntah, tidak lumpuh, perkembangan biasa.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-telinga": {
    "jawab": "Tidak ada cairan telinga, tidak batuk pilek, tidak diare. Agak rewel saat menelan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Nyeri telinga mencari sumber demam."
   },
   "rs-batuk": {
    "jawab": "Tidak ada cairan telinga, tidak batuk pilek, tidak diare. Agak rewel saat menelan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-diare": {
    "jawab": "Tidak ada cairan telinga, tidak batuk pilek, tidak diare. Agak rewel saat menelan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-tenggorok": {
    "jawab": "Tidak ada cairan telinga, tidak batuk pilek, tidak diare. Agak rewel saat menelan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-kelahiran": {
    "jawab": "Anak pertama, cukup bulan, lahir spontan 4.000 g, langsung menangis. Imunisasi lengkap termasuk Hib. Tumbuh kembang sesuai. Keluarga tidak ada riwayat kejang.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "im-dasar": {
    "jawab": "Anak pertama, cukup bulan, lahir spontan 4.000 g, langsung menangis. Imunisasi lengkap termasuk Hib. Tumbuh kembang sesuai. Keluarga tidak ada riwayat kejang.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-trauma": {
    "jawab": "Tidak ada."
@@ -118,93 +135,110 @@
    "segmen": [
     "pat/c1",
     "pat/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-airway": {
    "temuan": "Bebas, tidak ada suara grok-grok.",
    "kunci": true,
    "segmen": [
     "primary/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-breathing": {
    "temuan": "Spontan, napas 40 x/menit, tidak ada retraksi, SpO2 98%.",
    "kunci": true,
    "segmen": [
     "primary/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-circulation": {
    "temuan": "Nadi 136 x/menit kuat, akral hangat, CRT < 3 detik. IV line dipasang.",
    "kunci": true,
    "segmen": [
     "primary/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-avpu": {
    "temuan": "AVPU: Alert; pupil isokor. Tidak ada tanda trauma.",
    "kunci": true,
    "segmen": [
     "primary/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kesadaran setelah kejang membedakan dari ensefalitis."
   },
   "ttv-td": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Suhu memastikan demam."
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Tampak sakit sedang, compos mentis. Suhu 39,5 °C. BB 12 kg, gizi baik. UUB 1 cm tidak menonjol, LK 46 cm. Telinga normal. Faring sedikit hiperemis, tonsil T1–T1. Jantung, paru, abdomen normal.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "Tampak sakit sedang, compos mentis. Suhu 39,5 °C. BB 12 kg, gizi baik. UUB 1 cm tidak menonjol, LK 46 cm. Telinga normal. Faring sedikit hiperemis, tonsil T1–T1. Jantung, paru, abdomen normal.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-rangsang": {
    "temuan": "Kaku kuduk dan Brudzinski negatif. Refleks fisiologis normal, refleks patologis negatif, tidak ada paresis.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Tanda rangsang meningeal menyingkirkan meningitis."
   },
   "nr-refleks": {
    "temuan": "Kaku kuduk dan Brudzinski negatif. Refleks fisiologis normal, refleks patologis negatif, tidak ada paresis.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   }
  },
  "penunjang": {
@@ -213,35 +247,42 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "DPL mencari sumber infeksi penyebab demam."
   },
   "gds": {
    "hasil": "Hb 11,8; leukosit 11.400; trombosit 260.000; GDS 104; Na 136; K 4,0; Ca 9,2; urinalisis normal",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "GDS menyingkirkan hipoglikemia sebagai penyebab kejang."
   },
   "elektrolit": {
    "hasil": "Hb 11,8; leukosit 11.400; trombosit 260.000; GDS 104; Na 136; K 4,0; Ca 9,2; urinalisis normal",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "urinalisis": {
    "hasil": "Hb 11,8; leukosit 11.400; trombosit 260.000; GDS 104; Na 136; K 4,0; Ca 9,2; urinalisis normal",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "swab-tenggorok": {
    "hasil": "Fokus faring: tidak perlu kultur; klinis faringitis virus.",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lcs": {
    "hasil": "Usia 15 bulan, imunisasi Hib lengkap, tanpa tanda meningeal, belum antibiotik: pungsi lumbal tidak perlu.",
@@ -250,14 +291,16 @@
     "pp/c3",
     "pp/c4",
     "pp/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "eeg": {
    "hasil": "Kejang umum singkat tanpa defisit: EEG dan CT tidak diindikasikan.",
    "kunci": true,
    "segmen": [
     "pp/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ct-kepala": {
    "hasil": "Normal."
@@ -275,12 +318,14 @@
    "segmen": [
     "obatdemam/c1",
     "resep/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "ps-recovery": {
    "nilai": "benar",
    "alasan": "Proteksi jalan napas bila kejang berulang (slide edukasi).",
-   "respons": "Anak berbaring miring, napas bebas."
+   "respons": "Anak berbaring miring, napas bebas.",
+   "tingkat": "rekomendasi"
   },
   "diazepam": {
    "nilai": "benar",
@@ -295,12 +340,14 @@
    "dosisDiterima": [
     "5 mg"
    ],
-   "catatanDosis": "Aturan berat badan di slide: diazepam rektal 5 mg bila BB < 12 kg, 10 mg bila BB ≥ 12 kg. Pasien BB 12 kg, jadi 10 mg; 5 mg (resep tube 5 mg di slide) juga diterima."
+   "catatanDosis": "Aturan berat badan di slide: diazepam rektal 5 mg bila BB < 12 kg, 10 mg bila BB ≥ 12 kg. Pasien BB 12 kg, jadi 10 mg; 5 mg (resep tube 5 mg di slide) juga diterima.",
+   "tingkat": "kritis"
   },
   "mon-ttv": {
    "nilai": "benar",
    "alasan": "Pastikan tidak kejang ulang dan sadar baik sebelum pulang.",
-   "respons": "Anak aktif, menyusu."
+   "respons": "Anak aktif, menyusu.",
+   "tingkat": "rekomendasi"
   },
   "fenitoin": {
    "nilai": "salah",
@@ -354,35 +401,42 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Prognosis baik, mungkin berulang"
+   "detail": "Prognosis baik, mungkin berulang",
+   "tingkat": "rekomendasi"
   },
   "rawat-kejang": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Saat kejang: tenang, miringkan, longgarkan pakaian, jangan masukkan apa pun ke mulut"
+   "detail": "Saat kejang: tenang, miringkan, longgarkan pakaian, jangan masukkan apa pun ke mulut",
+   "tingkat": "kritis",
+   "alasan": "Orang tua harus tahu pertolongan pertama saat kejang."
   },
   "rawat-catat-kejang": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Ukur suhu, catat lama dan pola kejang, rekam video"
+   "detail": "Ukur suhu, catat lama dan pola kejang, rekam video",
+   "tingkat": "rekomendasi"
   },
   "obat-rektal": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Diazepam rektal bila kejang > 5 menit, sekali, dan cara pemberiannya"
+   "detail": "Diazepam rektal bila kejang > 5 menit, sekali, dan cara pemberiannya",
+   "tingkat": "rekomendasi"
   },
   "bahaya-kejang": {
    "kunci": true,
    "segmen": [
     "edukasi/c5"
    ],
-   "detail": "Ke RS bila ≥ 5 menit, suhu > 40 °C, tidak berhenti, fokal, tidak sadar, lumpuh"
+   "detail": "Ke RS bila ≥ 5 menit, suhu > 40 °C, tidak berhenti, fokal, tidak sadar, lumpuh",
+   "tingkat": "kritis",
+   "alasan": "Kejang lama atau fokal perlu segera ke RS."
   },
   "m-kejang-bodoh": {
    "nilai": "salah",
@@ -413,7 +467,7 @@
     },
     {
      "ke": "hiperpireksia",
-     "menit": 90,
+     "aksi": 40,
      "tanpa": [
       "parasetamol"
      ]
@@ -473,7 +527,7 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Resep slide memakai diazepam rektal 5 mg, padahal aturan algoritma 10 mg untuk BB ≥ 12 kg; simulasi mengikuti resep.",
   "Seftriakson 2 x 750 mg IV di slide untuk infeksi; pada pasien ini fokus faringitis ringan sehingga dinilai netral."

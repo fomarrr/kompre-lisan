@@ -1,0 +1,13 @@
+anamnesis th-telinga | Nyeri telinga adalah keluhan utama OMA.
+anamnesis um-demam | Demam mendukung infeksi akut.
+anamnesis th-pilek | ISPA sebelumnya adalah pencetus OMA lewat tuba.
+anamnesis th-pendengaran | Gangguan dengar menilai efusi telinga tengah.
+pf th-telinga | Membran timpani bulging menentukan diagnosis dan stadium.
+pf ttv-suhu | Suhu menilai beratnya infeksi.
+pf th-hidung | Hidung menilai sumber infeksi di saluran napas atas.
+penunjang dpl | Leukosit mendukung infeksi bakteri.
+edukasi obat-habiskan | Antibiotik harus dihabiskan agar tidak kambuh.
+edukasi bahaya-telinga | Cairan atau bengkak belakang telinga menandakan komplikasi.
+tindakan ampisilin
+tindakan parasetamol
+dd otitis-eksterna

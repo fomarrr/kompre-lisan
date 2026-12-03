@@ -590,3 +590,21 @@ test("cekPasien2: file tanpa format 2 (format lama) ditolak", () => {
   delete p.format;
   assert.deepEqual(cekPasien2(p, KAT(), KASUS()).errors, ["format harus 2 (katalog)"]);
 });
+
+test("transisi aksi: dihitung sejak pasien masuk status saat ini", () => {
+  const p = PAS(), kat = KAT();
+  p.status = [
+    { id: "awal", vital: V(93), deskripsi: "Awal.", transisi: [{ ke: "mid", dengan: ["o2-nk"] }] },
+    { id: "mid", vital: V(95), deskripsi: "Mid.", transisi: [{ ke: "syok", aksi: 2, tanpa: ["aspirin"] }] },
+    { id: "syok", akhir: true, vital: V(85), deskripsi: "Syok." },
+  ];
+  const ses = mulaiPasien2(p, 0);
+  aksiKatalog(ses, p, kat, "anamnesis", "ku-onset");
+  aksiKatalog(ses, p, kat, "anamnesis", "rs-batuk");
+  aksiKatalog(ses, p, kat, "tindakan", "o2-nk");
+  assert.equal(ses.status, "mid");
+  aksiKatalog(ses, p, kat, "pf", "ttv-td");
+  assert.equal(ses.status, "mid");
+  aksiKatalog(ses, p, kat, "pf", "jt-ausk");
+  assert.equal(ses.status, "syok");
+});

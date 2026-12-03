@@ -21,14 +21,17 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-sesak": {
    "jawab": "Napasnya cepat, seperti kehabisan napas. Tidak ada bunyi ngik-ngik.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Sesak berat adalah keluhan utama yang menentukan kegawatan."
   },
   "kv-nyeridada": {
    "jawab": "Iya, 2 hari lalu bilang dadanya berat kayak ditindih, keringat dingin, setengah jam. Setelah itu mulai sesak.",
@@ -36,7 +39,9 @@
    "segmen": [
     "anamnesis/c2",
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Nyeri dada mengarah ke sindrom koroner akut sebagai pencetus."
   },
   "um-demam": {
    "jawab": "Tidak demam. Batuk kering kalau malam.",
@@ -44,7 +49,8 @@
    "segmen": [
     "anamnesis/c2",
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-batuk": {
    "jawab": "Tidak demam. Batuk kering kalau malam.",
@@ -52,14 +58,16 @@
    "segmen": [
     "anamnesis/c2",
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kv-edema": {
    "jawab": "Iya, dua-duanya bengkak seminggu ini.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-rutin": {
    "jawab": "Obat darah tinggi dari puskesmas, katanya diminum teratur. Tidak ada yang berhenti.",
@@ -67,7 +75,8 @@
    "segmen": [
     "anamnesis/c3",
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-kepatuhan": {
    "jawab": "Obat darah tinggi dari puskesmas, katanya diminum teratur. Tidak ada yang berhenti.",
@@ -75,21 +84,26 @@
    "segmen": [
     "anamnesis/c3",
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Putus obat adalah pencetus dekompensasi tersering."
   },
   "kv-ortopnea": {
    "jawab": "Iya, tidak bisa tidur telentang, harus duduk. Malam terbangun sesak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Ortopnea mendukung gagal jantung."
   },
   "kv-pnd": {
    "jawab": "Iya, tidak bisa tidur telentang, harus duduk. Malam terbangun sesak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kv-sesakaktivitas": {
    "jawab": "Sudah sebulan ini jalan ke kamar mandi saja ngos-ngosan, Dok. Kalau duduk masih enak.",
@@ -97,49 +111,56 @@
    "segmen": [
     "anamnesis/c4",
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-adl": {
    "jawab": "Hanya di rumah, jalan sedikit sudah capek. Mandi masih sendiri pelan-pelan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-ht": {
    "jawab": "Darah tinggi sudah 15 tahun. Belum pernah pasang ring atau operasi. Gula, ginjal, asma, liver tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-jantung": {
    "jawab": "Darah tinggi sudah 15 tahun. Belum pernah pasang ring atau operasi. Gula, ginjal, asma, liver tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-jantung": {
    "jawab": "Kakaknya meninggal karena jantung.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-pekerjaan": {
    "jawab": "Pensiunan guru. Dulu perokok berat, berhenti 10 tahun lalu. Tinggal dengan saya. Pakai BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-rokok": {
    "jawab": "Pensiunan guru. Dulu perokok berat, berhenti 10 tahun lalu. Tinggal dengan saya. Pakai BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ms-gerak": {
    "jawab": "Tidak ada."
@@ -154,114 +175,135 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-gcs": {
    "temuan": "Tampak sakit berat, kesadaran somnolen (GCS E3M6V4).",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "BB 104 kg, TB 150 cm.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-td": {
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "TD menentukan boleh tidaknya vasodilator."
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Saturasi menentukan kebutuhan oksigen segera."
   },
   "mt-konj": {
    "temuan": "Konjungtiva tidak pucat. Bibir sianosis ringan, higiene mulut cukup.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kp-mulut": {
    "temuan": "Konjungtiva tidak pucat. Bibir sianosis ringan, higiene mulut cukup.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lh-jvp": {
    "temuan": "JVP meningkat 5 + 5 cmH2O.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "JVP meningkat menandakan kongesti."
   },
   "pr-inspeksi": {
    "temuan": "Retraksi sela iga dan napas cuping hidung.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pr-auskultasi": {
    "temuan": "Ronki basah halus bilateral hingga setengah lapang paru, redup di basal bilateral.",
    "kunci": true,
    "segmen": [
     "pf/c7"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Ronki basah bilateral menandakan edema paru."
   },
   "jt-auskultasi": {
    "temuan": "Batas jantung kiri melebar ke linea aksilaris anterior. S3 gallop, tidak ada murmur.",
    "kunci": true,
    "segmen": [
     "pf/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ab-hepar": {
    "temuan": "Hepatomegali 2 jari bawah arkus kosta, asites minimal.",
    "kunci": true,
    "segmen": [
     "pf/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ek-edema": {
    "temuan": "Edema pitting kedua tungkai. Akral dingin, CRT 3 detik.",
    "kunci": true,
    "segmen": [
     "pf/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ek-akral": {
    "temuan": "Edema pitting kedua tungkai. Akral dingin, CRT 3 detik.",
    "kunci": true,
    "segmen": [
     "pf/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-gcs": {
    "temuan": "Somnolen, pupil isokor, tidak ada lateralisasi."
@@ -279,84 +321,98 @@
     {
      "src": "img/k06/p094.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "EKG harus segera untuk mencari infark sebagai pencetus."
   },
   "dpl": {
    "hasil": "Hb 13,8; Ht 41; leukosit 9.600; trombosit 245.000",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "elektrolit": {
    "hasil": "Na 134; K 4,6; Cl 99",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "agd": {
    "hasil": "pH 7,31; pCO2 48; pO2 52; HCO3 23; SaO2 85%",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gds": {
    "hasil": "GDS 146 mg/dL",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ginjal": {
    "hasil": "Ureum 58; kreatinin 1,4; SGOT 64; SGPT 48; albumin 3,4",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hati": {
    "hasil": "Ureum 58; kreatinin 1,4; SGOT 64; SGPT 48; albumin 3,4",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "albumin": {
    "hasil": "Ureum 58; kreatinin 1,4; SGOT 64; SGPT 48; albumin 3,4",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ntprobnp": {
    "hasil": "NT-proBNP 6.800 pg/mL",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "troponin": {
    "hasil": "Troponin I 2,8 ng/mL (meningkat); CKMB 42 U/L",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Troponin memastikan infark miokard."
   },
   "ckmb": {
    "hasil": "Troponin I 2,8 ng/mL (meningkat); CKMB 42 U/L",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lipid": {
    "hasil": "Kolesterol total 210; LDL 138; HDL 36; TG 180",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "cxr": {
    "hasil": "Kardiomegali, sefalisasi, garis Kerley B, efusi pleura bilateral minimal (lihat gambar).",
@@ -371,7 +427,9 @@
     {
      "src": "img/k06/p097.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Foto toraks menunjukkan edema paru dan kardiomegali."
   },
   "eko": {
    "hasil": "Hipokinetik inferior, LVEF 35%.",
@@ -379,7 +437,8 @@
    "segmen": [
     "pp/c4"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "ddimer": {
    "hasil": "D-dimer 0,6 mg/L"
@@ -400,12 +459,14 @@
    "alasan": "Sesak dengan SpO2 86%: oksigen (slide).",
    "segmen": [
     "tata-akut/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "ps-semifowler": {
    "nilai": "benar",
    "alasan": "Posisi setengah duduk mengurangi aliran balik vena dan sesak pada edema paru.",
-   "respons": "Pasien tampak sedikit lebih lega."
+   "respons": "Pasien tampak sedikit lebih lega.",
+   "tingkat": "kritis"
   },
   "cr-rl": {
    "nilai": "benar",
@@ -414,7 +475,8 @@
    "respons": "IV line terpasang.",
    "segmen": [
     "tata-akut/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kt-urin": {
    "nilai": "benar",
@@ -422,7 +484,8 @@
    "respons": "Kateter terpasang; urin 30 mL pekat.",
    "segmen": [
     "tata-akut/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "furosemid": {
    "nilai": "benar",
@@ -432,7 +495,8 @@
    "segmen": [
     "tata-akut/c3",
     "tata-akut/c6"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "ntg": {
    "nilai": "benar",
@@ -441,7 +505,8 @@
    "respons": "TD turun bertahap.",
    "segmen": [
     "tata-akut/c4"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "morfin": {
    "nilai": "benar",
@@ -450,7 +515,8 @@
    "respons": "Pasien lebih tenang; napas dipantau.",
    "segmen": [
     "tata-akut/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "cr-nacl": {
    "nilai": "berbahaya",
@@ -504,7 +570,8 @@
   },
   "iv-perifer": {
    "nilai": "benar",
-   "alasan": "Pasang IV line (slide)."
+   "alasan": "Pasang IV line (slide).",
+   "tingkat": "rekomendasi"
   },
   "o2-sm": {
    "nilai": "netral",
@@ -515,7 +582,8 @@
   "sp-kardio": {
    "nilai": "benar",
    "urgensi": "cito",
-   "alasan": "Rujuk untuk monitor gagal jantung (slide); RS ini tanpa cath lab."
+   "alasan": "Rujuk untuk monitor gagal jantung (slide); RS ini tanpa cath lab.",
+   "tingkat": "kritis"
   }
  },
  "edukasi": {
@@ -524,34 +592,40 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Gaya hidup sehat dan nutrisi"
+   "detail": "Gaya hidup sehat dan nutrisi",
+   "tingkat": "rekomendasi"
   },
   "bahaya-stroke": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Edukasi tanda stroke"
+   "detail": "Edukasi tanda stroke",
+   "tingkat": "rekomendasi"
   },
   "cegah-kambuh": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Hindari pencetus: berhenti obat, infeksi, ACS"
+   "detail": "Hindari pencetus: berhenti obat, infeksi, ACS",
+   "tingkat": "rekomendasi"
   },
   "obat-jangan-henti": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Putus obat memicu kekambuhan."
   },
   "cegah-konferensi": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Konferensi keluarga: faktor pendukung dan penghambat serta peran keluarga"
+   "detail": "Konferensi keluarga: faktor pendukung dan penghambat serta peran keluarga",
+   "tingkat": "rekomendasi"
   },
   "m-diuretik-henti": {
    "nilai": "salah",
@@ -588,7 +662,7 @@
     },
     {
      "ke": "gagalnapas",
-     "menit": 30,
+     "aksi": 15,
      "tanpa": [
       "furosemid"
      ]
@@ -607,7 +681,7 @@
     },
     {
      "ke": "hipoksia",
-     "menit": 5,
+     "aksi": 5,
      "tanpa": [
       "o2-nrm"
      ]
@@ -635,7 +709,7 @@
     },
     {
      "ke": "gagalnapas",
-     "menit": 30,
+     "aksi": 15,
      "tanpa": [
       "furosemid"
      ]
@@ -675,7 +749,7 @@
     },
     {
      "ke": "gagalnapas",
-     "menit": 30,
+     "aksi": 15,
      "tanpa": [
       "furosemid"
      ]
@@ -741,7 +815,7 @@
     },
     {
      "ke": "gagalnapas",
-     "menit": 30,
+     "aksi": 15,
      "tanpa": [
       "furosemid"
      ]
@@ -780,29 +854,35 @@
   "dd": [
    {
     "id": "ppok-eksaserbasi",
-    "alasan": "Tanpa mengi, ronki basah halus bilateral dengan S3, JVP naik, kardiomegali dan Kerley B: kongesti jantung."
+    "alasan": "Tanpa mengi, ronki basah halus bilateral dengan S3, JVP naik, kardiomegali dan Kerley B: kongesti jantung.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "asma-eksaserbasi",
-    "alasan": "Tidak ada riwayat asma dan tanpa mengi."
+    "alasan": "Tidak ada riwayat asma dan tanpa mengi.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "pneumonia",
-    "alasan": "Afebris, leukosit normal, prokalsitonin normal; foto toraks gambaran kongesti bukan konsolidasi."
+    "alasan": "Afebris, leukosit normal, prokalsitonin normal; foto toraks gambaran kongesti bukan konsolidasi.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "aki",
-    "alasan": "Kreatinin 1,4 dan urin berkurang lebih cocok akibat hipoperfusi gagal jantung; sesak dan kongesti adalah masalah utama."
+    "alasan": "Kreatinin 1,4 dan urin berkurang lebih cocok akibat hipoperfusi gagal jantung; sesak dan kongesti adalah masalah utama.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "emboli-paru",
-    "alasan": "Tanpa imobilisasi; ada kongesti paru, S3, dan EKG infark inferior."
+    "alasan": "Tanpa imobilisasi; ada kongesti paru, S3, dan EKG infark inferior.",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [
    {
     "id": "stemi",
-    "alasan": "Etiologi (ADHF ec ACS): nyeri dada seperti ditindih 2 hari lalu, ST elevasi II, III, aVF, troponin I 2,8."
+    "alasan": "Etiologi (ADHF ec ACS): nyeri dada seperti ditindih 2 hari lalu, ST elevasi II, III, aVF, troponin I 2,8.",
+    "tingkat": "kritis"
    }
   ],
   "pengecoh": {
@@ -849,20 +929,20 @@
    "operasi": "Gagal jantung akut ditangani medikamentosa; tidak ada indikasi bedah."
   }
  },
- "targetWaktu": [
+ "targetUrutan": [
   {
    "id": "t-ekg",
-   "label": "EKG ≤ 10 menit",
+   "label": "EKG 12 sadapan dalam 2 pemeriksaan pertama",
    "jenis": "penunjang",
    "ref": "ekg",
-   "menit": 10
+   "dalam": 2
   },
   {
    "id": "t-furo",
-   "label": "Furosemid IV ≤ 30 menit",
+   "label": "Furosemid dalam 3 tindakan pertama",
    "jenis": "tindakan",
    "ref": "furosemid",
-   "menit": 30
+   "dalam": 3
   }
  ],
  "catatan": [

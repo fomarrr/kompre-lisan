@@ -29,28 +29,35 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Mata merah adalah keluhan utama yang perlu dicirikan."
   },
   "mt-sekret": {
    "jawab": "Dua mata, merah merata. Perih lebih dominan, gatal sedikit. Kotoran mata sedikit bening. Tidak silau, penglihatan tidak turun.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Jenis sekret membedakan penyebab konjungtivitis."
   },
   "mt-nyeri": {
    "jawab": "Dua mata, merah merata. Perih lebih dominan, gatal sedikit. Kotoran mata sedikit bening. Tidak silau, penglihatan tidak turun.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-pencetus": {
    "jawab": "Memburuk saat kerja, membaik saat libur.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pajanan iritan menentukan penyebab non-infeksi."
   },
   "so-pekerjaan": {
    "jawab": "Bagian las. Kacamata las jarang dipakai karena panas. Sering kena asap timah, bahan kimia, dan cairan pembersih logam.",
@@ -58,63 +65,73 @@
    "segmen": [
     "anamnesis/c1",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pajanan di tempat kerja adalah sumber iritan."
   },
   "um-demam": {
    "jawab": "Tidak demam. Teman tidak ada yang sakit mata.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-serupa": {
    "jawab": "Tidak demam. Teman tidak ada yang sakit mata.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-keluhan": {
    "jawab": "Tidak pakai lensa kontak. Pernah beli tetes mata warung, tidak membaik. Tidak pernah kemasukan serpihan. Merokok setengah bungkus.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-ht": {
    "jawab": "Tidak pernah. Tidak ada alergi atau darah tinggi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-alergi": {
    "jawab": "Tidak pernah. Tidak ada alergi atau darah tinggi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-atopi": {
    "jawab": "Tidak pernah. Tidak ada alergi atau darah tinggi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-tinggal": {
    "jawab": "Menikah, satu anak. BPJS dari perusahaan. Rumah tidak berdebu.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-biaya": {
    "jawab": "Menikah, satu anak. BPJS dari perusahaan. Rumah tidak berdebu.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   }
  },
  "pf": {
@@ -122,28 +139,33 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-visus": {
    "temuan": "Visus 6/6 kedua mata; TIO normal palpasi; lapang pandang konfrontasi normal; Hirschberg ortoforia; gerak bola mata normal.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Visus normal membedakan mata merah ringan dari yang berbahaya."
   },
   "mt-tio": {
    "temuan": "Visus 6/6 kedua mata; TIO normal palpasi; lapang pandang konfrontasi normal; Hirschberg ortoforia; gerak bola mata normal.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-gerak": {
    "temuan": "Visus 6/6 kedua mata; TIO normal palpasi; lapang pandang konfrontasi normal; Hirschberg ortoforia; gerak bola mata normal.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-konj": {
    "temuan": "Edema ringan, tidak ada entropion atau trikiasis. Injeksi konjungtiva difus bilateral, papil halus di tarsal, tidak ada folikel atau pseudomembran, sekret serosa sedikit.",
@@ -156,21 +178,26 @@
     {
      "src": "img/k29/p482.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pola injeksi konjungtiva membedakan konjungtivitis dari kelainan lain."
   },
   "mt-kornea": {
    "temuan": "Kornea jernih, fluorescein negatif; BMD dalam; pupil bulat, refleks cahaya +; lensa jernih.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kornea jernih menyingkirkan keratitis."
   },
   "mt-pupil": {
    "temuan": "Kornea jernih, fluorescein negatif; BMD dalam; pupil bulat, refleks cahaya +; lensa jernih.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lh-kgb": {
    "temuan": "Tidak membesar."
@@ -183,28 +210,33 @@
    "segmen": [
     "pp/c1"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "kritis",
+   "alasan": "Swab menyingkirkan penyebab infeksi."
   },
   "schirmer": {
    "hasil": "Schirmer I 14 mm/5 menit; TBUT 11 detik (normal).",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rose-bengal": {
    "hasil": "Negatif.",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "fenilefrin-mata": {
    "hasil": "Injeksi menghilang (pembuluh superfisial).",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "usg-mata": {
    "hasil": "Tidak diindikasikan: tanpa nyeri dalam atau tanda skleritis posterior.",
@@ -212,7 +244,8 @@
    "segmen": [
     "pp/c5"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   }
  },
  "tindakan": {
@@ -222,7 +255,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c6"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "nf-apd": {
    "nilai": "benar",
@@ -230,7 +264,8 @@
    "respons": "Pasien setuju memakai kacamata las.",
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "pr-kompres": {
    "nilai": "benar",
@@ -238,12 +273,14 @@
    "respons": "Pasien mengerti.",
    "segmen": [
     "tatalaksana/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-k3": {
    "nilai": "benar",
    "alasan": "Pajanan kerja: pengendalian di tempat kerja agar tidak berulang.",
-   "respons": "Surat ke bagian K3 dibuat."
+   "respons": "Surat ke bagian K3 dibuat.",
+   "tingkat": "rekomendasi"
   },
   "ev-kontrol": {
    "nilai": "benar",
@@ -251,7 +288,8 @@
    "respons": "Jadwal dicatat.",
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "deksametason-mata": {
    "nilai": "berbahaya",
@@ -316,27 +354,33 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Jangan mengucek mata, cuci tangan sebelum menyentuh mata"
+   "detail": "Jangan mengucek mata, cuci tangan sebelum menyentuh mata",
+   "tingkat": "kritis",
+   "alasan": "Tidak mengucek mata mencegah iritasi dan infeksi sekunder."
   },
   "kontrol-evaluasi": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Kontrol bila berulang"
+   "detail": "Kontrol bila berulang",
+   "tingkat": "rekomendasi"
   },
   "gh-apd": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Pakai APD, jangan berbagi handuk"
+   "detail": "Pakai APD, jangan berbagi handuk",
+   "tingkat": "kritis",
+   "alasan": "APD mencegah pajanan iritan berulang."
   },
   "cegah-kontak": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "m-tetes-alami": {
    "nilai": "salah",
@@ -356,11 +400,13 @@
   "dd": [
    {
     "id": "benda-asing-kornea",
-    "alasan": "Bilateral, eversi tanpa benda asing, fluorescein negatif."
+    "alasan": "Bilateral, eversi tanpa benda asing, fluorescein negatif.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "trauma-kimia-mata",
-    "alasan": "Tidak ada percikan kimia langsung; keluhan kronik, kornea jernih."
+    "alasan": "Tidak ada percikan kimia langsung; keluhan kronik, kornea jernih.",
+    "tingkat": "kritis"
    }
   ],
   "penyerta": [],
@@ -387,7 +433,7 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Slide menulis diagnosis 'konjungtivitis ec infeksi dd non-infeksi'; cerita pasien (perih, membaik saat libur, pajanan las) mengarah non-infeksi."
  ]

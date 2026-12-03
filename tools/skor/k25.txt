@@ -1,0 +1,16 @@
+anamnesis rs-kontaktb | Kontak dengan penderita TB dewasa adalah kunci diagnosis TB anak.
+anamnesis um-bb | Berat badan turun atau tidak naik termasuk skoring TB anak.
+anamnesis um-demam | Demam lama termasuk skoring TB anak.
+anamnesis rs-batuk | Batuk lebih dari 2 minggu termasuk skoring TB anak.
+anamnesis im-dasar | Status BCG menentukan interpretasi uji tuberkulin.
+pf an-zskor | Status gizi menentukan skor dan menemukan gizi buruk penyerta.
+pf lh-kgb | Pembesaran KGB termasuk skoring TB anak.
+pf pr-auskultasi | Pemeriksaan paru menilai keterlibatan paru.
+penunjang mantoux | Uji tuberkulin positif bernilai tinggi pada skoring TB anak.
+penunjang cxr | Foto toraks gambaran milier menegakkan TB milier.
+penunjang skor-tb | Skoring TB anak menentukan diagnosis di layanan primer.
+edukasi cegah-kontak | Kontak serumah harus diskrining untuk menemukan sumber.
+edukasi obat-rutin | OAT harus diminum teratur sampai tuntas.
+tindakan ev-skrining-kontak
+konsul sp-anak
+dd gizi-buruk

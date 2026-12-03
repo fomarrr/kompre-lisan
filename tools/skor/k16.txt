@@ -1,0 +1,18 @@
+anamnesis rs-batuk | Batuk lebih dari 2 minggu adalah gejala utama TB.
+anamnesis um-keringat | Keringat malam adalah gejala sistemik TB.
+anamnesis um-bb | Penurunan berat badan mendukung TB.
+anamnesis rs-kontaktb | Kontak dengan penderita TB adalah faktor risiko utama.
+anamnesis rpd-tb | Riwayat OAT menentukan kategori pengobatan.
+pf an-bbtb | Berat badan menentukan dosis OAT KDT.
+pf pr-auskultasi | Ronki di apeks mendukung TB paru.
+pf ttv-suhu | Demam menilai aktivitas infeksi.
+penunjang tcm | TCM memastikan TB dan resistansi rifampisin.
+penunjang bta | BTA sputum adalah konfirmasi bakteriologis.
+penunjang cxr | Foto toraks menunjukkan infiltrat dan kavitas.
+penunjang hiv | Semua pasien TB harus ditawarkan tes HIV.
+edukasi obat-rutin | Putus OAT memicu kekambuhan dan resistansi.
+edukasi cegah-etika-batuk | Etika batuk mencegah penularan ke keluarga.
+edukasi cegah-kontak | Kontak serumah perlu diskrining.
+tindakan oat-kdt
+tindakan ev-pmo
+dd ca-paru

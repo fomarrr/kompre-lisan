@@ -28,119 +28,140 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-pekerjaan": {
    "jawab": "Anak G, 9 bulan. Saya karyawan pabrik lulusan SMP, suami buruh. BB tidak naik sejak umur 6 bulan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-pendidikan": {
    "jawab": "Anak G, 9 bulan. Saya karyawan pabrik lulusan SMP, suami buruh. BB tidak naik sejak umur 6 bulan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tk-asi": {
    "jawab": "ASI dari lahir. Sejak kerja umur 6 bulan hanya pagi dan malam, 3–4 kali sehari, sebentar-sebentar. Tidak tersedak, tidak berkeringat, tidak biru.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Riwayat ASI menentukan masalah utama asupan."
   },
   "tk-mpasi": {
    "jawab": "Mulai umur 8 bulan, bubur tepung instan encer 1–2 kali sehari dari nenek. Belum pernah diberi telur atau daging.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Waktu mulai dan jenis MPASI menjelaskan kurangnya asupan."
   },
   "um-nafsu": {
    "jawab": "Kalau disuapi mau, tidak muntah atau tersedak. Neneknya hanya beri sedikit.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-makan": {
    "jawab": "Tidak, kadang teh manis di botol siang hari.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pola makan harian menunjukkan kekurangan energi dan protein."
   },
   "og-bblahir": {
    "jawab": "Lahir 3.000 gram. Kencing 5 kali sehari. BAB 1 kali, lembek.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gu-volume": {
    "jawab": "Lahir 3.000 gram. Kencing 5 kali sehari. BAB 1 kali, lembek.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-bab": {
    "jawab": "Lahir 3.000 gram. Kencing 5 kali sehari. BAB 1 kali, lembek.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-demam": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tk-motorik": {
    "jawab": "Sudah merangkak, belajar berdiri pegangan. Menggenggam dan suka memasukkan mainan ke mulut. Mengoceh ma-ma, ba-ba.",
    "kunci": true,
    "segmen": [
     "anamnesis/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tk-sosial": {
    "jawab": "Sudah merangkak, belajar berdiri pegangan. Menggenggam dan suka memasukkan mainan ke mulut. Mengoceh ma-ma, ba-ba.",
    "kunci": true,
    "segmen": [
     "anamnesis/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-rawat": {
    "jawab": "Belum pernah dirawat. Tidak ada kontak TB. Imunisasi lengkap sampai 9 bulan. Lahir normal cukup bulan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-kontaktb": {
    "jawab": "Belum pernah dirawat. Tidak ada kontak TB. Imunisasi lengkap sampai 9 bulan. Lahir normal cukup bulan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Infeksi kronik seperti TB perlu disingkirkan pada anak kurus."
   },
   "im-dasar": {
    "jawab": "Belum pernah dirawat. Tidak ada kontak TB. Imunisasi lengkap sampai 9 bulan. Lahir normal cukup bulan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-kelahiran": {
    "jawab": "Belum pernah dirawat. Tidak ada kontak TB. Imunisasi lengkap sampai 9 bulan. Lahir normal cukup bulan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   }
  },
  "pf": {
@@ -149,21 +170,25 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "BB 6,8 kg, PB 70 cm, LK 44 cm.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "BB dan PB adalah dasar penilaian dan kebutuhan kalori."
   },
   "an-lk": {
    "temuan": "BB 6,8 kg, PB 70 cm, LK 44 cm.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-zskor": {
    "temuan": "BB/U antara −2 dan −3 SD; PB/U antara −2 dan 0 SD; BB/PB antara −2 dan −3 SD. BB ideal untuk PB 70 cm 8,5 kg; height age 7,5 bulan.",
@@ -183,14 +208,17 @@
     {
      "src": "img/k23/p358.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Z-skor menentukan status gizi."
   },
   "an-waterlow": {
    "temuan": "6,8/8,5 x 100% = 80%: gizi kurang.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-konj": {
    "temuan": "Konjungtiva tidak pucat, kulit tanpa dermatosis."
@@ -207,7 +235,9 @@
     "pp/c1",
     "pp/c2"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "kritis",
+   "alasan": "Albumin menilai beratnya malnutrisi protein."
   },
   "dpl": {
    "hasil": "Hb 11,2; MCV 76; leukosit 9.000"
@@ -218,7 +248,8 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "kultur-feses": {
    "hasil": "Tidak diperiksa: tidak ada tanda infeksi.",
@@ -226,14 +257,16 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "besi": {
    "hasil": "Tidak pucat: pemeriksaan anemia tidak diindikasikan.",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tiroid": {
    "hasil": "Tidak tersedia.",
@@ -251,7 +284,8 @@
    "segmen": [
     "kebutuhan/c1",
     "kebutuhan/c3"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "nb-oral": {
    "nilai": "benar",
@@ -259,7 +293,8 @@
    "respons": "Rute oral dipilih.",
    "segmen": [
     "kebutuhan/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nb-asi": {
    "nilai": "benar",
@@ -268,7 +303,8 @@
    "segmen": [
     "regimen/c1",
     "regimen/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nb-mpasi-gizi": {
    "nilai": "benar",
@@ -277,7 +313,8 @@
    "segmen": [
     "regimen/c2",
     "regimen/c4"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "nb-jadwal": {
    "nilai": "benar",
@@ -285,7 +322,8 @@
    "respons": "Jadwal ditempel untuk nenek.",
    "segmen": [
     "regimen/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nb-laktasi": {
    "nilai": "benar",
@@ -294,7 +332,8 @@
    "segmen": [
     "edukasi/c3",
     "edukasi/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-timbang": {
    "nilai": "benar",
@@ -303,7 +342,8 @@
    "segmen": [
     "monitor/c1",
     "monitor/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nb-madu": {
    "nilai": "berbahaya",
@@ -357,14 +397,17 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Posisi dan pelekatan menyusui"
+   "detail": "Posisi dan pelekatan menyusui",
+   "tingkat": "kritis",
+   "alasan": "Pelekatan yang benar meningkatkan asupan ASI."
   },
   "rawat-asi-cukup": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Kenali tanda lapar, kosongkan payudara, nilai kecukupan ASI"
+   "detail": "Kenali tanda lapar, kosongkan payudara, nilai kecukupan ASI",
+   "tingkat": "rekomendasi"
   },
   "rawat-asi-perah": {
    "kunci": true,
@@ -372,14 +415,17 @@
     "edukasi/c3",
     "edukasi/c4"
    ],
-   "detail": "Memerah dan menyimpan ASI perah sesuai daya tahan"
+   "detail": "Memerah dan menyimpan ASI perah sesuai daya tahan",
+   "tingkat": "kritis",
+   "alasan": "Ibu bekerja perlu bisa memerah dan menyimpan ASI."
   },
   "cegah-keluarga": {
    "kunci": true,
    "segmen": [
     "edukasi/c5"
    ],
-   "detail": "Dukungan keluarga dan tempat kerja"
+   "detail": "Dukungan keluarga dan tempat kerja",
+   "tingkat": "rekomendasi"
   },
   "m-asi-tidak-bergizi": {
    "nilai": "salah",
@@ -445,7 +491,7 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Rentang kenaikan BB '< 3 bulan' dan 'sampai 1 tahun' pada slide saling tumpang tindih."
  ]

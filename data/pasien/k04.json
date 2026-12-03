@@ -28,14 +28,17 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Nyeri telan adalah keluhan utama yang mengarah ke kandidiasis esofagus."
   },
   "ku-kualitas": {
    "jawab": "Mulut tidak enak, agak pahit. Tenggorok seperti terbakar, tidak ada benjolan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-sariawan": {
    "jawab": "Ada putih-putih di lidah, dikerok malah berdarah. Dada panas terus.",
@@ -43,7 +46,8 @@
    "segmen": [
     "anamnesis/c2",
     "anamnesis/c11"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-keluhan": {
    "jawab": "Sudah minum obat maag dari warung, tidak membaik.",
@@ -51,7 +55,8 @@
    "segmen": [
     "anamnesis/c2",
     "anamnesis/c14"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-ulu": {
    "jawab": "Sudah minum obat maag dari warung, tidak membaik.",
@@ -59,7 +64,8 @@
    "segmen": [
     "anamnesis/c2",
     "anamnesis/c14"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-bb": {
    "jawab": "Turun banyak, Dok. Dulu 60, sekarang sekitar 50 kilo. Tidak nafsu makan.",
@@ -67,7 +73,9 @@
    "segmen": [
     "anamnesis/c3",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Penurunan berat badan bermakna adalah tanda stadium klinis HIV."
   },
   "um-nafsu": {
    "jawab": "Turun banyak, Dok. Dulu 60, sekarang sekitar 50 kilo. Tidak nafsu makan.",
@@ -75,28 +83,32 @@
    "segmen": [
     "anamnesis/c3",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-suara": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-pendengaran": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hm-benjolan": {
    "jawab": "Iya, gampang sakit. Ada benjolan kecil di leher.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-demam": {
    "jawab": "Hampir tiap sore-malam demam, sudah lebih dari sebulan. Minum parasetamol turun sebentar.",
@@ -104,7 +116,8 @@
    "segmen": [
     "anamnesis/c4",
     "anamnesis/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-diare": {
    "jawab": "Mencret sudah 2 bulan, 4–5 kali sehari, cair, tidak ada lendir atau darah.",
@@ -112,35 +125,41 @@
    "segmen": [
     "anamnesis/c4",
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Diare kronik termasuk kriteria stadium klinis."
   },
   "gu-volume": {
    "jawab": "Masih bisa minum walau perih. Mulut kering, kencing terakhir tadi pagi, sedikit. Lemas.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-lemas": {
    "jawab": "Masih bisa minum walau perih. Mulut kering, kencing terakhir tadi pagi, sedikit. Lemas.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kl-ruam": {
    "jawab": "Kulit kering dan gatal-gatal, ada bintil merah gatal di lengan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kl-gatal": {
    "jawab": "Kulit kering dan gatal-gatal, ada bintil merah gatal di lengan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ai-infeksi": {
    "jawab": "Tahun lalu kena cacar ular di pinggang.",
@@ -148,7 +167,8 @@
    "segmen": [
     "anamnesis/c6",
     "anamnesis/c12"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-batuk": {
    "jawab": "Batuk berdahak sudah sebulan lebih, keringat malam. Darah tidak ada.",
@@ -156,7 +176,9 @@
    "segmen": [
     "anamnesis/c6",
     "anamnesis/c11"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Batuk lama menyaring TB, infeksi oportunistik tersering pada HIV."
   },
   "um-keringat": {
    "jawab": "Batuk berdahak sudah sebulan lebih, keringat malam. Darah tidak ada.",
@@ -164,49 +186,56 @@
    "segmen": [
     "anamnesis/c6",
     "anamnesis/c11"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-kejang": {
    "jawab": "Tidak ada, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-lemahsisi": {
    "jawab": "Tidak ada, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-kuning": {
    "jawab": "Tidak pernah kuning. Kelamin tidak ada keluhan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c11"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gu-keputihan": {
    "jawab": "Tidak pernah kuning. Kelamin tidak ada keluhan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c11"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-tb": {
    "jawab": "Ayah meninggal karena sakit paru. Saya tinggal di kontrakan dengan ibu dan istri. Menikah sekali, belum punya anak, istri tidak hamil.",
    "kunci": true,
    "segmen": [
     "anamnesis/c13"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-tinggal": {
    "jawab": "Ayah meninggal karena sakit paru. Saya tinggal di kontrakan dengan ibu dan istri. Menikah sekali, belum punya anak, istri tidak hamil.",
    "kunci": true,
    "segmen": [
     "anamnesis/c13"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-rutin": {
    "jawab": "Tidak pernah obat TB atau steroid.",
@@ -214,7 +243,8 @@
    "segmen": [
     "anamnesis/c14",
     "anamnesis/c12"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-narkoba": {
    "jawab": "Dulu pernah, Dok, pakai jarum gantian. Sudah berhenti 2 tahun. Teman sesama pengguna sudah ada yang meninggal, tidak tahu kenapa.",
@@ -222,7 +252,8 @@
    "segmen": [
     "anamnesis/c8",
     "anamnesis/c15"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ai-hiv": {
    "jawab": "Dulu pernah, Dok, pakai jarum gantian. Sudah berhenti 2 tahun. Teman sesama pengguna sudah ada yang meninggal, tidak tahu kenapa.",
@@ -230,7 +261,9 @@
    "segmen": [
     "anamnesis/c8",
     "anamnesis/c15"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Perilaku berisiko menentukan kecurigaan HIV."
   },
   "kb-seks": {
    "jawab": "Sebelum menikah pernah dengan beberapa perempuan, tidak pakai kondom. Sekarang hanya dengan istri.",
@@ -238,7 +271,9 @@
    "segmen": [
     "anamnesis/c8",
     "anamnesis/c15"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Perilaku seksual berisiko adalah jalur penularan tersering."
   },
   "hm-transfusi": {
    "jawab": "Tidak pernah transfusi. Ada tato di lengan.",
@@ -246,28 +281,32 @@
    "segmen": [
     "anamnesis/c8",
     "anamnesis/c15"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-pekerjaan": {
    "jawab": "Sekarang menganggur. Merokok setengah bungkus sehari, alkohol sudah berhenti.",
    "kunci": true,
    "segmen": [
     "anamnesis/c15"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-rokok": {
    "jawab": "Sekarang menganggur. Merokok setengah bungkus sehari, alkohol sudah berhenti.",
    "kunci": true,
    "segmen": [
     "anamnesis/c15"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-alkohol": {
    "jawab": "Sekarang menganggur. Merokok setengah bungkus sehari, alkohol sudah berhenti.",
    "kunci": true,
    "segmen": [
     "anamnesis/c15"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   }
  },
  "pf": {
@@ -276,35 +315,41 @@
    "segmen": [
     "pf/c1",
     "pf/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1",
     "pf/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1",
     "pf/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1",
     "pf/c10"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Demam menyaring infeksi oportunistik aktif."
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1",
     "pf/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Tampak sakit sedang, kurus. TD 100/70 mmHg, nadi 102 x/menit, napas 22 x/menit, suhu 38,1 °C, SpO2 96%. BB 50 kg (sebelumnya 60 kg), TB 168 cm, IMT 17,7 kg/m².",
@@ -312,7 +357,8 @@
    "segmen": [
     "pf/c1",
     "pf/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kl-lesi": {
    "temuan": "Kulit kering, papul eritematosa gatal (PPE) di kedua lengan. Bekas herpes zoster di pinggang kanan.",
@@ -320,7 +366,8 @@
    "segmen": [
     "pf/c2",
     "pf/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-konj": {
    "temuan": "Konjungtiva pucat. Plak putih di lidah dan palatum, tidak hilang dengan minum, berdarah bila dikerok.",
@@ -333,7 +380,8 @@
     {
      "src": "img/k04/p049.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kp-mulut": {
    "temuan": "Konjungtiva pucat. Plak putih di lidah dan palatum, tidak hilang dengan minum, berdarah bila dikerok.",
@@ -346,56 +394,66 @@
     {
      "src": "img/k04/p049.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Plak putih di mulut adalah tanda kandidiasis oral."
   },
   "lh-kgb": {
    "temuan": "KGB servikal kecil multipel, kenyal, tidak nyeri. JVP normal, tiroid dan trakea normal.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Limfadenopati generalisata mendukung HIV."
   },
   "pr-auskultasi": {
    "temuan": "Iga gambang. Paru: ronki basah kasar di apeks kanan. Jantung: BJ I–II reguler, tidak ada murmur.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ab-palpasi": {
    "temuan": "Datar, supel, tidak ada massa, bising usus meningkat, nyeri tekan dan lepas tidak ada, hepar dan limpa tidak teraba.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ek-akral": {
    "temuan": "Edema (−), akral hangat, CRT < 2 detik. Turgor kulit kembali agak lambat.",
    "kunci": true,
    "segmen": [
     "pf/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kl-turgor": {
    "temuan": "Edema (−), akral hangat, CRT < 2 detik. Turgor kulit kembali agak lambat.",
    "kunci": true,
    "segmen": [
     "pf/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gn-eksterna": {
    "temuan": "Tidak ada kutil, ulkus, atau duh. Colok dubur: tonus normal, tidak ada massa, feses cair tanpa darah.",
    "kunci": true,
    "segmen": [
     "pf/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ab-rt": {
    "temuan": "Tidak ada kutil, ulkus, atau duh. Colok dubur: tonus normal, tidak ada massa, feses cair tanpa darah.",
    "kunci": true,
    "segmen": [
     "pf/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-gcs": {
    "temuan": "GCS 15, tidak ada kaku kuduk atau defisit fokal."
@@ -407,7 +465,8 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hiv": {
    "hasil": "A1 reaktif, A2 reaktif, A3 reaktif: hasil reaktif (positif).",
@@ -416,14 +475,18 @@
     "pp/c2",
     "pp/c7",
     "pp/c8"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Tes HIV menegakkan diagnosis."
   },
   "cd4": {
    "hasil": "CD4 64 sel/mm³",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "CD4 menentukan stadium dan kebutuhan profilaksis."
   },
   "vl-hiv": {
    "hasil": "HIV RNA 250.000 kopi/mL",
@@ -431,42 +494,48 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "urinalisis": {
    "hasil": "BJ 1,028; protein negatif; sedimen normal",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "feses": {
    "hasil": "Cair, darah negatif, leukosit 2–3/LPB, kista dan telur cacing negatif",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ginjal": {
    "hasil": "Ureum 38; kreatinin 1,0; SGOT 32; SGPT 28",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hati": {
    "hasil": "Ureum 38; kreatinin 1,0; SGOT 32; SGPT 28",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hbsag": {
    "hasil": "HBsAg non-reaktif",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "cxr": {
    "hasil": "Infiltrat dan kavitas di lapang atas paru kanan (lihat gambar).",
@@ -478,28 +547,34 @@
     {
      "src": "img/k04/p055.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Foto toraks menilai TB paru."
   },
   "antihcv": {
    "hasil": "Anti-HCV non-reaktif; VDRL non-reaktif; TPHA negatif",
    "kunci": true,
    "segmen": [
     "pp/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "sifilis": {
    "hasil": "Anti-HCV non-reaktif; VDRL non-reaktif; TPHA negatif",
    "kunci": true,
    "segmen": [
     "pp/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "bta": {
    "hasil": "BTA SPS: +2 / +2 / +1",
    "kunci": true,
    "segmen": [
     "pp/c9"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "BTA sputum membuktikan TB paru penyerta."
   },
   "endoskopi": {
    "hasil": "Plak putih multipel di sepanjang esofagus.",
@@ -524,7 +599,8 @@
    "segmen": [
     "tata-awal/c1",
     "tata-awal/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "flukonazol": {
    "nilai": "benar",
@@ -533,7 +609,8 @@
    "respons": "Diresepkan.",
    "segmen": [
     "tata-awal/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kotrimoksazol": {
    "nilai": "benar",
@@ -543,7 +620,8 @@
    "segmen": [
     "tata-ppk/c2",
     "tata-ppk/c3"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "oat-kdt": {
    "nilai": "benar",
@@ -551,7 +629,8 @@
    "respons": "OAT dimulai; PMO ditunjuk (istri).",
    "segmen": [
     "tata-arv/c4"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "arv-azt": {
    "nilai": "benar",
@@ -568,7 +647,8 @@
      "kotrimoksazol"
     ],
     "alasan": "ARV dimulai 2–8 minggu setelah OAT, dan kotrimoksazol 2 minggu sebelumnya pada CD4 < 200 (slide)."
-   }
+   },
+   "tingkat": "kritis"
   },
   "oralit": {
    "nilai": "benar",
@@ -576,7 +656,8 @@
    "respons": "Pasien minum oralit sedikit-sedikit.",
    "segmen": [
     "lanjutan/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-pantau-lab": {
    "nilai": "benar",
@@ -584,7 +665,8 @@
    "respons": "Jadwal kontrol dicatat.",
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-tes-pasangan": {
    "nilai": "benar",
@@ -592,7 +674,8 @@
    "respons": "Istri bersedia dites.",
    "segmen": [
     "lanjutan/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nistatin": {
    "nilai": "salah",
@@ -630,59 +713,70 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Penyakit dan obat diminum setiap hari; rencanakan tempat simpan obat, PMO, dan jam minum"
+   "detail": "Penyakit dan obat diminum setiap hari; rencanakan tempat simpan obat, PMO, dan jam minum",
+   "tingkat": "kritis",
+   "alasan": "Kepatuhan ARV seumur hidup menentukan keberhasilan terapi."
   },
   "obat-pmo": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kontrol-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Kontrol rutin dan dukungan moral"
+   "detail": "Kontrol rutin dan dukungan moral",
+   "tingkat": "rekomendasi"
   },
   "peny-emosional": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "obat-pantau-lab": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Cek Hb berkala; pemantauan minggu ke-2, 4, 8, 12, 24 sejak ARV"
+   "detail": "Cek Hb berkala; pemantauan minggu ke-2, 4, 8, 12, 24 sejak ARV",
+   "tingkat": "rekomendasi"
   },
   "cegah-keluarga": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Edukasi keluarga dan daftar BPJS"
+   "detail": "Edukasi keluarga dan daftar BPJS",
+   "tingkat": "rekomendasi"
   },
   "rujuk-bpjs": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "cegah-pasangan": {
    "kunci": true,
    "segmen": [
     "lanjutan/c4"
    ],
-   "detail": "Keluarga dianjurkan konseling dan tes; hubungan seksual memakai kondom"
+   "detail": "Keluarga dianjurkan konseling dan tes; hubungan seksual memakai kondom",
+   "tingkat": "kritis",
+   "alasan": "Pasangan berisiko tertular dan perlu dites."
   },
   "cegah-kondom": {
    "kunci": true,
    "segmen": [
     "lanjutan/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "m-tular-sentuh": {
    "nilai": "salah",
@@ -707,11 +801,13 @@
   "penyerta": [
    {
     "id": "kandidiasis-esofagus",
-    "alasan": "Nyeri menelan dengan plak putih di lidah dan palatum yang berdarah bila dikerok (kandidiasis esofageal, slide)."
+    "alasan": "Nyeri menelan dengan plak putih di lidah dan palatum yang berdarah bila dikerok (kandidiasis esofageal, slide).",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "tb-paru",
-    "alasan": "Batuk berdahak > 1 bulan, keringat malam, kavitas apeks kanan, BTA SPS +2/+2/+1: dasar OAT."
+    "alasan": "Batuk berdahak > 1 bulan, keringat malam, kavitas apeks kanan, BTA SPS +2/+2/+1: dasar OAT.",
+    "tingkat": "kritis"
    }
   ],
   "pengecoh": {
@@ -758,7 +854,7 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Daftar masalah slide menyebut stadium 4, sedangkan slide terapi ARV menulis stadium klinis 3.",
   "Diare ditulis 2 minggu pada daftar anamnesis tetapi 2 bulan pada hasil anamnesis."

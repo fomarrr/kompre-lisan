@@ -22,77 +22,92 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-diare": {
    "jawab": "Dari dua hari lalu, Dok. Sehari sekitar lima kali.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Frekuensi dan sifat diare menentukan beratnya kehilangan cairan."
   },
   "gi-bab": {
    "jawab": "Cair tapi masih ada ampasnya, baunya busuk. Tidak ada lendir atau darah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-berulang": {
    "jawab": "Tiga bulan ini sudah dua kali, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-muntah": {
    "jawab": "Tiap dikasih susu langsung muntah, isinya ya susu sama makanan tadi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Muntah menambah kehilangan cairan dan memengaruhi rehidrasi oral."
   },
   "um-demam": {
    "jawab": "Agak hangat, Dok, tidak terlalu tinggi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-sesak": {
    "jawab": "Tidak ada sesak, Dok. Batuk pilek juga tidak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-batuk": {
    "jawab": "Tidak ada sesak, Dok. Batuk pilek juga tidak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "en-haus": {
    "jawab": "Minumnya malah rakus, Dok. Makan tidak mau. Kencing terakhir tiga jam lalu, sedikit.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Rasa haus termasuk tanda derajat dehidrasi WHO."
   },
   "gu-volume": {
    "jawab": "Minumnya malah rakus, Dok. Makan tidak mau. Kencing terakhir tiga jam lalu, sedikit.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Jumlah kencing menilai derajat dehidrasi."
   },
   "ob-keluhan": {
    "jawab": "Cuma saya kasih teh sama garam, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-kejang": {
    "jawab": "Tidak pernah, Dok."
@@ -102,56 +117,65 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-lingkungan": {
    "jawab": "Masih ASI sama bubur. Air minum dari air sumur, kadang tidak dimasak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Sanitasi dan air minum adalah sumber infeksi."
   },
   "rpk-serupa": {
    "jawab": "Tidak ada, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-kelahiran": {
    "jawab": "Lahir normal di bidan, cukup bulan. Imunisasi ada yang belum, Dok, campak belum.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "im-dasar": {
    "jawab": "Lahir normal di bidan, cukup bulan. Imunisasi ada yang belum, Dok, campak belum.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "im-lanjutan": {
    "jawab": "Lahir normal di bidan, cukup bulan. Imunisasi ada yang belum, Dok, campak belum.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tk-motorik": {
    "jawab": "Sudah jalan, bicara baru beberapa kata.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tk-bicara": {
    "jawab": "Sudah jalan, bicara baru beberapa kata.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-higiene": {
    "jawab": "Iya, sering main di tanah sama kakaknya."
@@ -165,45 +189,53 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Gelisah, rewel. Nadi 130 x/menit, napas 32 x/menit, suhu 38,0 °C. BB 10,5 kg, PB 80 cm.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "Gelisah, rewel. Nadi 130 x/menit, napas 32 x/menit, suhu 38,0 °C. BB 10,5 kg, PB 80 cm.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Berat badan menentukan jumlah cairan."
   },
   "kp-bentuk": {
    "temuan": "Ubun-ubun besar sudah menutup."
@@ -213,42 +245,50 @@
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Status hidrasi menentukan rencana terapi cairan."
   },
   "kp-mulut": {
    "temuan": "Mukosa bibir dan lidah kering.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pr-auskultasi": {
    "temuan": "Napas vesikuler, tidak ada ronki. BJ I–II reguler, tidak ada gallop.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "jt-auskultasi": {
    "temuan": "Napas vesikuler, tidak ada ronki. BJ I–II reguler, tidak ada gallop.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ab-auskultasi": {
    "temuan": "Datar, bising usus meningkat. Cubitan kulit perut kembali lambat.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kl-turgor": {
    "temuan": "Datar, bising usus meningkat. Cubitan kulit perut kembali lambat.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Turgor termasuk tanda derajat dehidrasi."
   },
   "ek-akral": {
    "temuan": "Akral hangat, CRT < 2 detik."
@@ -258,7 +298,8 @@
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-telinga": {
    "temuan": "Membran timpani intak, tidak hiperemis."
@@ -270,28 +311,33 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hitjenis": {
    "hasil": "Hb 11,6; Ht 36; leukosit 9.200; hitung jenis dalam batas normal; trombosit 310.000",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "urinalisis": {
    "hasil": "BJ 1,030; leukosit 0–1/LPB; nitrit negatif; keton +1",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "feses": {
    "hasil": "Cair, lendir negatif, darah negatif, leukosit 0–2/LPB, eritrosit negatif, telur cacing negatif, pH 5",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Feses rutin mencari penyebab infeksi."
   },
   "elektrolit": {
    "hasil": "Na 134; K 3,6; Cl 100",
@@ -299,7 +345,9 @@
    "segmen": [
     "pp/c4"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "kritis",
+   "alasan": "Elektrolit menyaring gangguan natrium dan kalium."
   },
   "kultur-feses": {
    "hasil": "Tidak tumbuh kuman patogen.",
@@ -322,7 +370,8 @@
    "dosis": "10–15 kg 175",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "zinc": {
    "nilai": "benar",
@@ -331,7 +380,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "nb-mpasi": {
    "nilai": "benar",
@@ -339,7 +389,8 @@
    "respons": "Ibu mulai menyusui lagi.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "loperamid": {
    "nilai": "berbahaya",
@@ -377,7 +428,8 @@
    "respons": "BB 10,5 kg dicatat; tanda dehidrasi dinilai ulang tiap jam.",
    "segmen": [
     "diagnosis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "oralit": {
    "nilai": "netral",
@@ -421,28 +473,34 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Makan sedikit tapi sering; pisang halus dan bubur"
+   "detail": "Makan sedikit tapi sering; pisang halus dan bubur",
+   "tingkat": "rekomendasi"
   },
   "obat-oralit": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Bila diare lagi: oralit 10 mL/kg tiap diare dan 5 mL/kg tiap muntah"
+   "detail": "Bila diare lagi: oralit 10 mL/kg tiap diare dan 5 mL/kg tiap muntah",
+   "tingkat": "kritis",
+   "alasan": "Oralit setiap diare mencegah dehidrasi berulang."
   },
   "rawat-imunisasi": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Kejar imunisasi yang tertinggal"
+   "detail": "Kejar imunisasi yang tertinggal",
+   "tingkat": "rekomendasi"
   },
   "gh-phbs": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "BAB di toilet; air minum bersih dan dimasak; PHBS"
+   "detail": "BAB di toilet; air minum bersih dan dimasak; PHBS",
+   "tingkat": "kritis",
+   "alasan": "Cuci tangan dan air bersih mencegah diare berulang."
   },
   "m-puasa-diare": {
    "nilai": "salah",
@@ -481,14 +539,14 @@
     },
     {
      "ke": "berat",
-     "menit": 60,
+     "aksi": 30,
      "tanpa": [
       "cr-kaen3b"
      ]
     },
     {
      "ke": "lemas",
-     "menit": 30,
+     "aksi": 15,
      "tanpa": [
       "cr-kaen3b"
      ]
@@ -514,7 +572,7 @@
     },
     {
      "ke": "berat",
-     "menit": 60,
+     "aksi": 30,
      "tanpa": [
       "cr-kaen3b"
      ]
@@ -553,13 +611,15 @@
   "dd": [
    {
     "id": "isk",
-    "alasan": "Urinalisis leukosit 0–1/LPB, nitrit negatif; demam dijelaskan oleh diare."
+    "alasan": "Urinalisis leukosit 0–1/LPB, nitrit negatif; demam dijelaskan oleh diare.",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [
    {
     "id": "dehidrasi",
-    "alasan": "Dehidrasi ringan-sedang (WHO B): gelisah, mata cekung, mukosa kering, minum rakus, turgor kembali lambat."
+    "alasan": "Dehidrasi ringan-sedang (WHO B): gelisah, mata cekung, mukosa kering, minum rakus, turgor kembali lambat.",
+    "tingkat": "kritis"
    }
   ],
   "pengecoh": {
@@ -604,13 +664,13 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [
+ "targetUrutan": [
   {
    "id": "t-rehid",
-   "label": "Rehidrasi dimulai ≤ 30 menit",
+   "label": "KaEN 3B dalam 2 tindakan pertama",
    "jenis": "tindakan",
    "ref": "cr-kaen3b",
-   "menit": 30
+   "dalam": 2
   }
  ],
  "catatan": [

@@ -28,49 +28,58 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-onset": {
    "jawab": "Pelan-pelan, Dok, makin lama makin sering. Paling terasa sore setelah banyak jalan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-pemberat": {
    "jawab": "Naik tangga dan jongkok paling sakit. Duduk istirahat berkurang. Salat sekarang pakai kursi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Nyeri yang memberat saat aktivitas khas OA."
   },
   "ku-peringan": {
    "jawab": "Naik tangga dan jongkok paling sakit. Duduk istirahat berkurang. Salat sekarang pakai kursi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-skala": {
    "jawab": "Lima, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-lokasi": {
    "jawab": "Di dalam lutut kanan, Dok, bisa saya tunjuk. Sendi lain tidak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ms-sendi": {
    "jawab": "Di dalam lutut kanan, Dok, bisa saya tunjuk. Sendi lain tidak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Lokasi sendi yang nyeri membedakan OA dari artritis lain."
   },
   "ms-bengkak": {
    "jawab": "Tidak pernah merah atau panas. Bengkak juga tidak.",
@@ -78,84 +87,98 @@
    "segmen": [
     "anamnesis/c3",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ms-kaku": {
    "jawab": "Kaku sebentar, sekitar 20 menit, lalu enakan setelah digerakkan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kaku pagi kurang dari 30 menit membedakan OA dari artritis reumatoid."
   },
   "ku-berulang": {
    "jawab": "Tidak pernah tiba-tiba, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-pekerjaan": {
    "jawab": "Dulu 30 tahun jualan sayur di pasar, angkat-angkat karung. Sekarang jalannya agak pincang.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ms-trauma": {
    "jawab": "Tidak pernah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-bb": {
    "jawab": "Berat saya naik sejak tidak jualan. Asam urat katanya normal.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-ulu": {
    "jawab": "Maag kadang kalau telat makan. Muntah darah atau BAB hitam tidak pernah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Riwayat keluhan lambung menentukan pilihan analgesik."
   },
   "gi-darah": {
    "jawab": "Maag kadang kalau telat makan. Muntah darah atau BAB hitam tidak pernah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-jantung": {
    "jawab": "Tidak ada, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-ginjal": {
    "jawab": "Tidak ada, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-keluhan": {
    "jawab": "Kadang minum obat pegal linu dari warung.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-jamu": {
    "jawab": "Kadang minum obat pegal linu dari warung.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-serupa": {
    "jawab": "Ibu saya dulu lututnya juga bengkok. Saya tidak merokok.",
@@ -163,7 +186,8 @@
    "segmen": [
     "anamnesis/c8",
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-rokok": {
    "jawab": "Ibu saya dulu lututnya juga bengkok. Saya tidak merokok.",
@@ -171,7 +195,8 @@
    "segmen": [
     "anamnesis/c8",
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-demam": {
    "jawab": "Tidak."
@@ -185,45 +210,53 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "Tampak sakit ringan. TD 130/80 mmHg, nadi 80 x/menit, napas 18 x/menit, suhu 36,6 °C. TB 155 cm, BB 70 kg, IMT 29,1 kg/m².",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Obesitas adalah faktor risiko yang bisa diubah."
   },
   "ek-gait": {
    "temuan": "Jalan antalgik, genu varus kanan saat berdiri.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "sl-look": {
    "temuan": "Lutut kanan tidak merah, tidak bengkak; deformitas varus. Bulge sign dan patellar tap negatif.",
@@ -235,21 +268,26 @@
     {
      "src": "img/k05/p076.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "sl-feel": {
    "temuan": "Tidak hangat. Nyeri tekan di tepi tulang sendi medial. Krepitasi saat digerakkan.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Krepitasi dan nyeri tekan adalah temuan khas OA."
   },
   "sl-move": {
    "temuan": "Fleksi aktif dan pasif terbatas (sekitar 100°) dan nyeri di akhir gerakan; ekstensi penuh.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "ROM menilai keterbatasan fungsi sendi."
   },
   "ek-sendi": {
    "temuan": "Lutut kiri: tidak nyeri, gerak penuh, krepitasi ringan. Sendi tangan: tidak ada sinovitis, nodul, atau deformitas."
@@ -261,14 +299,16 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "led": {
    "hasil": "Hb 12,6; Ht 38; leukosit 7.200; trombosit 280.000; LED 25 mm/jam",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ro-ekstremitas": {
    "hasil": "Severe loss of joint space kedua kompartemen (medial > lateral) dengan osteofit, sklerosis subkondral, deformitas varus; sugestif osteoarthritis grade 4.",
@@ -281,14 +321,17 @@
     {
      "src": "img/k05/p078.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Rontgen menunjukkan penyempitan celah sendi dan osteofit."
   },
   "rf": {
    "hasil": "RF 1:80",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "asamurat": {
    "hasil": "Asam urat 5,2 mg/dL"
@@ -316,7 +359,8 @@
    "segmen": [
     "tata-farmako/c1",
     "tata-farmako/c5"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "capsaicin": {
    "nilai": "benar",
@@ -325,7 +369,8 @@
    "respons": "Diresepkan.",
    "segmen": [
     "tata-farmako/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nf-turunbb": {
    "nilai": "benar",
@@ -333,7 +378,8 @@
    "respons": "Pasien mau mengatur makan.",
    "segmen": [
     "tata-nonfarmako/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nf-latihan": {
    "nilai": "benar",
@@ -341,7 +387,8 @@
    "respons": "Pasien diajari latihan kuadrisep.",
    "segmen": [
     "tata-nonfarmako/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "nf-alatbantu": {
    "nilai": "benar",
@@ -349,7 +396,8 @@
    "respons": "Pasien mencoba tongkat; jalan lebih stabil.",
    "segmen": [
     "tata-nonfarmako/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-nyeri": {
    "nilai": "benar",
@@ -357,7 +405,8 @@
    "respons": "Jadwal evaluasi 2 minggu dicatat.",
    "segmen": [
     "tata-nonfarmako/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "piroksikam": {
    "nilai": "salah",
@@ -422,40 +471,48 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Nyeri karena penipisan tulang rawan sehingga tulang bergesekan; proses degeneratif"
+   "detail": "Nyeri karena penipisan tulang rawan sehingga tulang bergesekan; proses degeneratif",
+   "tingkat": "kritis",
+   "alasan": "Pasien perlu paham OA bersifat degeneratif."
   },
   "peny-diagnosis": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "peny-faktor-risiko": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Faktor risiko: usia, keluarga, perempuan, angkat beban, obesitas"
+   "detail": "Faktor risiko: usia, keluarga, perempuan, angkat beban, obesitas",
+   "tingkat": "rekomendasi"
   },
   "gh-berat-badan": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Turunkan berat badan; latihan low-impact dan penguatan paha"
+   "detail": "Turunkan berat badan; latihan low-impact dan penguatan paha",
+   "tingkat": "kritis",
+   "alasan": "Turun berat badan mengurangi beban sendi."
   },
   "gh-low-impact": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rawat-alat-bantu": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Pakai alat bantu jalan dan pelindung sendi"
+   "detail": "Pakai alat bantu jalan dan pelindung sendi",
+   "tingkat": "rekomendasi"
   },
   "b-tirah-total": {
    "nilai": "salah",
@@ -479,11 +536,13 @@
   "dd": [
    {
     "id": "ra",
-    "alasan": "Hanya lutut kanan, kaku pagi 20 menit (< 30 menit), tanpa sinovitis hangat atau sendi kecil tangan; RF 1:80 positif lemah bisa ditemukan pada lansia."
+    "alasan": "Hanya lutut kanan, kaku pagi 20 menit (< 30 menit), tanpa sinovitis hangat atau sendi kecil tangan; RF 1:80 positif lemah bisa ditemukan pada lansia.",
+    "tingkat": "kritis"
    },
    {
     "id": "gout",
-    "alasan": "Tidak ada serangan akut merah-panas, tanpa tofus, asam urat 5,2."
+    "alasan": "Tidak ada serangan akut merah-panas, tanpa tofus, asam urat 5,2.",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [],
@@ -528,7 +587,7 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Usia kasus di vignette 67 tahun, slide diagnosis dan resep menulis 60 tahun. RF 1:80 melebihi kriteria < 1:40.",
   "Capsaicin di teks 0,1%, di resep 2%."

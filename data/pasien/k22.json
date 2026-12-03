@@ -21,42 +21,51 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Diare berulang memperberat malnutrisi dan dehidrasi."
   },
   "rs-batuk": {
    "jawab": "Batuk pilek kadang. Tidak demam lama. Tidak ada yang batuk lama. Ibu tes HIV waktu hamil, negatif.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-kontaktb": {
    "jawab": "Batuk pilek kadang. Tidak demam lama. Tidak ada yang batuk lama. Ibu tes HIV waktu hamil, negatif.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "TB adalah infeksi penyerta tersering pada gizi buruk."
   },
   "ai-hiv": {
    "jawab": "Batuk pilek kadang. Tidak demam lama. Tidak ada yang batuk lama. Ibu tes HIV waktu hamil, negatif.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tk-asi": {
    "jawab": "ASI sampai 4 bulan karena saya kerja. Lalu susu kental manis encer dan bubur nasi kecap 2 kali sehari. Jarang lauk.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-makan": {
    "jawab": "ASI sampai 4 bulan karena saya kerja. Lalu susu kental manis encer dan bubur nasi kecap 2 kali sehari. Jarang lauk.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Asupan makan menjelaskan penyebab gizi buruk."
   },
   "tk-kms": {
    "jawab": "Jarang ke posyandu. Baru bisa duduk, belum bisa berdiri."
@@ -88,7 +97,9 @@
     {
      "src": "img/k22/p335-foto.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Keadaan umum menilai tanda bahaya (letargi, hipotermia)."
   },
   "ttv-td": {},
   "ttv-nadi": {},
@@ -100,7 +111,9 @@
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Berat badan menjadi dasar dosis cairan dan formula."
   },
   "an-zskor": {
    "temuan": "BB/U < −3 SD; PB/U antara 0 dan −2 SD; BB/PB < −3 SD.",
@@ -112,7 +125,9 @@
     {
      "src": "img/k22/p335.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "BB/PB < -3 SD menegakkan gizi buruk."
   },
   "mt-konj": {
    "temuan": "Tidak ada bercak Bitot atau xerosis kornea; konjungtiva agak pucat."
@@ -127,35 +142,42 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "GDS menemukan hipoglikemia, langkah pertama tata laksana."
   },
   "elektrolit": {
    "hasil": "Na 132; K 2,9; Cl 100; pH 7,32; HCO3 17",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Hipokalemia sering terjadi dan harus dikoreksi lewat mineral mix."
   },
   "agd": {
    "hasil": "Na 132; K 2,9; Cl 100; pH 7,32; HCO3 17",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "dpl": {
    "hasil": "Hb 9,8; leukosit 14.200; trombosit 310.000; CRP 18",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "crp": {
    "hasil": "Hb 9,8; leukosit 14.200; trombosit 310.000; CRP 18",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "feses": {
    "hasil": "Cair, leukosit 5–8/LPB, tanpa amuba atau telur cacing."
@@ -174,7 +196,8 @@
    "respons": "GDS 30 menit kemudian 82.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "ps-hangat": {
    "nilai": "benar",
@@ -182,7 +205,8 @@
    "respons": "Suhu naik ke 36,4 °C.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "resomal": {
    "nilai": "benar",
@@ -190,7 +214,8 @@
    "respons": "Diberikan bertahap; anak lebih segar.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "f75": {
    "nilai": "benar",
@@ -201,7 +226,8 @@
     "tatalaksana/c3",
     "energi/c4",
     "energi/c5"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "mineral-mix": {
    "nilai": "benar",
@@ -210,7 +236,8 @@
    "segmen": [
     "tatalaksana/c2",
     "mikro/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "vita": {
    "nilai": "benar",
@@ -219,7 +246,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "mikro/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "asamfolat": {
    "nilai": "benar",
@@ -228,7 +256,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "mikro/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ampisilin": {
    "nilai": "benar",
@@ -237,7 +266,8 @@
    "segmen": [
     "tatalaksana/c2",
     "pp/c3"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "mon-gds": {
    "nilai": "benar",
@@ -245,7 +275,8 @@
    "respons": "Lembar pantau dimulai.",
    "segmen": [
     "mikro/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "cr-rl": {
    "nilai": "berbahaya",
@@ -299,39 +330,46 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Cara menyiapkan dan memberi formula serta makanan"
+   "detail": "Cara menyiapkan dan memberi formula serta makanan",
+   "tingkat": "kritis",
+   "alasan": "Keluarga harus bisa menyiapkan formula dan makanan dengan benar."
   },
   "gh-phbs": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Higiene dan oralit saat diare"
+   "detail": "Higiene dan oralit saat diare",
+   "tingkat": "rekomendasi"
   },
   "obat-oralit": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kontrol-bb": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Kontrol berat badan, lengkapi imunisasi, stimulasi"
+   "detail": "Kontrol berat badan, lengkapi imunisasi, stimulasi",
+   "tingkat": "rekomendasi"
   },
   "rawat-imunisasi": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rawat-stimulasi": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "m-kurus-keturunan": {
    "nilai": "salah",
@@ -379,7 +417,7 @@
     },
     {
      "ke": "hipoglikemia",
-     "menit": 45,
+     "aksi": 23,
      "tanpa": [
       "glukosa-oral"
      ]
@@ -447,7 +485,8 @@
   "penyerta": [
    {
     "id": "gea",
-    "alasan": "Diare cair berulang sebulan, kini 3 hari 6 kali sehari tanpa darah (slide: dengan diare berulang)."
+    "alasan": "Diare cair berulang sebulan, kini 3 hari 6 kali sehari tanpa darah (slide: dengan diare berulang).",
+    "tingkat": "kritis"
    }
   ],
   "pengecoh": {
@@ -496,13 +535,13 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [
+ "targetUrutan": [
   {
    "id": "t-glu",
-   "label": "Atasi hipoglikemia ≤ 30 menit",
+   "label": "Glukosa 10% oral/NGT dalam 2 tindakan pertama",
    "jenis": "tindakan",
    "ref": "glukosa-oral",
-   "menit": 30
+   "dalam": 2
   }
  ],
  "catatan": [

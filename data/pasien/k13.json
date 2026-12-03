@@ -28,70 +28,84 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Demam mendukung infeksi akut."
   },
   "th-telinga": {
    "jawab": "Katanya dua-duanya sakit, kanan lebih, skalanya 7. Belum keluar cairan. Terasa penuh. Kalau dipanggil masih dengar.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Nyeri telinga adalah keluhan utama OMA."
   },
   "th-pendengaran": {
    "jawab": "Katanya dua-duanya sakit, kanan lebih, skalanya 7. Belum keluar cairan. Terasa penuh. Kalau dipanggil masih dengar.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Gangguan dengar menilai efusi telinga tengah."
   },
   "rs-batuk": {
    "jawab": "Batuk kering kadang, pilek, nyeri menelan 2 hari. Gigi tidak sakit. Tidak suka mengorek telinga.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-pilek": {
    "jawab": "Batuk kering kadang, pilek, nyeri menelan 2 hari. Gigi tidak sakit. Tidak suka mengorek telinga.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "ISPA sebelumnya adalah pencetus OMA lewat tuba."
   },
   "th-tenggorok": {
    "jawab": "Batuk kering kadang, pilek, nyeri menelan 2 hari. Gigi tidak sakit. Tidak suka mengorek telinga.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ai-atopi": {
    "jawab": "Sejak umur 4 tahun bersin pagi dan meler kalau kena AC atau debu, 2 kali seminggu, tidak mengganggu sekolah atau tidur. Suka gosok hidung.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ai-pemicu": {
    "jawab": "Sejak umur 4 tahun bersin pagi dan meler kalau kena AC atau debu, 2 kali seminggu, tidak mengganggu sekolah atau tidur. Suka gosok hidung.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-ngorok": {
    "jawab": "Mengorok, sejak sakit susah tidur. Pagi kelihatan mengantuk. Tidak pernah tersedak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-tidur": {
    "jawab": "Mengorok, sejak sakit susah tidur. Pagi kelihatan mengantuk. Tidak pernah tersedak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-berulang": {
    "jawab": "Baru pertama kali. Anak ketiga dari empat; dua kakaknya batuk pilek seminggu lalu. Imunisasi lengkap.",
@@ -99,7 +113,8 @@
    "segmen": [
     "anamnesis/c1",
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-serupa": {
    "jawab": "Baru pertama kali. Anak ketiga dari empat; dua kakaknya batuk pilek seminggu lalu. Imunisasi lengkap.",
@@ -107,7 +122,8 @@
    "segmen": [
     "anamnesis/c1",
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "im-dasar": {
    "jawab": "Baru pertama kali. Anak ketiga dari empat; dua kakaknya batuk pilek seminggu lalu. Imunisasi lengkap.",
@@ -115,7 +131,8 @@
    "segmen": [
     "anamnesis/c1",
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   }
  },
  "pf": {
@@ -123,59 +140,69 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Suhu menilai beratnya infeksi."
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Tampak sakit sedang. Nadi 104, napas 22, suhu 37,5 °C (setelah parasetamol). BB 22 kg, TB 123 cm.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "Tampak sakit sedang. Nadi 104, napas 22, suhu 37,5 °C (setelah parasetamol). BB 22 kg, TB 123 cm.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kp-wajah": {
    "temuan": "Allergic shiner +, allergic salute +, nasal crease +; tidak ada facies adenoid.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lh-kgb": {
    "temuan": "Tidak membesar.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-telinga": {
    "temuan": "Kanan: tanpa furunkel atau nyeri mastoid, liang hiperemis, membran timpani intak, bulging dengan eksudat purulen di belakangnya, refleks cahaya jam 5, belum perforasi. Kiri: dalam batas normal.",
@@ -187,21 +214,26 @@
     {
      "src": "img/k13/p202.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Membran timpani bulging menentukan diagnosis dan stadium."
   },
   "th-garpu": {
    "temuan": "Rinne positif, Weber tidak ada lateralisasi, Schwabach sama dengan pemeriksa.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-hidung": {
    "temuan": "Edema konka inferior, sekret encer bening, sedikit livid; tidak ada sekret di meatus medius.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Hidung menilai sumber infeksi di saluran napas atas."
   },
   "th-faring": {
    "temuan": "Friedman II, geographic tongue, tidak ada cobblestone, tonsil T1–T1.",
@@ -209,7 +241,8 @@
    "segmen": [
     "pf/c7",
     "pf/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-tonsil": {
    "temuan": "Friedman II, geographic tongue, tidak ada cobblestone, tonsil T1–T1.",
@@ -217,21 +250,24 @@
    "segmen": [
     "pf/c7",
     "pf/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-rinoposterior": {
    "temuan": "Hipertrofi adenoid, dinding faring posterior hiperemis.",
    "kunci": true,
    "segmen": [
     "pf/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "th-tnss": {
    "temuan": "TNSS total 5 (gatal 1, bersin 3, tersumbat 1). ESS 3.",
    "kunci": true,
    "segmen": [
     "pf/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   }
  },
  "penunjang": {
@@ -240,7 +276,9 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Leukosit mendukung infeksi bakteri."
   },
   "ige": {
    "hasil": "Positif tungau debu rumah; IgE total 260 IU/mL",
@@ -248,7 +286,8 @@
    "segmen": [
     "pp/c2"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "skin-prick": {
    "hasil": "Positif tungau debu rumah; IgE total 260 IU/mL",
@@ -256,7 +295,8 @@
    "segmen": [
     "pp/c2"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "ro-kepala": {
    "hasil": "Sinus paranasal tidak tampak perselubungan. Bayangan adenoid membesar.",
@@ -264,7 +304,8 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "kultur-sekret": {
    "hasil": "Belum ada sekret untuk dikultur."
@@ -286,12 +327,14 @@
    "segmen": [
     "tatalaksana/c1",
     "stadium/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "parasetamol": {
    "nilai": "benar",
    "alasan": "Analgetik-antipiretik pada OMA (slide stadium: analgetik).",
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "tingkat": "kritis"
   },
   "loratadin": {
    "nilai": "benar",
@@ -300,7 +343,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "dekongestan": {
    "nilai": "benar",
@@ -309,12 +353,14 @@
    "respons": "Diajari cara semprot.",
    "segmen": [
     "tatalaksana/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-kontrol": {
    "nilai": "benar",
    "alasan": "Pantau respons antibiotik dan tanda perforasi atau mastoiditis.",
-   "respons": "Jadwal dicatat."
+   "respons": "Jadwal dicatat.",
+   "tingkat": "rekomendasi"
   },
   "kodein": {
    "nilai": "berbahaya",
@@ -361,7 +407,8 @@
   "sp-tht": {
    "nilai": "benar",
    "urgensi": "elektif",
-   "alasan": "Stadium supurasi dengan MT utuh: miringotomi; hipertrofi adenoid dan suspek OSA: nilai indikasi operasi (slide)."
+   "alasan": "Stadium supurasi dengan MT utuh: miringotomi; hipertrofi adenoid dan suspek OSA: nilai indikasi operasi (slide).",
+   "tingkat": "rekomendasi"
   }
  },
  "edukasi": {
@@ -370,46 +417,55 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Habiskan antibiotik, kontrol; jangan memasukkan air atau benda ke telinga"
+   "detail": "Habiskan antibiotik, kontrol; jangan memasukkan air atau benda ke telinga",
+   "tingkat": "kritis",
+   "alasan": "Antibiotik harus dihabiskan agar tidak kambuh."
   },
   "kontrol-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rawat-telinga": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gh-pencetus": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Hindari alergen (debu, AC kotor) dan cara pakai obat hidung"
+   "detail": "Hindari alergen (debu, AC kotor) dan cara pakai obat hidung",
+   "tingkat": "rekomendasi"
   },
   "obat-semprot": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "cegah-etika-batuk": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Etika batuk dan jaga jarak dari saudara yang sakit"
+   "detail": "Etika batuk dan jaga jarak dari saudara yang sakit",
+   "tingkat": "rekomendasi"
   },
   "bahaya-telinga": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Tanda bahaya: cairan keluar, bengkak belakang telinga, demam menetap, sesak saat tidur"
+   "detail": "Tanda bahaya: cairan keluar, bengkak belakang telinga, demam menetap, sesak saat tidur",
+   "tingkat": "kritis",
+   "alasan": "Cairan atau bengkak belakang telinga menandakan komplikasi."
   },
   "m-antibiotik-henti": {
    "nilai": "salah",
@@ -429,15 +485,18 @@
   "dd": [
    {
     "id": "otitis-eksterna",
-    "alasan": "Tidak ada nyeri tekan tragus atau liang sempit; kelainan di membran timpani yang bulging."
+    "alasan": "Tidak ada nyeri tekan tragus atau liang sempit; kelainan di membran timpani yang bulging.",
+    "tingkat": "kritis"
    },
    {
     "id": "ome",
-    "alasan": "Ada demam, nyeri hebat, dan membran bulging dengan pus: akut supuratif."
+    "alasan": "Ada demam, nyeri hebat, dan membran bulging dengan pus: akut supuratif.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "tonsilitis",
-    "alasan": "Tonsil T1–T1 tanpa eksudat; membran timpani kanan jelas abnormal."
+    "alasan": "Tonsil T1–T1 tanpa eksudat; membran timpani kanan jelas abnormal.",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [],
@@ -488,7 +547,7 @@
    "operasi": "Miringotomi dan penilaian adenoidektomi dikerjakan SpTHT di RS rujukan, bukan di puskesmas."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Slide menulis penisilin '4 x 50–100 mg/kgBB', tabel stadium menulis 50–100 mg/kgBB per hari dibagi 4 dosis.",
   "Keluhan nyeri kedua telinga, tetapi otoskopi hanya kanan yang abnormal (slide)."

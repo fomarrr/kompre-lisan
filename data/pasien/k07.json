@@ -23,21 +23,26 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Onset menentukan jendela waktu reperfusi (< 12 jam)."
   },
   "ku-lokasi": {
    "jawab": "Di tengah dada, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-penjalaran": {
    "jawab": "Tembus ke punggung belakang. Lengan kiri juga terasa pegal.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Penjalaran ke lengan atau rahang mendukung nyeri dada tipikal."
   },
   "ku-kualitas": {
    "jawab": "Berat sekali, kayak dada saya ditimpa beban. Bukan tajam atau seperti dirobek.",
@@ -45,28 +50,33 @@
    "segmen": [
     "anamnesis/c1",
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Nyeri seperti ditindih khas iskemia miokard."
   },
   "ku-durasi": {
    "jawab": "Tadi sekitar setengah jam tidak hilang walau saya diam saja. Sekarang masih sakit.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-skala": {
    "jawab": "Delapan, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-pemberat": {
    "jawab": "Tidak berubah walau ganti posisi, tarik napas, atau makan, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-peringan": {
    "jawab": "Diam saja juga tidak hilang, Dok."
@@ -79,7 +89,8 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-muntah": {
    "jawab": "Tadi sempat muntah sekali."
@@ -89,14 +100,16 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-sesak": {
    "jawab": "Agak sesak, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-nyeripleura": {
    "jawab": "Tidak, Dok. Tarik napas tidak menambah sakit."
@@ -106,14 +119,16 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-rokok": {
    "jawab": "Iya, sebungkus sehari sejak SMA.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-olahraga": {
    "jawab": "Jarang, Dok. Kerjanya duduk nyetir terus."
@@ -126,7 +141,8 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-ht": {
    "jawab": "Kata dokter tensi saya tinggi, tapi obatnya jarang diminum.",
@@ -134,7 +150,9 @@
    "segmen": [
     "anamnesis/c3",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Hipertensi adalah faktor risiko koroner."
   },
   "rpd-dm": {
    "jawab": "Gula belum pernah cek, Dok.",
@@ -142,7 +160,8 @@
    "segmen": [
     "anamnesis/c3",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-kolesterol": {
    "jawab": "Kolesterol juga belum pernah cek.",
@@ -150,7 +169,8 @@
    "segmen": [
     "anamnesis/c3",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-jantung": {
    "jawab": "Belum pernah, Dok.",
@@ -158,7 +178,8 @@
    "segmen": [
     "anamnesis/c4",
     "reperfusi/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-asma": {
    "jawab": "Tidak ada sakit paru, Dok."
@@ -169,14 +190,16 @@
    "segmen": [
     "anamnesis/c3",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-keluhan": {
    "jawab": "Belum minum apa-apa, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-rutin": {
    "jawab": "Obat tensi dari puskesmas, tapi jarang diminum."
@@ -189,14 +212,17 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-pde5": {
    "jawab": "Tidak, Dok.",
    "kunci": true,
    "segmen": [
     "tata-mona/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Obat kuat dalam 24–48 jam adalah kontraindikasi nitrat."
   }
  },
  "pf": {
@@ -206,7 +232,8 @@
    "segmen": [
     "tata-primer/c1",
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-breathing": {
    "temuan": "Napas spontan {napas} x/menit, reguler.",
@@ -214,7 +241,8 @@
    "segmen": [
     "tata-primer/c1",
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-circulation": {
    "temuan": "Nadi {nadi} x/menit reguler, isi cukup. Akral dingin dan berkeringat, CRT 2 detik.",
@@ -222,40 +250,48 @@
    "segmen": [
     "tata-primer/c1",
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Tampak sakit berat, gelisah, berkeringat.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-td": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "TD menentukan boleh tidaknya nitrat dan morfin."
   },
   "ttv-nadi": {
    "temuan": "Nadi {nadi} x/menit, reguler.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Bradikardia mengarah ke infark inferior."
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "temuan": "SpO2 {spo2}%.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nyeri": {
    "temuan": "Nyeri 8/10."
@@ -268,42 +304,49 @@
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "jt-perkusi": {
    "temuan": "Batas jantung dalam batas normal.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "jt-auskultasi": {
    "temuan": "BJ I–II reguler, terdengar S3 gallop. Tidak ada murmur.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pr-auskultasi": {
    "temuan": "Vesikuler, ronki basah halus di kedua basal paru. Tidak ada mengi.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Ronki menilai gagal jantung (Killip)."
   },
   "ek-akral": {
    "temuan": "Akral dingin dan basah, CRT 2 detik.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ek-nadi": {
    "temuan": "Pulsasi radialis kanan dan kiri sama kuat.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   }
  },
  "penunjang": {
@@ -320,7 +363,9 @@
     {
      "src": "img/k07/p113.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "EKG dalam 10 menit menegakkan STEMI."
   },
   "ekg-kanan": {
    "hasil": "Sadapan posterior tampak ST elevasi (lihat gambar).",
@@ -333,21 +378,25 @@
     {
      "src": "img/k07/p114.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "troponin": {
    "hasil": "hs-troponin T 143",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Troponin memastikan nekrosis miokard."
   },
   "dpl": {
    "hasil": "Hb 15,7; Ht 48,1; eritrosit 5,01; MCV 96; MCH 31,3; MCHC 32,6; WBC 13.550; trombosit 351.000",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hb-poct": {
    "hasil": "Hb 15,7 g/dL"
@@ -357,28 +406,32 @@
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gds": {
    "hasil": "GDS 123",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hemostasis": {
    "hasil": "PT 12,0 detik (kontrol 11,5); aPTT 32 detik (kontrol 31)",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lipid": {
    "hasil": "Kolesterol total 236; LDL 162; HDL 38; TG 180",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "cxr": {
    "hasil": "CTR < 50%, mediastinum tidak melebar, tidak ada infiltrat atau efusi.",
@@ -390,14 +443,16 @@
     {
      "src": "img/k07/p117.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "eko": {
    "hasil": "Hipokinetik dinding inferior dan posterolateral.",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ckmb": {
    "hasil": "CK-MB 48 U/L (N < 10)"
@@ -421,21 +476,24 @@
    "alasan": "Monitor, oksigen, dan IV line adalah langkah awal terapi (slide).",
    "segmen": [
     "tata-mona/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "iv-perifer": {
    "nilai": "benar",
    "alasan": "Monitor, oksigen, dan IV line adalah langkah awal terapi (slide).",
    "segmen": [
     "tata-mona/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "o2-nk": {
    "nilai": "benar",
    "alasan": "SpO2 93%, di bawah 95%: berikan oksigen (slide).",
    "segmen": [
     "tata-mona/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "isdn": {
    "nilai": "benar",
@@ -444,7 +502,8 @@
    "alasan": "Nitrat untuk nyeri iskemik; tidak ada kontraindikasi (TD 140/90, nadi 60, tanpa sildenafil).",
    "segmen": [
     "tata-mona/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "aspirin": {
    "nilai": "benar",
@@ -453,7 +512,8 @@
    "alasan": "Antiplatelet loading dikunyah (slide).",
    "segmen": [
     "tata-mona/c4"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "clopidogrel": {
    "nilai": "benar",
@@ -462,7 +522,8 @@
    "alasan": "Loading 300 mg; 600 mg hanya bila direncanakan PCI (slide).",
    "segmen": [
     "tata-mona/c4"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "morfin": {
    "nilai": "benar",
@@ -471,14 +532,16 @@
    "alasan": "Diencerkan, beri 2 mg pelan; pantau depresi napas dan hipotensi (slide).",
    "segmen": [
     "tata-mona/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "jn-siap": {
    "nilai": "benar",
    "alasan": "Morfin dapat menekan napas: siapkan nalokson dan alat intubasi (slide).",
    "segmen": [
     "tata-mona/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "streptokinase": {
    "nilai": "benar",
@@ -490,9 +553,10 @@
     "reperfusi/c3"
    ],
    "waktu": {
-    "maksMenit": 30,
+    "maksAksi": 15,
     "alasan": "Door-to-needle fibrinolitik < 30 menit (slide); makin lambat, makin banyak miokard yang mati."
-   }
+   },
+   "tingkat": "kritis"
   },
   "fondaparinux": {
    "nilai": "benar",
@@ -507,14 +571,16 @@
      "streptokinase"
     ],
     "alasan": "Slide: fondaparinux diberikan setelah streptokinase."
-   }
+   },
+   "tingkat": "rekomendasi"
   },
   "mon-ttv": {
    "nilai": "benar",
    "alasan": "Streptokinase dipantau PAHA: perdarahan, aritmia, hipotensi, alergi (slide).",
    "segmen": [
     "reperfusi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ketorolak": {
    "nilai": "berbahaya",
@@ -569,7 +635,8 @@
   "sp-kardio": {
    "nilai": "benar",
    "urgensi": "cito",
-   "alasan": "Setelah fibrinolitik pasien dirujuk ke RS PCI untuk angiografi (slide): koordinasi cito dengan SpJP penerima."
+   "alasan": "Setelah fibrinolitik pasien dirujuk ke RS PCI untuk angiografi (slide): koordinasi cito dengan SpJP penerima.",
+   "tingkat": "kritis"
   }
  },
  "edukasi": {
@@ -578,47 +645,56 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Serangan jantung, berbahaya, butuh penanganan segera dan bisa menyebabkan kematian."
+   "detail": "Serangan jantung, berbahaya, butuh penanganan segera dan bisa menyebabkan kematian.",
+   "tingkat": "rekomendasi"
   },
   "peny-gawat": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pasien dan keluarga harus paham ini gawat darurat."
   },
   "peny-tindakan": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Rencana terapi, termasuk obat penghancur bekuan darah (fibrinolitik)."
+   "detail": "Rencana terapi, termasuk obat penghancur bekuan darah (fibrinolitik).",
+   "tingkat": "rekomendasi"
   },
   "rujuk-perlu": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Alasan dirujuk ke RS dengan fasilitas PCI."
+   "detail": "Alasan dirujuk ke RS dengan fasilitas PCI.",
+   "tingkat": "rekomendasi"
   },
   "peny-consent": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Risiko PCI (perdarahan, infeksi) lebih kecil daripada manfaatnya."
+   "detail": "Risiko PCI (perdarahan, infeksi) lebih kecil daripada manfaatnya.",
+   "tingkat": "kritis",
+   "alasan": "Fibrinolitik dan PCI butuh persetujuan setelah penjelasan risiko."
   },
   "gh-rokok": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kontrol-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Kontrol tekanan darah, gula, dan kolesterol."
+   "detail": "Kontrol tekanan darah, gula, dan kolesterol.",
+   "tingkat": "rekomendasi"
   },
   "m-pulang-reda": {
    "nilai": "berbahaya",
@@ -660,7 +736,7 @@
     },
     {
      "ke": "syok",
-     "menit": 30,
+     "aksi": 15,
      "tanpa": [
       "streptokinase"
      ]
@@ -673,7 +749,7 @@
     },
     {
      "ke": "hipoksia",
-     "menit": 5,
+     "aksi": 5,
      "tanpa": [
       "o2-nk"
      ]
@@ -702,7 +778,7 @@
     },
     {
      "ke": "syok",
-     "menit": 30,
+     "aksi": 15,
      "tanpa": [
       "streptokinase"
      ]
@@ -737,7 +813,7 @@
     },
     {
      "ke": "syok",
-     "menit": 30,
+     "aksi": 15,
      "tanpa": [
       "streptokinase"
      ]
@@ -778,7 +854,7 @@
     },
     {
      "ke": "syok",
-     "menit": 30,
+     "aksi": 15,
      "tanpa": [
       "streptokinase"
      ]
@@ -817,11 +893,13 @@
   "dd": [
    {
     "id": "diseksi-aorta",
-    "alasan": "Nyeri menekan, bukan merobek; pulsasi radialis kanan-kiri sama; mediastinum tidak melebar di foto toraks."
+    "alasan": "Nyeri menekan, bukan merobek; pulsasi radialis kanan-kiri sama; mediastinum tidak melebar di foto toraks.",
+    "tingkat": "kritis"
    },
    {
     "id": "emboli-paru",
-    "alasan": "Tidak ada imobilisasi, operasi, atau perjalanan jauh; elevasi ST mengikuti teritori koroner (inferior, posterior, lateral)."
+    "alasan": "Tidak ada imobilisasi, operasi, atau perjalanan jauh; elevasi ST mengikuti teritori koroner (inferior, posterior, lateral).",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [],
@@ -893,20 +971,20 @@
    "operasi": "Tidak ada indikasi bedah; revaskularisasi dilakukan lewat PCI di RS rujukan."
   }
  },
- "targetWaktu": [
+ "targetUrutan": [
   {
    "id": "t-ekg",
-   "label": "EKG ≤ 10 menit sejak tiba",
+   "label": "EKG 12 sadapan sebagai pemeriksaan pertama",
    "jenis": "penunjang",
    "ref": "ekg",
-   "menit": 10
+   "dalam": 1
   },
   {
    "id": "t-dtn",
-   "label": "Fibrinolitik (door-to-needle) < 30 menit",
+   "label": "Streptokinase dalam 5 tindakan pertama",
    "jenis": "tindakan",
    "ref": "streptokinase",
-   "menit": 30
+   "dalam": 5
   }
  ],
  "catatan": [

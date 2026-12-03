@@ -29,112 +29,132 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Batuk lebih dari 2 minggu adalah gejala utama TB."
   },
   "rs-dahak": {
    "jawab": "Berdahak, awalnya putih, 2 minggu ini hijau. Tidak pernah batuk darah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-batukdarah": {
    "jawab": "Berdahak, awalnya putih, 2 minggu ini hijau. Tidak pernah batuk darah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-demam": {
    "jawab": "Demam tidak tinggi, sering keringat malam. Nafsu makan turun, berat badan tidak turun.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-keringat": {
    "jawab": "Demam tidak tinggi, sering keringat malam. Nafsu makan turun, berat badan tidak turun.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Keringat malam adalah gejala sistemik TB."
   },
   "um-nafsu": {
    "jawab": "Demam tidak tinggi, sering keringat malam. Nafsu makan turun, berat badan tidak turun.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-bb": {
    "jawab": "Demam tidak tinggi, sering keringat malam. Nafsu makan turun, berat badan tidak turun.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Penurunan berat badan mendukung TB."
   },
   "rs-sesak": {
    "jawab": "Tidak sesak. Dada nyeri kalau tarik napas, tidak menjalar.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-nyeripleura": {
    "jawab": "Tidak sesak. Dada nyeri kalau tarik napas, tidak menjalar.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-kontaktb": {
    "jawab": "Sekitar tidak ada yang batuk. Rumah petak padat, jendela jarang dibuka, kurang sinar matahari. BCG ada bekasnya.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kontak dengan penderita TB adalah faktor risiko utama."
   },
   "so-lingkungan": {
    "jawab": "Sekitar tidak ada yang batuk. Rumah petak padat, jendela jarang dibuka, kurang sinar matahari. BCG ada bekasnya.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-rokok": {
    "jawab": "Tidak merokok, suami merokok. Tidak pernah asma. Tidak ada keluhan maag.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-asma": {
    "jawab": "Tidak merokok, suami merokok. Tidak pernah asma. Tidak ada keluhan maag.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-ulu": {
    "jawab": "Tidak merokok, suami merokok. Tidak pernah asma. Tidak ada keluhan maag.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-dm": {
    "jawab": "Tidak ada. Belum pernah tes HIV.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ai-hiv": {
    "jawab": "Tidak ada. Belum pernah tes HIV.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-tb": {
    "jawab": "Belum pernah minum obat TB. Ayah kanker paru. Tidak ada alergi.",
@@ -142,7 +162,9 @@
    "segmen": [
     "anamnesis/c5",
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Riwayat OAT menentukan kategori pengobatan."
   },
   "rpk-kanker": {
    "jawab": "Belum pernah minum obat TB. Ayah kanker paru. Tidak ada alergi.",
@@ -150,7 +172,8 @@
    "segmen": [
     "anamnesis/c5",
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-alergi": {
    "jawab": "Belum pernah minum obat TB. Ayah kanker paru. Tidak ada alergi.",
@@ -158,28 +181,32 @@
    "segmen": [
     "anamnesis/c5",
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-pekerjaan": {
    "jawab": "Ibu rumah tangga, suami ojek. Tidak pernah narkoba. Pasangan hanya suami.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-narkoba": {
    "jawab": "Ibu rumah tangga, suami ojek. Tidak pernah narkoba. Pasangan hanya suami.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-seks": {
    "jawab": "Ibu rumah tangga, suami ojek. Tidak pernah narkoba. Pasangan hanya suami.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-hamil": {
    "jawab": "Tidak hamil, anak saya 3 tahun. KB pil."
@@ -193,59 +220,71 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Demam menilai aktivitas infeksi."
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Tampak sakit ringan, compos mentis. BB 48 kg, TB 156 cm. TD 110/70, nadi 92, napas 20, suhu 37,8 °C.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "Tampak sakit ringan, compos mentis. BB 48 kg, TB 156 cm. TD 110/70, nadi 92, napas 20, suhu 37,8 °C.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Berat badan menentukan dosis OAT KDT."
   },
   "pr-auskultasi": {
    "temuan": "Ronki basah kasar di apeks paru kanan, tidak ada suara amforik.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Ronki di apeks mendukung TB paru."
   },
   "lh-kgb": {
    "temuan": "Tidak teraba pembesaran.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "jt-auskultasi": {
    "temuan": "Dalam batas normal."
@@ -257,63 +296,75 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hitjenis": {
    "hasil": "Hb 11,6; leukosit 9.200 (limfosit 38%, monosit 9%); trombosit 340.000; LED 62",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "led": {
    "hasil": "Hb 11,6; leukosit 9.200 (limfosit 38%, monosit 9%); trombosit 340.000; LED 62",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ginjal": {
    "hasil": "Ureum 22; kreatinin 0,7; SGOT 24; SGPT 20; asam urat 4,8",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hati": {
    "hasil": "Ureum 22; kreatinin 0,7; SGOT 24; SGPT 20; asam urat 4,8",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "asamurat": {
    "hasil": "Ureum 22; kreatinin 0,7; SGOT 24; SGPT 20; asam urat 4,8",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hiv": {
    "hasil": "Non-reaktif",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Semua pasien TB harus ditawarkan tes HIV."
   },
   "tcm": {
    "hasil": "MTB detected, rifampicin resistance not detected",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "TCM memastikan TB dan resistansi rifampisin."
   },
   "bta": {
    "hasil": "BTA +2 / +1",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "BTA sputum adalah konfirmasi bakteriologis."
   },
   "cxr": {
    "hasil": "Infiltrat di apeks paru kanan dengan kavitas kecil; tidak ada efusi pleura.",
@@ -325,14 +376,17 @@
     {
      "src": "img/k16/p251.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Foto toraks menunjukkan infiltrat dan kavitas."
   },
   "pleura": {
    "hasil": "Tidak ada efusi pada foto toraks; pungsi tidak dilakukan.",
    "kunci": true,
    "segmen": [
     "pp/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kultursputum": {
    "hasil": "Menunggu hasil (6–8 minggu).",
@@ -340,14 +394,16 @@
    "segmen": [
     "pp/c7"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "biopsi": {
    "hasil": "Tidak ditemukan lesi ekstraparu.",
    "kunci": true,
    "segmen": [
     "pp/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ct-toraks": {
    "hasil": "Tidak tersedia.",
@@ -365,7 +421,8 @@
    "segmen": [
     "tatalaksana/c1",
     "tatalaksana/c4"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "ev-pmo": {
    "nilai": "benar",
@@ -373,7 +430,8 @@
    "respons": "Suami bersedia menjadi PMO.",
    "segmen": [
     "formtb/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "ev-skrining-kontak": {
    "nilai": "benar",
@@ -381,7 +439,8 @@
    "respons": "Suami dan anak dijadwalkan diperiksa.",
    "segmen": [
     "pencegahan/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-dahak": {
    "nilai": "benar",
@@ -389,7 +448,8 @@
    "respons": "Jadwal dicatat di TB.01.",
    "segmen": [
     "edukasi/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-kontrol": {
    "nilai": "benar",
@@ -397,7 +457,8 @@
    "respons": "Kontrol 2 minggu lagi.",
    "segmen": [
     "edukasi/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "oat-kat2": {
    "nilai": "salah",
@@ -451,64 +512,77 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Penyakit TB dan cara penularannya"
+   "detail": "Penyakit TB dan cara penularannya",
+   "tingkat": "rekomendasi"
   },
   "peny-penularan": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "obat-cara": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Minum obat perut kosong, sekali minum, rutin; efek samping (urin merah normal)"
+   "detail": "Minum obat perut kosong, sekali minum, rutin; efek samping (urin merah normal)",
+   "tingkat": "rekomendasi"
   },
   "obat-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Putus OAT memicu kekambuhan dan resistansi."
   },
   "obat-efek-samping": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "cegah-etika-batuk": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Etika batuk, masker, ventilasi rumah; keluarga serumah diperiksa"
+   "detail": "Etika batuk, masker, ventilasi rumah; keluarga serumah diperiksa",
+   "tingkat": "kritis",
+   "alasan": "Etika batuk mencegah penularan ke keluarga."
   },
   "cegah-ventilasi": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "cegah-kontak": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kontak serumah perlu diskrining."
   },
   "gh-diet-gizi": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Nutrisi; suami berhenti merokok"
+   "detail": "Nutrisi; suami berhenti merokok",
+   "tingkat": "rekomendasi"
   },
   "gh-rokok": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kontrol-evaluasi": {
    "kunci": true,
@@ -516,14 +590,16 @@
     "edukasi/c5",
     "edukasi/c6"
    ],
-   "detail": "Evaluasi dahak akhir bulan 2, 5, 6 dan kontrol efek samping"
+   "detail": "Evaluasi dahak akhir bulan 2, 5, 6 dan kontrol efek samping",
+   "tingkat": "rekomendasi"
   },
   "kontrol-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c5",
     "edukasi/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "m-henti-sehat": {
    "nilai": "salah",
@@ -543,15 +619,18 @@
   "dd": [
    {
     "id": "bronkiektasis",
-    "alasan": "TCM MTB detected dan BTA positif; infiltrat apeks dengan kavitas."
+    "alasan": "TCM MTB detected dan BTA positif; infiltrat apeks dengan kavitas.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "asma",
-    "alasan": "Tanpa mengi dan riwayat asma."
+    "alasan": "Tanpa mengi dan riwayat asma.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "ca-paru",
-    "alasan": "Usia 25 tahun, TCM positif dengan gambaran infiltrat apeks; riwayat keluarga tidak menggantikan bukti mikrobiologis."
+    "alasan": "Usia 25 tahun, TCM positif dengan gambaran infiltrat apeks; riwayat keluarga tidak menggantikan bukti mikrobiologis.",
+    "tingkat": "kritis"
    }
   ],
   "penyerta": [],
@@ -599,7 +678,7 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Diagnosis slide 'status HIV tidak diketahui'; dalam simulasi tes HIV dikerjakan dan non-reaktif."
  ]

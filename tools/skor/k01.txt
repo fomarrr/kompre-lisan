@@ -1,0 +1,16 @@
+anamnesis en-haus | Polidipsia termasuk gejala klasik yang mengarahkan ke hiperglikemia.
+anamnesis en-poliuri | Poliuria termasuk gejala klasik hiperglikemia.
+anamnesis um-bb | Penurunan berat badan tanpa sebab termasuk gejala klasik.
+anamnesis nr-kesemutan | Kesemutan menyaring komplikasi neuropati.
+anamnesis rpk-dm | Riwayat keluarga adalah faktor risiko utama.
+pf ttv-td | Tekanan darah menyaring hipertensi penyerta.
+pf an-bbtb | IMT menentukan status gizi dan kebutuhan kalori.
+pf ek-kaki | Pemeriksaan kaki menyaring kaki diabetik.
+penunjang gdp | Gula darah puasa adalah kriteria diagnosis.
+penunjang hba1c | HbA1c menegakkan diagnosis dan menjadi target kontrol.
+penunjang lipid | Profil lipid menilai dislipidemia penyerta.
+edukasi peny-kronik | Pasien perlu paham penyakitnya kronik dan harus dikontrol seumur hidup.
+edukasi obat-efek-samping | Tanda hipoglikemia harus dikenali sejak awal terapi.
+tindakan metformin
+tindakan nf-gizi
+dd hipertensi

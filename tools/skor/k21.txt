@@ -1,0 +1,15 @@
+anamnesis gi-diare | Frekuensi dan sifat diare menentukan beratnya kehilangan cairan.
+anamnesis gi-muntah | Muntah menambah kehilangan cairan dan memengaruhi rehidrasi oral.
+anamnesis gu-volume | Jumlah kencing menilai derajat dehidrasi.
+anamnesis en-haus | Rasa haus termasuk tanda derajat dehidrasi WHO.
+anamnesis so-lingkungan | Sanitasi dan air minum adalah sumber infeksi.
+pf ku-dehidrasi | Status hidrasi menentukan rencana terapi cairan.
+pf kl-turgor | Turgor termasuk tanda derajat dehidrasi.
+pf an-bbtb | Berat badan menentukan jumlah cairan.
+penunjang elektrolit | Elektrolit menyaring gangguan natrium dan kalium.
+penunjang feses | Feses rutin mencari penyebab infeksi.
+edukasi obat-oralit | Oralit setiap diare mencegah dehidrasi berulang.
+edukasi gh-phbs | Cuci tangan dan air bersih mencegah diare berulang.
+tindakan cr-kaen3b
+tindakan zinc
+dd dehidrasi

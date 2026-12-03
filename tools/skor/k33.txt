@@ -1,0 +1,14 @@
+anamnesis ku-kronologi | Mekanisme dan waktu luka bakar menentukan risiko trauma inhalasi dan jadwal cairan.
+anamnesis im-dasar | Status imunisasi menentukan profilaksis tetanus.
+pf ku-airway | Jalan napas dinilai pertama untuk trauma inhalasi.
+pf lb-luas | Luas luka bakar menentukan kebutuhan resusitasi cairan.
+pf lb-derajat | Kedalaman luka bakar menentukan perawatan luka dan rujukan.
+penunjang dpl | Hematokrit menilai hemokonsentrasi.
+penunjang elektrolit | Elektrolit dipantau selama resusitasi cairan.
+edukasi rawat-luka-bakar | Keluarga harus tahu pertolongan pertama yang benar.
+edukasi bahaya-infeksi | Tanda infeksi luka harus dikenali.
+tindakan cr-rl
+tindakan iv-perifer
+tindakan pr-dinginkan
+tindakan morfin
+konsul sp-bplastik

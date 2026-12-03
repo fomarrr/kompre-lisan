@@ -1,0 +1,15 @@
+anamnesis ku-lokasi | Nyeri di kanan bawah adalah lokasi khas apendisitis.
+anamnesis ku-penjalaran | Nyeri berpindah dari ulu hati ke kanan bawah khas apendisitis.
+anamnesis um-nafsu | Anoreksia termasuk skor Alvarado.
+anamnesis og-haid | HPHT menyingkirkan kehamilan ektopik.
+pf ab-mcburney | Nyeri McBurney dan tanda Rovsing mendukung apendisitis.
+pf ab-palpasi | Defans muskular menilai peritonitis.
+pf ttv-suhu | Demam termasuk skor Alvarado.
+penunjang dpl | Leukositosis termasuk skor Alvarado.
+penunjang hcg | Tes kehamilan menyingkirkan kehamilan ektopik.
+edukasi peny-komplikasi | Apendiks bisa pecah bila operasi ditunda.
+edukasi rujuk-jangan-pulang | Pasien tidak boleh pulang walau nyeri berkurang.
+tindakan seftriakson
+tindakan nf-puasa
+konsul sp-bedah
+dd kehamilan-ektopik

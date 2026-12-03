@@ -30,7 +30,8 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-lemas": {
    "jawab": "Iya, lemas dan cepat capek terus, Dok."
@@ -40,28 +41,35 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Polidipsia termasuk gejala klasik yang mengarahkan ke hiperglikemia."
   },
   "en-poliuri": {
    "jawab": "Malam bisa bangun kencing tiga kali.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Poliuria termasuk gejala klasik hiperglikemia."
   },
   "en-lapar": {
    "jawab": "Makan juga cepat lapar lagi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-bb": {
    "jawab": "Turun sekitar lima kilo, padahal makan banyak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Penurunan berat badan tanpa sebab termasuk gejala klasik."
   },
   "nr-sakitkepala": {
    "jawab": "Kadang-kadang saja, Dok, kalau kurang tidur."
@@ -72,7 +80,9 @@
    "segmen": [
     "anamnesis/c2",
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kesemutan menyaring komplikasi neuropati."
   },
   "mt-buram": {
    "jawab": "Mata kadang agak buram.",
@@ -80,28 +90,32 @@
    "segmen": [
     "anamnesis/c2",
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gu-keputihan": {
    "jawab": "Gatal di kemaluan, Dok. Keputihan tidak banyak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "en-luka": {
    "jawab": "Belum pernah ada luka yang lama sembuh, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rs-sesak": {
    "jawab": "Tidak sesak, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-rawat": {
    "jawab": "Belum pernah dirawat, Dok.",
@@ -109,14 +123,16 @@
    "segmen": [
     "anamnesis/c3",
     "anamnesis/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-lemahsisi": {
    "jawab": "Tidak pernah, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-pelo": {
    "jawab": "Tidak pernah pelo atau mulut mencong, Dok."
@@ -126,7 +142,8 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kv-klaudikasio": {
    "jawab": "Tidak, Dok. Jalan jauh juga kuat.",
@@ -134,21 +151,24 @@
    "segmen": [
     "anamnesis/c4",
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gu-busa": {
    "jawab": "Kencing tidak berbusa.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "en-hipo": {
    "jawab": "Tidak pernah, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-makan": {
    "jawab": "Nasi saya banyak, Dok, teh manis tiga kali sehari.",
@@ -156,7 +176,8 @@
    "segmen": [
     "anamnesis/c7",
     "anamnesis/c11"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-olahraga": {
    "jawab": "Olahraga hampir tidak pernah.",
@@ -164,21 +185,24 @@
    "segmen": [
     "anamnesis/c7",
     "anamnesis/c11"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-ht": {
    "jawab": "Kata bidan tensi saya tinggi, tapi tidak minum obat.",
    "kunci": true,
    "segmen": [
     "anamnesis/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-dm": {
    "jawab": "Gula belum pernah dicek, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-menopause": {
    "jawab": "Sudah berhenti haid sejak umur 50, Dok."
@@ -188,21 +212,25 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-dm": {
    "jawab": "Ibu saya kencing manis, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c10"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Riwayat keluarga adalah faktor risiko utama."
   },
   "rpk-ht": {
    "jawab": "Bapak darah tinggi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-pekerjaan": {
    "jawab": "Ibu rumah tangga, Dok."
@@ -212,7 +240,8 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c11"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-biaya": {
    "jawab": "Pakai BPJS, Dok."
@@ -222,21 +251,24 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c11"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-alkohol": {
    "jawab": "Tidak minum alkohol.",
    "kunci": true,
    "segmen": [
     "anamnesis/c11"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-jamu": {
    "jawab": "Cuma jamu pegal linu kadang-kadang.",
    "kunci": true,
    "segmen": [
     "anamnesis/c12"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-rutin": {
    "jawab": "Tidak ada obat rutin, Dok.",
@@ -244,7 +276,8 @@
    "segmen": [
     "anamnesis/c8",
     "anamnesis/c12"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-alergi": {
    "jawab": "Alergi tidak ada."
@@ -256,40 +289,48 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-gcs": {
    "temuan": "Kompos mentis, GCS 15.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-td": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Tekanan darah menyaring hipertensi penyerta."
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "BB 78 kg, TB 155 cm, IMT 32,5 kg/m².",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "IMT menentukan status gizi dan kebutuhan kalori."
   },
   "an-lp": {
    "temuan": "Lingkar perut 96 cm.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-konj": {
    "temuan": "Konjungtiva tidak pucat."
@@ -299,47 +340,54 @@
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-lensa": {
    "temuan": "Lensa jernih.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lh-jvp": {
    "temuan": "JVP 5−2 cmH2O.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lh-tiroid": {
    "temuan": "Tiroid tidak membesar.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pr-auskultasi": {
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "jt-perkusi": {
    "temuan": "Batas jantung tidak melebar.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "jt-auskultasi": {
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ab-inspeksi": {
    "temuan": "Buncit, tidak ada striae lebar."
@@ -352,21 +400,25 @@
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ek-nadi": {
    "temuan": "Pulsasi dorsalis pedis teraba kuat.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ek-kaki": {
    "temuan": "Tidak ada luka, kalus, atau deformitas. Kuku baik.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pemeriksaan kaki menyaring kaki diabetik."
   },
   "ek-monofilamen": {
    "temuan": "Sensasi berkurang pada 3 dari 10 titik di kedua kaki.",
@@ -374,14 +426,16 @@
    "segmen": [
     "pf/c6",
     "pp/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ek-abi": {
    "temuan": "ABI 1,0 kanan dan kiri.",
    "kunci": true,
    "segmen": [
     "pp/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   }
  },
  "penunjang": {
@@ -390,7 +444,8 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hb-poct": {
    "hasil": "Hb 12,8 g/dL"
@@ -400,28 +455,34 @@
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gdp": {
    "hasil": "GDP 186 mg/dL",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Gula darah puasa adalah kriteria diagnosis."
   },
   "hba1c": {
    "hasil": "HbA1c 8,2%",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "HbA1c menegakkan diagnosis dan menjadi target kontrol."
   },
   "ttgo": {
    "hasil": "Glukosa puasa 186 mg/dL; 2 jam setelah beban 75 g 310 mg/dL.",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gd2pp": {
    "hasil": "GD 2 jam PP 290 mg/dL"
@@ -431,28 +492,33 @@
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hati": {
    "hasil": "SGOT 24 U/L; SGPT 30 U/L",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lipid": {
    "hasil": "Kolesterol total 232 mg/dL; LDL 154 mg/dL; HDL 38 mg/dL; TG 220 mg/dL",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Profil lipid menilai dislipidemia penyerta."
   },
   "urinalisis": {
    "hasil": "Glukosa urin +2, protein negatif, keton negatif; sedimen dalam batas normal.",
    "kunci": true,
    "segmen": [
     "pp/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "dipstik": {
    "hasil": "Glukosa +2, protein −, keton −, darah −, nitrit −, leukosit esterase −."
@@ -465,21 +531,24 @@
    "kunci": true,
    "segmen": [
     "pp/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tonometri": {
    "hasil": "TIO normal, 16 mmHg kanan dan kiri.",
    "kunci": true,
    "segmen": [
     "pp/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ekg": {
    "hasil": "Irama sinus 84 x/menit, tidak ada tanda iskemia.",
    "kunci": true,
    "segmen": [
     "pp/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "treadmill": {
    "hasil": "Tidak ada respons iskemik sampai beban target.",
@@ -490,7 +559,8 @@
    "kunci": true,
    "segmen": [
     "pp/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tiroid": {
    "hasil": "TSH 1,8 mIU/L; FT4 1,2 ng/dL (normal)."
@@ -503,14 +573,16 @@
    "segmen": [
     "tata-nonfarmako/c1",
     "tata-nonfarmako/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "nf-aktivitas": {
    "nilai": "benar",
    "alasan": "30–60 menit, 3–5 x/minggu, intensitas sedang (slide).",
    "segmen": [
     "tata-nonfarmako/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "metformin": {
    "nilai": "benar",
@@ -520,7 +592,8 @@
    "segmen": [
     "tata-farmako/c1",
     "tata-farmako/c6"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "glimepiride": {
    "nilai": "benar",
@@ -530,7 +603,8 @@
    "segmen": [
     "tata-farmako/c2",
     "tata-farmako/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "simvastatin": {
    "nilai": "benar",
@@ -539,7 +613,8 @@
    "alasan": "Dislipidemia (LDL 154, TG 220) pada DM; dosis sesuai slide.",
    "segmen": [
     "tata-farmako/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "acarbose": {
    "nilai": "netral",
@@ -618,71 +693,84 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Penyakit tidak bisa sembuh tetapi dapat dikontrol; pantau gula darah."
+   "detail": "Penyakit tidak bisa sembuh tetapi dapat dikontrol; pantau gula darah.",
+   "tingkat": "kritis",
+   "alasan": "Pasien perlu paham penyakitnya kronik dan harus dikontrol seumur hidup."
   },
   "peny-komplikasi": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Komplikasi makro- dan mikroangiopati (stroke, jantung, mata, ginjal, saraf)."
+   "detail": "Komplikasi makro- dan mikroangiopati (stroke, jantung, mata, ginjal, saraf).",
+   "tingkat": "rekomendasi"
   },
   "obat-efek-samping": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Gangguan lambung dan tanda hipoglikemia."
+   "detail": "Gangguan lambung dan tanda hipoglikemia.",
+   "tingkat": "kritis",
+   "alasan": "Tanda hipoglikemia harus dikenali sejak awal terapi."
   },
   "gh-serat": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gh-rendah-gula": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Hindari karbohidrat sederhana."
+   "detail": "Hindari karbohidrat sederhana.",
+   "tingkat": "rekomendasi"
   },
   "gh-rendah-lemak": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gh-olahraga": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "obat-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kontrol-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rawat-kaki": {
    "kunci": true,
    "segmen": [
     "edukasi/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "obat-cara": {
    "kunci": true,
    "segmen": [
     "edukasi/c7"
    ],
-   "detail": "Metformin bersama makan, sulfonilurea 15–30 menit sebelum makan."
+   "detail": "Metformin bersama makan, sulfonilurea 15–30 menit sebelum makan.",
+   "tingkat": "rekomendasi"
   },
   "m-henti-sehat": {
    "nilai": "salah",
@@ -706,25 +794,30 @@
   "dd": [
    {
     "id": "diabetes-insipidus",
-    "alasan": "Poliuria pada diabetes insipidus tanpa hiperglikemia; di sini GDP 186, HbA1c 8,2%, glukosuria +2."
+    "alasan": "Poliuria pada diabetes insipidus tanpa hiperglikemia; di sini GDP 186, HbA1c 8,2%, glukosuria +2.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "hipertiroid",
-    "alasan": "Tiroid tidak membesar, nadi 84, tidak tremor; BB justru berlebih (IMT 32,5)."
+    "alasan": "Tiroid tidak membesar, nadi 84, tidak tremor; BB justru berlebih (IMT 32,5).",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [
    {
     "id": "hipertensi",
-    "alasan": "Riwayat tensi tinggi tanpa obat dan TD 140/90; slide: tulis diagnosis lengkap (DM, HT, obesitas)."
+    "alasan": "Riwayat tensi tinggi tanpa obat dan TD 140/90; slide: tulis diagnosis lengkap (DM, HT, obesitas).",
+    "tingkat": "kritis"
    },
    {
     "id": "obesitas",
-    "alasan": "IMT 32,5 kg/m² dan lingkar perut 96 cm."
+    "alasan": "IMT 32,5 kg/m² dan lingkar perut 96 cm.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "dislipidemia",
-    "alasan": "LDL 154, HDL 38, TG 220; menjadi dasar simvastatin."
+    "alasan": "LDL 154, HDL 38, TG 220; menjadi dasar simvastatin.",
+    "tingkat": "rekomendasi"
    }
   ],
   "pengecoh": {
@@ -792,7 +885,7 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Algoritme di slide bertahun 2015.",
   "Tabel tulisan tangan menulis target HbA1c < 6,5%, berbeda dari tabel sasaran (< 7%).",

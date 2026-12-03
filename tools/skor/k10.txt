@@ -1,0 +1,13 @@
+anamnesis gu-keputihan | Sifat keputihan membedakan penyebab infeksi vagina.
+anamnesis kl-gatal | Gatal hebat khas kandidiasis.
+anamnesis kb-seks | Perilaku seksual menentukan risiko IMS.
+anamnesis og-haid | HPHT menentukan usia kehamilan.
+pf gn-inspekulo | Inspekulo menunjukkan duh putih bergumpal.
+pf gn-eksterna | Vulva eritem dan edema mendukung kandidiasis.
+pf ttv-td | TD menyaring hipertensi dalam kehamilan.
+penunjang sediaan-basah | KOH menunjukkan pseudohifa sebagai bukti kandidiasis.
+penunjang ph-vagina | pH normal membedakan kandidiasis dari vaginosis bakterial.
+edukasi gh-pakaian | Pakaian ketat dan lembap adalah faktor predisposisi.
+tindakan klotrimazol-vag
+tindakan ev-vct
+dd vaginosis-bakteri

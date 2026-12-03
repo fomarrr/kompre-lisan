@@ -1,0 +1,15 @@
+anamnesis kv-ortopnea | Ortopnea adalah gejala khas gagal jantung kiri.
+anamnesis kv-pnd | Paroxysmal nocturnal dyspnea mendukung gagal jantung.
+anamnesis kv-edema | Edema tungkai menandakan kongesti sistemik.
+anamnesis kv-sesakaktivitas | Sesak saat aktivitas menentukan kelas fungsional NYHA.
+pf lh-jvp | JVP meningkat adalah tanda kongesti.
+pf pr-auskultasi | Ronki basah menunjukkan bendungan paru.
+pf ttv-td | TD menilai hipertensi sebagai penyebab.
+penunjang ekg | EKG menunjukkan LVH dan menyaring iskemia atau aritmia.
+penunjang cxr | Foto toraks menilai kardiomegali dan bendungan paru.
+edukasi obat-rutin | Kepatuhan obat mencegah dekompensasi.
+edukasi bahaya-sesak | Sesak yang memberat menandakan dekompensasi dan perlu ke IGD.
+tindakan furosemid
+tindakan kaptopril
+tindakan bisoprolol
+dd pjh

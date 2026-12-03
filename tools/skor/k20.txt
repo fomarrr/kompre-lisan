@@ -1,0 +1,11 @@
+anamnesis tk-asi | Cara dan kecukupan minum menentukan masalah utama bayi celah.
+anamnesis og-anc | Riwayat kehamilan menyaring faktor risiko kelainan bawaan.
+anamnesis rpk-serupa | Riwayat keluarga serupa adalah faktor risiko celah.
+pf kp-mulut | Pemeriksaan mulut menentukan jenis dan luas celah.
+pf kp-wajah | Wajah menilai kelainan kraniofasial lain.
+penunjang oae | OAE menyaring gangguan dengar yang sering menyertai celah langit-langit.
+edukasi rawat-dot | Teknik memberi minum yang benar mencegah tersedak dan gagal tumbuh.
+edukasi peny-tindakan | Keluarga perlu paham jadwal operasi bertahap.
+tindakan nb-teknik
+tindakan nb-haberman
+konsul sp-bplastik

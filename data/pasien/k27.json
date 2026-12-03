@@ -21,91 +21,108 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Nyeri kepala progresif mengarah ke lesi intrakranial."
   },
   "ps-tidur": {
    "jawab": "Sakit kepala sejak 3 bulan, suka melamun. Seminggu tidak bisa tidur, mondar-mandir, teriak, seperti bicara dengan orang. Dua hari meracau, demam. Kaki-tangan kiri lemah sejak kemarin. Tidak kejang, tidak jatuh.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ps-halusinasi": {
    "jawab": "Sakit kepala sejak 3 bulan, suka melamun. Seminggu tidak bisa tidur, mondar-mandir, teriak, seperti bicara dengan orang. Dua hari meracau, demam. Kaki-tangan kiri lemah sejak kemarin. Tidak kejang, tidak jatuh.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-kejang": {
    "jawab": "Sakit kepala sejak 3 bulan, suka melamun. Seminggu tidak bisa tidur, mondar-mandir, teriak, seperti bicara dengan orang. Dua hari meracau, demam. Kaki-tangan kiri lemah sejak kemarin. Tidak kejang, tidak jatuh.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kejang menandakan lesi fokal di otak."
   },
   "rs-batuk": {
    "jawab": "Batuk 2 bulan, berat badan turun, keringat malam. Kadang diare.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-bb": {
    "jawab": "Batuk 2 bulan, berat badan turun, keringat malam. Kadang diare.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-keringat": {
    "jawab": "Batuk 2 bulan, berat badan turun, keringat malam. Kadang diare.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-diare": {
    "jawab": "Batuk 2 bulan, berat badan turun, keringat malam. Kadang diare.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-tb": {
    "jawab": "Belum pernah. Tidak ada penyakit tersebut. Keluarga tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-serupa": {
    "jawab": "Belum pernah. Tidak ada penyakit tersebut. Keluarga tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-pekerjaan": {
    "jawab": "Sopir. Dulu pakai ganja, berhenti 5 tahun lalu, tidak pernah suntik. Sering berhubungan dengan mantan pacar dan pekerja seks. Ada kucing di rumah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-narkoba": {
    "jawab": "Sopir. Dulu pakai ganja, berhenti 5 tahun lalu, tidak pernah suntik. Sering berhubungan dengan mantan pacar dan pekerja seks. Ada kucing di rumah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Penggunaan jarum suntik adalah jalur penularan HIV."
   },
   "kb-seks": {
    "jawab": "Sopir. Dulu pakai ganja, berhenti 5 tahun lalu, tidak pernah suntik. Sering berhubungan dengan mantan pacar dan pekerja seks. Ada kucing di rumah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Perilaku berisiko mengarah ke HIV yang mendasari infeksi oportunistik."
   },
   "kb-alkohol": {
    "jawab": "Tidak, Dok."
@@ -117,7 +134,9 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "GCS 8 menentukan kegawatan jalan napas."
   },
   "ku-airway": {
    "temuan": "Ada suara mengorok, lendir di mulut; napas spontan 20 x/menit, SpO2 93%."
@@ -126,115 +145,134 @@
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-pupil": {
    "temuan": "Pupil isokor, refleks cahaya +, konjungtiva anemis. Kaku kuduk positif.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-konj": {
    "temuan": "Pupil isokor, refleks cahaya +, konjungtiva anemis. Kaku kuduk positif.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-rangsang": {
    "temuan": "Pupil isokor, refleks cahaya +, konjungtiva anemis. Kaku kuduk positif.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Tanda rangsang meningeal membedakan meningitis dari lesi fokal."
   },
   "jt-auskultasi": {
    "temuan": "Jantung, paru, abdomen normal; kandidiasis oral; akral hangat, CRT < 2 detik.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pr-auskultasi": {
    "temuan": "Jantung, paru, abdomen normal; kandidiasis oral; akral hangat, CRT < 2 detik.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ab-palpasi": {
    "temuan": "Jantung, paru, abdomen normal; kandidiasis oral; akral hangat, CRT < 2 detik.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kp-mulut": {
    "temuan": "Jantung, paru, abdomen normal; kandidiasis oral; akral hangat, CRT < 2 detik.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-gcs": {
    "temuan": "Saat ini tidak dapat dinilai karena penurunan kesadaran; sebelumnya halusinasi auditorik dan perilaku kacau (dari keluarga).",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-kranial": {
    "temuan": "Nervus kranial normal. Refleks fisiologis meningkat, Babinski +, hipertonus kiri, klonus −. Motorik 5555/4444 (kanan/kiri). Laseque dan Kernig −.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-motorik": {
    "temuan": "Nervus kranial normal. Refleks fisiologis meningkat, Babinski +, hipertonus kiri, klonus −. Motorik 5555/4444 (kanan/kiri). Laseque dan Kernig −.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Defisit motorik fokal mendukung lesi desak ruang."
   },
   "nr-refleks": {
    "temuan": "Nervus kranial normal. Refleks fisiologis meningkat, Babinski +, hipertonus kiri, klonus −. Motorik 5555/4444 (kanan/kiri). Laseque dan Kernig −.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-patologis": {
    "temuan": "Nervus kranial normal. Refleks fisiologis meningkat, Babinski +, hipertonus kiri, klonus −. Motorik 5555/4444 (kanan/kiri). Laseque dan Kernig −.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   }
  },
  "penunjang": {
@@ -243,56 +281,66 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "led": {
    "hasil": "Hb 10,8; leukosit 12.600; LED 58; GDS 112; Na 134; K 3,8",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gds": {
    "hasil": "Hb 10,8; leukosit 12.600; LED 58; GDS 112; Na 134; K 3,8",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "elektrolit": {
    "hasil": "Hb 10,8; leukosit 12.600; LED 58; GDS 112; Na 134; K 3,8",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hiv": {
    "hasil": "HIV reaktif (3 metode); CD4 45 sel/µL",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Tes HIV menemukan penyebab imunodefisiensi."
   },
   "cd4": {
    "hasil": "HIV reaktif (3 metode); CD4 45 sel/µL",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "CD4 rendah mendukung infeksi oportunistik SSP."
   },
   "cxr": {
    "hasil": "Infiltrat apeks kanan; GeneXpert MTB detected, rifampicin resistance not detected.",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "tcm": {
    "hasil": "Infiltrat apeks kanan; GeneXpert MTB detected, rifampicin resistance not detected.",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ct-kepala-kontras": {
    "hasil": "Lesi multipel ring enhancement di ganglia basal kanan dan frontal dengan edema vasogenik; tanpa herniasi (lihat gambar).",
@@ -304,21 +352,26 @@
     {
      "src": "img/k27/p452.jpg"
     }
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "CT kontras menunjukkan lesi ring enhancement."
   },
   "lcs": {
    "hasil": "Tekanan normal, jernih, sel 4/µL, protein dan glukosa normal, tinta India negatif.",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "toxo-igg": {
    "hasil": "IgG positif tinggi",
    "kunci": true,
    "segmen": [
     "pp/c6"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "IgG toksoplasma positif mendukung ensefalitis toksoplasma."
   },
   "crag": {
    "hasil": "Negatif"
@@ -331,7 +384,8 @@
   "ps-miringkiri": {
    "nilai": "benar",
    "alasan": "GCS 8 dengan lendir: amankan jalan napas sebelum yang lain.",
-   "respons": "Suara mengorok hilang."
+   "respons": "Suara mengorok hilang.",
+   "tingkat": "kritis"
   },
   "o2-nk": {
    "nilai": "benar",
@@ -339,12 +393,14 @@
    "respons": "SpO2 naik ke 98%.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "cr-nacl": {
    "nilai": "benar",
    "alasan": "Akses vena, cairan isotonik rumatan.",
-   "respons": "IV line terpasang."
+   "respons": "IV line terpasang.",
+   "tingkat": "rekomendasi"
   },
   "parasetamol": {
    "nilai": "benar",
@@ -352,7 +408,8 @@
    "respons": "Suhu turun ke 38,3 °C.",
    "segmen": [
     "tatalaksana/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pirimetamin": {
    "nilai": "benar",
@@ -361,7 +418,8 @@
    "respons": "Diberikan lewat NGT.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "klindamisin": {
    "nilai": "benar",
@@ -370,7 +428,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "leukovorin": {
    "nilai": "benar",
@@ -379,7 +438,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "deksametason": {
    "nilai": "benar",
@@ -387,7 +447,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "arv-tle": {
    "nilai": "salah",
@@ -437,19 +498,22 @@
   "jn-suction": {
    "nilai": "benar",
    "alasan": "Ada suara mengorok dan lendir di mulut: suction untuk membebaskan jalan napas (slide).",
-   "respons": "Lendir disedot, suara mengorok berkurang."
+   "respons": "Lendir disedot, suara mengorok berkurang.",
+   "tingkat": "kritis"
   },
   "jn-manuver": {
    "nilai": "benar",
    "alasan": "Head tilt–chin lift pada pasien GCS 8 dengan suara mengorok (slide).",
-   "respons": "Jalan napas lebih bebas."
+   "respons": "Jalan napas lebih bebas.",
+   "tingkat": "rekomendasi"
   }
  },
  "konsul": {
   "sp-pd": {
    "nilai": "benar",
    "urgensi": "cito",
-   "alasan": "Nonfarmakologis: rawat inap (slide)."
+   "alasan": "Nonfarmakologis: rawat inap (slide).",
+   "tingkat": "rekomendasi"
   },
   "sp-jiwa": {
    "nilai": "salah",
@@ -458,7 +522,8 @@
   "sp-saraf": {
    "nilai": "benar",
    "urgensi": "cito",
-   "alasan": "Lesi intrakranial dengan penurunan kesadaran: konsultasi neurologi (slide)."
+   "alasan": "Lesi intrakranial dengan penurunan kesadaran: konsultasi neurologi (slide).",
+   "tingkat": "kritis"
   }
  },
  "edukasi": {
@@ -467,45 +532,54 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Jelaskan penyakit dan perlunya rawat inap"
+   "detail": "Jelaskan penyakit dan perlunya rawat inap",
+   "tingkat": "rekomendasi"
   },
   "peny-rawat": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pasien perlu rawat inap untuk terapi intensif."
   },
   "obat-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Kepatuhan obat toksoplasma, ARV, dan OAT"
+   "detail": "Kepatuhan obat toksoplasma, ARV, dan OAT",
+   "tingkat": "rekomendasi"
   },
   "obat-jangan-henti": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "cegah-rahasia": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Konseling HIV, kerahasiaan, pemeriksaan pasangan, kondom"
+   "detail": "Konseling HIV, kerahasiaan, pemeriksaan pasangan, kondom",
+   "tingkat": "rekomendasi"
   },
   "cegah-pasangan": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pasangan berisiko dan perlu tes HIV."
   },
   "cegah-kondom": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "m-gaib": {
    "nilai": "salah",
@@ -555,7 +629,7 @@
     },
     {
      "ke": "aspirasi",
-     "menit": 20,
+     "aksi": 10,
      "tanpa": [
       "ps-miringkiri"
      ]
@@ -607,29 +681,35 @@
   "dd": [
    {
     "id": "meningitis-kriptokokus",
-    "alasan": "Tinta India dan CrAg negatif; CT lesi fokal ring enhancement."
+    "alasan": "Tinta India dan CrAg negatif; CT lesi fokal ring enhancement.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "tb-meningitis",
-    "alasan": "CSS normal (meningitis TB: protein naik, glukosa turun, MN)."
+    "alasan": "CSS normal (meningitis TB: protein naik, glukosa turun, MN).",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "ensefalitis",
-    "alasan": "Lesi multipel ring enhancement dengan IgG toksoplasma positif dan CD4 45."
+    "alasan": "Lesi multipel ring enhancement dengan IgG toksoplasma positif dan CD4 45.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "meningitis",
-    "alasan": "CSS jernih dengan sel 4/µL dan glukosa normal."
+    "alasan": "CSS jernih dengan sel 4/µL dan glukosa normal.",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [
    {
     "id": "hiv",
-    "alasan": "HIV reaktif 3 metode, CD4 45 sel/µL."
+    "alasan": "HIV reaktif 3 metode, CD4 45 sel/µL.",
+    "tingkat": "kritis"
    },
    {
     "id": "tb-paru",
-    "alasan": "Batuk 2 bulan, infiltrat apeks kanan, GeneXpert MTB detected."
+    "alasan": "Batuk 2 bulan, infiltrat apeks kanan, GeneXpert MTB detected.",
+    "tingkat": "rekomendasi"
    }
   ],
   "pengecoh": {
@@ -651,13 +731,13 @@
    "operasi": "Lesi ring enhancement ditangani terapi toksoplasma empiris; biopsi atau operasi hanya bila tidak respons."
   }
  },
- "targetWaktu": [
+ "targetUrutan": [
   {
    "id": "t-airway",
-   "label": "Amankan jalan napas ≤ 5 menit",
+   "label": "Posisi miring kiri sebagai tindakan pertama",
    "jenis": "tindakan",
    "ref": "ps-miringkiri",
-   "menit": 5
+   "dalam": 1
   }
  ],
  "catatan": [

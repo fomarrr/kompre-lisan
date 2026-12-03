@@ -29,7 +29,9 @@
    "segmen": [
     "anamnesis/c1",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Ortopnea adalah gejala khas gagal jantung kiri."
   },
   "kv-pnd": {
    "jawab": "Sering, Dok. Makanya susah tidur, tiba-tiba bangun megap-megap, harus duduk dulu.",
@@ -37,7 +39,9 @@
    "segmen": [
     "anamnesis/c1",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Paroxysmal nocturnal dyspnea mendukung gagal jantung."
   },
   "rs-batuk": {
    "jawab": "Ada, batuk kering kalau malam.",
@@ -45,14 +49,16 @@
    "segmen": [
     "anamnesis/c1",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kv-nyeridada": {
    "jawab": "Tidak pernah, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kv-edema": {
    "jawab": "Iya, sore hari pergelangan kaki bengkak.",
@@ -60,84 +66,98 @@
    "segmen": [
     "anamnesis/c1",
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Edema tungkai menandakan kongesti sistemik."
   },
   "kv-sesakaktivitas": {
    "jawab": "Jalan ke warung depan, sekitar 50 meter, sudah ngos-ngosan. Kalau duduk diam enak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Sesak saat aktivitas menentukan kelas fungsional NYHA."
   },
   "mt-buram": {
    "jawab": "Tidak, Dok. Penglihatan biasa saja.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-sakitkepala": {
    "jawab": "Kadang pusing di tengkuk, tidak hebat.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gu-frekuensi": {
    "jawab": "Biasa, Dok. Malam bangun kencing 2 kali.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-dm": {
    "jawab": "Belum pernah, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-asma": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-tb": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-rokok": {
    "jawab": "Tidak, tapi suami merokok di rumah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-makan": {
    "jawab": "Suka ikan asin dan kerupuk, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-olahraga": {
    "jawab": "Malas, Dok. Capek terus.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-pekerjaan": {
    "jawab": "Ibu rumah tangga, kadang jualan kue.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-rutin": {
    "jawab": "Amlodipin, captopril, dan obat kencing. Sering lupa, Dok, apalagi kalau merasa enak."
@@ -157,94 +177,111 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "TD menilai hipertensi sebagai penyebab."
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Tampak sakit ringan. TD 140/90 mmHg, nadi 88 x/menit reguler, napas 20 x/menit, suhu 36,7 °C.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "TB 160 cm, BB 70 kg, IMT 27,34 kg/m².",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lh-jvp": {
    "temuan": "JVP 5 + 2 cmH2O.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "JVP meningkat adalah tanda kongesti."
   },
   "jt-perkusi": {
    "temuan": "Iktus kordis tidak terlihat dan tidak teraba. Batas kanan ICS IV linea parasternal dekstra, batas kiri ICS VI linea aksilaris sinistra, batas atas ICS II linea parasternal sinistra. BJ I–II murni reguler, murmur (−), gallop (−).",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pr-auskultasi": {
    "temuan": "Auskultasi normal.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Ronki basah menunjukkan bendungan paru."
   },
   "mt-visus": {
    "temuan": "Visus 6/6 ODS. Funduskopi tidak tampak retinopati.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-funduskopi": {
    "temuan": "Visus 6/6 ODS. Funduskopi tidak tampak retinopati.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pg-cva": {
    "temuan": "Ballotement negatif, nyeri ketok CVA negatif kanan-kiri.",
    "kunci": true,
    "segmen": [
     "pf/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pg-vertebra": {
    "temuan": "Nyeri tekan otot paravertebral lumbal. Gerak aktif-pasif terbatas karena nyeri ringan. SLR negatif kanan-kiri. Sensorik dan motorik tungkai normal.",
    "kunci": true,
    "segmen": [
     "pf/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ek-edema": {
    "temuan": "Edema pitting pretibial ringan kedua tungkai. Akral hangat."
@@ -259,14 +296,16 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lipid": {
    "hasil": "Kolesterol total 196; LDL 118; HDL 46; TG 140",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ginjal": {
    "hasil": "Ureum 32; kreatinin 1,0; eGFR 64",
@@ -274,7 +313,8 @@
    "segmen": [
     "pp/c3",
     "pp/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "elektrolit": {
    "hasil": "Na 138; K 4,0; Cl 101",
@@ -282,7 +322,8 @@
    "segmen": [
     "pp/c3",
     "pp/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gds": {
    "hasil": "GDS 118 mg/dL",
@@ -290,21 +331,25 @@
    "segmen": [
     "pp/c4",
     "pp/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hba1c": {
    "hasil": "HbA1c 5,6%",
    "kunci": true,
    "segmen": [
     "pp/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ekg": {
    "hasil": "Irama sinus 88 x/menit, LVH (kriteria voltase), tidak ada gelombang Q patologis atau tanda iskemia akut.",
    "kunci": true,
    "segmen": [
     "pp/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "EKG menunjukkan LVH dan menyaring iskemia atau aritmia."
   },
   "emg": {
    "hasil": "Tidak tampak radikulopati atau neuropati.",
@@ -312,21 +357,25 @@
    "segmen": [
     "pp/c6"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "cxr": {
    "hasil": "Kardiomegali (CTR 60%), tidak tampak edema paru; sefalisasi ringan.",
    "kunci": true,
    "segmen": [
     "pp/c7"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Foto toraks menilai kardiomegali dan bendungan paru."
   },
   "ntprobnp": {
    "hasil": "NT-proBNP 1.250 pg/mL (batas 125)",
    "kunci": true,
    "segmen": [
     "pp/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "urinalisis": {
    "hasil": "Protein negatif, eritrosit 0–1/LPB, leukosit 1–2/LPB"
@@ -354,7 +403,8 @@
    "respons": "Resep dibuat.",
    "segmen": [
     "tata-chf/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "bisoprolol": {
    "nilai": "benar",
@@ -363,7 +413,8 @@
    "respons": "Resep dibuat.",
    "segmen": [
     "tata-chf/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "furosemid": {
    "nilai": "benar",
@@ -372,7 +423,8 @@
    "respons": "Resep dibuat.",
    "segmen": [
     "tata-chf/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "spironolakton": {
    "nilai": "benar",
@@ -381,7 +433,8 @@
    "respons": "Resep dibuat.",
    "segmen": [
     "tata-chf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nf-rendahgaram": {
    "nilai": "benar",
@@ -389,7 +442,8 @@
    "respons": "Pasien diberi contoh menu rendah garam.",
    "segmen": [
     "tata-chf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-bb": {
    "nilai": "benar",
@@ -397,7 +451,8 @@
    "respons": "Pasien diberi buku catatan BB harian.",
    "segmen": [
     "tata-chf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nf-postur": {
    "nilai": "benar",
@@ -405,7 +460,8 @@
    "respons": "Pasien diajari posisi duduk dan cara mengangkat.",
    "segmen": [
     "tata-komorbid/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ramipril": {
    "nilai": "salah",
@@ -470,52 +526,62 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Penyakit kronik: obat harus selalu diminum, rajin kontrol"
+   "detail": "Penyakit kronik: obat harus selalu diminum, rajin kontrol",
+   "tingkat": "rekomendasi"
   },
   "obat-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kepatuhan obat mencegah dekompensasi."
   },
   "kontrol-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gh-rendah-garam": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Diet, olahraga, berhenti merokok"
+   "detail": "Diet, olahraga, berhenti merokok",
+   "tingkat": "rekomendasi"
   },
   "gh-olahraga": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gh-rokok": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "peny-komplikasi": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Komplikasi hipertensi: otak, mata, jantung, ginjal"
+   "detail": "Komplikasi hipertensi: otak, mata, jantung, ginjal",
+   "tingkat": "rekomendasi"
   },
   "bahaya-sesak": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Kembali ke dokter bila sesak, batuk malam, makin mudah lelah, atau nyeri kepala hebat"
+   "detail": "Kembali ke dokter bila sesak, batuk malam, makin mudah lelah, atau nyeri kepala hebat",
+   "tingkat": "kritis",
+   "alasan": "Sesak yang memberat menandakan dekompensasi dan perlu ke IGD."
   },
   "m-minum-banyak": {
    "nilai": "salah",
@@ -539,17 +605,20 @@
   "dd": [
    {
     "id": "urolitiasis",
-    "alasan": "DD nyeri pinggang di slide: nyeri ketok CVA negatif, tanpa kolik atau hematuria; nyeri berkaitan gerak dan angkat beban."
+    "alasan": "DD nyeri pinggang di slide: nyeri ketok CVA negatif, tanpa kolik atau hematuria; nyeri berkaitan gerak dan angkat beban.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "ckd",
-    "alasan": "DD nyeri pinggang di slide: ballotement negatif, kreatinin 1,0, protein urin negatif."
+    "alasan": "DD nyeri pinggang di slide: ballotement negatif, kreatinin 1,0, protein urin negatif.",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [
    {
     "id": "pjh",
-    "alasan": "Etiologi: hipertensi lama tidak terkontrol dengan LVH di EKG dan hipertrofi konsentrik (CHF ec HHD, slide)."
+    "alasan": "Etiologi: hipertensi lama tidak terkontrol dengan LVH di EKG dan hipertrofi konsentrik (CHF ec HHD, slide).",
+    "tingkat": "kritis"
    }
   ],
   "pengecoh": {
@@ -598,7 +667,7 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Slide menulis Na diklofenak 2 x 25 mg untuk nyeri pinggang; di Mode Pasien dinilai berbahaya karena NSAID memperberat gagal jantung.",
   "Resep slide memakai ramipril, sedangkan rencana terapi menulis captopril.",

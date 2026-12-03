@@ -21,77 +21,92 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-perdarahan": {
    "jawab": "Sejak subuh, Dok, sudah 4 kali ganti pembalut, penuh semua.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Jumlah perdarahan menentukan kegawatan."
   },
   "og-jaringan": {
    "jawab": "Tadi keluar gumpalan seperti daging, Dok. Tidak ada gelembung.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Keluarnya jaringan membedakan jenis abortus."
   },
   "gi-nyeriperut": {
    "jawab": "Mulas-mulas hebat di perut bawah, hilang timbul.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-demam": {
    "jawab": "Badan terasa meriang sejak semalam. Tidak jatuh, tidak dipijat. Perut rasanya sama.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Demam menandakan infeksi pada abortus."
   },
   "ms-trauma": {
    "jawab": "Badan terasa meriang sejak semalam. Tidak jatuh, tidak dipijat. Perut rasanya sama.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-haid": {
    "jawab": "Haid terakhir sekitar 12 minggu lalu. Tes pack positif, belum sempat USG.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "HPHT menentukan usia kehamilan."
   },
   "og-hamil": {
    "jawab": "Haid terakhir sekitar 12 minggu lalu. Tes pack positif, belum sempat USG.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-paritas": {
    "jawab": "Dua tahun lalu keguguran umur 2 bulan, dikuret. Tidak minum obat atau jamu. Tidak ada kelainan darah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-jamu": {
    "jawab": "Dua tahun lalu keguguran umur 2 bulan, dikuret. Tidak minum obat atau jamu. Tidak ada kelainan darah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-rokok": {
    "jawab": "Tidak ada, Dok. Suami merokok di rumah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gu-keputihan": {
    "jawab": "Tidak ada."
@@ -104,7 +119,8 @@
    "segmen": [
     "anamnesis/c1",
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-breathing": {
    "temuan": "Jalan napas bebas, napas spontan, nadi kuat, sadar penuh: ABCDE aman.",
@@ -112,7 +128,8 @@
    "segmen": [
     "anamnesis/c1",
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-circulation": {
    "temuan": "Jalan napas bebas, napas spontan, nadi kuat, sadar penuh: ABCDE aman.",
@@ -120,86 +137,101 @@
    "segmen": [
     "anamnesis/c1",
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-td": {
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "TD menilai syok hemoragik."
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Takikardia adalah tanda awal syok."
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-konj": {
    "temuan": "Konjungtiva pucat, sklera anikterik.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-sklera": {
    "temuan": "Konjungtiva pucat, sklera anikterik.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Dalam batas normal, perut sedikit membuncit.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ek-akral": {
    "temuan": "Akral hangat, CRT < 2 detik.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-tfu": {
    "temuan": "Fundus teraba 2 jari di atas simfisis, sesuai ± 12 minggu.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-leopold": {
    "temuan": "Leopold belum dapat dinilai (uterus masih di bawah pusat). DJJ dengan Doppler tidak terdengar.",
    "kunci": true,
    "segmen": [
     "pf/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-djj": {
    "temuan": "Leopold belum dapat dinilai (uterus masih di bawah pusat). DJJ dengan Doppler tidak terdengar.",
    "kunci": true,
    "segmen": [
     "pf/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gn-eksterna": {
    "temuan": "Darah segar mengalir, sedikit berbau. Tampak jaringan di ostium.",
@@ -211,21 +243,26 @@
     {
      "src": "img/k09/p141.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gn-inspekulo": {
    "temuan": "Ostium serviks terbuka, tampak jaringan konsepsi sebagian keluar. Nyeri goyang porsio tidak ada, adneksa tidak teraba massa.",
    "kunci": true,
    "segmen": [
     "pf/c9"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Inspekulo menunjukkan ostium terbuka dengan jaringan."
   },
   "ob-vt": {
    "temuan": "Ostium serviks terbuka, tampak jaringan konsepsi sebagian keluar. Nyeri goyang porsio tidak ada, adneksa tidak teraba massa.",
    "kunci": true,
    "segmen": [
     "pf/c9"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pemeriksaan dalam menilai pembukaan serviks dan sisa jaringan."
   },
   "ab-palpasi": {
    "temuan": "Nyeri tekan suprapubik ringan, tidak ada defans muskular."
@@ -237,28 +274,34 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Hb menilai perdarahan dan leukosit menilai infeksi."
   },
   "goldar": {
    "hasil": "Hb 9,2; leukosit 16.400; trombosit 210.000; golongan darah B rhesus positif",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hcg": {
    "hasil": "Positif",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "usg-obs": {
    "hasil": "Kavum uteri berisi sisa jaringan heterogen, tidak tampak kantong gestasi utuh atau janin. Tidak ada cairan bebas di kavum Douglas. Tidak ada gambaran badai salju.",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "USG memastikan sisa konsepsi di kavum uteri."
   },
   "kulturdarah": {
    "hasil": "Kultur menunggu; PT/APTT normal",
@@ -266,7 +309,8 @@
    "segmen": [
     "pp/c4"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "hemostasis": {
    "hasil": "Kultur menunggu; PT/APTT normal",
@@ -274,7 +318,8 @@
    "segmen": [
     "pp/c4"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "ct-abd": {
    "hasil": "Tidak tersedia di klinik.",
@@ -291,7 +336,8 @@
    "respons": "IV line terpasang, RL tetes rumatan.",
    "segmen": [
     "syok/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "ampisilin": {
    "nilai": "benar",
@@ -300,7 +346,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "syok/c4"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "gentamisin": {
    "nilai": "benar",
@@ -309,7 +356,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "syok/c4"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "metronidazol": {
    "nilai": "benar",
@@ -318,7 +366,8 @@
    "respons": "Diberikan.",
    "segmen": [
     "syok/c4"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "mon-ttv": {
    "nilai": "benar",
@@ -326,7 +375,8 @@
    "respons": "TTV dicatat tiap 15 menit.",
    "segmen": [
     "syok/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ps-hangat": {
    "nilai": "benar",
@@ -334,7 +384,8 @@
    "respons": "Pasien dibaringkan dan diselimuti.",
    "segmen": [
     "syok/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pr-kuret": {
    "nilai": "berbahaya",
@@ -391,7 +442,8 @@
   "sp-og": {
    "nilai": "benar",
    "urgensi": "cito",
-   "alasan": "Abortus inkomplit dengan penyulit demam dan bau: rujuk setelah stabil untuk AVM/kuret (slide)."
+   "alasan": "Abortus inkomplit dengan penyulit demam dan bau: rujuk setelah stabil untuk AVM/kuret (slide).",
+   "tingkat": "kritis"
   }
  },
  "edukasi": {
@@ -400,45 +452,54 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Jelaskan diagnosis serta perlunya rujukan dan tindakan"
+   "detail": "Jelaskan diagnosis serta perlunya rujukan dan tindakan",
+   "tingkat": "rekomendasi"
   },
   "rujuk-perlu": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pasien perlu dirujuk untuk evakuasi sisa konsepsi."
   },
   "peny-tindakan": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "bahaya-perdarahan": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Tanda bahaya: perdarahan banyak, demam, nyeri hebat, cairan berbau"
+   "detail": "Tanda bahaya: perdarahan banyak, demam, nyeri hebat, cairan berbau",
+   "tingkat": "kritis",
+   "alasan": "Perdarahan banyak harus segera ditangani."
   },
   "bahaya-infeksi": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "peny-emosional": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Dukungan emosional, kontrasepsi, perencanaan kehamilan berikutnya"
+   "detail": "Dukungan emosional, kontrasepsi, perencanaan kehamilan berikutnya",
+   "tingkat": "rekomendasi"
   },
   "rawat-kb": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "m-makanan-penyebab": {
    "nilai": "salah",
@@ -482,7 +543,7 @@
     },
     {
      "ke": "syok",
-     "menit": 60,
+     "aksi": 30,
      "tanpa": [
       "iv-perifer"
      ]
@@ -523,7 +584,7 @@
     },
     {
      "ke": "syok",
-     "menit": 60,
+     "aksi": 30,
      "tanpa": [
       "iv-perifer"
      ]
@@ -562,15 +623,18 @@
   "dd": [
    {
     "id": "abortus-komplit",
-    "alasan": "Masih ada jaringan di ostium dan sisa di kavum uteri (USG), perdarahan banyak."
+    "alasan": "Masih ada jaringan di ostium dan sisa di kavum uteri (USG), perdarahan banyak.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "mola",
-    "alasan": "Tidak ada jaringan seperti anggur, uterus sesuai usia hamil, USG tanpa badai salju."
+    "alasan": "Tidak ada jaringan seperti anggur, uterus sesuai usia hamil, USG tanpa badai salju.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "kehamilan-ektopik",
-    "alasan": "Serviks terbuka dengan jaringan, hemodinamik stabil, tanpa nyeri goyang porsio dan cairan bebas."
+    "alasan": "Serviks terbuka dengan jaringan, hemodinamik stabil, tanpa nyeri goyang porsio dan cairan bebas.",
+    "tingkat": "kritis"
    }
   ],
   "penyerta": [],
@@ -593,20 +657,20 @@
    "operasi": "Evakuasi (AVM/kuret) dikerjakan SpOG di RS rujukan setelah stabil, bukan operasi segera di sini."
   }
  },
- "targetWaktu": [
+ "targetUrutan": [
   {
    "id": "t-iv",
-   "label": "IV line ≤ 15 menit",
+   "label": "Pasang IV line perifer (kateter besar) dalam 2 tindakan pertama",
    "jenis": "tindakan",
    "ref": "iv-perifer",
-   "menit": 15
+   "dalam": 2
   },
   {
    "id": "t-ab",
-   "label": "Antibiotik ≤ 60 menit",
+   "label": "Ampisilin dalam 4 tindakan pertama",
    "jenis": "tindakan",
    "ref": "ampisilin",
-   "menit": 60
+   "dalam": 4
   }
  ],
  "catatan": [

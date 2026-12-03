@@ -1,0 +1,15 @@
+anamnesis th-mimisan | Epistaksis berulang adalah gejala dini massa nasofaring.
+anamnesis hm-benjolan | Benjolan leher adalah metastasis KGB tersering.
+anamnesis th-pendengaran | Telinga penuh satu sisi menandakan sumbatan tuba oleh massa.
+anamnesis mt-ganda | Diplopia menandakan perluasan ke saraf kranial.
+anamnesis kb-makan | Konsumsi ikan asin dan makanan awetan adalah faktor risiko utama.
+pf th-rinoposterior | Rinoskopi posterior memperlihatkan massa nasofaring.
+pf lh-kgb | KGB leher keras dan terfiksir mengarah ke metastasis.
+pf th-telinga | Membran timpani retraksi menandakan sumbatan tuba.
+penunjang biopsi | Biopsi adalah baku emas diagnosis.
+penunjang ct-nasofaring | CT nasofaring menentukan perluasan tumor dan stadium.
+edukasi peny-diagnosis | Pasien perlu paham kecurigaan keganasan dan pentingnya biopsi.
+edukasi gh-awetan | Ikan asin dan makanan awetan adalah faktor risiko.
+tindakan pr-epistaksis
+konsul sp-tht
+dd limfoma

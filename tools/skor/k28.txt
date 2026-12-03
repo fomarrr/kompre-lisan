@@ -1,0 +1,17 @@
+anamnesis mt-nyeri | Nyeri mata hebat mendadak adalah keluhan khas glaukoma akut.
+anamnesis mt-buram | Penurunan penglihatan menandakan TIO tinggi dan edema kornea.
+anamnesis mt-silau | Melihat pelangi di sekitar lampu khas edema kornea akibat TIO tinggi.
+anamnesis mt-pencetus | Ruang gelap atau obat midriatik adalah pencetus serangan.
+anamnesis gi-muntah | Mual dan muntah sering menyertai serangan dan bisa menyesatkan.
+pf mt-tio | TIO tinggi menegakkan glaukoma akut.
+pf mt-visus | Visus menentukan beratnya kerusakan.
+pf mt-pupil | Pupil middilatasi tanpa refleks cahaya khas glaukoma akut.
+pf mt-kornea | Kornea keruh dan bilik mata depan dangkal mendukung sudut tertutup.
+penunjang gonioskopi | Gonioskopi memastikan sudut tertutup.
+edukasi peny-gawat | Pasien harus paham penglihatannya bisa hilang permanen bila terlambat.
+tindakan asetazolamid
+tindakan timolol
+tindakan pilokarpin
+tindakan manitol
+konsul sp-mata
+dd uveitis

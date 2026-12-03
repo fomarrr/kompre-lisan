@@ -22,70 +22,84 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Nyeri kepala hebat adalah tanda pemberatan preeklamsia."
   },
   "mt-buram": {
    "jawab": "Tidak ada semua itu, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pandangan kabur adalah gejala impending eklamsia."
   },
   "gi-ulu": {
    "jawab": "Tidak ada semua itu, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Nyeri ulu hati mengarah ke sindrom HELLP."
   },
   "gi-mual": {
    "jawab": "Tidak ada semua itu, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-anc": {
    "jawab": "Tidak pernah periksa, Dok. HPHT sekitar 33 minggu lalu.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-haid": {
    "jawab": "Tidak pernah periksa, Dok. HPHT sekitar 33 minggu lalu.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "HPHT menentukan usia kehamilan dan rencana terminasi."
   },
   "rpd-ht": {
    "jawab": "Tidak tahu, Dok, tidak pernah periksa.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-serupa": {
    "jawab": "Kakak perempuan saya dulu kejang waktu hamil. Suami pedagang. Belum punya BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-pekerjaan": {
    "jawab": "Kakak perempuan saya dulu kejang waktu hamil. Suami pedagang. Belum punya BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-biaya": {
    "jawab": "Kakak perempuan saya dulu kejang waktu hamil. Suami pedagang. Belum punya BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "og-gerakjanin": {
    "jawab": "Masih bergerak aktif. Tidak mulas, tidak merembes."
@@ -96,80 +110,95 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "TD ≥ 160/110 menegakkan preeklamsia berat."
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Tampak sakit sedang, compos mentis. TD 160/90 mmHg (ulang 15 menit: 162/94), nadi 90 x/menit, napas 18 x/menit, afebris, SpO2 95%.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "BB 78 kg, TB 155 cm, LILA 30 cm. Refleks patela normal (+2), tanpa defisit neurologis. Jantung normal. Abdomen tanpa nyeri kanan atas.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-refleks": {
    "temuan": "BB 78 kg, TB 155 cm, LILA 30 cm. Refleks patela normal (+2), tanpa defisit neurologis. Jantung normal. Abdomen tanpa nyeri kanan atas.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Refleks patela adalah syarat pemberian MgSO4."
   },
   "pr-auskultasi": {
    "temuan": "Ronki basah halus di basal kedua paru.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Ronki menandakan edema paru sebagai komplikasi."
   },
   "ek-edema": {
    "temuan": "Edema pitting kedua pergelangan kaki.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-leopold": {
    "temuan": "TFU 30 cm; punggung kanan, presentasi kepala, belum masuk PAP; DJJ 146 x/menit; tidak ada kontraksi. VT: portio tertutup.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-tfu": {
    "temuan": "TFU 30 cm; punggung kanan, presentasi kepala, belum masuk PAP; DJJ 146 x/menit; tidak ada kontraksi. VT: portio tertutup.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-funduskopi": {
    "temuan": "Tidak ada papiledema."
@@ -181,21 +210,26 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Proteinuria menegakkan preeklamsia."
   },
   "dpl": {
    "hasil": "Hb 11,8; leukosit 10.200; trombosit 182.000; apusan tanpa sel fragmen",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Trombosit menyaring sindrom HELLP."
   },
   "apusan": {
    "hasil": "Hb 11,8; leukosit 10.200; trombosit 182.000; apusan tanpa sel fragmen",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ginjal": {
    "hasil": "Ureum 28; kreatinin 0,9; SGOT 30; SGPT 26; bilirubin total 0,6; LDH 380",
@@ -203,7 +237,8 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "hati": {
    "hasil": "Ureum 28; kreatinin 0,9; SGOT 30; SGPT 26; bilirubin total 0,6; LDH 380",
@@ -211,7 +246,9 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "kritis",
+   "alasan": "Transaminase menyaring sindrom HELLP."
   },
   "ldh": {
    "hasil": "Ureum 28; kreatinin 0,9; SGOT 30; SGPT 26; bilirubin total 0,6; LDH 380",
@@ -219,7 +256,8 @@
    "segmen": [
     "pp/c3"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "cxr": {
    "hasil": "Kesan edema paru ringan, tidak ada kardiomegali.",
@@ -227,14 +265,16 @@
    "segmen": [
     "pp/c4"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "gds": {
    "hasil": "GDS 102 mg/dL",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ctg": {
    "hasil": "Janin tunggal hidup, biometri sesuai 33 minggu; CTG reaktif.",
@@ -242,7 +282,8 @@
    "segmen": [
     "pp/c5"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "usg-obs": {
    "hasil": "Janin tunggal hidup, biometri sesuai 33 minggu; CTG reaktif.",
@@ -250,7 +291,8 @@
    "segmen": [
     "pp/c5"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "ct-kepala": {
    "hasil": "Tidak tersedia.",
@@ -264,7 +306,8 @@
   "iv-perifer": {
    "nilai": "benar",
    "alasan": "Akses vena untuk MgSO4 dan rumatan.",
-   "respons": "IV line terpasang."
+   "respons": "IV line terpasang.",
+   "tingkat": "rekomendasi"
   },
   "ev-syarat-mg": {
    "nilai": "benar",
@@ -272,7 +315,8 @@
    "respons": "Ca glukonas siap; refleks patela +2.",
    "segmen": [
     "mgso4/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "kt-urin": {
    "nilai": "benar",
@@ -281,7 +325,8 @@
    "segmen": [
     "mgso4/c1",
     "mgso4/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mgso4": {
    "nilai": "benar",
@@ -291,7 +336,8 @@
    "segmen": [
     "prinsip/c2",
     "mgso4/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "mgso4-rumatan": {
    "nilai": "benar",
@@ -300,7 +346,8 @@
    "respons": "Infus rumatan berjalan.",
    "segmen": [
     "mgso4/c3"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "nifedipin": {
    "nilai": "benar",
@@ -310,7 +357,8 @@
    "segmen": [
     "prinsip/c2",
     "antiht/c2"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "mon-ttv": {
    "nilai": "benar",
@@ -319,7 +367,8 @@
    "segmen": [
     "prinsip/c2",
     "mgso4/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kaptopril": {
    "nilai": "berbahaya",
@@ -381,7 +430,8 @@
   "sp-og": {
    "nilai": "benar",
    "urgensi": "cito",
-   "alasan": "Kasus ini dirujuk setelah pemberian MgSO4 (slide)."
+   "alasan": "Kasus ini dirujuk setelah pemberian MgSO4 (slide).",
+   "tingkat": "kritis"
   }
  },
  "edukasi": {
@@ -390,26 +440,31 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Informasi penyakit; bila ada keluhan segera berobat"
+   "detail": "Informasi penyakit; bila ada keluhan segera berobat",
+   "tingkat": "rekomendasi"
   },
   "bahaya-hamil": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Ibu harus mengenali tanda bahaya kehamilan."
   },
   "rawat-anc": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "ANC rutin; suami dan keluarga mendampingi selama pengobatan"
+   "detail": "ANC rutin; suami dan keluarga mendampingi selama pengobatan",
+   "tingkat": "rekomendasi"
   },
   "cegah-keluarga": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rujuk-perlu": {
    "kunci": true,
@@ -417,14 +472,17 @@
     "edukasi/c3",
     "bpjs/c1"
    ],
-   "detail": "Harus dirujuk ke spesialis; tanyakan dan urus BPJS"
+   "detail": "Harus dirujuk ke spesialis; tanyakan dan urus BPJS",
+   "tingkat": "kritis",
+   "alasan": "Preeklamsia berat harus dirujuk ke spesialis."
   },
   "rujuk-bpjs": {
    "kunci": true,
    "segmen": [
     "edukasi/c3",
     "bpjs/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "m-sembuh-sendiri": {
    "nilai": "salah",
@@ -465,7 +523,7 @@
     },
     {
      "ke": "kejang",
-     "menit": 30,
+     "aksi": 15,
      "tanpa": [
       "mgso4"
      ]
@@ -529,7 +587,7 @@
     },
     {
      "ke": "meninggal",
-     "menit": 20,
+     "aksi": 10,
      "tanpa": [
       "mgso4"
      ]
@@ -569,7 +627,7 @@
    "transisi": [
     {
      "ke": "terkontrol",
-     "menit": 30,
+     "aksi": 15,
      "dengan": [
       "mgso4-rumatan",
       "nifedipin"
@@ -609,17 +667,20 @@
   "dd": [
    {
     "id": "ht-gestasional",
-    "alasan": "Ada proteinuria +3 dan tanda berat (nyeri kepala, edema paru)."
+    "alasan": "Ada proteinuria +3 dan tanda berat (nyeri kepala, edema paru).",
+    "tingkat": "kritis"
    },
    {
     "id": "hipertensi",
-    "alasan": "Tanpa riwayat hipertensi sebelum 20 minggu dan ada proteinuria serta tanda berat."
+    "alasan": "Tanpa riwayat hipertensi sebelum 20 minggu dan ada proteinuria serta tanda berat.",
+    "tingkat": "rekomendasi"
    }
   ],
   "penyerta": [
    {
     "id": "hamil-normal",
-    "alasan": "G1 hamil 33 minggu, janin tunggal hidup presentasi kepala."
+    "alasan": "G1 hamil 33 minggu, janin tunggal hidup presentasi kepala.",
+    "tingkat": "rekomendasi"
    }
   ],
   "pengecoh": {
@@ -666,20 +727,20 @@
    "operasi": "Terminasi kehamilan diputuskan di RS rujukan setelah stabilisasi, bukan operasi segera di IGD ini."
   }
  },
- "targetWaktu": [
+ "targetUrutan": [
   {
    "id": "t-mg",
-   "label": "MgSO4 ≤ 30 menit",
+   "label": "Magnesium sulfat (preeklamsia) dalam 2 tindakan pertama",
    "jenis": "tindakan",
    "ref": "mgso4",
-   "menit": 30
+   "dalam": 2
   },
   {
    "id": "t-nife",
-   "label": "Antihipertensi ≤ 60 menit",
+   "label": "Nifedipin dalam 4 tindakan pertama",
    "jenis": "tindakan",
    "ref": "nifedipin",
-   "menit": 60
+   "dalam": 4
   }
  ],
  "catatan": [

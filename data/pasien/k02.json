@@ -29,147 +29,172 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Sakit kepala adalah keluhan utama yang perlu dicirikan."
   },
   "ku-kualitas": {
    "jawab": "Seminggu 1–2 kali, sekitar 1 jam. Kayak diikat di kedua sisi. Tidak mual, tidak silau, tidak terganggu suara. Tetap bisa kerja.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-makan": {
    "jawab": "Sering fast food di kantor, Dok. Suka yang asin dan gurih.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pola makan tinggi garam dan lemak adalah faktor risiko yang bisa diubah."
   },
   "kb-olahraga": {
    "jawab": "Jarang sekali. Ke kantor nyetir sendiri, kerja duduk terus.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "um-bb": {
    "jawab": "Naik sekitar 5 kilo dalam 2 tahun, perut makin buncit.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-ht": {
    "jawab": "Ayah saya darah tinggi, sakit jantung, dan kencing manis. Meninggal karena stroke umur 62. Kakek juga darah tinggi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Riwayat keluarga menunjang hipertensi esensial."
   },
   "rpk-jantung": {
    "jawab": "Ayah saya darah tinggi, sakit jantung, dan kencing manis. Meninggal karena stroke umur 62. Kakek juga darah tinggi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpk-dm": {
    "jawab": "Ayah saya darah tinggi, sakit jantung, dan kencing manis. Meninggal karena stroke umur 62. Kakek juga darah tinggi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-dm": {
    "jawab": "Belum pernah, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-kolesterol": {
    "jawab": "Belum pernah, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kv-nyeridada": {
    "jawab": "Tidak pernah, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Nyeri dada menyaring kerusakan organ target jantung."
   },
   "kv-sesakaktivitas": {
    "jawab": "Tidak pernah, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-rokok": {
    "jawab": "Iya, sebungkus sehari sejak umur 20.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kb-alkohol": {
    "jawab": "Kadang kalau acara kantor, jarang.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gu-ereksi": {
    "jawab": "Tidak ada, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-ginjal": {
    "jawab": "Tidak pernah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "rpd-tb": {
    "jawab": "Tidak pernah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c8"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ob-rutin": {
    "jawab": "Tidak ada obat rutin. Tiroid dan liver tidak pernah sakit.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-pekerjaan": {
    "jawab": "Kerja kantoran, kadang stres target. Istri 40 tahun, anak tiga (4, 10, 13 tahun). Akhir pekan suka makan-makan sama keluarga.",
    "kunci": true,
    "segmen": [
     "anamnesis/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-tinggal": {
    "jawab": "Kerja kantoran, kadang stres target. Istri 40 tahun, anak tiga (4, 10, 13 tahun). Akhir pekan suka makan-makan sama keluarga.",
    "kunci": true,
    "segmen": [
     "anamnesis/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "so-biaya": {
    "jawab": "BPJS dari kantor, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c10"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ps-harapan": {
    "jawab": "Takut kena stroke seperti ayah, Dok."
@@ -189,52 +214,62 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pengukuran TD adalah dasar diagnosis hipertensi."
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "an-bbtb": {
    "temuan": "BB 70 kg, TB 168 cm, IMT 24,8 kg/m². Lingkar perut 92 cm.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "IMT menilai berat badan lebih sebagai faktor risiko."
   },
   "an-lp": {
    "temuan": "BB 70 kg, TB 168 cm, IMT 24,8 kg/m². Lingkar perut 92 cm.",
    "kunci": true,
    "segmen": [
     "pf/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "jt-auskultasi": {
    "temuan": "Iktus kordis di ICS V linea midklavikularis kiri, tidak kuat angkat. BJ I–II reguler, tidak ada murmur atau gallop.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lh-tiroid": {
    "temuan": "Tidak membesar, tidak ada nodul.",
@@ -242,42 +277,48 @@
    "segmen": [
     "pf/c3",
     "pf/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nr-motorik": {
    "temuan": "GCS 15, tidak ada defisit fokal. Nyeri tekan otot perikranial dan tengkuk ringan.",
    "kunci": true,
    "segmen": [
     "pf/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ek-edema": {
    "temuan": "Tidak ada edema. Pulsasi perifer teraba kuat dan simetris.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ek-nadi": {
    "temuan": "Tidak ada edema. Pulsasi perifer teraba kuat dan simetris.",
    "kunci": true,
    "segmen": [
     "pf/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lh-bruit": {
    "temuan": "Tidak terdengar bruit.",
    "kunci": true,
    "segmen": [
     "pf/c6"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kl-umum": {
    "temuan": "Tidak ada moon face, striae, ikterus, edema anasarka, atau xantoma.",
    "kunci": true,
    "segmen": [
     "pf/c7"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pr-auskultasi": {
    "temuan": "Vesikuler, tidak ada ronki atau mengi."
@@ -295,70 +336,83 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "lipid": {
    "hasil": "TG 250; kolesterol total 228; LDL 148; HDL 38",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Profil lipid menemukan dislipidemia penyerta."
   },
   "gdp": {
    "hasil": "GDP 125",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttgo": {
    "hasil": "Glukosa 2 jam setelah beban 75 g: 132 mg/dL",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hba1c": {
    "hasil": "HbA1c 6,0%",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "hemostasis": {
    "hasil": "PT 11,8 detik (kontrol 11,5); aPTT 31 detik (kontrol 30)",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ginjal": {
    "hasil": "Ureum 26; kreatinin 0,9; eGFR 98",
    "kunci": true,
    "segmen": [
     "pp/c5"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Fungsi ginjal menilai kerusakan organ target."
   },
   "urinalisis": {
    "hasil": "Protein negatif, glukosa negatif, sedimen normal",
    "kunci": true,
    "segmen": [
     "pp/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "elektrolit": {
    "hasil": "Na 140; K 4,2; Cl 102",
    "kunci": true,
    "segmen": [
     "pp/c5"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ekg": {
    "hasil": "Irama sinus 80 x/menit, normoaxis, tidak ada LVH, tidak ada tanda iskemia.",
    "kunci": true,
    "segmen": [
     "pp/c6"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "EKG menilai hipertrofi ventrikel kiri."
   },
   "usg-renal": {
    "hasil": "Ukuran dan aliran arteri renalis kedua ginjal normal.",
@@ -366,7 +420,8 @@
    "segmen": [
     "pp/c7"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "usg-karotis": {
    "hasil": "Ketebalan intima-media normal, tidak ada plak.",
@@ -374,7 +429,8 @@
    "segmen": [
     "pp/c7"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "lpa": {
    "hasil": "Lp(a) 28 mg/dL; Apo B 118 mg/dL",
@@ -382,7 +438,8 @@
    "segmen": [
     "pp/c8"
    ],
-   "tersedia": false
+   "tersedia": false,
+   "tingkat": "rekomendasi"
   },
   "ct-kepala": {
    "hasil": "Tidak tampak kelainan.",
@@ -408,7 +465,8 @@
    "respons": "Kunjungan ulang dijadwalkan; TD kedua 148/94 mmHg.",
    "segmen": [
     "diagnosis/c6"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "ev-skor-kv": {
    "nilai": "benar",
@@ -416,7 +474,8 @@
    "respons": "Risiko 10 tahun termasuk sedang.",
    "segmen": [
     "tatalaksana/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kaptopril": {
    "nilai": "benar",
@@ -431,7 +490,8 @@
      "ev-td-ulang"
     ],
     "alasan": "Diagnosis hipertensi butuh minimal 2 kali pengukuran dalam 1 bulan (slide); obat dimulai setelah hipertensi tegak."
-   }
+   },
+   "tingkat": "kritis"
   },
   "simvastatin": {
    "nilai": "benar",
@@ -440,7 +500,8 @@
    "respons": "Resep dibuat.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ibuprofen": {
    "nilai": "benar",
@@ -449,7 +510,8 @@
    "respons": "Resep dibuat.",
    "segmen": [
     "tatalaksana/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nf-rendahgaram": {
    "nilai": "benar",
@@ -457,7 +519,8 @@
    "respons": "Pasien diberi contoh menu.",
    "segmen": [
     "pencegahan/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nf-rokok": {
    "nilai": "benar",
@@ -465,7 +528,8 @@
    "respons": "Pasien mau mencoba mengurangi.",
    "segmen": [
     "pencegahan/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "nf-aktivitas": {
    "nilai": "benar",
@@ -473,7 +537,8 @@
    "respons": "Pasien berencana jalan kaki pagi.",
    "segmen": [
     "pencegahan/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "candesartan": {
    "nilai": "salah",
@@ -537,53 +602,62 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Edukasi keluarga dan skrining faktor risiko keluarga"
+   "detail": "Edukasi keluarga dan skrining faktor risiko keluarga",
+   "tingkat": "rekomendasi"
   },
   "cegah-keluarga": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gh-rendah-garam": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Diet hipertensi dan dislipidemia, turunkan berat badan"
+   "detail": "Diet hipertensi dan dislipidemia, turunkan berat badan",
+   "tingkat": "kritis",
+   "alasan": "Diet rendah garam adalah modifikasi gaya hidup utama."
   },
   "gh-rendah-lemak": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gh-berat-badan": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gh-rokok": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Berhenti merokok"
+   "detail": "Berhenti merokok",
+   "tingkat": "rekomendasi"
   },
   "gh-olahraga": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ],
-   "detail": "Aktivitas fisik 6 x 30 menit per minggu"
+   "detail": "Aktivitas fisik 6 x 30 menit per minggu",
+   "tingkat": "rekomendasi"
   },
   "peny-komplikasi": {
    "kunci": true,
    "segmen": [
     "edukasi/c5"
    ],
-   "detail": "Komplikasi hipertensi dan dislipidemia: jantung, ginjal, stroke, pembuluh darah"
+   "detail": "Komplikasi hipertensi dan dislipidemia: jantung, ginjal, stroke, pembuluh darah",
+   "tingkat": "rekomendasi"
   },
   "m-obat-saat-gejala": {
    "nilai": "salah",
@@ -608,19 +682,23 @@
   "penyerta": [
    {
     "id": "dislipidemia",
-    "alasan": "TG 250, LDL 148, HDL 38 (slide)."
+    "alasan": "TG 250, LDL 148, HDL 38 (slide).",
+    "tingkat": "kritis"
    },
    {
     "id": "prediabetes",
-    "alasan": "GDP 125 (100–125) dengan TTGO 132 dan HbA1c 6,0%: GDPT."
+    "alasan": "GDP 125 (100–125) dengan TTGO 132 dan HbA1c 6,0%: GDPT.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "tth",
-    "alasan": "Nyeri kepala bilateral seperti diikat, 1–2 kali seminggu, tanpa mual atau fotofobia; nyeri tekan perikranial."
+    "alasan": "Nyeri kepala bilateral seperti diikat, 1–2 kali seminggu, tanpa mual atau fotofobia; nyeri tekan perikranial.",
+    "tingkat": "rekomendasi"
    },
    {
     "id": "overweight",
-    "alasan": "IMT 24,8 kg/m² (Asia-Pasifik 23–24,9)."
+    "alasan": "IMT 24,8 kg/m² (Asia-Pasifik 23–24,9).",
+    "tingkat": "rekomendasi"
    }
   ],
   "pengecoh": {
@@ -671,7 +749,7 @@
    "operasi": "Tidak ada indikasi operasi."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Teks slide menulis captopril tunggal, sedangkan algoritma di gambar menganjurkan kombinasi dua obat sebagai terapi inisial."
  ]

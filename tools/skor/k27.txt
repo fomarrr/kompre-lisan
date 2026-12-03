@@ -1,0 +1,19 @@
+anamnesis nr-sakitkepala | Nyeri kepala progresif mengarah ke lesi intrakranial.
+anamnesis nr-kejang | Kejang menandakan lesi fokal di otak.
+anamnesis kb-seks | Perilaku berisiko mengarah ke HIV yang mendasari infeksi oportunistik.
+anamnesis kb-narkoba | Penggunaan jarum suntik adalah jalur penularan HIV.
+pf ku-gcs | GCS 8 menentukan kegawatan jalan napas.
+pf nr-motorik | Defisit motorik fokal mendukung lesi desak ruang.
+pf nr-rangsang | Tanda rangsang meningeal membedakan meningitis dari lesi fokal.
+penunjang hiv | Tes HIV menemukan penyebab imunodefisiensi.
+penunjang cd4 | CD4 rendah mendukung infeksi oportunistik SSP.
+penunjang ct-kepala-kontras | CT kontras menunjukkan lesi ring enhancement.
+penunjang toxo-igg | IgG toksoplasma positif mendukung ensefalitis toksoplasma.
+edukasi peny-rawat | Pasien perlu rawat inap untuk terapi intensif.
+edukasi cegah-pasangan | Pasangan berisiko dan perlu tes HIV.
+tindakan ps-miringkiri
+tindakan jn-suction
+tindakan o2-nk
+tindakan pirimetamin
+konsul sp-saraf
+dd hiv

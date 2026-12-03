@@ -29,56 +29,68 @@
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-kronologi": {
    "jawab": "Pukul 7 pagi di rumah. Suami memukul sekali dengan kepalan tangan ke mata kiri setelah bertengkar soal uang belanja. Sakit, tidak berdarah. Kami belum punya anak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Waktu, tempat, pelaku, dan mekanisme kekerasan wajib dicatat untuk rekam medis."
   },
   "mt-nyeri": {
    "jawab": "Mata kiri bengkak dan nyeri, penglihatan tidak kabur. Tidak pusing, mual, muntah, pingsan, atau perdarahan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "mt-buram": {
    "jawab": "Mata kiri bengkak dan nyeri, penglihatan tidak kabur. Tidak pusing, mual, muntah, pingsan, atau perdarahan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Gangguan penglihatan menyaring cedera mata akibat pukulan."
   },
   "nr-sakitkepala": {
    "jawab": "Mata kiri bengkak dan nyeri, penglihatan tidak kabur. Tidak pusing, mual, muntah, pingsan, atau perdarahan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "gi-muntah": {
    "jawab": "Mata kiri bengkak dan nyeri, penglihatan tidak kabur. Tidak pusing, mual, muntah, pingsan, atau perdarahan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "kv-sinkop": {
    "jawab": "Mata kiri bengkak dan nyeri, penglihatan tidak kabur. Tidak pusing, mual, muntah, pingsan, atau perdarahan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Pingsan menandakan cedera kepala yang perlu dievaluasi."
   },
   "ku-kekerasan": {
    "jawab": "Sudah ketiga kali tahun ini, terakhir 2 bulan lalu ditampar. Tidak ada kekerasan seksual. Suami minta maaf lalu baik lagi, kemudian marah lagi kalau uang kurang.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kekerasan berulang menentukan risiko keselamatan korban."
   },
   "ku-aman": {
    "jawab": "Takut pulang. Kakak tinggal di kota yang sama."
@@ -89,45 +101,53 @@
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-umum": {
    "temuan": "Tampak sakit ringan, compos mentis, GCS 15. TD 118/76, nadi 92x, napas 18x, suhu 36,6 °C.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ku-gcs": {
    "temuan": "Tampak sakit ringan, compos mentis, GCS 15. TD 118/76, nadi 92x, napas 18x, suhu 36,6 °C.",
    "kunci": true,
    "segmen": [
     "pf/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Kesadaran menyaring cedera kepala."
   },
   "sl-lokalis": {
    "temuan": "Satu-satunya luka di regio orbita kiri, akibat kekerasan tumpul. Didokumentasikan dengan foto berskala.",
@@ -139,14 +159,17 @@
     {
      "src": "img/k31/p510-foto.jpg"
     }
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "sl-luka": {
    "temuan": "Tepat pada kelopak mata kiri atas dan bawah terdapat memar berwarna ungu kehijauan berukuran 5 x 4 cm, disertai bengkak.",
    "kunci": true,
    "segmen": [
     "pf/c3"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Deskripsi luka yang lengkap menjadi dasar surat keterangan medis."
   },
   "mt-visus": {
    "temuan": "Visus 6/6 kedua mata, gerak bola mata bebas tanpa diplopia, tidak ada perdarahan subkonjungtiva."
@@ -164,7 +187,9 @@
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tingkat": "kritis",
+   "alasan": "Foto orbita menyingkirkan fraktur dinding orbita."
   },
   "ct-kepala": {
    "hasil": "Normal. (Tanpa defisit neurologis, sebenarnya tidak diindikasikan.)"
@@ -177,12 +202,14 @@
    "respons": "Nyeri berkurang.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "pr-kompres": {
    "nilai": "benar",
    "alasan": "Mengurangi bengkak memar awal.",
-   "respons": "Bengkak sedikit berkurang."
+   "respons": "Bengkak sedikit berkurang.",
+   "tingkat": "rekomendasi"
   },
   "ev-skm": {
    "nilai": "benar",
@@ -190,7 +217,8 @@
    "respons": "Pasien diberi informasi cara lapor ke unit PPA kepolisian.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "ev-psikoterapi": {
    "nilai": "benar",
@@ -198,7 +226,8 @@
    "respons": "Pasien tampak lebih tenang.",
    "segmen": [
     "tatalaksana/c2"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-ppt": {
    "nilai": "benar",
@@ -207,7 +236,8 @@
    "segmen": [
     "tatalaksana/c4",
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "kritis"
   },
   "ev-psikososial": {
    "nilai": "benar",
@@ -215,7 +245,8 @@
    "respons": "Direncanakan pada kontrol berikutnya.",
    "segmen": [
     "tatalaksana/c4"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "ev-visum": {
    "nilai": "salah",
@@ -267,12 +298,14 @@
   "sp-mata": {
    "nilai": "benar",
    "urgensi": "elektif",
-   "alasan": "Konsul dokter mata (slide)."
+   "alasan": "Konsul dokter mata (slide).",
+   "tingkat": "rekomendasi"
   },
   "sp-jiwa": {
    "nilai": "benar",
    "urgensi": "elektif",
-   "alasan": "Konsul psikiatri (slide)."
+   "alasan": "Konsul psikiatri (slide).",
+   "tingkat": "rekomendasi"
   }
  },
  "edukasi": {
@@ -281,27 +314,33 @@
    "segmen": [
     "edukasi/c1"
    ],
-   "detail": "Ibu berhak melapor ke polisi (unit PPA) dan mendapat perlindungan sebagai korban KDRT"
+   "detail": "Ibu berhak melapor ke polisi (unit PPA) dan mendapat perlindungan sebagai korban KDRT",
+   "tingkat": "kritis",
+   "alasan": "Korban perlu tahu haknya melapor dan mendapat perlindungan."
   },
   "rujuk-aman": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ],
-   "detail": "Buat rencana keselamatan: tempat aman (rumah kakak), kontak darurat"
+   "detail": "Buat rencana keselamatan: tempat aman (rumah kakak), kontak darurat",
+   "tingkat": "kritis",
+   "alasan": "Rencana keselamatan melindungi korban dari kekerasan berulang."
   },
   "rujuk-dampingan": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ],
-   "detail": "Tersedia pendampingan korban; rekam medis dijaga kerahasiaannya"
+   "detail": "Tersedia pendampingan korban; rekam medis dijaga kerahasiaannya",
+   "tingkat": "rekomendasi"
   },
   "cegah-rahasia": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "tingkat": "rekomendasi"
   },
   "m-kdrt-pribadi": {
    "nilai": "salah",
@@ -361,7 +400,7 @@
    "operasi": "Hematom kelopak tanpa fraktur orbita; tidak ada indikasi bedah."
   }
  },
- "targetWaktu": [],
+ "targetUrutan": [],
  "catatan": [
   "Slide forensik tidak memberi DD; diagnosis berupa format medikolegal sehingga pengecoh disusun dari mekanisme dan komplikasi."
  ]

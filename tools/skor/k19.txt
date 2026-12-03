@@ -1,0 +1,15 @@
+anamnesis gu-pinggang | Nyeri pinggang adalah keluhan utama batu saluran kemih.
+anamnesis ku-kualitas | Nyeri kolik hilang timbul khas obstruksi ureter.
+anamnesis gu-darah | Hematuria mendukung batu.
+anamnesis um-demam | Demam menandakan infeksi di atas sumbatan yang perlu tindakan segera.
+anamnesis kb-makan | Pola makan dan minum adalah faktor risiko batu.
+pf pg-cva | Nyeri ketok CVA mendukung kelainan ginjal.
+pf ttv-suhu | Suhu menyaring pielonefritis obstruktif.
+penunjang urinalisis | Hematuria dan pH urin mendukung batu dan jenisnya.
+penunjang ginjal | Fungsi ginjal menilai gangguan akibat obstruksi.
+penunjang usg-abd | USG menunjukkan batu dan hidronefrosis.
+edukasi gh-minum-cukup | Asupan cairan cukup mencegah batu berulang.
+edukasi bahaya-ginjal | Tidak kencing atau demam menandakan komplikasi.
+tindakan nf-hidrasi
+tindakan tamsulosin
+dd aki

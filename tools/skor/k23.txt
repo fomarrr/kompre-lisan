@@ -1,0 +1,11 @@
+anamnesis tk-asi | Riwayat ASI menentukan masalah utama asupan.
+anamnesis tk-mpasi | Waktu mulai dan jenis MPASI menjelaskan kurangnya asupan.
+anamnesis kb-makan | Pola makan harian menunjukkan kekurangan energi dan protein.
+anamnesis rs-kontaktb | Infeksi kronik seperti TB perlu disingkirkan pada anak kurus.
+pf an-zskor | Z-skor menentukan status gizi.
+pf an-bbtb | BB dan PB adalah dasar penilaian dan kebutuhan kalori.
+penunjang albumin | Albumin menilai beratnya malnutrisi protein.
+edukasi rawat-asi-perah | Ibu bekerja perlu bisa memerah dan menyimpan ASI.
+edukasi rawat-asi | Pelekatan yang benar meningkatkan asupan ASI.
+tindakan nf-gizi
+tindakan nb-mpasi-gizi
