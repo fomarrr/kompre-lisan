@@ -349,6 +349,9 @@ pr-ekstraksikuku | Ekstraksi kuku
 pr-bendaasing | Ekstraksi benda asing (mata/telinga/hidung)
 pr-irigasimata | Irigasi mata
 pr-tampon | Tampon hidung anterior
+pr-tampon-post | Tampon posterior (Bellocq)
+pr-epistaksis | Duduk condong ke depan, tekan cuping hidung 10 menit
+pr-biopsi | Biopsi jaringan di tempat
 pr-bidai | Pasang bidai/imobilisasi fraktur
 pr-reposisi | Reposisi dislokasi
 pr-rawatluka | Rawat luka dan cuci luka
@@ -380,6 +383,7 @@ nf-alatbantu | Alat bantu jalan dan pelindung sendi
 nf-urut | Pijat/urut keras di area nyeri
 nf-torniket | Rotating tourniquet di keempat tungkai
 nf-douching | Bilas vagina dengan antiseptik atau sabun sirih
+nf-tengadah | Kepala ditengadahkan dan berbaring telentang
 nf-alergen | Hindari dan eliminasi alergen
 == Evaluasi dan skrining
 ev-td-ulang | Ukur ulang TD pada kunjungan berikutnya

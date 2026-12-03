@@ -88,6 +88,7 @@ kultur-jamur | Kultur jamur | 4320 | o | Tidak tumbuh jamur. | –
 == Lab lain / Hormon dan imunologi
 tiroid | TSH dan FT4 | 120 | o | TSH 1,5 mIU/L; FT4 1,2 ng/dL. ;; TSH 2,0 mIU/L; FT4 1,3 ng/dL. ;; TSH 3,0 mIU/L; FT4 1,4 ng/dL. | TSH 0,4–4,0 mIU/L; FT4 0,8–1,8 ng/dL
 ige | IgE total serum | 1440 | o | IgE total 60 IU/mL | < 100 IU/mL (dewasa)
+ebv | IgA VCA dan EA EBV | 4320 | o | Nonreaktif | Nonreaktif
 skin-prick | Skin prick test | 30 | o | Negatif terhadap alergen yang diuji. | –
 pnif | Peak nasal inspiratory flow | 10 | o | PNIF 120 L/menit | Anak > 80 L/menit; dewasa > 100 L/menit
 besi | Profil besi (SI, TIBC, feritin) | 120 | o | L: SI 100 µg/dL; TIBC 300 µg/dL; saturasi transferin 33%; feritin 150 ng/mL // P: SI 90 µg/dL; TIBC 310 µg/dL; saturasi transferin 29%; feritin 80 ng/mL ;; SI 80 µg/dL; TIBC 320 µg/dL; saturasi transferin 25%; feritin 40 ng/mL ;; SI 70 µg/dL; TIBC 330 µg/dL; saturasi transferin 21%; feritin 50 ng/mL | Feritin L 30–400, P 13–150 ng/mL; saturasi transferin 20–50%
@@ -125,6 +126,7 @@ ct-kepala | CT scan kepala tanpa kontras | 60 | oi | Tidak tampak perdarahan, in
 ct-abd | CT scan abdomen | 90 | oi | Organ intraabdomen dalam batas normal. | –
 ct-toraks | CT scan toraks | 90 | oi | Parenkim paru dan mediastinum normal. | –
 ct-sinus | CT scan sinus paranasal | 60 | o | Sinus paranasal lusen, kompleks ostiomeatal terbuka. | –
+ct-nasofaring | CT scan nasofaring dengan kontras | 60 | o | Nasofaring simetris, fossa Rosenmuller terbuka, tidak tampak massa. | –
 ct-temporal | CT scan tulang temporal | 60 | o | Mastoid dan telinga tengah terpneumatisasi baik, tidak ada destruksi tulang. | –
 cta | CT angiografi toraks/aorta | 90 | oi | Aorta normal, tidak ada diseksi; arteri pulmonalis tanpa emboli. | –
 mri-kepala | MRI kepala | 240 | o | Tidak tampak kelainan parenkim otak. | –

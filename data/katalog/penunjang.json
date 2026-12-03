@@ -1187,6 +1187,20 @@
   "rujukan": "< 100 IU/mL (dewasa)"
  },
  {
+  "id": "ebv",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "IgA VCA dan EA EBV",
+  "waktuMenit": 4320,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Nonreaktif",
+  "rujukan": "Nonreaktif"
+ },
+ {
   "id": "skin-prick",
   "grup": "Lab lain",
   "sub": "Hormon dan imunologi",
@@ -1680,6 +1694,20 @@
    "igd": false
   },
   "normal": "Sinus paranasal lusen, kompleks ostiomeatal terbuka.",
+  "rujukan": ""
+ },
+ {
+  "id": "ct-nasofaring",
+  "grup": "Pencitraan",
+  "sub": "CT dan MRI",
+  "label": "CT scan nasofaring dengan kontras",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Nasofaring simetris, fossa Rosenmuller terbuka, tidak tampak massa.",
   "rujukan": ""
  },
  {

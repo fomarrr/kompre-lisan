@@ -4457,6 +4457,21 @@
    "nama": "Tampon hidung anterior"
   },
   {
+   "id": "pr-tampon-post",
+   "grup": "Prosedur",
+   "nama": "Tampon posterior (Bellocq)"
+  },
+  {
+   "id": "pr-epistaksis",
+   "grup": "Prosedur",
+   "nama": "Duduk condong ke depan, tekan cuping hidung 10 menit"
+  },
+  {
+   "id": "pr-biopsi",
+   "grup": "Prosedur",
+   "nama": "Biopsi jaringan di tempat"
+  },
+  {
    "id": "pr-bidai",
    "grup": "Prosedur",
    "nama": "Pasang bidai/imobilisasi fraktur"
@@ -4605,6 +4620,11 @@
    "id": "nf-douching",
    "grup": "Nonfarmakologis",
    "nama": "Bilas vagina dengan antiseptik atau sabun sirih"
+  },
+  {
+   "id": "nf-tengadah",
+   "grup": "Nonfarmakologis",
+   "nama": "Kepala ditengadahkan dan berbaring telentang"
   },
   {
    "id": "nf-alergen",

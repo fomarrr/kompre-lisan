@@ -1,9 +1,18 @@
 {
  "id": "k15",
+ "format": 2,
  "setting": "puskesmas",
  "akut": false,
  "keterangan": "Poli umum puskesmas; lampu kepala, spekulum hidung, kaca nasofaring, tampon, otoskop, garpu tala, dan DPL tersedia; CT, biopsi, audiometri di RS.",
- "identitas": "Tn. S, 42 tahun",
+ "laporanAwal": {
+  "sumber": "Pendaftaran puskesmas",
+  "teks": "Laki-laki 42 tahun, mimisan hidung kanan sejak 2 jam."
+ },
+ "identitas": {
+  "nama": "Tn. S",
+  "umur": 42,
+  "jk": "L"
+ },
  "keluhan": "Mimisan hidung kanan sejak 2 jam",
  "pembuka": "Dok, hidung kanan saya mimisan dari 2 jam lalu. Sekarang sudah berhenti, tapi saya khawatir, ada benjolan juga di leher.",
  "vitalAwal": {
@@ -13,228 +22,246 @@
   "suhu": 36.4,
   "spo2": 98
  },
- "anamnesis": [
-  {
-   "id": "a-kepala",
-   "label": "Kepala",
-   "aksi": "Tanyakan nyeri kepala dan wajah",
-   "grup": "Kepala",
-   "tanya": "Ada sakit kepala, nyeri wajah, atau pusing?",
+ "anamnesis": {
+  "nr-sakitkepala": {
    "jawab": "Kadang sakit kepala sebelah kanan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-leher",
-   "label": "Benjolan leher",
-   "aksi": "Tanyakan benjolan leher",
-   "grup": "Leher",
-   "tanya": "Benjolannya sejak kapan? Membesar? Nyeri?",
+  "en-leher": {
    "jawab": "Leher kanan, awalnya sebesar telur puyuh, membesar dalam 6 bulan. Tidak nyeri.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-hidung",
-   "label": "Hidung",
-   "aksi": "Tanyakan keluhan hidung",
-   "grup": "Hidung",
-   "tanya": "Sering mimisan sebelumnya? Satu sisi? Hidung terasa penuh, penciuman berkurang, ingus bercampur darah?",
+  "hm-benjolan": {
+   "jawab": "Leher kanan, awalnya sebesar telur puyuh, membesar dalam 6 bulan. Tidak nyeri.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  "th-mimisan": {
    "jawab": "Beberapa bulan ini ingus putih kadang bercampur darah, hidung kanan terasa penuh. Mimisan banyak baru sekarang.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-mata",
-   "label": "Mata",
-   "aksi": "Tanyakan keluhan mata",
-   "grup": "Mata",
-   "tanya": "Ada penglihatan ganda, mata menonjol, nyeri mata?",
+  "th-pilek": {
+   "jawab": "Beberapa bulan ini ingus putih kadang bercampur darah, hidung kanan terasa penuh. Mimisan banyak baru sekarang.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "mt-ganda": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-telinga",
-   "label": "Telinga",
-   "aksi": "Tanyakan keluhan telinga",
-   "grup": "Telinga",
-   "tanya": "Telinga berdenging, terasa penuh, atau kurang dengar?",
+  "mt-buram": {
+   "jawab": "Tidak ada.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  "th-pendengaran": {
    "jawab": "Telinga kanan seperti penuh dan agak budek sebulan ini.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
    ]
   },
-  {
-   "id": "a-tenggorok",
-   "label": "Tenggorok",
-   "aksi": "Tanyakan keluhan tenggorok",
-   "grup": "Tenggorok",
-   "tanya": "Ada sulit menelan, perubahan rasa, atau suara serak?",
+  "th-telinga": {
+   "jawab": "Telinga kanan seperti penuh dan agak budek sebulan ini.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5"
+   ]
+  },
+  "th-tenggorok": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
    ]
   },
-  {
-   "id": "a-umum",
-   "label": "Gejala umum",
-   "aksi": "Tanyakan lelah dan BB",
-   "grup": "Umum",
-   "tanya": "Mudah lelah? Berat badan turun?",
+  "gi-disfagia": {
+   "jawab": "Tidak ada.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c6"
+   ]
+  },
+  "um-lemas": {
    "jawab": "Iya, gampang capek, berat turun sekitar 8 kg dalam 6 bulan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
    ]
   },
-  {
-   "id": "a-riwayat",
-   "label": "RPD, RPK",
-   "aksi": "Tanyakan riwayat penyakit dan keluarga",
-   "grup": "Riwayat",
-   "tanya": "Ada darah tinggi, gula, kelainan pembekuan? Keluarga ada kanker atau keluhan serupa?",
+  "um-bb": {
+   "jawab": "Iya, gampang capek, berat turun sekitar 8 kg dalam 6 bulan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c7"
+   ]
+  },
+  "rpd-ht": {
    "jawab": "Tidak ada darah tinggi atau gula. Keluarga tidak ada yang kanker.",
    "kunci": true,
    "segmen": [
     "anamnesis/c8"
    ]
   },
-  {
-   "id": "a-sosial",
-   "label": "Sosial, pajanan",
-   "aksi": "Tanyakan merokok, makanan, pajanan",
-   "grup": "Sosial",
-   "tanya": "Merokok? Minum alkohol? Sering makan ikan asin, makanan kaleng atau dibakar? Kerja di mana? Tinggal di mana?",
+  "rpd-dm": {
+   "jawab": "Tidak ada darah tinggi atau gula. Keluarga tidak ada yang kanker.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c8"
+   ]
+  },
+  "rpk-kanker": {
+   "jawab": "Tidak ada darah tinggi atau gula. Keluarga tidak ada yang kanker.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c8"
+   ]
+  },
+  "kb-rokok": {
    "jawab": "Merokok sebungkus sehari sejak SMA, kadang minum. Hampir tiap hari ikan asin. Kerja di penggergajian kayu. Ngontrak di permukiman padat, pakai BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
    ]
   },
-  {
-   "id": "a-obat",
-   "label": "Obat pengencer",
-   "aksi": "Tanyakan obat pengencer darah",
-   "grup": "Riwayat",
-   "tanya": "Minum obat pengencer darah atau jamu?",
-   "jawab": "Tidak.",
-   "kunci": false
+  "kb-alkohol": {
+   "jawab": "Merokok sebungkus sehari sejak SMA, kadang minum. Hampir tiap hari ikan asin. Kerja di penggergajian kayu. Ngontrak di permukiman padat, pakai BPJS.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c9"
+   ]
+  },
+  "kb-makan": {
+   "jawab": "Merokok sebungkus sehari sejak SMA, kadang minum. Hampir tiap hari ikan asin. Kerja di penggergajian kayu. Ngontrak di permukiman padat, pakai BPJS.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c9"
+   ]
+  },
+  "so-pekerjaan": {
+   "jawab": "Merokok sebungkus sehari sejak SMA, kadang minum. Hampir tiap hari ikan asin. Kerja di penggergajian kayu. Ngontrak di permukiman padat, pakai BPJS.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c9"
+   ]
+  },
+  "ob-rutin": {
+   "jawab": "Tidak."
   }
- ],
- "pf": [
-  {
-   "id": "f-ku",
-   "label": "KU, antropometri",
-   "aksi": "Nilai KU, BB, TB",
-   "grup": "Umum",
-   "nama": "Keadaan umum dan antropometri",
+ },
+ "pf": {
+  "ku-umum": {
    "temuan": "Tampak sakit sedang, compos mentis. BB 44 kg, TB 168 cm (IMT 15,6).",
    "kunci": true,
    "segmen": [
     "pf/c1"
    ]
   },
-  {
-   "id": "f-ttv",
-   "label": "Tanda vital",
-   "aksi": "Ukur tanda vital",
-   "grup": "Umum",
-   "nama": "Tanda vital",
-   "temuan": "TD 130/80, nadi 80, napas 20, suhu 36,4 °C.",
+  "an-bbtb": {
+   "temuan": "Tampak sakit sedang, compos mentis. BB 44 kg, TB 168 cm (IMT 15,6).",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-td": {
    "kunci": true,
    "segmen": [
     "pf/c2"
    ]
   },
-  {
-   "id": "f-wajah",
-   "label": "Wajah, mata",
-   "aksi": "Inspeksi wajah dan mata",
-   "grup": "Kepala",
-   "nama": "Wajah dan mata",
+  "ttv-nadi": {
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  "ttv-napas": {
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  "ttv-suhu": {
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  "ttv-spo2": {
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  "kp-wajah": {
    "temuan": "Wajah tidak simetris, konjungtiva tidak pucat, tidak ada diplopia.",
    "kunci": true,
    "segmen": [
     "pf/c3"
    ]
   },
-  {
-   "id": "f-leher",
-   "label": "Leher",
-   "aksi": "Palpasi KGB leher",
-   "grup": "Leher",
-   "nama": "KGB leher",
+  "mt-konj": {
+   "temuan": "Wajah tidak simetris, konjungtiva tidak pucat, tidak ada diplopia.",
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  "lh-kgb": {
    "temuan": "KGB leher kanan level II membesar 3 cm, keras, terfiksir, tidak nyeri.",
    "kunci": true,
    "segmen": [
     "pf/c4"
    ]
   },
-  {
-   "id": "f-rinoant",
-   "label": "Rinoskopi anterior",
-   "aksi": "Lakukan rinoskopi anterior",
-   "grup": "Hidung",
-   "nama": "Rinoskopi anterior",
+  "th-hidung": {
    "temuan": "Kiri lapang, konka eutrofi. Kanan: bekuan darah, tidak ada perdarahan aktif, tidak tampak massa.",
    "kunci": true,
    "segmen": [
     "pf/c5"
    ]
   },
-  {
-   "id": "f-rinopos",
-   "label": "Rinoskopi posterior",
-   "aksi": "Lakukan rinoskopi posterior",
-   "grup": "Tenggorok",
-   "nama": "Rinoskopi posterior",
+  "th-rinoposterior": {
    "temuan": "Massa di fossa Rosenmuller kanan, atap nasofaring kanan tidak rata.",
    "kunci": true,
    "segmen": [
     "pf/c6"
    ]
   },
-  {
-   "id": "f-faring",
-   "label": "Faring",
-   "aksi": "Periksa faring",
-   "grup": "Tenggorok",
-   "nama": "Faring",
+  "th-faring": {
    "temuan": "Dinding faring posterior granuler, tidak hiperemis.",
    "kunci": true,
    "segmen": [
     "pf/c7"
    ]
   },
-  {
-   "id": "f-otoskopi",
-   "label": "Otoskopi",
-   "aksi": "Lakukan otoskopi",
-   "grup": "Telinga",
-   "nama": "Otoskopi",
+  "th-telinga": {
    "temuan": "Kiri: MT utuh, refleks cahaya +. Kanan: MT utuh, refleks cahaya menurun.",
    "kunci": true,
    "segmen": [
     "pf/c8"
    ]
   },
-  {
-   "id": "f-penala",
-   "label": "Tes penala",
-   "aksi": "Tes Rinne, Weber, Schwabach",
-   "grup": "Telinga",
-   "nama": "Tes penala",
+  "th-garpu": {
    "temuan": "Rinne kanan negatif, kiri positif; Weber lateralisasi ke kanan; Schwabach memanjang.",
    "kunci": true,
    "segmen": [
@@ -246,485 +273,244 @@
     }
    ]
   },
-  {
-   "id": "f-saraf",
-   "label": "Saraf kranial",
-   "aksi": "Periksa saraf kranial",
-   "grup": "Neurologis",
-   "nama": "Saraf kranial",
-   "temuan": "Gerak bola mata normal, sensibilitas wajah normal.",
-   "kunci": false
+  "nr-kranial": {
+   "temuan": "Gerak bola mata normal, sensibilitas wajah normal."
   }
- ],
- "pp": [
-  {
-   "id": "dpl",
-   "label": "DPL, LED, hemostasis",
-   "aksi": "Pesan DPL, LED, PT/aPTT",
-   "grup": "Lab",
-   "tes": "DPL, LED, PT/aPTT",
-   "tersedia": true,
-   "waktuMenit": 60,
+ },
+ "penunjang": {
+  "dpl": {
    "hasil": "Hb 12,8; leukosit 7.900; trombosit 260.000; LED 38; PT/aPTT normal",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "ct",
-   "label": "CT/MRI",
-   "aksi": "Pesan CT kontras atau MRI",
-   "grup": "Pencitraan",
-   "tes": "CT scan nasofaring dengan kontras",
-   "tersedia": false,
-   "waktuMenit": 1440,
+  "led": {
+   "hasil": "Hb 12,8; leukosit 7.900; trombosit 260.000; LED 38; PT/aPTT normal",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "hemostasis": {
+   "hasil": "Hb 12,8; leukosit 7.900; trombosit 260.000; LED 38; PT/aPTT normal",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "ct-nasofaring": {
    "hasil": "Massa nasofaring kanan meluas ke fossa Rosenmuller, KGB leher kanan membesar.",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "staging",
-   "label": "Foto toraks, USG",
-   "aksi": "Pesan foto toraks dan USG abdomen",
-   "grup": "Pencitraan",
-   "tes": "Foto toraks dan USG abdomen",
-   "tersedia": false,
-   "waktuMenit": 1440,
+  "cxr": {
    "hasil": "Tidak tampak metastasis.",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "biopsi",
-   "label": "Biopsi",
-   "aksi": "Pesan biopsi nasofaring",
-   "grup": "PA",
-   "tes": "Biopsi massa nasofaring",
-   "tersedia": false,
-   "waktuMenit": 10080,
+  "usg-abd": {
+   "hasil": "Tidak tampak metastasis.",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ],
+   "tersedia": false
+  },
+  "biopsi": {
    "hasil": "Menunggu hasil di RS rujukan.",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "audio",
-   "label": "Audiometri",
-   "aksi": "Pesan audiometri",
-   "grup": "THT",
-   "tes": "Audiometri nada murni",
-   "tersedia": false,
-   "waktuMenit": 1440,
+  "audiometri": {
    "hasil": "Tuli konduktif telinga kanan.",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "bta",
-   "label": "BTA",
-   "aksi": "Pesan BTA sputum",
-   "grup": "Lab",
-   "tes": "BTA sputum",
-   "tersedia": true,
-   "waktuMenit": 1440,
-   "hasil": "Negatif",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Mendukung menyingkirkan TB kelenjar, tetapi massa nasofaring mengarah ke KNF."
+  "bta": {
+   "hasil": "Negatif"
   },
-  {
-   "id": "ebv",
-   "label": "Serologi EBV",
-   "aksi": "Pesan serologi EBV",
-   "grup": "Lab",
-   "tes": "IgA VCA EBV",
-   "tersedia": false,
-   "waktuMenit": 4320,
+  "ebv": {
    "hasil": "Tidak tersedia.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Pendukung skrining; diagnosis pasti dengan biopsi."
+   "tersedia": false
+  },
+  "hb-poct": {
+   "hasil": "Hb 12,8 g/dL"
   }
- ],
- "tindakan": [
-  {
-   "id": "trotter",
-   "label": "Tekan hidung",
-   "aksi": "Duduk condong, tekan cuping",
-   "nama": "Duduk condong ke depan, tekan cuping hidung 10 menit",
-   "grup": "prosedur",
+ },
+ "tindakan": {
+  "pr-epistaksis": {
    "nilai": "benar",
    "alasan": "Pertolongan awal epistaksis; perdarahan sudah berhenti, bekuan dibersihkan.",
-   "dosisOpsi": [],
    "respons": "Tidak ada perdarahan baru."
   },
-  {
-   "id": "tampon",
-   "label": "Tampon anterior",
-   "aksi": "Pasang tampon anterior",
-   "nama": "Tampon anterior bila berdarah lagi",
-   "grup": "prosedur",
+  "pr-tampon": {
    "nilai": "benar",
    "alasan": "Atasi perdarahan: tampon atau kauterisasi (slide).",
-   "dosisOpsi": [],
    "respons": "Tampon siap; perdarahan tidak berulang.",
    "segmen": [
     "tatalaksana/c1"
    ]
   },
-  {
-   "id": "analgetik",
-   "label": "Analgetik",
-   "aksi": "Berikan parasetamol",
-   "nama": "Parasetamol oral",
-   "grup": "obat",
+  "parasetamol": {
    "nilai": "benar",
    "alasan": "Analgetik (slide); parasetamol tidak mengganggu pembekuan.",
-   "dosisOpsi": [],
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c1"
    ]
   },
-  {
-   "id": "rujuk",
-   "label": "Rujuk THT",
-   "aksi": "Rujuk ke THT",
-   "nama": "Rujuk ke spesialis THT, pastikan datang",
-   "grup": "rujukan",
-   "nilai": "benar",
-   "alasan": "Suspek KNF: rujuk THT untuk biopsi dan staging, pastikan pasien datang (slide).",
-   "dosisOpsi": [],
-   "respons": "Rujukan dibuat, puskesmas akan menelepon memastikan kedatangan.",
-   "segmen": [
-    "tatalaksana/c2"
-   ]
-  },
-  {
-   "id": "ttv",
-   "label": "Pantau perdarahan",
-   "aksi": "Observasi perdarahan",
-   "nama": "Observasi 30 menit dan TTV",
-   "grup": "monitoring",
+  "mon-ttv": {
    "nilai": "benar",
    "alasan": "Pastikan tidak berdarah ulang sebelum pulang membawa rujukan.",
-   "dosisOpsi": [],
    "respons": "Stabil."
   },
-  {
-   "id": "aspirin",
-   "label": "Aspirin",
-   "aksi": "Berikan aspirin",
-   "nama": "Asam asetilsalisilat untuk nyeri",
-   "grup": "obat",
+  "aspirin": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Antiplatelet memperberat epistaksis.",
-   "dosisOpsi": [],
    "respons": "Mimisan berulang."
   },
-  {
-   "id": "asamMef",
-   "label": "NSAID",
-   "aksi": "Berikan ibuprofen",
-   "nama": "Ibuprofen 3 x 400 mg",
-   "grup": "obat",
+  "ibuprofen": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "NSAID mengganggu fungsi trombosit pada pasien epistaksis; parasetamol dipilih.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "tengadah",
-   "label": "Tengadah",
-   "aksi": "Tengadahkan kepala",
-   "nama": "Kepala ditengadahkan dan baring telentang",
-   "grup": "prosedur",
+  "nf-tengadah": {
    "nilai": "salah",
-   "tipe": "usang",
    "alasan": "Darah tertelan dan bisa teraspirasi; posisi benar duduk condong ke depan.",
-   "dosisOpsi": [],
    "respons": "Pasien mual dan batuk darah."
   },
-  {
-   "id": "biopsiPkm",
-   "label": "Biopsi di PKM",
-   "aksi": "Biopsi massa di puskesmas",
-   "nama": "Biopsi nasofaring di puskesmas",
-   "grup": "prosedur",
+  "pr-biopsi": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Massa nasofaring vaskular: biopsi tanpa endoskopi dan fasilitas memicu perdarahan hebat; dilakukan THT.",
-   "dosisOpsi": [],
    "respons": "Perdarahan hebat."
   },
-  {
-   "id": "eksisi",
-   "label": "Eksisi KGB",
-   "aksi": "Eksisi benjolan leher",
-   "nama": "Eksisi atau biopsi terbuka KGB leher",
-   "grup": "prosedur",
+  "oat-kdt": {
    "nilai": "salah",
-   "tipe": "waktu",
-   "alasan": "Biopsi nasofaring dulu; eksisi KGB mendahului diagnosis primer mengganggu staging dan prognosis.",
-   "dosisOpsi": [],
-   "respons": "Ditunda."
-  },
-  {
-   "id": "oat",
-   "label": "OAT empiris",
-   "aksi": "Mulai OAT",
-   "nama": "OAT empiris untuk benjolan leher",
-   "grup": "obat",
-   "nilai": "salah",
-   "tipe": "waktu",
    "alasan": "Belum ada bukti TB; ada massa nasofaring. OAT empiris menunda diagnosis keganasan.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "tamponpost",
-   "label": "Tampon posterior",
-   "aksi": "Pasang tampon posterior",
-   "nama": "Tampon Bellocq",
-   "grup": "prosedur",
+  "pr-tampon-post": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Perdarahan sudah berhenti; tampon posterior untuk perdarahan posterior yang tidak berhenti.",
-   "dosisOpsi": [],
    "respons": "Pasien kesakitan."
   },
-  {
-   "id": "antibiotik",
-   "label": "Antibiotik",
-   "aksi": "Berikan amoksisilin",
-   "nama": "Amoksisilin 3 x 500 mg",
-   "grup": "obat",
+  "amoksisilin": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Tidak ada infeksi; benjolan keras tidak nyeri bukan limfadenitis bakterial.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "traneksamat",
-   "label": "Asam traneksamat",
-   "aksi": "Berikan asam traneksamat",
-   "nama": "Asam traneksamat 3 x 500 mg",
-   "grup": "obat",
+  "traneksamat": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Perdarahan sudah berhenti.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "observasi",
-   "label": "Observasi 3 bulan",
-   "aksi": "Observasi benjolan 3 bulan",
-   "nama": "Observasi benjolan leher 3 bulan",
-   "grup": "rujukan",
-   "nilai": "salah",
-   "tipe": "waktu",
-   "alasan": "Massa nasofaring dan KGB keras membesar perlu rujukan segera; menunda memperburuk stadium.",
-   "dosisOpsi": [],
-   "respons": "Pasien pulang."
-  },
-  {
-   "id": "o2",
-   "label": "Oksigen",
-   "aksi": "Berikan oksigen",
-   "nama": "Oksigen nasal kanul",
-   "grup": "oksigen",
+  "o2-nk": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "SpO2 98%, tidak sesak.",
-   "dosisOpsi": [],
    "respons": "Dipasang."
   },
-  {
-   "id": "guyur",
-   "label": "Cairan IV",
-   "aksi": "Pasang infus guyur",
-   "nama": "NaCl 0,9% 1 L diguyur",
-   "grup": "cairan",
+  "cr-nacl": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Hemodinamik stabil, perdarahan berhenti.",
-   "dosisOpsi": [],
    "respons": "Infus terpasang."
   }
- ],
- "diagnosis": {
-  "kerja": "Suspek karsinoma nasofaring dekstra",
-  "sinonim": [
-   "Karsinoma nasofaring",
-   "Suspek KNF dekstra",
-   "KNF dekstra",
-   "Suspek karsinoma nasofaring",
-   "Tumor nasofaring dekstra suspek ganas"
-  ],
-  "dd": [
-   {
-    "teks": "Polip nasal",
-    "alasan": "Rinoskopi anterior tanpa massa; massa di fossa Rosenmuller (nasofaring)."
-   },
-   {
-    "teks": "Limfadenopati TB",
-    "alasan": "Massa nasofaring dan tuli konduktif unilateral; KGB keras tidak nyeri tanpa gejala TB."
-   },
-   {
-    "teks": "Parotitis",
-    "alasan": "Benjolan di leher level II, bukan kelenjar parotis; tidak nyeri."
-   },
-   {
-    "teks": "Limfoma maligna",
-    "alasan": "Ada massa primer di nasofaring dengan gejala hidung dan telinga satu sisi."
-   }
-  ],
-  "pengecoh": [
-   {
-    "teks": "Angiofibroma nasofaring juvenil",
-    "jenis": "lookalike",
-    "alasan": "Khas remaja laki-laki; pasien 42 tahun dengan KGB leher dan faktor risiko KNF."
-   },
-   {
-    "teks": "Epistaksis anterior ec pleksus Kiesselbach",
-    "jenis": "lookalike",
-    "alasan": "Perdarahan berasal dari massa nasofaring dengan gejala telinga dan leher."
-   },
-   {
-    "teks": "Epistaksis ec hipertensi",
-    "jenis": "lookalike",
-    "alasan": "TD 130/80."
-   },
-   {
-    "teks": "Otitis media efusi primer",
-    "jenis": "lookalike",
-    "alasan": "Tuli konduktif unilateral dewasa disertai massa nasofaring: sekunder akibat sumbatan tuba."
-   },
-   {
-    "teks": "KNF dengan metastasis jauh",
-    "jenis": "derajat",
-    "alasan": "Belum ada bukti metastasis; foto toraks dan USG perlu."
-   },
-   {
-    "teks": "Anemia akibat perdarahan",
-    "jenis": "komplikasi",
-    "alasan": "Hb 12,8, konjungtiva tidak pucat, hemodinamik stabil."
-   },
-   {
-    "teks": "Rinosinusitis kronik",
-    "jenis": "lookalike",
-    "alasan": "Tanpa sekret purulen atau nyeri wajah; ada massa nasofaring."
-   }
-  ],
-  "segmen": [
-   "diagnosis/c1"
-  ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Jelaskan penyakit: mimisan dan telinga penuh gejala massa di belakang hidung",
+ "konsul": {
+  "sp-tht": {
+   "nilai": "benar",
+   "cito": false,
+   "alasan": "Suspek KNF: rujuk THT untuk biopsi dan staging, pastikan pasien datang (slide)."
+  }
+ },
+ "edukasi": {
+  "peny-diagnosis": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Jelaskan penyakit: mimisan dan telinga penuh gejala massa di belakang hidung"
+  },
+  "peny-perjalanan": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
    ]
   },
-  {
-   "id": "e2",
-   "teks": "Hindari ikan asin, makanan asin dan bakar, makanan kaleng",
+  "gh-awetan": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "detail": "Hindari ikan asin, makanan asin dan bakar, makanan kaleng"
   },
-  {
-   "id": "e3",
-   "teks": "Berhenti merokok",
+  "gh-rokok": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "detail": "Berhenti merokok"
   },
-  {
-   "id": "e4",
-   "teks": "Benjolan tidak nyeri berarti jinak, tidak perlu diperiksa",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-benjolan-jinak": {
+   "nilai": "salah",
    "alasan": "Benjolan keras tidak nyeri yang membesar justru curiga ganas."
   },
-  {
-   "id": "e5",
-   "teks": "Mimisan karena panas dalam, cukup minum air kelapa",
-   "kunci": false,
-   "jenis": "mitos",
+  "m-panas-dalam": {
+   "nilai": "salah",
    "alasan": "Mimisan unilateral berulang dengan massa nasofaring perlu evaluasi THT."
   },
-  {
-   "id": "e6",
-   "teks": "Benjolan bisa dikempiskan dengan pijat atau tusuk jarum",
-   "kunci": false,
-   "jenis": "keliru",
-   "alasan": "Manipulasi tidak mengobati dan menunda diagnosis."
-  },
-  {
-   "id": "e7",
-   "teks": "Harus berhenti kerja dan dirawat sampai hasil biopsi keluar",
-   "kunci": false,
-   "jenis": "berlebihan",
+  "b-rawat-sampai": {
+   "nilai": "berlebihan",
    "alasan": "Rawat jalan sambil menunggu biopsi dan staging di RS rujukan."
   }
- ],
- "disposisi": {
-  "benar": "rujuk",
-  "alasanOpsi": [
+ },
+ "diagnosis": {
+  "final": "npc",
+  "dd": [
    {
-    "teks": "Perdarahan terkendali; rujuk THT untuk biopsi dan staging, pastikan pasien datang",
-    "benar": true,
-    "jenis": "tepat"
+    "id": "tb-ekstraparu",
+    "alasan": "Massa nasofaring dan tuli konduktif unilateral; KGB keras tidak nyeri tanpa gejala TB."
    },
    {
-    "teks": "Pulang, mimisan sudah berhenti",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Ada massa nasofaring dan KGB leher: suspek keganasan."
+    "id": "parotitis",
+    "alasan": "Benjolan di leher level II, bukan kelenjar parotis; tidak nyeri."
    },
    {
-    "teks": "Kontrol 1 bulan untuk lihat benjolan",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Menunda diagnosis keganasan (SKDI 2: rujuk)."
-   },
-   {
-    "teks": "Rawat inap di puskesmas untuk observasi",
-    "benar": false,
-    "jenis": "lain",
-    "alasan": "Puskesmas tidak dapat menegakkan diagnosis; perdarahan sudah berhenti."
-   },
-   {
-    "teks": "Rujuk IGD untuk transfusi dan tampon posterior",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Hemodinamik stabil, Hb 12,8, tanpa perdarahan aktif."
+    "id": "limfoma",
+    "alasan": "Ada massa primer di nasofaring dengan gejala hidung dan telinga satu sisi."
    }
   ],
+  "penyerta": [],
+  "pengecoh": {
+   "epistaksis": "Perdarahan berasal dari massa nasofaring dengan gejala telinga dan leher.",
+   "ome": "Tuli konduktif unilateral dewasa disertai massa nasofaring: sekunder akibat sumbatan tuba.",
+   "rinosinusitis": "Tanpa sekret purulen atau nyeri wajah; ada massa nasofaring."
+  },
+  "klasifikasi": []
+ },
+ "disposisi": {
+  "benar": "rujuk",
   "penjelasan": {
    "pulang": "Mimisan berhenti, tetapi massa nasofaring dan KGB leher harus dievaluasi THT.",
-   "kontrol": "SKDI 2: dokter umum merujuk, tidak menunggu.",
-   "rawat": "Tidak ada indikasi rawat; diagnosis dan terapi di RS rujukan."
+   "pulang-kontrol": "SKDI 2: dokter umum merujuk, tidak menunggu.",
+   "rawat-inap": "Tidak ada indikasi rawat; diagnosis dan terapi di RS rujukan.",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
+ "targetWaktu": [],
  "catatan": [
   "Sumber menulis audiometri 'tuli konduktif kiri', sedangkan temuan lain mengarah ke sisi kanan; simulasi memakai kanan."
  ]
