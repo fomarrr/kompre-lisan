@@ -381,7 +381,6 @@
    "label": "Rehidrasi IV",
    "aksi": "Berikan KaEN 3B",
    "nama": "Rehidrasi IV KaEN 3B",
-   "jenis": "cairan",
    "dosisOpsi": [
     {
      "teks": "10–15 kg 175",
@@ -391,26 +390,37 @@
     {
      "teks": "x",
      "benar": false,
-     "label": "200 mL/kg/hari"
+     "label": "200 mL/kg/hari",
+     "alasan": "200 mL/kg/hari untuk berat 3–10 kg; anak ini 10,5 kg (kelompok 10–15 kg: 175).",
+     "jebakan": "dosis"
     },
     {
      "teks": "x",
      "benar": false,
-     "label": "100 mL/kg/hari"
+     "label": "135 mL/kg/hari",
+     "alasan": "135 mL/kg/hari untuk berat > 15 kg; terlalu sedikit untuk anak 10,5 kg.",
+     "jebakan": "dosis"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "1.840 mL dalam 1 jam",
+     "alasan": "Itu jumlah sehari (175 mL/kg/hari), bukan untuk diguyur dalam 1 jam: risiko kelebihan cairan.",
+     "jebakan": "harian-perkali"
     }
    ],
    "nilai": "benar",
    "alasan": "BB 10,5 kg: KaEN 3B 175 mL/kg/hari, lalu maintenance KaEN 1B (slide).",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "grup": "cairan"
   },
   {
    "id": "zinc",
    "label": "Zinc",
    "aksi": "Berikan zinc",
    "nama": "Zinc",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "10 mg selama 14 hari",
@@ -419,12 +429,23 @@
     {
      "teks": "x",
      "benar": false,
-     "label": "20 mg selama 3 hari"
+     "label": "20 mg selama 3 hari",
+     "alasan": "Zinc diberikan 10–14 hari penuh walau diare sudah berhenti; slide 10 mg 14 hari untuk berat > 10 kg.",
+     "jebakan": "dosis"
     },
     {
      "teks": "x",
      "benar": false,
-     "label": "10 mg selama 3 hari"
+     "label": "10 mg selama 3 hari",
+     "alasan": "Durasi kurang; zinc 14 hari (slide).",
+     "jebakan": "frekuensi"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "50 mg zinc sulfat",
+     "alasan": "Dosis tablet dewasa; anak 10 mg (slide).",
+     "jebakan": "dewasa-anak"
     }
    ],
    "nilai": "benar",
@@ -432,87 +453,204 @@
    "segmen": [
     "tatalaksana/c1"
    ],
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "grup": "obat"
   },
   {
    "id": "mpasi",
    "label": "Nutrisi",
    "aksi": "Lanjutkan ASI dan MPASI",
    "nama": "Lanjutkan ASI dan MPASI, sedikit tapi sering",
-   "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "benar",
    "alasan": "Nutrisi tetap diberikan (slide).",
    "segmen": [
     "tatalaksana/c2"
    ],
-   "respons": "Ibu mulai menyusui lagi."
+   "respons": "Ibu mulai menyusui lagi.",
+   "grup": "prosedur"
   },
   {
    "id": "loperamid",
    "label": "Loperamid",
    "aksi": "Berikan loperamid",
    "nama": "Loperamid",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "berbahaya",
    "alasan": "Antimotilitas dikontraindikasikan pada anak di bawah 2 tahun: risiko ileus dan depresi SSP.",
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "grup": "obat",
+   "tipe": "kontraindikasi"
   },
   {
    "id": "kotri",
    "label": "Kotrimoksazol",
    "aksi": "Berikan kotrimoksazol",
    "nama": "Kotrimoksazol",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "salah",
    "alasan": "Anak ini tidak perlu antibiotik: tidak ada darah, kolera, atau faktor risiko (slide).",
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "grup": "obat",
+   "tipe": "berlebihan"
   },
   {
    "id": "metro",
    "label": "Metronidazol",
    "aksi": "Berikan metronidazol",
    "nama": "Metronidazol",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "salah",
    "alasan": "Tidak ada trofozoit E. histolytica atau Giardia; diare belum 14 hari (slide).",
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "grup": "obat",
+   "tipe": "segolongan"
   },
   {
    "id": "puasa",
    "label": "Puasakan",
    "aksi": "Puasakan anak",
    "nama": "Puasakan anak sampai diare berhenti",
-   "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "salah",
    "alasan": "Nutrisi harus dilanjutkan; puasa memperlambat pemulihan mukosa.",
-   "respons": "Anak rewel dan haus."
+   "respons": "Anak rewel dan haus.",
+   "grup": "prosedur",
+   "tipe": "usang"
   },
   {
    "id": "probiotik",
    "label": "Probiotik",
    "aksi": "Berikan probiotik",
    "nama": "Probiotik",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "netral",
    "alasan": "Tidak ada di kunci slide; tidak mengganti rehidrasi dan zinc.",
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "grup": "obat",
+   "tipe": "berlebihan"
   },
   {
    "id": "parasetamol",
    "label": "Parasetamol",
    "aksi": "Berikan parasetamol",
    "nama": "Parasetamol sirup",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "netral",
    "alasan": "Boleh untuk demam, tetapi bukan prinsip utama tata laksana diare.",
-   "respons": "Suhu turun sedikit."
+   "respons": "Suhu turun sedikit.",
+   "grup": "obat",
+   "tipe": "berlebihan"
+  },
+  {
+   "id": "nilaiulang",
+   "label": "Nilai ulang",
+   "aksi": "Nilai ulang dehidrasi",
+   "nama": "Timbang dan nilai ulang derajat dehidrasi berkala",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Derajat dehidrasi dinilai dengan tanda WHO dan timbang anak (slide); dipantau selama rehidrasi.",
+   "dosisOpsi": [],
+   "respons": "BB 10,5 kg dicatat; tanda dehidrasi dinilai ulang tiap jam.",
+   "segmen": [
+    "diagnosis/c4"
+   ]
+  },
+  {
+   "id": "oralit",
+   "label": "Oralit",
+   "aksi": "Berikan oralit",
+   "nama": "Oralit 75 mL/kg dalam 3 jam",
+   "grup": "cairan",
+   "nilai": "netral",
+   "tipe": "lain",
+   "alasan": "Rencana B WHO yang baku untuk dehidrasi ringan-sedang, tetapi kunci slide memakai rehidrasi IV KaEN 3B pada anak ini.",
+   "dosisOpsi": [],
+   "respons": "Anak minum sedikit, sempat muntah sekali."
+  },
+  {
+   "id": "d5",
+   "label": "Dekstrosa 5%",
+   "aksi": "Infus D5%",
+   "nama": "Infus D5% tanpa elektrolit",
+   "grup": "cairan",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Cairan tanpa elektrolit tidak mengganti natrium dan kalium yang hilang lewat diare; risiko hiponatremia.",
+   "dosisOpsi": [],
+   "respons": "Infus berjalan; anak tetap lemas."
+  },
+  {
+   "id": "rlbolus",
+   "label": "Bolus RL",
+   "aksi": "Bolus RL 20 mL/kg",
+   "nama": "RL 20 mL/kg bolus cepat berulang",
+   "grup": "cairan",
+   "nilai": "salah",
+   "tipe": "berlebihan",
+   "alasan": "Bolus cepat untuk syok/dehidrasi berat; anak ini tidak syok (CRT < 2 detik, akral hangat).",
+   "dosisOpsi": [],
+   "respons": "Cairan masuk cepat; anak mulai sembab kelopak mata."
+  },
+  {
+   "id": "ka1b",
+   "label": "Maintenance awal",
+   "aksi": "Langsung cairan rumatan",
+   "nama": "Langsung KaEN 1B rumatan tanpa rehidrasi",
+   "grup": "cairan",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "KaEN 1B rumatan diberikan setelah defisit diganti dengan KaEN 3B (slide); memulai rumatan dulu tidak mengganti defisit.",
+   "dosisOpsi": [],
+   "respons": "Infus berjalan pelan; anak tetap tampak haus."
+  },
+  {
+   "id": "kaolin",
+   "label": "Adsorben",
+   "aksi": "Berikan kaolin-pektin",
+   "nama": "Kaolin-pektin sirup",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Adsorben sudah ditinggalkan untuk diare anak: tidak mengurangi kehilangan cairan, hanya mengubah konsistensi feses.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "metoklo",
+   "label": "Antiemetik",
+   "aksi": "Berikan metoklopramid",
+   "nama": "Metoklopramid 0,15 mg/kg IV",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "kontraindikasi",
+   "alasan": "Metoklopramid pada balita berisiko reaksi ekstrapiramidal; muntah membaik dengan rehidrasi.",
+   "dosisOpsi": [],
+   "respons": "Diberikan; anak tampak gelisah."
+  },
+  {
+   "id": "kateter",
+   "label": "Kateter urin",
+   "aksi": "Pasang kateter urin",
+   "nama": "Pasang kateter urin untuk diuresis",
+   "grup": "prosedur",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Diuresis cukup dipantau lewat popok yang ditimbang; kateter menambah risiko infeksi.",
+   "dosisOpsi": [],
+   "respons": "Urin 20 mL, pekat."
+  },
+  {
+   "id": "rujukrs",
+   "label": "Rujuk RS",
+   "aksi": "Rujuk ke RS",
+   "nama": "Rujuk ke rumah sakit",
+   "grup": "rujukan",
+   "nilai": "salah",
+   "tipe": "berlebihan",
+   "alasan": "Dehidrasi ringan-sedang tanpa komplikasi bisa direhidrasi di puskesmas rawat inap.",
+   "dosisOpsi": [],
+   "respons": "Keluarga menyiapkan kendaraan; rehidrasi tertunda."
   }
  ],
  "status": [
@@ -522,7 +660,7 @@
     "td": "90/60",
     "nadi": 130,
     "napas": 32,
-    "suhu": 38.0,
+    "suhu": 38,
     "spo2": 98
    },
    "deskripsi": "Gelisah, rewel, minum dengan lahap. Mata cekung, mukosa kering.",
@@ -613,14 +751,86 @@
    "Diare akut dehidrasi tidak berat"
   ],
   "dd": [
-   "Intoleransi laktosa",
-   "Infeksi saluran kemih"
+   {
+    "teks": "Intoleransi laktosa",
+    "alasan": "Feses asam (pH 5) dan eritema natum bisa terjadi sekunder setelah diare akut; diare masih akut dan terapi utama tetap rehidrasi."
+   },
+   {
+    "teks": "Infeksi saluran kemih",
+    "alasan": "Urinalisis leukosit 0–1/LPB, nitrit negatif; demam dijelaskan oleh diare."
+   }
   ],
   "pengecoh": [
-   "Diare akut dengan dehidrasi berat",
-   "Disentri",
-   "Kolera"
+   {
+    "teks": "Diare akut dengan dehidrasi berat",
+    "jenis": "derajat",
+    "alasan": "Anak gelisah (bukan letargis), akral hangat, CRT < 2 detik: belum berat."
+   },
+   {
+    "teks": "Diare akut tanpa dehidrasi",
+    "jenis": "derajat",
+    "alasan": "Mata cekung, mukosa kering, cubitan kulit kembali lambat, gelisah: sudah dehidrasi."
+   },
+   {
+    "teks": "Diare persisten",
+    "jenis": "derajat",
+    "alasan": "Diare baru beberapa hari, belum ≥ 14 hari."
+   },
+   {
+    "teks": "Disentri",
+    "jenis": "lookalike",
+    "alasan": "Feses tanpa darah dan lendir, leukosit feses 0–2/LPB."
+   },
+   {
+    "teks": "Kolera",
+    "jenis": "lookalike",
+    "alasan": "Feses tidak seperti air cucian beras dan tidak ada wabah; dehidrasi tidak berat mendadak."
+   },
+   {
+    "teks": "Intususepsi",
+    "jenis": "lookalike",
+    "alasan": "Tidak ada feses lendir darah (currant jelly) atau massa; bising usus meningkat tanpa tanda obstruksi."
+   },
+   {
+    "teks": "Demam tifoid",
+    "jenis": "lookalike",
+    "alasan": "Demam baru bersamaan dengan diare akut; tanpa demam bertahap > 7 hari atau tanda sistemik tifoid."
+   },
+   {
+    "teks": "Syok hipovolemik",
+    "jenis": "komplikasi",
+    "alasan": "Akral hangat, CRT < 2 detik, kesadaran baik: belum syok."
+   },
+   {
+    "teks": "Hipokalemia",
+    "jenis": "komplikasi",
+    "alasan": "K 3,6 masih normal."
+   },
+   {
+    "teks": "Gizi buruk",
+    "jenis": "komplikasi",
+    "alasan": "BB 10,5 kg dengan PB 80 cm sesuai gizi baik; tidak ada edema atau wasting."
+   }
   ],
+  "klasifikasi": {
+   "tanya": "Kategori dehidrasi WHO?",
+   "opsi": [
+    {
+     "teks": "A: tanpa dehidrasi, < 5% BB",
+     "benar": false,
+     "alasan": "Sudah ada tanda dehidrasi (mata cekung, turgor lambat, gelisah)."
+    },
+    {
+     "teks": "B: ringan-sedang, 5–10% BB",
+     "benar": true
+    },
+    {
+     "teks": "C: berat, > 10% BB",
+     "benar": false,
+     "alasan": "Tidak letargis, CRT normal, masih mau minum."
+    }
+   ]
+  },
   "segmen": [
    "diagnosis/c1",
    "diagnosis/c4"
@@ -662,17 +872,30 @@
   {
    "id": "e5",
    "teks": "Hentikan ASI selama diare",
-   "kunci": false
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "ASI tetap diberikan selama diare; menghentikan ASI memperburuk dehidrasi dan gizi."
   },
   {
    "id": "e6",
    "teks": "Larutan teh dan garam cukup sebagai pengganti oralit",
-   "kunci": false
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Larutan rumah tidak setara oralit; oralit osmolaritas rendah yang dianjurkan."
   },
   {
    "id": "e7",
    "teks": "Beli obat antidiare di warung bila BAB masih cair",
-   "kunci": false
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Obat antidiare (loperamid, adsorben) tidak dianjurkan pada anak dan bisa berbahaya."
+  },
+  {
+   "id": "e8",
+   "teks": "Minumkan oralit sekaligus banyak supaya cepat pulih",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Oralit diberikan sedikit-sedikit dengan sendok; minum banyak sekaligus memicu muntah."
   }
  ],
  "disposisi": {
@@ -680,21 +903,39 @@
   "alasanOpsi": [
    {
     "teks": "Rehidrasi IV dan observasi sampai dehidrasi teratasi",
-    "benar": true
+    "benar": true,
+    "jenis": "tepat"
    },
    {
     "teks": "Pulang dengan oralit saja karena demam tidak tinggi",
-    "benar": false
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Kunci slide memakai rehidrasi IV dan anak perlu dinilai ulang setelah rehidrasi."
    },
    {
     "teks": "Rujuk ke RS karena butuh antibiotik",
-    "benar": false
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Anak ini tidak butuh antibiotik (slide) dan bisa ditangani di puskesmas rawat inap."
    },
    {
     "teks": "Kontrol besok tanpa terapi",
-    "benar": false
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Dehidrasi ringan-sedang harus direhidrasi sekarang."
+   },
+   {
+    "teks": "Rawat di ICU anak karena demam dan diare",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Tidak syok dan tidak ada gangguan kesadaran; ICU tidak perlu."
    }
-  ]
+  ],
+  "penjelasan": {
+   "pulang": "Anak masih dehidrasi ringan-sedang dan kunci slide memakai rehidrasi IV: belum boleh pulang.",
+   "kontrol": "Menunda rehidrasi sampai besok berisiko jatuh ke dehidrasi berat.",
+   "rujuk": "Puskesmas rawat inap mampu memberi rehidrasi IV; tidak ada indikasi rujuk."
+  }
  },
  "targetWaktu": [
   {
