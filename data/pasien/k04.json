@@ -1,9 +1,18 @@
 {
  "id": "k04",
+ "format": 2,
  "setting": "poli",
  "akut": false,
  "keterangan": "Poli penyakit dalam RSUD dengan layanan VCT/PDP; tes HIV, CD4, BTA, dan foto toraks tersedia; viral load dan endoskopi harus dirujuk.",
- "identitas": "Tn. AT, 23 tahun",
+ "laporanAwal": {
+  "sumber": "Pendaftaran poli",
+  "teks": "Tn. AT 23 tahun dengan keluhan nyeri menelan sejak 1 bulan yang lalu. Ada rasa terbakar di dada dan nyeri perut."
+ },
+ "identitas": {
+  "nama": "Tn. AT",
+  "umur": 23,
+  "jk": "L"
+ },
  "keluhan": "Nyeri menelan sejak 1 bulan",
  "pembuka": "Dok, sudah sebulan kalau menelan sakit sekali. Dada juga panas, perut sakit. Makan jadi susah.",
  "vitalAwal": {
@@ -13,37 +22,22 @@
   "suhu": 38.1,
   "spo2": 96
  },
- "anamnesis": [
-  {
-   "id": "a-telan",
-   "label": "Nyeri menelan",
-   "aksi": "Tanyakan karakter nyeri menelan",
-   "grup": "Keluhan utama",
-   "tanya": "Sejak kapan? Sakit menelan makanan padat atau cair juga?",
+ "anamnesis": {
+  "th-tenggorok": {
    "jawab": "Sebulan, Dok. Makan nasi sakit, minum air juga perih. Sekarang cuma bisa bubur.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-rasa",
-   "label": "Rasa di mulut",
-   "aksi": "Tanyakan rasa di mulut dan tenggorok",
-   "grup": "Keluhan utama",
-   "tanya": "Mulut terasa pahit atau asam? Tenggorok panas atau ada benjolan?",
+  "ku-kualitas": {
    "jawab": "Mulut tidak enak, agak pahit. Tenggorok seperti terbakar, tidak ada benjolan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-putih",
-   "label": "Bercak mulut",
-   "aksi": "Tanyakan sariawan dan bercak putih",
-   "grup": "Keluhan penyerta",
-   "tanya": "Ada sariawan atau bercak putih di lidah? Dada terasa terbakar?",
+  "th-sariawan": {
    "jawab": "Ada putih-putih di lidah, dikerok malah berdarah. Dada panas terus.",
    "kunci": true,
    "segmen": [
@@ -51,12 +45,7 @@
     "anamnesis/c11"
    ]
   },
-  {
-   "id": "a-maag",
-   "label": "Riwayat maag",
-   "aksi": "Tanyakan riwayat maag",
-   "grup": "Keluhan penyerta",
-   "tanya": "Pernah sakit maag atau minum obat maag?",
+  "ob-keluhan": {
    "jawab": "Sudah minum obat maag dari warung, tidak membaik.",
    "kunci": true,
    "segmen": [
@@ -64,12 +53,15 @@
     "anamnesis/c14"
    ]
   },
-  {
-   "id": "a-bb",
-   "label": "Berat badan",
-   "aksi": "Tanyakan BB dan nafsu makan",
-   "grup": "Gejala sistemik",
-   "tanya": "Berat badan dan nafsu makan bagaimana?",
+  "gi-ulu": {
+   "jawab": "Sudah minum obat maag dari warung, tidak membaik.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2",
+    "anamnesis/c14"
+   ]
+  },
+  "um-bb": {
    "jawab": "Turun banyak, Dok. Dulu 60, sekarang sekitar 50 kilo. Tidak nafsu makan.",
    "kunci": true,
    "segmen": [
@@ -77,36 +69,36 @@
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-suara",
-   "label": "Suara, telinga",
-   "aksi": "Tanyakan suara dan pendengaran",
-   "grup": "Gejala sistemik",
-   "tanya": "Ada perubahan suara atau gangguan dengar?",
+  "um-nafsu": {
+   "jawab": "Turun banyak, Dok. Dulu 60, sekarang sekitar 50 kilo. Tidak nafsu makan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3",
+    "anamnesis/c4"
+   ]
+  },
+  "th-suara": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-seringsakit",
-   "label": "Sering sakit",
-   "aksi": "Tanyakan sering sakit, benjolan",
-   "grup": "Gejala sistemik",
-   "tanya": "Belakangan sering sakit? Ada benjolan di tubuh?",
+  "th-pendengaran": {
+   "jawab": "Tidak ada.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "hm-benjolan": {
    "jawab": "Iya, gampang sakit. Ada benjolan kecil di leher.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-demam",
-   "label": "Demam",
-   "aksi": "Tanyakan pola demam",
-   "grup": "Gejala sistemik",
-   "tanya": "Demam? Polanya bagaimana, sudah berapa lama?",
+  "um-demam": {
    "jawab": "Hampir tiap sore-malam demam, sudah lebih dari sebulan. Minum parasetamol turun sebentar.",
    "kunci": true,
    "segmen": [
@@ -114,12 +106,7 @@
     "anamnesis/c10"
    ]
   },
-  {
-   "id": "a-diare",
-   "label": "Diare",
-   "aksi": "Tanyakan diare",
-   "grup": "Gejala sistemik",
-   "tanya": "BAB bagaimana? Sejak kapan, berapa kali, ada darah atau lendir?",
+  "gi-diare": {
    "jawab": "Mencret sudah 2 bulan, 4–5 kali sehari, cair, tidak ada lendir atau darah.",
    "kunci": true,
    "segmen": [
@@ -127,36 +114,35 @@
     "anamnesis/c9"
    ]
   },
-  {
-   "id": "a-dehidrasi",
-   "label": "Tanda dehidrasi",
-   "aksi": "Tanyakan tanda dehidrasi",
-   "grup": "Gejala sistemik",
-   "tanya": "Masih bisa minum? Mulut kering? Kapan terakhir kencing?",
+  "gu-volume": {
    "jawab": "Masih bisa minum walau perih. Mulut kering, kencing terakhir tadi pagi, sedikit. Lemas.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
    ]
   },
-  {
-   "id": "a-kulit",
-   "label": "Kulit",
-   "aksi": "Tanyakan keluhan kulit",
-   "grup": "Infeksi oportunistik",
-   "tanya": "Ada gatal, kulit kering, bintil, atau kutil?",
+  "um-lemas": {
+   "jawab": "Masih bisa minum walau perih. Mulut kering, kencing terakhir tadi pagi, sedikit. Lemas.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c9"
+   ]
+  },
+  "kl-ruam": {
    "jawab": "Kulit kering dan gatal-gatal, ada bintil merah gatal di lengan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
    ]
   },
-  {
-   "id": "a-infeksi",
-   "label": "Infeksi berulang",
-   "aksi": "Tanyakan infeksi berulang",
-   "grup": "Infeksi oportunistik",
-   "tanya": "Pernah cacar ular, herpes, atau radang paru berulang?",
+  "kl-gatal": {
+   "jawab": "Kulit kering dan gatal-gatal, ada bintil merah gatal di lengan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5"
+   ]
+  },
+  "ai-infeksi": {
    "jawab": "Tahun lalu kena cacar ular di pinggang.",
    "kunci": true,
    "segmen": [
@@ -164,12 +150,7 @@
     "anamnesis/c12"
    ]
   },
-  {
-   "id": "a-tb",
-   "label": "Gejala TB",
-   "aksi": "Tanyakan batuk lama, keringat malam",
-   "grup": "Infeksi oportunistik",
-   "tanya": "Batuk lama, dahak berdarah, keringat malam?",
+  "rs-batuk": {
    "jawab": "Batuk berdahak sudah sebulan lebih, keringat malam. Darah tidak ada.",
    "kunci": true,
    "segmen": [
@@ -177,48 +158,57 @@
     "anamnesis/c11"
    ]
   },
-  {
-   "id": "a-neuro",
-   "label": "Neurologis",
-   "aksi": "Tanyakan nyeri kepala, kejang",
-   "grup": "Infeksi oportunistik",
-   "tanya": "Ada sakit kepala terus-menerus, kejang, atau jadi pelupa?",
+  "um-keringat": {
+   "jawab": "Batuk berdahak sudah sebulan lebih, keringat malam. Darah tidak ada.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c6",
+    "anamnesis/c11"
+   ]
+  },
+  "nr-kejang": {
    "jawab": "Tidak ada, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
    ]
   },
-  {
-   "id": "a-hepatitis",
-   "label": "Hepatitis, IMS",
-   "aksi": "Tanyakan kuning dan keluhan kelamin",
-   "grup": "Infeksi oportunistik",
-   "tanya": "Pernah kuning? Ada keluhan kencing atau luka di kelamin?",
+  "nr-lemahsisi": {
+   "jawab": "Tidak ada, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c7"
+   ]
+  },
+  "gi-kuning": {
    "jawab": "Tidak pernah kuning. Kelamin tidak ada keluhan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c11"
    ]
   },
-  {
-   "id": "a-rpk",
-   "label": "Keluarga",
-   "aksi": "Tanyakan keluarga dan pernikahan",
-   "grup": "Riwayat keluarga",
-   "tanya": "Keluarga ada yang sakit serupa atau TB? Sudah menikah? Istri hamil?",
+  "gu-keputihan": {
+   "jawab": "Tidak pernah kuning. Kelamin tidak ada keluhan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c11"
+   ]
+  },
+  "rpk-tb": {
    "jawab": "Ayah meninggal karena sakit paru. Saya tinggal di kontrakan dengan ibu dan istri. Menikah sekali, belum punya anak, istri tidak hamil.",
    "kunci": true,
    "segmen": [
     "anamnesis/c13"
    ]
   },
-  {
-   "id": "a-obat",
-   "label": "Obat",
-   "aksi": "Tanyakan obat dan steroid",
-   "grup": "Riwayat pengobatan",
-   "tanya": "Pernah minum obat TB, steroid, atau obat lain lama?",
+  "so-tinggal": {
+   "jawab": "Ayah meninggal karena sakit paru. Saya tinggal di kontrakan dengan ibu dan istri. Menikah sekali, belum punya anak, istri tidak hamil.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c13"
+   ]
+  },
+  "ob-rutin": {
    "jawab": "Tidak pernah obat TB atau steroid.",
    "kunci": true,
    "segmen": [
@@ -226,12 +216,7 @@
     "anamnesis/c12"
    ]
   },
-  {
-   "id": "a-penasun",
-   "label": "Narkoba suntik",
-   "aksi": "Tanyakan narkoba suntik",
-   "grup": "Faktor risiko",
-   "tanya": "Pernah pakai narkoba suntik? Jarum bergantian?",
+  "kb-narkoba": {
    "jawab": "Dulu pernah, Dok, pakai jarum gantian. Sudah berhenti 2 tahun. Teman sesama pengguna sudah ada yang meninggal, tidak tahu kenapa.",
    "kunci": true,
    "segmen": [
@@ -239,12 +224,15 @@
     "anamnesis/c15"
    ]
   },
-  {
-   "id": "a-seks",
-   "label": "Perilaku seksual",
-   "aksi": "Tanyakan perilaku seksual",
-   "grup": "Faktor risiko",
-   "tanya": "Pasangan seksual berapa? Pakai kondom?",
+  "ai-hiv": {
+   "jawab": "Dulu pernah, Dok, pakai jarum gantian. Sudah berhenti 2 tahun. Teman sesama pengguna sudah ada yang meninggal, tidak tahu kenapa.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c8",
+    "anamnesis/c15"
+   ]
+  },
+  "kb-seks": {
    "jawab": "Sebelum menikah pernah dengan beberapa perempuan, tidak pakai kondom. Sekarang hanya dengan istri.",
    "kunci": true,
    "segmen": [
@@ -252,12 +240,7 @@
     "anamnesis/c15"
    ]
   },
-  {
-   "id": "a-transfusi",
-   "label": "Transfusi, tato",
-   "aksi": "Tanyakan transfusi dan tato",
-   "grup": "Faktor risiko",
-   "tanya": "Pernah transfusi darah atau bertato?",
+  "hm-transfusi": {
    "jawab": "Tidak pernah transfusi. Ada tato di lengan.",
    "kunci": true,
    "segmen": [
@@ -265,26 +248,65 @@
     "anamnesis/c15"
    ]
   },
-  {
-   "id": "a-kerja",
-   "label": "Pekerjaan",
-   "aksi": "Tanyakan pekerjaan, rokok, alkohol",
-   "grup": "Sosial",
-   "tanya": "Kerja apa? Merokok atau minum alkohol?",
+  "so-pekerjaan": {
+   "jawab": "Sekarang menganggur. Merokok setengah bungkus sehari, alkohol sudah berhenti.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c15"
+   ]
+  },
+  "kb-rokok": {
+   "jawab": "Sekarang menganggur. Merokok setengah bungkus sehari, alkohol sudah berhenti.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c15"
+   ]
+  },
+  "kb-alkohol": {
    "jawab": "Sekarang menganggur. Merokok setengah bungkus sehari, alkohol sudah berhenti.",
    "kunci": true,
    "segmen": [
     "anamnesis/c15"
    ]
   }
- ],
- "pf": [
-  {
-   "id": "f-ku",
-   "label": "KU dan TTV",
-   "aksi": "Periksa KU, TTV, antropometri",
-   "grup": "Umum",
-   "nama": "Keadaan umum, tanda vital, antropometri",
+ },
+ "pf": {
+  "ttv-td": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1",
+    "pf/c10"
+   ]
+  },
+  "ttv-nadi": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1",
+    "pf/c10"
+   ]
+  },
+  "ttv-napas": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1",
+    "pf/c10"
+   ]
+  },
+  "ttv-suhu": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1",
+    "pf/c10"
+   ]
+  },
+  "ttv-spo2": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1",
+    "pf/c10"
+   ]
+  },
+  "ku-umum": {
    "temuan": "Tampak sakit sedang, kurus. TD 100/70 mmHg, nadi 102 x/menit, napas 22 x/menit, suhu 38,1 °C, SpO2 96%. BB 50 kg (sebelumnya 60 kg), TB 168 cm, IMT 17,7 kg/m².",
    "kunci": true,
    "segmen": [
@@ -292,12 +314,7 @@
     "pf/c10"
    ]
   },
-  {
-   "id": "f-kulit",
-   "label": "Kulit",
-   "aksi": "Periksa kulit",
-   "grup": "Kulit",
-   "nama": "Pemeriksaan kulit",
+  "kl-lesi": {
    "temuan": "Kulit kering, papul eritematosa gatal (PPE) di kedua lengan. Bekas herpes zoster di pinggang kanan.",
    "kunci": true,
    "segmen": [
@@ -305,12 +322,7 @@
     "pf/c9"
    ]
   },
-  {
-   "id": "f-mulut",
-   "label": "Mata, mulut",
-   "aksi": "Periksa mata dan mulut",
-   "grup": "Kepala-leher",
-   "nama": "Mata dan rongga mulut",
+  "mt-konj": {
    "temuan": "Konjungtiva pucat. Plak putih di lidah dan palatum, tidak hilang dengan minum, berdarah bila dikerok.",
    "kunci": true,
    "segmen": [
@@ -323,99 +335,81 @@
     }
    ]
   },
-  {
-   "id": "f-leher",
-   "label": "Leher",
-   "aksi": "Periksa leher",
-   "grup": "Kepala-leher",
-   "nama": "Leher",
+  "kp-mulut": {
+   "temuan": "Konjungtiva pucat. Plak putih di lidah dan palatum, tidak hilang dengan minum, berdarah bila dikerok.",
+   "kunci": true,
+   "segmen": [
+    "pf/c3",
+    "pf/c10"
+   ],
+   "gambar": [
+    {
+     "src": "img/k04/p049.jpg"
+    }
+   ]
+  },
+  "lh-kgb": {
    "temuan": "KGB servikal kecil multipel, kenyal, tidak nyeri. JVP normal, tiroid dan trakea normal.",
    "kunci": true,
    "segmen": [
     "pf/c4"
    ]
   },
-  {
-   "id": "f-dada",
-   "label": "Dada",
-   "aksi": "Periksa dada, paru, jantung",
-   "grup": "Toraks",
-   "nama": "Dada, paru, jantung",
+  "pr-auskultasi": {
    "temuan": "Iga gambang. Paru: ronki basah kasar di apeks kanan. Jantung: BJ I–II reguler, tidak ada murmur.",
    "kunci": true,
    "segmen": [
     "pf/c5"
    ]
   },
-  {
-   "id": "f-abd",
-   "label": "Abdomen",
-   "aksi": "Periksa abdomen",
-   "grup": "Abdomen",
-   "nama": "Pemeriksaan abdomen",
+  "ab-palpasi": {
    "temuan": "Datar, supel, tidak ada massa, bising usus meningkat, nyeri tekan dan lepas tidak ada, hepar dan limpa tidak teraba.",
    "kunci": true,
    "segmen": [
     "pf/c6"
    ]
   },
-  {
-   "id": "f-eks",
-   "label": "Ekstremitas",
-   "aksi": "Periksa ekstremitas",
-   "grup": "Ekstremitas",
-   "nama": "Ekstremitas",
+  "ek-akral": {
    "temuan": "Edema (−), akral hangat, CRT < 2 detik. Turgor kulit kembali agak lambat.",
    "kunci": true,
    "segmen": [
     "pf/c7"
    ]
   },
-  {
-   "id": "f-genital",
-   "label": "Anogenital",
-   "aksi": "Periksa anogenital dan colok dubur",
-   "grup": "Anogenital",
-   "nama": "Anogenital dan colok dubur",
+  "kl-turgor": {
+   "temuan": "Edema (−), akral hangat, CRT < 2 detik. Turgor kulit kembali agak lambat.",
+   "kunci": true,
+   "segmen": [
+    "pf/c7"
+   ]
+  },
+  "gn-eksterna": {
    "temuan": "Tidak ada kutil, ulkus, atau duh. Colok dubur: tonus normal, tidak ada massa, feses cair tanpa darah.",
    "kunci": true,
    "segmen": [
     "pf/c8"
    ]
   },
-  {
-   "id": "f-neuro",
-   "label": "Neurologis",
-   "aksi": "Periksa neurologis",
-   "grup": "Neurologis",
-   "nama": "Status neurologis",
-   "temuan": "GCS 15, tidak ada kaku kuduk atau defisit fokal.",
-   "kunci": false
+  "ab-rt": {
+   "temuan": "Tidak ada kutil, ulkus, atau duh. Colok dubur: tonus normal, tidak ada massa, feses cair tanpa darah.",
+   "kunci": true,
+   "segmen": [
+    "pf/c8"
+   ]
+  },
+  "nr-gcs": {
+   "temuan": "GCS 15, tidak ada kaku kuduk atau defisit fokal."
   }
- ],
- "pp": [
-  {
-   "id": "dpl",
-   "label": "DPL, hitung jenis",
-   "aksi": "Pesan DPL dan hitung jenis",
-   "grup": "Lab",
-   "tes": "Darah perifer lengkap dan hitung jenis",
-   "tersedia": true,
-   "waktuMenit": 30,
+ },
+ "penunjang": {
+  "dpl": {
    "hasil": "Hb 10,2; Ht 31; leukosit 3.200; limfosit 10%; trombosit 160.000",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "hiv",
-   "label": "Tes HIV",
-   "aksi": "Pesan tes HIV 3 reagen",
-   "grup": "Lab",
-   "tes": "Tes antibodi HIV tiga reagen (A1, A2, A3)",
-   "tersedia": true,
-   "waktuMenit": 60,
+  "hiv": {
    "hasil": "A1 reaktif, A2 reaktif, A3 reaktif: hasil reaktif (positif).",
    "kunci": true,
    "segmen": [
@@ -424,98 +418,57 @@
     "pp/c8"
    ]
   },
-  {
-   "id": "cd4",
-   "label": "CD4",
-   "aksi": "Pesan CD4",
-   "grup": "Lab",
-   "tes": "Hitung CD4",
-   "tersedia": true,
-   "waktuMenit": 240,
+  "cd4": {
    "hasil": "CD4 64 sel/mm³",
    "kunci": true,
    "segmen": [
     "pp/c3"
    ]
   },
-  {
-   "id": "vl",
-   "label": "Viral load",
-   "aksi": "Pesan viral load",
-   "grup": "Lab",
-   "tes": "Viral load HIV",
-   "tersedia": false,
-   "waktuMenit": 1440,
+  "vl-hiv": {
    "hasil": "HIV RNA 250.000 kopi/mL",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "urin",
-   "label": "Urinalisis",
-   "aksi": "Pesan urinalisis",
-   "grup": "Lab",
-   "tes": "Urinalisis",
-   "tersedia": true,
-   "waktuMenit": 30,
+  "urinalisis": {
    "hasil": "BJ 1,028; protein negatif; sedimen normal",
    "kunci": true,
    "segmen": [
     "pp/c4"
    ]
   },
-  {
-   "id": "feses",
-   "label": "Feses lengkap",
-   "aksi": "Pesan feses lengkap",
-   "grup": "Lab",
-   "tes": "Feses lengkap",
-   "tersedia": true,
-   "waktuMenit": 60,
+  "feses": {
    "hasil": "Cair, darah negatif, leukosit 2–3/LPB, kista dan telur cacing negatif",
    "kunci": true,
    "segmen": [
     "pp/c4"
    ]
   },
-  {
-   "id": "faal",
-   "label": "Ginjal, hati",
-   "aksi": "Pesan Ur/Cr, SGOT/SGPT",
-   "grup": "Lab",
-   "tes": "Ureum, kreatinin, SGOT, SGPT",
-   "tersedia": true,
-   "waktuMenit": 45,
+  "ginjal": {
    "hasil": "Ureum 38; kreatinin 1,0; SGOT 32; SGPT 28",
    "kunci": true,
    "segmen": [
     "pp/c4"
    ]
   },
-  {
-   "id": "hbsag",
-   "label": "HBsAg",
-   "aksi": "Pesan HBsAg",
-   "grup": "Lab",
-   "tes": "HBsAg",
-   "tersedia": true,
-   "waktuMenit": 60,
+  "hati": {
+   "hasil": "Ureum 38; kreatinin 1,0; SGOT 32; SGPT 28",
+   "kunci": true,
+   "segmen": [
+    "pp/c4"
+   ]
+  },
+  "hbsag": {
    "hasil": "HBsAg non-reaktif",
    "kunci": true,
    "segmen": [
     "pp/c4"
    ]
   },
-  {
-   "id": "cxr",
-   "label": "Foto toraks",
-   "aksi": "Pesan foto toraks",
-   "grup": "Pencitraan",
-   "tes": "Foto toraks PA",
-   "tersedia": true,
-   "waktuMenit": 30,
+  "cxr": {
    "hasil": "Infiltrat dan kavitas di lapang atas paru kanan (lihat gambar).",
    "kunci": true,
    "segmen": [
@@ -527,589 +480,285 @@
     }
    ]
   },
-  {
-   "id": "hcv",
-   "label": "Anti-HCV, sifilis",
-   "aksi": "Pesan anti-HCV dan VDRL/TPHA",
-   "grup": "Lab",
-   "tes": "Anti-HCV dan VDRL/TPHA",
-   "tersedia": true,
-   "waktuMenit": 60,
+  "antihcv": {
    "hasil": "Anti-HCV non-reaktif; VDRL non-reaktif; TPHA negatif",
    "kunci": true,
    "segmen": [
     "pp/c6"
    ]
   },
-  {
-   "id": "bta",
-   "label": "BTA dahak",
-   "aksi": "Pesan BTA dahak SPS",
-   "grup": "Lab",
-   "tes": "BTA sputum sewaktu-pagi-sewaktu",
-   "tersedia": true,
-   "waktuMenit": 1440,
+  "sifilis": {
+   "hasil": "Anti-HCV non-reaktif; VDRL non-reaktif; TPHA negatif",
+   "kunci": true,
+   "segmen": [
+    "pp/c6"
+   ]
+  },
+  "bta": {
    "hasil": "BTA SPS: +2 / +2 / +1",
    "kunci": true,
    "segmen": [
     "pp/c9"
    ]
   },
-  {
-   "id": "endo",
-   "label": "Endoskopi",
-   "aksi": "Pesan endoskopi",
-   "grup": "Pencitraan",
-   "tes": "Esofagogastroduodenoskopi",
-   "tersedia": false,
-   "waktuMenit": 120,
+  "endoskopi": {
    "hasil": "Plak putih multipel di sepanjang esofagus.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Kandidiasis esofagus pada HIV didiagnosis klinis (kandidiasis oral + nyeri menelan); endoskopi tidak wajib."
+   "tersedia": false
   },
-  {
-   "id": "ctkepala",
-   "label": "CT kepala",
-   "aksi": "Pesan CT kepala",
-   "grup": "Pencitraan",
-   "tes": "CT scan kepala",
-   "tersedia": false,
-   "waktuMenit": 60,
+  "ct-kepala": {
    "hasil": "Tidak tampak lesi.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tidak ada gejala neurologis."
+   "tersedia": false
   },
-  {
-   "id": "widal",
-   "label": "Widal",
-   "aksi": "Pesan Widal",
-   "grup": "Lab",
-   "tes": "Tes Widal",
-   "tersedia": true,
-   "waktuMenit": 60,
-   "hasil": "Negatif",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Demam kronik dijelaskan TB dan HIV; Widal tidak membantu."
+  "widal": {
+   "hasil": "Negatif"
+  },
+  "hb-poct": {
+   "hasil": "Hb 10,2 g/dL"
   }
- ],
- "tindakan": [
-  {
-   "id": "konseling",
-   "label": "Konseling, persetujuan",
-   "aksi": "Konseling pra-tes",
-   "nama": "Konseling pra-tes dan persetujuan (5C)",
-   "grup": "prosedur",
+ },
+ "tindakan": {
+  "ev-vct": {
    "nilai": "benar",
    "alasan": "Tes HIV dengan prinsip 5C: consent, confidentiality, counseling, correct result, connection to care (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien setuju dites setelah konseling.",
    "segmen": [
     "tata-awal/c1",
     "tata-awal/c2"
    ]
   },
-  {
-   "id": "flukonazol",
-   "label": "Flukonazol",
-   "aksi": "Berikan flukonazol",
-   "nama": "Flukonazol oral",
-   "grup": "obat",
+  "flukonazol": {
    "nilai": "benar",
    "alasan": "Kandidiasis sedang–berat (esofagus): flukonazol sistemik (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "fluconazole 1 x 50 mg/hari",
-     "benar": true,
-     "label": "1 x 50 mg/hari, 1–2 minggu"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "150 mg dosis tunggal",
-     "alasan": "Dosis tunggal 150 mg untuk kandidiasis vagina; kandidiasis esofagus diobati 1–2 minggu.",
-     "jebakan": "frekuensi"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "1 x 50 mcg/hari",
-     "alasan": "Satuan salah: mcg tidak berefek.",
-     "jebakan": "mg-mcg"
-    }
-   ],
+   "dosis": "1 x 50 mg/hari",
    "respons": "Diresepkan.",
    "segmen": [
     "tata-awal/c4"
    ]
   },
-  {
-   "id": "ppk",
-   "label": "Kotrimoksazol",
-   "aksi": "Berikan kotrimoksazol",
-   "nama": "Kotrimoksazol profilaksis (PPK)",
-   "grup": "obat",
+  "kotrimoksazol": {
    "nilai": "benar",
    "alasan": "CD4 < 200: PPK mencegah PCP dan toksoplasmosis, 960 mg/hari dosis tunggal (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "960 mg/hari dosis tunggal",
-     "benar": true,
-     "label": "960 mg/hari dosis tunggal"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "480 mg/hari",
-     "alasan": "Setengah dosis profilaksis slide.",
-     "jebakan": "dosis"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "2 x 960 mg/hari",
-     "alasan": "Itu dosis terapi, bukan profilaksis; efek samping meningkat.",
-     "jebakan": "harian-perkali"
-    }
-   ],
+   "dosis": "960 mg/hari dosis tunggal",
    "respons": "Diresepkan.",
    "segmen": [
     "tata-ppk/c2",
     "tata-ppk/c3"
    ]
   },
-  {
-   "id": "oat",
-   "label": "OAT",
-   "aksi": "Mulai OAT",
-   "nama": "Mulai OAT kategori 1",
-   "grup": "obat",
+  "oat-kdt": {
    "nilai": "benar",
    "alasan": "TB paru pada HIV: OAT biasa dimulai lebih dulu (slide).",
-   "dosisOpsi": [],
    "respons": "OAT dimulai; PMO ditunjuk (istri).",
    "segmen": [
     "tata-arv/c4"
    ]
   },
-  {
-   "id": "arv",
-   "label": "ARV",
-   "aksi": "Mulai ARV",
-   "nama": "ARV lini pertama",
-   "grup": "obat",
+  "arv-azt": {
    "nilai": "benar",
    "alasan": "Stadium 3–4 dan ko-infeksi TB: mulai ARV 2 NRTI + 1 NNRTI (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "Efavirenz 1 x 600 mg",
-     "benar": true,
-     "label": "AZT 2 x 300 mg + 3TC 2 x 150 mg + EFV 1 x 600 mg"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "AZT 2 x 300 mg + 3TC 2 x 150 mg saja",
-     "alasan": "Dua NRTI tanpa NNRTI bukan regimen lini pertama; cepat resisten.",
-     "jebakan": "dosis"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "AZT + 3TC + nevirapin 2 x 200 mg",
-     "alasan": "Nevirapin berinteraksi dengan rifampisin (OAT); pada TB pilih efavirenz.",
-     "jebakan": "dosis"
-    }
-   ],
-   "waktu": {
-    "setelah": [
-     "oat",
-     "ppk"
-    ],
-    "alasan": "ARV dimulai 2–8 minggu setelah OAT, dan kotrimoksazol 2 minggu sebelumnya pada CD4 < 200 (slide)."
-   },
+   "dosis": "AZT+3TC+EFV",
    "respons": "Jadwal mulai ARV dicatat.",
    "segmen": [
     "tata-arv/c1",
     "tata-arv/c2"
-   ]
+   ],
+   "waktu": {
+    "setelah": [
+     "oat-kdt",
+     "kotrimoksazol"
+    ],
+    "alasan": "ARV dimulai 2–8 minggu setelah OAT, dan kotrimoksazol 2 minggu sebelumnya pada CD4 < 200 (slide)."
+   }
   },
-  {
-   "id": "oralit",
-   "label": "Rehidrasi",
-   "aksi": "Rehidrasi oral",
-   "nama": "Rehidrasi oral (oralit) untuk dehidrasi ringan",
-   "grup": "cairan",
+  "oralit": {
    "nilai": "benar",
    "alasan": "Diare kronik dengan dehidrasi ringan: rehidrasi (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien minum oralit sedikit-sedikit.",
    "segmen": [
     "lanjutan/c3"
    ]
   },
-  {
-   "id": "pantau",
-   "label": "Jadwal pantau",
-   "aksi": "Atur jadwal pemantauan",
-   "nama": "Pantau Hb dan kontrol minggu ke-2, 4, 8, 12, 24",
-   "grup": "monitoring",
+  "ev-pantau-lab": {
    "nilai": "benar",
    "alasan": "Jadwal pemantauan sejak mulai ARV dan Hb berkala (slide).",
-   "dosisOpsi": [],
    "respons": "Jadwal kontrol dicatat.",
    "segmen": [
     "edukasi/c3"
    ]
   },
-  {
-   "id": "tesistri",
-   "label": "Tes pasangan",
-   "aksi": "Tawarkan tes istri",
-   "nama": "Tawarkan konseling dan tes HIV untuk istri",
-   "grup": "rujukan",
+  "ev-tes-pasangan": {
    "nilai": "benar",
    "alasan": "Keluarga dianjurkan konseling dan tes (slide).",
-   "dosisOpsi": [],
    "respons": "Istri bersedia dites.",
    "segmen": [
     "lanjutan/c4"
    ]
   },
-  {
-   "id": "nistatin",
-   "label": "Nistatin",
-   "aksi": "Berikan nistatin",
-   "nama": "Nistatin suspensi 4 x 1 mL saja",
-   "grup": "obat",
+  "nistatin": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Nistatin topikal untuk infeksi mulut ringan; kandidiasis esofagus butuh flukonazol sistemik (slide).",
-   "dosisOpsi": [],
    "respons": "Diresepkan; nyeri menelan tetap."
   },
-  {
-   "id": "ketokonazol",
-   "label": "Ketokonazol",
-   "aksi": "Berikan ketokonazol",
-   "nama": "Ketokonazol 1 x 200 mg",
-   "grup": "obat",
+  "ketokonazol": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Hepatotoksik dan berinteraksi dengan rifampisin; bukan pilihan slide.",
-   "dosisOpsi": [],
    "respons": "Diresepkan."
   },
-  {
-   "id": "itrakonazol",
-   "label": "Itrakonazol",
-   "aksi": "Berikan itrakonazol",
-   "nama": "Itrakonazol 2 x 100 mg 2–4 minggu",
-   "grup": "obat",
+  "itrakonazol": {
    "nilai": "netral",
-   "tipe": "segolongan",
    "alasan": "Alternatif di slide bila flukonazol tidak bisa; bukan pilihan pertama.",
-   "dosisOpsi": [],
    "respons": "Diresepkan."
   },
-  {
-   "id": "steroid",
-   "label": "Steroid",
-   "aksi": "Berikan deksametason",
-   "nama": "Deksametason untuk menambah nafsu makan",
-   "grup": "obat",
+  "deksametason": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Imunosupresi pada CD4 64 dan TB aktif memperberat infeksi oportunistik dan kandidiasis.",
-   "dosisOpsi": [],
    "respons": "Nafsu makan naik sedikit; bercak putih makin luas."
   },
-  {
-   "id": "tundaarv",
-   "label": "Tunda ARV",
-   "aksi": "Tunggu CD4 lebih rendah",
-   "nama": "Tunda ARV sampai CD4 < 50",
-   "grup": "obat",
-   "nilai": "salah",
-   "tipe": "usang",
-   "alasan": "Stadium 3–4 dan TB: ARV dimulai berapa pun CD4 (slide).",
-   "dosisOpsi": [],
-   "respons": "Dicatat."
-  },
-  {
-   "id": "arvdulu",
-   "label": "ARV dulu",
-   "aksi": "ARV dulu, OAT nanti",
-   "nama": "Mulai ARV sekarang, OAT setelah 2 bulan",
-   "grup": "obat",
-   "nilai": "salah",
-   "tipe": "waktu",
-   "alasan": "Urutan terbalik: OAT dulu, ARV 2–8 minggu kemudian; menunda OAT membiarkan TB menular dan memburuk.",
-   "dosisOpsi": [],
-   "respons": "Dicatat."
-  },
-  {
-   "id": "tanpaizin",
-   "label": "Tes tanpa izin",
-   "aksi": "Tes tanpa memberi tahu",
-   "nama": "Tes HIV tanpa persetujuan pasien",
-   "grup": "prosedur",
-   "nilai": "salah",
-   "tipe": "lain",
-   "alasan": "Melanggar prinsip consent dan confidentiality (5C).",
-   "dosisOpsi": [],
-   "respons": "Pasien marah setelah tahu dites tanpa izin."
-  },
-  {
-   "id": "antibiotik",
-   "label": "Antibiotik IV",
-   "aksi": "Berikan seftriakson",
-   "nama": "Seftriakson 2 g IV untuk demam",
-   "grup": "obat",
+  "seftriakson": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Demam kronik dijelaskan TB dan HIV; tidak ada tanda infeksi bakteri berat.",
-   "dosisOpsi": [],
    "respons": "Diberikan; demam tetap."
   },
-  {
-   "id": "herbal",
-   "label": "Herbal",
-   "aksi": "Berikan imunomodulator herbal",
-   "nama": "Imunomodulator herbal sebagai pengganti ARV",
-   "grup": "obat",
-   "nilai": "salah",
-   "tipe": "usang",
-   "alasan": "Tidak ada herbal yang menggantikan ARV; menunda ARV memperburuk imunitas.",
-   "dosisOpsi": [],
-   "respons": "Diresepkan."
-  },
-  {
-   "id": "rujukpusat",
-   "label": "Rujuk RS pusat",
-   "aksi": "Rujuk ke RS pusat",
-   "nama": "Rujuk ke RS pusat karena HIV",
-   "grup": "rujukan",
-   "nilai": "salah",
-   "tipe": "berlebihan",
-   "alasan": "RSUD dengan layanan PDP mampu memulai OAT, PPK, dan ARV.",
-   "dosisOpsi": [],
-   "respons": "Pasien bingung harus ke mana."
+  "arv-tle": {
+   "nilai": "netral",
+   "alasan": "Panduan nasional terbaru memakai TLE sebagai lini pertama; slide kasus ini memakai AZT + 3TC + EFV."
   }
- ],
- "diagnosis": {
-  "kerja": "Susp. HIV/AIDS clinical stage 4 dengan komplikasi kandidiasis esofageal",
-  "sinonim": [
-   "HIV/AIDS stadium klinis 4 dengan kandidiasis esofagus",
-   "HIV AIDS stadium 4 kandidiasis esofagus",
-   "AIDS dengan kandidiasis esofagus",
-   "HIV stadium klinis 4",
-   "HIV/AIDS dengan kandidiasis esofageal"
-  ],
-  "dd": [
-   {
-    "teks": "Gangguan sistem imun",
-    "alasan": "DD slide: imunodefisiensi lain tidak menjelaskan faktor risiko penasun, PPE, dan tes HIV tiga reagen reaktif."
-   },
-   {
-    "teks": "IBD",
-    "alasan": "DD slide untuk diare kronik: tanpa darah atau lendir, ada kandidiasis, TB, dan tes HIV reaktif."
-   },
-   {
-    "teks": "Keganasan",
-    "alasan": "DD slide untuk BB turun dan nyeri menelan: plak putih yang berdarah bila dikerok khas kandida; tidak ada massa."
-   }
-  ],
-  "pengecoh": [
-   {
-    "teks": "HIV/AIDS stadium klinis 3 dengan kandidiasis oral",
-    "jenis": "derajat",
-    "alasan": "Nyeri menelan makanan dan minuman = kandidiasis esofagus, kriteria stadium 4."
-   },
-   {
-    "teks": "HIV stadium klinis 2",
-    "jenis": "derajat",
-    "alasan": "Sudah ada kriteria stadium 3–4: BB turun > 10%, diare dan demam > 1 bulan, kandidiasis, TB paru."
-   },
-   {
-    "teks": "GERD",
-    "jenis": "lookalike",
-    "alasan": "Dada terbakar, tetapi nyeri menelan dengan plak putih di mulut, BB turun, diare dan demam kronik; obat maag tidak membantu."
-   },
-   {
-    "teks": "Herpes esofagitis",
-    "jenis": "lookalike",
-    "alasan": "Lesi di mulut berupa plak putih yang bisa dikerok (kandida), bukan vesikel atau ulkus."
-   },
-   {
-    "teks": "Akalasia",
-    "jenis": "lookalike",
-    "alasan": "Akalasia sulit menelan tanpa nyeri hebat dan tanpa tanda infeksi atau imunodefisiensi."
-   },
-   {
-    "teks": "Tonsilofaringitis kronik",
-    "jenis": "lookalike",
-    "alasan": "Tidak ada pembesaran tonsil; nyeri berasal dari plak kandida mulut-esofagus."
-   },
-   {
-    "teks": "Pneumocystis pneumonia",
-    "jenis": "komplikasi",
-    "alasan": "Tidak sesak berat, SpO2 96%; foto toraks infiltrat-kavitas apeks (TB), bukan interstisial difus."
-   },
-   {
-    "teks": "Toksoplasmosis serebral",
-    "jenis": "komplikasi",
-    "alasan": "Tidak ada nyeri kepala, kejang, atau defisit fokal."
-   },
-   {
-    "teks": "TB ekstraparu (limfadenitis TB)",
-    "jenis": "komplikasi",
-    "alasan": "KGB leher kecil, kenyal, tidak nyeri; belum ada bukti TB kelenjar."
-   }
-  ],
-  "klasifikasi": {
-   "tanya": "Stadium klinis HIV (WHO)?",
-   "opsi": [
-    {
-     "teks": "Stadium 1",
-     "benar": false,
-     "alasan": "Ada gejala dan infeksi oportunistik; stadium 1 tanpa gejala atau hanya limfadenopati."
-    },
-    {
-     "teks": "Stadium 2",
-     "benar": false,
-     "alasan": "BB turun > 10% dan infeksi oportunistik berat melampaui stadium 2."
-    },
-    {
-     "teks": "Stadium 3",
-     "benar": false,
-     "alasan": "Kandidiasis oral, TB paru, diare dan demam > 1 bulan termasuk stadium 3, tetapi kandidiasis esofagus menaikkan ke stadium 4."
-    },
-    {
-     "teks": "Stadium 4",
-     "benar": true
-    }
-   ]
-  },
-  "segmen": [
-   "diagnosis/c1",
-   "diagnosis/c2",
-   "diagnosis/c3",
-   "diagnosis/c4",
-   "diagnosis/c6"
-  ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Penyakit dan obat diminum setiap hari; rencanakan tempat simpan obat, PMO, dan jam minum",
+ "edukasi": {
+  "obat-rutin": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Penyakit dan obat diminum setiap hari; rencanakan tempat simpan obat, PMO, dan jam minum"
+  },
+  "obat-pmo": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
    ]
   },
-  {
-   "id": "e2",
-   "teks": "Kontrol rutin dan dukungan moral",
+  "kontrol-rutin": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ],
+   "detail": "Kontrol rutin dan dukungan moral"
+  },
+  "peny-emosional": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ]
   },
-  {
-   "id": "e3",
-   "teks": "Cek Hb berkala; pemantauan minggu ke-2, 4, 8, 12, 24 sejak ARV",
+  "obat-pantau-lab": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "detail": "Cek Hb berkala; pemantauan minggu ke-2, 4, 8, 12, 24 sejak ARV"
   },
-  {
-   "id": "e4",
-   "teks": "Edukasi keluarga dan daftar BPJS",
+  "cegah-keluarga": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ],
+   "detail": "Edukasi keluarga dan daftar BPJS"
+  },
+  "rujuk-bpjs": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ]
   },
-  {
-   "id": "e5",
-   "teks": "Keluarga dianjurkan konseling dan tes; hubungan seksual memakai kondom",
+  "cegah-pasangan": {
+   "kunci": true,
+   "segmen": [
+    "lanjutan/c4"
+   ],
+   "detail": "Keluarga dianjurkan konseling dan tes; hubungan seksual memakai kondom"
+  },
+  "cegah-kondom": {
    "kunci": true,
    "segmen": [
     "lanjutan/c4"
    ]
   },
-  {
-   "id": "e6",
-   "teks": "Makan bersama, bersalaman, atau berbagi alat makan bisa menularkan HIV",
-   "kunci": false,
-   "jenis": "mitos",
+  "m-tular-sentuh": {
+   "nilai": "salah",
    "alasan": "HIV tidak menular lewat kontak sosial sehari-hari; stigma menghambat pengobatan."
   },
-  {
-   "id": "e7",
-   "teks": "ARV boleh dihentikan bila badan sudah terasa sehat",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-henti-sehat": {
+   "nilai": "salah",
    "alasan": "ARV diminum seumur hidup; berhenti memicu resistensi dan perburukan."
   },
-  {
-   "id": "e8",
-   "teks": "Dengan istri sendiri tidak perlu kondom",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-kondom-pasangan": {
+   "nilai": "salah",
    "alasan": "Kondom mencegah penularan ke pasangan; istri juga perlu dites."
   },
-  {
-   "id": "e9",
-   "teks": "HIV bisa sembuh dengan jamu atau suplemen",
-   "kunci": false,
-   "jenis": "mitos",
+  "m-hiv-sembuh": {
+   "nilai": "salah",
    "alasan": "Tidak ada jamu yang menyembuhkan HIV; ARV menekan virus."
   }
- ],
- "disposisi": {
-  "benar": "kontrol",
-  "alasanOpsi": [
+ },
+ "diagnosis": {
+  "final": "aids",
+  "dd": [],
+  "penyerta": [
    {
-    "teks": "Rawat jalan: OAT, kotrimoksazol, dan flukonazol sekarang, ARV 2–8 minggu kemudian, kontrol terjadwal",
-    "benar": true,
-    "jenis": "tepat"
+    "id": "kandidiasis-esofagus",
+    "alasan": "Nyeri menelan dengan plak putih di lidah dan palatum yang berdarah bila dikerok (kandidiasis esofageal, slide)."
    },
    {
-    "teks": "Pulang tanpa terapi sampai semua hasil lab keluar",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Kandidiasis esofagus dan TB harus segera diobati; CD4 tidak perlu ditunggu untuk memulai OAT dan PPK."
-   },
-   {
-    "teks": "Kontrol 6 bulan lagi",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Pemantauan ketat di minggu ke-2, 4, 8, 12, 24 (slide)."
-   },
-   {
-    "teks": "Rawat isolasi di ICU",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Hemodinamik stabil, dehidrasi ringan; ICU tidak perlu."
-   },
-   {
-    "teks": "Rujuk ke RS pusat untuk ARV",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "ARV lini pertama dapat dimulai di layanan PDP RSUD."
+    "id": "tb-paru",
+    "alasan": "Batuk berdahak > 1 bulan, keringat malam, kavitas apeks kanan, BTA SPS +2/+2/+1: dasar OAT."
    }
   ],
+  "pengecoh": {
+   "hiv": "Nyeri menelan makanan dan minuman = kandidiasis esofagus, kriteria stadium 4.",
+   "gerd": "Dada terbakar, tetapi nyeri menelan dengan plak putih di mulut, BB turun, diare dan demam kronik; obat maag tidak membantu.",
+   "tonsilitis-kronik": "Tidak ada pembesaran tonsil; nyeri berasal dari plak kandida mulut-esofagus.",
+   "toksoplasmosis": "Tidak ada nyeri kepala, kejang, atau defisit fokal.",
+   "tb-ekstraparu": "KGB leher kecil, kenyal, tidak nyeri; belum ada bukti TB kelenjar."
+  },
+  "klasifikasi": [
+   {
+    "tanya": "Stadium klinis HIV (WHO)?",
+    "opsi": [
+     {
+      "teks": "Stadium 1",
+      "benar": false,
+      "alasan": "Ada gejala dan infeksi oportunistik; stadium 1 tanpa gejala atau hanya limfadenopati."
+     },
+     {
+      "teks": "Stadium 2",
+      "benar": false,
+      "alasan": "BB turun > 10% dan infeksi oportunistik berat melampaui stadium 2."
+     },
+     {
+      "teks": "Stadium 3",
+      "benar": false,
+      "alasan": "Kandidiasis oral, TB paru, diare dan demam > 1 bulan termasuk stadium 3, tetapi kandidiasis esofagus menaikkan ke stadium 4."
+     },
+     {
+      "teks": "Stadium 4",
+      "benar": true
+     }
+    ]
+   }
+  ]
+ },
+ "disposisi": {
+  "benar": "pulang-kontrol",
   "penjelasan": {
    "pulang": "Pulang tanpa jadwal kontrol berisiko putus OAT/ARV dan efek samping tidak terpantau.",
-   "rawat": "Dehidrasi ringan dan masih bisa minum: rawat jalan cukup. Rawat inap baru dipertimbangkan bila asupan oral gagal.",
-   "rujuk": "Layanan PDP RSUD mampu menangani; tidak perlu dirujuk."
+   "rawat-inap": "Dehidrasi ringan dan masih bisa minum: rawat jalan cukup. Rawat inap baru dipertimbangkan bila asupan oral gagal.",
+   "rujuk": "Layanan PDP RSUD mampu menangani; tidak perlu dirujuk.",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
+ "targetWaktu": [],
  "catatan": [
   "Daftar masalah slide menyebut stadium 4, sedangkan slide terapi ARV menulis stadium klinis 3.",
   "Diare ditulis 2 minggu pada daftar anamnesis tetapi 2 bulan pada hasil anamnesis."

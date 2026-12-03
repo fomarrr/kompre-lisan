@@ -1923,6 +1923,15 @@
   "sinonim": []
  },
  {
+  "id": "kandidiasis-esofagus",
+  "grup": "Kulit dan kelamin",
+  "nama": "Kandidiasis esofagus",
+  "sinonim": [
+   "kandidiasis orofaringeal-esofageal",
+   "esofagitis kandida"
+  ]
+ },
+ {
   "id": "impetigo",
   "grup": "Kulit dan kelamin",
   "nama": "Impetigo",

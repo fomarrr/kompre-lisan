@@ -36,6 +36,7 @@ th-pilek | Pilek | Tanyakan pilek atau hidung tersumbat | Tidak pilek, Dok.
 th-mimisan | Mimisan | Tanyakan mimisan | Tidak pernah, Dok.
 th-tenggorok | Nyeri telan | Tanyakan nyeri tenggorok atau nyeri telan | Tidak, Dok.
 th-suara | Suara serak | Tanyakan suara serak | Tidak, Dok.
+th-sariawan | Bercak mulut | Tanyakan sariawan atau bercak putih di mulut | Tidak ada, Dok.
 th-tinitus | Telinga berdenging | Tanyakan telinga berdenging | Tidak, Dok.
 th-vertigo | Pusing berputar | Tanyakan pusing berputar | Tidak, Dok.
 == Kardiovaskular

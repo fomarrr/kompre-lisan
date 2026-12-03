@@ -219,6 +219,13 @@
   "jawab": "Tidak, Dok."
  },
  {
+  "id": "th-sariawan",
+  "grup": "THT",
+  "label": "Bercak mulut",
+  "aksi": "Tanyakan sariawan atau bercak putih di mulut",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
   "id": "th-tinitus",
   "grup": "THT",
   "label": "Telinga berdenging",

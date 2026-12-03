@@ -924,7 +924,10 @@
    "dosis": {
     "dewasa": [
      "2 x 960 mg",
-     "2 x 480 mg"
+     "2 x 480 mg",
+     "960 mg/hari dosis tunggal",
+     "480 mg/hari",
+     "2 x 960 mg/hari"
     ],
     "anak": [
      "TMP 4–6 mg/kg/kali tiap 12 jam"
@@ -1249,6 +1252,22 @@
    }
   },
   {
+   "id": "arv-azt",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "ARV (zidovudin-lamivudin-efavirenz)",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "AZT 2 x 300 mg + 3TC 2 x 150 mg + EFV 1 x 600 mg",
+     "AZT+3TC+EFV",
+     "AZT 2 x 300 mg + 3TC 2 x 150 mg saja",
+     "AZT + 3TC + nevirapin 2 x 200 mg"
+    ]
+   }
+  },
+  {
    "id": "flukonazol",
    "golongan": "Antivirus, antijamur, antiparasit",
    "nama": "Flukonazol",
@@ -1260,7 +1279,9 @@
     "dewasa": [
      "150 mg dosis tunggal",
      "1 x 200 mg",
-     "1 x 400 mg IV"
+     "1 x 400 mg IV",
+     "1 x 50 mg/hari",
+     "1 x 50 mcg/hari"
     ],
     "anak": [
      "6 mg/kg/hari"
@@ -1309,6 +1330,20 @@
    ],
    "dosis": {
     "dewasa": [
+     "1 x 200 mg"
+    ]
+   }
+  },
+  {
+   "id": "itrakonazol",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "Itrakonazol",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 100 mg",
      "1 x 200 mg"
     ]
    }
@@ -4286,6 +4321,21 @@
    "id": "ev-bb",
    "grup": "Evaluasi dan skrining",
    "nama": "Pantau berat badan harian dan kepatuhan obat"
+  },
+  {
+   "id": "ev-pantau-lab",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Jadwalkan pemantauan lab dan kontrol berkala"
+  },
+  {
+   "id": "ev-vct",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Konseling pra-tes dan persetujuan tes HIV"
+  },
+  {
+   "id": "ev-tes-pasangan",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Tawarkan konseling dan tes untuk pasangan"
   }
  ]
 }

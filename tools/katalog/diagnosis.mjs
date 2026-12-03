@@ -283,6 +283,7 @@ tinea-kapitis | Tinea kapitis |
 tinea-pedis | Tinea pedis | kutu air
 pitiriasis-versikolor | Pitiriasis versikolor | panu
 kandidiasis-kulit | Kandidiasis kutis |
+kandidiasis-esofagus | Kandidiasis esofagus | kandidiasis orofaringeal-esofageal; esofagitis kandida
 impetigo | Impetigo |
 selulitis | Selulitis |
 erisipelas | Erisipelas |

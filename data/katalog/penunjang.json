@@ -867,6 +867,34 @@
   "rujukan": "Nonreaktif"
  },
  {
+  "id": "cd4",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "Hitung CD4",
+  "waktuMenit": 1440,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "CD4 850 sel/mm³",
+  "rujukan": "500–1.500 sel/mm³"
+ },
+ {
+  "id": "vl-hiv",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "Viral load HIV",
+  "waktuMenit": 4320,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "HIV RNA tidak terdeteksi",
+  "rujukan": "Tidak terdeteksi"
+ },
+ {
   "id": "sifilis",
   "grup": "Lab lain",
   "sub": "Serologi",

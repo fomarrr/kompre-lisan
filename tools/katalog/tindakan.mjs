@@ -121,10 +121,12 @@ inh-profilaksis | INH profilaksis (TPT) | PO | 1 x 300 mg 6 bulan | 10 mg/kg/har
 asiklovir | Asiklovir | PO, IV | 5 x 800 mg 7 hari; 5 x 400 mg 5 hari; 3 x 10 mg/kg IV | 20 mg/kg/kali 4 x sehari
 oseltamivir | Oseltamivir | PO | 2 x 75 mg 5 hari | 2 x 30–75 mg sesuai BB
 arv-tle | ARV (tenofovir-lamivudin-efavirenz) | PO | 1 x 1 tablet malam
+arv-azt | ARV (zidovudin-lamivudin-efavirenz) | PO | AZT 2 x 300 mg + 3TC 2 x 150 mg + EFV 1 x 600 mg
 flukonazol | Flukonazol | PO, IV | 150 mg dosis tunggal; 1 x 200 mg; 1 x 400 mg IV | 6 mg/kg/hari
 nistatin | Nistatin oral | PO | 4 x 500.000 IU | 4 x 1 mL (100.000 IU) dioles di mulut
 griseofulvin | Griseofulvin | PO | 1 x 500 mg; 2 x 500 mg | 10–20 mg/kg/hari
 ketokonazol | Ketokonazol oral | PO | 1 x 200 mg
+itrakonazol | Itrakonazol | PO | 2 x 100 mg; 1 x 200 mg
 albendazol | Albendazol | PO | 400 mg dosis tunggal; 1 x 400 mg 3 hari | 200 mg dosis tunggal (1–2 tahun); 400 mg dosis tunggal (> 2 tahun)
 pirantel | Pirantel pamoat | PO | 10 mg/kg dosis tunggal | 10 mg/kg dosis tunggal
 mebendazol | Mebendazol | PO | 2 x 100 mg 3 hari; 500 mg dosis tunggal | 2 x 100 mg 3 hari
@@ -358,6 +360,9 @@ ev-td-ulang | Ukur ulang TD pada kunjungan berikutnya
 ev-skor-kv | Hitung skor risiko kardiovaskular (Framingham/SCORE)
 ev-abpm | Pemantauan TD ambulatori 24 jam (ABPM)
 ev-bb | Pantau berat badan harian dan kepatuhan obat
+ev-pantau-lab | Jadwalkan pemantauan lab dan kontrol berkala
+ev-vct | Konseling pra-tes dan persetujuan tes HIV
+ev-tes-pasangan | Tawarkan konseling dan tes untuk pasangan
 `;
 
 export default { stabilisasi: bangun(STABIL, "grup"), obat: bangun(OBAT, "golongan"), prosedur: bangun(PROSEDUR, "grup") };

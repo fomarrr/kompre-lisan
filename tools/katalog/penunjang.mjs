@@ -64,6 +64,8 @@ malaria | Malaria (RDT dan apusan tebal/tipis) | 30 | poi | RDT malaria negatif;
 hbsag | HBsAg | 30 | poi | HBsAg nonreaktif. | Nonreaktif
 antihcv | Anti-HCV | 30 | oi | Anti-HCV nonreaktif. | Nonreaktif
 hiv | Tes HIV (rapid) | 30 | poi | Anti-HIV nonreaktif (R1). | Nonreaktif
+cd4 | Hitung CD4 | 1440 | o | CD4 850 sel/mm³ | 500–1.500 sel/mm³
+vl-hiv | Viral load HIV | 4320 | o | HIV RNA tidak terdeteksi | Tidak terdeteksi
 sifilis | Sifilis (RPR/TPHA) | 30 | poi | RPR nonreaktif; TPHA nonreaktif. | Nonreaktif
 asto | ASTO | 60 | oi | ASTO 100 IU/mL. ;; ASTO 150 IU/mL. ;; ASTO < 100 IU/mL. | Dewasa < 200, anak < 250 IU/mL
 leptospira | IgM leptospira | 60 | oi | IgM leptospira negatif. | Negatif

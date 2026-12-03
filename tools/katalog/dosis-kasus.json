@@ -1,9 +1,23 @@
 {
+ "arv-azt": {
+  "dewasa": [
+   "AZT+3TC+EFV",
+   "AZT 2 x 300 mg + 3TC 2 x 150 mg saja",
+   "AZT + 3TC + nevirapin 2 x 200 mg"
+  ]
+ },
  "bisoprolol": {
   "dewasa": [
    "1 x 5 mg",
    "1 x 5 mcg",
    "3 x 5 mg"
+  ]
+ },
+ "flukonazol": {
+  "dewasa": [
+   "1 x 50 mg/hari",
+   "150 mg dosis tunggal",
+   "1 x 50 mcg/hari"
   ]
  },
  "furosemid": {
@@ -28,6 +42,13 @@
    "6,25 mg sublingual",
    "3 x 6,25 mg",
    "3 x 50 mg"
+  ]
+ },
+ "kotrimoksazol": {
+  "dewasa": [
+   "960 mg/hari dosis tunggal",
+   "480 mg/hari",
+   "2 x 960 mg/hari"
   ]
  },
  "simvastatin": {
