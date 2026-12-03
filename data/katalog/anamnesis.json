@@ -1,5 +1,12 @@
 [
  {
+  "id": "ku-identitas",
+  "grup": "Keluhan utama",
+  "label": "Identitas",
+  "aksi": "Tanyakan nama, usia, alamat, pekerjaan, pembiayaan",
+  "jawab": "Sudah saya sebutkan di pendaftaran, Dok."
+ },
+ {
   "id": "ku-onset",
   "grup": "Keluhan utama",
   "label": "Onset",

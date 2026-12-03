@@ -1557,6 +1557,20 @@
   "rujukan": ""
  },
  {
+  "id": "mri-sendi",
+  "grup": "Pencitraan",
+  "sub": "CT dan MRI",
+  "label": "MRI sendi",
+  "waktuMenit": 240,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Kartilago, meniskus, dan ligamen dalam batas normal.",
+  "rujukan": ""
+ },
+ {
   "id": "mamografi",
   "grup": "Pencitraan",
   "sub": "CT dan MRI",

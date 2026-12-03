@@ -75,6 +75,7 @@ diklofenak | Natrium diklofenak | PO | 2 x 50 mg; 3 x 50 mg
 ketorolak | Ketorolak | IV, IM | 30 mg IV; 3 x 30 mg IV; 10 mg PO
 metamizol | Metamizol | IV, PO | 1 g IV; 3 x 500 mg PO
 meloksikam | Meloksikam | PO | 1 x 7,5 mg; 1 x 15 mg
+piroksikam | Piroksikam | PO | 1 x 20 mg; 1 x 10 mg
 celecoxib | Celecoxib | PO | 1–2 x 100 mg; 1 x 200 mg
 tramadol | Tramadol | PO, IV | 50 mg PO; 100 mg IV; 3 x 50 mg
 kodein | Kodein | PO | 3 x 10 mg; 3 x 20 mg
@@ -287,6 +288,7 @@ betametason | Betametason 0,1% krim | topikal | 2 x oles tipis
 mupirosin | Mupirosin 2% salep | topikal | 3 x oles 5–10 hari
 asiklovir-top | Asiklovir 5% krim | topikal | 5 x oles
 kalamin | Kalamin losion | topikal | 2–3 x oles
+capsaicin | Capsaicin krim | topikal | 0,1% 3x/hari
 silversulfadiazin | Silver sulfadiazin 1% krim | topikal | 1–2 x oles pada luka bakar
 podofilin | Podofilin 25% | topikal | oles lesi, cuci 4 jam kemudian, ulang tiap minggu
 tca | Asam trikloroasetat 80–90% | topikal | oles lesi tiap minggu
@@ -318,6 +320,7 @@ sabu | Serum antibisa ular (SABU) | IV | 2 vial dalam 100 mL NaCl 0,9% IV | 2 vi
 var | Vaksin antirabies (VAR) | IM | 0,5 mL IM hari 0 (2 dosis), 7, 21 | 0,5 mL IM hari 0 (2 dosis), 7, 21
 sar | Serum antirabies (SAR) | infiltrasi | 40 IU/kg infiltrasi di sekitar luka | 40 IU/kg infiltrasi
 alopurinol | Alopurinol | PO | 1 x 100 mg; 1 x 300 mg
+glukosamin | Glukosamin-kondroitin | PO | 1 x 1.500 mg
 kolkisin | Kolkisin | PO | 2 x 0,5 mg; 1,2 mg lalu 0,6 mg 1 jam kemudian
 `;
 
@@ -344,6 +347,7 @@ pr-persalinan | Pertolongan persalinan normal (APN)
 pr-mak3 | Manajemen aktif kala III
 pr-kbi | Kompresi bimanual interna
 pr-manualplasenta | Manual plasenta
+pr-injeksi-ia | Injeksi kortikosteroid intraartikular
 == Nonfarmakologis
 nf-gizi | Terapi gizi medis (diet sesuai kebutuhan kalori)
 nf-rendahgaram | Diet rendah garam
@@ -355,6 +359,10 @@ nf-fisioterapi | Fisioterapi dada
 nf-elevasi | Elevasi tungkai
 nf-hidrasi | Minum air putih cukup
 nf-postur | Perbaiki postur, hindari mengangkat beban berat
+nf-turunbb | Program penurunan berat badan
+nf-latihan | Latihan low-impact dan penguatan otot
+nf-alatbantu | Alat bantu jalan dan pelindung sendi
+nf-urut | Pijat/urut keras di area nyeri
 == Evaluasi dan skrining
 ev-td-ulang | Ukur ulang TD pada kunjungan berikutnya
 ev-skor-kv | Hitung skor risiko kardiovaskular (Framingham/SCORE)
@@ -363,6 +371,7 @@ ev-bb | Pantau berat badan harian dan kepatuhan obat
 ev-pantau-lab | Jadwalkan pemantauan lab dan kontrol berkala
 ev-vct | Konseling pra-tes dan persetujuan tes HIV
 ev-tes-pasangan | Tawarkan konseling dan tes untuk pasangan
+ev-nyeri | Evaluasi nyeri dan fungsi saat kontrol
 `;
 
 export default { stabilisasi: bangun(STABIL, "grup"), obat: bangun(OBAT, "golongan"), prosedur: bangun(PROSEDUR, "grup") };

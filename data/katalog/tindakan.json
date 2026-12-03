@@ -421,7 +421,10 @@
     "dewasa": [
      "3 x 500 mg",
      "4 x 1.000 mg",
-     "1 g IV drip 15 menit"
+     "1 g IV drip 15 menit",
+     "3–4 x 1 g/hari",
+     "4 x 2 g/hari",
+     "4 g sekali minum"
     ],
     "anak": [
      "10–15 mg/kg/kali tiap 4–6 jam",
@@ -519,6 +522,20 @@
     "dewasa": [
      "1 x 7,5 mg",
      "1 x 15 mg"
+    ]
+   }
+  },
+  {
+   "id": "piroksikam",
+   "golongan": "Analgetik dan antipiretik",
+   "nama": "Piroksikam",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 20 mg",
+     "1 x 10 mg"
     ]
    }
   },
@@ -3716,6 +3733,21 @@
    }
   },
   {
+   "id": "capsaicin",
+   "golongan": "Topikal kulit",
+   "nama": "Capsaicin krim",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,1% 3x/hari",
+     "Krim 0,1% tiap jam",
+     "Kapsul capsaicin per oral"
+    ]
+   }
+  },
+  {
    "id": "silversulfadiazin",
    "golongan": "Topikal kulit",
    "nama": "Silver sulfadiazin 1% krim",
@@ -4132,6 +4164,19 @@
    }
   },
   {
+   "id": "glukosamin",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Glukosamin-kondroitin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 1.500 mg"
+    ]
+   }
+  },
+  {
    "id": "kolkisin",
    "golongan": "Antidot dan lainnya",
    "nama": "Kolkisin",
@@ -4253,6 +4298,11 @@
    "nama": "Manual plasenta"
   },
   {
+   "id": "pr-injeksi-ia",
+   "grup": "Prosedur",
+   "nama": "Injeksi kortikosteroid intraartikular"
+  },
+  {
    "id": "nf-gizi",
    "grup": "Nonfarmakologis",
    "nama": "Terapi gizi medis (diet sesuai kebutuhan kalori)"
@@ -4303,6 +4353,26 @@
    "nama": "Perbaiki postur, hindari mengangkat beban berat"
   },
   {
+   "id": "nf-turunbb",
+   "grup": "Nonfarmakologis",
+   "nama": "Program penurunan berat badan"
+  },
+  {
+   "id": "nf-latihan",
+   "grup": "Nonfarmakologis",
+   "nama": "Latihan low-impact dan penguatan otot"
+  },
+  {
+   "id": "nf-alatbantu",
+   "grup": "Nonfarmakologis",
+   "nama": "Alat bantu jalan dan pelindung sendi"
+  },
+  {
+   "id": "nf-urut",
+   "grup": "Nonfarmakologis",
+   "nama": "Pijat/urut keras di area nyeri"
+  },
+  {
    "id": "ev-td-ulang",
    "grup": "Evaluasi dan skrining",
    "nama": "Ukur ulang TD pada kunjungan berikutnya"
@@ -4336,6 +4406,11 @@
    "id": "ev-tes-pasangan",
    "grup": "Evaluasi dan skrining",
    "nama": "Tawarkan konseling dan tes untuk pasangan"
+  },
+  {
+   "id": "ev-nyeri",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Evaluasi nyeri dan fungsi saat kontrol"
   }
  ]
 }

@@ -116,6 +116,7 @@ ct-toraks | CT scan toraks | 90 | oi | Parenkim paru dan mediastinum normal. | �
 cta | CT angiografi toraks/aorta | 90 | oi | Aorta normal, tidak ada diseksi; arteri pulmonalis tanpa emboli. | –
 mri-kepala | MRI kepala | 240 | o | Tidak tampak kelainan parenkim otak. | –
 mri-lumbal | MRI lumbosakral | 240 | o | Alignment baik, diskus intervertebralis normal, tidak ada penekanan radiks. | –
+mri-sendi | MRI sendi | 240 | o | Kartilago, meniskus, dan ligamen dalam batas normal. | –
 mamografi | Mamografi | 60 | o | BI-RADS 1. ;; Tidak relevan. ;; Tidak relevan. | –
 == Pemeriksaan khusus / Pemeriksaan khusus
 spirometri | Spirometri | 30 | o | FEV1 95% prediksi; FEV1/FVC 82%; tidak ada respons bermakna terhadap bronkodilator. ;; FEV1 95% prediksi; FEV1/FVC 85%. ;; Tidak dapat dilakukan pada bayi. | FEV1/FVC ≥ 70% (dewasa)

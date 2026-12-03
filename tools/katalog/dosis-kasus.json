@@ -13,6 +13,13 @@
    "3 x 5 mg"
   ]
  },
+ "capsaicin": {
+  "dewasa": [
+   "0,1% 3x/hari",
+   "Krim 0,1% tiap jam",
+   "Kapsul capsaicin per oral"
+  ]
+ },
  "flukonazol": {
   "dewasa": [
    "1 x 50 mg/hari",
@@ -49,6 +56,13 @@
    "960 mg/hari dosis tunggal",
    "480 mg/hari",
    "2 x 960 mg/hari"
+  ]
+ },
+ "parasetamol": {
+  "dewasa": [
+   "3–4 x 1 g/hari",
+   "4 x 2 g/hari",
+   "4 g sekali minum"
   ]
  },
  "simvastatin": {

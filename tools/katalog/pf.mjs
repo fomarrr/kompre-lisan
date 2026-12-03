@@ -87,6 +87,7 @@ ek-kaki | Pemeriksaan kaki | Periksa kaki (kulit, kuku, luka, deformitas) | Kuli
 ek-monofilamen | Monofilamen | Tes sensasi monofilamen 10 g | Sensasi positif di 10 dari 10 titik kedua kaki. ;; Tidak dilakukan rutin pada anak. ;; Tidak dilakukan pada bayi.
 ek-abi | ABI | Ukur ankle-brachial index | ABI 1,0–1,2 kanan dan kiri. ;; Tidak dilakukan pada anak. ;; Tidak dilakukan pada bayi.
 ek-jari | Jari tabuh | Periksa jari tabuh dan sianosis | Tidak ada jari tabuh atau sianosis perifer.
+ek-gait | Gait dan postur | Amati cara berjalan dan postur | Gait normal, postur tegak.
 == Kulit
 kl-umum | Kulit | Inspeksi kulit | Tidak ada ruam, ikterik, atau sianosis.
 kl-turgor | Turgor | Periksa turgor | Turgor kembali cepat.
@@ -107,6 +108,9 @@ nr-primitif | Refleks primitif | Periksa refleks primitif | Tidak relevan untuk 
 == Status lokalis
 sl-lokalis | Status lokalis | Periksa status lokalis keluhan | Tidak tampak kelainan pada regio yang dikeluhkan.
 sl-luka | Luka | Deskripsikan luka | Tidak ada luka.
+sl-look | Look | Inspeksi lokal (warna, bengkak, deformitas) | Tidak tampak kemerahan, bengkak, atau deformitas.
+sl-feel | Feel | Palpasi lokal (hangat, nyeri tekan, krepitasi) | Tidak hangat, tidak ada nyeri tekan atau krepitasi.
+sl-move | Move | Nilai gerak aktif dan pasif (ROM) | Gerak aktif dan pasif penuh, tidak nyeri.
 == Obstetri
 ob-leopold | Leopold | Lakukan Leopold I–IV | Pasien tidak sedang hamil. ;; Tidak relevan. ;; Tidak relevan.
 ob-djj | DJJ | Dengarkan denyut jantung janin | Pasien tidak sedang hamil. ;; Tidak relevan. ;; Tidak relevan.

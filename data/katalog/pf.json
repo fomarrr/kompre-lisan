@@ -597,6 +597,13 @@
   "temuan": "Tidak ada jari tabuh atau sianosis perifer."
  },
  {
+  "id": "ek-gait",
+  "grup": "Ekstremitas",
+  "label": "Gait dan postur",
+  "aksi": "Amati cara berjalan dan postur",
+  "temuan": "Gait normal, postur tegak."
+ },
+ {
   "id": "kl-umum",
   "grup": "Kulit",
   "label": "Kulit",
@@ -742,6 +749,27 @@
   "label": "Luka",
   "aksi": "Deskripsikan luka",
   "temuan": "Tidak ada luka."
+ },
+ {
+  "id": "sl-look",
+  "grup": "Status lokalis",
+  "label": "Look",
+  "aksi": "Inspeksi lokal (warna, bengkak, deformitas)",
+  "temuan": "Tidak tampak kemerahan, bengkak, atau deformitas."
+ },
+ {
+  "id": "sl-feel",
+  "grup": "Status lokalis",
+  "label": "Feel",
+  "aksi": "Palpasi lokal (hangat, nyeri tekan, krepitasi)",
+  "temuan": "Tidak hangat, tidak ada nyeri tekan atau krepitasi."
+ },
+ {
+  "id": "sl-move",
+  "grup": "Status lokalis",
+  "label": "Move",
+  "aksi": "Nilai gerak aktif dan pasif (ROM)",
+  "temuan": "Gerak aktif dan pasif penuh, tidak nyeri."
  },
  {
   "id": "ob-leopold",

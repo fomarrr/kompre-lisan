@@ -1,9 +1,18 @@
 {
  "id": "k05",
+ "format": 2,
  "setting": "poli",
  "akut": false,
  "keterangan": "Poli penyakit dalam RS tipe C; laboratorium dan rontgen tersedia; MRI harus dirujuk.",
- "identitas": "Ny. S, 67 tahun",
+ "laporanAwal": {
+  "sumber": "Pendaftaran poli",
+  "teks": "Perempuan, 67 tahun datang dengan keluhan nyeri lutut sejak 5 bulan SMRS."
+ },
+ "identitas": {
+  "nama": "Ny. S",
+  "umur": 67,
+  "jk": "P"
+ },
  "keluhan": "Nyeri lutut kanan sejak 5 bulan",
  "pembuka": "Dok, lutut kanan saya sakit sudah 5 bulan. Kalau jalan jauh atau naik tangga makin sakit.",
  "vitalAwal": {
@@ -13,73 +22,57 @@
   "suhu": 36.6,
   "spo2": 98
  },
- "anamnesis": [
-  {
-   "id": "a-identitas",
-   "label": "Identitas",
-   "aksi": "Perkenalkan diri, tanyakan identitas",
-   "grup": "Pembukaan",
-   "tanya": "Perkenalkan diri, lalu tanyakan nama, usia, alamat, pekerjaan, pembiayaan.",
+ "anamnesis": {
+  "ku-identitas": {
    "jawab": "Saya Ibu S, 67 tahun, tinggal di Depok. Ibu rumah tangga, pakai BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-onset",
-   "label": "Onset",
-   "aksi": "Tanyakan onset nyeri",
-   "grup": "Karakteristik nyeri",
-   "tanya": "Nyerinya mulai bagaimana? Pagi atau malam?",
+  "ku-onset": {
    "jawab": "Pelan-pelan, Dok, makin lama makin sering. Paling terasa sore setelah banyak jalan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-pemicu",
-   "label": "Pemicu",
-   "aksi": "Tanyakan pemicu dan peringan",
-   "grup": "Karakteristik nyeri",
-   "tanya": "Apa yang memperberat atau memperingan? Masih bisa beraktivitas?",
+  "ku-pemberat": {
    "jawab": "Naik tangga dan jongkok paling sakit. Duduk istirahat berkurang. Salat sekarang pakai kursi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-vas",
-   "label": "Skala nyeri",
-   "aksi": "Tanyakan skala nyeri",
-   "grup": "Karakteristik nyeri",
-   "tanya": "Kalau 0–10, seberapa sakit?",
+  "ku-peringan": {
+   "jawab": "Naik tangga dan jongkok paling sakit. Duduk istirahat berkurang. Salat sekarang pakai kursi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  "ku-skala": {
    "jawab": "Lima, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-lokasi",
-   "label": "Lokasi",
-   "aksi": "Tanyakan lokasi dan sendi lain",
-   "grup": "Artikular atau bukan",
-   "tanya": "Bisa ditunjuk sakitnya di mana? Sendi lain ada yang sakit?",
+  "ku-lokasi": {
    "jawab": "Di dalam lutut kanan, Dok, bisa saya tunjuk. Sendi lain tidak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-bengkak",
-   "label": "Bengkak",
-   "aksi": "Tanyakan bengkak dan kemerahan",
-   "grup": "Artikular atau bukan",
-   "tanya": "Lututnya pernah bengkak, merah, atau panas?",
+  "ms-sendi": {
+   "jawab": "Di dalam lutut kanan, Dok, bisa saya tunjuk. Sendi lain tidak.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "ms-bengkak": {
    "jawab": "Tidak pernah merah atau panas. Bengkak juga tidak.",
    "kunci": true,
    "segmen": [
@@ -87,108 +80,84 @@
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-kaku",
-   "label": "Kaku pagi",
-   "aksi": "Tanyakan kaku pagi",
-   "grup": "Inflamasi atau bukan",
-   "tanya": "Pagi hari lutut terasa kaku? Berapa lama?",
+  "ms-kaku": {
    "jawab": "Kaku sebentar, sekitar 20 menit, lalu enakan setelah digerakkan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-mendadak",
-   "label": "Serangan akut",
-   "aksi": "Tanyakan serangan mendadak",
-   "grup": "Inflamasi atau bukan",
-   "tanya": "Pernah tiba-tiba sakit hebat sampai tidak bisa jalan?",
+  "ku-berulang": {
    "jawab": "Tidak pernah tiba-tiba, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-kerja",
-   "label": "Pekerjaan",
-   "aksi": "Tanyakan pekerjaan dan beban",
-   "grup": "Pekerjaan dan trauma",
-   "tanya": "Dulu kerja apa? Sering angkat beban? Cara jalan terganggu?",
+  "so-pekerjaan": {
    "jawab": "Dulu 30 tahun jualan sayur di pasar, angkat-angkat karung. Sekarang jalannya agak pincang.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
    ]
   },
-  {
-   "id": "a-trauma",
-   "label": "Trauma",
-   "aksi": "Tanyakan jatuh atau operasi",
-   "grup": "Pekerjaan dan trauma",
-   "tanya": "Pernah jatuh, cedera, atau operasi lutut?",
+  "ms-trauma": {
    "jawab": "Tidak pernah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
    ]
   },
-  {
-   "id": "a-bb",
-   "label": "Berat badan",
-   "aksi": "Tanyakan BB dan asam urat",
-   "grup": "Faktor risiko",
-   "tanya": "Berat badan naik? Pernah cek asam urat?",
+  "um-bb": {
    "jawab": "Berat saya naik sejak tidak jualan. Asam urat katanya normal.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
    ]
   },
-  {
-   "id": "a-maag",
-   "label": "Lambung",
-   "aksi": "Tanyakan maag dan perdarahan",
-   "grup": "Penyerta",
-   "tanya": "Ada sakit maag, muntah darah, atau BAB hitam?",
+  "gi-ulu": {
    "jawab": "Maag kadang kalau telat makan. Muntah darah atau BAB hitam tidak pernah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
    ]
   },
-  {
-   "id": "a-jantung",
-   "label": "Jantung, ginjal",
-   "aksi": "Tanyakan jantung, darah tinggi, ginjal",
-   "grup": "Penyerta",
-   "tanya": "Ada sakit jantung, darah tinggi, atau ginjal?",
+  "gi-darah": {
+   "jawab": "Maag kadang kalau telat makan. Muntah darah atau BAB hitam tidak pernah.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c7"
+   ]
+  },
+  "rpd-jantung": {
    "jawab": "Tidak ada, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
    ]
   },
-  {
-   "id": "a-obat",
-   "label": "Obat",
-   "aksi": "Tanyakan obat yang diminum",
-   "grup": "Penyerta",
-   "tanya": "Sudah minum obat apa untuk lututnya?",
+  "rpd-ginjal": {
+   "jawab": "Tidak ada, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c7"
+   ]
+  },
+  "ob-keluhan": {
    "jawab": "Kadang minum obat pegal linu dari warung.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
    ]
   },
-  {
-   "id": "a-rpk",
-   "label": "RPK, rokok",
-   "aksi": "Tanyakan keluarga dan merokok",
-   "grup": "Riwayat",
-   "tanya": "Ada keluarga sakit sendi? Merokok?",
+  "ob-jamu": {
+   "jawab": "Kadang minum obat pegal linu dari warung.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c7"
+   ]
+  },
+  "rpk-serupa": {
    "jawab": "Ibu saya dulu lututnya juga bengkok. Saya tidak merokok.",
    "kunci": true,
    "segmen": [
@@ -196,56 +165,67 @@
     "anamnesis/c6"
    ]
   },
-  {
-   "id": "a-demam",
-   "label": "Demam",
-   "aksi": "Tanyakan demam",
-   "grup": "Lain",
-   "tanya": "Ada demam?",
-   "jawab": "Tidak.",
-   "kunci": false
+  "kb-rokok": {
+   "jawab": "Ibu saya dulu lututnya juga bengkok. Saya tidak merokok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c8",
+    "anamnesis/c6"
+   ]
   },
-  {
-   "id": "a-kesemutan",
-   "label": "Kesemutan",
-   "aksi": "Tanyakan kesemutan",
-   "grup": "Lain",
-   "tanya": "Ada kesemutan atau baal di kaki?",
-   "jawab": "Tidak ada.",
-   "kunci": false
+  "um-demam": {
+   "jawab": "Tidak."
+  },
+  "nr-kesemutan": {
+   "jawab": "Tidak ada."
   }
- ],
- "pf": [
-  {
-   "id": "f-ttv",
-   "label": "TTV, antropometri",
-   "aksi": "Periksa TTV dan antropometri",
-   "grup": "Umum",
-   "nama": "Keadaan umum, tanda vital, antropometri",
+ },
+ "pf": {
+  "ttv-td": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-nadi": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-napas": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-suhu": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-spo2": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "an-bbtb": {
    "temuan": "Tampak sakit ringan. TD 130/80 mmHg, nadi 80 x/menit, napas 18 x/menit, suhu 36,6 °C. TB 155 cm, BB 70 kg, IMT 29,1 kg/m².",
    "kunci": true,
    "segmen": [
     "pf/c1"
    ]
   },
-  {
-   "id": "f-gait",
-   "label": "Gait, postur",
-   "aksi": "Minta pasien berjalan dan berdiri",
-   "grup": "Lutut",
-   "nama": "Inspeksi berdiri dan berjalan",
+  "ek-gait": {
    "temuan": "Jalan antalgik, genu varus kanan saat berdiri.",
    "kunci": true,
    "segmen": [
     "pf/c2"
    ]
   },
-  {
-   "id": "f-look",
-   "label": "Look",
-   "aksi": "Inspeksi lutut",
-   "grup": "Lutut",
-   "nama": "Look",
+  "sl-look": {
    "temuan": "Lutut kanan tidak merah, tidak bengkak; deformitas varus. Bulge sign dan patellar tap negatif.",
    "kunci": true,
    "segmen": [
@@ -257,72 +237,40 @@
     }
    ]
   },
-  {
-   "id": "f-feel",
-   "label": "Feel",
-   "aksi": "Palpasi lutut",
-   "grup": "Lutut",
-   "nama": "Feel",
+  "sl-feel": {
    "temuan": "Tidak hangat. Nyeri tekan di tepi tulang sendi medial. Krepitasi saat digerakkan.",
    "kunci": true,
    "segmen": [
     "pf/c4"
    ]
   },
-  {
-   "id": "f-move",
-   "label": "Move",
-   "aksi": "Gerakkan lutut",
-   "grup": "Lutut",
-   "nama": "Move",
+  "sl-move": {
    "temuan": "Fleksi aktif dan pasif terbatas (sekitar 100°) dan nyeri di akhir gerakan; ekstensi penuh.",
    "kunci": true,
    "segmen": [
     "pf/c5"
    ]
   },
-  {
-   "id": "f-kiri",
-   "label": "Lutut kiri",
-   "aksi": "Periksa lutut kiri",
-   "grup": "Lutut",
-   "nama": "Lutut kiri",
-   "temuan": "Tidak nyeri, gerak penuh, krepitasi ringan.",
-   "kunci": false
-  },
-  {
-   "id": "f-tangan",
-   "label": "Sendi tangan",
-   "aksi": "Periksa sendi tangan",
-   "grup": "Sendi lain",
-   "nama": "Sendi tangan dan kaki",
-   "temuan": "Tidak ada sinovitis, nodul, atau deformitas.",
-   "kunci": false
+  "ek-sendi": {
+   "temuan": "Lutut kiri: tidak nyeri, gerak penuh, krepitasi ringan. Sendi tangan: tidak ada sinovitis, nodul, atau deformitas."
   }
- ],
- "pp": [
-  {
-   "id": "dpl",
-   "label": "DPL, LED",
-   "aksi": "Pesan DPL dan LED",
-   "grup": "Lab",
-   "tes": "Darah perifer lengkap dan LED",
-   "tersedia": true,
-   "waktuMenit": 60,
+ },
+ "penunjang": {
+  "dpl": {
    "hasil": "Hb 12,6; Ht 38; leukosit 7.200; trombosit 280.000; LED 25 mm/jam",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "rontgen",
-   "label": "Rontgen lutut",
-   "aksi": "Pesan rontgen genu dextra AP",
-   "grup": "Pencitraan",
-   "tes": "Rontgen genu dextra AP",
-   "tersedia": true,
-   "waktuMenit": 30,
+  "led": {
+   "hasil": "Hb 12,6; Ht 38; leukosit 7.200; trombosit 280.000; LED 25 mm/jam",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "ro-ekstremitas": {
    "hasil": "Severe loss of joint space kedua kompartemen (medial > lateral) dengan osteofit, sklerosis subkondral, deformitas varus; sugestif osteoarthritis grade 4.",
    "kunci": true,
    "segmen": [
@@ -335,541 +283,252 @@
     }
    ]
   },
-  {
-   "id": "rf",
-   "label": "RF",
-   "aksi": "Pesan rheumatoid factor",
-   "grup": "Lab",
-   "tes": "Rheumatoid factor",
-   "tersedia": true,
-   "waktuMenit": 60,
+  "rf": {
    "hasil": "RF 1:80",
    "kunci": true,
    "segmen": [
     "pp/c3"
    ]
   },
-  {
-   "id": "asamurat",
-   "label": "Asam urat",
-   "aksi": "Pesan asam urat",
-   "grup": "Lab",
-   "tes": "Asam urat",
-   "tersedia": true,
-   "waktuMenit": 30,
-   "hasil": "Asam urat 5,2 mg/dL",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tidak ada serangan akut atau tofus; tidak diminta slide."
+  "asamurat": {
+   "hasil": "Asam urat 5,2 mg/dL"
   },
-  {
-   "id": "crp",
-   "label": "CRP",
-   "aksi": "Pesan CRP",
-   "grup": "Lab",
-   "tes": "CRP",
-   "tersedia": true,
-   "waktuMenit": 60,
-   "hasil": "CRP 4 mg/L",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "LED sudah cukup untuk membedakan inflamasi; CRP tidak diminta slide."
+  "crp": {
+   "hasil": "CRP 4 mg/L"
   },
-  {
-   "id": "mri",
-   "label": "MRI lutut",
-   "aksi": "Pesan MRI lutut",
-   "grup": "Pencitraan",
-   "tes": "MRI lutut",
-   "tersedia": false,
-   "waktuMenit": 120,
+  "mri-sendi": {
    "hasil": "Penipisan kartilago luas, osteofit, robekan degeneratif meniskus medial.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Rontgen sudah cukup untuk OA; MRI tidak mengubah terapi."
+   "tersedia": false
   },
-  {
-   "id": "sinovial",
-   "label": "Cairan sendi",
-   "aksi": "Aspirasi cairan sendi",
-   "grup": "Lain",
-   "tes": "Analisis cairan sinovium",
-   "tersedia": true,
-   "waktuMenit": 60,
-   "hasil": "Tidak ada efusi untuk diaspirasi.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tidak ada efusi (bulge sign negatif)."
+  "sendi": {
+   "hasil": "Tidak ada efusi untuk diaspirasi."
+  },
+  "hb-poct": {
+   "hasil": "Hb 12,6 g/dL"
   }
- ],
- "tindakan": [
-  {
-   "id": "pct",
-   "label": "Parasetamol",
-   "aksi": "Resepkan parasetamol",
-   "nama": "Parasetamol oral",
-   "grup": "obat",
+ },
+ "tindakan": {
+  "parasetamol": {
    "nilai": "benar",
    "alasan": "Nyeri ringan–sedang, usia > 60 tahun dengan risiko perdarahan GI: parasetamol (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "Parasetamol analgetik 3–4 x 1 g/hari",
-     "benar": true,
-     "label": "3–4 x 1 g/hari"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "4 x 2 g/hari",
-     "alasan": "8 g/hari melebihi batas 4 g/hari; hepatotoksik.",
-     "jebakan": "dosis"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "4 g sekali minum",
-     "alasan": "4 g adalah dosis maksimal sehari, bukan sekali minum.",
-     "jebakan": "harian-perkali"
-    }
-   ],
+   "dosis": "3–4 x 1 g/hari",
    "respons": "Diresepkan.",
    "segmen": [
     "tata-farmako/c1",
     "tata-farmako/c5"
    ]
   },
-  {
-   "id": "capsaicin",
-   "label": "Capsaicin",
-   "aksi": "Resepkan capsaicin",
-   "nama": "Capsaicin krim topikal",
-   "grup": "obat",
+  "capsaicin": {
    "nilai": "benar",
    "alasan": "Obat topikal OA: capsaicin krim 0,1% 3x/hari (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "Capsaicin krim topikal 0,1% 3x/hari",
-     "benar": true,
-     "label": "Krim 0,1% 3x/hari"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "Krim 0,1% tiap jam",
-     "alasan": "Dioleskan 3x/hari; tiap jam mengiritasi kulit.",
-     "jebakan": "frekuensi"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "Kapsul capsaicin per oral",
-     "alasan": "Capsaicin topikal, bukan per oral.",
-     "jebakan": "rute"
-    }
-   ],
+   "dosis": "0,1% 3x/hari",
    "respons": "Diresepkan.",
    "segmen": [
     "tata-farmako/c2"
    ]
   },
-  {
-   "id": "bb",
-   "label": "Turun BB",
-   "aksi": "Edukasi turun BB",
-   "nama": "Edukasi penyakit dan penurunan berat badan",
-   "grup": "prosedur",
+  "nf-turunbb": {
    "nilai": "benar",
    "alasan": "Edukasi dan turun BB mengurangi beban sendi (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien mau mengatur makan.",
    "segmen": [
     "tata-nonfarmako/c1"
    ]
   },
-  {
-   "id": "latihan",
-   "label": "Latihan",
-   "aksi": "Program latihan",
-   "nama": "Latihan low-impact dan penguatan kuadrisep",
-   "grup": "prosedur",
+  "nf-latihan": {
    "nilai": "benar",
    "alasan": "Low-impact aerobic (berenang, aquatic) dan stretching penguatan kuadrisep (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien diajari latihan kuadrisep.",
    "segmen": [
     "tata-nonfarmako/c2"
    ]
   },
-  {
-   "id": "alatbantu",
-   "label": "Alat bantu",
-   "aksi": "Berikan alat bantu jalan",
-   "nama": "Alat bantu jalan (walker/tongkat) dan pelindung sendi",
-   "grup": "prosedur",
+  "nf-alatbantu": {
    "nilai": "benar",
    "alasan": "Kesulitan berjalan: alat bantu gerak, splint atau pelindung sendi (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien mencoba tongkat; jalan lebih stabil.",
    "segmen": [
     "tata-nonfarmako/c3"
    ]
   },
-  {
-   "id": "evaluasi",
-   "label": "Evaluasi nyeri",
-   "aksi": "Evaluasi nyeri dan fungsi",
-   "nama": "Evaluasi nyeri dan fungsi saat kontrol",
-   "grup": "monitoring",
+  "ev-nyeri": {
    "nilai": "benar",
    "alasan": "Operasi dipertimbangkan bila respons terapi medis tidak baik dan gangguan aktivitas progresif (slide); respons perlu dinilai.",
-   "dosisOpsi": [],
    "respons": "Jadwal evaluasi 2 minggu dicatat.",
    "segmen": [
     "tata-nonfarmako/c4"
    ]
   },
-  {
-   "id": "piroksikam",
-   "label": "Piroksikam",
-   "aksi": "Resepkan piroksikam",
-   "nama": "Piroksikam 1 x 20 mg",
-   "grup": "obat",
+  "piroksikam": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "NSAID non-selektif kerja panjang pada usia 67 tahun dengan riwayat maag berisiko perdarahan GI; slide memilih parasetamol karena itu.",
-   "dosisOpsi": [],
    "respons": "Diresepkan; ulu hati perih."
   },
-  {
-   "id": "celecoxib",
-   "label": "Celecoxib",
-   "aksi": "Resepkan celecoxib",
-   "nama": "Celecoxib 1 x 200 mg",
-   "grup": "obat",
+  "celecoxib": {
    "nilai": "netral",
-   "tipe": "segolongan",
    "alasan": "NSAID selektif ada di slide sebagai pilihan, tetapi untuk VAS 5 slide memilih parasetamol dulu.",
-   "dosisOpsi": [],
    "respons": "Diresepkan."
   },
-  {
-   "id": "tramadol",
-   "label": "Tramadol",
-   "aksi": "Resepkan tramadol",
-   "nama": "Tramadol 3 x 50 mg",
-   "grup": "obat",
+  "tramadol": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Opioid bukan pilihan awal nyeri sedang OA; pada lansia menambah risiko jatuh dan konstipasi.",
-   "dosisOpsi": [],
    "respons": "Pasien pusing dan hampir jatuh."
   },
-  {
-   "id": "prednison",
-   "label": "Prednison oral",
-   "aksi": "Resepkan prednison",
-   "nama": "Prednison 3 x 10 mg jangka panjang",
-   "grup": "obat",
+  "prednison": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Steroid sistemik jangka panjang tidak untuk OA; pada lansia memicu osteoporosis, perdarahan lambung, hiperglikemia.",
-   "dosisOpsi": [],
    "respons": "Nyeri berkurang sedikit; nafsu makan naik."
   },
-  {
-   "id": "injeksi",
-   "label": "Injeksi sendi",
-   "aksi": "Injeksi steroid lutut",
-   "nama": "Injeksi triamsinolon intraartikular",
-   "grup": "prosedur",
+  "pr-injeksi-ia": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Slide: injeksi intraartikular untuk nyeri sedang–berat dengan bengkak; lutut pasien tidak bengkak.",
-   "dosisOpsi": [],
    "respons": "Nyeri berkurang beberapa hari."
   },
-  {
-   "id": "glukosamin",
-   "label": "Glukosamin",
-   "aksi": "Resepkan glukosamin",
-   "nama": "Glukosamin-kondroitin",
-   "grup": "obat",
+  "glukosamin": {
    "nilai": "netral",
-   "tipe": "usang",
    "alasan": "Suplemen populer tanpa bukti kuat memperbaiki sendi; tidak ada di kunci slide.",
-   "dosisOpsi": [],
    "respons": "Diresepkan."
   },
-  {
-   "id": "allopurinol",
-   "label": "Allopurinol",
-   "aksi": "Resepkan allopurinol",
-   "nama": "Allopurinol 1 x 100 mg",
-   "grup": "obat",
+  "alopurinol": {
    "nilai": "salah",
-   "tipe": "berlebihan",
    "alasan": "Bukan gout: tanpa serangan akut dan asam urat normal.",
-   "dosisOpsi": [],
    "respons": "Diresepkan."
   },
-  {
-   "id": "ranitidin",
-   "label": "Ranitidin",
-   "aksi": "Resepkan ranitidin",
-   "nama": "Ranitidin 2 x 150 mg",
-   "grup": "obat",
+  "ranitidin": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Ranitidin dipasangkan dengan NSAID (slide); dengan parasetamol tidak perlu.",
-   "dosisOpsi": [],
    "respons": "Diresepkan."
   },
-  {
-   "id": "tirahbaring",
-   "label": "Tirah baring",
-   "aksi": "Anjurkan tirah baring",
-   "nama": "Istirahat total, jangan jalan sama sekali",
-   "grup": "prosedur",
+  "nf-tirah": {
    "nilai": "salah",
-   "tipe": "usang",
    "alasan": "Imobilisasi melemahkan kuadrisep dan memperburuk sendi; dianjurkan latihan low-impact.",
-   "dosisOpsi": [],
    "respons": "Lutut makin kaku."
   },
-  {
-   "id": "urut",
-   "label": "Pijat urut",
-   "aksi": "Anjurkan urut keras",
-   "nama": "Urut keras di lutut",
-   "grup": "prosedur",
+  "nf-urut": {
    "nilai": "salah",
-   "tipe": "usang",
    "alasan": "Urut keras tidak memperbaiki kartilago dan dapat mencederai jaringan sekitar sendi.",
-   "dosisOpsi": [],
    "respons": "Lutut terasa lebih nyeri."
-  },
-  {
-   "id": "cekhati",
-   "label": "Cek fungsi hati",
-   "aksi": "Cek SGOT/SGPT tiap minggu",
-   "nama": "Cek SGOT/SGPT tiap minggu karena parasetamol",
-   "grup": "monitoring",
-   "nilai": "netral",
-   "tipe": "berlebihan",
-   "alasan": "Parasetamol ≤ 4 g/hari aman untuk hati tanpa penyakit hati; tidak perlu cek mingguan.",
-   "dosisOpsi": [],
-   "respons": "Dijadwalkan."
-  },
-  {
-   "id": "tkr",
-   "label": "Rujuk operasi",
-   "aksi": "Rujuk operasi sekarang",
-   "nama": "Rujuk ortopedi untuk total knee replacement sekarang",
-   "grup": "rujukan",
-   "nilai": "salah",
-   "tipe": "waktu",
-   "alasan": "Operasi bila respons terapi medis tidak baik dan gangguan aktivitas progresif (slide); terapi medis belum dicoba.",
-   "dosisOpsi": [],
-   "respons": "Surat rujukan dibuat."
   }
- ],
- "diagnosis": {
-  "kerja": "Osteoarthritis genu dextra",
-  "sinonim": [
-   "OA genu dextra",
-   "Osteoartritis genu dextra",
-   "Osteoartritis lutut kanan",
-   "Osteoarthritis lutut kanan",
-   "OA lutut kanan",
-   "Osteoarthritis genu dextra grade 4"
-  ],
-  "dd": [
-   {
-    "teks": "Rheumatoid arthritis",
-    "alasan": "Hanya lutut kanan, kaku pagi 20 menit (< 30 menit), tanpa sinovitis hangat atau sendi kecil tangan; RF 1:80 positif lemah bisa ditemukan pada lansia."
-   },
-   {
-    "teks": "Gout",
-    "alasan": "Tidak ada serangan akut merah-panas, tanpa tofus, asam urat 5,2."
-   }
-  ],
-  "pengecoh": [
-   {
-    "teks": "Osteoarthritis genu sinistra",
-    "jenis": "derajat",
-    "alasan": "Keluhan dan temuan di lutut kanan; lutut kiri tidak nyeri."
-   },
-   {
-    "teks": "Osteoarthritis genu bilateral",
-    "jenis": "derajat",
-    "alasan": "Hanya lutut kanan yang bergejala dan difoto; lutut kiri tanpa keluhan."
-   },
-   {
-    "teks": "Artritis septik",
-    "jenis": "lookalike",
-    "alasan": "Kronik 5 bulan, tidak demam, tidak hangat atau merah."
-   },
-   {
-    "teks": "Pseudogout",
-    "jenis": "lookalike",
-    "alasan": "Tidak ada serangan akut; rontgen tanpa kondrokalsinosis."
-   },
-   {
-    "teks": "Bursitis prepatela",
-    "jenis": "lookalike",
-    "alasan": "Nyeri di dalam sendi dengan krepitasi dan penyempitan celah sendi, bukan bengkak di depan patela."
-   },
-   {
-    "teks": "Ruptur meniskus",
-    "jenis": "lookalike",
-    "alasan": "Tanpa trauma, locking, atau giving way; perjalanan bertahap degeneratif."
-   },
-   {
-    "teks": "Artritis reaktif",
-    "jenis": "lookalike",
-    "alasan": "Tanpa infeksi sebelumnya dan tanpa tanda inflamasi."
-   },
-   {
-    "teks": "Efusi sendi lutut",
-    "jenis": "komplikasi",
-    "alasan": "Bulge sign dan patellar tap negatif."
-   },
-   {
-    "teks": "Osteoporosis",
-    "jenis": "komplikasi",
-    "alasan": "Belum ada fraktur atau pemeriksaan densitas tulang; nyeri dijelaskan OA."
-   }
-  ],
-  "klasifikasi": {
-   "tanya": "Derajat Kellgren-Lawrence?",
-   "opsi": [
-    {
-     "teks": "Grade 1",
-     "benar": false,
-     "alasan": "Grade 1 hanya osteofit meragukan; pasien penyempitan celah berat."
-    },
-    {
-     "teks": "Grade 2",
-     "benar": false,
-     "alasan": "Grade 2 osteofit jelas dengan celah sendi normal."
-    },
-    {
-     "teks": "Grade 3",
-     "benar": false,
-     "alasan": "Grade 3 penyempitan celah sedang; pasien severe loss of joint space dengan deformitas."
-    },
-    {
-     "teks": "Grade 4",
-     "benar": true
-    }
-   ]
-  },
-  "segmen": [
-   "diagnosis/c1",
-   "diagnosis/c2"
-  ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Nyeri karena penipisan tulang rawan sehingga tulang bergesekan; proses degeneratif",
+ "konsul": {
+  "sp-orto": {
+   "nilai": "salah",
+   "alasan": "Operasi bila respons terapi medis tidak baik dan gangguan aktivitas progresif (slide); terapi medis belum dicoba."
+  }
+ },
+ "edukasi": {
+  "peny-perjalanan": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Nyeri karena penipisan tulang rawan sehingga tulang bergesekan; proses degeneratif"
+  },
+  "peny-diagnosis": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
    ]
   },
-  {
-   "id": "e2",
-   "teks": "Faktor risiko: usia, keluarga, perempuan, angkat beban, obesitas",
+  "peny-faktor-risiko": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "detail": "Faktor risiko: usia, keluarga, perempuan, angkat beban, obesitas"
   },
-  {
-   "id": "e3",
-   "teks": "Turunkan berat badan; latihan low-impact dan penguatan paha",
+  "gh-berat-badan": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ],
+   "detail": "Turunkan berat badan; latihan low-impact dan penguatan paha"
+  },
+  "gh-low-impact": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ]
   },
-  {
-   "id": "e4",
-   "teks": "Pakai alat bantu jalan dan pelindung sendi",
+  "rawat-alat-bantu": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
-   ]
+   ],
+   "detail": "Pakai alat bantu jalan dan pelindung sendi"
   },
-  {
-   "id": "e5",
-   "teks": "Lutut harus diistirahatkan total agar tulang rawan tumbuh lagi",
-   "kunci": false,
-   "jenis": "mitos",
+  "b-tirah-total": {
+   "nilai": "salah",
    "alasan": "Kartilago tidak tumbuh dengan istirahat; imobilisasi melemahkan otot."
   },
-  {
-   "id": "e6",
-   "teks": "Obat pegal linu warung boleh diminum rutin",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-obat-warung": {
+   "nilai": "salah",
    "alasan": "Obat warung sering mengandung steroid atau NSAID tersembunyi; berbahaya bagi lambung dan tulang."
   },
-  {
-   "id": "e7",
-   "teks": "Banyak makan ceker ayam untuk mengganti tulang rawan",
-   "kunci": false,
-   "jenis": "mitos",
+  "m-ceker": {
+   "nilai": "salah",
    "alasan": "Tidak ada bukti; yang penting kontrol berat badan dan latihan."
   },
-  {
-   "id": "e8",
-   "teks": "Lutut bengkok ini pasti harus dioperasi sekarang",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-pasti-operasi": {
+   "nilai": "salah",
    "alasan": "Operasi hanya bila terapi medis gagal dan aktivitas makin terganggu (slide)."
   }
- ],
- "disposisi": {
-  "benar": "kontrol",
-  "alasanOpsi": [
+ },
+ "diagnosis": {
+  "final": "oa",
+  "dd": [
    {
-    "teks": "Rawat jalan: parasetamol, capsaicin, turun BB, latihan, alat bantu; evaluasi respons",
-    "benar": true,
-    "jenis": "tepat"
+    "id": "ra",
+    "alasan": "Hanya lutut kanan, kaku pagi 20 menit (< 30 menit), tanpa sinovitis hangat atau sendi kecil tangan; RF 1:80 positif lemah bisa ditemukan pada lansia."
    },
    {
-    "teks": "Tidak perlu kontrol, cukup beli obat nyeri sendiri",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Respons terapi dan efek samping perlu dievaluasi; obat bebas berisiko."
-   },
-   {
-    "teks": "Pulang tanpa obat karena OA tidak bisa diobati",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Nyeri dan fungsi bisa diperbaiki dengan terapi nonfarmako dan farmako."
-   },
-   {
-    "teks": "Rawat inap untuk fisioterapi intensif",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "OA kronik stabil ditangani rawat jalan."
-   },
-   {
-    "teks": "Rujuk ortopedi untuk operasi segera",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Operasi setelah terapi medis tidak berhasil (slide)."
+    "id": "gout",
+    "alasan": "Tidak ada serangan akut merah-panas, tanpa tofus, asam urat 5,2."
    }
   ],
+  "penyerta": [],
+  "pengecoh": {
+   "artritis-septik": "Kronik 5 bulan, tidak demam, tidak hangat atau merah.",
+   "osteoporosis": "Belum ada fraktur atau pemeriksaan densitas tulang; nyeri dijelaskan OA."
+  },
+  "klasifikasi": [
+   {
+    "tanya": "Derajat Kellgren-Lawrence?",
+    "opsi": [
+     {
+      "teks": "Grade 1",
+      "benar": false,
+      "alasan": "Grade 1 hanya osteofit meragukan; pasien penyempitan celah berat."
+     },
+     {
+      "teks": "Grade 2",
+      "benar": false,
+      "alasan": "Grade 2 osteofit jelas dengan celah sendi normal."
+     },
+     {
+      "teks": "Grade 3",
+      "benar": false,
+      "alasan": "Grade 3 penyempitan celah sedang; pasien severe loss of joint space dengan deformitas."
+     },
+     {
+      "teks": "Grade 4",
+      "benar": true
+     }
+    ]
+   }
+  ]
+ },
+ "disposisi": {
+  "benar": "pulang-kontrol",
   "penjelasan": {
    "pulang": "Tanpa kontrol, respons parasetamol dan latihan tidak dievaluasi; bila gagal, rencana berikutnya (injeksi, operasi) tidak tersusun.",
-   "rawat": "Tidak ada kegawatan: rawat inap berlebihan.",
-   "rujuk": "Rujuk operasi baru bila terapi medis gagal; saat ini kelola rawat jalan."
+   "rawat-inap": "Tidak ada kegawatan: rawat inap berlebihan.",
+   "rujuk": "Rujuk operasi baru bila terapi medis gagal; saat ini kelola rawat jalan.",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
+ "targetWaktu": [],
  "catatan": [
   "Usia kasus di vignette 67 tahun, slide diagnosis dan resep menulis 60 tahun. RF 1:80 melebihi kriteria < 1:40.",
   "Capsaicin di teks 0,1%, di resep 2%."
