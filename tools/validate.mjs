@@ -82,7 +82,7 @@ export function validateCases(cases, { root, files, namaTerlarang }) {
 
 // Mode Pasien files: data/pasien/index.js lists ids, each with data/pasien/<id>.json checked against its case
 const { cekPasien, cekJumlahPasien, cekKatalog, cekPasien2 } = createRequire(import.meta.url)("../js/core.js");
-export const MODUL_KATALOG = ["anamnesis", "pf", "penunjang", "tindakan", "konsul", "diagnosis", "disposisi"];
+export const MODUL_KATALOG = ["anamnesis", "pf", "penunjang", "tindakan", "konsul", "diagnosis", "disposisi", "edukasi"];
 // The universal catalog (data/katalog/*.json), or null when it has not been built
 export function muatKatalog(root) {
   const dir = path.join(root, "data/katalog");

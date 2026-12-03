@@ -612,6 +612,95 @@
    "alasan": "DM tipe 2 tanpa komplikasi akut ditangani rawat jalan dengan OHO; HbA1c > 7% bukan indikasi rujuk."
   }
  },
+ "edukasi": {
+  "peny-kronik": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Penyakit tidak bisa sembuh tetapi dapat dikontrol; pantau gula darah."
+  },
+  "peny-komplikasi": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ],
+   "detail": "Komplikasi makro- dan mikroangiopati (stroke, jantung, mata, ginjal, saraf)."
+  },
+  "obat-efek-samping": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ],
+   "detail": "Gangguan lambung dan tanda hipoglikemia."
+  },
+  "gh-serat": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ]
+  },
+  "gh-rendah-gula": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ],
+   "detail": "Hindari karbohidrat sederhana."
+  },
+  "gh-rendah-lemak": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ]
+  },
+  "gh-olahraga": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ]
+  },
+  "obat-rutin": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c5"
+   ]
+  },
+  "kontrol-rutin": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c5"
+   ]
+  },
+  "rawat-kaki": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c6"
+   ]
+  },
+  "obat-cara": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c7"
+   ],
+   "detail": "Metformin bersama makan, sulfonilurea 15–30 menit sebelum makan."
+  },
+  "m-henti-sehat": {
+   "nilai": "salah",
+   "alasan": "DM tidak sembuh; obat dihentikan sendiri membuat gula naik lagi. Penyesuaian obat hanya oleh dokter."
+  },
+  "m-gula-alami": {
+   "nilai": "salah",
+   "alasan": "Gula aren tetap gula sederhana yang menaikkan glukosa darah."
+  },
+  "m-rendam-panas": {
+   "nilai": "berbahaya",
+   "alasan": "Kaki dengan sensasi berkurang mudah melepuh karena air panas tanpa terasa; periksa kaki setiap hari, jangan rendam air panas."
+  },
+  "m-buah-bebas": {
+   "nilai": "salah",
+   "alasan": "Buah tetap mengandung gula; porsi diatur dalam jatah kalori."
+  }
+ },
  "diagnosis": {
   "final": "dm2",
   "dd": [

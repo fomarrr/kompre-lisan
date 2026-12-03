@@ -44,6 +44,13 @@ const KAT = () => ({
     { id: "hipertensi", grup: "Kardio", nama: "Hipertensi", sinonim: [] },
     { id: "dm2", grup: "Endokrin", nama: "DM tipe 2", sinonim: [] },
   ],
+  edukasi: [
+    { id: "peny-diagnosis", grup: "Penyakit", label: "Diagnosis", teks: "Jelaskan penyakit" },
+    { id: "obat-rutin", grup: "Obat", label: "Minum rutin", teks: "Minum obat rutin" },
+    { id: "gh-rokok", grup: "Gaya hidup", label: "Rokok", teks: "Berhenti merokok" },
+    { id: "m-jamu", grup: "Obat", label: "Jamu", teks: "Jamu menggantikan obat", jenis: "mitos", alasan: "Tidak terbukti." },
+    { id: "b-tirah", grup: "Gaya hidup", label: "Tirah baring", teks: "Tirah baring total", jenis: "berlebihan", alasan: "Imobilisasi berisiko." },
+  ],
   disposisi: ["pulang", "pulang-kontrol", "rawat-inap", "icu", "rujuk", "operasi"].map((id) => ({ id, nama: id })),
 });
 const V = (spo2) => ({ td: "140/90", nadi: 60, napas: 24, suhu: 36.7, spo2 });
@@ -61,6 +68,11 @@ const PAS = () => ({
     ketorolak: { nilai: "berbahaya", alasan: "NSAID pada infark." },
   },
   konsul: { "sp-kardio": { nilai: "benar", cito: true, alasan: "STEMI." } },
+  edukasi: {
+    "peny-diagnosis": { kunci: true, segmen: ["e/c1"] },
+    "gh-rokok": { kunci: true, segmen: ["e/c1"], detail: "Berhenti merokok total." },
+    "obat-rutin": { nilai: "berbahaya", alasan: "Contoh override berbahaya." },
+  },
   status: [
     { id: "awal", vital: V(93), deskripsi: "Nyeri berat.", transisi: [{ ke: "baik", dengan: ["o2-nk", "aspirin"] }, { ke: "syok", menit: 30, tanpa: ["aspirin"] }] },
     { id: "baik", akhir: true, vital: V(98), deskripsi: "Membaik." },
@@ -79,6 +91,7 @@ const KASUS = () => ({
     { id: "a", jenis: "anamnesis", isi: "Onset", komponen: [{ id: "c1", label: "Onset" }] },
     { id: "f", jenis: "pf", isi: "Jantung", komponen: [{ id: "c1", label: "Auskultasi" }] },
     { id: "p", jenis: "pp", isi: "Troponin", komponen: [{ id: "c1", label: "Marka jantung" }] },
+    { id: "e", jenis: "edukasi", isi: "Edukasi", komponen: [{ id: "c1", label: "Edukasi" }] },
     { id: "t", jenis: "tata", isi: "O2 2 L/menit; aspirin 160–325 mg dikunyah; ISDN 5 mg SL", komponen: [{ id: "c1", label: "Terapi" }] },
   ],
 });
@@ -183,6 +196,7 @@ function main(ses, p, kat, opt = {}) {
   aksiKatalog(ses, p, kat, "final", opt.final || "stemi");
   aksiKatalog(ses, p, kat, "klas", "", { i: 0, teks: "Killip II" });
   aksiKatalog(ses, p, kat, "disposisi", "rujuk");
+  for (const id of ["peny-diagnosis", "gh-rokok"]) aksiKatalog(ses, p, kat, "edukasi", id);
 }
 
 test("skor: permainan benar penuh = 100", () => {
@@ -312,9 +326,62 @@ test("cekPasien2: status tak tercapai dan transisi ke tindakan tak dikenal", () 
 
 test("katalog nyata: lengkap untuk tiap kelompok usia dan tanpa error", () => {
   const dir = new URL("../data/katalog/", import.meta.url);
-  const kat = Object.fromEntries(["anamnesis", "pf", "penunjang", "tindakan", "konsul", "diagnosis", "disposisi"]
+  const kat = Object.fromEntries(["anamnesis", "pf", "penunjang", "tindakan", "konsul", "diagnosis", "disposisi", "edukasi"]
     .map((m) => [m, JSON.parse(fs.readFileSync(new URL(m + ".json", dir), "utf8"))]));
   assert.deepEqual(cekKatalog(kat).errors, []);
   const ix = indeksKatalog(kat);
   assert.ok(ix.penunjang.size >= 80 && ix.diagnosis.size >= 250 && kat.tindakan.obat.length >= 150);
+  assert.ok(kat.edukasi.filter((x) => !x.jenis).length >= 80 && kat.edukasi.filter((x) => x.jenis).length >= 30);
+});
+
+test("edukasi: sekali per butir, 30 detik, tercatat di log", () => {
+  const { p, kat, ses } = run();
+  aksiKatalog(ses, p, kat, "edukasi", "peny-diagnosis");
+  aksiKatalog(ses, p, kat, "edukasi", "peny-diagnosis");
+  aksiKatalog(ses, p, kat, "edukasi", "hantu");
+  assert.deepEqual(ses.edukasi, ["peny-diagnosis"]);
+  assert.equal(ses.jam, 30);
+  assert.deepEqual(ses.log.map((l) => [l.jenis, l.id, l.t]), [["edukasi", "peny-diagnosis", 30]]);
+});
+
+test("skor edukasi: kunci terlewat beserta detail; mitos katalog salah; override berbahaya; berlebihan penalti kecil", () => {
+  const { p, kat, ses } = run();
+  aksiKatalog(ses, p, kat, "edukasi", "peny-diagnosis");
+  for (const id of ["m-jamu", "obat-rutin", "b-tirah"]) aksiKatalog(ses, p, kat, "edukasi", id);
+  const s = skorKatalog(ses, p, kat);
+  assert.equal(s.area.edukasi.total, 2);
+  const t = s.terlewat.find((x) => x.jenis === "edukasi");
+  assert.equal(t.id, "gh-rokok");
+  assert.equal(t.detail, "Berhenti merokok total.");
+  assert.deepEqual(s.salah.filter((x) => x.jenis === "edukasi").map((x) => [x.id, x.alasan]), [["m-jamu", "Tidak terbukti."]]);
+  assert.deepEqual(s.berbahaya.filter((x) => x.jenis === "edukasi").map((x) => x.id), ["obat-rutin"]);
+  assert.deepEqual(s.tidakPerlu.filter((x) => x.jenis === "edukasi").map((x) => [x.id, x.alasan]), [["b-tirah", "Imobilisasi berisiko."]]);
+  assert.equal(s.area.edukasi.kena, 0); // 1 − 0,5 − 1 − 0,25, floored at 0
+});
+
+test("sesi lama tanpa edukasi tetap bisa dinilai dan diberi aksi edukasi", () => {
+  const { p, kat, ses } = run();
+  delete ses.edukasi;
+  assert.equal(skorKatalog(ses, p, kat).area.edukasi.kena, 0);
+  aksiKatalog(ses, p, kat, "edukasi", "gh-rokok");
+  assert.deepEqual(ses.edukasi, ["gh-rokok"]);
+});
+
+test("cekKatalog edukasi: pengecoh tanpa alasan dan id ganda ditolak", () => {
+  const kat = KAT();
+  kat.edukasi.push({ id: "m-x", grup: "Obat", label: "X", teks: "X", jenis: "mitos" }, { id: "gh-rokok", grup: "G", label: "R", teks: "R" });
+  const e = cekKatalog(kat).errors.join("\n");
+  assert.match(e, /edukasi m-x: pengecoh tanpa alasan/);
+  assert.match(e, /edukasi: id ganda: gh-rokok/);
+});
+
+test("cekPasien2 edukasi: id tak dikenal, tanpa kunci, kunci pada mitos, salah tanpa alasan", () => {
+  const p = PAS();
+  p.edukasi = { hantu: { kunci: true }, "m-jamu": { kunci: true, segmen: ["e/c1"] }, "gh-rokok": { nilai: "salah" } };
+  const e = cekPasien2(p, KAT(), KASUS()).errors.join("\n");
+  assert.match(e, /edukasi: id tak dikenal di katalog: hantu/);
+  assert.match(e, /m-jamu: butir mitos\/keliru\/berlebihan tidak boleh jadi kunci/);
+  assert.match(e, /gh-rokok: edukasi salah tanpa alasan/);
+  p.edukasi = {};
+  assert.match(cekPasien2(p, KAT(), KASUS()).errors.join("\n"), /edukasi tanpa butir kunci/);
 });

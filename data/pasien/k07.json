@@ -572,6 +572,71 @@
    "alasan": "Setelah fibrinolitik pasien dirujuk ke RS PCI untuk angiografi (slide): koordinasi cito dengan SpJP penerima."
   }
  },
+ "edukasi": {
+  "peny-diagnosis": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Serangan jantung, berbahaya, butuh penanganan segera dan bisa menyebabkan kematian."
+  },
+  "peny-gawat": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  "peny-tindakan": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Rencana terapi, termasuk obat penghancur bekuan darah (fibrinolitik)."
+  },
+  "rujuk-perlu": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ],
+   "detail": "Alasan dirujuk ke RS dengan fasilitas PCI."
+  },
+  "peny-consent": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ],
+   "detail": "Risiko PCI (perdarahan, infeksi) lebih kecil daripada manfaatnya."
+  },
+  "gh-rokok": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  "kontrol-rutin": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ],
+   "detail": "Kontrol tekanan darah, gula, dan kolesterol."
+  },
+  "m-pulang-reda": {
+   "nilai": "berbahaya",
+   "alasan": "Nyeri yang reda tidak berarti infark selesai; tetap perlu reperfusi, rujukan PCI, dan pemantauan."
+  },
+  "m-hanya-maag": {
+   "nilai": "berbahaya",
+   "alasan": "EKG menunjukkan STEMI; menyebutnya maag menunda terapi yang menyelamatkan nyawa."
+  },
+  "m-olahraga-berat": {
+   "nilai": "salah",
+   "alasan": "Aktivitas berat segera setelah infark berbahaya; latihan dilakukan bertahap lewat rehabilitasi jantung."
+  },
+  "m-henti-sehat": {
+   "nilai": "salah",
+   "alasan": "Antiplatelet ganda dilanjutkan sampai 12 bulan dan aspirin seumur hidup (slide); berhenti sendiri memicu trombosis ulang."
+  }
+ },
  "status": [
   {
    "id": "awal",

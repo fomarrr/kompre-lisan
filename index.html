@@ -316,7 +316,10 @@
     .p2grid { display: grid; gap: 12px; }
     @media (min-width: 1000px) { .p2grid { grid-template-columns: minmax(0, 1fr) 340px; align-items: start; }
       .p2side { position: sticky; top: calc(var(--phdr-h, 112px) + 60px); max-height: calc(100vh - var(--phdr-h, 112px) - 76px); overflow: auto; border-radius: var(--r-card); } }
-    @media (max-width: 999px) { .p2grid:not(.tab-penunjang) .p2side { display: none; } .p2side { order: -1; } }
+    /* A result shows once: in the Hasil panel on laptops (the row only says done), in the row itself on phones (no panel) */
+    @media (max-width: 999px) { .p2side { display: none; } .pselesai-lg { display: none; } }
+    @media (min-width: 1000px) { .phasil-hp { display: none; } }
+    .pselesai-lg { color: rgb(var(--g-700)); font-weight: 600; }
     .pcari { margin-bottom: 10px; }
     .pkat { border-top: 1px solid var(--hairline); }
     .pkat:last-child { border-bottom: 1px solid var(--hairline); }
@@ -531,11 +534,11 @@
   <footer>Disusun dari catatan kasus angkatan sebelumnya<br /><span class="mono" id="verLabel"></span></footer>
 
   <noscript><p style="padding:16px">Aplikasi ini memerlukan JavaScript.</p></noscript>
-  <script>const APP_VERSION = '2026-12-03-21';</script>
-  <script src="data/pasien/index.js?v=2026-12-03-21"></script>
-  <script src="data/cases/index.js?v=2026-12-03-21"></script>
-  <script src="js/core.js?v=2026-12-03-21"></script>
-  <script src="js/qr.js?v=2026-12-03-21"></script>
-  <script src="js/app.js?v=2026-12-03-21"></script>
+  <script>const APP_VERSION = '2026-12-03-22';</script>
+  <script src="data/pasien/index.js?v=2026-12-03-22"></script>
+  <script src="data/cases/index.js?v=2026-12-03-22"></script>
+  <script src="js/core.js?v=2026-12-03-22"></script>
+  <script src="js/qr.js?v=2026-12-03-22"></script>
+  <script src="js/app.js?v=2026-12-03-22"></script>
 </body>
 </html>

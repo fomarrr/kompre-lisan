@@ -1026,7 +1026,7 @@
       host.innerHTML = `<div class="card"><p class="tiny muted" style="margin-bottom:6px">Hasil muncul setelah waktu pemeriksaannya berlalu di jam simulasi. Pakai tombol Tunggu di atas, atau "Tunggu hasil ini" di baris yang sedang menunggu.</p>${grupkan(p.pp, URUT_PP).map(([g, xs]) => grupHtml(g, xs.map((x) => {
         const h = KL.hasilPP(pas, p, x.id), tidak = x.tersedia === false;
         const isi = h.status === "belum" ? `<button type="button" class="pact" data-pp="${esc(x.id)}">${esc(x.aksi)}</button>${tidak ? '<span class="pcost">tidak tersedia di sini, rujuk</span>' : `${biaya(KL.BIAYA_PASIEN.pp)}<span class="pcost">hasil ± ${x.waktuMenit} mnt</span>`}`
-          : h.status === "menunggu" ? `<div class="pans muted">Menunggu hasil · <span class="num" data-sisa="${esc(x.id)}">${KL.fmtJam(Math.ceil(h.sisaDetik))}</span> <button type="button" class="btn btn-wait btn-sm" data-tunggu-hasil="${esc(x.id)}">Tunggu hasil ini</button></div>`
+          : h.status === "menunggu" ? `<div class="pans muted">Menunggu… <span class="num" data-sisa="${esc(x.id)}">${KL.fmtJam(Math.ceil(h.sisaDetik))}</span> <button type="button" class="btn btn-wait btn-sm" data-tunggu-hasil="${esc(x.id)}">Tunggu hasil ini</button></div>`
           : h.status === "tidak-tersedia" ? '<div class="pans muted">Dirujuk; hasil tidak tersedia di sini.</div>'
           : `<div class="pans">${renderIsi(x.hasil)}${thumbs(x.gambar, "pp:" + x.id)}</div>`;
         return baris(x.id, x.label, isi, h.status !== "belum", baru === `pp:${x.id}`);
@@ -1165,7 +1165,7 @@
   }
 
   // ----- Pasien format 2: one universal catalog for every case (data/katalog/*.json), Full Code style -----
-  const KATALOG_MODUL = ["anamnesis", "pf", "penunjang", "tindakan", "konsul", "diagnosis", "disposisi"];
+  const KATALOG_MODUL = ["anamnesis", "pf", "penunjang", "tindakan", "konsul", "diagnosis", "disposisi", "edukasi"];
   let KAT = null, katJanji = null;
   function ambilKatalog() {
     if (KAT) return Promise.resolve(KAT);
@@ -1179,18 +1179,18 @@
   const identitasTeks = (p) => (isV2(p) ? `${p.identitas.nama}, ${p.identitas.umur} tahun` : p.identitas);
   const SKOR_KEY = "kompre_pasien_skor";
   const skorTampil = () => lsGet(SKOR_KEY) === "1";
-  const TABS2 = [["pasien", "Pasien"], ["pf", "PF"], ["stabilisasi", "Stabilisasi"], ["penunjang", "Penunjang"], ["obat", "Tindakan & Obat"], ["konsul", "Konsul"], ["dd", "Differential"], ["disposisi", "Disposisi"]];
+  const TABS2 = [["pasien", "Pasien"], ["pf", "PF"], ["stabilisasi", "Stabilisasi"], ["penunjang", "Penunjang"], ["obat", "Tindakan & Obat"], ["edukasi", "Edukasi"], ["konsul", "Konsul"], ["dd", "Differential"], ["disposisi", "Disposisi"]];
   const BUKA_AWAL = new Set(["pasien|Keluhan utama", "pf|KU dan kesadaran", "pf|Tanda vital"]);
-  const NAMA_JENIS = { anamnesis: "Anamnesis", pf: "PF", penunjang: "Penunjang", tindakan: "Tindakan", konsul: "Konsul", dd: "Differential", final: "Diagnosis final", klas: "Klasifikasi", disposisi: "Disposisi", tunggu: "Tunggu" };
+  const NAMA_JENIS = { anamnesis: "Anamnesis", pf: "PF", penunjang: "Penunjang", tindakan: "Tindakan", konsul: "Konsul", edukasi: "Edukasi", dd: "Differential", final: "Diagnosis final", klas: "Klasifikasi", disposisi: "Disposisi", tunggu: "Tunggu" };
   let pasCari = {}, pasBuka = new Map(), pasPilih = null, pasLog = false, pasSiap = new Set();
   const ovr2 = (area, id) => (pasData && pasData[area] && pasData[area][id]) || null;
   const normCari = (s) => String(s || "").toLocaleLowerCase("id").normalize("NFKD").replace(/[̀-ͯ]/g, "");
   // Display name of any catalog id, for rows, the log and the debrief
   function namaKat(jenis, id) {
-    const ix = KL.indeksKatalog(KAT), peta = { anamnesis: "anamnesis", pf: "pf", penunjang: "penunjang", tindakan: "tindakan", konsul: "konsul", dd: "diagnosis", final: "diagnosis", disposisi: "disposisi" }[jenis];
+    const ix = KL.indeksKatalog(KAT), peta = { anamnesis: "anamnesis", pf: "pf", penunjang: "penunjang", tindakan: "tindakan", konsul: "konsul", edukasi: "edukasi", dd: "diagnosis", final: "diagnosis", disposisi: "disposisi" }[jenis];
     const x = peta && ix[peta].get(id);
     if (!x) return id;
-    return jenis === "anamnesis" || jenis === "pf" ? x.aksi || x.label : x.label || x.nama;
+    return jenis === "anamnesis" || jenis === "pf" ? x.aksi || x.label : jenis === "edukasi" ? x.teks : x.label || x.nama;
   }
   // Vital signs at a given simulated second (for PF findings revealed earlier)
   function vitalPada(t) {
@@ -1235,7 +1235,7 @@
         <div class="label" style="margin-top:16px">Laporan awal · ${esc(lap.sumber || settingLabel(p))}</div>
         <p class="vignette" style="margin-top:6px">${esc(lap.teks || "")}</p>
         ${p.keterangan ? `<p class="tiny muted" style="margin-top:6px">${esc(p.keterangan)}</p>` : ""}
-        <div class="soft small" style="margin-top:14px">Semua pasien memakai katalog yang sama: anamnesis per sistem, PF, sekitar 100 pemeriksaan penunjang, obat dan tindakan, konsul, dan sekitar 350 diagnosis. Jam simulasi mulai berjalan setelah Mulai.</div>
+        <div class="soft small" style="margin-top:14px">Semua pasien memakai katalog yang sama: anamnesis per sistem, PF, sekitar 100 pemeriksaan penunjang, obat dan tindakan, edukasi, konsul, dan sekitar 350 diagnosis. Jam simulasi mulai berjalan setelah Mulai.</div>
         <div class="row" style="margin-top:16px"><button type="button" class="btn btn-primary" id="pMulai">Mulai</button></div>
       </div>`;
     $("#pMulai", el).addEventListener("click", () => { pas.dimulai = true; savePas(); render(); });
@@ -1357,7 +1357,8 @@
       pasien: "Anamnesis per sistem. Tiap pertanyaan 15 detik.", pf: "Tiap pemeriksaan 30 detik.",
       stabilisasi: "Tiap tindakan 1 menit. Benar atau salahnya baru dinilai di debrief.",
       penunjang: "Memesan 30 detik; hasil keluar setelah waktu pemeriksaannya lewat. Pemeriksaan yang tidak tersedia di sini ditandai.",
-      obat: "Pilih rute dan dosis, lalu Berikan. Tiap obat atau tindakan 1 menit.", konsul: "Pilih cito atau elektif. Tiap konsul 1 menit.",
+      obat: "Pilih rute dan dosis, lalu Berikan. Tiap obat atau tindakan 1 menit.",
+      edukasi: "Sampaikan butir yang tepat untuk pasien ini. Tiap butir 30 detik; butir yang keliru atau berlebihan mengurangi skor.", konsul: "Pilih cito atau elektif. Tiap konsul 1 menit.",
       dd: "Pilih semua diagnosis yang mungkin. Tidak memakan waktu. Diagnosis final dipilih di tab Disposisi.",
     };
     host.innerHTML = `${kartu}<div class="card"${kartu ? ' style="margin-top:12px"' : ""}>
@@ -1379,12 +1380,13 @@
     if (tab === "penunjang") return grup(KAT.penunjang, (x) => (x.sub && x.sub !== x.grup ? `${x.grup}: ${x.sub}` : x.grup));
     if (tab === "obat") return [...grup(t.obat.map((x) => ({ ...x, tab: "obat" })), (x) => x.golongan), ...grup(t.prosedur.map((x) => ({ ...x, tab: "prosedur" })), (x) => x.grup)];
     if (tab === "konsul") return grup(KAT.konsul, (x) => x.grup);
+    if (tab === "edukasi") return grup(KAT.edukasi, (x) => x.grup);
     if (tab === "dd") return grup(KAT.diagnosis, (x) => x.grup);
     return [];
   }
-  const teksCari = (x) => normCari([x.label, x.aksi, x.nama, x.grup, x.sub, x.golongan, ...(x.sinonim || [])].filter(Boolean).join(" "));
+  const teksCari = (x) => normCari([x.label, x.aksi, x.teks, x.nama, x.grup, x.sub, x.golongan, ...(x.sinonim || [])].filter(Boolean).join(" "));
   const sudahTab = (tab, x) => tab === "pasien" ? pas.tanya.includes(x.id) : tab === "pf" ? pas.pf.includes(x.id) : tab === "penunjang" ? pas.pp[x.id] !== undefined
-    : tab === "konsul" ? pas.konsul.some((y) => y.id === x.id) : tab === "dd" ? pas.dd.includes(x.id) : pas.tindakan.some((y) => y.id === x.id);
+    : tab === "konsul" ? pas.konsul.some((y) => y.id === x.id) : tab === "edukasi" ? (pas.edukasi || []).includes(x.id) : tab === "dd" ? pas.dd.includes(x.id) : pas.tindakan.some((y) => y.id === x.id);
 
   function drawList2(el, baru) {
     const list = $("#pList", el);
@@ -1442,8 +1444,14 @@
         ? `<button type="button" class="pact" data-act="penunjang" data-id="${esc(x.id)}">Pesan</button>${ada ? `${biaya(BI.penunjang)}<span class="pcost">hasil ± ${x.waktuMenit} mnt</span>` : `<span class="pcost ptidak">Tidak tersedia di ${esc(settingLabel(p))}</span>`}`
         : h.status === "menunggu" ? `<div class="pans muted">Menunggu hasil · <span class="num" data-sisa="${esc(x.id)}">${KL.fmtJam(Math.ceil(h.sisaDetik))}</span> <button type="button" class="btn btn-wait btn-sm" data-tunggu-hasil="${esc(x.id)}">Tunggu hasil ini</button></div>`
         : h.status === "tidak-tersedia" ? `<div class="pans muted">Tidak tersedia di ${esc(settingLabel(p))}; tidak ada hasil.</div>`
-        : `<div class="pans">${renderIsi(KL.teksHasil(p, KAT, x.id))}${thumbs((ovr2("penunjang", x.id) || {}).gambar, "penunjang:" + x.id)}</div>`;
+        : `<div class="pans"><span class="pselesai-lg">Selesai ✓ <span class="tiny muted" style="font-weight:400">· lihat panel Hasil</span></span><div class="phasil-hp">${renderIsi(KL.teksHasil(p, KAT, x.id))}${thumbs((ovr2("penunjang", x.id) || {}).gambar, "penunjang:" + x.id)}</div></div>`;
       return baris(x.id, x.label, isi, h.status !== "belum", baru === `penunjang:${x.id}`);
+    }
+    if (tab === "edukasi") {
+      const l = (pas.edukasi || []).includes(x.id) && pas.log.find((y) => y.jenis === "edukasi" && y.id === x.id);
+      const isi = l ? `<div class="pans"><span class="tiny muted">Menit ke-${Math.round(l.t / 60)}</span><br>${esc(x.teks)}</div>`
+        : `<button type="button" class="pact" data-act="edukasi" data-id="${esc(x.id)}">${esc(x.teks)}</button>${biaya(BI.edukasi)}`;
+      return baris(x.id, x.label, isi, !!l, baru === `edukasi:${x.id}`);
     }
     if (tab === "konsul") {
       const g = pas.konsul.find((y) => y.id === x.id);
@@ -1531,8 +1539,8 @@
   }
   function selesaiPasien2() {
     const skor = KL.skorKatalog(pas, pasData, KAT);
-    const { id, caseId, jam, tanya, pf, pp, tindakan, konsul, dd, final, klas, disposisi, riwayatStatus, log } = pas;
-    const e = { id, t: now(), caseId, format: 2, jam: Math.floor(jam), skor, ses: { tanya, pf, pp, tindakan, konsul, dd, final, klas, disposisi, riwayatStatus, log } };
+    const { id, caseId, jam, tanya, pf, pp, tindakan, konsul, dd, final, klas, disposisi, riwayatStatus, log } = pas, edukasi = pas.edukasi || [];
+    const e = { id, t: now(), caseId, format: 2, jam: Math.floor(jam), skor, ses: { tanya, pf, pp, tindakan, konsul, edukasi, dd, final, klas, disposisi, riwayatStatus, log } };
     lsSet(PAS_RIW, JSON.stringify([e, ...pasRiwayat().filter((x) => x.id !== e.id)].slice(0, 50)));
     pas = null; savePas();
     go("#/pasien-hasil/" + e.id);
@@ -1556,8 +1564,8 @@
       ...sk.penyertaTerlewat.map((x) => li("Penyerta terlewat", "", x.nama, x.alasan)),
     ];
     const buruk = [
-      ...sk.berbahaya.map((x) => li("Berbahaya", "chip-red", x.nama, x.alasan)),
-      ...sk.salah.map((x) => li("Salah", "chip-amber", x.nama, x.alasan)),
+      ...sk.berbahaya.map((x) => li(x.jenis === "edukasi" ? "Edukasi berbahaya" : "Berbahaya", "chip-red", x.nama, x.alasan)),
+      ...sk.salah.map((x) => li(x.jenis === "edukasi" ? "Edukasi keliru" : "Salah", "chip-amber", x.nama, x.alasan)),
       ...sk.dosisSalah.map((x) => li(x.masalah === "rute" ? "Rute" : "Dosis", "chip-amber", nmT(x.id), `Kamu memilih ${x.dipilih || "(kosong)"}. Sesuai kunci: ${x.benar}.`)),
       ...sk.waktuSalah.map((x) => li("Waktu", "chip-amber", nmT(x.id), x.alasan)),
     ];
@@ -1580,16 +1588,16 @@
           <h2>${esc(kasus.judul)}</h2><p class="small muted" style="margin-top:4px">${esc(fmtTgl(e.t))} · waktu simulasi ${KL.fmtJam(e.jam)}</p></div></div>
         <div class="row" style="margin-top:14px"><a class="btn btn-soft btn-sm" href="#/belajar/${kasus.id}">Buka di Belajar</a><a class="btn btn-soft btn-sm" href="#/pasien">Pasien lain</a></div></div>
       <div class="card"><div class="label" style="margin-bottom:10px">Skor per area</div><div class="stack">${Object.entries(sk.area).map(([k, a]) => `<div><div class="row small"><span class="grow">${NAMA2[k] || k}</span><span class="num muted">${fmt(a.kena)}/${a.total}</span></div><div class="bar" style="margin-top:4px"><i style="width:${a.persen}%;background:${scoreColor(a.persen)}"></i></div></div>`).join("")}</div>
-        ${sk.tidakPerlu.length ? '<p class="tiny muted" style="margin-top:10px">Pemeriksaan, obat, atau konsul yang tidak perlu masing-masing mengurangi 0,25 poin dari areanya.</p>' : ""}</div>
+        ${sk.tidakPerlu.length ? '<p class="tiny muted" style="margin-top:10px">Pemeriksaan, obat, konsul, atau edukasi yang tidak perlu masing-masing mengurangi 0,25 poin dari areanya.</p>' : ""}</div>
       <div class="card"><div class="label" style="margin-bottom:8px">Diagnosis</div>
         <p class="small">${sk.finalOk ? '<span class="chip chip-green">Benar</span>' : '<span class="chip chip-red">Belum tepat</span>'} Diagnosis final kamu: <b>${esc(sk.final ? nmD(sk.final) : "(kosong)")}</b>; kunci: <b>${esc(nmD(sk.finalBenar))}</b></p>
         ${sk.klas.map((k) => `<p class="small" style="margin-top:6px">${esc(k.tanya)} ${k.ok ? '<span class="chip chip-green">Benar</span>' : '<span class="chip chip-red">Belum tepat</span>'} Jawabanmu: <b>${esc(k.pilih || "(kosong)")}</b>; kunci: <b>${esc(k.benar)}</b>${k.alasan ? `<span class="q">${esc(k.alasan)}</span>` : ""}</p>`).join("")}
         ${diag.length ? `<ul class="poin" style="margin-top:10px">${diag.join("")}</ul>` : ""}
         <p class="small muted" style="margin-top:8px">Differential kamu: ${esc((e.ses.dd || []).map(nmD).join(", ") || "(kosong)")}</p></div>
-      ${sk.terlewat.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Item kunci yang terlewat</div><ul class="poin">${sk.terlewat.map((t) => `<li><span class="chip">${esc(NAMA2[t.jenis] || t.jenis)}</span><span><b>${esc(judulTerlewat(t))}</b>${(t.segmen || []).length ? `<span class="q">${esc(t.segmen.map(segLabel).filter(Boolean).join("; "))}</span> <a class="tiny" href="#/belajar/${kasus.id}">Lihat di Belajar</a>` : ""}</span></li>`).join("")}</ul>
+      ${sk.terlewat.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Item kunci yang terlewat</div><ul class="poin">${sk.terlewat.map((t) => `<li><span class="chip">${esc(NAMA2[t.jenis] || t.jenis)}</span><span><b>${esc(judulTerlewat(t))}</b>${t.detail ? `<span class="q">${esc(t.detail)}</span>` : ""}${(t.segmen || []).length ? `<span class="q">${esc(t.segmen.map(segLabel).filter(Boolean).join("; "))}</span> <a class="tiny" href="#/belajar/${kasus.id}">Lihat di Belajar</a>` : ""}</span></li>`).join("")}</ul>
         ${kartu.length ? `<div class="row" style="margin-top:10px">${sudah ? '<span class="chip chip-green">Sudah masuk flashcard</span>' : `<button type="button" class="btn btn-primary btn-sm" id="pHaf">${ICON.cards}<span>Masukkan ${kartu.length} kartu ke flashcard kasus ini</span></button>`}</div>` : ""}</div>` : ""}
-      ${buruk.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Tindakan berbahaya, salah, atau tidak tepat dosis/waktu</div><ul class="poin">${buruk.join("")}</ul></div>` : ""}
-      ${sk.tidakPerlu.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Tidak perlu (penalti kecil)</div><ul class="poin">${sk.tidakPerlu.map((x) => li(NAMA2[x.jenis] || x.jenis, "", x.nama, "")).join("")}</ul></div>` : ""}
+      ${buruk.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Tindakan atau edukasi yang berbahaya, salah, atau tidak tepat dosis/waktu</div><ul class="poin">${buruk.join("")}</ul></div>` : ""}
+      ${sk.tidakPerlu.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Tidak perlu (penalti kecil)</div><ul class="poin">${sk.tidakPerlu.map((x) => li(NAMA2[x.jenis] || x.jenis, "", x.nama, x.alasan || "")).join("")}</ul></div>` : ""}
       ${netral.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Boleh, tetapi tidak dinilai</div><ul class="poin">${netral.join("")}</ul></div>` : ""}
       ${sk.konsul.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Konsul</div><ul class="poin">${sk.konsul.map((k) => li(k.ok ? "Tepat" : k.diminta ? "Urgensi salah" : "Terlewat", k.ok ? "chip-green" : k.diminta ? "chip-amber" : "chip-red", `${k.nama} (${k.cito ? "cito" : "elektif"})`, k.alasan)).join("")}</ul></div>` : ""}
       <div class="card"><div class="label" style="margin-bottom:8px">Disposisi</div>

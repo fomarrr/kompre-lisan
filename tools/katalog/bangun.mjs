@@ -38,7 +38,7 @@ export function perUsia(s) {
 const SETTING = { p: "puskesmas", o: "poli", i: "igd" };
 export const tersedia = (kode) => Object.fromEntries(Object.entries(SETTING).map(([k, v]) => [v, kode.includes(k)]));
 
-const MODUL = ["anamnesis", "pf", "penunjang", "tindakan", "konsul", "diagnosis", "disposisi"];
+const MODUL = ["anamnesis", "pf", "penunjang", "tindakan", "konsul", "diagnosis", "disposisi", "edukasi"];
 
 async function main() {
   const kat = {};

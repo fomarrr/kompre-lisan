@@ -1,0 +1,1322 @@
+[
+ {
+  "id": "peny-diagnosis",
+  "grup": "Penyakit dan prognosis",
+  "label": "Diagnosis",
+  "teks": "Jelaskan nama penyakit dan penyebabnya dengan bahasa awam"
+ },
+ {
+  "id": "peny-perjalanan",
+  "grup": "Penyakit dan prognosis",
+  "label": "Proses penyakit",
+  "teks": "Jelaskan bagaimana penyakit terjadi (mis. degeneratif, infeksi, sumbatan)"
+ },
+ {
+  "id": "peny-faktor-risiko",
+  "grup": "Penyakit dan prognosis",
+  "label": "Faktor risiko",
+  "teks": "Jelaskan faktor risiko yang dimiliki pasien"
+ },
+ {
+  "id": "peny-komplikasi",
+  "grup": "Penyakit dan prognosis",
+  "label": "Komplikasi",
+  "teks": "Jelaskan komplikasi bila tidak diobati atau terlambat ditangani"
+ },
+ {
+  "id": "peny-prognosis",
+  "grup": "Penyakit dan prognosis",
+  "label": "Prognosis",
+  "teks": "Jelaskan prognosis dan kemungkinan berulang"
+ },
+ {
+  "id": "peny-kronik",
+  "grup": "Penyakit dan prognosis",
+  "label": "Penyakit kronik",
+  "teks": "Jelaskan bahwa penyakit ini kronik dan perlu pengobatan serta kontrol jangka panjang"
+ },
+ {
+  "id": "peny-gawat",
+  "grup": "Penyakit dan prognosis",
+  "label": "Kegawatan",
+  "teks": "Jelaskan bahwa ini kondisi gawat darurat yang harus segera ditangani"
+ },
+ {
+  "id": "peny-rawat",
+  "grup": "Penyakit dan prognosis",
+  "label": "Rawat inap",
+  "teks": "Jelaskan perlunya rawat inap"
+ },
+ {
+  "id": "peny-tindakan",
+  "grup": "Penyakit dan prognosis",
+  "label": "Rencana tindakan",
+  "teks": "Jelaskan rencana tindakan atau operasi beserta manfaat dan risikonya"
+ },
+ {
+  "id": "peny-consent",
+  "grup": "Penyakit dan prognosis",
+  "label": "Persetujuan",
+  "teks": "Minta persetujuan tindakan (informed consent) setelah penjelasan"
+ },
+ {
+  "id": "peny-penolakan",
+  "grup": "Penyakit dan prognosis",
+  "label": "Penolakan",
+  "teks": "Bila menolak, jelaskan risikonya dan minta tanda tangan penolakan tindakan"
+ },
+ {
+  "id": "peny-penularan",
+  "grup": "Penyakit dan prognosis",
+  "label": "Penularan",
+  "teks": "Jelaskan cara penularan dan hal yang tidak menularkan"
+ },
+ {
+  "id": "peny-hamil",
+  "grup": "Penyakit dan prognosis",
+  "label": "Kehamilan",
+  "teks": "Jelaskan pengaruh penyakit dan pengobatannya pada kehamilan dan janin"
+ },
+ {
+  "id": "peny-emosional",
+  "grup": "Penyakit dan prognosis",
+  "label": "Dukungan emosional",
+  "teks": "Beri dukungan emosional dan kesempatan bertanya"
+ },
+ {
+  "id": "peny-bahasa",
+  "grup": "Penyakit dan prognosis",
+  "label": "Bahasa awam",
+  "teks": "Sampaikan kondisi dengan bahasa awam, tanpa istilah medis"
+ },
+ {
+  "id": "m-masuk-angin",
+  "grup": "Penyakit dan prognosis",
+  "label": "Masuk angin",
+  "teks": "Keluhan ini karena masuk angin atau angin malam, cukup dikerok",
+  "jenis": "mitos",
+  "alasan": "Keluhan punya penyebab medis yang perlu diobati; kerokan tidak mengobati penyebabnya."
+ },
+ {
+  "id": "m-panas-dalam",
+  "grup": "Penyakit dan prognosis",
+  "label": "Panas dalam",
+  "teks": "Keluhan ini karena panas dalam, cukup minum air kelapa",
+  "jenis": "mitos",
+  "alasan": "\"Panas dalam\" bukan diagnosis; penyebab sebenarnya perlu diperiksa dan diobati."
+ },
+ {
+  "id": "m-gaib",
+  "grup": "Penyakit dan prognosis",
+  "label": "Guna-guna",
+  "teks": "Penyakit ini karena guna-guna atau gangguan makhluk halus",
+  "jenis": "mitos",
+  "alasan": "Ada penyebab medis yang bisa diperiksa dan diobati; keyakinan ini menunda pengobatan."
+ },
+ {
+  "id": "m-keturunan",
+  "grup": "Penyakit dan prognosis",
+  "label": "Keturunan",
+  "teks": "Penyakit infeksi ini diturunkan dari orang tua",
+  "jenis": "mitos",
+  "alasan": "Infeksi ditularkan, bukan diturunkan; keluarga serumah tertular karena kontak."
+ },
+ {
+  "id": "m-pantangan-hamil",
+  "grup": "Penyakit dan prognosis",
+  "label": "Pantangan hamil",
+  "teks": "Kelainan ini terjadi karena ibu melanggar pantangan atau terlalu banyak bekerja saat hamil",
+  "jenis": "mitos",
+  "alasan": "Tidak ada hubungan dengan pantangan; menyalahkan ibu menambah beban tanpa dasar."
+ },
+ {
+  "id": "m-makanan-penyebab",
+  "grup": "Penyakit dan prognosis",
+  "label": "Makanan pemicu",
+  "teks": "Penyakit ini karena makan biji cabai, jambu, atau nanas",
+  "jenis": "mitos",
+  "alasan": "Tidak terbukti menjadi penyebab."
+ },
+ {
+  "id": "m-duduk-dingin",
+  "grup": "Penyakit dan prognosis",
+  "label": "Duduk di lantai",
+  "teks": "Penyakit ini karena sering duduk di lantai dingin",
+  "jenis": "mitos",
+  "alasan": "Tidak terbukti; faktor risiko sebenarnya adalah konstipasi, mengedan, dan kurang serat."
+ },
+ {
+  "id": "m-tanda-janin",
+  "grup": "Penyakit dan prognosis",
+  "label": "Tanda janin",
+  "teks": "Keluhan saat hamil menandakan jenis kelamin bayi",
+  "jenis": "mitos",
+  "alasan": "Keluhan tidak berhubungan dengan jenis kelamin janin."
+ },
+ {
+  "id": "m-kejang-bodoh",
+  "grup": "Penyakit dan prognosis",
+  "label": "Kejang merusak otak",
+  "teks": "Kejang demam merusak otak dan membuat anak bodoh",
+  "jenis": "mitos",
+  "alasan": "Kejang demam sederhana tidak merusak otak dan prognosisnya baik."
+ },
+ {
+  "id": "m-alergi-hilang",
+  "grup": "Penyakit dan prognosis",
+  "label": "Alergi pasti hilang",
+  "teks": "Alergi ini akan hilang sendiri atau sembuh total dengan obat sebulan",
+  "jenis": "mitos",
+  "alasan": "Alergi dikendalikan dengan menghindari pencetus; obat meredakan, tidak menyembuhkan total."
+ },
+ {
+  "id": "m-tidak-berbahaya",
+  "grup": "Penyakit dan prognosis",
+  "label": "Tidak berbahaya",
+  "teks": "Penyakit ini tidak berbahaya selama tidak terasa nyeri",
+  "jenis": "keliru",
+  "alasan": "Tidak nyeri bukan berarti aman; komplikasi dapat berjalan diam-diam."
+ },
+ {
+  "id": "m-sembuh-sendiri",
+  "grup": "Penyakit dan prognosis",
+  "label": "Hilang sendiri",
+  "teks": "Penyakit ini akan hilang sendiri, tidak perlu berobat ke RS",
+  "jenis": "keliru",
+  "alasan": "Tanpa penanganan, penyakit dapat memburuk dan menimbulkan komplikasi."
+ },
+ {
+  "id": "m-benjolan-jinak",
+  "grup": "Penyakit dan prognosis",
+  "label": "Benjolan jinak",
+  "teks": "Benjolan yang tidak nyeri pasti jinak, tidak perlu diperiksa",
+  "jenis": "keliru",
+  "alasan": "Keganasan sering tidak nyeri; benjolan perlu dievaluasi."
+ },
+ {
+  "id": "m-tular-sentuh",
+  "grup": "Penyakit dan prognosis",
+  "label": "Tertular sentuhan",
+  "teks": "Makan bersama, bersalaman, atau berbagi alat makan bisa menularkan penyakit ini",
+  "jenis": "mitos",
+  "alasan": "Tidak menular lewat kontak sosial sehari-hari (mis. HIV)."
+ },
+ {
+  "id": "m-tidak-menular",
+  "grup": "Penyakit dan prognosis",
+  "label": "Tidak menular",
+  "teks": "Penyakit ini tidak menular, jadi keluarga tidak perlu masker atau diperiksa",
+  "jenis": "keliru",
+  "alasan": "Kontak serumah berisiko tertular dan perlu diperiksa."
+ },
+ {
+  "id": "m-hiv-sembuh",
+  "grup": "Penyakit dan prognosis",
+  "label": "HIV sembuh",
+  "teks": "HIV bisa sembuh total dengan obat beberapa bulan atau jamu",
+  "jenis": "mitos",
+  "alasan": "HIV belum bisa disembuhkan; ARV diminum seumur hidup untuk menekan virus."
+ },
+ {
+  "id": "m-tidak-boleh-hamil",
+  "grup": "Penyakit dan prognosis",
+  "label": "Tidak boleh hamil",
+  "teks": "Setelah kejadian ini ibu tidak boleh hamil lagi selamanya",
+  "jenis": "keliru",
+  "alasan": "Kehamilan berikutnya umumnya bisa direncanakan dengan aman."
+ },
+ {
+  "id": "m-pasti-operasi",
+  "grup": "Penyakit dan prognosis",
+  "label": "Pasti operasi",
+  "teks": "Penyakit ini pasti harus dioperasi sekarang juga",
+  "jenis": "keliru",
+  "alasan": "Banyak kasus ditangani konservatif dulu; operasi sesuai indikasi."
+ },
+ {
+  "id": "m-antibiotik-cukup",
+  "grup": "Penyakit dan prognosis",
+  "label": "Cukup antibiotik",
+  "teks": "Cukup minum antibiotik, tindakan atau operasi tidak perlu",
+  "jenis": "keliru",
+  "alasan": "Antibiotik tidak menggantikan tindakan yang diindikasikan."
+ },
+ {
+  "id": "m-cukup-istirahat",
+  "grup": "Penyakit dan prognosis",
+  "label": "Cukup istirahat",
+  "teks": "Cukup istirahat di rumah, besok juga membaik",
+  "jenis": "keliru",
+  "alasan": "Menunda penanganan memperburuk kondisi."
+ },
+ {
+  "id": "m-hanya-maag",
+  "grup": "Penyakit dan prognosis",
+  "label": "Hanya maag",
+  "teks": "Keluhan ini kemungkinan hanya maag, cukup minum obat lambung",
+  "jenis": "keliru",
+  "alasan": "Keluhan dan temuan menunjukkan penyakit yang lebih serius; menyebutnya maag menunda terapi."
+ },
+ {
+  "id": "m-kdrt-pribadi",
+  "grup": "Penyakit dan prognosis",
+  "label": "Urusan pribadi",
+  "teks": "Kekerasan dalam rumah tangga adalah urusan pribadi suami-istri, tidak perlu dibicarakan",
+  "jenis": "mitos",
+  "alasan": "KDRT adalah tindak pidana; korban berhak dilindungi dan didampingi."
+ },
+ {
+  "id": "m-benda-keluar",
+  "grup": "Penyakit dan prognosis",
+  "label": "Keluar sendiri",
+  "teks": "Benda asing di dalam tubuh akan keluar sendiri",
+  "jenis": "mitos",
+  "alasan": "Benda asing perlu dievaluasi dan dikeluarkan sesuai indikasi."
+ },
+ {
+  "id": "m-organ-lain-aman",
+  "grup": "Penyakit dan prognosis",
+  "label": "Sisi lain aman",
+  "teks": "Organ di sisi lain pasti aman, tidak perlu diperiksa",
+  "jenis": "keliru",
+  "alasan": "Sisi lain berisiko mengalami hal yang sama dan perlu diperiksa."
+ },
+ {
+  "id": "obat-rutin",
+  "grup": "Obat dan kepatuhan",
+  "label": "Minum rutin",
+  "teks": "Minum obat rutin setiap hari sesuai jadwal walaupun tidak ada keluhan"
+ },
+ {
+  "id": "obat-habiskan",
+  "grup": "Obat dan kepatuhan",
+  "label": "Habiskan antibiotik",
+  "teks": "Habiskan antibiotik atau obat sesuai lama yang diresepkan"
+ },
+ {
+  "id": "obat-cara",
+  "grup": "Obat dan kepatuhan",
+  "label": "Cara minum",
+  "teks": "Jelaskan cara dan waktu minum obat (sebelum atau sesudah makan, perut kosong)"
+ },
+ {
+  "id": "obat-efek-samping",
+  "grup": "Obat dan kepatuhan",
+  "label": "Efek samping",
+  "teks": "Jelaskan efek samping yang wajar dan yang perlu diwaspadai"
+ },
+ {
+  "id": "obat-jangan-henti",
+  "grup": "Obat dan kepatuhan",
+  "label": "Jangan berhenti sendiri",
+  "teks": "Jangan menghentikan atau mengubah dosis obat tanpa konsultasi"
+ },
+ {
+  "id": "obat-pmo",
+  "grup": "Obat dan kepatuhan",
+  "label": "Pengawas minum obat",
+  "teks": "Tunjuk pengawas minum obat dan rencanakan tempat serta jam minum obat"
+ },
+ {
+  "id": "obat-semprot",
+  "grup": "Obat dan kepatuhan",
+  "label": "Obat semprot",
+  "teks": "Ajarkan cara memakai obat semprot hidung atau inhaler"
+ },
+ {
+  "id": "obat-cuci-hidung",
+  "grup": "Obat dan kepatuhan",
+  "label": "Cuci hidung",
+  "teks": "Ajarkan cuci hidung dengan NaCl 0,9%"
+ },
+ {
+  "id": "obat-tetes",
+  "grup": "Obat dan kepatuhan",
+  "label": "Obat tetes",
+  "teks": "Ajarkan cara memakai obat tetes mata atau telinga"
+ },
+ {
+  "id": "obat-rektal",
+  "grup": "Obat dan kepatuhan",
+  "label": "Obat rektal",
+  "teks": "Ajarkan kapan dan cara memberi obat lewat dubur di rumah"
+ },
+ {
+  "id": "obat-tanpa-resep",
+  "grup": "Obat dan kepatuhan",
+  "label": "Obat tanpa resep",
+  "teks": "Jangan membeli atau meneruskan obat (mis. steroid) tanpa resep dokter"
+ },
+ {
+  "id": "obat-besi",
+  "grup": "Obat dan kepatuhan",
+  "label": "Tablet besi",
+  "teks": "Minum tablet tambah darah rutin; mual, sulit BAB, dan BAB hitam bisa terjadi"
+ },
+ {
+  "id": "obat-oralit",
+  "grup": "Obat dan kepatuhan",
+  "label": "Oralit",
+  "teks": "Beri oralit sesuai takaran setiap kali diare atau muntah"
+ },
+ {
+  "id": "obat-interaksi",
+  "grup": "Obat dan kepatuhan",
+  "label": "Interaksi obat",
+  "teks": "Jelaskan obat yang tidak boleh diminum bersamaan"
+ },
+ {
+  "id": "obat-pantau-lab",
+  "grup": "Obat dan kepatuhan",
+  "label": "Pemantauan lab",
+  "teks": "Jelaskan jadwal pemeriksaan lab untuk memantau pengobatan dan efek samping"
+ },
+ {
+  "id": "m-obat-saat-gejala",
+  "grup": "Obat dan kepatuhan",
+  "label": "Minum saat gejala",
+  "teks": "Obat darah tinggi atau gula cukup diminum saat ada keluhan",
+  "jenis": "keliru",
+  "alasan": "Obat penyakit kronik diminum rutin; tekanan darah atau gula tinggi sering tanpa gejala tetapi tetap merusak organ."
+ },
+ {
+  "id": "m-henti-sehat",
+  "grup": "Obat dan kepatuhan",
+  "label": "Berhenti saat sehat",
+  "teks": "Obat boleh dihentikan begitu badan terasa sehat",
+  "jenis": "keliru",
+  "alasan": "Menghentikan obat sendiri membuat penyakit kambuh atau kuman kebal obat."
+ },
+ {
+  "id": "m-antibiotik-henti",
+  "grup": "Obat dan kepatuhan",
+  "label": "Antibiotik dihentikan",
+  "teks": "Antibiotik dihentikan begitu demam turun",
+  "jenis": "keliru",
+  "alasan": "Antibiotik dihabiskan sesuai lama terapi agar tidak kambuh dan resisten."
+ },
+ {
+  "id": "m-jamu-ganti",
+  "grup": "Obat dan kepatuhan",
+  "label": "Jamu pengganti",
+  "teks": "Jamu, herbal, jus, atau suplemen bisa menggantikan obat dokter",
+  "jenis": "mitos",
+  "alasan": "Tidak ada bukti dapat menggantikan obat; menunda terapi yang efektif."
+ },
+ {
+  "id": "m-obat-warung",
+  "grup": "Obat dan kepatuhan",
+  "label": "Obat warung",
+  "teks": "Obat warung (pegal linu, antidiare, tetes mata merah) boleh dipakai rutin",
+  "jenis": "keliru",
+  "alasan": "Obat bebas tanpa pengawasan bisa menutupi gejala, berinteraksi, atau mengandung steroid tersembunyi."
+ },
+ {
+  "id": "m-steroid-semprot",
+  "grup": "Obat dan kepatuhan",
+  "label": "Steroid semprot berbahaya",
+  "teks": "Obat semprot hidung steroid membuat kecanduan dan menghambat pertumbuhan",
+  "jenis": "mitos",
+  "alasan": "Steroid intranasal dosis anjuran aman dengan efek sistemik minimal."
+ },
+ {
+  "id": "m-besi-bahaya",
+  "grup": "Obat dan kepatuhan",
+  "label": "Tablet besi berbahaya",
+  "teks": "Tablet besi membuat bayi terlalu besar; BAB hitam berarti perdarahan sehingga obat dihentikan",
+  "jenis": "mitos",
+  "alasan": "BAB hitam wajar saat minum besi; anemia justru membahayakan ibu dan janin."
+ },
+ {
+  "id": "m-diuretik-henti",
+  "grup": "Obat dan kepatuhan",
+  "label": "Obat jantung dihentikan",
+  "teks": "Obat jantung dan obat kencing dihentikan begitu bengkak hilang",
+  "jenis": "keliru",
+  "alasan": "Obat gagal jantung diteruskan untuk mencegah kekambuhan dan rawat ulang."
+ },
+ {
+  "id": "m-obat-kuat",
+  "grup": "Obat dan kepatuhan",
+  "label": "Obat kuat",
+  "teks": "Boleh minum obat kuat (sildenafil) kapan saja",
+  "jenis": "keliru",
+  "alasan": "Berbahaya bersama nitrat dan pada penyakit jantung tertentu."
+ },
+ {
+  "id": "m-antihistamin-cukup",
+  "grup": "Obat dan kepatuhan",
+  "label": "Cukup antihistamin",
+  "teks": "Bila sesak atau bengkak alergi muncul lagi, cukup minum antihistamin di rumah",
+  "jenis": "keliru",
+  "alasan": "Reaksi berat butuh adrenalin dan pertolongan segera di fasilitas kesehatan."
+ },
+ {
+  "id": "m-oralit-teh",
+  "grup": "Obat dan kepatuhan",
+  "label": "Pengganti oralit",
+  "teks": "Larutan teh dan garam cukup sebagai pengganti oralit",
+  "jenis": "mitos",
+  "alasan": "Komposisinya tidak sesuai; gunakan oralit."
+ },
+ {
+  "id": "m-oralit-sekaligus",
+  "grup": "Obat dan kepatuhan",
+  "label": "Oralit sekaligus",
+  "teks": "Oralit diminum sekaligus banyak supaya cepat pulih",
+  "jenis": "keliru",
+  "alasan": "Diberikan sedikit-sedikit tetapi sering agar tidak muntah."
+ },
+ {
+  "id": "m-obat-hamil",
+  "grup": "Obat dan kepatuhan",
+  "label": "Semua obat berbahaya",
+  "teks": "Semua obat berbahaya bagi janin, tunggu sampai melahirkan",
+  "jenis": "keliru",
+  "alasan": "Banyak obat aman saat hamil; penyakit yang tidak diobati justru membahayakan janin."
+ },
+ {
+  "id": "m-panas-suntik",
+  "grup": "Obat dan kepatuhan",
+  "label": "Panas = alergi",
+  "teks": "Rasa panas setelah suntikan berarti alergi, minta obatnya dihentikan",
+  "jenis": "keliru",
+  "alasan": "Rasa panas atau hangat sesaat adalah efek yang wajar pada obat tertentu, bukan alergi."
+ },
+ {
+  "id": "m-pil-warung",
+  "grup": "Obat dan kepatuhan",
+  "label": "Pil warung aman",
+  "teks": "Pil yang dijual bebas di warung pasti aman",
+  "jenis": "mitos",
+  "alasan": "Obat tanpa izin edar dapat mengandung steroid atau zat berbahaya."
+ },
+ {
+  "id": "gh-diet-gizi",
+  "grup": "Gaya hidup dan diet",
+  "label": "Diet seimbang",
+  "teks": "Makan gizi seimbang sesuai kebutuhan kalori"
+ },
+ {
+  "id": "gh-rendah-garam",
+  "grup": "Gaya hidup dan diet",
+  "label": "Rendah garam",
+  "teks": "Batasi garam (kurang dari 1 sendok teh sehari) dan makanan asin"
+ },
+ {
+  "id": "gh-rendah-lemak",
+  "grup": "Gaya hidup dan diet",
+  "label": "Rendah lemak",
+  "teks": "Kurangi lemak jenuh, gorengan, dan jeroan"
+ },
+ {
+  "id": "gh-rendah-gula",
+  "grup": "Gaya hidup dan diet",
+  "label": "Batasi gula",
+  "teks": "Batasi gula dan makanan atau minuman manis"
+ },
+ {
+  "id": "gh-serat",
+  "grup": "Gaya hidup dan diet",
+  "label": "Tinggi serat",
+  "teks": "Makan tinggi serat (sayur, buah, kacang) 25–30 g sehari"
+ },
+ {
+  "id": "gh-minum-cukup",
+  "grup": "Gaya hidup dan diet",
+  "label": "Minum cukup",
+  "teks": "Minum air cukup 6–8 gelas sehari"
+ },
+ {
+  "id": "gh-batas-cairan",
+  "grup": "Gaya hidup dan diet",
+  "label": "Batasi cairan",
+  "teks": "Batasi asupan cairan sesuai anjuran dokter"
+ },
+ {
+  "id": "gh-tkpt",
+  "grup": "Gaya hidup dan diet",
+  "label": "Tinggi kalori-protein",
+  "teks": "Makan tinggi kalori dan protein untuk penyembuhan"
+ },
+ {
+  "id": "gh-besi",
+  "grup": "Gaya hidup dan diet",
+  "label": "Sumber zat besi",
+  "teks": "Makan daging merah, hati, sayur hijau, dan buah sumber vitamin C; hindari teh dan kopi saat minum obat"
+ },
+ {
+  "id": "gh-sering",
+  "grup": "Gaya hidup dan diet",
+  "label": "Porsi kecil sering",
+  "teks": "Makan porsi kecil tetapi sering, makanan lunak yang mudah dicerna"
+ },
+ {
+  "id": "gh-berat-badan",
+  "grup": "Gaya hidup dan diet",
+  "label": "Turunkan berat badan",
+  "teks": "Turunkan berat badan bertahap sampai ideal"
+ },
+ {
+  "id": "gh-olahraga",
+  "grup": "Gaya hidup dan diet",
+  "label": "Aktivitas fisik",
+  "teks": "Aktivitas fisik teratur intensitas sedang 30 menit, 5 kali seminggu"
+ },
+ {
+  "id": "gh-low-impact",
+  "grup": "Gaya hidup dan diet",
+  "label": "Latihan sendi",
+  "teks": "Latihan low-impact dan penguatan otot paha"
+ },
+ {
+  "id": "gh-latih-gerak",
+  "grup": "Gaya hidup dan diet",
+  "label": "Latihan gerak",
+  "teks": "Latih gerak anggota tubuh agar tidak kaku"
+ },
+ {
+  "id": "gh-rokok",
+  "grup": "Gaya hidup dan diet",
+  "label": "Berhenti merokok",
+  "teks": "Berhenti merokok dan hindari asap rokok"
+ },
+ {
+  "id": "gh-alkohol",
+  "grup": "Gaya hidup dan diet",
+  "label": "Alkohol",
+  "teks": "Hindari alkohol"
+ },
+ {
+  "id": "gh-istirahat",
+  "grup": "Gaya hidup dan diet",
+  "label": "Istirahat cukup",
+  "teks": "Istirahat cukup dan kelola stres"
+ },
+ {
+  "id": "gh-bab",
+  "grup": "Gaya hidup dan diet",
+  "label": "Kebiasaan BAB",
+  "teks": "Jangan menahan BAB, hindari mengedan dan duduk lama di toilet"
+ },
+ {
+  "id": "gh-bak",
+  "grup": "Gaya hidup dan diet",
+  "label": "Kebiasaan BAK",
+  "teks": "Jangan menahan BAK"
+ },
+ {
+  "id": "gh-pencetus",
+  "grup": "Gaya hidup dan diet",
+  "label": "Hindari pencetus",
+  "teks": "Kenali dan hindari pencetus (alergen, makanan, obat)"
+ },
+ {
+  "id": "gh-lingkungan",
+  "grup": "Gaya hidup dan diet",
+  "label": "Lingkungan rumah",
+  "teks": "Bersihkan rumah dari debu dan tungau, bersihkan filter AC, jaga ventilasi"
+ },
+ {
+  "id": "gh-awetan",
+  "grup": "Gaya hidup dan diet",
+  "label": "Makanan diawetkan",
+  "teks": "Hindari ikan asin, makanan dibakar, dan makanan kaleng"
+ },
+ {
+  "id": "gh-seks-aman",
+  "grup": "Gaya hidup dan diet",
+  "label": "Seks aman",
+  "teks": "Perilaku seksual aman (ABCD): setia pada pasangan dan memakai kondom"
+ },
+ {
+  "id": "gh-pakaian",
+  "grup": "Gaya hidup dan diet",
+  "label": "Pakaian",
+  "teks": "Hindari pakaian ketat dan bahan iritan; jaga area tetap kering"
+ },
+ {
+  "id": "gh-phbs",
+  "grup": "Gaya hidup dan diet",
+  "label": "PHBS",
+  "teks": "Cuci tangan pakai sabun, air minum dimasak, BAB di jamban"
+ },
+ {
+  "id": "gh-apd",
+  "grup": "Gaya hidup dan diet",
+  "label": "Pelindung kerja",
+  "teks": "Pakai alat pelindung diri saat bekerja"
+ },
+ {
+  "id": "m-minum-banyak",
+  "grup": "Gaya hidup dan diet",
+  "label": "Minum sebanyak-banyaknya",
+  "teks": "Minum air sebanyak-banyaknya, minimal 3 liter sehari, supaya ginjal bersih",
+  "jenis": "keliru",
+  "alasan": "Pada gagal jantung atau ginjal cairan justru dibatasi."
+ },
+ {
+  "id": "m-garam-alami",
+  "grup": "Gaya hidup dan diet",
+  "label": "Garam alami",
+  "teks": "Garam laut atau garam himalaya aman dipakai bebas",
+  "jenis": "mitos",
+  "alasan": "Semua garam mengandung natrium; asupan tetap dibatasi."
+ },
+ {
+  "id": "m-pantang-total",
+  "grup": "Gaya hidup dan diet",
+  "label": "Pantang total",
+  "teks": "Pantang garam total dan jangan minum agar bengkak cepat hilang",
+  "jenis": "mitos",
+  "alasan": "Tidak sesuai anjuran; berisiko dehidrasi dan gangguan elektrolit."
+ },
+ {
+  "id": "m-makan-asin",
+  "grup": "Gaya hidup dan diet",
+  "label": "Makan asin",
+  "teks": "Perbanyak makan asin supaya badan kuat",
+  "jenis": "mitos",
+  "alasan": "Garam memperberat retensi cairan dan tekanan darah."
+ },
+ {
+  "id": "m-manis-bebas",
+  "grup": "Gaya hidup dan diet",
+  "label": "Manis bebas",
+  "teks": "Durian, tape, dan makanan manis boleh dimakan sepuasnya",
+  "jenis": "mitos",
+  "alasan": "Makanan tinggi gula dan \"beralkohol\" memperburuk kontrol penyakit metabolik."
+ },
+ {
+  "id": "m-jus-ajaib",
+  "grup": "Gaya hidup dan diet",
+  "label": "Jus ajaib",
+  "teks": "Air kelapa muda atau jus tertentu tiap hari pasti menyembuhkan penyakit ini",
+  "jenis": "mitos",
+  "alasan": "Tidak ada bukti; boleh sebagai bagian diet sehat, bukan pengobatan."
+ },
+ {
+  "id": "m-ceker",
+  "grup": "Gaya hidup dan diet",
+  "label": "Ceker ayam",
+  "teks": "Banyak makan ceker ayam untuk mengganti tulang rawan",
+  "jenis": "mitos",
+  "alasan": "Tidak terbukti memperbaiki tulang rawan."
+ },
+ {
+  "id": "m-pantang-protein",
+  "grup": "Gaya hidup dan diet",
+  "label": "Pantang ikan-telur",
+  "teks": "Ibu hamil, ibu menyusui, atau bayi harus pantang ikan dan telur",
+  "jenis": "mitos",
+  "alasan": "Ikan dan telur adalah sumber protein penting dan tidak menyebabkan cacingan."
+ },
+ {
+  "id": "m-es-gorengan",
+  "grup": "Gaya hidup dan diet",
+  "label": "Es dan gorengan",
+  "teks": "Alergi dan bersin karena minum es dan makan gorengan",
+  "jenis": "mitos",
+  "alasan": "Pencetus alergi adalah alergen (tungau, debu, bulu), bukan es atau gorengan."
+ },
+ {
+  "id": "m-puasa-diare",
+  "grup": "Gaya hidup dan diet",
+  "label": "Puasa saat diare",
+  "teks": "Saat diare jangan diberi makan atau ASI agar usus istirahat",
+  "jenis": "keliru",
+  "alasan": "Makan dan ASI diteruskan untuk mencegah dehidrasi dan malnutrisi."
+ },
+ {
+  "id": "m-skm",
+  "grup": "Gaya hidup dan diet",
+  "label": "Susu kental manis",
+  "teks": "Susu kental manis cukup sebagai pengganti susu",
+  "jenis": "keliru",
+  "alasan": "Susu kental manis tinggi gula dan rendah protein, bukan susu pertumbuhan."
+ },
+ {
+  "id": "m-asi-tidak-bergizi",
+  "grup": "Gaya hidup dan diet",
+  "label": "ASI tidak bergizi",
+  "teks": "ASI ibu bekerja sudah tidak bergizi, ganti saja dengan formula",
+  "jenis": "mitos",
+  "alasan": "ASI tetap bergizi dan dapat diperah serta disimpan."
+ },
+ {
+  "id": "m-kurus-keturunan",
+  "grup": "Gaya hidup dan diet",
+  "label": "Kurus keturunan",
+  "teks": "Anak kurus karena keturunan, nanti gemuk sendiri",
+  "jenis": "mitos",
+  "alasan": "Gizi kurang perlu ditangani; pertumbuhan tidak membaik sendiri."
+ },
+ {
+  "id": "m-olahraga-berat",
+  "grup": "Gaya hidup dan diet",
+  "label": "Olahraga berat",
+  "teks": "Segera kembali bekerja berat dan olahraga keras untuk melatih tubuh",
+  "jenis": "mitos",
+  "alasan": "Aktivitas ditingkatkan bertahap sesuai kondisi; aktivitas berat terlalu cepat berbahaya."
+ },
+ {
+  "id": "m-gula-alami",
+  "grup": "Gaya hidup dan diet",
+  "label": "Gula alami",
+  "teks": "Gula aren, madu, atau gula batu aman dikonsumsi bebas",
+  "jenis": "mitos",
+  "alasan": "Tetap gula sederhana yang menaikkan glukosa darah."
+ },
+ {
+  "id": "m-buah-bebas",
+  "grup": "Gaya hidup dan diet",
+  "label": "Buah bebas",
+  "teks": "Buah boleh dimakan sebanyak-banyaknya karena manisnya alami",
+  "jenis": "mitos",
+  "alasan": "Buah tetap mengandung gula; porsinya diatur dalam jatah kalori."
+ },
+ {
+  "id": "b-makan-besar",
+  "grup": "Gaya hidup dan diet",
+  "label": "Makan besar",
+  "teks": "Anak harus makan 6 kali makan besar sehari agar cepat gemuk",
+  "jenis": "berlebihan",
+  "alasan": "Jadwal makan 3 kali utama dan 2–3 kali selingan; porsi berlebihan memicu muntah dan menolak makan."
+ },
+ {
+  "id": "b-diet-ketat",
+  "grup": "Gaya hidup dan diet",
+  "label": "Diet ketat",
+  "teks": "Anak harus diet ketat dan berhenti sekolah sampai kurus",
+  "jenis": "berlebihan",
+  "alasan": "Penurunan berat badan anak bertahap tanpa mengganggu sekolah dan tumbuh kembang."
+ },
+ {
+  "id": "bahaya-umum",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Tanda bahaya",
+  "teks": "Kembali segera bila keluhan memberat atau muncul tanda bahaya"
+ },
+ {
+  "id": "bahaya-sesak",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Sesak",
+  "teks": "Segera ke IGD bila sesak, nyeri dada, atau batuk malam memberat"
+ },
+ {
+  "id": "bahaya-stroke",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Tanda stroke",
+  "teks": "Kenali tanda stroke (wajah mencong, lemah sesisi, bicara pelo) dan segera ke RS"
+ },
+ {
+  "id": "bahaya-perdarahan",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Perdarahan",
+  "teks": "Segera kembali bila terjadi perdarahan banyak"
+ },
+ {
+  "id": "bahaya-infeksi",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Tanda infeksi",
+  "teks": "Segera kembali bila demam tinggi, luka berbau, bernanah, atau bengkak"
+ },
+ {
+  "id": "bahaya-dehidrasi",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Dehidrasi",
+  "teks": "Kenali tanda dehidrasi (malas minum, lemas, jarang kencing) dan segera kembali"
+ },
+ {
+  "id": "bahaya-kejang",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Kejang",
+  "teks": "Ke RS bila kejang 5 menit atau lebih, berulang, sesisi, atau anak tidak sadar"
+ },
+ {
+  "id": "bahaya-anafilaksis",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Anafilaksis",
+  "teks": "Kenali tanda anafilaksis dan pertolongan awalnya"
+ },
+ {
+  "id": "bahaya-krisis-adrenal",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Krisis adrenal",
+  "teks": "Segera ke IGD bila lemas berat, muntah, atau pingsan"
+ },
+ {
+  "id": "bahaya-hamil",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Tanda bahaya hamil",
+  "teks": "Kenali tanda bahaya kehamilan (nyeri kepala hebat, pandangan kabur, perdarahan, gerak janin berkurang)"
+ },
+ {
+  "id": "bahaya-ginjal",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Tidak kencing",
+  "teks": "Segera kembali bila tidak kencing, nyeri hebat, atau kencing darah banyak"
+ },
+ {
+  "id": "bahaya-mata",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Mata memburuk",
+  "teks": "Segera kembali bila mata makin merah, nyeri, atau penglihatan menurun"
+ },
+ {
+  "id": "bahaya-telinga",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Telinga",
+  "teks": "Segera kembali bila keluar cairan atau bengkak di belakang telinga"
+ },
+ {
+  "id": "kontrol-rutin",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Kontrol rutin",
+  "teks": "Kontrol rutin sesuai jadwal"
+ },
+ {
+  "id": "kontrol-evaluasi",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Evaluasi terapi",
+  "teks": "Jelaskan jadwal evaluasi hasil pengobatan (mis. dahak, HbA1c, pencitraan)"
+ },
+ {
+  "id": "kontrol-bb",
+  "grup": "Tanda bahaya dan kapan kembali",
+  "label": "Pantau berat badan",
+  "teks": "Timbang berat badan berkala dan catat"
+ },
+ {
+  "id": "rawat-kaki",
+  "grup": "Perawatan khusus",
+  "label": "Perawatan kaki",
+  "teks": "Periksa kaki tiap hari, pakai alas kaki, potong kuku lurus"
+ },
+ {
+  "id": "rawat-luka",
+  "grup": "Perawatan khusus",
+  "label": "Perawatan luka",
+  "teks": "Jaga luka atau balutan tetap bersih dan kering, ganti sesuai anjuran"
+ },
+ {
+  "id": "rawat-luka-bakar",
+  "grup": "Perawatan khusus",
+  "label": "Pertolongan luka bakar",
+  "teks": "Dinginkan luka bakar dengan air mengalir; jangan olesi bahan rumah tangga atau pecahkan lepuh"
+ },
+ {
+  "id": "rawat-asi",
+  "grup": "Perawatan khusus",
+  "label": "Menyusui",
+  "teks": "Ajarkan posisi dan pelekatan menyusui yang benar"
+ },
+ {
+  "id": "rawat-asi-cukup",
+  "grup": "Perawatan khusus",
+  "label": "Kecukupan ASI",
+  "teks": "Kenali tanda lapar bayi, kosongkan payudara bergantian, nilai kecukupan ASI"
+ },
+ {
+  "id": "rawat-asi-perah",
+  "grup": "Perawatan khusus",
+  "label": "ASI perah",
+  "teks": "Ajarkan memerah dan menyimpan ASI perah sesuai daya tahannya"
+ },
+ {
+  "id": "rawat-makan-anak",
+  "grup": "Perawatan khusus",
+  "label": "Makanan anak",
+  "teks": "Ajarkan menyiapkan dan memberi makanan atau formula sesuai usia"
+ },
+ {
+  "id": "rawat-dot",
+  "grup": "Perawatan khusus",
+  "label": "Teknik minum bayi",
+  "teks": "Ajarkan posisi tegak dan dot khusus saat memberi minum"
+ },
+ {
+  "id": "rawat-sendawa",
+  "grup": "Perawatan khusus",
+  "label": "Sendawa",
+  "teks": "Tegakkan dan sendawakan bayi setelah minum"
+ },
+ {
+  "id": "rawat-tersedak",
+  "grup": "Perawatan khusus",
+  "label": "Tersedak",
+  "teks": "Siapkan alat isap dan waspadai tersedak"
+ },
+ {
+  "id": "rawat-catat-minum",
+  "grup": "Perawatan khusus",
+  "label": "Catat minum",
+  "teks": "Catat lama dan frekuensi minum atau makan"
+ },
+ {
+  "id": "rawat-kejang",
+  "grup": "Perawatan khusus",
+  "label": "Saat kejang",
+  "teks": "Saat kejang: tetap tenang, miringkan, longgarkan pakaian, jangan masukkan apa pun ke mulut"
+ },
+ {
+  "id": "rawat-catat-kejang",
+  "grup": "Perawatan khusus",
+  "label": "Catat kejang",
+  "teks": "Ukur suhu, catat lama dan pola kejang, rekam video bila bisa"
+ },
+ {
+  "id": "rawat-imunisasi",
+  "grup": "Perawatan khusus",
+  "label": "Imunisasi",
+  "teks": "Lengkapi atau kejar imunisasi yang tertinggal"
+ },
+ {
+  "id": "rawat-stimulasi",
+  "grup": "Perawatan khusus",
+  "label": "Stimulasi",
+  "teks": "Lakukan stimulasi tumbuh kembang sesuai usia"
+ },
+ {
+  "id": "rawat-kulit",
+  "grup": "Perawatan khusus",
+  "label": "Perawatan kulit",
+  "teks": "Jangan menggaruk, potong kuku pendek, pakai pelembap"
+ },
+ {
+  "id": "rawat-mata",
+  "grup": "Perawatan khusus",
+  "label": "Kebersihan mata",
+  "teks": "Jangan mengucek mata, cuci tangan sebelum menyentuh mata, jangan berbagi handuk"
+ },
+ {
+  "id": "rawat-telinga",
+  "grup": "Perawatan khusus",
+  "label": "Kebersihan telinga",
+  "teks": "Jangan memasukkan air atau benda apa pun ke telinga"
+ },
+ {
+  "id": "rawat-rendam",
+  "grup": "Perawatan khusus",
+  "label": "Rendam duduk",
+  "teks": "Rendam duduk air hangat 10–15 menit, 2–3 kali sehari"
+ },
+ {
+  "id": "rawat-saring-urin",
+  "grup": "Perawatan khusus",
+  "label": "Saring urin",
+  "teks": "Saring urin untuk menampung batu yang keluar"
+ },
+ {
+  "id": "rawat-alat-bantu",
+  "grup": "Perawatan khusus",
+  "label": "Alat bantu",
+  "teks": "Pakai alat bantu jalan dan pelindung sendi"
+ },
+ {
+  "id": "rawat-anc",
+  "grup": "Perawatan khusus",
+  "label": "Periksa hamil",
+  "teks": "Periksa kehamilan rutin dan ikut kelas ibu hamil"
+ },
+ {
+  "id": "rawat-kb",
+  "grup": "Perawatan khusus",
+  "label": "Kontrasepsi",
+  "teks": "Rencanakan kontrasepsi dan jarak kehamilan berikutnya"
+ },
+ {
+  "id": "rawat-selang",
+  "grup": "Perawatan khusus",
+  "label": "Selang dan kateter",
+  "teks": "Jaga selang atau kateter, jangan dicabut sendiri"
+ },
+ {
+  "id": "rawat-dampingi",
+  "grup": "Perawatan khusus",
+  "label": "Pendampingan anak",
+  "teks": "Dampingi anak saat olahraga atau aktivitas berisiko"
+ },
+ {
+  "id": "m-oles-bahan",
+  "grup": "Perawatan khusus",
+  "label": "Oles bahan rumah",
+  "teks": "Luka atau bengkak cukup diolesi pasta gigi, mentega, atau minyak kayu putih",
+  "jenis": "mitos",
+  "alasan": "Bahan rumah tangga tidak mengobati dan dapat memperparah luka atau menunda pertolongan."
+ },
+ {
+  "id": "m-pecah-lepuh",
+  "grup": "Perawatan khusus",
+  "label": "Pecahkan lepuh",
+  "teks": "Lepuh harus dipecahkan supaya cairannya keluar dan cepat kering",
+  "jenis": "keliru",
+  "alasan": "Lepuh utuh melindungi luka dari infeksi."
+ },
+ {
+  "id": "m-tetes-alami",
+  "grup": "Perawatan khusus",
+  "label": "Tetes alami",
+  "teks": "Mata merah sembuh dengan ditetesi ASI atau air sirih",
+  "jenis": "mitos",
+  "alasan": "Tidak steril dan berisiko infeksi."
+ },
+ {
+  "id": "m-sabun-vagina",
+  "grup": "Perawatan khusus",
+  "label": "Sabun kewanitaan",
+  "teks": "Bersihkan bagian dalam vagina dengan sabun sirih tiap hari",
+  "jenis": "keliru",
+  "alasan": "Membilas bagian dalam mengganggu flora normal dan memicu infeksi."
+ },
+ {
+  "id": "m-cabut-selang",
+  "grup": "Perawatan khusus",
+  "label": "Cabut selang",
+  "teks": "Selang atau kateter boleh dicabut sendiri bila sudah terasa enak",
+  "jenis": "keliru",
+  "alasan": "Mencabut sendiri berisiko perdarahan, infeksi, dan kondisi kembali memburuk."
+ },
+ {
+  "id": "m-tanpa-tindakan",
+  "grup": "Perawatan khusus",
+  "label": "Keluar sendiri",
+  "teks": "Tidak perlu tindakan, sisa jaringan akan keluar sendiri dengan jamu",
+  "jenis": "keliru",
+  "alasan": "Sisa jaringan berisiko perdarahan dan infeksi; tindakan sesuai indikasi."
+ },
+ {
+  "id": "m-asi-dilarang",
+  "grup": "Perawatan khusus",
+  "label": "ASI dilarang",
+  "teks": "Bayi dengan kelainan bawaan tidak boleh diberi ASI",
+  "jenis": "keliru",
+  "alasan": "ASI tetap diberikan dengan teknik atau dot khusus."
+ },
+ {
+  "id": "m-rendam-panas",
+  "grup": "Perawatan khusus",
+  "label": "Rendam air panas",
+  "teks": "Kaki kesemutan atau pegal cukup direndam air panas",
+  "jenis": "keliru",
+  "alasan": "Kaki dengan sensasi berkurang mudah melepuh tanpa terasa; jangan rendam air panas."
+ },
+ {
+  "id": "b-tirah-total",
+  "grup": "Perawatan khusus",
+  "label": "Tirah baring total",
+  "teks": "Tirah baring total, jangan bergerak sama sekali sampai sembuh",
+  "jenis": "berlebihan",
+  "alasan": "Imobilisasi lama berisiko trombosis, kaku sendi, dan kelemahan otot."
+ },
+ {
+  "id": "b-tidak-mandi",
+  "grup": "Perawatan khusus",
+  "label": "Tidak boleh mandi",
+  "teks": "Tidak boleh mandi dan bergerak sampai sembuh total",
+  "jenis": "berlebihan",
+  "alasan": "Kebersihan justru mencegah infeksi."
+ },
+ {
+  "id": "cegah-skrining",
+  "grup": "Pencegahan dan skrining keluarga",
+  "label": "Skrining keluarga",
+  "teks": "Anjurkan keluarga memeriksakan faktor risiko (skrining)"
+ },
+ {
+  "id": "cegah-kontak",
+  "grup": "Pencegahan dan skrining keluarga",
+  "label": "Periksa kontak",
+  "teks": "Periksa orang serumah dan kontak erat"
+ },
+ {
+  "id": "cegah-etika-batuk",
+  "grup": "Pencegahan dan skrining keluarga",
+  "label": "Etika batuk",
+  "teks": "Etika batuk, pakai masker, jaga jarak dari yang sakit"
+ },
+ {
+  "id": "cegah-ventilasi",
+  "grup": "Pencegahan dan skrining keluarga",
+  "label": "Ventilasi",
+  "teks": "Buka jendela agar udara dan sinar matahari masuk"
+ },
+ {
+  "id": "cegah-pasangan",
+  "grup": "Pencegahan dan skrining keluarga",
+  "label": "Pasangan",
+  "teks": "Konseling dan tes untuk pasangan"
+ },
+ {
+  "id": "cegah-kondom",
+  "grup": "Pencegahan dan skrining keluarga",
+  "label": "Kondom",
+  "teks": "Pakai kondom saat berhubungan seksual"
+ },
+ {
+  "id": "cegah-rahasia",
+  "grup": "Pencegahan dan skrining keluarga",
+  "label": "Kerahasiaan",
+  "teks": "Jelaskan bahwa status dan rekam medis dijaga kerahasiaannya"
+ },
+ {
+  "id": "cegah-keluarga",
+  "grup": "Pencegahan dan skrining keluarga",
+  "label": "Dukungan keluarga",
+  "teks": "Libatkan keluarga untuk mendukung pengobatan"
+ },
+ {
+  "id": "cegah-konferensi",
+  "grup": "Pencegahan dan skrining keluarga",
+  "label": "Konferensi keluarga",
+  "teks": "Konferensi keluarga: faktor pendukung, penghambat, dan peran tiap anggota"
+ },
+ {
+  "id": "cegah-kambuh",
+  "grup": "Pencegahan dan skrining keluarga",
+  "label": "Cegah kambuh",
+  "teks": "Hindari pencetus kambuh (putus obat, infeksi)"
+ },
+ {
+  "id": "m-kondom-pasangan",
+  "grup": "Pencegahan dan skrining keluarga",
+  "label": "Pasangan tetap",
+  "teks": "Dengan pasangan tetap tidak perlu kondom",
+  "jenis": "keliru",
+  "alasan": "Pasangan tetap tetap berisiko tertular; kondom dipakai sampai status pasangan jelas."
+ },
+ {
+  "id": "b-isolasi",
+  "grup": "Pencegahan dan skrining keluarga",
+  "label": "Isolasi keluarga",
+  "teks": "Keluarga harus pisah alat makan, tidak boleh menyentuh, atau pasien dipisahkan dari keluarga",
+  "jenis": "berlebihan",
+  "alasan": "Tidak perlu; stigma ini merugikan pasien. Cukup langkah pencegahan sesuai cara penularan."
+ },
+ {
+  "id": "b-bakar-barang",
+  "grup": "Pencegahan dan skrining keluarga",
+  "label": "Bakar barang",
+  "teks": "Barang dan baju pasien harus dibakar",
+  "jenis": "berlebihan",
+  "alasan": "Cukup dicuci dan dijemur; kuman tidak menular lewat barang."
+ },
+ {
+  "id": "b-pindah-rumah",
+  "grup": "Pencegahan dan skrining keluarga",
+  "label": "Pindah rumah",
+  "teks": "Keluarga harus pindah rumah agar sembuh",
+  "jenis": "berlebihan",
+  "alasan": "Cukup membersihkan lingkungan dan menghindari pencetus."
+ },
+ {
+  "id": "rujuk-perlu",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Perlu rujukan",
+  "teks": "Jelaskan perlunya rujukan ke spesialis atau RS"
+ },
+ {
+  "id": "rujuk-jenjang",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Rujukan berjenjang",
+  "teks": "Jelaskan alur rujukan berjenjang ke RS yang mampu menangani"
+ },
+ {
+  "id": "rujuk-bpjs",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "BPJS",
+  "teks": "Urus atau daftarkan BPJS/JKN"
+ },
+ {
+  "id": "rujuk-jangan-pulang",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Jangan pulang",
+  "teks": "Jangan pulang walaupun keluhan berkurang"
+ },
+ {
+  "id": "rujuk-lapor",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Lapor polisi",
+  "teks": "Jelaskan hak melapor ke polisi (unit PPA) dan perlindungan sebagai korban"
+ },
+ {
+  "id": "rujuk-visum",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Visum",
+  "teks": "Jelaskan bahwa visum dibuat atas permintaan penyidik"
+ },
+ {
+  "id": "rujuk-aman",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Rencana keselamatan",
+  "teks": "Buat rencana keselamatan dan kontak darurat"
+ },
+ {
+  "id": "rujuk-dampingan",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Pendampingan korban",
+  "teks": "Jelaskan layanan pendampingan korban yang tersedia"
+ },
+ {
+  "id": "rujuk-surat",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Surat keterangan",
+  "teks": "Beri surat keterangan sakit atau istirahat bila perlu"
+ },
+ {
+  "id": "m-visum-langsung",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Visum langsung",
+  "teks": "Visum bisa langsung dibuat dokter sekarang tanpa ke polisi",
+  "jenis": "keliru",
+  "alasan": "Visum et repertum dibuat atas permintaan tertulis penyidik."
+ },
+ {
+  "id": "m-pulang-reda",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Pulang saat reda",
+  "teks": "Boleh pulang begitu keluhan reda",
+  "jenis": "keliru",
+  "alasan": "Keluhan yang reda belum berarti penyakit selesai; tetap perlu terapi dan pemantauan."
+ },
+ {
+  "id": "b-berhenti-kerja",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Berhenti kerja",
+  "teks": "Berhenti bekerja atau sekolah sampai benar-benar sembuh",
+  "jenis": "berlebihan",
+  "alasan": "Cukup istirahat sesuai kondisi; berhenti total tidak perlu."
+ },
+ {
+  "id": "b-rawat-sampai",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Rawat sampai sembuh",
+  "teks": "Harus dirawat di RS sampai benar-benar sembuh",
+  "jenis": "berlebihan",
+  "alasan": "Rawat jalan cukup bila kondisi stabil."
+ },
+ {
+  "id": "b-obat-setahun",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Obat setahun",
+  "teks": "Minum obat pencegah setiap hari selama setahun",
+  "jenis": "berlebihan",
+  "alasan": "Profilaksis rutin tidak diindikasikan untuk kasus ini."
+ },
+ {
+  "id": "b-cerai",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Bercerai",
+  "teks": "Harus segera bercerai hari ini juga",
+  "jenis": "berlebihan",
+  "alasan": "Keputusan ada pada korban; fokus pada keselamatan dan pendampingan."
+ },
+ {
+  "id": "b-amputasi",
+  "grup": "Rujukan, BPJS, dan hak pasien",
+  "label": "Amputasi",
+  "teks": "Anggota gerak harus diamputasi agar tidak infeksi",
+  "jenis": "berlebihan",
+  "alasan": "Tidak ada indikasi; tindakan sesuai temuan."
+ }
+]
