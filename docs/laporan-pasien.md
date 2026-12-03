@@ -191,3 +191,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Seftriakson 2 x 750 mg IV (slide "infeksi") dinilai netral karena fokus hanya faringitis ringan.
 - ⚠ Disposisi "pulang" (resep pulang slide); kontrol dinilai salah ringan dengan penjelasan. Status akut hanya soal demam (tanpa kejang ulang) agar diagnosis tetap KDS.
 - ⚠ Keputusan pungsi lumbal dan EEG dibuat item pp "keputusan" (kunci); pungsi lumbal sebagai tindakan netral. DD kosong; slide tidak memuat DD.
+
+### k25: TB milier anak dengan gizi buruk, puskesmas (kronik)
+- ⚠ Kunci layanan primer "RUJUK" (slide), jadi tidak ada obat benar dan tidak ada jebakan dosis (peringatan validator dibiarkan); regimen 2HRZ/4HR di puskesmas sebagai pengecoh segolongan.
+- ⚠ BCG sekarang (TB aktif, HIV belum diketahui), steroid tanpa OAT, dan kodein sebagai berbahaya.
+- ⚠ Hasil skoring 12, Hb 8,9, ferritin 9, foto toraks milier (gambar slide) sebagian buatan AI; TCM negatif dan tuberkulin > 10 mm dari slide.
+- ⚠ DD kosong (slide tanpa DD).
