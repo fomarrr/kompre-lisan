@@ -179,3 +179,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Antibiotik dinilai benar karena penanda infeksi buatan AI (leukosit 14.200, CRP 18); jenis antibiotik tidak disebut di slide.
 - ⚠ Cairan IV cepat dan F-100 penuh hari pertama sebagai berbahaya; disposisi "rawat" (RS punya ruang gizi buruk).
 - ⚠ DD kosong (slide tidak memuat DD); marasmus dipilih karena tanpa edema.
+
+### k23: gizi kurang pada bayi 9 bulan, puskesmas (kronik)
+- ⚠ "Dosis" yang dinilai adalah kebutuhan kalori (8,5 x 110 = 935 kkal/hari) pada tindakan grup prosedur; jebakan memakai BB aktual dan RDA salah.
+- ⚠ Cerita (ibu bekerja, ASI 3–4x/hari, MPASI mulai 8 bulan encer) buatan AI; antropometri dari slide.
+- ⚠ Item pp (albumin, penanda infeksi, anemia) kunci tetapi hasilnya "tidak diindikasikan" sesuai slide "lab tidak rutin".
+- ⚠ Madu dan nutrisi parenteral sebagai berbahaya; DD kosong (slide tanpa DD).
