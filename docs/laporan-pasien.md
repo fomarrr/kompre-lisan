@@ -87,3 +87,8 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Stadium klinis 4 (daftar masalah) dipakai sebagai kunci klasifikasi, walau slide ARV menulis stadium 3.
 - ⚠ ARV satu tindakan dengan opsi regimen (AZT + 3TC + EFV benar); FDC TDF + 3TC + EFV di slide tidak dijadikan opsi karena validator hanya menerima satu opsi benar.
 - ⚠ CD4 64, viral load, BTA +2, Hb 10,2 buatan AI; foto toraks memakai gambar slide.
+
+### k05: OA lutut, poli (kronik)
+- ⚠ Klasifikasi Kellgren-Lawrence grade 4 dari bacaan rontgen slide; IMT 29,1, ROM 100°, dan nyeri tekan medial buatan AI.
+- ⚠ RF 1:80 (slide) tetap dipakai; alasan DD RA menjelaskan RF positif lemah pada lansia (penjelasan AI).
+- ⚠ Injeksi steroid intraartikular "netral" karena lutut tidak bengkak; tramadol "salah" (risiko jatuh lansia).
