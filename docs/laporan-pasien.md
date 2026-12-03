@@ -185,3 +185,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Cerita (ibu bekerja, ASI 3–4x/hari, MPASI mulai 8 bulan encer) buatan AI; antropometri dari slide.
 - ⚠ Item pp (albumin, penanda infeksi, anemia) kunci tetapi hasilnya "tidak diindikasikan" sesuai slide "lab tidak rutin".
 - ⚠ Madu dan nutrisi parenteral sebagai berbahaya; DD kosong (slide tanpa DD).
+
+### k24: kejang demam sederhana, IGD (akut)
+- ⚠ Diazepam rektal 5 mg mengikuti resep slide, walau algoritma slide menulis 10 mg untuk BB ≥ 12 kg (BB pasien 12 kg).
+- ⚠ Seftriakson 2 x 750 mg IV (slide "infeksi") dinilai netral karena fokus hanya faringitis ringan.
+- ⚠ Disposisi "pulang" (resep pulang slide); kontrol dinilai salah ringan dengan penjelasan. Status akut hanya soal demam (tanpa kejang ulang) agar diagnosis tetap KDS.
+- ⚠ Keputusan pungsi lumbal dan EEG dibuat item pp "keputusan" (kunci); pungsi lumbal sebagai tindakan netral. DD kosong; slide tidak memuat DD.
