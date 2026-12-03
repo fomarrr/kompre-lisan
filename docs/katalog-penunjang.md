@@ -2,7 +2,7 @@
 
 Dibuat otomatis dari `data/katalog/penunjang.json` dengan `node tools/katalog/dokumen.mjs`; jangan diedit langsung.
 
-105 pemeriksaan. Nilai di bawah adalah hasil normal default yang tampil bila kasus tidak meng-override. Usia: bayi < 1 tahun, anak 1–17 tahun, dewasa ≥ 18 tahun. ⚠ = perlu dicek.
+154 pemeriksaan. Nilai di bawah adalah hasil normal default yang tampil bila kasus tidak meng-override. Usia: bayi < 1 tahun, anak 1–17 tahun, dewasa ≥ 18 tahun. ⚠ = perlu dicek.
 
 ## Bedside
 
@@ -166,6 +166,10 @@ Dibuat otomatis dari `data/katalog/penunjang.json` dengan `node tools/katalog/do
 - Bayi: SGOT 35 U/L; SGPT 25 U/L.
 - Rujukan: SGOT < 40, SGPT < 41 U/L (bayi sampai 60)
 
+**LDH** · 60 mnt · Poli, IGD
+- Semua usia: LDH 180 U/L
+- Rujukan: 140–280 U/L
+
 **⚠ Bilirubin total/direk** · 45 mnt · Poli, IGD
 - Semua usia: Bilirubin total 0,7 mg/dL; direk 0,2 mg/dL.
 - Rujukan: Total < 1,2; direk < 0,3 mg/dL
@@ -189,6 +193,10 @@ Dibuat otomatis dari `data/katalog/penunjang.json` dengan `node tools/katalog/do
 - Anak: Kolesterol total 150 mg/dL; LDL 90 mg/dL; HDL 55 mg/dL; TG 75 mg/dL
 - Bayi: Kolesterol total 140 mg/dL; LDL 80 mg/dL; HDL 45 mg/dL; TG 90 mg/dL
 - Rujukan: Kolesterol total < 200; LDL < 100; HDL L > 40, P > 50; TG < 150 mg/dL
+
+**Lipoprotein(a) dan Apo B** · 1440 mnt · Poli
+- Semua usia: Lp(a) 18 mg/dL; Apo B 85 mg/dL
+- Rujukan: Lp(a) < 30 mg/dL; Apo B < 100 mg/dL
 
 **Amilase dan lipase** · 60 mnt · Poli, IGD
 - Semua usia: Amilase 60 U/L; lipase 40 U/L.
@@ -286,6 +294,14 @@ Dibuat otomatis dari `data/katalog/penunjang.json` dengan `node tools/katalog/do
 - Semua usia: Anti-HIV nonreaktif (R1).
 - Rujukan: Nonreaktif
 
+**Hitung CD4** · 1440 mnt · Poli
+- Semua usia: CD4 850 sel/mm³
+- Rujukan: 500–1.500 sel/mm³
+
+**Viral load HIV** · 4320 mnt · Poli
+- Semua usia: HIV RNA tidak terdeteksi
+- Rujukan: Tidak terdeteksi
+
 **Sifilis (RPR/TPHA)** · 30 mnt · Puskesmas, Poli, IGD
 - Semua usia: RPR nonreaktif; TPHA nonreaktif.
 - Rujukan: Nonreaktif
@@ -304,6 +320,14 @@ Dibuat otomatis dari `data/katalog/penunjang.json` dengan `node tools/katalog/do
 - Semua usia: IgM toksoplasma, rubela, CMV, HSV negatif.
 - Rujukan: IgM negatif
 
+**Anti-Toxoplasma IgG/IgM** · 1440 mnt · Poli
+- Semua usia: IgG dan IgM anti-Toxoplasma negatif.
+- Rujukan: Negatif
+
+**Antigen kriptokokus (CrAg) serum** · 60 mnt · Poli
+- Semua usia: CrAg negatif.
+- Rujukan: Negatif
+
 ## Lab lain: Mikrobiologi
 
 **BTA sputum (SP)** · 120 mnt · Puskesmas, Poli, IGD
@@ -316,25 +340,62 @@ Dibuat otomatis dari `data/katalog/penunjang.json` dengan `node tools/katalog/do
 - Semua usia: MTB not detected.
 - Rujukan: Not detected
 
+**Uji tuberkulin (Mantoux)** · 4320 mnt · Puskesmas, Poli, IGD
+- Semua usia: Indurasi 0 mm (negatif).
+- Rujukan: < 5 mm negatif; ≥ 10 mm positif (≥ 5 mm pada gizi buruk/HIV)
+
+**Sistem skoring TB anak** · 10 mnt · Puskesmas, Poli, IGD
+- Dewasa: Tidak relevan untuk dewasa.
+- Anak: Skor total 2 (< 6).
+- Bayi: Skor total 2 (< 6).
+- Rujukan: ≥ 6 sugestif TB anak
+
 **Kultur darah** · 2880 mnt · Poli, IGD
 - Semua usia: Kultur darah 2 botol: tidak ada pertumbuhan kuman setelah 5 hari.
 - Rujukan: Steril
+
+**Swab PCR SARS-CoV-2** · 1440 mnt · Poli, IGD
+- Semua usia: Negatif
+- Rujukan: Negatif
 
 **Kultur urin** · 2880 mnt · Poli, IGD
 - Semua usia: Tidak ada pertumbuhan kuman bermakna (< 10.000 CFU/mL).
 - Rujukan: < 100.000 CFU/mL
 
+**Kultur feses** · 4320 mnt · Poli, IGD
+- Semua usia: Tidak tumbuh kuman patogen.
+
 **Kultur sputum dan uji kepekaan** · 2880 mnt · Poli, IGD
 - Semua usia: Flora normal saluran napas.
 - Rujukan: Flora normal
+
+**Kultur dan uji kepekaan sekret (telinga/luka)** · 4320 mnt · Poli, IGD
+- Semua usia: Tidak tumbuh kuman patogen.
 
 **Pewarnaan Gram** · 60 mnt · Poli, IGD
 - Semua usia: Tidak ditemukan kuman patogen.
 - Rujukan: Tidak ada kuman patogen
 
+**Swab dan kultur tenggorok** · 2880 mnt · Puskesmas, Poli, IGD
+- Semua usia: Flora normal.
+
 **KOH kerokan kulit** · 15 mnt · Puskesmas, Poli, IGD
 - Semua usia: KOH 10%: tidak ditemukan hifa atau spora.
 - Rujukan: Negatif
+
+**Sediaan basah dan KOH duh vagina** · 15 mnt · Puskesmas, Poli, IGD
+- Semua usia: Tidak tampak pseudohifa, ragi, flagel, atau clue cell.
+
+**pH vagina** · 5 mnt · Puskesmas, Poli, IGD
+- Semua usia: pH 4,0
+- Rujukan: 3,8–4,5
+
+**Whiff test** · 5 mnt · Puskesmas, Poli, IGD
+- Semua usia: Negatif, tidak amis.
+- Rujukan: Negatif
+
+**Kultur jamur** · 4320 mnt · Poli
+- Semua usia: Tidak tumbuh jamur.
 
 ## Lab lain: Hormon dan imunologi
 
@@ -344,6 +405,25 @@ Dibuat otomatis dari `data/katalog/penunjang.json` dengan `node tools/katalog/do
 - Bayi: TSH 3,0 mIU/L; FT4 1,4 ng/dL.
 - Rujukan: TSH 0,4–4,0 mIU/L; FT4 0,8–1,8 ng/dL
 
+**IgE total serum** · 1440 mnt · Poli
+- Semua usia: IgE total 60 IU/mL
+- Rujukan: < 100 IU/mL (dewasa)
+
+**Triptase serum** · 1440 mnt · Poli
+- Semua usia: Triptase 4 ng/mL.
+- Rujukan: < 11,4 ng/mL
+
+**IgA VCA dan EA EBV** · 4320 mnt · Poli
+- Semua usia: Nonreaktif
+- Rujukan: Nonreaktif
+
+**Skin prick test** · 30 mnt · Poli
+- Semua usia: Negatif terhadap alergen yang diuji.
+
+**Peak nasal inspiratory flow** · 10 mnt · Poli
+- Semua usia: PNIF 120 L/menit
+- Rujukan: Anak > 80 L/menit; dewasa > 100 L/menit
+
 **Profil besi (SI, TIBC, feritin)** · 120 mnt · Poli
 - Dewasa L: SI 100 µg/dL; TIBC 300 µg/dL; saturasi transferin 33%; feritin 150 ng/mL
 - Dewasa P: SI 90 µg/dL; TIBC 310 µg/dL; saturasi transferin 29%; feritin 80 ng/mL
@@ -351,9 +431,16 @@ Dibuat otomatis dari `data/katalog/penunjang.json` dengan `node tools/katalog/do
 - Bayi: SI 70 µg/dL; TIBC 330 µg/dL; saturasi transferin 21%; feritin 50 ng/mL
 - Rujukan: Feritin L 30–400, P 13–150 ng/mL; saturasi transferin 20–50%
 
+**Elektroforesis hemoglobin** · 4320 mnt · Poli
+- Semua usia: HbA 97%; HbA2 2,5%; HbF 0,5%
+- Rujukan: HbA2 < 3,5%; HbF < 1%
+
 **ANA dan anti-dsDNA** · 1440 mnt · Poli
 - Semua usia: ANA negatif; anti-dsDNA negatif.
 - Rujukan: Negatif
+
+**Analisis kromosom (kariotip)** · 20160 mnt · Poli
+- Semua usia: 46,XX atau 46,XY normal.
 
 **RF dan anti-CCP** · 120 mnt · Poli
 - Semua usia: RF negatif; anti-CCP negatif.
@@ -366,9 +453,25 @@ Dibuat otomatis dari `data/katalog/penunjang.json` dengan `node tools/katalog/do
 - Bayi: Tidak relevan untuk anak.
 - Rujukan: < 4 ng/mL
 
+**CEA** · 1440 mnt · Poli
+- Semua usia: CEA 1,8 ng/mL
+- Rujukan: < 5 ng/mL
+
 **Kortisol pagi** · 120 mnt · Poli
 - Semua usia: Kortisol pagi 12 µg/dL.
 - Rujukan: 5–25 µg/dL
+
+**Kortisol urin 24 jam / LDDST** · 1440 mnt · Poli
+- Semua usia: Kortisol urin 24 jam normal; tersupresi pada LDDST.
+- Rujukan: Supresi pada LDDST
+
+**CRH/HDDST dan pencitraan adrenal-hipofisis** · 2880 mnt · Poli
+- Semua usia: Tidak dilakukan tanpa skrining positif.
+- Rujukan: Sesuai indikasi
+
+**ACTH plasma** · 1440 mnt · Poli
+- Semua usia: ACTH 25 pg/mL.
+- Rujukan: 10–60 pg/mL
 
 ## Lab lain: Cairan tubuh
 
@@ -401,6 +504,14 @@ Dibuat otomatis dari `data/katalog/penunjang.json` dengan `node tools/katalog/do
 **⚠ Foto toraks AP (portabel)** · 20 mnt · IGD
 - Semua usia: Cor tidak membesar; pulmo tidak tampak infiltrat; sinus tajam (proyeksi AP).
 - ⚠ Pencitraan tidak punya nilai rujukan, hanya deskripsi normal (berlaku untuk semua pencitraan).
+
+**Foto humerus AP-lateral** · 30 mnt · Puskesmas, Poli, IGD
+- Semua usia: Tidak tampak fraktur atau benda asing.
+- Rujukan: Normal
+
+**Foto servikal, toraks, panggul (serial trauma)** · 30 mnt · Poli, IGD
+- Semua usia: Tidak tampak fraktur atau kelainan.
+- Rujukan: Normal
 
 **BNO polos** · 30 mnt · Poli, IGD
 - Semua usia: Distribusi udara usus normal, tidak ada dilatasi atau air-fluid level, tidak tampak batu radioopak.
@@ -436,6 +547,13 @@ Dibuat otomatis dari `data/katalog/penunjang.json` dengan `node tools/katalog/do
 **USG Doppler vena tungkai** · 30 mnt · Poli, IGD
 - Semua usia: Vena kompresibel, tidak ada trombus.
 
+**USG Doppler arteri renalis** · 45 mnt · Poli
+- Semua usia: Ukuran kedua ginjal normal; aliran arteri renalis kedua sisi normal.
+
+**USG karotis** · 30 mnt · Poli
+- Semua usia: Ketebalan intima-media normal, tidak ada plak.
+- Rujukan: IMT < 0,9 mm
+
 **USG tiroid** · 30 mnt · Poli
 - Semua usia: Tiroid ukuran normal, ekoparenkim homogen, tidak ada nodul.
 
@@ -455,17 +573,43 @@ Dibuat otomatis dari `data/katalog/penunjang.json` dengan `node tools/katalog/do
 **CT scan kepala tanpa kontras** · 60 mnt · Poli, IGD
 - Semua usia: Tidak tampak perdarahan, infark, massa, atau pergeseran garis tengah.
 
+**Foto polos orbita (Waters)** · 60 mnt · Poli, IGD
+- Semua usia: Tidak tampak fraktur tulang orbita.
+- Rujukan: Normal
+
+**CT scan kepala dengan kontras** · 90 mnt · Poli, IGD
+- Semua usia: Tidak tampak lesi menyangat kontras, tidak ada edema atau pergeseran garis tengah.
+- Rujukan: Normal
+
 **CT scan abdomen** · 90 mnt · Poli, IGD
 - Semua usia: Organ intraabdomen dalam batas normal.
 
 **CT scan toraks** · 90 mnt · Poli, IGD
 - Semua usia: Parenkim paru dan mediastinum normal.
 
+**CT scan sinus paranasal** · 60 mnt · Poli
+- Semua usia: Sinus paranasal lusen, kompleks ostiomeatal terbuka.
+
+**CT scan nasofaring dengan kontras** · 60 mnt · Poli
+- Semua usia: Nasofaring simetris, fossa Rosenmuller terbuka, tidak tampak massa.
+
+**CT urografi kontras** · 60 mnt · Poli
+- Semua usia: Sistem pelviokalises dan ureter normal, tidak tampak batu.
+
+**CT scan tulang temporal** · 60 mnt · Poli
+- Semua usia: Mastoid dan telinga tengah terpneumatisasi baik, tidak ada destruksi tulang.
+
 **CT angiografi toraks/aorta** · 90 mnt · Poli, IGD
 - Semua usia: Aorta normal, tidak ada diseksi; arteri pulmonalis tanpa emboli.
 
 **MRI kepala** · 240 mnt · Poli
 - Semua usia: Tidak tampak kelainan parenkim otak.
+
+**MRI lumbosakral** · 240 mnt · Poli
+- Semua usia: Alignment baik, diskus intervertebralis normal, tidak ada penekanan radiks.
+
+**MRI sendi** · 240 mnt · Poli
+- Semua usia: Kartilago, meniskus, dan ligamen dalam batas normal.
 
 **Mamografi** · 60 mnt · Poli
 - Dewasa: BI-RADS 1.
@@ -494,12 +638,47 @@ Dibuat otomatis dari `data/katalog/penunjang.json` dengan `node tools/katalog/do
 **Kolonoskopi** · 180 mnt · Poli
 - Semua usia: Mukosa kolon normal.
 
+**Anoskopi** · 15 mnt · Poli
+- Semua usia: Mukosa anus dan rektum distal normal, tidak tampak benjolan vaskular.
+
 **EEG** · 120 mnt · Poli
 - Semua usia: Gelombang dasar normal, tidak ada gelombang epileptiform.
 
 **Tonometri** · 10 mnt · Poli, IGD
 - Semua usia: TIO 15 mmHg kanan dan kiri.
 - Rujukan: 10–21 mmHg
+
+**Slit lamp (konsul mata)** · 30 mnt · Poli
+- Semua usia: Segmen anterior normal kedua mata.
+- Rujukan: Normal
+
+**Gonioskopi (konsul mata)** · 30 mnt · Poli
+- Semua usia: Sudut bilik mata terbuka kedua mata.
+- Rujukan: Sudut terbuka
+
+**Uji fluoresein** · 10 mnt · Puskesmas, Poli, IGD
+- Semua usia: Tidak ada defek epitel kornea.
+- Rujukan: Negatif
+
+**Swab dan Gram konjungtiva** · 60 mnt · Poli
+- Semua usia: Tidak ditemukan kuman; sel radang tidak ada.
+- Rujukan: Tidak ada kuman
+
+**Schirmer I dan TBUT** · 15 mnt · Poli
+- Semua usia: Schirmer I 15 mm/5 menit; TBUT 12 detik.
+- Rujukan: Schirmer I ≥ 10 mm/5 menit; TBUT ≥ 10 detik
+
+**Uji rose bengal** · 10 mnt · Poli
+- Semua usia: Negatif.
+- Rujukan: Negatif
+
+**Tes fenilefrin 10%** · 15 mnt · Poli
+- Semua usia: Tidak ada injeksi yang perlu diuji.
+- Rujukan: Injeksi hilang: episkleritis; menetap: skleritis
+
+**USG mata** · 30 mnt · Poli
+- Semua usia: Segmen posterior normal.
+- Rujukan: Normal
 
 **Funduskopi (konsul mata)** · 60 mnt · Poli
 - Semua usia: Retina dan papil normal, tidak ada retinopati.
@@ -509,6 +688,10 @@ Dibuat otomatis dari `data/katalog/penunjang.json` dengan `node tools/katalog/do
 - Anak: Ambang dengar normal kedua telinga.
 - Bayi: OAE pass kedua telinga.
 - Rujukan: < 25 dB
+
+**OAE (otoacoustic emission)** · 30 mnt · Poli
+- Semua usia: OAE pass kedua telinga.
+- Rujukan: Pass
 
 **ENMG** · 120 mnt · Poli
 - Semua usia: Konduksi saraf motorik dan sensorik normal.
