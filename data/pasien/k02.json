@@ -1,9 +1,19 @@
 {
  "id": "k02",
+ "format": 2,
  "setting": "poli",
  "akut": false,
  "keterangan": "Klinik kantor dengan laboratorium dasar dan EKG; USG Doppler, USG karotis, dan seromarker harus dirujuk.",
- "identitas": "Tn. B, 47 tahun, pegawai swasta",
+ "laporanAwal": {
+  "sumber": "Pendaftaran poli",
+  "teks": "Laki-laki 47 tahun, pegawai swasta, saat sedang melakukan kesehatan rutin di klinik kantor didapat tekanan darah tinggi. Pasien kemudian dianjurkan untuk melakukan pemeriksaan lebih lanjut mengenai kondisinya."
+ },
+ "identitas": {
+  "nama": "Tn. B",
+  "umur": 47,
+  "jk": "L",
+  "pekerjaan": "Pegawai swasta"
+ },
  "keluhan": "Tekanan darah tinggi saat cek kesehatan rutin",
  "pembuka": "Dok, waktu cek kesehatan di kantor katanya tensi saya tinggi. Saya disuruh periksa lebih lanjut.",
  "vitalAwal": {
@@ -13,267 +23,220 @@
   "suhu": 36.6,
   "spo2": 98
  },
- "anamnesis": [
-  {
-   "id": "a-kepala",
-   "label": "Nyeri kepala",
-   "aksi": "Tanyakan nyeri kepala, tengkuk",
-   "grup": "Keluhan",
-   "tanya": "Ada sakit kepala, tengkuk, atau leher?",
+ "anamnesis": {
+  "nr-sakitkepala": {
    "jawab": "Ada, Dok. Sakit kepala sampai ke bahu, sudah 3 bulan ini.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-ciri",
-   "label": "Ciri nyeri",
-   "aksi": "Tanyakan pola nyeri kepala",
-   "grup": "Keluhan",
-   "tanya": "Seberapa sering, berapa lama, dan seperti apa nyerinya? Ada mual, silau, atau terganggu suara?",
+  "ku-kualitas": {
    "jawab": "Seminggu 1–2 kali, sekitar 1 jam. Kayak diikat di kedua sisi. Tidak mual, tidak silau, tidak terganggu suara. Tetap bisa kerja.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-makan",
-   "label": "Pola makan",
-   "aksi": "Tanyakan pola makan",
-   "grup": "Gaya hidup",
-   "tanya": "Biasanya makan apa? Suka asin?",
+  "kb-makan": {
    "jawab": "Sering fast food di kantor, Dok. Suka yang asin dan gurih.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-olahraga",
-   "label": "Olahraga",
-   "aksi": "Tanyakan aktivitas fisik",
-   "grup": "Gaya hidup",
-   "tanya": "Olahraga rutin?",
+  "kb-olahraga": {
    "jawab": "Jarang sekali. Ke kantor nyetir sendiri, kerja duduk terus.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-bb",
-   "label": "Berat badan",
-   "aksi": "Tanyakan riwayat berat badan",
-   "grup": "Gaya hidup",
-   "tanya": "Berat badan naik belakangan ini?",
+  "um-bb": {
    "jawab": "Naik sekitar 5 kilo dalam 2 tahun, perut makin buncit.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-rpk",
-   "label": "RPK",
-   "aksi": "Tanyakan penyakit keluarga",
-   "grup": "Riwayat keluarga",
-   "tanya": "Ada keluarga dengan darah tinggi, jantung, stroke, gula, atau kolesterol?",
+  "rpk-ht": {
    "jawab": "Ayah saya darah tinggi, sakit jantung, dan kencing manis. Meninggal karena stroke umur 62. Kakek juga darah tinggi.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-metab",
-   "label": "Gula, kolesterol",
-   "aksi": "Tanyakan gula dan kolesterol",
-   "grup": "Riwayat penyakit dahulu",
-   "tanya": "Pernah diperiksa gula darah atau kolesterol?",
+  "rpk-jantung": {
+   "jawab": "Ayah saya darah tinggi, sakit jantung, dan kencing manis. Meninggal karena stroke umur 62. Kakek juga darah tinggi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  "rpk-dm": {
+   "jawab": "Ayah saya darah tinggi, sakit jantung, dan kencing manis. Meninggal karena stroke umur 62. Kakek juga darah tinggi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  "rpd-dm": {
    "jawab": "Belum pernah, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
    ]
   },
-  {
-   "id": "a-organ",
-   "label": "Keluhan organ",
-   "aksi": "Tanyakan keluhan organ target",
-   "grup": "Riwayat penyakit dahulu",
-   "tanya": "Pernah nyeri dada, sesak, kaki bengkak, pandangan buram, lemah separuh badan, atau kencing berbusa?",
+  "rpd-kolesterol": {
+   "jawab": "Belum pernah, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5"
+   ]
+  },
+  "kv-nyeridada": {
    "jawab": "Tidak pernah, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
    ]
   },
-  {
-   "id": "a-rokok",
-   "label": "Merokok",
-   "aksi": "Tanyakan merokok",
-   "grup": "Faktor risiko",
-   "tanya": "Merokok? Berapa banyak, sejak kapan?",
+  "kv-sesakaktivitas": {
+   "jawab": "Tidak pernah, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c6"
+   ]
+  },
+  "kb-rokok": {
    "jawab": "Iya, sebungkus sehari sejak umur 20.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
    ]
   },
-  {
-   "id": "a-alkohol",
-   "label": "Alkohol",
-   "aksi": "Tanyakan alkohol",
-   "grup": "Faktor risiko",
-   "tanya": "Minum alkohol?",
+  "kb-alkohol": {
    "jawab": "Kadang kalau acara kantor, jarang.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
    ]
   },
-  {
-   "id": "a-ereksi",
-   "label": "Fungsi seksual",
-   "aksi": "Tanyakan disfungsi ereksi",
-   "grup": "Faktor risiko",
-   "tanya": "Ada gangguan ereksi?",
+  "gu-ereksi": {
    "jawab": "Tidak ada, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
    ]
   },
-  {
-   "id": "a-rpd",
-   "label": "Penyakit dahulu",
-   "aksi": "Tanyakan ginjal, TB, keganasan",
-   "grup": "Riwayat penyakit dahulu",
-   "tanya": "Pernah sakit ginjal, TB, atau penyakit kronik lain?",
+  "rpd-ginjal": {
    "jawab": "Tidak pernah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c8"
    ]
   },
-  {
-   "id": "a-obat",
-   "label": "Obat rutin",
-   "aksi": "Tanyakan obat dan penyakit penyerta",
-   "grup": "Riwayat penyakit dahulu",
-   "tanya": "Minum obat rutin, misalnya steroid? Ada sakit tiroid atau liver?",
+  "rpd-tb": {
+   "jawab": "Tidak pernah.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c8"
+   ]
+  },
+  "ob-rutin": {
    "jawab": "Tidak ada obat rutin. Tiroid dan liver tidak pernah sakit.",
    "kunci": true,
    "segmen": [
     "anamnesis/c9"
    ]
   },
-  {
-   "id": "a-sosial",
-   "label": "Pekerjaan, keluarga",
-   "aksi": "Tanyakan pekerjaan dan keluarga",
-   "grup": "Sosial",
-   "tanya": "Bagaimana pekerjaan dan keluarga? Ada stres?",
+  "so-pekerjaan": {
    "jawab": "Kerja kantoran, kadang stres target. Istri 40 tahun, anak tiga (4, 10, 13 tahun). Akhir pekan suka makan-makan sama keluarga.",
    "kunci": true,
    "segmen": [
     "anamnesis/c10"
    ]
   },
-  {
-   "id": "a-bpjs",
-   "label": "Pembiayaan",
-   "aksi": "Tanyakan pembiayaan",
-   "grup": "Sosial",
-   "tanya": "Pakai BPJS atau asuransi?",
+  "so-tinggal": {
+   "jawab": "Kerja kantoran, kadang stres target. Istri 40 tahun, anak tiga (4, 10, 13 tahun). Akhir pekan suka makan-makan sama keluarga.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c10"
+   ]
+  },
+  "so-biaya": {
    "jawab": "BPJS dari kantor, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c10"
    ]
   },
-  {
-   "id": "a-harapan",
-   "label": "Kekhawatiran",
-   "aksi": "Tanyakan kekhawatiran",
-   "grup": "Sosial",
-   "tanya": "Apa yang paling Bapak khawatirkan?",
-   "jawab": "Takut kena stroke seperti ayah, Dok.",
-   "kunci": false
+  "ps-harapan": {
+   "jawab": "Takut kena stroke seperti ayah, Dok."
   },
-  {
-   "id": "a-demam",
-   "label": "Demam",
-   "aksi": "Tanyakan demam",
-   "grup": "Keluhan",
-   "tanya": "Ada demam?",
-   "jawab": "Tidak.",
-   "kunci": false
+  "um-demam": {
+   "jawab": "Tidak."
   },
-  {
-   "id": "a-mimisan",
-   "label": "Mimisan",
-   "aksi": "Tanyakan mimisan",
-   "grup": "Keluhan",
-   "tanya": "Pernah mimisan?",
-   "jawab": "Tidak pernah.",
-   "kunci": false
+  "th-mimisan": {
+   "jawab": "Tidak pernah."
   },
-  {
-   "id": "a-tidur",
-   "label": "Tidur",
-   "aksi": "Tanyakan pola tidur",
-   "grup": "Gaya hidup",
-   "tanya": "Tidurnya cukup? Mendengkur?",
-   "jawab": "Tidur sekitar 6 jam. Kata istri tidak mendengkur.",
-   "kunci": false
+  "um-tidur": {
+   "jawab": "Tidur sekitar 6 jam. Kata istri tidak mendengkur."
   }
- ],
- "pf": [
-  {
-   "id": "f-ttv",
-   "label": "Tanda vital",
-   "aksi": "Ukur tanda vital",
-   "grup": "Umum",
-   "nama": "Keadaan umum dan tanda vital",
-   "temuan": "Tampak sehat, kompos mentis. TD 150/95 mmHg (lengan kanan dan kiri sama), nadi 80 x/menit, napas 16 x/menit, suhu 36,6 °C, SpO2 98%.",
+ },
+ "pf": {
+  "ttv-td": {
    "kunci": true,
    "segmen": [
     "pf/c1"
    ]
   },
-  {
-   "id": "f-antro",
-   "label": "Antropometri",
-   "aksi": "Ukur BB, TB, LP",
-   "grup": "Umum",
-   "nama": "Antropometri",
+  "ttv-nadi": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-napas": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-suhu": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-spo2": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "an-bbtb": {
    "temuan": "BB 70 kg, TB 168 cm, IMT 24,8 kg/m². Lingkar perut 92 cm.",
    "kunci": true,
    "segmen": [
     "pf/c2"
    ]
   },
-  {
-   "id": "f-jantung",
-   "label": "Jantung",
-   "aksi": "Periksa jantung",
-   "grup": "Toraks",
-   "nama": "Pemeriksaan jantung",
+  "an-lp": {
+   "temuan": "BB 70 kg, TB 168 cm, IMT 24,8 kg/m². Lingkar perut 92 cm.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  "jt-auskultasi": {
    "temuan": "Iktus kordis di ICS V linea midklavikularis kiri, tidak kuat angkat. BJ I–II reguler, tidak ada murmur atau gallop.",
    "kunci": true,
    "segmen": [
     "pf/c3"
    ]
   },
-  {
-   "id": "f-tiroid",
-   "label": "Tiroid",
-   "aksi": "Palpasi tiroid",
-   "grup": "Leher",
-   "nama": "Tiroid",
+  "lh-tiroid": {
    "temuan": "Tidak membesar, tidak ada nodul.",
    "kunci": true,
    "segmen": [
@@ -281,833 +244,434 @@
     "pf/c7"
    ]
   },
-  {
-   "id": "f-neuro",
-   "label": "Neurologis",
-   "aksi": "Periksa neurologis",
-   "grup": "Neurologis",
-   "nama": "Status neurologis",
+  "nr-motorik": {
    "temuan": "GCS 15, tidak ada defisit fokal. Nyeri tekan otot perikranial dan tengkuk ringan.",
    "kunci": true,
    "segmen": [
     "pf/c4"
    ]
   },
-  {
-   "id": "f-eks",
-   "label": "Ekstremitas",
-   "aksi": "Periksa ekstremitas",
-   "grup": "Ekstremitas",
-   "nama": "Ekstremitas",
+  "ek-edema": {
    "temuan": "Tidak ada edema. Pulsasi perifer teraba kuat dan simetris.",
    "kunci": true,
    "segmen": [
     "pf/c5"
    ]
   },
-  {
-   "id": "f-bruit",
-   "label": "Bruit karotis",
-   "aksi": "Auskultasi karotis",
-   "grup": "Leher",
-   "nama": "Auskultasi arteri karotis",
+  "ek-nadi": {
+   "temuan": "Tidak ada edema. Pulsasi perifer teraba kuat dan simetris.",
+   "kunci": true,
+   "segmen": [
+    "pf/c5"
+   ]
+  },
+  "lh-bruit": {
    "temuan": "Tidak terdengar bruit.",
    "kunci": true,
    "segmen": [
     "pf/c6"
    ]
   },
-  {
-   "id": "f-sekunder",
-   "label": "Tanda sekunder",
-   "aksi": "Cari tanda penyebab sekunder",
-   "grup": "Umum",
-   "nama": "Tanda penyebab sekunder",
+  "kl-umum": {
    "temuan": "Tidak ada moon face, striae, ikterus, edema anasarka, atau xantoma.",
    "kunci": true,
    "segmen": [
     "pf/c7"
    ]
   },
-  {
-   "id": "f-paru",
-   "label": "Paru",
-   "aksi": "Auskultasi paru",
-   "grup": "Toraks",
-   "nama": "Pemeriksaan paru",
-   "temuan": "Vesikuler, tidak ada ronki atau mengi.",
-   "kunci": false
+  "pr-auskultasi": {
+   "temuan": "Vesikuler, tidak ada ronki atau mengi."
   },
-  {
-   "id": "f-abd",
-   "label": "Abdomen",
-   "aksi": "Periksa abdomen",
-   "grup": "Abdomen",
-   "nama": "Pemeriksaan abdomen",
-   "temuan": "Buncit, supel, tidak ada nyeri tekan, tidak ada bruit renal.",
-   "kunci": false
+  "ab-palpasi": {
+   "temuan": "Buncit, supel, tidak ada nyeri tekan, tidak ada bruit renal."
   },
-  {
-   "id": "f-fundus",
-   "label": "Funduskopi",
-   "aksi": "Periksa funduskopi",
-   "grup": "Mata",
-   "nama": "Funduskopi",
-   "temuan": "Tidak tampak retinopati hipertensi.",
-   "kunci": false
+  "mt-funduskopi": {
+   "temuan": "Tidak tampak retinopati hipertensi."
   }
- ],
- "pp": [
-  {
-   "id": "dpl",
-   "label": "DPL",
-   "aksi": "Pesan darah perifer lengkap",
-   "grup": "Lab",
-   "tes": "Darah perifer lengkap",
-   "tersedia": true,
-   "waktuMenit": 30,
+ },
+ "penunjang": {
+  "dpl": {
    "hasil": "Hb 15,1; Ht 45; leukosit 7.400; trombosit 265.000",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "lipid",
-   "label": "Profil lipid",
-   "aksi": "Pesan profil lipid",
-   "grup": "Lab",
-   "tes": "Profil lipid",
-   "tersedia": true,
-   "waktuMenit": 120,
+  "lipid": {
    "hasil": "TG 250; kolesterol total 228; LDL 148; HDL 38",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "gdp",
-   "label": "GDP",
-   "aksi": "Pesan gula darah puasa",
-   "grup": "Lab",
-   "tes": "Gula darah puasa",
-   "tersedia": true,
-   "waktuMenit": 30,
+  "gdp": {
    "hasil": "GDP 125",
    "kunci": true,
    "segmen": [
     "pp/c3"
    ]
   },
-  {
-   "id": "ttgo",
-   "label": "TTGO",
-   "aksi": "Pesan TTGO",
-   "grup": "Lab",
-   "tes": "Tes toleransi glukosa oral (2 jam)",
-   "tersedia": true,
-   "waktuMenit": 150,
+  "ttgo": {
    "hasil": "Glukosa 2 jam setelah beban 75 g: 132 mg/dL",
    "kunci": true,
    "segmen": [
     "pp/c3"
    ]
   },
-  {
-   "id": "a1c",
-   "label": "HbA1c",
-   "aksi": "Pesan HbA1c",
-   "grup": "Lab",
-   "tes": "HbA1c",
-   "tersedia": true,
-   "waktuMenit": 60,
+  "hba1c": {
    "hasil": "HbA1c 6,0%",
    "kunci": true,
    "segmen": [
     "pp/c3"
    ]
   },
-  {
-   "id": "hemo",
-   "label": "PT/aPTT",
-   "aksi": "Pesan PT/aPTT",
-   "grup": "Lab",
-   "tes": "Hemostasis (PT/aPTT)",
-   "tersedia": true,
-   "waktuMenit": 45,
+  "hemostasis": {
    "hasil": "PT 11,8 detik (kontrol 11,5); aPTT 31 detik (kontrol 30)",
    "kunci": true,
    "segmen": [
     "pp/c4"
    ]
   },
-  {
-   "id": "ginjal",
-   "label": "Ur/Cr",
-   "aksi": "Pesan ureum, kreatinin",
-   "grup": "Lab",
-   "tes": "Fungsi ginjal",
-   "tersedia": true,
-   "waktuMenit": 45,
+  "ginjal": {
    "hasil": "Ureum 26; kreatinin 0,9; eGFR 98",
    "kunci": true,
    "segmen": [
     "pp/c5"
    ]
   },
-  {
-   "id": "urin",
-   "label": "Urinalisis",
-   "aksi": "Pesan urinalisis",
-   "grup": "Lab",
-   "tes": "Urinalisis",
-   "tersedia": true,
-   "waktuMenit": 30,
+  "urinalisis": {
    "hasil": "Protein negatif, glukosa negatif, sedimen normal",
    "kunci": true,
    "segmen": [
     "pp/c5"
    ]
   },
-  {
-   "id": "elektrolit",
-   "label": "Elektrolit",
-   "aksi": "Pesan elektrolit",
-   "grup": "Lab",
-   "tes": "Elektrolit",
-   "tersedia": true,
-   "waktuMenit": 45,
+  "elektrolit": {
    "hasil": "Na 140; K 4,2; Cl 102",
    "kunci": true,
    "segmen": [
     "pp/c5"
    ]
   },
-  {
-   "id": "ekg",
-   "label": "EKG",
-   "aksi": "Pesan EKG",
-   "grup": "EKG",
-   "tes": "EKG 12 sadapan",
-   "tersedia": true,
-   "waktuMenit": 10,
+  "ekg": {
    "hasil": "Irama sinus 80 x/menit, normoaxis, tidak ada LVH, tidak ada tanda iskemia.",
    "kunci": true,
    "segmen": [
     "pp/c6"
    ]
   },
-  {
-   "id": "usgginjal",
-   "label": "USG Doppler",
-   "aksi": "Pesan USG Doppler ginjal",
-   "grup": "Pencitraan",
-   "tes": "USG Doppler abdomen (ginjal)",
-   "tersedia": false,
-   "waktuMenit": 60,
+  "usg-renal": {
    "hasil": "Ukuran dan aliran arteri renalis kedua ginjal normal.",
    "kunci": true,
    "segmen": [
     "pp/c7"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "usgkarotis",
-   "label": "USG karotis",
-   "aksi": "Pesan USG karotis",
-   "grup": "Pencitraan",
-   "tes": "USG karotis",
-   "tersedia": false,
-   "waktuMenit": 60,
+  "usg-karotis": {
    "hasil": "Ketebalan intima-media normal, tidak ada plak.",
    "kunci": true,
    "segmen": [
     "pp/c7"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "seromarker",
-   "label": "Lp(a), Apo B",
-   "aksi": "Pesan Lp(a) dan Apo B",
-   "grup": "Lab",
-   "tes": "Lipoprotein(a) dan Apo B",
-   "tersedia": false,
-   "waktuMenit": 120,
+  "lpa": {
    "hasil": "Lp(a) 28 mg/dL; Apo B 118 mg/dL",
    "kunci": true,
    "segmen": [
     "pp/c8"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "ct",
-   "label": "CT kepala",
-   "aksi": "Pesan CT kepala",
-   "grup": "Pencitraan",
-   "tes": "CT scan kepala",
-   "tersedia": false,
-   "waktuMenit": 60,
+  "ct-kepala": {
    "hasil": "Tidak tampak kelainan.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Nyeri kepala tipe tegang tanpa tanda bahaya atau defisit neurologis."
+   "tersedia": false
   },
-  {
-   "id": "cxr",
-   "label": "Foto toraks",
-   "aksi": "Pesan foto toraks",
-   "grup": "Pencitraan",
-   "tes": "Foto toraks",
-   "tersedia": true,
-   "waktuMenit": 30,
-   "hasil": "CTR < 50%, paru normal.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tidak ada keluhan jantung-paru; bukan pemeriksaan wajib di slide."
+  "cxr": {
+   "hasil": "CTR < 50%, paru normal."
   },
-  {
-   "id": "asamurat",
-   "label": "Asam urat",
-   "aksi": "Pesan asam urat",
-   "grup": "Lab",
-   "tes": "Asam urat",
-   "tersedia": true,
-   "waktuMenit": 30,
-   "hasil": "Asam urat 6,2 mg/dL",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tidak ada keluhan sendi; tidak diminta slide."
+  "asamurat": {
+   "hasil": "Asam urat 6,2 mg/dL"
+  },
+  "gds": {
+   "hasil": "GDS 142 mg/dL"
+  },
+  "hb-poct": {
+   "hasil": "Hb 15,1 g/dL"
   }
- ],
- "tindakan": [
-  {
-   "id": "ukurulang",
-   "label": "Ukur ulang",
-   "aksi": "Jadwalkan ukur ulang TD",
-   "nama": "Ukur ulang TD pada kunjungan kedua dalam 1 bulan",
-   "grup": "monitoring",
+ },
+ "tindakan": {
+  "ev-td-ulang": {
    "nilai": "benar",
    "alasan": "Hipertensi baru tegak setelah minimal 2 kali pemeriksaan dalam 1 bulan (slide).",
-   "dosisOpsi": [],
    "respons": "Kunjungan ulang dijadwalkan; TD kedua 148/94 mmHg.",
    "segmen": [
     "diagnosis/c6"
    ]
   },
-  {
-   "id": "framingham",
-   "label": "Risiko KV",
-   "aksi": "Hitung risiko KV",
-   "nama": "Hitung risiko kardiovaskular (skor Framingham)",
-   "grup": "monitoring",
+  "ev-skor-kv": {
    "nilai": "benar",
    "alasan": "Risiko kardiovaskular dihitung untuk menentukan target terapi (slide).",
-   "dosisOpsi": [],
    "respons": "Risiko 10 tahun termasuk sedang.",
    "segmen": [
     "tatalaksana/c3"
    ]
   },
-  {
-   "id": "capto",
-   "label": "Captopril",
-   "aksi": "Resepkan captopril",
-   "nama": "Captopril",
-   "grup": "obat",
+  "kaptopril": {
    "nilai": "benar",
    "alasan": "Antihipertensi pada kunci slide: captopril 2 x 6,25 mg; efek samping batuk, angioedema.",
-   "dosisOpsi": [
-    {
-     "teks": "captopril 2 x 6,25 mg",
-     "benar": true,
-     "label": "2 x 6,25 mg"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "2 x 50 mg",
-     "alasan": "Dosis awal slide 2 x 6,25 mg; 2 x 50 mg terlalu tinggi untuk awal terapi.",
-     "jebakan": "dosis"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "1 x 6,25 mg",
-     "alasan": "Captopril kerja pendek; sekali sehari tidak menjaga TD 24 jam.",
-     "jebakan": "frekuensi"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "6,25 mg sublingual",
-     "alasan": "Captopril SL untuk menurunkan TD cepat tidak dianjurkan pada hipertensi derajat 1 tanpa kegawatan.",
-     "jebakan": "rute"
-    }
-   ],
-   "waktu": {
-    "setelah": [
-     "ukurulang"
-    ],
-    "alasan": "Diagnosis hipertensi butuh minimal 2 kali pengukuran dalam 1 bulan (slide); obat dimulai setelah hipertensi tegak."
-   },
+   "dosis": "2 x 6,25 mg",
    "respons": "Resep dibuat.",
    "segmen": [
     "tatalaksana/c1"
-   ]
+   ],
+   "waktu": {
+    "setelah": [
+     "ev-td-ulang"
+    ],
+    "alasan": "Diagnosis hipertensi butuh minimal 2 kali pengukuran dalam 1 bulan (slide); obat dimulai setelah hipertensi tegak."
+   }
   },
-  {
-   "id": "simva",
-   "label": "Simvastatin",
-   "aksi": "Resepkan simvastatin",
-   "nama": "Simvastatin",
-   "grup": "obat",
+  "simvastatin": {
    "nilai": "benar",
    "alasan": "Dislipidemia: simvastatin 1 x 20 mg (slide); efek samping miopati, kenaikan transaminase.",
-   "dosisOpsi": [
-    {
-     "teks": "simvastatin 1 x 20 mg",
-     "benar": true,
-     "label": "1 x 20 mg"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "1 x 80 mg",
-     "alasan": "80 mg berisiko miopati; slide 1 x 20 mg (intensitas sedang).",
-     "jebakan": "dosis"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "3 x 20 mg",
-     "alasan": "Statin diberikan sekali sehari (malam).",
-     "jebakan": "frekuensi"
-    }
-   ],
+   "dosis": "1 x 20 mg",
    "respons": "Resep dibuat.",
    "segmen": [
     "tatalaksana/c2"
    ]
   },
-  {
-   "id": "ibu",
-   "label": "Ibuprofen",
-   "aksi": "Resepkan ibuprofen",
-   "nama": "Ibuprofen",
-   "grup": "obat",
+  "ibuprofen": {
    "nilai": "benar",
    "alasan": "Nyeri kepala tipe tegang episodik: ibuprofen 200–400 mg bila nyeri (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "ibuprofen 200–400 mg prn",
-     "benar": true,
-     "label": "200–400 mg bila nyeri"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "3 x 800 mg rutin",
-     "alasan": "Dosis rutin harian tinggi menambah risiko lambung, ginjal, dan menaikkan TD; slide: bila nyeri.",
-     "jebakan": "harian-perkali"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "400 mg tiap 2 jam",
-     "alasan": "Tiap 2 jam melampaui dosis harian aman.",
-     "jebakan": "frekuensi"
-    }
-   ],
+   "dosis": "200–400 mg prn",
    "respons": "Resep dibuat.",
    "segmen": [
     "tatalaksana/c4"
    ]
   },
-  {
-   "id": "diet",
-   "label": "Diet",
-   "aksi": "Atur diet",
-   "nama": "Diet hipertensi dan dislipidemia, turunkan BB",
-   "grup": "prosedur",
+  "nf-rendahgaram": {
    "nilai": "benar",
    "alasan": "Diet rendah garam dan lemak jenuh serta turun BB (TD turun 5–10 mmHg/10 kg) (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien diberi contoh menu.",
    "segmen": [
     "pencegahan/c2"
    ]
   },
-  {
-   "id": "rokok",
-   "label": "Berhenti merokok",
-   "aksi": "Konseling berhenti merokok",
-   "nama": "Konseling berhenti merokok",
-   "grup": "prosedur",
+  "nf-rokok": {
    "nilai": "benar",
    "alasan": "Berhenti merokok termasuk pencegahan khusus (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien mau mencoba mengurangi.",
    "segmen": [
     "pencegahan/c2"
    ]
   },
-  {
-   "id": "aktivitas",
-   "label": "Aktivitas fisik",
-   "aksi": "Program aktivitas fisik",
-   "nama": "Aktivitas fisik 6 x 30 menit/minggu",
-   "grup": "prosedur",
+  "nf-aktivitas": {
    "nilai": "benar",
    "alasan": "Aktivitas fisik 6 x 30 menit/minggu (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien berencana jalan kaki pagi.",
    "segmen": [
     "pencegahan/c2"
    ]
   },
-  {
-   "id": "acearb",
-   "label": "Kombinasi RAAS",
-   "aksi": "Tambah candesartan",
-   "nama": "Captopril + candesartan (ACEi + ARB)",
-   "grup": "obat",
+  "candesartan": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "ACEi dan ARB sekaligus tidak dianjurkan: risiko hiperkalemia dan gangguan ginjal tanpa tambahan manfaat.",
-   "dosisOpsi": [],
    "respons": "Resep dibuat."
   },
-  {
-   "id": "furosemid",
-   "label": "Furosemid",
-   "aksi": "Resepkan furosemid",
-   "nama": "Furosemid 1 x 40 mg",
-   "grup": "obat",
+  "furosemid": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Diuretik loop bukan pilihan hipertensi tanpa edema atau gagal ginjal; bila diuretik dipakai, tiazid.",
-   "dosisOpsi": [],
    "respons": "Pasien jadi sering kencing."
   },
-  {
-   "id": "gemfibrozil",
-   "label": "Gemfibrozil",
-   "aksi": "Tambah gemfibrozil",
-   "nama": "Gemfibrozil 2 x 600 mg bersama simvastatin",
-   "grup": "obat",
+  "gemfibrozil": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Fibrat + statin (terutama gemfibrozil) meningkatkan risiko rabdomiolisis; TG 250 cukup dengan statin dan diet.",
-   "dosisOpsi": [],
    "respons": "Resep dibuat."
   },
-  {
-   "id": "amitrip",
-   "label": "Amitriptilin",
-   "aksi": "Resepkan amitriptilin",
-   "nama": "Amitriptilin 10–25 mg/hari",
-   "grup": "obat",
+  "amitriptilin": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Amitriptilin untuk TTH kronik (≥ 15 hari/bulan); nyeri pasien episodik 1–2x/minggu (slide).",
-   "dosisOpsi": [],
    "respons": "Pasien mengantuk di kantor."
   },
-  {
-   "id": "ergotamin",
-   "label": "Ergotamin",
-   "aksi": "Resepkan ergotamin",
-   "nama": "Ergotamin-kafein untuk nyeri kepala",
-   "grup": "obat",
+  "ergotamin": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Vasokonstriktor kuat; kontraindikasi pada hipertensi tidak terkontrol dan risiko kardiovaskular tinggi. Nyeri bukan migrain.",
-   "dosisOpsi": [],
    "respons": "Pasien berdebar dan TD naik."
   },
-  {
-   "id": "nifedipin",
-   "label": "Nifedipin SL",
-   "aksi": "Turunkan TD cepat",
-   "nama": "Nifedipin 10 mg sublingual",
-   "grup": "obat",
+  "nifedipin": {
    "nilai": "berbahaya",
-   "tipe": "usang",
    "alasan": "Penurunan TD mendadak dengan nifedipin SL sudah ditinggalkan: risiko hipotensi, iskemia otak dan jantung. TD 150/95 tanpa kegawatan.",
-   "dosisOpsi": [],
    "respons": "TD turun ke 105/65, pasien pusing."
   },
-  {
-   "id": "aspirin",
-   "label": "Aspirin",
-   "aksi": "Resepkan aspirin",
-   "nama": "Aspirin 1 x 80 mg pencegahan primer",
-   "grup": "obat",
+  "aspirin": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Belum ada penyakit kardiovaskular; aspirin tidak ada di kunci slide untuk kasus ini.",
-   "dosisOpsi": [],
    "respons": "Resep dibuat."
   },
-  {
-   "id": "neurotropik",
-   "label": "Vitamin saraf",
-   "aksi": "Resepkan vitamin B",
-   "nama": "Vitamin neurotropik untuk pegal tengkuk",
-   "grup": "obat",
+  "vitbkomp": {
    "nilai": "netral",
-   "tipe": "usang",
    "alasan": "Pegal tengkuk dianggap \"kurang vitamin saraf\" adalah mitos; tidak mengatasi TD atau nyeri kepala tegang.",
-   "dosisOpsi": [],
    "respons": "Resep dibuat."
   },
-  {
-   "id": "abpm",
-   "label": "ABPM",
-   "aksi": "Pasang ABPM 24 jam",
-   "nama": "Pemantauan TD ambulatori 24 jam",
-   "grup": "monitoring",
+  "ev-abpm": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Bermanfaat, tetapi tidak wajib; pengukuran ulang di klinik dalam 1 bulan sudah cukup menurut slide.",
-   "dosisOpsi": [],
    "respons": "Dijadwalkan."
-  },
-  {
-   "id": "gizi",
-   "label": "Konsul gizi",
-   "aksi": "Konsul ahli gizi",
-   "nama": "Konsultasi ke ahli gizi",
-   "grup": "rujukan",
-   "nilai": "netral",
-   "tipe": "berlebihan",
-   "alasan": "Boleh, tetapi diet hipertensi dan dislipidemia dapat diedukasikan langsung oleh dokter.",
-   "dosisOpsi": [],
-   "respons": "Jadwal konsultasi dibuat."
-  },
-  {
-   "id": "rujukspjp",
-   "label": "Rujuk SpJP",
-   "aksi": "Rujuk ke kardiolog",
-   "nama": "Rujuk ke spesialis jantung",
-   "grup": "rujukan",
-   "nilai": "salah",
-   "tipe": "berlebihan",
-   "alasan": "Hipertensi derajat 1 tanpa kerusakan organ target ditangani di layanan primer; rujuk bila resisten (langkah III).",
-   "dosisOpsi": [],
-   "respons": "Surat rujukan dibuat."
   }
- ],
- "diagnosis": {
-  "kerja": "Hipertensi grade I, dislipidemia, GDPT, tension type headache, overweight",
-  "sinonim": [
-   "Hipertensi grade I",
-   "Hipertensi grade 1",
-   "Hipertensi derajat 1",
-   "Hipertensi stage 1",
-   "Hipertensi esensial grade I",
-   "Hipertensi grade I dengan dislipidemia"
-  ],
-  "dd": [],
-  "pengecoh": [
-   {
-    "teks": "Hipertensi grade II, dislipidemia, GDPT, tension type headache, overweight",
-    "jenis": "derajat",
-    "alasan": "TD 150/95 masih di rentang grade I (140/90 – < 160/100)."
-   },
-   {
-    "teks": "Hipertensi urgensi",
-    "jenis": "derajat",
-    "alasan": "TD < 180/110 dan tanpa keluhan akut."
-   },
-   {
-    "teks": "Hipertensi grade I, dislipidemia, DM tipe 2, tension type headache, overweight",
-    "jenis": "derajat",
-    "alasan": "GDP 125 (< 126), HbA1c 6,0%, TTGO 2 jam 132: belum memenuhi DM."
-   },
-   {
-    "teks": "Hipertensi grade I, dislipidemia, GDPT, tension type headache, obesitas I",
-    "jenis": "derajat",
-    "alasan": "IMT 24,8: overweight (23–24,9), belum obes."
-   },
-   {
-    "teks": "Hipertensi grade I, dislipidemia, GDPT, migrain tanpa aura, overweight",
-    "jenis": "lookalike",
-    "alasan": "Nyeri bilateral seperti diikat, tidak memberat dengan aktivitas, tanpa mual, fotofobia, atau fonofobia: tipe tegang."
-   },
-   {
-    "teks": "Hipertensi, dislipidemia, GDPT, tension type headache kronik, overweight",
-    "jenis": "derajat",
-    "alasan": "Nyeri 1–2x/minggu, belum ≥ 15 hari/bulan."
-   },
-   {
-    "teks": "Hipertensi sekunder et causa penyakit ginjal",
-    "jenis": "lookalike",
-    "alasan": "Kreatinin 0,9, urinalisis normal, USG Doppler ginjal normal."
-   },
-   {
-    "teks": "Hipotiroidisme dengan dislipidemia sekunder",
-    "jenis": "lookalike",
-    "alasan": "Tiroid tidak membesar, nadi 80, tanpa keluhan hipotiroid; dislipidemia dijelaskan diet dan rokok."
-   },
-   {
-    "teks": "Penyakit jantung hipertensi",
-    "jenis": "komplikasi",
-    "alasan": "Iktus tidak bergeser, EKG tanpa LVH: belum ada kerusakan jantung."
-   },
-   {
-    "teks": "Nefropati hipertensi",
-    "jenis": "komplikasi",
-    "alasan": "Protein urin negatif dan eGFR 98."
-   },
-   {
-    "teks": "Penyakit jantung koroner",
-    "jenis": "komplikasi",
-    "alasan": "Tanpa nyeri dada dan EKG tanpa iskemia."
-   }
-  ],
-  "klasifikasi": {
-   "tanya": "Derajat hipertensi?",
-   "opsi": [
-    {
-     "teks": "Normal tinggi",
-     "benar": false,
-     "alasan": "TD 150/95 sudah ≥ 140/90."
-    },
-    {
-     "teks": "Grade I",
-     "benar": true
-    },
-    {
-     "teks": "Grade II",
-     "benar": false,
-     "alasan": "Grade II mulai 160/100."
-    },
-    {
-     "teks": "Grade III",
-     "benar": false,
-     "alasan": "Grade III ≥ 180/110."
-    }
-   ]
-  },
-  "segmen": [
-   "diagnosis/c1",
-   "diagnosis/c2",
-   "diagnosis/c3",
-   "diagnosis/c4",
-   "diagnosis/c5"
-  ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Edukasi keluarga dan skrining faktor risiko keluarga",
+ "konsul": {
+  "sp-gizi": {
+   "nilai": "netral",
+   "alasan": "Boleh, tetapi diet hipertensi dan dislipidemia dapat diedukasikan langsung oleh dokter."
+  },
+  "sp-kardio": {
+   "nilai": "salah",
+   "alasan": "Hipertensi derajat 1 tanpa kerusakan organ target ditangani di layanan primer; rujuk bila resisten (langkah III)."
+  }
+ },
+ "edukasi": {
+  "cegah-skrining": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Edukasi keluarga dan skrining faktor risiko keluarga"
+  },
+  "cegah-keluarga": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
    ]
   },
-  {
-   "id": "e2",
-   "teks": "Diet hipertensi dan dislipidemia, turunkan berat badan",
+  "gh-rendah-garam": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ],
+   "detail": "Diet hipertensi dan dislipidemia, turunkan berat badan"
+  },
+  "gh-rendah-lemak": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ]
   },
-  {
-   "id": "e3",
-   "teks": "Berhenti merokok",
+  "gh-berat-badan": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  "gh-rokok": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "detail": "Berhenti merokok"
   },
-  {
-   "id": "e4",
-   "teks": "Aktivitas fisik 6 x 30 menit per minggu",
+  "gh-olahraga": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
-   ]
+   ],
+   "detail": "Aktivitas fisik 6 x 30 menit per minggu"
   },
-  {
-   "id": "e5",
-   "teks": "Komplikasi hipertensi dan dislipidemia: jantung, ginjal, stroke, pembuluh darah",
+  "peny-komplikasi": {
    "kunci": true,
    "segmen": [
     "edukasi/c5"
-   ]
+   ],
+   "detail": "Komplikasi hipertensi dan dislipidemia: jantung, ginjal, stroke, pembuluh darah"
   },
-  {
-   "id": "e6",
-   "teks": "Obat darah tinggi cukup diminum bila pusing saja",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-obat-saat-gejala": {
+   "nilai": "salah",
    "alasan": "Antihipertensi diminum rutin; TD tinggi sering tanpa gejala dan tetap merusak organ."
   },
-  {
-   "id": "e7",
-   "teks": "Garam laut atau garam himalaya aman dipakai bebas",
-   "kunci": false,
-   "jenis": "mitos",
+  "m-garam-alami": {
+   "nilai": "salah",
    "alasan": "Semua garam mengandung natrium; asupan tetap dibatasi."
   },
-  {
-   "id": "e8",
-   "teks": "Durian dan tape aman dimakan sepuasnya",
-   "kunci": false,
-   "jenis": "mitos",
+  "m-manis-bebas": {
+   "nilai": "salah",
    "alasan": "Slide meminta menghindari makanan \"beralkohol\" seperti durian dan tape."
   },
-  {
-   "id": "e9",
-   "teks": "Jus mentimun bisa menggantikan obat darah tinggi",
-   "kunci": false,
-   "jenis": "mitos",
+  "m-jus-ajaib": {
+   "nilai": "salah",
    "alasan": "Tidak ada bukti menggantikan obat; boleh sebagai bagian diet sehat."
   }
- ],
- "disposisi": {
-  "benar": "kontrol",
-  "alasanOpsi": [
+ },
+ "diagnosis": {
+  "final": "hipertensi",
+  "dd": [],
+  "penyerta": [
    {
-    "teks": "Rawat jalan: modifikasi gaya hidup, obat, ukur ulang TD dan TTGO, kontrol berkala",
-    "benar": true,
-    "jenis": "tepat"
+    "id": "dislipidemia",
+    "alasan": "TG 250, LDL 148, HDL 38 (slide)."
    },
    {
-    "teks": "Tidak perlu kontrol karena tidak ada keluhan berat",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Hipertensi dan dislipidemia perlu pemantauan dan penyesuaian obat walau tanpa keluhan."
+    "id": "prediabetes",
+    "alasan": "GDP 125 (100–125) dengan TTGO 132 dan HbA1c 6,0%: GDPT."
    },
    {
-    "teks": "Cek tensi hanya bila pusing",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "TD tinggi sering tanpa gejala; kontrol harus terjadwal."
+    "id": "tth",
+    "alasan": "Nyeri kepala bilateral seperti diikat, 1–2 kali seminggu, tanpa mual atau fotofobia; nyeri tekan perikranial."
    },
    {
-    "teks": "Rawat inap untuk menurunkan tekanan darah",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Hipertensi grade I tanpa kerusakan organ ditangani rawat jalan."
-   },
-   {
-    "teks": "Rujuk ke spesialis jantung karena ayah meninggal stroke",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Riwayat keluarga menambah risiko, tetapi bukan indikasi rujuk; dikelola di layanan primer."
+    "id": "overweight",
+    "alasan": "IMT 24,8 kg/m² (Asia-Pasifik 23–24,9)."
    }
   ],
+  "pengecoh": {
+   "ht-urgensi": "TD < 180/110 dan tanpa keluhan akut.",
+   "dm2": "GDP 125 (< 126), HbA1c 6,0%, TTGO 2 jam 132: belum memenuhi DM.",
+   "obesitas": "IMT 24,8: overweight (23–24,9), belum obes.",
+   "migrain": "Nyeri bilateral seperti diikat, tidak memberat dengan aktivitas, tanpa mual, fotofobia, atau fonofobia: tipe tegang.",
+   "ht-sekunder": "Kreatinin 0,9, urinalisis normal, USG Doppler ginjal normal.",
+   "hipotiroid": "Tiroid tidak membesar, nadi 80, tanpa keluhan hipotiroid; dislipidemia dijelaskan diet dan rokok.",
+   "pjh": "Iktus tidak bergeser, EKG tanpa LVH: belum ada kerusakan jantung.",
+   "ckd": "Protein urin negatif dan eGFR 98.",
+   "pjk": "Tanpa nyeri dada dan EKG tanpa iskemia."
+  },
+  "klasifikasi": [
+   {
+    "tanya": "Derajat hipertensi?",
+    "opsi": [
+     {
+      "teks": "Normal tinggi",
+      "benar": false,
+      "alasan": "TD 150/95 sudah ≥ 140/90."
+     },
+     {
+      "teks": "Grade I",
+      "benar": true
+     },
+     {
+      "teks": "Grade II",
+      "benar": false,
+      "alasan": "Grade II mulai 160/100."
+     },
+     {
+      "teks": "Grade III",
+      "benar": false,
+      "alasan": "Grade III ≥ 180/110."
+     }
+    ]
+   }
+  ]
+ },
+ "disposisi": {
+  "benar": "pulang-kontrol",
   "penjelasan": {
    "pulang": "Pulang tanpa kontrol membuat diagnosis hipertensi (pengukuran ulang) dan respons obat tidak terpantau.",
-   "rawat": "Tidak ada kegawatan atau kerusakan organ target: rawat inap berlebihan.",
-   "rujuk": "Hipertensi grade I dan dislipidemia dikelola di layanan primer; rujuk bila resisten atau ada komplikasi."
+   "rawat-inap": "Tidak ada kegawatan atau kerusakan organ target: rawat inap berlebihan.",
+   "rujuk": "Hipertensi grade I dan dislipidemia dikelola di layanan primer; rujuk bila resisten atau ada komplikasi.",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
+ "targetWaktu": [],
  "catatan": [
   "Teks slide menulis captopril tunggal, sedangkan algoritma di gambar menganjurkan kombinasi dua obat sebagai terapi inisial."
  ]

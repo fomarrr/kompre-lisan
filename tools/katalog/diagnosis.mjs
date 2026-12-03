@@ -10,6 +10,8 @@ sap | Angina pektoris stabil | SAP; angina stabil; PJK stabil
 pjk | Penyakit jantung koroner kronik | CAD; penyakit jantung iskemik
 hipertensi | Hipertensi esensial | darah tinggi; HT
 ht-urgensi | Hipertensi urgensi | krisis hipertensi tanpa kerusakan organ
+ht-sekunder | Hipertensi sekunder | hipertensi renovaskular; hipertensi endokrin
+pjh | Penyakit jantung hipertensi | HHD; hypertensive heart disease
 ht-emergensi | Hipertensi emergensi | krisis hipertensi dengan kerusakan organ target
 gagal-jantung | Gagal jantung kronik | CHF; heart failure; dekompensasi kordis kronik
 gja | Gagal jantung akut / edema paru kardiogenik | ADHF; edema paru akut

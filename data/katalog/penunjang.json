@@ -547,6 +547,20 @@
   "rujukan": "Kolesterol total < 200; LDL < 100; HDL L > 40, P > 50; TG < 150 mg/dL"
  },
  {
+  "id": "lpa",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Lipoprotein(a) dan Apo B",
+  "waktuMenit": 1440,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Lp(a) 18 mg/dL; Apo B 85 mg/dL",
+  "rujukan": "Lp(a) < 30 mg/dL; Apo B < 100 mg/dL"
+ },
+ {
   "id": "pankreas",
   "grup": "Laboratorium",
   "sub": "Kimia klinik",
@@ -1351,6 +1365,34 @@
   },
   "normal": "Vena kompresibel, tidak ada trombus.",
   "rujukan": ""
+ },
+ {
+  "id": "usg-renal",
+  "grup": "Pencitraan",
+  "sub": "USG dan ekokardiografi",
+  "label": "USG Doppler arteri renalis",
+  "waktuMenit": 45,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Ukuran kedua ginjal normal; aliran arteri renalis kedua sisi normal.",
+  "rujukan": ""
+ },
+ {
+  "id": "usg-karotis",
+  "grup": "Pencitraan",
+  "sub": "USG dan ekokardiografi",
+  "label": "USG karotis",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Ketebalan intima-media normal, tidak ada plak.",
+  "rujukan": "IMT < 0,9 mm"
  },
  {
   "id": "usg-tiroid",

@@ -439,7 +439,10 @@
    "dosis": {
     "dewasa": [
      "3 x 400 mg",
-     "3 x 800 mg"
+     "3 x 800 mg",
+     "200–400 mg prn",
+     "3 x 800 mg rutin",
+     "400 mg tiap 2 jam"
     ],
     "anak": [
      "5–10 mg/kg/kali tiap 6–8 jam"
@@ -1457,7 +1460,11 @@
     "dewasa": [
      "2 x 12,5 mg",
      "3 x 25 mg",
-     "25 mg SL"
+     "25 mg SL",
+     "2 x 6,25 mg",
+     "2 x 50 mg",
+     "1 x 6,25 mg",
+     "6,25 mg sublingual"
     ],
     "anak": [
      "0,1–0,5 mg/kg/kali"
@@ -1894,7 +1901,9 @@
      "1 x 10 mg",
      "1 x 20 mg",
      "1 x 40 mg",
-     "3 x 10 mg"
+     "3 x 10 mg",
+     "1 x 80 mg",
+     "3 x 20 mg"
     ]
    }
   },
@@ -1909,6 +1918,19 @@
     "dewasa": [
      "1 x 160 mg",
      "1 x 300 mg"
+    ]
+   }
+  },
+  {
+   "id": "gemfibrozil",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Gemfibrozil",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 600 mg"
     ]
    }
   },
@@ -3090,6 +3112,19 @@
    }
   },
   {
+   "id": "ergotamin",
+   "golongan": "Antikonvulsan dan neurologi",
+   "nama": "Ergotamin-kafein",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 tablet (1 mg/100 mg) saat serangan, maks 6 tablet/hari"
+    ]
+   }
+  },
+  {
    "id": "betahistin",
    "golongan": "Antikonvulsan dan neurologi",
    "nama": "Betahistin",
@@ -4203,6 +4238,21 @@
    "id": "nf-hidrasi",
    "grup": "Nonfarmakologis",
    "nama": "Minum air putih cukup"
+  },
+  {
+   "id": "ev-td-ulang",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Ukur ulang TD pada kunjungan berikutnya"
+  },
+  {
+   "id": "ev-skor-kv",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Hitung skor risiko kardiovaskular (Framingham/SCORE)"
+  },
+  {
+   "id": "ev-abpm",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Pemantauan TD ambulatori 24 jam (ABPM)"
   }
  ]
 }

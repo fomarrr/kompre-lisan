@@ -165,6 +165,7 @@ warfarin | Warfarin | PO | 1 x 2 mg; 1 x 5 mg
 atorvastatin | Atorvastatin | PO | 1 x 20 mg; 1 x 40 mg; 1 x 80 mg
 simvastatin | Simvastatin | PO | 1 x 10 mg; 1 x 20 mg; 1 x 40 mg; 3 x 10 mg
 fenofibrat | Fenofibrat | PO | 1 x 160 mg; 1 x 300 mg
+gemfibrozil | Gemfibrozil | PO | 2 x 600 mg
 digoksin | Digoksin | PO, IV | 1 x 0,25 mg; 0,25–0,5 mg IV | 8–10 mcg/kg/hari
 amiodaron | Amiodaron | IV, PO | 150 mg IV dalam 10 menit; 300 mg IV bolus (henti jantung); 3 x 200 mg PO | 5 mg/kg IV
 adenosin | Adenosin | IV | 6 mg IV cepat lalu 12 mg | 0,1 mg/kg IV cepat
@@ -242,6 +243,7 @@ levetirasetam | Levetirasetam | PO, IV | 2 x 500 mg; 2 x 1.000 mg | 10–20 mg/k
 amitriptilin | Amitriptilin | PO | 1 x 12,5 mg malam; 1 x 25 mg malam
 gabapentin | Gabapentin | PO | 1 x 300 mg malam; 3 x 300 mg
 flunarizin | Flunarizin | PO | 1 x 5 mg malam; 1 x 10 mg malam
+ergotamin | Ergotamin-kafein | PO | 1 tablet (1 mg/100 mg) saat serangan, maks 6 tablet/hari
 betahistin | Betahistin | PO | 3 x 6 mg; 3 x 12 mg
 piridostigmin | Piridostigmin | PO | 3 x 60 mg
 == Psikiatri
@@ -349,6 +351,10 @@ nf-rokok | Konseling berhenti merokok
 nf-fisioterapi | Fisioterapi dada
 nf-elevasi | Elevasi tungkai
 nf-hidrasi | Minum air putih cukup
+== Evaluasi dan skrining
+ev-td-ulang | Ukur ulang TD pada kunjungan berikutnya
+ev-skor-kv | Hitung skor risiko kardiovaskular (Framingham/SCORE)
+ev-abpm | Pemantauan TD ambulatori 24 jam (ABPM)
 `;
 
 export default { stabilisasi: bangun(STABIL, "grup"), obat: bangun(OBAT, "golongan"), prosedur: bangun(PROSEDUR, "grup") };

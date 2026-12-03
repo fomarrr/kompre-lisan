@@ -1,1 +1,24 @@
-{}
+{
+ "ibuprofen": {
+  "dewasa": [
+   "200–400 mg prn",
+   "3 x 800 mg rutin",
+   "400 mg tiap 2 jam"
+  ]
+ },
+ "kaptopril": {
+  "dewasa": [
+   "2 x 6,25 mg",
+   "2 x 50 mg",
+   "1 x 6,25 mg",
+   "6,25 mg sublingual"
+  ]
+ },
+ "simvastatin": {
+  "dewasa": [
+   "1 x 20 mg",
+   "1 x 80 mg",
+   "3 x 20 mg"
+  ]
+ }
+}

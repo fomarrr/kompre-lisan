@@ -330,6 +330,13 @@
   "temuan": "Kaku kuduk negatif."
  },
  {
+  "id": "lh-bruit",
+  "grup": "Leher",
+  "label": "Bruit karotis",
+  "aksi": "Auskultasi bruit karotis",
+  "temuan": "Tidak terdengar bruit karotis."
+ },
+ {
   "id": "jt-inspeksi",
   "grup": "Jantung",
   "label": "Inspeksi-palpasi",

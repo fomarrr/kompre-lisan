@@ -65,6 +65,24 @@
   ]
  },
  {
+  "id": "ht-sekunder",
+  "grup": "Kardiovaskular",
+  "nama": "Hipertensi sekunder",
+  "sinonim": [
+   "hipertensi renovaskular",
+   "hipertensi endokrin"
+  ]
+ },
+ {
+  "id": "pjh",
+  "grup": "Kardiovaskular",
+  "nama": "Penyakit jantung hipertensi",
+  "sinonim": [
+   "HHD",
+   "hypertensive heart disease"
+  ]
+ },
+ {
   "id": "ht-emergensi",
   "grup": "Kardiovaskular",
   "nama": "Hipertensi emergensi",

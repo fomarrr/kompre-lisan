@@ -134,6 +134,7 @@ ps-tidur | Sulit tidur | Tanyakan sulit tidur atau terbangun dini | Tidak, Dok.
 ps-halusinasi | Halusinasi | Tanyakan mendengar suara atau melihat hal yang orang lain tidak lihat | Tidak, Dok.
 ps-bunuhdiri | Ide bunuh diri | Tanyakan pikiran menyakiti diri | Tidak, Dok.
 ps-stres | Stresor | Tanyakan masalah keluarga, pekerjaan, sekolah | Tidak ada masalah besar, Dok.
+ps-harapan | Kekhawatiran | Tanyakan kekhawatiran dan harapan pasien | Ingin tahu sakit saya apa dan bagaimana mengobatinya, Dok.
 == Obstetri-ginekologi
 og-haid | Riwayat haid | Tanyakan menarche, siklus, HPHT | Haid teratur tiap bulan, Dok. ;; Belum relevan. ;; Belum relevan.
 og-menopause | Menopause | Tanyakan sudah menopause | Belum, Dok. ;; Belum relevan. ;; Belum relevan.

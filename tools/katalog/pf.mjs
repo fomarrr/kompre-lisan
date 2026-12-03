@@ -48,6 +48,7 @@ lh-tiroid | Tiroid | Periksa tiroid | Tiroid tidak membesar, tidak ada nodul.
 lh-jvp | JVP | Ukur JVP | JVP 5−2 cmH2O. ;; JVP tidak meningkat. ;; JVP sulit dinilai, tidak tampak distensi vena leher.
 lh-trakea | Trakea | Periksa posisi trakea | Trakea di tengah.
 lh-kaku | Kaku kuduk | Periksa kaku kuduk | Kaku kuduk negatif.
+lh-bruit | Bruit karotis | Auskultasi bruit karotis | Tidak terdengar bruit karotis.
 == Jantung
 jt-inspeksi | Inspeksi-palpasi | Inspeksi dan palpasi prekordium | Iktus kordis tidak tampak, teraba di ICS V linea midklavikularis kiri, tidak ada thrill. ;; Iktus kordis teraba di ICS IV–V linea midklavikularis kiri, tidak ada thrill.
 jt-perkusi | Perkusi | Perkusi batas jantung | Batas jantung dalam batas normal.

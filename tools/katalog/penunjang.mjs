@@ -39,6 +39,7 @@ bilirubin | Bilirubin total/direk | 45 | oi | Bilirubin total 0,7 mg/dL; direk 0
 albumin | Albumin dan protein total | 45 | oi | Albumin 4,2 g/dL; protein total 7,0 g/dL. ;; Albumin 4,2 g/dL; protein total 6,8 g/dL. ;; Albumin 3,8 g/dL; protein total 6,0 g/dL. | Albumin 3,5–5,0 g/dL
 alp | Alkali fosfatase dan GGT | 45 | oi | ALP 80 U/L; GGT 25 U/L. ;; ALP 250 U/L (normal untuk anak); GGT 15 U/L. ;; ALP 300 U/L (normal untuk bayi); GGT 30 U/L. | ALP dewasa 40–130 U/L (anak lebih tinggi); GGT < 60 U/L
 lipid | Profil lipid | 60 | poi | L: Kolesterol total 170 mg/dL; LDL 100 mg/dL; HDL 48 mg/dL; TG 110 mg/dL // P: Kolesterol total 175 mg/dL; LDL 98 mg/dL; HDL 58 mg/dL; TG 100 mg/dL ;; Kolesterol total 150 mg/dL; LDL 90 mg/dL; HDL 55 mg/dL; TG 75 mg/dL ;; Kolesterol total 140 mg/dL; LDL 80 mg/dL; HDL 45 mg/dL; TG 90 mg/dL | Kolesterol total < 200; LDL < 100; HDL L > 40, P > 50; TG < 150 mg/dL
+lpa | Lipoprotein(a) dan Apo B | 1440 | o | Lp(a) 18 mg/dL; Apo B 85 mg/dL | Lp(a) < 30 mg/dL; Apo B < 100 mg/dL
 pankreas | Amilase dan lipase | 60 | oi | Amilase 60 U/L; lipase 40 U/L. | Amilase < 100; lipase < 60 U/L
 crp | CRP | 45 | oi | CRP 3 mg/L. | < 5 mg/L (kuantitatif)
 pct | Prokalsitonin | 60 | oi | Prokalsitonin 0,05 ng/mL. | < 0,5 ng/mL
@@ -101,6 +102,8 @@ usg-abd | USG abdomen | 30 | oi | Hepar, kandung empedu, pankreas, lien, ginjal,
 usg-obs | USG obstetri | 30 | oi | Pasien tidak sedang hamil; uterus dan adneksa normal. ;; Tidak relevan. ;; Tidak relevan. | –
 usg-fast | USG FAST | 10 | i | Tidak ada cairan bebas di hepatorenal, splenorenal, pelvis, dan perikardium. | –
 usg-doppler | USG Doppler vena tungkai | 30 | oi | Vena kompresibel, tidak ada trombus. | –
+usg-renal | USG Doppler arteri renalis | 45 | o | Ukuran kedua ginjal normal; aliran arteri renalis kedua sisi normal. | –
+usg-karotis | USG karotis | 30 | o | Ketebalan intima-media normal, tidak ada plak. | IMT < 0,9 mm
 usg-tiroid | USG tiroid | 30 | o | Tiroid ukuran normal, ekoparenkim homogen, tidak ada nodul. | –
 usg-mammae | USG mammae | 30 | o | Tidak tampak massa. ;; Tidak relevan. ;; Tidak relevan. | –
 eko | Ekokardiografi | 60 | oi | Dimensi ruang jantung normal, fungsi sistolik baik (EF 65%), tidak ada gangguan gerak dinding, katup normal. ;; Struktur dan fungsi jantung normal, tidak ada pirau. ;; Struktur dan fungsi jantung normal, tidak ada pirau. | EF ≥ 55%

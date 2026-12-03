@@ -852,6 +852,13 @@
   "jawab": "Tidak ada masalah besar, Dok."
  },
  {
+  "id": "ps-harapan",
+  "grup": "Psikiatri",
+  "label": "Kekhawatiran",
+  "aksi": "Tanyakan kekhawatiran dan harapan pasien",
+  "jawab": "Ingin tahu sakit saya apa dan bagaimana mengobatinya, Dok."
+ },
+ {
   "id": "og-haid",
   "grup": "Obstetri-ginekologi",
   "label": "Riwayat haid",
