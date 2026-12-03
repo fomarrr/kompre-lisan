@@ -1,9 +1,18 @@
 {
  "id": "k14",
+ "format": 2,
  "setting": "puskesmas",
  "akut": false,
  "keterangan": "Poli umum puskesmas; DPL dan eosinofil sekret hidung (Giemsa) tersedia; tes cukit kulit, IgE, dan PNIF di spesialis.",
- "identitas": "An. R, laki-laki, 8 tahun (diantar ibu)",
+ "laporanAwal": {
+  "sumber": "Pendaftaran puskesmas",
+  "teks": "Anak laki-laki usia 8 tahun datang dengan keluhan hidung tersumbat setiap pagi selama 1 tahun terakhir."
+ },
+ "identitas": {
+  "nama": "An. R",
+  "umur": 8,
+  "jk": "L"
+ },
  "keluhan": "Hidung tersumbat tiap pagi selama 1 tahun",
  "pembuka": "(Ibu) Dok, anak saya hidungnya mampet tiap pagi, sudah setahun ini.",
  "vitalAwal": {
@@ -13,49 +22,29 @@
   "suhu": 36.6,
   "spo2": 99
  },
- "anamnesis": [
-  {
-   "id": "a-hidung",
-   "label": "Keluhan hidung",
-   "aksi": "Tanyakan keluhan hidung",
-   "grup": "Hidung",
-   "tanya": "Selain mampet, ada pilek, gatal, bersin, penciuman berkurang, mimisan, nyeri wajah?",
+ "anamnesis": {
+  "th-pilek": {
    "jawab": "Bersin-bersin pagi, ingus bening encer, hidung gatal. Penciuman baik, tidak mimisan, tidak nyeri wajah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-telinga",
-   "label": "Telinga",
-   "aksi": "Tanyakan keluhan telinga",
-   "grup": "Telinga",
-   "tanya": "Ada keluar cairan, nyeri telinga, kurang dengar, berdenging, pusing berputar?",
+  "th-telinga": {
    "jawab": "Tidak ada, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-tenggorok",
-   "label": "Tenggorok",
-   "aksi": "Tanyakan keluhan tenggorok",
-   "grup": "Tenggorok",
-   "tanya": "Ada nyeri menelan, suara serak, lendir mengalir di tenggorok, sesak saat tidur?",
+  "th-tenggorok": {
    "jawab": "Kadang terasa lendir di tenggorok pagi hari. Tidak serak, tidak sesak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-opqrst",
-   "label": "Pola keluhan",
-   "aksi": "Tanyakan pola, pencetus, berat",
-   "grup": "Karakteristik",
-   "tanya": "Mampetnya berapa hari dalam seminggu? Dua sisi? Kambuh kalau kena apa? Mengganggu tidur atau sekolah?",
+  "ku-durasi": {
    "jawab": "Hampir tiap hari, sudah setahun, dua sisi. Kambuh kalau bersih-bersih kamar dan kena debu. Tidur dan sekolah tidak terganggu.",
    "kunci": true,
    "segmen": [
@@ -63,74 +52,89 @@
     "anamnesis/c7"
    ]
   },
-  {
-   "id": "a-skor",
-   "label": "Kuesioner",
-   "aksi": "Isi TNSS, NOSE, ESS",
-   "grup": "Skor",
-   "tanya": "Mari isi kuesioner TNSS, NOSE, dan ESS.",
+  "ai-pemicu": {
+   "jawab": "Hampir tiap hari, sudah setahun, dua sisi. Kambuh kalau bersih-bersih kamar dan kena debu. Tidur dan sekolah tidak terganggu.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4",
+    "anamnesis/c7"
+   ]
+  },
+  "th-skor": {
    "jawab": "TNSS 6 (tersumbat 2, bersin 2, gatal 1, rinorea 1). NOSE 25. ESS 2.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
    ]
   },
-  {
-   "id": "a-atopi",
-   "label": "Atopi",
-   "aksi": "Tanyakan riwayat atopi",
-   "grup": "Riwayat",
-   "tanya": "Ada alergi makanan, eksim, asma? Keluarga ada alergi?",
+  "ai-atopi": {
    "jawab": "Waktu kecil alergi telur, kulit gatal-gatal. Tidak pernah sesak atau mengi. Ibunya rinitis.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
    ]
   },
-  {
-   "id": "a-obat",
-   "label": "Obat",
-   "aksi": "Tanyakan obat semprot",
-   "grup": "Riwayat",
-   "tanya": "Pernah pakai obat semprot atau tetes hidung lama?",
+  "rpk-atopi": {
+   "jawab": "Waktu kecil alergi telur, kulit gatal-gatal. Tidak pernah sesak atau mengi. Ibunya rinitis.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c6"
+   ]
+  },
+  "ob-keluhan": {
    "jawab": "Belum pernah.",
    "kunci": true,
    "segmen": [
     "diagnosis/c2"
    ]
   },
-  {
-   "id": "a-rumah",
-   "label": "Lingkungan",
-   "aksi": "Tanyakan lingkungan rumah",
-   "grup": "Lingkungan",
-   "tanya": "Kamarnya seperti apa? Ada hewan peliharaan? Ada yang merokok?",
+  "so-lingkungan": {
    "jawab": "Kasur kapuk, karpet, banyak boneka. Tidak ada hewan. Ayah merokok di luar rumah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
    ]
   }
- ],
- "pf": [
-  {
-   "id": "f-ttv",
-   "label": "Tanda vital",
-   "aksi": "Ukur tanda vital",
-   "grup": "Umum",
-   "nama": "Tanda vital",
+ },
+ "pf": {
+  "ttv-td": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-nadi": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-napas": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-suhu": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-spo2": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "an-bbtb": {
    "temuan": "Dalam batas normal: nadi 86, napas 20, suhu 36,6 °C. BB 26 kg.",
    "kunci": true,
    "segmen": [
     "pf/c1"
    ]
   },
-  {
-   "id": "f-wajah",
-   "label": "Wajah",
-   "aksi": "Inspeksi wajah",
-   "grup": "Wajah",
-   "nama": "Wajah",
+  "kp-wajah": {
    "temuan": "Allergic shiner +, allergic salute +, nasal crease +; tidak ada facies adenoid.",
    "kunci": true,
    "segmen": [
@@ -142,48 +146,28 @@
     }
    ]
   },
-  {
-   "id": "f-sinus",
-   "label": "Palpasi sinus",
-   "aksi": "Palpasi sinus",
-   "grup": "Sinus",
-   "nama": "Nyeri tekan sinus",
+  "th-sinus": {
    "temuan": "Tidak ada nyeri tekan sinus maksila dan frontal.",
    "kunci": true,
    "segmen": [
     "pf/c3"
    ]
   },
-  {
-   "id": "f-rinoant",
-   "label": "Rinoskopi anterior",
-   "aksi": "Lakukan rinoskopi anterior",
-   "grup": "Hidung",
-   "nama": "Rinoskopi anterior",
+  "th-hidung": {
    "temuan": "Konka inferior hipertrofi, edema, mukosa pucat; konka media tidak terlihat; sekret encer jernih. Septum lurus, tidak ada polip.",
    "kunci": true,
    "segmen": [
     "pf/c4"
    ]
   },
-  {
-   "id": "f-rinopos",
-   "label": "Rinoskopi posterior",
-   "aksi": "Lakukan rinoskopi posterior",
-   "grup": "Tenggorok",
-   "nama": "Rinoskopi posterior",
+  "th-rinoposterior": {
    "temuan": "Adenoid tidak membesar.",
    "kunci": true,
    "segmen": [
     "pf/c5"
    ]
   },
-  {
-   "id": "f-mulut",
-   "label": "Rongga mulut",
-   "aksi": "Periksa rongga mulut",
-   "grup": "Tenggorok",
-   "nama": "Rongga mulut dan orofaring",
+  "th-faring": {
    "temuan": "Cobblestone di dinding faring, post nasal drip jernih, tidak ada geographic tongue atau infeksi gigi. Tonsil T1–T1.",
    "kunci": true,
    "segmen": [
@@ -195,528 +179,252 @@
     }
    ]
   },
-  {
-   "id": "f-infeksi",
-   "label": "Tanda infeksi",
-   "aksi": "Cari tanda infeksi",
-   "grup": "Umum",
-   "nama": "Demam dan sekret",
+  "ku-umum": {
    "temuan": "Afebris, tidak ada sekret mukopurulen.",
    "kunci": true,
    "segmen": [
     "pf/c7"
    ]
   },
-  {
-   "id": "f-telinga",
-   "label": "Otoskopi",
-   "aksi": "Lakukan otoskopi",
-   "grup": "Telinga",
-   "nama": "Otoskopi",
+  "th-telinga": {
    "temuan": "Membran timpani kedua telinga intak, refleks cahaya positif.",
-   "kunci": false,
-   "segmen": [],
    "gambar": [
     {
      "src": "img/k14/p222.jpg"
     }
    ]
   }
- ],
- "pp": [
-  {
-   "id": "eos",
-   "label": "Eosinofil",
-   "aksi": "Pesan eosinofil darah dan sekret",
-   "grup": "Lab",
-   "tes": "Hitung jenis dan eosinofil sekret hidung (Giemsa)",
-   "tersedia": true,
-   "waktuMenit": 60,
+ },
+ "penunjang": {
+  "hitjenis": {
    "hasil": "Eosinofil darah 8%; eosinofil sekret hidung banyak",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "ige",
-   "label": "IgE",
-   "aksi": "Pesan IgE total",
-   "grup": "Lab",
-   "tes": "IgE total",
-   "tersedia": false,
-   "waktuMenit": 1440,
+  "ige": {
    "hasil": "IgE total 380 IU/mL",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "spt",
-   "label": "Tes cukit kulit",
-   "aksi": "Pesan skin prick test",
-   "grup": "Lab",
-   "tes": "Skin prick test",
-   "tersedia": false,
-   "waktuMenit": 1440,
+  "skin-prick": {
    "hasil": "D. pteronyssinus +4, D. farinae +4, telur +; kontrol histamin +, kontrol negatif −; lainnya negatif",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "pnif",
-   "label": "PNIF",
-   "aksi": "Ukur peak nasal inspiratory flow",
-   "grup": "Fungsi",
-   "tes": "Peak nasal inspiratory flow",
-   "tersedia": false,
-   "waktuMenit": 30,
+  "pnif": {
    "hasil": "PNIF 60 L/menit (menurun)",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "sinus",
-   "label": "Foto sinus",
-   "aksi": "Pesan foto sinus",
-   "grup": "Pencitraan",
-   "tes": "Foto Waters",
-   "tersedia": false,
-   "waktuMenit": 1440,
+  "ro-kepala": {
    "hasil": "Sinus bersih.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tanpa gejala rinosinusitis."
+   "tersedia": false
   }
- ],
- "tindakan": [
-  {
-   "id": "hindari",
-   "label": "Hindari alergen",
-   "aksi": "Edukasi hindari alergen",
-   "nama": "Kendalikan tungau debu rumah",
-   "grup": "prosedur",
+ },
+ "tindakan": {
+  "nf-alergen": {
    "nilai": "benar",
    "alasan": "Hindari alergen (slide); tes kulit tungau debu +4.",
-   "dosisOpsi": [],
    "respons": "Ibu setuju mengganti kasur kapuk dan menjemur boneka.",
    "segmen": [
     "edukasi/c2"
    ]
   },
-  {
-   "id": "lora",
-   "label": "Loratadin",
-   "aksi": "Berikan loratadin",
-   "nama": "Loratadin sirup",
-   "grup": "obat",
+  "loratadin": {
    "nilai": "benar",
    "alasan": "Persisten ringan: loratadin (slide); anak 1 x 2,5 mg sirup.",
-   "dosisOpsi": [
-    {
-     "teks": "anak 1 x 2,5 mg sirup",
-     "benar": true,
-     "label": "Anak 1 x 2,5 mg sirup (1 mg/mL)"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "Dewasa 1 x 10 mg",
-     "alasan": "Dosis dewasa.",
-     "jebakan": "dewasa-anak"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "3 x 2,5 mg",
-     "alasan": "Diberikan sekali sehari, bukan tiga kali.",
-     "jebakan": "frekuensi"
-    }
-   ],
+   "dosis": "Anak 1 x 2,5 mg sirup (1 mg/mL)",
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c3"
    ]
   },
-  {
-   "id": "incs",
-   "label": "Steroid semprot",
-   "aksi": "Berikan fluticasone semprot",
-   "nama": "Fluticasone furoate intranasal",
-   "grup": "obat",
+  "flutikason-nasal": {
    "nilai": "benar",
    "alasan": "Persisten ringan dengan tersumbat dominan: INCS fluticasone furoate anak 1 x 1 puff (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "anak 1 x 1 puff",
-     "benar": true,
-     "label": "Anak 1 x 1 puff tiap lubang"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "Dewasa 1 x 2 puff",
-     "alasan": "Dosis dewasa.",
-     "jebakan": "dewasa-anak"
-    }
-   ],
+   "dosis": "1 x 1 puff",
    "respons": "Diajari cara semprot.",
    "segmen": [
     "tatalaksana/c3"
    ]
   },
-  {
-   "id": "cuci",
-   "label": "Cuci hidung",
-   "aksi": "Ajarkan cuci hidung",
-   "nama": "Cuci hidung NaCl 0,9% dengan spuit",
-   "grup": "prosedur",
+  "nacl-nasal": {
    "nilai": "benar",
    "alasan": "Cuci hidung NaCl 0,9% 1–2x/hari (slide).",
-   "dosisOpsi": [],
    "respons": "Ibu mempraktikkan: kepala menunduk-miring, napas lewat mulut.",
    "segmen": [
     "edukasi/c1"
    ]
   },
-  {
-   "id": "evaluasi",
-   "label": "Evaluasi TNSS",
-   "aksi": "Kontrol 2–4 minggu",
-   "nama": "Evaluasi 2–4 minggu dengan TNSS",
-   "grup": "monitoring",
+  "ev-kontrol": {
    "nilai": "benar",
    "alasan": "Evaluasi 2–4 minggu: membaik lanjut/step down, tidak membaik naikkan (slide).",
-   "dosisOpsi": [],
    "respons": "Jadwal kontrol dicatat.",
    "segmen": [
     "tatalaksana/c5"
    ]
   },
-  {
-   "id": "oksi",
-   "label": "Dekongestan lama",
-   "aksi": "Berikan oksimetazolin 1 bulan",
-   "nama": "Oksimetazolin semprot rutin 1 bulan",
-   "grup": "obat",
+  "dekongestan": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Dekongestan intranasal maksimal 2 minggu (slide); lebih lama rinitis medikamentosa.",
-   "dosisOpsi": [],
    "respons": "Hidung makin mampet."
   },
-  {
-   "id": "ctm",
-   "label": "CTM",
-   "aksi": "Berikan CTM",
-   "nama": "CTM 3 x 2 mg",
-   "grup": "obat",
+  "ctm": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Antihistamin generasi 1 sedatif dan mengganggu sekolah; loratadin dipilih.",
-   "dosisOpsi": [],
    "respons": "Anak mengantuk."
   },
-  {
-   "id": "montelukast",
-   "label": "Montelukast",
-   "aksi": "Berikan montelukast",
-   "nama": "Montelukast 1 x 4 mg kunyah",
-   "grup": "obat",
+  "montelukast": {
    "nilai": "netral",
-   "tipe": "segolongan",
    "alasan": "LTRA menggantikan antihistamin bila ada asma (slide); pasien tanpa asma.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "steroidoral",
-   "label": "Steroid oral",
-   "aksi": "Berikan metilprednisolon",
-   "nama": "Kortikosteroid oral 2 x 4 mg",
-   "grup": "obat",
+  "metilprednisolon": {
    "nilai": "salah",
-   "tipe": "waktu",
    "alasan": "Steroid oral hanya bila tetap tersumbat setelah step up dan evaluasi (slide), bukan langkah awal.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "depo",
-   "label": "Steroid depot",
-   "aksi": "Suntik steroid depot",
-   "nama": "Triamsinolon IM tiap bulan",
-   "grup": "obat",
+  "triamsinolon-im": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Steroid sistemik berulang pada anak menekan pertumbuhan dan adrenal.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "pseudo",
-   "label": "Pseudoefedrin",
-   "aksi": "Berikan pseudoefedrin dewasa",
-   "nama": "Pseudoefedrin 2 x 120 mg",
-   "grup": "obat",
+  "pseudoefedrin": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Dosis dewasa pada anak 8 tahun: takikardia, hipertensi, insomnia.",
-   "dosisOpsi": [],
    "respons": "Anak berdebar."
   },
-  {
-   "id": "antibiotik",
-   "label": "Antibiotik",
-   "aksi": "Berikan amoksisilin",
-   "nama": "Amoksisilin 7 hari",
-   "grup": "obat",
+  "amoksisilin": {
    "nilai": "salah",
-   "tipe": "berlebihan",
    "alasan": "Afebris, sekret jernih; tanpa infeksi bakteri.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "pantangtelur",
-   "label": "Pantang makanan",
-   "aksi": "Pantang semua protein hewani",
-   "nama": "Pantang telur, susu, ikan, ayam",
-   "grup": "prosedur",
-   "nilai": "salah",
-   "tipe": "usang",
-   "alasan": "Pencetus utama tungau debu; pantang luas mengganggu gizi. Telur + hanya dihindari bila terbukti bergejala.",
-   "dosisOpsi": [],
-   "respons": "Ibu bingung menyiapkan makanan."
-  },
-  {
-   "id": "imunoterapi",
-   "label": "Imunoterapi",
-   "aksi": "Mulai imunoterapi",
-   "nama": "Imunoterapi spesifik sublingual",
-   "grup": "obat",
+  "pr-imunoterapi": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Imunoterapi lewat rujukan bila gagal terapi (slide); belum dicoba terapi standar.",
-   "dosisOpsi": [],
    "respons": "Tidak tersedia."
   },
-  {
-   "id": "rujukoperasi",
-   "label": "Reduksi konka",
-   "aksi": "Rujuk operasi konka",
-   "nama": "Rujuk untuk reduksi konka sekarang",
-   "grup": "rujukan",
-   "nilai": "salah",
-   "tipe": "waktu",
-   "alasan": "Rujuk operasi bila persisten sedang-berat tidak membaik setelah step up (slide).",
-   "dosisOpsi": [],
-   "respons": "Ditunda."
-  },
-  {
-   "id": "o2",
-   "label": "Oksigen",
-   "aksi": "Berikan oksigen",
-   "nama": "Oksigen nasal kanul",
-   "grup": "oksigen",
+  "o2-nk": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "SpO2 99%, tidak sesak.",
-   "dosisOpsi": [],
    "respons": "Dipasang."
-  },
-  {
-   "id": "cuciair",
-   "label": "Cuci air sumur",
-   "aksi": "Cuci hidung air keran",
-   "nama": "Cuci hidung dengan air keran",
-   "grup": "prosedur",
-   "nilai": "salah",
-   "tipe": "usang",
-   "alasan": "Air keran tidak steril dan hipotonik: perih dan risiko infeksi; gunakan NaCl 0,9%.",
-   "dosisOpsi": [],
-   "respons": "Hidung perih."
   }
- ],
- "diagnosis": {
-  "kerja": "Rinitis alergi persisten ringan",
-  "sinonim": [
-   "Rinitis alergi",
-   "Rhinitis alergi persisten ringan",
-   "Allergic rhinitis",
-   "Rinitis alergi persisten ringan ec tungau debu rumah"
-  ],
-  "dd": [
-   {
-    "teks": "Rinitis vasomotor",
-    "alasan": "Sumbatan dua sisi tidak bergantian, ada atopi, eosinofil dan tes kulit positif."
-   },
-   {
-    "teks": "Rinitis medikamentosa",
-    "alasan": "Tidak pernah memakai obat semprot hidung."
-   },
-   {
-    "teks": "Rinosinusitis kronik",
-    "alasan": "Tanpa nyeri wajah atau gangguan penghidu, sekret jernih."
-   },
-   {
-    "teks": "Rinitis simpleks",
-    "alasan": "Keluhan 1 tahun tanpa demam, bukan infeksi akut."
-   },
-   {
-    "teks": "Deviasi septum",
-    "alasan": "Septum lurus."
-   },
-   {
-    "teks": "Hipertrofi adenoid",
-    "alasan": "Rinoskopi posterior adenoid tidak membesar."
-   }
-  ],
-  "pengecoh": [
-   {
-    "teks": "Rinitis difteri",
-    "jenis": "lookalike",
-    "alasan": "Tanpa demam, pseudomembran, atau krusta."
-   },
-   {
-    "teks": "Polip nasi",
-    "jenis": "lookalike",
-    "alasan": "Tidak tampak polip pada rinoskopi."
-   },
-   {
-    "teks": "Rinitis alergi intermiten",
-    "jenis": "derajat",
-    "alasan": "Gejala hampir tiap hari selama 1 tahun: persisten."
-   },
-   {
-    "teks": "Otitis media efusi",
-    "jenis": "komplikasi",
-    "alasan": "Membran timpani intak dengan refleks cahaya normal."
-   },
-   {
-    "teks": "Asma",
-    "jenis": "komplikasi",
-    "alasan": "Tidak pernah sesak atau mengi."
-   }
-  ],
-  "klasifikasi": {
-   "tanya": "Klasifikasi rinitis alergi (ARIA)?",
-   "opsi": [
-    {
-     "teks": "Intermiten ringan",
-     "benar": false,
-     "alasan": "Gejala hampir tiap hari dan > 4 minggu."
-    },
-    {
-     "teks": "Intermiten sedang-berat",
-     "benar": false,
-     "alasan": "Bukan intermiten; tidur dan sekolah tidak terganggu."
-    },
-    {
-     "teks": "Persisten ringan",
-     "benar": true
-    },
-    {
-     "teks": "Persisten sedang-berat",
-     "benar": false,
-     "alasan": "Tidur, sekolah, dan aktivitas tidak terganggu."
-    }
-   ]
-  },
-  "segmen": [
-   "diagnosis/c1"
-  ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Cuci hidung NaCl 0,9% dengan spuit 1–2x/hari",
+ "konsul": {
+  "sp-tht": {
+   "nilai": "salah",
+   "alasan": "Rujuk operasi bila persisten sedang-berat tidak membaik setelah step up (slide)."
+  }
+ },
+ "edukasi": {
+  "obat-cuci-hidung": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
-   ]
+   ],
+   "detail": "Cuci hidung NaCl 0,9% dengan spuit 1–2x/hari"
   },
-  {
-   "id": "e2",
-   "teks": "Hindari alergen: tungau debu rumah",
+  "gh-lingkungan": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ],
+   "detail": "Hindari alergen: tungau debu rumah"
+  },
+  "gh-pencetus": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ]
   },
-  {
-   "id": "e3",
-   "teks": "Semprot steroid hidung menghambat tinggi badan, jangan dipakai",
-   "kunci": false,
-   "jenis": "mitos",
+  "m-steroid-semprot": {
+   "nilai": "salah",
    "alasan": "Steroid intranasal dosis anak aman untuk jangka panjang."
   },
-  {
-   "id": "e4",
-   "teks": "Hentikan obat begitu hidung lega",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-henti-sehat": {
+   "nilai": "salah",
    "alasan": "Rinitis persisten perlu terapi rutin lalu evaluasi 2–4 minggu sebelum step down."
   },
-  {
-   "id": "e5",
-   "teks": "Alergi karena makan es dan gorengan",
-   "kunci": false,
-   "jenis": "mitos",
+  "m-es-gorengan": {
+   "nilai": "salah",
    "alasan": "Pencetus terbukti tungau debu rumah."
   },
-  {
-   "id": "e6",
-   "teks": "Anak harus pindah rumah agar sembuh",
-   "kunci": false,
-   "jenis": "berlebihan",
+  "b-pindah-rumah": {
+   "nilai": "berlebihan",
    "alasan": "Cukup kendalikan tungau debu: kasur, karpet, boneka."
   }
- ],
- "disposisi": {
-  "benar": "kontrol",
-  "alasanOpsi": [
+ },
+ "diagnosis": {
+  "final": "rinitis-alergi",
+  "dd": [
    {
-    "teks": "Rawat jalan: hindari alergen, loratadin, fluticasone, cuci hidung; evaluasi 2–4 minggu",
-    "benar": true,
-    "jenis": "tepat"
+    "id": "rinitis-vasomotor",
+    "alasan": "Sumbatan dua sisi tidak bergantian, ada atopi, eosinofil dan tes kulit positif."
    },
    {
-    "teks": "Pulang tanpa obat, nanti sembuh sendiri",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Rinitis alergi persisten perlu terapi dan evaluasi."
+    "id": "rinosinusitis",
+    "alasan": "Tanpa nyeri wajah atau gangguan penghidu, sekret jernih."
    },
    {
-    "teks": "Beri obat tanpa jadwal evaluasi",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Evaluasi 2–4 minggu menentukan step up atau step down (slide)."
-   },
-   {
-    "teks": "Rujuk spesialis untuk imunoterapi sekarang",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Rujuk bila tidak membaik setelah step up (slide)."
-   },
-   {
-    "teks": "Rawat inap",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Tidak ada kegawatan."
+    "id": "hipertrofi-adenoid",
+    "alasan": "Rinoskopi posterior adenoid tidak membesar."
    }
   ],
+  "penyerta": [],
+  "pengecoh": {
+   "difteri": "Tanpa demam, pseudomembran, atau krusta.",
+   "ome": "Membran timpani intak dengan refleks cahaya normal.",
+   "asma": "Tidak pernah sesak atau mengi."
+  },
+  "klasifikasi": [
+   {
+    "tanya": "Klasifikasi rinitis alergi (ARIA)?",
+    "opsi": [
+     {
+      "teks": "Intermiten ringan",
+      "benar": false,
+      "alasan": "Gejala hampir tiap hari dan > 4 minggu."
+     },
+     {
+      "teks": "Intermiten sedang-berat",
+      "benar": false,
+      "alasan": "Bukan intermiten; tidur dan sekolah tidak terganggu."
+     },
+     {
+      "teks": "Persisten ringan",
+      "benar": true
+     },
+     {
+      "teks": "Persisten sedang-berat",
+      "benar": false,
+      "alasan": "Tidur, sekolah, dan aktivitas tidak terganggu."
+     }
+    ]
+   }
+  ]
+ },
+ "disposisi": {
+  "benar": "pulang-kontrol",
   "penjelasan": {
    "pulang": "Tanpa evaluasi, respons terapi dan kepatuhan tidak dinilai.",
-   "rawat": "Tidak ada kegawatan; rinitis alergi rawat jalan.",
-   "rujuk": "SKDI 4A; rujuk hanya bila gagal step up, kelainan anatomi, atau perlu imunoterapi."
+   "rawat-inap": "Tidak ada kegawatan; rinitis alergi rawat jalan.",
+   "rujuk": "SKDI 4A; rujuk hanya bila gagal step up, kelainan anatomi, atau perlu imunoterapi.",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
+ "targetWaktu": [],
  "catatan": [
   "Sumber tidak memuat slide diagnosis akhir maupun klasifikasi ARIA; persisten ringan ditetapkan dari cerita pasien buatan AI."
  ]

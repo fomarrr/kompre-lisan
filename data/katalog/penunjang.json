@@ -1201,6 +1201,20 @@
   "rujukan": ""
  },
  {
+  "id": "pnif",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "Peak nasal inspiratory flow",
+  "waktuMenit": 10,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "PNIF 120 L/menit",
+  "rujukan": "Anak > 80 L/menit; dewasa > 100 L/menit"
+ },
+ {
   "id": "besi",
   "grup": "Lab lain",
   "sub": "Hormon dan imunologi",

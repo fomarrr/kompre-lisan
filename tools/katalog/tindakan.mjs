@@ -235,6 +235,7 @@ cetirizin | Cetirizin | PO | 1 x 10 mg | 2 x 2,5 mg (2–6 tahun); 1 x 10 mg (�
 pseudoefedrin | Pseudoefedrin | PO | 3 x 60 mg; 3 x 120 mg
 triamsinolon-im | Triamsinolon injeksi IM | IM | 40 mg IM tiap bulan
 loratadin | Loratadin | PO | 1 x 10 mg | 1 x 5 mg (2–12 tahun, < 30 kg)
+montelukast | Montelukast | PO | 1 x 10 mg; 1 x 4 mg kunyah
 difenhidramin | Difenhidramin | IV, IM | 10–20 mg IV/IM; 50 mg IV | 1 mg/kg IV/IM
 deksametason | Deksametason | IV, IM, PO | 5 mg IV; 10 mg IV; 3 x 0,5 mg PO; 2 x 6 mg IM 2 hari (pematangan paru) | 0,15–0,6 mg/kg IV; 0,6 mg/kg PO dosis tunggal (croup)
 metilprednisolon | Metilprednisolon | IV, PO | 125 mg IV; 40 mg IV; 3 x 4 mg PO; 1 g IV 3 hari (pulse) | 1–2 mg/kg IV
@@ -315,6 +316,7 @@ karbogliserin | Karbogliserin 10% tetes telinga | tetes telinga | 3 x 3–5 tete
 h2o2 | H2O2 3% tetes telinga | tetes telinga | 3 x 5 tetes
 dekongestan | Oksimetazolin semprot hidung | semprot hidung | 2 x 1–2 semprot (maks 3–5 hari)
 mometason-nasal | Mometason semprot hidung | semprot hidung | 1 x 2 semprot tiap lubang
+flutikason-nasal | Flutikason furoat semprot hidung | intranasal | 1 x 2 puff tiap lubang
 nacl-nasal | NaCl 0,9% semprot/cuci hidung | semprot hidung | 3 x 2 semprot
 == Antidot dan lainnya
 nalokson | Nalokson | IV, IM | 0,4 mg IV; 2 mg IV | 0,1 mg/kg IV

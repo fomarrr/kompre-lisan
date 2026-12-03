@@ -63,6 +63,12 @@
    "1 x 50 mcg/hari"
   ]
  },
+ "flutikason-nasal": {
+  "anak": [
+   "1 x 1 puff",
+   "Dewasa 1 x 2 puff"
+  ]
+ },
  "furosemid": {
   "dewasa": [
    "1 x 40 mg",
@@ -112,7 +118,9 @@
  "loratadin": {
   "anak": [
    "Anak 1 x 2,5 mg sirup (1 mg/mL)",
-   "1 x 10 mg tablet"
+   "1 x 10 mg tablet",
+   "Dewasa 1 x 10 mg",
+   "3 x 2,5 mg"
   ]
  },
  "metronidazol": {

@@ -2981,7 +2981,23 @@
     "anak": [
      "1 x 5 mg (2–12 tahun, < 30 kg)",
      "Anak 1 x 2,5 mg sirup (1 mg/mL)",
-     "1 x 10 mg tablet"
+     "1 x 10 mg tablet",
+     "Dewasa 1 x 10 mg",
+     "3 x 2,5 mg"
+    ]
+   }
+  },
+  {
+   "id": "montelukast",
+   "golongan": "Alergi dan kortikosteroid",
+   "nama": "Montelukast",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 10 mg",
+     "1 x 4 mg kunyah"
     ]
    }
   },
@@ -4126,6 +4142,23 @@
     "anak": [
      "1 x 2 puff",
      "2 puff tiap 2 jam"
+    ]
+   }
+  },
+  {
+   "id": "flutikason-nasal",
+   "golongan": "Mata dan THT",
+   "nama": "Flutikason furoat semprot hidung",
+   "rute": [
+    "intranasal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 2 puff tiap lubang"
+    ],
+    "anak": [
+     "1 x 1 puff",
+     "Dewasa 1 x 2 puff"
     ]
    }
   },

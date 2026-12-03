@@ -261,6 +261,13 @@
   "jawab": "Tidak ada, Dok."
  },
  {
+  "id": "th-skor",
+  "grup": "THT",
+  "label": "Skor gejala hidung",
+  "aksi": "Tanyakan kuesioner gejala hidung (TNSS, NOSE, ESS)",
+  "jawab": "Tidak ada keluhan berarti, Dok."
+ },
+ {
   "id": "kv-nyeridada",
   "grup": "Kardiovaskular",
   "label": "Nyeri dada",
