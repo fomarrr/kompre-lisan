@@ -392,6 +392,7 @@ nf-torniket | Rotating tourniquet di keempat tungkai
 nf-douching | Bilas vagina dengan antiseptik atau sabun sirih
 nf-tengadah | Kepala ditengadahkan dan berbaring telentang
 nf-rendam | Rendam duduk air hangat
+nf-puasa | Puasa (persiapan operasi)
 nf-alergen | Hindari dan eliminasi alergen
 == Evaluasi dan skrining
 ev-td-ulang | Ukur ulang TD pada kunjungan berikutnya

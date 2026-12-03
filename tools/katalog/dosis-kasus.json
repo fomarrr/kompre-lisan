@@ -177,7 +177,15 @@
   "dewasa": [
    "3–4 x 1 g/hari",
    "4 x 2 g/hari",
-   "4 g sekali minum"
+   "4 g sekali minum",
+   "3 x 500 mg",
+   "3 x 500 mcg"
+  ]
+ },
+ "seftriakson": {
+  "dewasa": [
+   "2 g dosis tunggal",
+   "2 g oral"
   ]
  },
  "sf": {
@@ -204,6 +212,12 @@
   "dewasa": [
    "2 g",
    "2 g diminum"
+  ]
+ },
+ "tramadol": {
+  "dewasa": [
+   "3 x 50 mg",
+   "3 x 500 mg"
   ]
  },
  "tt": {

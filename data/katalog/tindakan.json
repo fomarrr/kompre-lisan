@@ -445,7 +445,8 @@
      "1 g IV drip 15 menit",
      "3–4 x 1 g/hari",
      "4 x 2 g/hari",
-     "4 g sekali minum"
+     "4 g sekali minum",
+     "3 x 500 mcg"
     ],
     "anak": [
      "10–15 mg/kg/kali tiap 4–6 jam",
@@ -586,7 +587,8 @@
     "dewasa": [
      "50 mg PO",
      "100 mg IV",
-     "3 x 50 mg"
+     "3 x 50 mg",
+     "3 x 500 mg"
     ]
    }
   },
@@ -781,7 +783,9 @@
     "dewasa": [
      "1 x 2 g IV",
      "2 x 1 g IV",
-     "250 mg IM dosis tunggal"
+     "250 mg IM dosis tunggal",
+     "2 g dosis tunggal",
+     "2 g oral"
     ],
     "anak": [
      "50–80 mg/kg/hari",
@@ -4720,6 +4724,11 @@
    "id": "nf-rendam",
    "grup": "Nonfarmakologis",
    "nama": "Rendam duduk air hangat"
+  },
+  {
+   "id": "nf-puasa",
+   "grup": "Nonfarmakologis",
+   "nama": "Puasa (persiapan operasi)"
   },
   {
    "id": "nf-alergen",
