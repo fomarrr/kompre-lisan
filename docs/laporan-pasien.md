@@ -140,3 +140,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Klasifikasi ARIA persisten ringan ditetapkan dari cerita pasien buatan AI (slide tidak memuat diagnosis akhir/klasifikasi); terapi mengikuti baris "persisten ringan" slide (loratadin + fluticasone furoate).
 - ⚠ Hasil skin prick test dari slide; TNSS 6, eosinofil 8%, IgE 380, PNIF buatan AI.
 - ⚠ Steroid oral 2 x 4 mg (slide: bila tetap tersumbat setelah evaluasi) dinilai salah tipe waktu.
+
+### k15: suspek karsinoma nasofaring dengan epistaksis, puskesmas (kronik)
+- ⚠ Tidak ada jebakan dosis: slide tidak memberi dosis obat apa pun (peringatan validator dibiarkan).
+- ⚠ Sisi tuli konduktif dibuat kanan (konsisten dengan temuan lain), walau slide audiometri menulis kiri.
+- ⚠ Perdarahan sudah berhenti saat datang (slide: bekuan tanpa perdarahan baru); tampon anterior dinilai benar sebagai kunci slide.
+- ⚠ KGB 3 cm level II, LED 38, BB turun 8 kg, pekerjaan penggergajian kayu buatan AI.
