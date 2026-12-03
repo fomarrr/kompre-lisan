@@ -214,3 +214,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Dosis setirizin 5 mg anak dan betametason dipropionat 0,05% 2x sehari hanya label tampilan (slide hanya menyebut nama obat dan potensi).
 - ⚠ Disposisi rujuk (SKDI Cushing 3B) dengan aturan waktu: tapering dimulai sebelum rujuk.
 - ⚠ Hasil lab (GDS, kortisol pagi 2,1, ACTH < 5) buatan AI; slide tidak memberi angka.
+
+### k31: KDRT, memar periorbita, IGD (non-akut)
+- ⚠ Slide tidak memberi DD; diagnosis dalam format medikolegal (3 komponen), pengecoh disusun dari mekanisme, look-alike, dan komplikasi trauma orbita.
+- ⚠ Derajat luka ringan dipakai sebagai langkah klasifikasi.
+- ⚠ Dosis parasetamol 500 mg 3x hanya label tampilan; slide hanya "Analgetik bila nyeri".
+- ⚠ "Lapor polisi tanpa persetujuan korban" dinilai salah (tipe waktu); dokter memberi informasi, korban dewasa memutuskan.
