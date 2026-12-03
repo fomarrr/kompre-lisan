@@ -208,3 +208,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Slide menulis "konjungtivitis ec infeksi dd/ non-infeksi"; dipilih non-infeksi (iritan pajanan kerja) karena perih dominan, membaik saat libur, swab tanpa bakteri. Antibiotik dinilai salah, asiklovir/setirizin netral.
 - ⚠ Tidak ada obat benar berdosis (air mata buatan tanpa dosis di slide), jadi tidak ada jebakan dosis; dosis ofloksasin/kloramfenikol hanya muncul sebagai pengecoh segolongan.
 - ⚠ Steroid tetes jangka panjang tanpa kontrol dinilai berbahaya (fluorometolon ada di slide untuk alergi berat; tidak ditawarkan dengan dosis slide).
+
+### k30: sindrom Cushing iatrogenik + LSK anak, puskesmas (kronik)
+- ⚠ "Pil hijau 5 mg" tidak dijelaskan slide; dianggap kortikosteroid oral. Tapering 2–4 mg/minggu mengikuti slide meski dosis awal hanya 5 mg/hari.
+- ⚠ Dosis setirizin 5 mg anak dan betametason dipropionat 0,05% 2x sehari hanya label tampilan (slide hanya menyebut nama obat dan potensi).
+- ⚠ Disposisi rujuk (SKDI Cushing 3B) dengan aturan waktu: tapering dimulai sebelum rujuk.
+- ⚠ Hasil lab (GDS, kortisol pagi 2,1, ACTH < 5) buatan AI; slide tidak memberi angka.
