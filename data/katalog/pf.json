@@ -11,6 +11,13 @@
   }
  },
  {
+  "id": "ku-pat",
+  "grup": "KU dan kesadaran",
+  "label": "Pediatric Assessment Triangle",
+  "aksi": "Nilai appearance, work of breathing, circulation to skin",
+  "temuan": "Appearance baik, napas tanpa usaha tambahan, kulit merah muda."
+ },
+ {
   "id": "ku-gcs",
   "grup": "KU dan kesadaran",
   "label": "Kesadaran (GCS)",

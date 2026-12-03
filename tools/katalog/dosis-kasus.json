@@ -78,6 +78,13 @@
    "1 puff tiap 2 jam"
   ]
  },
+ "diazepam": {
+  "anak": [
+   "5 mg",
+   "20 mg rektal",
+   "5 mg rektal tiap 8 jam rutin"
+  ]
+ },
  "diosmin": {
   "dewasa": [
    "500 mg 2x/hari",
@@ -209,6 +216,11 @@
    "4 g sekali minum",
    "3 x 500 mg",
    "3 x 500 mcg"
+  ],
+  "anak": [
+   "10–15 mg/kg/kali",
+   "10–15 mg/kg/hari dibagi 4",
+   "500 mg tiap 4 jam"
   ]
  },
  "seftriakson": {

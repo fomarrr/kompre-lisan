@@ -81,6 +81,7 @@ kultur-feses | Kultur feses | 4320 | oi | Tidak tumbuh kuman patogen. | –
 kultursputum | Kultur sputum dan uji kepekaan | 2880 | oi | Flora normal saluran napas. | Flora normal
 kultur-sekret | Kultur dan uji kepekaan sekret (telinga/luka) | 4320 | oi | Tidak tumbuh kuman patogen. | –
 gram | Pewarnaan Gram | 60 | oi | Tidak ditemukan kuman patogen. | Tidak ada kuman patogen
+swab-tenggorok | Swab dan kultur tenggorok | 2880 | poi | Flora normal. | –
 koh | KOH kerokan kulit | 15 | poi | KOH 10%: tidak ditemukan hifa atau spora. | Negatif
 sediaan-basah | Sediaan basah dan KOH duh vagina | 15 | poi | Tidak tampak pseudohifa, ragi, flagel, atau clue cell. | –
 ph-vagina | pH vagina | 5 | poi | pH 4,0 | 3,8–4,5

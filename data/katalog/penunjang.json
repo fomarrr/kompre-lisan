@@ -1099,6 +1099,20 @@
   "rujukan": "Tidak ada kuman patogen"
  },
  {
+  "id": "swab-tenggorok",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "Swab dan kultur tenggorok",
+  "waktuMenit": 2880,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Flora normal.",
+  "rujukan": ""
+ },
+ {
   "id": "koh",
   "grup": "Lab lain",
   "sub": "Mikrobiologi",

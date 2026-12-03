@@ -1,89 +1,118 @@
 {
  "id": "k24",
- "setting": "IGD",
+ "format": 2,
+ "setting": "igd",
  "akut": true,
  "keterangan": "IGD RS tipe C; DPL, GDS, elektrolit, urinalisis, kultur, pungsi lumbal, dan CT tersedia.",
- "identitas": "An. K, laki-laki, 15 bulan (diantar orang tua)",
+ "laporanAwal": {
+  "sumber": "Triase IGD",
+  "teks": "Anak laki-laki usia 15 bulan datang bersama orang tuanya ke IGD karena kejang 1 jam SMRS."
+ },
+ "identitas": {
+  "nama": "An. K",
+  "umur": 1.25,
+  "jk": "L"
+ },
  "keluhan": "Kejang 1 jam sebelum masuk RS",
  "pembuka": "(Ibu) Dok, anak saya tadi kejang, matanya mendelik ke atas, badannya panas sekali. Sekarang sudah tidak kejang.",
- "anamnesis": [
-  {
-   "id": "a-sample",
-   "label": "Identitas, SAMPLE",
-   "aksi": "Tanyakan identitas dan SAMPLE",
-   "grup": "SAMPLE",
-   "tanya": "Siapa nama anak? Ada alergi? Obat apa yang sudah diberikan? Makan terakhir?",
+ "anamnesis": {
+  "ku-identitas": {
    "jawab": "Anak K, 15 bulan. Tidak ada alergi. Sudah diberi parasetamol, ambroksol, dan puyer dari warung. Susah makan, terakhir menyusu sebelum tidur.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-kejang",
-   "label": "Karakteristik kejang",
-   "aksi": "Tanyakan karakteristik kejang",
-   "grup": "Kejang",
-   "tanya": "Kejangnya berapa kali, berapa lama? Seperti apa? Seluruh tubuh atau satu sisi? Setelah kejang sadar?",
+  "ob-alergi": {
+   "jawab": "Anak K, 15 bulan. Tidak ada alergi. Sudah diberi parasetamol, ambroksol, dan puyer dari warung. Susah makan, terakhir menyusu sebelum tidur.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  "ob-keluhan": {
+   "jawab": "Anak K, 15 bulan. Tidak ada alergi. Sudah diberi parasetamol, ambroksol, dan puyer dari warung. Susah makan, terakhir menyusu sebelum tidur.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  "nr-kejang": {
    "jawab": "Sekali, setengah jam lalu, kurang dari 1 menit. Mata mendelik ke atas, tangan kaku seluruhnya. Setelahnya sadar, menyusu, lalu tidur. Baru pertama kali.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-demam",
-   "label": "Demam, penyerta",
-   "aksi": "Tanyakan demam dan gejala lain",
-   "grup": "Penyerta",
-   "tanya": "Demam sejak kapan, tertinggi berapa? Ada muntah, kesadaran turun, lumpuh, kemunduran perkembangan?",
+  "um-demam": {
    "jawab": "Demam sejak kemarin, tertinggi 39,6 °C. Tidak muntah, tidak lumpuh, perkembangan biasa.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-fokus",
-   "label": "Fokus infeksi",
-   "aksi": "Tanyakan fokus infeksi",
-   "grup": "Fokus infeksi",
-   "tanya": "Ada keluar cairan telinga, nyeri menelan, batuk pilek, sesak, diare, kencing bermasalah, ruam?",
+  "gi-muntah": {
+   "jawab": "Demam sejak kemarin, tertinggi 39,6 °C. Tidak muntah, tidak lumpuh, perkembangan biasa.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "nr-lemahsisi": {
+   "jawab": "Demam sejak kemarin, tertinggi 39,6 °C. Tidak muntah, tidak lumpuh, perkembangan biasa.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "th-telinga": {
    "jawab": "Tidak ada cairan telinga, tidak batuk pilek, tidak diare. Agak rewel saat menelan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-riwayat",
-   "label": "Riwayat",
-   "aksi": "Tanyakan perinatal, imunisasi, keluarga",
-   "grup": "Riwayat",
-   "tanya": "Lahir bagaimana? Imunisasi? Tumbuh kembang? Keluarga ada riwayat kejang atau epilepsi?",
+  "rs-batuk": {
+   "jawab": "Tidak ada cairan telinga, tidak batuk pilek, tidak diare. Agak rewel saat menelan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  "gi-diare": {
+   "jawab": "Tidak ada cairan telinga, tidak batuk pilek, tidak diare. Agak rewel saat menelan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  "th-tenggorok": {
+   "jawab": "Tidak ada cairan telinga, tidak batuk pilek, tidak diare. Agak rewel saat menelan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  "og-kelahiran": {
    "jawab": "Anak pertama, cukup bulan, lahir spontan 4.000 g, langsung menangis. Imunisasi lengkap termasuk Hib. Tumbuh kembang sesuai. Keluarga tidak ada riwayat kejang.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
    ]
   },
-  {
-   "id": "a-trauma",
-   "label": "Trauma",
-   "aksi": "Tanyakan trauma kepala",
-   "grup": "Penyingkir",
-   "tanya": "Ada jatuh atau terbentur kepala?",
-   "jawab": "Tidak ada.",
-   "kunci": false
+  "im-dasar": {
+   "jawab": "Anak pertama, cukup bulan, lahir spontan 4.000 g, langsung menangis. Imunisasi lengkap termasuk Hib. Tumbuh kembang sesuai. Keluarga tidak ada riwayat kejang.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5"
+   ]
+  },
+  "nr-trauma": {
+   "jawab": "Tidak ada."
   }
- ],
- "pf": [
-  {
-   "id": "f-pat",
-   "label": "PAT",
-   "aksi": "Nilai Pediatric Assessment Triangle",
-   "grup": "Penilaian awal",
-   "nama": "Pediatric assessment triangle",
+ },
+ "pf": {
+  "ku-pat": {
    "temuan": "Appearance: tonus baik, mau berinteraksi, bisa ditenangkan, menatap, menangis kuat. Work of breathing normal. Circulation to skin: kemerahan, tidak pucat atau mottling. Kesan: stabil.",
    "kunci": true,
    "segmen": [
@@ -91,116 +120,130 @@
     "pat/c2"
    ]
   },
-  {
-   "id": "f-airway",
-   "label": "Airway",
-   "aksi": "Nilai airway",
-   "grup": "Primary survey",
-   "nama": "Airway",
+  "ku-airway": {
    "temuan": "Bebas, tidak ada suara grok-grok.",
    "kunci": true,
    "segmen": [
     "primary/c1"
    ]
   },
-  {
-   "id": "f-breathing",
-   "label": "Breathing",
-   "aksi": "Nilai breathing",
-   "grup": "Primary survey",
-   "nama": "Breathing",
+  "ku-breathing": {
    "temuan": "Spontan, napas 40 x/menit, tidak ada retraksi, SpO2 98%.",
    "kunci": true,
    "segmen": [
     "primary/c2"
    ]
   },
-  {
-   "id": "f-circulation",
-   "label": "Circulation",
-   "aksi": "Nilai circulation",
-   "grup": "Primary survey",
-   "nama": "Circulation",
+  "ku-circulation": {
    "temuan": "Nadi 136 x/menit kuat, akral hangat, CRT < 3 detik. IV line dipasang.",
    "kunci": true,
    "segmen": [
     "primary/c3"
    ]
   },
-  {
-   "id": "f-disability",
-   "label": "Disability",
-   "aksi": "Nilai disability dan exposure",
-   "grup": "Primary survey",
-   "nama": "Disability dan exposure",
+  "ku-avpu": {
    "temuan": "AVPU: Alert; pupil isokor. Tidak ada tanda trauma.",
    "kunci": true,
    "segmen": [
     "primary/c4"
    ]
   },
-  {
-   "id": "f-umum",
-   "label": "KU, fokus infeksi",
-   "aksi": "Periksa KU, TTV, fokus infeksi",
-   "grup": "Secondary survey",
-   "nama": "Keadaan umum, TTV, antropometri, fokus infeksi",
+  "ttv-td": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-nadi": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-napas": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-suhu": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-spo2": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ku-umum": {
    "temuan": "Tampak sakit sedang, compos mentis. Suhu 39,5 °C. BB 12 kg, gizi baik. UUB 1 cm tidak menonjol, LK 46 cm. Telinga normal. Faring sedikit hiperemis, tonsil T1–T1. Jantung, paru, abdomen normal.",
    "kunci": true,
    "segmen": [
     "pf/c1"
    ]
   },
-  {
-   "id": "f-neuro",
-   "label": "Neurologis",
-   "aksi": "Periksa neurologis",
-   "grup": "Secondary survey",
-   "nama": "Tanda rangsang meningeal dan refleks",
+  "an-bbtb": {
+   "temuan": "Tampak sakit sedang, compos mentis. Suhu 39,5 °C. BB 12 kg, gizi baik. UUB 1 cm tidak menonjol, LK 46 cm. Telinga normal. Faring sedikit hiperemis, tonsil T1–T1. Jantung, paru, abdomen normal.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "nr-rangsang": {
+   "temuan": "Kaku kuduk dan Brudzinski negatif. Refleks fisiologis normal, refleks patologis negatif, tidak ada paresis.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  "nr-refleks": {
    "temuan": "Kaku kuduk dan Brudzinski negatif. Refleks fisiologis normal, refleks patologis negatif, tidak ada paresis.",
    "kunci": true,
    "segmen": [
     "pf/c2"
    ]
   }
- ],
- "pp": [
-  {
-   "id": "lab",
-   "label": "Lab dasar",
-   "aksi": "Pesan DPL, GDS, elektrolit, urinalisis",
-   "grup": "Lab",
-   "tes": "DPL, GDS, elektrolit, urinalisis",
-   "tersedia": true,
-   "waktuMenit": 45,
+ },
+ "penunjang": {
+  "dpl": {
    "hasil": "Hb 11,8; leukosit 11.400; trombosit 260.000; GDS 104; Na 136; K 4,0; Ca 9,2; urinalisis normal",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "swab",
-   "label": "Sesuai fokus",
-   "aksi": "Pesan pemeriksaan sesuai fokus",
-   "grup": "Lab",
-   "tes": "Pemeriksaan sesuai fokus infeksi (faring)",
-   "tersedia": true,
-   "waktuMenit": 60,
+  "gds": {
+   "hasil": "Hb 11,8; leukosit 11.400; trombosit 260.000; GDS 104; Na 136; K 4,0; Ca 9,2; urinalisis normal",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "elektrolit": {
+   "hasil": "Hb 11,8; leukosit 11.400; trombosit 260.000; GDS 104; Na 136; K 4,0; Ca 9,2; urinalisis normal",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "urinalisis": {
+   "hasil": "Hb 11,8; leukosit 11.400; trombosit 260.000; GDS 104; Na 136; K 4,0; Ca 9,2; urinalisis normal",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "swab-tenggorok": {
    "hasil": "Fokus faring: tidak perlu kultur; klinis faringitis virus.",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "lpindikasi",
-   "label": "Indikasi LP",
-   "aksi": "Nilai indikasi pungsi lumbal",
-   "grup": "Keputusan",
-   "tes": "Indikasi pungsi lumbal",
-   "tersedia": true,
-   "waktuMenit": 5,
+  "lcs": {
    "hasil": "Usia 15 bulan, imunisasi Hib lengkap, tanpa tanda meningeal, belum antibiotik: pungsi lumbal tidak perlu.",
    "kunci": true,
    "segmen": [
@@ -209,272 +252,143 @@
     "pp/c6"
    ]
   },
-  {
-   "id": "eegindikasi",
-   "label": "Indikasi EEG, CT",
-   "aksi": "Nilai indikasi EEG dan CT",
-   "grup": "Keputusan",
-   "tes": "Indikasi EEG dan CT/MRI",
-   "tersedia": true,
-   "waktuMenit": 5,
+  "eeg": {
    "hasil": "Kejang umum singkat tanpa defisit: EEG dan CT tidak diindikasikan.",
    "kunci": true,
    "segmen": [
     "pp/c5"
    ]
   },
-  {
-   "id": "ct",
-   "label": "CT kepala",
-   "aksi": "Pesan CT kepala",
-   "grup": "Pencitraan",
-   "tes": "CT scan kepala",
-   "tersedia": true,
-   "waktuMenit": 60,
-   "hasil": "Normal.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tanpa defisit neurologis atau tanda TIK naik (slide)."
+  "ct-kepala": {
+   "hasil": "Normal."
+  },
+  "hb-poct": {
+   "hasil": "Hb 11,8 g/dL"
   }
- ],
- "tindakan": [
-  {
-   "id": "para",
-   "label": "Parasetamol",
-   "aksi": "Berikan parasetamol",
-   "nama": "Parasetamol oral/rektal",
-   "grup": "obat",
+ },
+ "tindakan": {
+  "parasetamol": {
    "nilai": "benar",
    "alasan": "Antipiretik parasetamol 10–15 mg/kg/kali tiap 4–6 jam (slide); BB 12 kg.",
-   "dosisOpsi": [
-    {
-     "teks": "Parasetamol 10–15 mg/kg/kali",
-     "benar": true,
-     "label": "10–15 mg/kg/kali (± 150 mg) tiap 4–6 jam"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "10–15 mg/kg/hari dibagi 4",
-     "alasan": "Dosis per hari dibagi lagi: terlalu kecil.",
-     "jebakan": "harian-perkali"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "500 mg tiap 4 jam",
-     "alasan": "Dosis dewasa pada anak 12 kg: hepatotoksik.",
-     "jebakan": "dewasa-anak"
-    }
-   ],
+   "dosis": "10–15 mg/kg/kali",
    "respons": "Suhu turun ke 38,2 °C dalam 1 jam.",
    "segmen": [
     "obatdemam/c1",
     "resep/c1"
    ]
   },
-  {
-   "id": "posisi",
-   "label": "Posisi miring",
-   "aksi": "Posisikan miring, longgarkan pakaian",
-   "nama": "Posisi miring, longgarkan pakaian, pantau jalan napas",
-   "grup": "oksigen",
+  "ps-recovery": {
    "nilai": "benar",
    "alasan": "Proteksi jalan napas bila kejang berulang (slide edukasi).",
-   "dosisOpsi": [],
    "respons": "Anak berbaring miring, napas bebas."
   },
-  {
-   "id": "diazrektal",
-   "label": "Diazepam rektal",
-   "aksi": "Resepkan diazepam rektal",
-   "nama": "Diazepam rektal prn kejang di rumah",
-   "grup": "obat",
+  "diazepam": {
    "nilai": "benar",
    "alasan": "Resep pulang: diazepam rectal tube 5 mg prn kejang > 5 menit (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "Diazepam rectal tube 5 mg",
-     "benar": true,
-     "label": "5 mg rektal prn kejang > 5 menit, sekali"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "20 mg rektal",
-     "alasan": "Dua kali lipat dosis maksimum 10 mg; depresi napas.",
-     "jebakan": "dosis"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "5 mg rektal tiap 8 jam rutin",
-     "alasan": "Profilaksis rutin tiap 8 jam tidak diindikasikan pada KDS pertama.",
-     "jebakan": "frekuensi"
-    }
-   ],
+   "dosis": "5 mg",
    "respons": "Orang tua diajari cara pakai.",
    "segmen": [
     "resep/c2",
     "edukasi/c4"
-   ]
+   ],
+   "rute": "rektal"
   },
-  {
-   "id": "pantau",
-   "label": "Observasi",
-   "aksi": "Observasi di IGD",
-   "nama": "Observasi kesadaran, suhu, kejang ulang",
-   "grup": "monitoring",
+  "mon-ttv": {
    "nilai": "benar",
    "alasan": "Pastikan tidak kejang ulang dan sadar baik sebelum pulang.",
-   "dosisOpsi": [],
    "respons": "Anak aktif, menyusu."
   },
-  {
-   "id": "diazIV",
-   "label": "Diazepam IV",
-   "aksi": "Berikan diazepam IV",
-   "nama": "Diazepam IV 0,3 mg/kg sekarang",
-   "grup": "obat",
+  "fenitoin": {
    "nilai": "salah",
-   "tipe": "waktu",
-   "alasan": "Diazepam IV untuk kejang yang masih berlangsung di IGD (slide); anak sudah berhenti kejang dan sadar.",
-   "dosisOpsi": [],
-   "respons": "Anak mengantuk berat."
-  },
-  {
-   "id": "fenitoin",
-   "label": "Fenitoin",
-   "aksi": "Berikan fenitoin loading",
-   "nama": "Fenitoin 20 mg/kg IV",
-   "grup": "obat",
-   "nilai": "salah",
-   "tipe": "berlebihan",
    "alasan": "Untuk kejang menit 20 yang tidak berhenti dengan benzodiazepin (slide).",
-   "dosisOpsi": [],
    "respons": "Infus berjalan; anak mengantuk."
   },
-  {
-   "id": "fenobarbital",
-   "label": "Fenobarbital rumatan",
-   "aksi": "Mulai fenobarbital rumatan",
-   "nama": "Fenobarbital 3–4 mg/kg/hari 1 tahun",
-   "grup": "obat",
+  "fenobarbital": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Rumatan hanya bila kejang > 15 menit, fokal, atau kelainan neurologis (slide).",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "aspirin",
-   "label": "Aspirin",
-   "aksi": "Berikan aspirin",
-   "nama": "Aspirin untuk demam",
-   "grup": "obat",
+  "aspirin": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Aspirin pada anak dengan infeksi virus berisiko sindrom Reye.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "kompresalkohol",
-   "label": "Kompres alkohol",
-   "aksi": "Kompres alkohol",
-   "nama": "Kompres alkohol seluruh badan",
-   "grup": "prosedur",
+  "nf-kompres-alkohol": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Alkohol terserap kulit anak (intoksikasi, hipoglikemia) dan memicu menggigil.",
-   "dosisOpsi": [],
    "respons": "Anak menggigil dan rewel."
   },
-  {
-   "id": "sendok",
-   "label": "Sendok di mulut",
-   "aksi": "Masukkan sendok ke mulut",
-   "nama": "Masukkan sendok atau jari ke mulut saat kejang",
-   "grup": "prosedur",
+  "nf-sendok": {
    "nilai": "berbahaya",
-   "tipe": "usang",
    "alasan": "Jangan memasukkan apa pun ke mulut (slide): risiko cedera dan aspirasi.",
-   "dosisOpsi": [],
    "respons": "Gigi luka, anak tersedak."
   },
-  {
-   "id": "ceftri",
-   "label": "Seftriakson",
-   "aksi": "Berikan seftriakson IV",
-   "nama": "Seftriakson 2 x 750 mg IV",
-   "grup": "obat",
+  "seftriakson": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Slide: untuk infeksi bakteri; fokus pasien faringitis ringan tanpa tanda bakteri.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "ibuprofen",
-   "label": "Ibuprofen",
-   "aksi": "Berikan ibuprofen",
-   "nama": "Ibuprofen 5–10 mg/kg/kali",
-   "grup": "obat",
+  "ibuprofen": {
    "nilai": "netral",
-   "tipe": "segolongan",
    "alasan": "Alternatif antipiretik (slide); parasetamol dipilih sebagai lini pertama.",
-   "dosisOpsi": [],
    "respons": "Suhu turun."
   },
-  {
-   "id": "lp",
-   "label": "Pungsi lumbal",
-   "aksi": "Lakukan pungsi lumbal",
-   "nama": "Pungsi lumbal",
-   "grup": "prosedur",
+  "jn-intubasi": {
    "nilai": "netral",
-   "tipe": "berlebihan",
-   "alasan": "Pasien ini tidak perlu pungsi lumbal (slide).",
-   "dosisOpsi": [],
-   "respons": "Anak menangis kesakitan."
-  },
-  {
-   "id": "eeg",
-   "label": "EEG",
-   "aksi": "Jadwalkan EEG",
-   "nama": "EEG rutin",
-   "grup": "monitoring",
-   "nilai": "netral",
-   "tipe": "berlebihan",
-   "alasan": "EEG tidak dianjurkan kecuali fokal/kompleks (slide).",
-   "dosisOpsi": [],
-   "respons": "Dijadwalkan."
-  },
-  {
-   "id": "intubasi",
-   "label": "Intubasi",
-   "aksi": "Intubasi",
-   "nama": "Intubasi dan ventilator",
-   "grup": "oksigen",
-   "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Jalan napas dan napas normal; untuk status epileptikus refrakter (slide).",
-   "dosisOpsi": [],
    "respons": "Persiapan dibatalkan."
   },
-  {
-   "id": "guyur",
-   "label": "Cairan bolus",
-   "aksi": "Bolus NaCl 20 mL/kg",
-   "nama": "NaCl 0,9% 20 mL/kg bolus",
-   "grup": "cairan",
+  "cr-nacl": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Tidak syok, CRT < 3 detik.",
-   "dosisOpsi": [],
    "respons": "Cairan masuk."
   }
- ],
+ },
+ "edukasi": {
+  "peny-prognosis": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Prognosis baik, mungkin berulang"
+  },
+  "rawat-kejang": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ],
+   "detail": "Saat kejang: tenang, miringkan, longgarkan pakaian, jangan masukkan apa pun ke mulut"
+  },
+  "rawat-catat-kejang": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ],
+   "detail": "Ukur suhu, catat lama dan pola kejang, rekam video"
+  },
+  "obat-rektal": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ],
+   "detail": "Diazepam rektal bila kejang > 5 menit, sekali, dan cara pemberiannya"
+  },
+  "bahaya-kejang": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c5"
+   ],
+   "detail": "Ke RS bila ≥ 5 menit, suhu > 40 °C, tidak berhenti, fokal, tidak sadar, lumpuh"
+  },
+  "m-kejang-bodoh": {
+   "nilai": "salah",
+   "alasan": "KDS prognosis baik tanpa gangguan perkembangan."
+  },
+  "b-obat-setahun": {
+   "nilai": "berlebihan",
+   "alasan": "Rumatan hanya untuk indikasi tertentu; KDS pertama tidak perlu."
+  }
+ },
  "status": [
   {
    "id": "awal",
@@ -490,14 +404,14 @@
     {
      "ke": "nyaman",
      "dengan": [
-      "para"
+      "parasetamol"
      ]
     },
     {
      "ke": "hiperpireksia",
      "menit": 90,
      "tanpa": [
-      "para"
+      "parasetamol"
      ]
     }
    ]
@@ -530,172 +444,32 @@
   }
  ],
  "diagnosis": {
-  "kerja": "Kejang demam sederhana",
-  "sinonim": [
-   "KDS",
-   "Kejang demam sederhana ec faringitis akut",
-   "Simple febrile seizure",
-   "Kejang demam"
-  ],
+  "final": "kejang-demam",
   "dd": [],
-  "pengecoh": [
-   {
-    "teks": "Kejang demam kompleks",
-    "jenis": "derajat",
-    "alasan": "Kejang umum < 1 menit, sekali dalam 24 jam."
-   },
-   {
-    "teks": "Status epileptikus",
-    "jenis": "derajat",
-    "alasan": "Kejang < 1 menit dan sudah sadar."
-   },
-   {
-    "teks": "Meningitis bakterialis",
-    "jenis": "lookalike",
-    "alasan": "Kaku kuduk dan Brudzinski negatif, sadar baik, UUB tidak menonjol."
-   },
-   {
-    "teks": "Ensefalitis",
-    "jenis": "lookalike",
-    "alasan": "Kesadaran pulih penuh, tanpa defisit neurologis."
-   },
-   {
-    "teks": "Epilepsi",
-    "jenis": "lookalike",
-    "alasan": "Kejang dipicu demam, pertama kali, usia 15 bulan."
-   },
-   {
-    "teks": "Menggigil (rigor)",
-    "jenis": "lookalike",
-    "alasan": "Ada mata mendelik dan kaku dengan kesadaran terganggu: kejang."
-   },
-   {
-    "teks": "Hipoglikemia",
-    "jenis": "lookalike",
-    "alasan": "GDS 104."
-   },
-   {
-    "teks": "Gangguan elektrolit",
-    "jenis": "lookalike",
-    "alasan": "Na, K, Ca normal."
-   },
-   {
-    "teks": "Hiperpireksia",
-    "jenis": "komplikasi",
-    "alasan": "Suhu 39,5 °C, belum > 40 °C."
-   },
-   {
-    "teks": "Otitis media akut",
-    "jenis": "komplikasi",
-    "alasan": "Telinga normal, tanpa cairan."
-   }
-  ],
-  "segmen": [
-   "diagnosis/c1"
-  ]
+  "penyerta": [],
+  "pengecoh": {
+   "kejang-demam-kompleks": "Kejang umum < 1 menit, sekali dalam 24 jam.",
+   "status-epileptikus": "Kejang < 1 menit dan sudah sadar.",
+   "meningitis": "Kaku kuduk dan Brudzinski negatif, sadar baik, UUB tidak menonjol.",
+   "ensefalitis": "Kesadaran pulih penuh, tanpa defisit neurologis.",
+   "epilepsi": "Kejang dipicu demam, pertama kali, usia 15 bulan.",
+   "hipoglikemia": "GDS 104.",
+   "hiponatremia": "Na, K, Ca normal.",
+   "oma": "Telinga normal, tanpa cairan."
+  },
+  "klasifikasi": []
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Prognosis baik, mungkin berulang",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c1"
-   ]
-  },
-  {
-   "id": "e2",
-   "teks": "Saat kejang: tenang, miringkan, longgarkan pakaian, jangan masukkan apa pun ke mulut",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c2"
-   ]
-  },
-  {
-   "id": "e3",
-   "teks": "Ukur suhu, catat lama dan pola kejang, rekam video",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c3"
-   ]
-  },
-  {
-   "id": "e4",
-   "teks": "Diazepam rektal bila kejang > 5 menit, sekali, dan cara pemberiannya",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c4"
-   ]
-  },
-  {
-   "id": "e5",
-   "teks": "Ke RS bila ≥ 5 menit, suhu > 40 °C, tidak berhenti, fokal, tidak sadar, lumpuh",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c5"
-   ]
-  },
-  {
-   "id": "e6",
-   "teks": "Kejang demam merusak otak dan membuat anak bodoh",
-   "kunci": false,
-   "jenis": "mitos",
-   "alasan": "KDS prognosis baik tanpa gangguan perkembangan."
-  },
-  {
-   "id": "e7",
-   "teks": "Beri kopi agar tidak kejang lagi",
-   "kunci": false,
-   "jenis": "mitos",
-   "alasan": "Tidak terbukti; kafein justru tidak dianjurkan pada anak."
-  },
-  {
-   "id": "e8",
-   "teks": "Anak harus minum obat kejang setiap hari setahun",
-   "kunci": false,
-   "jenis": "berlebihan",
-   "alasan": "Rumatan hanya untuk indikasi tertentu; KDS pertama tidak perlu."
-  }
- ],
  "disposisi": {
   "benar": "pulang",
-  "alasanOpsi": [
-   {
-    "teks": "Pulang setelah observasi dengan parasetamol, diazepam rektal prn, dan edukasi",
-    "benar": true,
-    "jenis": "tepat"
-   },
-   {
-    "teks": "Pulang tanpa edukasi kejang di rumah",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Orang tua perlu tahu cara menangani kejang ulang dan kapan ke RS."
-   },
-   {
-    "teks": "Rawat inap untuk pengawasan semalam",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Tidak memenuhi indikasi rawat (slide)."
-   },
-   {
-    "teks": "Rawat ICU",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Tidak ada status epileptikus refrakter, GCS normal."
-   },
-   {
-    "teks": "Rujuk neurologi anak untuk EEG dan MRI",
-    "benar": false,
-    "jenis": "lain",
-    "alasan": "EEG dan pencitraan tidak diindikasikan pada KDS."
-   }
-  ],
   "penjelasan": {
-   "kontrol": "KDS tanpa komplikasi tidak memerlukan jadwal kontrol khusus; cukup kembali bila tanda bahaya atau demam menetap.",
-   "rawat": "Tidak ada indikasi rawat: bukan KDK, tidak hiperpireksia, usia > 6 bulan, tidak ada defisit.",
-   "rujuk": "SKDI 4A; tidak perlu rujukan."
+   "pulang-kontrol": "KDS tanpa komplikasi tidak memerlukan jadwal kontrol khusus; cukup kembali bila tanda bahaya atau demam menetap.",
+   "rawat-inap": "Tidak ada indikasi rawat: bukan KDK, tidak hiperpireksia, usia > 6 bulan, tidak ada defisit.",
+   "rujuk": "SKDI 4A; tidak perlu rujukan.",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
+ "targetWaktu": [],
  "catatan": [
   "Resep slide memakai diazepam rektal 5 mg, padahal aturan algoritma 10 mg untuk BB ≥ 12 kg; simulasi mengikuti resep.",
   "Seftriakson 2 x 750 mg IV di slide untuk infeksi; pada pasien ini fokus faringitis ringan sehingga dinilai netral."

@@ -74,7 +74,7 @@ rs-hentiperdarahan | Balut tekan / hentikan perdarahan
 
 const OBAT = `
 == Analgetik dan antipiretik
-parasetamol | Parasetamol | PO, IV, rektal | 3 x 500 mg; 4 x 1.000 mg; 1 g IV drip 15 menit | 10–15 mg/kg/kali tiap 4–6 jam; 7,5 mg/kg/kali IV
+parasetamol | Parasetamol | PO, IV, rektal | 3 x 500 mg; 4 x 1.000 mg; 1 g IV drip 15 menit | 10–15 mg/kg/kali; 7,5 mg/kg/kali IV
 ibuprofen | Ibuprofen | PO | 3 x 400 mg; 3 x 800 mg | 5–10 mg/kg/kali tiap 6–8 jam
 mefenamat | Asam mefenamat | PO | 3 x 500 mg; 500 mg dosis tunggal
 diklofenak | Natrium diklofenak | PO | 2 x 50 mg; 3 x 50 mg
@@ -252,7 +252,7 @@ metilprednisolon | Metilprednisolon | IV, PO | 125 mg IV; 40 mg IV; 3 x 4 mg PO;
 hidrokortison | Hidrokortison | IV | 100 mg IV; 200 mg IV | 4 mg/kg IV
 prednison | Prednison | PO | 1 x 40 mg 5 hari; 1 x 5–10 mg; 1 mg/kg/hari | 1–2 mg/kg/hari (maks 40 mg)
 == Antikonvulsan dan neurologi
-diazepam | Diazepam | IV, rektal, PO | 10 mg IV pelan; 10 mg rektal; 3 x 2 mg PO | 0,3–0,5 mg/kg IV pelan (maks 10 mg); 5 mg rektal (BB < 10 kg); 10 mg rektal (BB ≥ 10 kg)
+diazepam | Diazepam | IV, rektal, PO | 10 mg IV pelan; 10 mg rektal; 3 x 2 mg PO | 0,3–0,5 mg/kg IV pelan (maks 10 mg); 5 mg; 10 mg
 midazolam | Midazolam | IV, IM, bukal | 5 mg IV; 10 mg IM; 1–2 mg IV (sedasi) | 0,2 mg/kg IM/bukal; 0,1–0,2 mg/kg IV
 fenitoin | Fenitoin | IV, PO | 20 mg/kg IV dalam 20 menit; 3 x 100 mg PO | 20 mg/kg IV dalam 20 menit; 5–8 mg/kg/hari PO
 fenobarbital | Fenobarbital | IV, PO | 20 mg/kg IV; 2 x 30 mg PO | 20 mg/kg IV; 3–5 mg/kg/hari PO
@@ -407,6 +407,8 @@ nf-urut | Pijat/urut keras di area nyeri
 nf-torniket | Rotating tourniquet di keempat tungkai
 nf-douching | Bilas vagina dengan antiseptik atau sabun sirih
 nf-tengadah | Kepala ditengadahkan dan berbaring telentang
+nf-kompres-alkohol | Kompres alkohol seluruh badan
+nf-sendok | Masukkan sendok atau jari ke mulut saat kejang
 nf-rendam | Rendam duduk air hangat
 nf-puasa | Puasa (persiapan operasi)
 == Nutrisi bayi

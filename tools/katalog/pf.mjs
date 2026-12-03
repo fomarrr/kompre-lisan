@@ -5,6 +5,7 @@ import { baris, perUsia } from "./bangun.mjs";
 const T = `
 == KU dan kesadaran
 ku-umum | Keadaan umum | Nilai keadaan umum | Tampak sakit ringan. ;; Tampak sakit ringan, aktif. ;; Tampak sakit ringan, aktif, menangis kuat.
+ku-pat | Pediatric Assessment Triangle | Nilai appearance, work of breathing, circulation to skin | Appearance baik, napas tanpa usaha tambahan, kulit merah muda.
 ku-gcs | Kesadaran (GCS) | Nilai kesadaran (GCS) | Kompos mentis, GCS E4M6V5 = 15. ;; Kompos mentis, GCS 15. ;; Sadar, aktif, menangis kuat (GCS pediatrik 15).
 ku-avpu | AVPU | Nilai AVPU | Alert. ;; Alert. ;; Alert.
 ku-airway | Airway | Periksa jalan napas | Bebas, bicara lancar, tidak ada stridor atau gurgling. ;; Bebas, tidak ada stridor. ;; Bebas, menangis kuat, tidak ada stridor.

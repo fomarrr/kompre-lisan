@@ -495,8 +495,10 @@
      "3 x 500 mcg"
     ],
     "anak": [
-     "10–15 mg/kg/kali tiap 4–6 jam",
-     "7,5 mg/kg/kali IV"
+     "10–15 mg/kg/kali",
+     "7,5 mg/kg/kali IV",
+     "10–15 mg/kg/hari dibagi 4",
+     "500 mg tiap 4 jam"
     ]
    }
   },
@@ -3254,8 +3256,10 @@
     ],
     "anak": [
      "0,3–0,5 mg/kg IV pelan (maks 10 mg)",
-     "5 mg rektal (BB < 10 kg)",
-     "10 mg rektal (BB ≥ 10 kg)"
+     "5 mg",
+     "10 mg",
+     "20 mg rektal",
+     "5 mg rektal tiap 8 jam rutin"
     ]
    }
   },
@@ -4909,6 +4913,16 @@
    "id": "nf-tengadah",
    "grup": "Nonfarmakologis",
    "nama": "Kepala ditengadahkan dan berbaring telentang"
+  },
+  {
+   "id": "nf-kompres-alkohol",
+   "grup": "Nonfarmakologis",
+   "nama": "Kompres alkohol seluruh badan"
+  },
+  {
+   "id": "nf-sendok",
+   "grup": "Nonfarmakologis",
+   "nama": "Masukkan sendok atau jari ke mulut saat kejang"
   },
   {
    "id": "nf-rendam",
