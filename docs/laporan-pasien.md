@@ -146,3 +146,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Sisi tuli konduktif dibuat kanan (konsisten dengan temuan lain), walau slide audiometri menulis kiri.
 - ⚠ Perdarahan sudah berhenti saat datang (slide: bekuan tanpa perdarahan baru); tampon anterior dinilai benar sebagai kunci slide.
 - ⚠ KGB 3 cm level II, LED 38, BB turun 8 kg, pekerjaan penggergajian kayu buatan AI.
+
+### k16: TB paru terkonfirmasi bakteriologis kasus baru, puskesmas (kronik)
+- ⚠ Diagnosis kerja memakai "HIV negatif" karena tes HIV dikerjakan dalam simulasi; versi slide "status HIV tidak diketahui" diterima sebagai sinonim.
+- ⚠ BB 48 kg buatan AI agar dosis KDT (38–54 kg: 3 tablet) bisa dinilai; TCM, BTA +2/+1, LED 62, foto toraks kavitas buatan AI.
+- ⚠ Item pp cairan pleura, kultur, dan biopsi ekstraparu dibuat kunci (segmen slide) dengan hasil "tidak ada efusi/lesi".
+- ⚠ Rifampisin monoterapi dan deksametason sebagai berbahaya (bukan dari slide).
