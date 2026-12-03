@@ -1043,6 +1043,20 @@
   "rujukan": "< 100.000 CFU/mL"
  },
  {
+  "id": "kultur-feses",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "Kultur feses",
+  "waktuMenit": 4320,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak tumbuh kuman patogen.",
+  "rujukan": ""
+ },
+ {
   "id": "kultursputum",
   "grup": "Lab lain",
   "sub": "Mikrobiologi",

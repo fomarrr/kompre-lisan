@@ -77,6 +77,7 @@ tcm | TCM (Xpert MTB/RIF) | 120 | poi | MTB not detected. | Not detected
 kulturdarah | Kultur darah | 2880 | oi | Kultur darah 2 botol: tidak ada pertumbuhan kuman setelah 5 hari. | Steril
 swab-pcr | Swab PCR SARS-CoV-2 | 1440 | oi | Negatif | Negatif
 kulturuin | Kultur urin | 2880 | oi | Tidak ada pertumbuhan kuman bermakna (< 10.000 CFU/mL). | < 100.000 CFU/mL
+kultur-feses | Kultur feses | 4320 | oi | Tidak tumbuh kuman patogen. | –
 kultursputum | Kultur sputum dan uji kepekaan | 2880 | oi | Flora normal saluran napas. | Flora normal
 kultur-sekret | Kultur dan uji kepekaan sekret (telinga/luka) | 4320 | oi | Tidak tumbuh kuman patogen. | –
 gram | Pewarnaan Gram | 60 | oi | Tidak ditemukan kuman patogen. | Tidak ada kuman patogen

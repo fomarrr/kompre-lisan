@@ -43,6 +43,8 @@ cr-rl | Ringer laktat | IV | 500 mL bolus; 1.000 mL diguyur; rumatan 20 tpm | 20
 cr-d5 | Dekstrosa 5% | IV | rumatan 20 tpm; 500 mL/8 jam | rumatan sesuai Holliday-Segar
 cr-d10 | Dekstrosa 10% | IV | 1 kolf/6 jam; 500 mL/8 jam | 2 mL/kg bolus; rumatan
 cr-d5ns | D5 ½NS / D5 ¼NS | IV | rumatan 20 tpm | rumatan sesuai Holliday-Segar
+cr-kaen3b | KaEN 3B | IV
+cr-kaen1b | KaEN 1B | IV
 cr-koloid | Koloid (gelatin) | IV | 500 mL bolus | 10 mL/kg bolus
 cr-prc | Transfusi PRC | IV | 1 kantong; 2 kantong | 10 mL/kg; 15 mL/kg
 cr-tc | Transfusi trombosit | IV | 4 kantong; 6 kantong | 10 mL/kg
@@ -225,6 +227,7 @@ oralit | Oralit | PO | 200 mL tiap BAB cair; 2 L/hari | 50–100 mL tiap BAB cai
 zinc | Zinc | PO | 1 x 20 mg | 1 x 10 mg 10 hari (< 6 bulan); 1 x 20 mg 10 hari (≥ 6 bulan)
 loperamid | Loperamid | PO | 4 mg lalu 2 mg tiap BAB cair (maks 16 mg)
 attapulgit | Attapulgit | PO | 2 tablet tiap BAB cair
+probiotik | Probiotik | PO | 1 x 1 sachet
 laktulosa | Laktulosa | PO | 3 x 15 mL; 3 x 30 mL | 1 mL/kg/hari
 bisakodil | Bisakodil | PO, rektal | 1 x 5–10 mg PO; 10 mg supositoria | 5 mg supositoria
 diosmin | Diosmin-hesperidin | PO | 3 x 1.000 mg (4 hari pertama)
@@ -404,6 +407,7 @@ nb-telentang | Minum dalam posisi telentang
 nb-madu | Madu atau air gula pengganti ASI
 nb-formula | Hentikan ASI, ganti susu formula
 nb-dotbiasa | Dot biasa dengan lubang diperbesar
+nb-mpasi | Lanjutkan ASI dan makan sedikit tapi sering
 nf-alergen | Hindari dan eliminasi alergen
 == Evaluasi dan skrining
 ev-td-ulang | Ukur ulang TD pada kunjungan berikutnya
@@ -422,6 +426,7 @@ ev-skrining-kontak | Skrining kontak serumah
 ev-dahak | Evaluasi dahak sesuai jadwal pengobatan TB
 ev-timbang | Timbang berat badan berkala
 ev-psikososial | Konseling psikososial pasien dan keluarga
+ev-dehidrasi | Nilai ulang derajat dehidrasi berkala
 `;
 
 export default { stabilisasi: bangun(STABIL, "grup"), obat: bangun(OBAT, "golongan"), prosedur: bangun(PROSEDUR, "grup") };

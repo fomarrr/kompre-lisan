@@ -254,6 +254,31 @@
    }
   },
   {
+   "id": "cr-kaen3b",
+   "grup": "Cairan dan darah",
+   "nama": "KaEN 3B",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [],
+    "anak": [
+     "10–15 kg 175",
+     "200 mL/kg/hari",
+     "135 mL/kg/hari",
+     "1.840 mL dalam 1 jam"
+    ]
+   }
+  },
+  {
+   "id": "cr-kaen1b",
+   "grup": "Cairan dan darah",
+   "nama": "KaEN 1B",
+   "rute": [
+    "IV"
+   ]
+  },
+  {
    "id": "cr-koloid",
    "grup": "Cairan dan darah",
    "nama": "Koloid (gelatin)",
@@ -2813,7 +2838,11 @@
     ],
     "anak": [
      "1 x 10 mg 10 hari (< 6 bulan)",
-     "1 x 20 mg 10 hari (≥ 6 bulan)"
+     "1 x 20 mg 10 hari (≥ 6 bulan)",
+     "10 mg selama 14 hari",
+     "20 mg selama 3 hari",
+     "10 mg selama 3 hari",
+     "50 mg zinc sulfat"
     ]
    }
   },
@@ -2840,6 +2869,19 @@
    "dosis": {
     "dewasa": [
      "2 tablet tiap BAB cair"
+    ]
+   }
+  },
+  {
+   "id": "probiotik",
+   "golongan": "Gastrointestinal",
+   "nama": "Probiotik",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 1 sachet"
     ]
    }
   },
@@ -4803,6 +4845,11 @@
    "nama": "Dot biasa dengan lubang diperbesar"
   },
   {
+   "id": "nb-mpasi",
+   "grup": "Nutrisi bayi",
+   "nama": "Lanjutkan ASI dan makan sedikit tapi sering"
+  },
+  {
    "id": "nf-alergen",
    "grup": "Nutrisi bayi",
    "nama": "Hindari dan eliminasi alergen"
@@ -4886,6 +4933,11 @@
    "id": "ev-psikososial",
    "grup": "Evaluasi dan skrining",
    "nama": "Konseling psikososial pasien dan keluarga"
+  },
+  {
+   "id": "ev-dehidrasi",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Nilai ulang derajat dehidrasi berkala"
   }
  ]
 }

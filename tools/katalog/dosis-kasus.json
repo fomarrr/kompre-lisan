@@ -55,6 +55,14 @@
    "3 x 10 mg"
   ]
  },
+ "cr-kaen3b": {
+  "anak": [
+   "10–15 kg 175",
+   "200 mL/kg/hari",
+   "135 mL/kg/hari",
+   "1.840 mL dalam 1 jam"
+  ]
+ },
  "cr-rl": {
   "dewasa": [
    "RL 500 cc/8 jam",
@@ -257,6 +265,14 @@
   "anak": [
    "60 mg",
    "2 g/hari"
+  ]
+ },
+ "zinc": {
+  "anak": [
+   "10 mg selama 14 hari",
+   "20 mg selama 3 hari",
+   "10 mg selama 3 hari",
+   "50 mg zinc sulfat"
   ]
  }
 }
