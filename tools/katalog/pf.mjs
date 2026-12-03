@@ -39,6 +39,9 @@ mt-visus | Visus | Periksa visus | Visus 6/6 ODS. ;; Visus 6/6 ODS. ;; Mengikuti
 mt-funduskopi | Funduskopi | Lakukan funduskopi | Papil batas tegas, CDR 0,3, tidak ada perdarahan atau eksudat. ;; Papil batas tegas, retina normal. ;; Refleks merah (red reflex) positif kedua mata.
 mt-gerak | Gerak bola mata | Periksa gerak bola mata | Gerak bola mata baik ke segala arah, tidak ada nistagmus.
 mt-lensa | Lensa | Periksa kejernihan lensa | Lensa jernih.
+mt-tio | TIO | Ukur TIO (palpasi atau tonometri Schiotz) | TIO normal pada palpasi kedua mata.
+mt-lapang | Lapang pandang | Periksa lapang pandang konfrontasi | Lapang pandang normal kedua mata.
+mt-kornea | Kornea dan BMD | Periksa kornea, bilik mata depan, iris | Kornea jernih, BMD dalam, iris normal.
 == THT
 th-telinga | Telinga | Periksa liang dan membran timpani | Liang telinga lapang, membran timpani intak, refleks cahaya positif.
 th-hidung | Hidung | Periksa hidung | Tidak ada sekret, konka tidak hiperemis, septum di tengah.

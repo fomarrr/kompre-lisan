@@ -153,6 +153,9 @@ kolonoskopi | Kolonoskopi | 180 | o | Mukosa kolon normal. | –
 anoskopi | Anoskopi | 15 | o | Mukosa anus dan rektum distal normal, tidak tampak benjolan vaskular. | –
 eeg | EEG | 120 | o | Gelombang dasar normal, tidak ada gelombang epileptiform. | –
 tonometri | Tonometri | 10 | oi | TIO 15 mmHg kanan dan kiri. | 10–21 mmHg
+slit-lamp | Slit lamp (konsul mata) | 30 | o | Segmen anterior normal kedua mata. | Normal
+gonioskopi | Gonioskopi (konsul mata) | 30 | o | Sudut bilik mata terbuka kedua mata. | Sudut terbuka
+fluoresein | Uji fluoresein | 10 | poi | Tidak ada defek epitel kornea. | Negatif
 funduskopi | Funduskopi (konsul mata) | 60 | o | Retina dan papil normal, tidak ada retinopati. | –
 audiometri | Audiometri | 30 | o | Ambang dengar normal (< 25 dB) kedua telinga. ;; Ambang dengar normal kedua telinga. ;; OAE pass kedua telinga. | < 25 dB
 oae | OAE (otoacoustic emission) | 30 | o | OAE pass kedua telinga. | Pass

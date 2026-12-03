@@ -699,6 +699,18 @@
   "sinonim": []
  },
  {
+  "id": "glaukoma-neovaskular",
+  "grup": "Mata",
+  "nama": "Glaukoma neovaskular",
+  "sinonim": []
+ },
+ {
+  "id": "endoftalmitis",
+  "grup": "Mata",
+  "nama": "Endoftalmitis",
+  "sinonim": []
+ },
+ {
   "id": "katarak",
   "grup": "Mata",
   "nama": "Katarak senilis",

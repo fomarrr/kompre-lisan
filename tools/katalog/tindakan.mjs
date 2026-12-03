@@ -18,6 +18,7 @@ mon-spo2 | Pasang pulse oksimetri kontinu
 mon-ttv | Observasi TTV tiap 15 menit
 mon-urin | Pantau produksi urin per jam
 mon-gds | Pantau GDS berkala
+mon-tio | Ukur ulang TIO berkala
 == Oksigen dan jalan napas
 o2-nk | Oksigen nasal kanul | inhalasi | 2 L/menit; 4 L/menit | 1 L/menit; 2 L/menit
 o2-sm | Oksigen simple mask | inhalasi | 6 L/menit; 8 L/menit; 10 L/menit | 6 L/menit
@@ -331,8 +332,12 @@ kloramfenikol-mata | Kloramfenikol tetes mata 0,5% | tetes mata | 4–6 x 1 tete
 levofloksasin-mata | Levofloksasin tetes mata 0,5% | tetes mata | 4 x 1 tetes; 1 tetes tiap 2 jam
 gentamisin-mata | Gentamisin tetes/salep mata | tetes mata | 4 x 1 tetes; 3 x oles salep
 timolol | Timolol 0,5% tetes mata | tetes mata | 2 x 1 tetes
+deksametason-mata | Deksametason 0,1% tetes mata | tetes mata | 3–4x/hari; 1 tetes tiap jam
+tropikamid | Tropikamid 1% tetes mata | tetes mata | 1 tetes
+latanoprost | Latanoprost 0,005% tetes mata | tetes mata | 1 x 1 tetes malam
+nafazolin | Nafazolin tetes mata | tetes mata | 3 x 1 tetes
 pilokarpin | Pilokarpin 2% tetes mata | tetes mata | 1 tetes tiap 15 menit 4 kali; 4 x 1 tetes
-asetazolamid | Asetazolamid | PO | 500 mg lalu 4 x 250 mg; 3 x 250 mg
+asetazolamid | Asetazolamid | PO, IV | 3 x 250 mg; 2 x 500 mg
 airmata | Air mata buatan | tetes mata | 4–6 x 1 tetes
 ofloksasin-telinga | Ofloksasin tetes telinga | tetes telinga | 2 x 5 tetes; 2 x 10 tetes
 karbogliserin | Karbogliserin 10% tetes telinga | tetes telinga | 3 x 3–5 tetes 3 hari
@@ -415,6 +420,7 @@ nf-kompres-alkohol | Kompres alkohol seluruh badan
 nf-balur | Balur bawang merah dan minyak di dada
 nf-muntah | Rangsang muntah dengan jari
 nf-restrain | Restrain fisik ketat dan sumpal mulut
+nf-ruang-gelap | Tempatkan pasien di ruang gelap
 nf-sendok | Masukkan sendok atau jari ke mulut saat kejang
 nf-rendam | Rendam duduk air hangat
 nf-puasa | Puasa (persiapan operasi)

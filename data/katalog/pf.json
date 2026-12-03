@@ -277,6 +277,27 @@
   "temuan": "Lensa jernih."
  },
  {
+  "id": "mt-tio",
+  "grup": "Mata",
+  "label": "TIO",
+  "aksi": "Ukur TIO (palpasi atau tonometri Schiotz)",
+  "temuan": "TIO normal pada palpasi kedua mata."
+ },
+ {
+  "id": "mt-lapang",
+  "grup": "Mata",
+  "label": "Lapang pandang",
+  "aksi": "Periksa lapang pandang konfrontasi",
+  "temuan": "Lapang pandang normal kedua mata."
+ },
+ {
+  "id": "mt-kornea",
+  "grup": "Mata",
+  "label": "Kornea dan BMD",
+  "aksi": "Periksa kornea, bilik mata depan, iris",
+  "temuan": "Kornea jernih, BMD dalam, iris normal."
+ },
+ {
   "id": "th-telinga",
   "grup": "THT",
   "label": "Telinga",

@@ -191,6 +191,13 @@
   "jawab": "Tidak, Dok."
  },
  {
+  "id": "mt-pencetus",
+  "grup": "Mata",
+  "label": "Pencetus",
+  "aksi": "Tanyakan pencetus (ruang gelap, obat tetes baru)",
+  "jawab": "Tidak ada pencetus, Dok."
+ },
+ {
   "id": "th-pendengaran",
   "grup": "THT",
   "label": "Pendengaran",
@@ -1237,6 +1244,13 @@
   "grup": "Riwayat penyakit keluarga",
   "label": "TB keluarga",
   "aksi": "Tanyakan keluarga serumah yang batuk lama",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "rpk-mata",
+  "grup": "Riwayat penyakit keluarga",
+  "label": "Penyakit mata keluarga",
+  "aksi": "Tanyakan keluarga dengan glaukoma atau penyakit mata",
   "jawab": "Tidak ada, Dok."
  },
  {

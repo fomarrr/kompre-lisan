@@ -2077,6 +2077,48 @@
   "rujukan": "10–21 mmHg"
  },
  {
+  "id": "slit-lamp",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Slit lamp (konsul mata)",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Segmen anterior normal kedua mata.",
+  "rujukan": "Normal"
+ },
+ {
+  "id": "gonioskopi",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Gonioskopi (konsul mata)",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Sudut bilik mata terbuka kedua mata.",
+  "rujukan": "Sudut terbuka"
+ },
+ {
+  "id": "fluoresein",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Uji fluoresein",
+  "waktuMenit": 10,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak ada defek epitel kornea.",
+  "rujukan": "Negatif"
+ },
+ {
   "id": "funduskopi",
   "grup": "Pemeriksaan khusus",
   "sub": "Pemeriksaan khusus",

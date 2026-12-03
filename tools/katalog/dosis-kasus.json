@@ -31,6 +31,13 @@
    "5 mcg hari pertama"
   ]
  },
+ "asetazolamid": {
+  "dewasa": [
+   "500 mg IV, setelah 1 jam 4 x 250 mg",
+   "125 mg IV dosis tunggal",
+   "2 g IV"
+  ]
+ },
  "bikarbonat": {
   "dewasa": [
    "2 x 5 g PO",
@@ -83,6 +90,12 @@
    "Anak 2 x 1 puff",
    "Dewasa 2 x 2 puff",
    "1 puff tiap 2 jam"
+  ]
+ },
+ "deksametason-mata": {
+  "dewasa": [
+   "3–4x/hari",
+   "1 tetes tiap 10 menit"
   ]
  },
  "diazepam": {
@@ -168,6 +181,12 @@
    "3 x 50 mg"
   ]
  },
+ "kcl": {
+  "dewasa": [
+   "500 mg",
+   "5 g"
+  ]
+ },
  "klindamisin": {
   "dewasa": [
    "4 x 600 mg",
@@ -199,6 +218,13 @@
    "1 x 10 mg tablet",
    "Dewasa 1 x 10 mg",
    "3 x 2,5 mg"
+  ]
+ },
+ "manitol": {
+  "dewasa": [
+   "20% 2 g/kg",
+   "0,1 g/kg",
+   "5 g/kg"
   ]
  },
  "metilprednisolon": {
@@ -265,6 +291,13 @@
    "500 mg tiap 4 jam"
   ]
  },
+ "pilokarpin": {
+  "dewasa": [
+   "tiap 30 menit selama 1–2 jam lalu tiap 6 jam",
+   "4% 1 x sehari",
+   "2% 1 tetes saja"
+  ]
+ },
  "pirimetamin": {
   "dewasa": [
    "3 x 25 mg",
@@ -309,6 +342,13 @@
    "0,2–0,4 mg",
    "0,4 g 1x/hari",
    "0,4 mg 3x/hari"
+  ]
+ },
+ "timolol": {
+  "dewasa": [
+   "2 x 1 tetes",
+   "2% tiap jam",
+   "0,5% 6 x 2 tetes"
   ]
  },
  "tramadol": {

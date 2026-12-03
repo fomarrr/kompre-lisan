@@ -97,6 +97,8 @@ perdarahan-subkonj | Perdarahan subkonjungtiva |
 keratitis | Keratitis / ulkus kornea |
 glaukoma-akut | Glaukoma akut sudut tertutup | glaukoma akut
 glaukoma-kronik | Glaukoma kronik sudut terbuka |
+glaukoma-neovaskular | Glaukoma neovaskular |
+endoftalmitis | Endoftalmitis |
 katarak | Katarak senilis |
 uveitis | Uveitis anterior |
 retinopati-dm | Retinopati diabetik |

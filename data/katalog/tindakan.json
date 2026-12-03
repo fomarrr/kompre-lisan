@@ -26,6 +26,11 @@
    "nama": "Pantau GDS berkala"
   },
   {
+   "id": "mon-tio",
+   "grup": "Monitoring",
+   "nama": "Ukur ulang TIO berkala"
+  },
+  {
    "id": "o2-nk",
    "grup": "Oksigen dan jalan napas",
    "nama": "Oksigen nasal kanul",
@@ -1935,7 +1940,10 @@
    ],
    "dosis": {
     "dewasa": [
-     "0,5–1 g/kg IV dalam 20 menit"
+     "0,5–1 g/kg IV dalam 20 menit",
+     "20% 2 g/kg",
+     "0,1 g/kg",
+     "5 g/kg"
     ],
     "anak": [
      "0,5–1 g/kg IV"
@@ -3982,7 +3990,9 @@
    "dosis": {
     "dewasa": [
      "KSR 3 x 600 mg",
-     "KCl 25 mEq dalam 500 mL NaCl 0,9% drip"
+     "KCl 25 mEq dalam 500 mL NaCl 0,9% drip",
+     "500 mg",
+     "5 g"
     ],
     "anak": [
      "0,5–1 mEq/kg IV pelan"
@@ -4335,7 +4345,63 @@
    ],
    "dosis": {
     "dewasa": [
-     "2 x 1 tetes"
+     "2 x 1 tetes",
+     "2% tiap jam",
+     "0,5% 6 x 2 tetes"
+    ]
+   }
+  },
+  {
+   "id": "deksametason-mata",
+   "golongan": "Mata dan THT",
+   "nama": "Deksametason 0,1% tetes mata",
+   "rute": [
+    "tetes mata"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3–4x/hari",
+     "1 tetes tiap jam",
+     "1 tetes tiap 10 menit"
+    ]
+   }
+  },
+  {
+   "id": "tropikamid",
+   "golongan": "Mata dan THT",
+   "nama": "Tropikamid 1% tetes mata",
+   "rute": [
+    "tetes mata"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 tetes"
+    ]
+   }
+  },
+  {
+   "id": "latanoprost",
+   "golongan": "Mata dan THT",
+   "nama": "Latanoprost 0,005% tetes mata",
+   "rute": [
+    "tetes mata"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 1 tetes malam"
+    ]
+   }
+  },
+  {
+   "id": "nafazolin",
+   "golongan": "Mata dan THT",
+   "nama": "Nafazolin tetes mata",
+   "rute": [
+    "tetes mata"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 1 tetes"
     ]
    }
   },
@@ -4349,7 +4415,10 @@
    "dosis": {
     "dewasa": [
      "1 tetes tiap 15 menit 4 kali",
-     "4 x 1 tetes"
+     "4 x 1 tetes",
+     "tiap 30 menit selama 1–2 jam lalu tiap 6 jam",
+     "4% 1 x sehari",
+     "2% 1 tetes saja"
     ]
    }
   },
@@ -4358,12 +4427,16 @@
    "golongan": "Mata dan THT",
    "nama": "Asetazolamid",
    "rute": [
-    "PO"
+    "PO",
+    "IV"
    ],
    "dosis": {
     "dewasa": [
-     "500 mg lalu 4 x 250 mg",
-     "3 x 250 mg"
+     "3 x 250 mg",
+     "2 x 500 mg",
+     "500 mg IV, setelah 1 jam 4 x 250 mg",
+     "125 mg IV dosis tunggal",
+     "2 g IV"
     ]
    }
   },
@@ -5003,6 +5076,11 @@
    "id": "nf-restrain",
    "grup": "Nonfarmakologis",
    "nama": "Restrain fisik ketat dan sumpal mulut"
+  },
+  {
+   "id": "nf-ruang-gelap",
+   "grup": "Nonfarmakologis",
+   "nama": "Tempatkan pasien di ruang gelap"
   },
   {
    "id": "nf-sendok",

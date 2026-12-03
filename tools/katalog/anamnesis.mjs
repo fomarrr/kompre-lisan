@@ -31,6 +31,7 @@ mt-nyeri | Nyeri mata | Tanyakan nyeri mata | Tidak, Dok.
 mt-sekret | Kotoran mata | Tanyakan kotoran atau berair | Tidak ada, Dok.
 mt-ganda | Penglihatan ganda | Tanyakan penglihatan ganda | Tidak, Dok.
 mt-silau | Silau | Tanyakan silau atau melihat pelangi | Tidak, Dok.
+mt-pencetus | Pencetus | Tanyakan pencetus (ruang gelap, obat tetes baru) | Tidak ada pencetus, Dok.
 == THT
 th-pendengaran | Pendengaran | Tanyakan gangguan pendengaran | Pendengaran baik, Dok.
 th-telinga | Nyeri telinga | Tanyakan nyeri atau cairan telinga | Tidak ada, Dok.
@@ -182,6 +183,7 @@ rpk-kanker | Kanker keluarga | Tanyakan keluarga dengan kanker | Tidak ada, Dok.
 rpk-atopi | Alergi keluarga | Tanyakan keluarga dengan asma atau alergi | Tidak ada, Dok.
 rpk-serupa | Keluhan serupa | Tanyakan keluarga atau tetangga dengan keluhan serupa | Tidak ada, Dok.
 rpk-tb | TB keluarga | Tanyakan keluarga serumah yang batuk lama | Tidak ada, Dok.
+rpk-mata | Penyakit mata keluarga | Tanyakan keluarga dengan glaukoma atau penyakit mata | Tidak ada, Dok.
 == Sosial-ekonomi
 so-pekerjaan | Pekerjaan | Tanyakan pekerjaan | Karyawan swasta, Dok. ;; Masih sekolah, Dok. ;; Di rumah dengan ibunya, Dok.
 so-tinggal | Tinggal dengan | Tanyakan tinggal dengan siapa dan kondisi rumah | Tinggal dengan keluarga, rumah permanen, Dok. ;; Tinggal dengan orang tua, Dok.
