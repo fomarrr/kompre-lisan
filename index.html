@@ -235,8 +235,12 @@
     .bubble { max-width: 85%; padding: 9px 13px; border-radius: 18px; font-size: 15px; line-height: 1.45; animation: reveal .35s var(--spring-soft) both; }
     .bubble.pas { align-self: flex-start; background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--hairline); border-bottom-left-radius: 6px; }
     .bubble.me { align-self: flex-end; background: rgb(var(--a-500)); color: #fff; border-bottom-right-radius: 6px; }
-    .ptabs { position: sticky; top: var(--phdr-h, 112px); z-index: 30; display: flex; gap: 4px; overflow-x: auto; padding: 4px; margin: 0 0 12px; border-radius: 999px; background: var(--glass-strong); -webkit-backdrop-filter: blur(20px) saturate(180%); backdrop-filter: blur(20px) saturate(180%); box-shadow: inset 0 0 0 1px var(--hairline); scrollbar-width: none; }
-    .ptabs::-webkit-scrollbar { display: none; }
+    .ptabs { position: sticky; top: var(--phdr-h, 112px); z-index: 30; padding: 4px; margin: 0 0 12px; border-radius: 999px; background: var(--glass-strong); -webkit-backdrop-filter: blur(20px) saturate(180%); backdrop-filter: blur(20px) saturate(180%); box-shadow: inset 0 0 0 1px var(--hairline); }
+    .ptabs-in { position: relative; display: flex; gap: 4px; overflow-x: auto; border-radius: 999px; scrollbar-width: none; overscroll-behavior-x: contain;
+      --fl: 0px; --fr: 0px; -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--fl), #000 calc(100% - var(--fr)), transparent);
+      mask-image: linear-gradient(to right, transparent, #000 var(--fl), #000 calc(100% - var(--fr)), transparent); }
+    .ptabs-in::-webkit-scrollbar { display: none; }
+    .ptabs-in.fade-l { --fl: 32px; } .ptabs-in.fade-r { --fr: 32px; }
     .ptabs button { flex: none; border: 0; background: transparent; padding: 7px 13px; border-radius: 999px; font: inherit; font-size: 13px; font-weight: 600; color: rgb(var(--n-600)); cursor: pointer; white-space: nowrap; }
     .ptabs button[aria-selected="true"] { background: var(--surface-raised); color: rgb(var(--n-900)); box-shadow: 0 1px 2px rgb(0 0 0 / .08), inset 0 0 0 1px var(--hairline); }
     .pgrup + .pgrup { margin-top: 14px; }
@@ -498,11 +502,11 @@
   <footer>Disusun dari catatan kasus angkatan sebelumnya<br /><span class="mono" id="verLabel"></span></footer>
 
   <noscript><p style="padding:16px">Aplikasi ini memerlukan JavaScript.</p></noscript>
-  <script>const APP_VERSION = '2026-12-03-18';</script>
-  <script src="data/pasien/index.js?v=2026-12-03-18"></script>
-  <script src="data/cases/index.js?v=2026-12-03-18"></script>
-  <script src="js/core.js?v=2026-12-03-18"></script>
-  <script src="js/qr.js?v=2026-12-03-18"></script>
-  <script src="js/app.js?v=2026-12-03-18"></script>
+  <script>const APP_VERSION = '2026-12-03-19';</script>
+  <script src="data/pasien/index.js?v=2026-12-03-19"></script>
+  <script src="data/cases/index.js?v=2026-12-03-19"></script>
+  <script src="js/core.js?v=2026-12-03-19"></script>
+  <script src="js/qr.js?v=2026-12-03-19"></script>
+  <script src="js/app.js?v=2026-12-03-19"></script>
 </body>
 </html>

@@ -25,7 +25,7 @@ Cara ukur: skrip audit di browser (rasio kontras WCAG per elemen teks terhadap l
 
 9. **Spacing lewat inline style.** ±100 `style="margin…"` di `js/app.js` dengan nilai campuran (6, 8, 10, 12, 14px). Tampak konsisten di layar, tapi rawan bergeser; sebaiknya kelas utilitas jarak.
 10. **Ukuran label 11px dan teks `.tiny` 12px** di layar padat (label kartu, catatan biaya waktu). Kontras lolos; keterbacaan di HP kecil pas-pasan.
-11. **Tab Pasien bergulir horizontal** di 390px ("Diagnosis", "Edukasi", "Disposisi" tersembunyi di kanan) tanpa petunjuk visual selain potongan teks.
+11. ~~**Tab Pasien bergulir horizontal** tanpa petunjuk.~~ Diperbaiki di 2026-12-03-19: fade di tepi yang masih menyembunyikan tab, tab aktif otomatis digulir agar terlihat penuh.
 12. **Konsistensi tombol kembali.** Halaman flashcard memakai "Kembali" (ghost, kiri atas), debrief Pasien memakai "Pasien", debrief ujian memakai tombol di bawah konten. Fungsinya benar; posisinya belum seragam.
 13. **Tanpa skip link** ke konten utama. Header pendek, jadi dampaknya kecil.
 

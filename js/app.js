@@ -949,16 +949,32 @@
         <p class="small" id="pStatus" style="margin-top:8px"></p>
         <blockquote class="pquote">“${esc(p.pembuka)}”</blockquote>
       </div>
-      <div class="ptabs" role="tablist">${TABS.map(([id, l]) => `<button type="button" role="tab" data-tab="${id}" aria-selected="${pasTab === id}">${l}</button>`).join("")}</div>
+      <div class="ptabs"><div class="ptabs-in" role="tablist">${TABS.map(([id, l]) => `<button type="button" role="tab" data-tab="${id}" aria-selected="${pasTab === id}">${l}</button>`).join("")}</div></div>
       <div id="pPanel"></div>`;
     drawVital(el);
     drawPanel(el);
     segarkan(el, false);
+    // Tabs scroll sideways on narrow screens: fade the edge that still hides tabs, keep the active tab fully visible
+    const tabsIn = $(".ptabs-in", el);
+    const tandaiTepi = () => {
+      const kiri = tabsIn.scrollLeft > 2, kanan = tabsIn.scrollLeft + tabsIn.clientWidth < tabsIn.scrollWidth - 2;
+      tabsIn.classList.toggle("fade-l", kiri); tabsIn.classList.toggle("fade-r", kanan);
+    };
+    const tampilkanTab = (b, halus) => {
+      const pad = 28, kiri = b.offsetLeft - pad, kanan = b.offsetLeft + b.offsetWidth + pad - tabsIn.clientWidth;
+      const ke = tabsIn.scrollLeft > kiri ? kiri : tabsIn.scrollLeft < kanan ? kanan : null;
+      if (ke !== null) tabsIn.scrollTo({ left: Math.max(0, ke), behavior: halus && !matchMedia("(prefers-reduced-motion: reduce)").matches ? "smooth" : "auto" });
+    };
+    tabsIn.addEventListener("scroll", tandaiTepi, { passive: true });
+    if (window.ResizeObserver) new ResizeObserver(tandaiTepi).observe(tabsIn);
+    const aktif = $('[aria-selected="true"]', tabsIn);
+    if (aktif) tampilkanTab(aktif, false);
+    tandaiTepi();
     $$("[data-tab]", el).forEach((b) => b.addEventListener("click", () => {
       pasTab = b.dataset.tab; pasPilihDosis = "";
       $$("[data-tab]", el).forEach((x) => x.setAttribute("aria-selected", x === b));
       drawPanel(el);
-      b.scrollIntoView({ block: "nearest", inline: "nearest" });
+      tampilkanTab(b, true);
     }));
     $$("[data-tunggu]", el).forEach((b) => b.addEventListener("click", () => tunggu(el, Number(b.dataset.tunggu))));
     $("#pNext", el).addEventListener("click", () => { const d = KL.sisaHasilBerikutnya(pas, pasData); if (d > 0) tunggu(el, d, true); });
