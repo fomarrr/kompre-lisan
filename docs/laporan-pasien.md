@@ -117,3 +117,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Itrakonazol 2 x 200 mg (tercantum di slide) dinilai **salah** karena azol oral dihindari pada kehamilan; flukonazol dan ketokonazol berbahaya.
 - ⚠ Usia kehamilan 26 minggu dari coretan slide (28 − 2); status TT "tidak diketahui" dibuat AI agar TT 0,5 mL IM menjadi tindakan benar.
 - ⚠ Suplemen besi 60 mg + folat 400 mcg dinilai benar (ANC rutin slide); Hb 11,6 dan lab ANC lain buatan AI.
+
+### k11: preeklampsia berat, puskesmas PONED (akut)
+- ⚠ Ronki di slide ditafsirkan edema paru ringan (foto toraks buatan AI); cairan guyur dinilai berbahaya.
+- ⚠ Usia kehamilan 33 minggu buatan AI (vignette "8 bulan"); terminasi di puskesmas dinilai salah (waktu).
+- ⚠ Klasifikasi derajat (PE tanpa/dengan gejala berat, eklampsia, HELLP) memakai kriteria slide; lab fungsi hati-ginjal normal buatan AI.
+- ⚠ Status "meninggal" bila kejang 20 menit tanpa MgSO4: penyederhanaan AI.
