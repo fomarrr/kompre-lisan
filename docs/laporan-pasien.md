@@ -203,3 +203,8 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ BB 60 kg (dosis pirimetamin 3 x 25 mg), CD4 45, CT lesi multipel, GeneXpert positif, IgG toksoplasma positif buatan AI; CSS normal dari slide.
 - ⚠ Kotrimoksazol profilaksis dinilai netral (waktu) saat fase akut; ARV hari ini salah (waktu, risiko IRIS) — keduanya keputusan AI.
 - ⚠ Deksametason benar karena CT menunjukkan edema vasogenik (slide: steroid bila edema).
+
+### k29: mata merah kronik pekerja las, poli klinik perusahaan (kronik)
+- ⚠ Slide menulis "konjungtivitis ec infeksi dd/ non-infeksi"; dipilih non-infeksi (iritan pajanan kerja) karena perih dominan, membaik saat libur, swab tanpa bakteri. Antibiotik dinilai salah, asiklovir/setirizin netral.
+- ⚠ Tidak ada obat benar berdosis (air mata buatan tanpa dosis di slide), jadi tidak ada jebakan dosis; dosis ofloksasin/kloramfenikol hanya muncul sebagai pengecoh segolongan.
+- ⚠ Steroid tetes jangka panjang tanpa kontrol dinilai berbahaya (fluorometolon ada di slide untuk alergi berat; tidak ditawarkan dengan dosis slide).
