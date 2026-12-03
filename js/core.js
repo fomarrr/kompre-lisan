@@ -511,7 +511,7 @@
   function mulaiPasien(p, t) {
     const st = (p.status || [])[0];
     return { caseId: p.id, jam: 0, tanya: [], pf: [], pp: {}, tindakan: [], status: st ? st.id : "",
-      riwayatStatus: st ? [{ id: st.id, t: 0 }] : [], diagnosis: { kerja: "", dd: [] }, edukasi: [],
+      riwayatStatus: st ? [{ id: st.id, t: 0 }] : [], diagnosis: { kerja: "", dd: [], derajat: "" }, edukasi: [],
       disposisi: { pilih: "", alasan: "" }, mulai: num(t), selesai: false };
   }
 
@@ -598,6 +598,27 @@
   }
 
   const persenArea = (kena, total) => ({ kena, total, persen: pct(kena, total) });
+  // Diagnosis options are objects {teks, alasan}; plain strings are still accepted
+  const teksOpsi = (o) => (typeof o === "string" ? o : (o && o.teks) || "");
+  // A correct treatment can carry a timing rule: given only after other treatments (setelah) and/or by a minute (maksMenit)
+  function tepatWaktu(ses, x, g) {
+    const w = x.waktu;
+    if (!w) return true;
+    const i = ses.tindakan.indexOf(g);
+    if ((w.setelah || []).some((id) => !ses.tindakan.slice(0, i).some((y) => y.id === id))) return false;
+    if (w.maksMenit !== undefined && g.t > w.maksMenit * 60) return false;
+    return true;
+  }
+  // Every option the student can pick in a patient file, for the debrief and the validator
+  const GRUP_TINDAKAN = { oksigen: "Oksigen & jalan napas", cairan: "Cairan", obat: "Obat", prosedur: "Prosedur", monitoring: "Monitoring", rujukan: "Rujukan/konsultasi" };
+  const TIPE_PENGECOH = { segolongan: "Obat segolongan/mirip, bukan pilihan", kontraindikasi: "Kontraindikasi pada pasien ini", berlebihan: "Tidak perlu (berlebihan)",
+    usang: "Praktik usang/mitos", waktu: "Waktu salah", lain: "Tidak tepat" };
+  const JEBAKAN_DOSIS = { "mg-mcg": "mg vs mcg", "dewasa-anak": "dosis dewasa pada anak", "harian-perkali": "dosis harian vs per kali", rute: "rute salah", frekuensi: "frekuensi salah", dosis: "besar dosis salah" };
+  const JENIS_PENGECOH_DIAG = { lookalike: "Mirip, dibedakan satu temuan kunci", derajat: "Klasifikasi/derajat salah", komplikasi: "Komplikasi/penyerta belum terbukti", lain: "Lain" };
+  function opsiDiagnosis(p) {
+    const d = p.diagnosis || {};
+    return [d.kerja, ...(d.dd || []).map(teksOpsi), ...(d.pengecoh || []).map(teksOpsi)].filter(Boolean);
+  }
   function skorPasien(ses, p) {
     const area = {}, terlewat = [], tidakPerlu = [], tindakanBuruk = [], pengecoh = [];
     const kunciDari = (daftar, dipakai, jenis) => {
@@ -615,30 +636,51 @@
       const g = ses.tindakan.find((y) => y.id === x.id);
       if (!g) { terlewat.push({ jenis: "tindakan", id: x.id }); continue; }
       const opsi = x.dosisOpsi || [];
-      if (!opsi.length || (opsi[g.dosis] && opsi[g.dosis].benar)) kena += 1;
-      else { kena += 0.5; tindakanBuruk.push({ id: x.id, masalah: "dosis" }); }
+      let nilai = 1;
+      if (opsi.length && !(opsi[g.dosis] && opsi[g.dosis].benar)) { nilai *= 0.5; tindakanBuruk.push({ id: x.id, masalah: "dosis", dosis: g.dosis }); }
+      if (!tepatWaktu(ses, x, g)) { nilai *= 0.5; tindakanBuruk.push({ id: x.id, masalah: "waktu" }); }
+      kena += nilai;
     }
     for (const g of ses.tindakan) {
       const x = itemPasien(p, "tindakan", g.id);
       if (x && (x.nilai === "salah" || x.nilai === "berbahaya")) tindakanBuruk.push({ id: x.id, masalah: x.nilai });
     }
     area.tindakan = persenArea(kena, benar.length);
-    const d = p.diagnosis || {};
-    const kerjaOk = cocokDiagnosis(ses.diagnosis.kerja, [d.kerja, ...(d.sinonim || [])]);
-    const ddOk = (d.dd || []).filter((x) => ses.diagnosis.dd.some((y) => normDiag(y) === normDiag(x))).length;
-    for (const y of ses.diagnosis.dd) if ((d.pengecoh || []).some((x) => normDiag(x) === normDiag(y))) pengecoh.push(y);
-    area.diagnosis = persenArea((kerjaOk ? 1 : 0) + ddOk, 1 + (d.dd || []).length);
+    const d = p.diagnosis || {}, sd = ses.diagnosis;
+    const kerjaOk = cocokDiagnosis(sd.kerja, [d.kerja, ...(d.sinonim || [])]);
+    const dd = (d.dd || []).map(teksOpsi);
+    const ddOk = dd.filter((x) => (sd.dd || []).some((y) => normDiag(y) === normDiag(x))).length;
+    const klas = d.klasifikasi, klasOk = !!klas && (klas.opsi || []).some((o) => o.benar && o.teks === sd.derajat);
+    // every distractor picked (as working diagnosis or differential) is explained in the debrief
+    for (const y of [sd.kerja, ...(sd.dd || [])].filter(Boolean)) {
+      const x = (d.pengecoh || []).find((o) => normDiag(teksOpsi(o)) === normDiag(y));
+      if (x && !pengecoh.some((z) => z.teks === teksOpsi(x))) pengecoh.push({ teks: teksOpsi(x), jenis: x.jenis || "", alasan: x.alasan || "", sebagai: y === sd.kerja ? "kerja" : "dd" });
+    }
+    let kerjaSalah = null;
+    if (sd.kerja && !kerjaOk) {
+      const x = [...(d.dd || []), ...(d.pengecoh || [])].find((o) => normDiag(teksOpsi(o)) === normDiag(sd.kerja));
+      kerjaSalah = { teks: sd.kerja, alasan: (x && x.alasan) || "" };
+    }
+    const ddTerlewat = (d.dd || []).filter((o) => !(sd.dd || []).some((y) => normDiag(y) === normDiag(teksOpsi(o))) && normDiag(sd.kerja) !== normDiag(teksOpsi(o)))
+      .map((o) => ({ teks: teksOpsi(o), alasan: o.alasan || "" }));
+    const derajatSalah = klas && sd.derajat && !klasOk ? (klas.opsi || []).find((o) => o.teks === sd.derajat) || null : null;
+    area.diagnosis = persenArea((kerjaOk ? 1 : 0) + ddOk + (klasOk ? 1 : 0), 1 + dd.length + (klas ? 1 : 0));
     const ek = (p.edukasi || []).filter((x) => x.kunci);
     for (const x of ek) if (!ses.edukasi.includes(x.id)) terlewat.push({ jenis: "edukasi", id: x.id });
     area.edukasi = persenArea(ek.filter((x) => ses.edukasi.includes(x.id)).length, ek.length);
+    const edukasiSalah = (p.edukasi || []).filter((x) => !x.kunci && ses.edukasi.includes(x.id)).map((x) => x.id);
     const disp = p.disposisi || {}, alasanOk = (disp.alasanOpsi || []).some((x) => x.benar && x.teks === ses.disposisi.alasan);
     area.disposisi = persenArea((ses.disposisi.pilih === disp.benar ? 1 : 0) + (alasanOk ? 1 : 0), 2);
+    const disposisiSalah = {
+      pilih: ses.disposisi.pilih && ses.disposisi.pilih !== disp.benar ? { teks: ses.disposisi.pilih, alasan: (disp.penjelasan || {})[ses.disposisi.pilih] || "" } : null,
+      alasan: ses.disposisi.alasan && !alasanOk ? (disp.alasanOpsi || []).find((x) => x.teks === ses.disposisi.alasan) || null : null,
+    };
     const target = (p.targetWaktu || []).map((x) => {
       const t = x.jenis === "pp" ? ses.pp[x.ref] : (ses.tindakan.find((y) => y.id === x.ref) || {}).t;
       return { id: x.id, label: x.label, ok: t !== undefined && t <= x.menit * 60, menit: t === undefined ? null : Math.round(t / 60) };
     });
     const sum = Object.values(area).reduce((a, x) => [a[0] + x.kena, a[1] + x.total], [0, 0]);
-    return { area, total: persenArea(sum[0], sum[1]), kerjaOk, terlewat, tidakPerlu, tindakanBuruk, pengecoh, target };
+    return { area, total: persenArea(sum[0], sum[1]), kerjaOk, kerjaSalah, ddTerlewat, derajatSalah, terlewat, tidakPerlu, tindakanBuruk, pengecoh, edukasiSalah, disposisiSalah, target };
   }
 
   // Lab pairs that must agree within one patient
@@ -689,14 +731,28 @@
       if (!String(x.hasil || "").trim()) (x.kunci ? e : (m) => warnings.push(m))(`${x.id}: pp ${x.kunci ? "kunci " : ""}tanpa hasil`);
     }
     const teksKasus = normDosis((kasus.bagian || []).map((b) => b.isi).join("\n"));
+    const tidSemua = new Set((p.tindakan || []).map((x) => x.id));
     for (const x of p.tindakan || []) {
       if (!["benar", "netral", "salah", "berbahaya"].includes(x.nilai)) e(`${x.id}: nilai tindakan tidak dikenal`);
       if (!String(x.alasan || "").trim()) e(`${x.id}: tindakan tanpa alasan`);
+      if (!GRUP_TINDAKAN[x.grup]) e(`${x.id}: grup tindakan harus salah satu dari ${Object.keys(GRUP_TINDAKAN).join("/")}`);
+      if (x.nilai !== "benar" && !TIPE_PENGECOH[x.tipe]) e(`${x.id}: pengecoh butuh tipe (${Object.keys(TIPE_PENGECOH).join("/")})`);
       const benar = (x.dosisOpsi || []).filter((o) => o.benar);
       if (x.nilai === "benar" && (x.dosisOpsi || []).length) {
         if (benar.length !== 1) e(`${x.id}: harus tepat satu dosis benar`);
         for (const o of benar) if (!teksKasus.includes(normDosis(o.teks))) e(`${x.id}: dosis benar "${o.teks}" tidak ada di jawaban kasus`);
       } else if (benar.length && x.nilai !== "benar") e(`${x.id}: dosis benar pada tindakan yang tidak benar`);
+      for (const o of x.dosisOpsi || []) {
+        if (!o.benar && !String(o.alasan || "").trim()) e(`${x.id}: opsi dosis "${o.teks}" tanpa alasan`);
+        if (o.jebakan && !JEBAKAN_DOSIS[o.jebakan]) e(`${x.id}: jebakan dosis tidak dikenal: ${o.jebakan}`);
+      }
+      const ts = (x.dosisOpsi || []).map((o) => o.label || o.teks);
+      if (new Set(ts).size !== ts.length) e(`${x.id}: opsi dosis ganda`);
+      if (x.waktu) {
+        if (x.nilai !== "benar") e(`${x.id}: aturan waktu hanya untuk tindakan benar`);
+        for (const id of x.waktu.setelah || []) if (!tidSemua.has(id) || id === x.id) e(`${x.id}: waktu.setelah merujuk tindakan tak dikenal: ${id}`);
+        if (!String(x.waktu.alasan || "").trim()) e(`${x.id}: aturan waktu tanpa alasan`);
+      }
     }
     const graf = p.status || [];
     if (!graf.length) {
@@ -723,15 +779,65 @@
     const d = p.diagnosis || {};
     if (!d.kerja) e("diagnosis kerja kosong");
     if (!Array.isArray(d.dd) || !Array.isArray(d.pengecoh) || !Array.isArray(d.sinonim)) e("diagnosis butuh sinonim, dd, pengecoh (daftar)");
+    else {
+      for (const o of [...d.dd, ...d.pengecoh]) {
+        if (!isObj(o) || !String(o.teks || "").trim()) { e("opsi diagnosis harus {teks, alasan}"); continue; }
+        if (!String(o.alasan || "").trim()) e(`diagnosis "${o.teks}": tanpa alasan pembeda`);
+      }
+      for (const o of d.pengecoh) if (isObj(o) && !JENIS_PENGECOH_DIAG[o.jenis]) e(`diagnosis "${o.teks}": jenis pengecoh harus ${Object.keys(JENIS_PENGECOH_DIAG).join("/")}`);
+      const semuaD = opsiDiagnosis(p).map(normDiag);
+      for (const t of semuaD.filter((x, i) => semuaD.indexOf(x) !== i)) e(`opsi diagnosis ganda: ${t}`);
+      for (const o of [...d.dd, ...d.pengecoh]) if (isObj(o) && cocokDiagnosis(o.teks, d.sinonim)) e(`diagnosis "${o.teks}" sama dengan sinonim diagnosis kerja`);
+    }
+    if (d.klasifikasi) {
+      const k = d.klasifikasi;
+      if (!String(k.tanya || "").trim()) e("klasifikasi tanpa pertanyaan");
+      if ((k.opsi || []).filter((o) => o.benar).length !== 1) e("klasifikasi butuh tepat satu opsi benar");
+      if ((k.opsi || []).length < 3) e("klasifikasi butuh minimal 3 opsi");
+      for (const o of k.opsi || []) if (!o.benar && !String(o.alasan || "").trim()) e(`klasifikasi "${o.teks}": tanpa alasan`);
+    }
     if (!(p.edukasi || []).some((x) => x.kunci)) e("edukasi tanpa poin kunci");
+    for (const x of p.edukasi || []) if (!x.kunci && !String(x.alasan || "").trim()) e(`${x.id}: edukasi pengecoh tanpa alasan`);
     const disp = p.disposisi || {};
     if (!DISPOSISI.includes(disp.benar)) e("disposisi benar harus pulang/kontrol/rawat/rujuk");
     if ((disp.alasanOpsi || []).filter((x) => x.benar).length !== 1) e("disposisi butuh tepat satu alasan benar");
+    for (const x of disp.alasanOpsi || []) if (!x.benar && !String(x.alasan || "").trim()) e(`disposisi "${x.teks}": pengecoh tanpa alasan`);
+    for (const k of DISPOSISI) if (k !== disp.benar && !String((disp.penjelasan || {})[k] || "").trim()) e(`disposisi: penjelasan "${k}" kosong`);
     for (const t of p.targetWaktu || []) {
       const ada = t.jenis === "pp" ? (p.pp || []).some((x) => x.id === t.ref) : (p.tindakan || []).some((x) => x.id === t.ref);
       if (!ada || !(num(t.menit) > 0)) e(`target waktu ${t.id}: rujukan atau menit tidak sah`);
     }
     for (const m of labBertentangan((p.pp || []).map((x) => x.hasil).join("; "))) e(`lab bertentangan: ${m}`);
+    return { errors, warnings };
+  }
+
+  // Volume and variety of options (owner's distractor rules 2026-12-03). Separate from cekPasien so the structural
+  // checks stay testable on small fixtures; the validator runs both on real data.
+  const BATAS_PASIEN = { tindakanMin: 15, tindakanMaks: 25, grupMin: 3, diagnosisMin: 10, diagnosisMaks: 15, edukasiPengecohMin: 3, alasanDisposisiMin: 5 };
+  function cekJumlahPasien(p) {
+    const errors = [], warnings = [], B = BATAS_PASIEN;
+    const t = p.tindakan || [];
+    if (t.length < B.tindakanMin) errors.push(`tindakan ${t.length} opsi, minimal ${B.tindakanMin}`);
+    if (t.length > B.tindakanMaks) warnings.push(`tindakan ${t.length} opsi, target maksimal ${B.tindakanMaks}`);
+    const grup = new Set(t.map((x) => x.grup));
+    if (grup.size < B.grupMin) errors.push(`tindakan hanya di ${grup.size} kelompok, minimal ${B.grupMin}`);
+    if (!t.some((x) => x.nilai === "berbahaya")) {
+      if (String(p.tanpaBerbahaya || "").trim()) warnings.push(`tanpa opsi berbahaya: ${p.tanpaBerbahaya}`);
+      else errors.push("tidak ada opsi tindakan berbahaya (isi tanpaBerbahaya dengan alasan bila memang tidak relevan)");
+    }
+    const tipe = new Set(t.filter((x) => x.nilai !== "benar").map((x) => x.tipe));
+    if (t.some((x) => x.waktu)) tipe.add("waktu");
+    for (const k of ["segolongan", "berlebihan", "usang", "waktu"]) if (!tipe.has(k)) warnings.push(`tidak ada pengecoh tindakan tipe ${k}`);
+    if (!t.some((x) => x.nilai === "benar" && (x.dosisOpsi || []).some((o) => !o.benar))) warnings.push("tidak ada jebakan dosis pada obat benar");
+    const n = opsiDiagnosis(p).length, d = p.diagnosis || {};
+    if (n < B.diagnosisMin) errors.push(`diagnosis ${n} opsi, minimal ${B.diagnosisMin}`);
+    if (n > B.diagnosisMaks) warnings.push(`diagnosis ${n} opsi, target maksimal ${B.diagnosisMaks}`);
+    for (const k of ["lookalike", "komplikasi"]) if (!(d.pengecoh || []).some((o) => o.jenis === k)) warnings.push(`tidak ada pengecoh diagnosis jenis ${k}`);
+    const ep = (p.edukasi || []).filter((x) => !x.kunci).length;
+    if (ep < B.edukasiPengecohMin) errors.push(`edukasi pengecoh ${ep}, minimal ${B.edukasiPengecohMin}`);
+    const ao = (p.disposisi || {}).alasanOpsi || [];
+    if (ao.length < B.alasanDisposisiMin) errors.push(`alasan disposisi ${ao.length} opsi, minimal ${B.alasanDisposisiMin}`);
+    for (const k of ["ringan", "berlebihan"]) if (!ao.some((x) => x.jenis === k)) errors.push(`alasan disposisi tanpa opsi yang terlalu ${k === "ringan" ? "ringan" : "berlebihan"} (jenis: ${k})`);
     return { errors, warnings };
   }
 
@@ -923,7 +1029,7 @@
     siapSimulasi, bagianUjian, antreanStase, ambilAntrean, lanjutanBagian, biayaSegmen, fmtJam, fmtBiaya, isiSegmen, tambahWaktu, jamBagian, jamTotal,
     bukaSegmen, cekSegmen, sudahCek, statusSegmen, belumDikerjakan, nilaiSegmen, ringkasVignette,
     emptyState, normState, mergeState, bersihkanProgres, jalankanMigrasi,
-    hitungJatuhTempo, BIAYA_PASIEN, mulaiPasien, aksiPasien, majuJam, evaluasiStatus, vitalPasien, statusPasien, hasilPP, sisaHasilBerikutnya, cocokDiagnosis, skorPasien, labBertentangan, cekPasien, createStore, dayKey, encodeTransfer, decodeTransfer,
+    hitungJatuhTempo, BIAYA_PASIEN, mulaiPasien, aksiPasien, majuJam, evaluasiStatus, vitalPasien, statusPasien, hasilPP, sisaHasilBerikutnya, cocokDiagnosis, skorPasien, labBertentangan, cekPasien, cekJumlahPasien, BATAS_PASIEN, GRUP_TINDAKAN, TIPE_PENGECOH, JEBAKAN_DOSIS, JENIS_PENGECOH_DIAG, opsiDiagnosis, teksOpsi, createStore, dayKey, encodeTransfer, decodeTransfer,
     utcDay, syncTotal, bumpSync, syncPlan,
     createDictation,
   };
