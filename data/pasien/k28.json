@@ -355,7 +355,6 @@
    "label": "Asetazolamid",
    "aksi": "Berikan asetazolamid",
    "nama": "Asetazolamid IV",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "500 mg IV, setelah 1 jam 4 x 250 mg",
@@ -365,12 +364,16 @@
     {
      "teks": "x",
      "benar": false,
-     "label": "125 mg IV dosis tunggal"
+     "label": "125 mg IV dosis tunggal",
+     "alasan": "Terlalu kecil untuk TIO 58; slide 500 mg IV lalu 4 x 250 mg.",
+     "jebakan": "dosis"
     },
     {
      "teks": "x",
      "benar": false,
-     "label": "2 g IV"
+     "label": "2 g IV",
+     "alasan": "Empat kali dosis awal slide; risiko asidosis dan hipokalemia berat.",
+     "jebakan": "dosis"
     }
    ],
    "nilai": "benar",
@@ -378,14 +381,14 @@
    "segmen": [
     "tatalaksana/c1"
    ],
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "grup": "obat"
   },
   {
    "id": "kcl",
    "label": "KCl",
    "aksi": "Berikan KCl",
    "nama": "KCl oral",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "KCl 500 mg",
@@ -395,7 +398,9 @@
     {
      "teks": "x",
      "benar": false,
-     "label": "5 g"
+     "label": "5 g",
+     "alasan": "Sepuluh kali dosis slide (500 mg); keliru mg dan g berisiko hiperkalemia.",
+     "jebakan": "dosis"
     }
    ],
    "nilai": "benar",
@@ -403,14 +408,14 @@
    "segmen": [
     "tatalaksana/c1"
    ],
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "grup": "obat"
   },
   {
    "id": "timolol",
    "label": "Timolol",
    "aksi": "Berikan timolol tetes",
    "nama": "Timolol tetes",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "0,5% 2 x 1 tetes",
@@ -419,12 +424,16 @@
     {
      "teks": "x",
      "benar": false,
-     "label": "2% tiap jam"
+     "label": "2% tiap jam",
+     "alasan": "Sediaan timolol 0,5%; tiap jam meningkatkan efek sistemik (bradikardia, bronkospasme).",
+     "jebakan": "frekuensi"
     },
     {
      "teks": "x",
      "benar": false,
-     "label": "0,5% 6 x 2 tetes"
+     "label": "0,5% 6 x 2 tetes",
+     "alasan": "Slide 2 x 1 tetes; frekuensi berlebihan menambah efek sistemik beta-blocker.",
+     "jebakan": "frekuensi"
     }
    ],
    "nilai": "benar",
@@ -432,14 +441,14 @@
    "segmen": [
     "tatalaksana/c2"
    ],
-   "respons": "Diteteskan."
+   "respons": "Diteteskan.",
+   "grup": "obat"
   },
   {
    "id": "pilo",
    "label": "Pilokarpin",
    "aksi": "Berikan pilokarpin tetes",
    "nama": "Pilokarpin tetes",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "2% tiap 30 menit selama 1–2 jam lalu tiap 6 jam",
@@ -449,12 +458,16 @@
     {
      "teks": "x",
      "benar": false,
-     "label": "4% 1 x sehari"
+     "label": "4% 1 x sehari",
+     "alasan": "Fase akut butuh pilokarpin 2% tiap 30 menit 1–2 jam lalu tiap 6 jam (slide).",
+     "jebakan": "frekuensi"
     },
     {
      "teks": "x",
      "benar": false,
-     "label": "2% 1 tetes saja"
+     "label": "2% 1 tetes saja",
+     "alasan": "Satu tetes tidak cukup; diulang tiap 30 menit lalu tiap 6 jam (slide).",
+     "jebakan": "frekuensi"
     }
    ],
    "nilai": "benar",
@@ -462,14 +475,20 @@
    "segmen": [
     "tatalaksana/c3"
    ],
-   "respons": "Diteteskan."
+   "respons": "Diteteskan.",
+   "grup": "obat",
+   "waktu": {
+    "setelah": [
+     "aseta"
+    ],
+    "alasan": "Pilokarpin baru efektif setelah TIO < 40 (30–60 menit setelah penurun produksi akueous); saat TIO sangat tinggi sfingter iris iskemik (slide)."
+   }
   },
   {
    "id": "manitol",
    "label": "Manitol",
    "aksi": "Berikan manitol IV",
    "nama": "Manitol 20% IV",
-   "jenis": "cairan",
    "dosisOpsi": [
     {
      "teks": "20% 2 g/kg",
@@ -479,12 +498,16 @@
     {
      "teks": "x",
      "benar": false,
-     "label": "0,1 g/kg"
+     "label": "0,1 g/kg",
+     "alasan": "Terlalu kecil; slide 2 g/kg bila TIO > 40–50.",
+     "jebakan": "dosis"
     },
     {
      "teks": "x",
      "benar": false,
-     "label": "5 g/kg"
+     "label": "5 g/kg",
+     "alasan": "Dosis berlebihan: risiko kelebihan cairan dan gangguan elektrolit.",
+     "jebakan": "dosis"
     }
    ],
    "nilai": "benar",
@@ -492,14 +515,14 @@
    "segmen": [
     "tatalaksana/c4"
    ],
-   "respons": "Infus berjalan."
+   "respons": "Infus berjalan.",
+   "grup": "cairan"
   },
   {
    "id": "deksa",
    "label": "Deksametason tetes",
    "aksi": "Berikan deksametason tetes",
    "nama": "Deksametason tetes mata",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "tetes 3–4x/hari",
@@ -509,7 +532,9 @@
     {
      "teks": "x",
      "benar": false,
-     "label": "1 tetes tiap 10 menit"
+     "label": "1 tetes tiap 10 menit",
+     "alasan": "Slide 3–4x/hari; tetes steroid tiap 10 menit berlebihan.",
+     "jebakan": "frekuensi"
     }
    ],
    "nilai": "benar",
@@ -517,54 +542,178 @@
    "segmen": [
     "tatalaksana/c5"
    ],
-   "respons": "Diteteskan."
+   "respons": "Diteteskan.",
+   "grup": "obat"
   },
   {
    "id": "suportif",
    "label": "Analgetik, antiemetik",
    "aksi": "Berikan analgetik dan antiemetik",
    "nama": "Analgetik dan antiemetik",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "benar",
    "alasan": "Suportif: analgetik, antiemetik, batasi cairan (slide).",
    "segmen": [
     "tatalaksana/c6"
    ],
-   "respons": "Mual dan nyeri berkurang sedikit."
+   "respons": "Mual dan nyeri berkurang sedikit.",
+   "grup": "obat"
   },
   {
    "id": "tropik",
    "label": "Tropikamid",
    "aksi": "Teteskan tropikamid",
    "nama": "Tropikamid tetes untuk melebarkan pupil",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "berbahaya",
    "alasan": "Midriatikum memperberat penutupan sudut dan menaikkan TIO pada glaukoma sudut tertutup (pencetus di slide).",
-   "respons": "Nyeri bertambah berat."
+   "respons": "Nyeri bertambah berat.",
+   "grup": "obat",
+   "tipe": "kontraindikasi"
   },
   {
    "id": "antibiotik",
    "label": "Tetes antibiotik",
    "aksi": "Berikan tetes antibiotik",
    "nama": "Tetes antibiotik saja",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "salah",
    "alasan": "Bukan infeksi; tidak menurunkan TIO.",
-   "respons": "Tidak ada perubahan."
+   "respons": "Tidak ada perubahan.",
+   "grup": "obat",
+   "tipe": "lain"
   },
   {
    "id": "kompres",
    "label": "Kompres hangat",
    "aksi": "Kompres hangat",
    "nama": "Kompres hangat",
-   "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "netral",
    "alasan": "Tidak menurunkan TIO; bukan prioritas.",
-   "respons": "Tidak ada perubahan."
+   "respons": "Tidak ada perubahan.",
+   "grup": "prosedur",
+   "tipe": "berlebihan"
+  },
+  {
+   "id": "tioulang",
+   "label": "Ukur ulang",
+   "aksi": "Ukur ulang TIO",
+   "nama": "Ukur ulang TIO berkala",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Target TIO < 21 mmHg (slide); TIO diukur ulang untuk menilai respons dan menentukan saat pilokarpin.",
+   "dosisOpsi": [],
+   "respons": "TIO dicatat ulang.",
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  },
+  {
+   "id": "lab",
+   "label": "Pantau elektrolit",
+   "aksi": "Pantau kalium dan diuresis",
+   "nama": "Pantau elektrolit (kalium) dan diuresis",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Asetazolamid menyebabkan hipokalemia dan manitol butuh pemantauan lab (slide).",
+   "dosisOpsi": [],
+   "respons": "Sampel elektrolit diambil; diuresis dipantau.",
+   "segmen": [
+    "tatalaksana/c4"
+   ]
+  },
+  {
+   "id": "rujukspm",
+   "label": "Rujuk SpM",
+   "aksi": "Rujuk ke dokter mata",
+   "nama": "Rujuk ke dokter spesialis mata untuk iridotomi perifer",
+   "grup": "rujukan",
+   "nilai": "benar",
+   "alasan": "Iridotomi perifer adalah terapi definitif (slide); dirujuk setelah TIO diturunkan.",
+   "dosisOpsi": [],
+   "waktu": {
+    "setelah": [
+     "aseta"
+    ],
+    "alasan": "Turunkan TIO dulu (asetazolamid) sebelum merujuk; menunda penurunan TIO merusak saraf optik."
+   },
+   "respons": "Dokter mata RS rujukan menerima pasien.",
+   "segmen": [
+    "bedah/c2"
+   ]
+  },
+  {
+   "id": "latano",
+   "label": "Latanoprost",
+   "aksi": "Berikan latanoprost",
+   "nama": "Latanoprost 0,005% tetes",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "segolongan",
+   "alasan": "Analog prostaglandin bekerja lambat (jam) dan bukan pilihan slide untuk serangan akut.",
+   "dosisOpsi": [],
+   "respons": "Diteteskan; belum ada perubahan."
+  },
+  {
+   "id": "nafazolin",
+   "label": "Tetes dekongestan",
+   "aksi": "Teteskan dekongestan",
+   "nama": "Nafazolin tetes (obat mata merah)",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Simpatomimetik menyebabkan midriasis dan dapat memperberat blok pupil pada sudut sempit.",
+   "dosisOpsi": [],
+   "respons": "Mata tampak sedikit kurang merah; nyeri bertambah."
+  },
+  {
+   "id": "nifedipin",
+   "label": "Nifedipin SL",
+   "aksi": "Turunkan TD cepat",
+   "nama": "Nifedipin 10 mg sublingual untuk TD 150/90",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "TD 150/90 akibat nyeri; menurunkan TD mendadak dengan nifedipin SL usang dan menurunkan perfusi saraf optik.",
+   "dosisOpsi": [],
+   "respons": "TD turun ke 110/70; nyeri mata tetap."
+  },
+  {
+   "id": "guyur",
+   "label": "NaCl guyur",
+   "aksi": "Guyur NaCl 0,9%",
+   "nama": "NaCl 0,9% 1.000 mL diguyur",
+   "grup": "cairan",
+   "nilai": "salah",
+   "tipe": "lain",
+   "alasan": "Slide meminta batasi cairan; cairan banyak melawan efek manitol dan dapat menaikkan TIO.",
+   "dosisOpsi": [],
+   "respons": "Infus berjalan; nyeri tetap."
+  },
+  {
+   "id": "gelap",
+   "label": "Ruang gelap",
+   "aksi": "Tempatkan di ruang gelap",
+   "nama": "Tempatkan pasien di ruang gelap agar tidak silau",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "kontraindikasi",
+   "alasan": "Gelap membuat pupil midriasis dan memperberat blok pupil.",
+   "dosisOpsi": [],
+   "respons": "Pasien tenang sebentar, nyeri bertambah."
+  },
+  {
+   "id": "rujukcepat",
+   "label": "Rujuk segera",
+   "aksi": "Rujuk tanpa terapi",
+   "nama": "Rujuk segera tanpa menurunkan TIO",
+   "grup": "rujukan",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "TIO 58 harus diturunkan dulu di IGD; perjalanan tanpa terapi memperparah kerusakan saraf optik.",
+   "dosisOpsi": [],
+   "respons": "Ambulans dipanggil; nyeri dan muntah berlanjut."
   }
  ],
  "status": [
@@ -658,13 +807,56 @@
    "Acute angle closure glaucoma"
   ],
   "dd": [
-   "Uveitis anterior",
-   "Keratitis"
+   {
+    "teks": "Uveitis anterior",
+    "alasan": "Tidak ada sel-flare atau sinekia; pupil middilatasi (uveitis: miosis) dan TIO 58."
+   },
+   {
+    "teks": "Keratitis",
+    "alasan": "Tidak ada infiltrat atau ulkus kornea; edema kornea karena TIO tinggi."
+   }
   ],
   "pengecoh": [
-   "Konjungtivitis bakteri",
-   "Migrain",
-   "Perdarahan subkonjungtiva"
+   {
+    "teks": "Glaukoma sudut terbuka primer",
+    "jenis": "derajat",
+    "alasan": "Onset akut dengan nyeri hebat, BMD dangkal, dan sudut tertutup 360° pada gonioskopi."
+   },
+   {
+    "teks": "Glaukoma sudut tertutup akut OD",
+    "jenis": "derajat",
+    "alasan": "Mata kanan normal (TIO 16, visus 6/6); yang terkena mata kiri."
+   },
+   {
+    "teks": "Glaukoma neovaskular",
+    "jenis": "lookalike",
+    "alasan": "Tidak ada riwayat DM (GDS 118) dan tidak tampak neovaskularisasi iris; sudut tertutup karena BMD dangkal."
+   },
+   {
+    "teks": "Konjungtivitis bakteri",
+    "jenis": "lookalike",
+    "alasan": "Visus turun drastis, injeksi siliar, pupil middilatasi, TIO 58; konjungtivitis visus normal dan injeksi konjungtiva."
+   },
+   {
+    "teks": "Endoftalmitis",
+    "jenis": "lookalike",
+    "alasan": "Tidak ada hipopion, refleks fundus ada, tanpa riwayat operasi atau trauma."
+   },
+   {
+    "teks": "Migrain",
+    "jenis": "lookalike",
+    "alasan": "Nyeri kepala disertai mata merah, visus 1/60, dan TIO 58."
+   },
+   {
+    "teks": "Perdarahan subkonjungtiva",
+    "jenis": "lookalike",
+    "alasan": "Tidak nyeri dan visus normal pada perdarahan subkonjungtiva; di sini nyeri hebat, visus turun."
+   },
+   {
+    "teks": "Glaukoma absolut",
+    "jenis": "komplikasi",
+    "alasan": "Visus masih 1/60 (belum tanpa persepsi cahaya)."
+   }
   ],
   "segmen": [
    "diagnosis/c1",
@@ -683,12 +875,30 @@
   {
    "id": "e2",
    "teks": "Cukup istirahat di rumah, besok juga membaik",
-   "kunci": false
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Glaukoma akut tidak membaik sendiri; TIO tinggi beberapa jam dapat menyebabkan kebutaan permanen."
   },
   {
    "id": "e3",
    "teks": "Pakai tetes mata merah dari warung bila masih merah",
-   "kunci": false
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Tetes mata merah (dekongestan) dapat melebarkan pupil dan memperberat serangan."
+  },
+  {
+   "id": "e4",
+   "teks": "Banyak minum air agar tekanan bola mata turun",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Minum banyak sekaligus dapat menaikkan TIO; slide meminta batasi cairan."
+  },
+  {
+   "id": "e5",
+   "teks": "Mata kanan pasti aman, tidak perlu diperiksa lagi",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Mata sebelahnya berisiko serangan serupa dan perlu dievaluasi dokter mata."
   }
  ],
  "disposisi": {
@@ -696,21 +906,39 @@
   "alasanOpsi": [
    {
     "teks": "Setelah TIO diturunkan, rujuk ke dokter spesialis mata untuk iridotomi perifer/terapi definitif",
-    "benar": true
+    "benar": true,
+    "jenis": "tepat"
    },
    {
     "teks": "Pulang dengan tetes mata, kontrol bila keluhan menetap",
-    "benar": false
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Glaukoma akut butuh terapi definitif iridotomi oleh dokter mata."
    },
    {
     "teks": "Rawat di bangsal penyakit dalam karena hipertensi",
-    "benar": false
+    "benar": false,
+    "jenis": "lain",
+    "alasan": "TD naik karena nyeri; masalah utamanya mata dan perlu dokter mata."
    },
    {
     "teks": "Rujuk tanpa menurunkan TIO lebih dulu",
-    "benar": false
+    "benar": false,
+    "jenis": "lain",
+    "alasan": "TIO 58 diturunkan dulu di IGD, baru rujuk."
+   },
+   {
+    "teks": "Rawat ICU untuk pemantauan TIO tiap jam",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Hemodinamik stabil; yang dibutuhkan dokter mata, bukan ICU."
    }
-  ]
+  ],
+  "penjelasan": {
+   "pulang": "Serangan glaukoma akut tidak boleh dipulangkan tanpa terapi definitif: risiko buta.",
+   "kontrol": "Rawat jalan terlalu ringan; butuh iridotomi oleh dokter mata.",
+   "rawat": "RS ini tanpa dokter mata; setelah TIO turun pasien harus dirujuk untuk iridotomi."
+  }
  },
  "targetWaktu": [
   {
