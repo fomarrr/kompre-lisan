@@ -156,6 +156,11 @@ tonometri | Tonometri | 10 | oi | TIO 15 mmHg kanan dan kiri. | 10–21 mmHg
 slit-lamp | Slit lamp (konsul mata) | 30 | o | Segmen anterior normal kedua mata. | Normal
 gonioskopi | Gonioskopi (konsul mata) | 30 | o | Sudut bilik mata terbuka kedua mata. | Sudut terbuka
 fluoresein | Uji fluoresein | 10 | poi | Tidak ada defek epitel kornea. | Negatif
+swab-konj | Swab dan Gram konjungtiva | 60 | o | Tidak ditemukan kuman; sel radang tidak ada. | Tidak ada kuman
+schirmer | Schirmer I dan TBUT | 15 | o | Schirmer I 15 mm/5 menit; TBUT 12 detik. | Schirmer I ≥ 10 mm/5 menit; TBUT ≥ 10 detik
+rose-bengal | Uji rose bengal | 10 | o | Negatif. | Negatif
+fenilefrin-mata | Tes fenilefrin 10% | 15 | o | Tidak ada injeksi yang perlu diuji. | Injeksi hilang: episkleritis; menetap: skleritis
+usg-mata | USG mata | 30 | o | Segmen posterior normal. | Normal
 funduskopi | Funduskopi (konsul mata) | 60 | o | Retina dan papil normal, tidak ada retinopati. | –
 audiometri | Audiometri | 30 | o | Ambang dengar normal (< 25 dB) kedua telinga. ;; Ambang dengar normal kedua telinga. ;; OAE pass kedua telinga. | < 25 dB
 oae | OAE (otoacoustic emission) | 30 | o | OAE pass kedua telinga. | Pass

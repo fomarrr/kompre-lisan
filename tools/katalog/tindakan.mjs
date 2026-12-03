@@ -339,6 +339,9 @@ nafazolin | Nafazolin tetes mata | tetes mata | 3 x 1 tetes
 pilokarpin | Pilokarpin 2% tetes mata | tetes mata | 1 tetes tiap 15 menit 4 kali; 4 x 1 tetes
 asetazolamid | Asetazolamid | PO, IV | 3 x 250 mg; 2 x 500 mg
 airmata | Air mata buatan | tetes mata | 4–6 x 1 tetes
+ofloksasin-mata | Ofloksasin 0,3% tetes mata | tetes mata | 4 x 1 tetes 10 hari; 1 tetes tiap 2 jam
+kloramfenikol-salep | Kloramfenikol 1% salep mata | salep mata | 1 x oles malam; 3 x oles
+asiklovir-mata | Asiklovir 3% salep mata | salep mata | 5x/hari 10 hari
 ofloksasin-telinga | Ofloksasin tetes telinga | tetes telinga | 2 x 5 tetes; 2 x 10 tetes
 karbogliserin | Karbogliserin 10% tetes telinga | tetes telinga | 3 x 3–5 tetes 3 hari
 h2o2 | H2O2 3% tetes telinga | tetes telinga | 3 x 5 tetes
@@ -421,6 +424,8 @@ nf-balur | Balur bawang merah dan minyak di dada
 nf-muntah | Rangsang muntah dengan jari
 nf-restrain | Restrain fisik ketat dan sumpal mulut
 nf-ruang-gelap | Tempatkan pasien di ruang gelap
+nf-apd | Wajibkan APD (kacamata pelindung) saat bekerja
+nf-sirih-mata | Bilas mata dengan air rebusan daun sirih
 nf-sendok | Masukkan sendok atau jari ke mulut saat kejang
 nf-rendam | Rendam duduk air hangat
 nf-puasa | Puasa (persiapan operasi)
@@ -458,6 +463,8 @@ ev-sumber-tb | Pastikan sumber penularan berobat teratur dan bermasker
 ev-imunisasi-kejar | Rencanakan imunisasi kejar
 ev-resume | Isi resume klinis dan formulir rujukan
 ev-rencana-alergi | Resepkan epinefrin auto-injector dan rencana aksi alergi
+ev-k3 | Koordinasi dengan K3 tempat kerja (ventilasi, APD)
+ev-surat-sakit | Buat surat keterangan sakit
 ev-dahak | Evaluasi dahak sesuai jadwal pengobatan TB
 ev-timbang | Timbang berat badan berkala
 ev-psikososial | Konseling psikososial pasien dan keluarga

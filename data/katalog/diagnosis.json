@@ -723,6 +723,44 @@
   "sinonim": []
  },
  {
+  "id": "konjungtivitis-iritan",
+  "grup": "Mata",
+  "nama": "Konjungtivitis non-infeksi (iritan/toksik)",
+  "sinonim": [
+   "konjungtivitis akibat kerja",
+   "konjungtivitis kimia"
+  ]
+ },
+ {
+  "id": "dry-eye",
+  "grup": "Mata",
+  "nama": "Sindrom mata kering",
+  "sinonim": [
+   "dry eye syndrome",
+   "DES"
+  ]
+ },
+ {
+  "id": "episkleritis",
+  "grup": "Mata",
+  "nama": "Episkleritis",
+  "sinonim": []
+ },
+ {
+  "id": "skleritis",
+  "grup": "Mata",
+  "nama": "Skleritis",
+  "sinonim": []
+ },
+ {
+  "id": "konjungtivitis-gonore",
+  "grup": "Mata",
+  "nama": "Konjungtivitis gonore",
+  "sinonim": [
+   "oftalmia gonore"
+  ]
+ },
+ {
   "id": "retinopati-dm",
   "grup": "Mata",
   "nama": "Retinopati diabetik",

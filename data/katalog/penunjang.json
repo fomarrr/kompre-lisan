@@ -2119,6 +2119,76 @@
   "rujukan": "Negatif"
  },
  {
+  "id": "swab-konj",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Swab dan Gram konjungtiva",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Tidak ditemukan kuman; sel radang tidak ada.",
+  "rujukan": "Tidak ada kuman"
+ },
+ {
+  "id": "schirmer",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Schirmer I dan TBUT",
+  "waktuMenit": 15,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Schirmer I 15 mm/5 menit; TBUT 12 detik.",
+  "rujukan": "Schirmer I ≥ 10 mm/5 menit; TBUT ≥ 10 detik"
+ },
+ {
+  "id": "rose-bengal",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Uji rose bengal",
+  "waktuMenit": 10,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Negatif.",
+  "rujukan": "Negatif"
+ },
+ {
+  "id": "fenilefrin-mata",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Tes fenilefrin 10%",
+  "waktuMenit": 15,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Tidak ada injeksi yang perlu diuji.",
+  "rujukan": "Injeksi hilang: episkleritis; menetap: skleritis"
+ },
+ {
+  "id": "usg-mata",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "USG mata",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Segmen posterior normal.",
+  "rujukan": "Normal"
+ },
+ {
   "id": "funduskopi",
   "grup": "Pemeriksaan khusus",
   "sub": "Pemeriksaan khusus",

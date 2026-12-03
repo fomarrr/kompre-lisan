@@ -4454,6 +4454,47 @@
    }
   },
   {
+   "id": "ofloksasin-mata",
+   "golongan": "Mata dan THT",
+   "nama": "Ofloksasin 0,3% tetes mata",
+   "rute": [
+    "tetes mata"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4 x 1 tetes 10 hari",
+     "1 tetes tiap 2 jam"
+    ]
+   }
+  },
+  {
+   "id": "kloramfenikol-salep",
+   "golongan": "Mata dan THT",
+   "nama": "Kloramfenikol 1% salep mata",
+   "rute": [
+    "salep mata"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x oles malam",
+     "3 x oles"
+    ]
+   }
+  },
+  {
+   "id": "asiklovir-mata",
+   "golongan": "Mata dan THT",
+   "nama": "Asiklovir 3% salep mata",
+   "rute": [
+    "salep mata"
+   ],
+   "dosis": {
+    "dewasa": [
+     "5x/hari 10 hari"
+    ]
+   }
+  },
+  {
    "id": "ofloksasin-telinga",
    "golongan": "Mata dan THT",
    "nama": "Ofloksasin tetes telinga",
@@ -5083,6 +5124,16 @@
    "nama": "Tempatkan pasien di ruang gelap"
   },
   {
+   "id": "nf-apd",
+   "grup": "Nonfarmakologis",
+   "nama": "Wajibkan APD (kacamata pelindung) saat bekerja"
+  },
+  {
+   "id": "nf-sirih-mata",
+   "grup": "Nonfarmakologis",
+   "nama": "Bilas mata dengan air rebusan daun sirih"
+  },
+  {
    "id": "nf-sendok",
    "grup": "Nonfarmakologis",
    "nama": "Masukkan sendok atau jari ke mulut saat kejang"
@@ -5256,6 +5307,16 @@
    "id": "ev-rencana-alergi",
    "grup": "Evaluasi dan skrining",
    "nama": "Resepkan epinefrin auto-injector dan rencana aksi alergi"
+  },
+  {
+   "id": "ev-k3",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Koordinasi dengan K3 tempat kerja (ventilasi, APD)"
+  },
+  {
+   "id": "ev-surat-sakit",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Buat surat keterangan sakit"
   },
   {
    "id": "ev-dahak",

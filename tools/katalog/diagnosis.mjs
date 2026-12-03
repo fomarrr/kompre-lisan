@@ -101,6 +101,11 @@ glaukoma-neovaskular | Glaukoma neovaskular |
 endoftalmitis | Endoftalmitis |
 katarak | Katarak senilis |
 uveitis | Uveitis anterior |
+konjungtivitis-iritan | Konjungtivitis non-infeksi (iritan/toksik) | konjungtivitis akibat kerja; konjungtivitis kimia
+dry-eye | Sindrom mata kering | dry eye syndrome; DES
+episkleritis | Episkleritis |
+skleritis | Skleritis |
+konjungtivitis-gonore | Konjungtivitis gonore | oftalmia gonore
 retinopati-dm | Retinopati diabetik |
 retinopati-ht | Retinopati hipertensi |
 ablasio | Ablasio retina |
