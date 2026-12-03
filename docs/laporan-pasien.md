@@ -106,3 +106,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Tanpa klasifikasi terpisah (slide tidak memberi derajat); "ADB ringan" sebagai pengecoh derajat.
 - ⚠ Ferritin 8, SI, TIBC, MCV 68, BB pra-hamil 42 kg buatan AI; Hb 6,8, Ht 20%, Leopold dari slide.
 - ⚠ Swab PCR dibuat item "Persiapan persalinan" (slide menulis "menjelang kehamilan").
+
+### k09: abortus inkomplit dengan demam, klinik kabupaten (akut)
+- ⚠ Demam 38,4 °C dan sisa jaringan berbau ditafsirkan sebagai indikasi regimen antibiotik slide (ampisilin, gentamisin, metronidazol) walau pasien tidak syok; resusitasi 2 L dinilai berlebihan.
+- ⚠ Jenis abortus lain dijadikan pengecoh derajat, bukan klasifikasi terpisah (diagnosis kerja sudah jenisnya).
+- ⚠ Usia hamil 12 minggu, Hb 9,2, leukosit 16.400, USG buatan AI; TTV dan temuan serviks dari slide.
+- ⚠ Ergometrin dan oksitosin drip (untuk insipiens di slide) dinilai netral.
