@@ -220,3 +220,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Derajat luka ringan dipakai sebagai langkah klasifikasi.
 - ⚠ Dosis parasetamol 500 mg 3x hanya label tampilan; slide hanya "Analgetik bila nyeri".
 - ⚠ "Lapor polisi tanpa persetujuan korban" dinilai salah (tipe waktu); dokter memberi informasi, korban dewasa memutuskan.
+
+### k32: luka tembak dada dan lengan, IGD (akut)
+- ⚠ Hasil rontgen (proyektil tertinggal + hematopneumotoraks kiri sedang) buatan AI agar WSD dan rujuk torakotomi di slide bisa dinilai; status memburuk jadi tension bila WSD tidak dipasang dalam 40 menit.
+- ⚠ Imunoglobulin tetanus 3000 unit IM mengikuti slide (lebih tinggi dari dosis profilaksis lazim 250–500 IU).
+- ⚠ Ketorolak ada di slide tetapi dinilai netral (risiko perdarahan); morfin bolus cepat 10 mg dinilai salah (slide: titrasi pelan).
+- ⚠ Parasetamol slide "1 x 1000 mg" dipakai apa adanya.
