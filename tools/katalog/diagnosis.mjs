@@ -73,6 +73,7 @@ otitis-eksterna | Otitis eksterna |
 oma | Otitis media akut | OMA
 ome | Otitis media efusi | OME; otitis media serosa
 omsk | Otitis media supuratif kronik | OMSK; congek
+mastoiditis | Mastoiditis akut |
 serumen | Serumen prop | kotoran telinga
 benda-asing-telinga | Benda asing di telinga atau hidung |
 rinitis-alergi | Rinitis alergi |

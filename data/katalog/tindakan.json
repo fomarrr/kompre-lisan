@@ -711,7 +711,10 @@
     ],
     "anak": [
      "50 mg/kg/kali tiap 6 jam",
-     "100 mg/kg/kali tiap 6 jam (meningitis)"
+     "100 mg/kg/kali tiap 6 jam (meningitis)",
+     "4 x 50–100 mg/kgBB",
+     "50–100 mg/kgBB tiap dosis, 4 x sehari",
+     "Hanya 3 hari"
     ]
    }
   },
@@ -2976,7 +2979,9 @@
      "1 x 10 mg"
     ],
     "anak": [
-     "1 x 5 mg (2–12 tahun, < 30 kg)"
+     "1 x 5 mg (2–12 tahun, < 30 kg)",
+     "Anak 1 x 2,5 mg sirup (1 mg/mL)",
+     "1 x 10 mg tablet"
     ]
    }
   },
@@ -4099,6 +4104,11 @@
    "dosis": {
     "dewasa": [
      "2 x 1–2 semprot (maks 3–5 hari)"
+    ],
+    "anak": [
+     "Anak 2 x 1 puff",
+     "Dewasa 2 x 2 puff",
+     "1 puff tiap 2 jam"
     ]
    }
   },

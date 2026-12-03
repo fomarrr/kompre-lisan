@@ -298,6 +298,20 @@
   "temuan": "Tidak ada nyeri tekan sinus."
  },
  {
+  "id": "th-rinoposterior",
+  "grup": "THT",
+  "label": "Rinoskopi posterior",
+  "aksi": "Lakukan rinoskopi posterior",
+  "temuan": "Adenoid tidak membesar, dinding faring posterior tenang."
+ },
+ {
+  "id": "th-tnss",
+  "grup": "THT",
+  "label": "Skor TNSS dan ESS",
+  "aksi": "Hitung skor gejala hidung (TNSS) dan kantuk (ESS)",
+  "temuan": "TNSS 0, ESS dalam batas normal."
+ },
+ {
   "id": "lh-kgb",
   "grup": "Leher",
   "label": "KGB leher",

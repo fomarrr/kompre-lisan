@@ -541,6 +541,12 @@
   ]
  },
  {
+  "id": "mastoiditis",
+  "grup": "THT",
+  "nama": "Mastoiditis akut",
+  "sinonim": []
+ },
+ {
   "id": "serumen",
   "grup": "THT",
   "nama": "Serumen prop",

@@ -3,6 +3,11 @@
   "dewasa": [
    "2 g IV",
    "2 g oral"
+  ],
+  "anak": [
+   "4 x 50–100 mg/kgBB",
+   "50–100 mg/kgBB tiap dosis, 4 x sehari",
+   "Hanya 3 hari"
   ]
  },
  "arv-azt": {
@@ -42,6 +47,13 @@
   "dewasa": [
    "RL 500 cc/8 jam",
    "RL 500 cc/jam"
+  ]
+ },
+ "dekongestan": {
+  "anak": [
+   "Anak 2 x 1 puff",
+   "Dewasa 2 x 2 puff",
+   "1 puff tiap 2 jam"
   ]
  },
  "flukonazol": {
@@ -95,6 +107,12 @@
    "960 mg/hari dosis tunggal",
    "480 mg/hari",
    "2 x 960 mg/hari"
+  ]
+ },
+ "loratadin": {
+  "anak": [
+   "Anak 1 x 2,5 mg sirup (1 mg/mL)",
+   "1 x 10 mg tablet"
   ]
  },
  "metronidazol": {

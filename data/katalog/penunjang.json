@@ -1057,6 +1057,20 @@
   "rujukan": "Flora normal"
  },
  {
+  "id": "kultur-sekret",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "Kultur dan uji kepekaan sekret (telinga/luka)",
+  "waktuMenit": 4320,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak tumbuh kuman patogen.",
+  "rujukan": ""
+ },
+ {
   "id": "gram",
   "grup": "Lab lain",
   "sub": "Mikrobiologi",
@@ -1652,6 +1666,20 @@
    "igd": false
   },
   "normal": "Sinus paranasal lusen, kompleks ostiomeatal terbuka.",
+  "rujukan": ""
+ },
+ {
+  "id": "ct-temporal",
+  "grup": "Pencitraan",
+  "sub": "CT dan MRI",
+  "label": "CT scan tulang temporal",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Mastoid dan telinga tengah terpneumatisasi baik, tidak ada destruksi tulang.",
   "rujukan": ""
  },
  {

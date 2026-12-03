@@ -78,6 +78,7 @@ kulturdarah | Kultur darah | 2880 | oi | Kultur darah 2 botol: tidak ada pertumb
 swab-pcr | Swab PCR SARS-CoV-2 | 1440 | oi | Negatif | Negatif
 kulturuin | Kultur urin | 2880 | oi | Tidak ada pertumbuhan kuman bermakna (< 10.000 CFU/mL). | < 100.000 CFU/mL
 kultursputum | Kultur sputum dan uji kepekaan | 2880 | oi | Flora normal saluran napas. | Flora normal
+kultur-sekret | Kultur dan uji kepekaan sekret (telinga/luka) | 4320 | oi | Tidak tumbuh kuman patogen. | –
 gram | Pewarnaan Gram | 60 | oi | Tidak ditemukan kuman patogen. | Tidak ada kuman patogen
 koh | KOH kerokan kulit | 15 | poi | KOH 10%: tidak ditemukan hifa atau spora. | Negatif
 sediaan-basah | Sediaan basah dan KOH duh vagina | 15 | poi | Tidak tampak pseudohifa, ragi, flagel, atau clue cell. | –
@@ -123,6 +124,7 @@ ct-kepala | CT scan kepala tanpa kontras | 60 | oi | Tidak tampak perdarahan, in
 ct-abd | CT scan abdomen | 90 | oi | Organ intraabdomen dalam batas normal. | –
 ct-toraks | CT scan toraks | 90 | oi | Parenkim paru dan mediastinum normal. | –
 ct-sinus | CT scan sinus paranasal | 60 | o | Sinus paranasal lusen, kompleks ostiomeatal terbuka. | –
+ct-temporal | CT scan tulang temporal | 60 | o | Mastoid dan telinga tengah terpneumatisasi baik, tidak ada destruksi tulang. | –
 cta | CT angiografi toraks/aorta | 90 | oi | Aorta normal, tidak ada diseksi; arteri pulmonalis tanpa emboli. | –
 mri-kepala | MRI kepala | 240 | o | Tidak tampak kelainan parenkim otak. | –
 mri-lumbal | MRI lumbosakral | 240 | o | Alignment baik, diskus intervertebralis normal, tidak ada penekanan radiks. | –
