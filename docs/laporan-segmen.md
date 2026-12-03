@@ -6,7 +6,7 @@ Label k03–k33 dibuat baru (sebelumnya belum ada segmen). Untuk k01 dan k02, pe
 
 ## Ringkasan
 
-33 kasus, 1589 segmen, 116 baris dipindah ke temuan (termasuk temuanBagian). Angka termasuk bagian tambahan privat bila ada di mesin penyusun.
+33 kasus, 1589 segmen, 115 baris dipindah ke temuan (termasuk temuanBagian). Angka termasuk bagian tambahan AI.
 
 Aturan tambahan yang diputuskan saat menyusun:
 - Bila sumber hanya mencatat hasil tanpa teks kunci (mis. "TD 140/90", "JVP 5+2"), segmen dibuat **tanpa teks kunci**: labelnya adalah yang harus diminta, dan hasilnya jadi temuan. Belajar menampilkan "Sumber hanya mencatat hasilnya; kuncinya adalah meminta …". Segmen seperti ini tidak dibuat jadi kartu Hafalan.
@@ -46,11 +46,11 @@ Aturan tambahan yang diputuskan saat menyusun:
 | k27 | 46 | 6 |
 | k28 | 49 | 0 |
 | k29 | 36 | 1 |
-| k30 | 38 | 5 |
+| k30 | 38 | 4 |
 | k31 | 33 | 0 |
 | k32 | 43 | 6 |
 | k33 | 53 | 0 |
-| **Total** | **1589** | **116** |
+| **Total** | **1589** | **115** |
 
 ## Daftar ⚠
 
@@ -99,12 +99,14 @@ Aturan tambahan yang diputuskan saat menyusun:
 
 70 segmen, 0 baris temuan.
 
-- ⚠ Id komponen k01 berubah arti; kartu Hafalan komponen k01 yang sudah pernah dinilai mulai dari jadwal yang tidak sesuai isi baru.
 - Dibagi ulang. Sumber k01 tidak memuat hasil pemeriksaan pasien, jadi tidak ada temuan. Label lama "Tabel klasifikasi", "Alur dengan gejala", "Penyerta dan kelengkapan", "Fungsi organ dan profil lain", "Komplikasi lain", "Kebiasaan" diganti label spesifik; "Onset keluhan" digabung ke gejala klasik; komplikasi kronik dipisah jadi makro- dan mikrovaskular.
+- ⚠ Id komponen k01 berubah arti; kartu Hafalan komponen k01 yang sudah pernah dinilai mulai dari jadwal yang tidak sesuai isi baru.
 - **anamnesis**: Onset dan gejala klasik · Gejala tambahan · Komplikasi akut hiperglikemia · Komplikasi makrovaskular · Komplikasi mikrovaskular · Gejala hipoglikemia · Pola makan dan aktivitas · Riwayat penyakit dahulu · Riwayat obstetri · Riwayat keluarga · Sosial ekonomi · Riwayat pengobatan
 - **pf**: Keadaan umum dan tanda vital · Mata · Leher · Paru dan jantung · Abdomen · Ekstremitas
 - **pp**: Hematologi · Profil gula darah · Fungsi ginjal dan hati · Profil lipid · Urin · Pemeriksaan mata · Jantung dan radiologi · Vaskular dan saraf tepi
 - **diagnosis**: Alur dengan gejala klasik · Alur tanpa gejala klasik · Rumusan diagnosis lengkap · Sindrom metabolik · Kriteria diagnosis · Klasifikasi nilai glukosa
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+  - ⚠ Kalimat pengantar "Kerangka jawaban…" ikut di segmen Aspek personal karena bukan data pasien dan bukan judul.
 - **tata-nonfarmako**: Komposisi makanan · Kebutuhan kalori dasar · Penyesuaian kalori · Aktivitas fisik dan lama modifikasi gaya hidup
   - "Modifikasi gaya hidup 3 bulan" (satu baris) digabung ke aktivitas fisik.
 - **tata-farmako**: Lini pertama · Sulfonilurea · Penghambat glukosidase alfa · Obat lipid · Algoritme menurut HbA1c · Obat oral lain: dosis dan efek samping · Jenis insulin
@@ -112,10 +114,8 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **tata-target**: Target berat badan dan tekanan darah · Target glikemik · Target lipid
 - **hipoglikemia**: Pasien sadar · Pemantauan dan cari penyebab · Pasien tidak sadar: langkah awal · Bolus ulang menurut GDS · Pemantauan lanjutan dan penghentian
 - **edukasi**: Perjalanan penyakit · Edukasi komplikasi · Efek samping obat · Pola hidup sehat · Kepatuhan minum obat dan kontrol · Perawatan kaki · Cara minum obat
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-  - ⚠ Kalimat pengantar "Kerangka jawaban…" ikut di segmen Aspek personal karena bukan data pasien dan bukan judul.
-- **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
-- **skdi** (tambahan, privat): Penyakit utama · Hipoglikemia
+- **pencegahan** (tambahan AI): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
+- **skdi** (tambahan AI): Penyakit utama · Hipoglikemia
 <!-- /k01 -->
 
 <!-- k02 -->
@@ -123,8 +123,8 @@ Aturan tambahan yang diputuskan saat menyusun:
 
 64 segmen, 16 baris temuan.
 
-- ⚠ Id komponen k02 berubah arti; kartu Hafalan komponen k02 yang sudah pernah dinilai mulai dari jadwal yang tidak sesuai isi baru.
 - Dibagi ulang. Label lama "Hasil: keluhan utama", "Hasil: kebiasaan", "Hasil: RPK", "Hasil: sosial dan lain-lain", "Hasil pemeriksaan", "Hasil", "Diagnosis 1–5", "Temuan lain 1–3" dihapus; isinya jadi temuan atau segmen berlabel spesifik.
+- ⚠ Id komponen k02 berubah arti; kartu Hafalan komponen k02 yang sudah pernah dinilai mulai dari jadwal yang tidak sesuai isi baru.
 - **anamnesis**: Gejala hipertensi (+temuan) · Gaya hidup (+temuan) · Riwayat berat badan · Riwayat keluarga (+temuan) · Sindrom metabolik · Kerusakan organ target · Faktor risiko aterosklerotik (+temuan) · Riwayat penyakit dahulu · Penyakit dan obat penyerta · Riwayat sosial dan pembiayaan (+temuan)
   - Hasil anamnesis (baris 1–8, 10) dipindah ke temuan: keluhan nyeri kepala → Gejala hipertensi; makan/olahraga → Gaya hidup; merokok/alkohol → Faktor risiko aterosklerotik; RPK ayah → Riwayat keluarga; kebiasaan menyetir, keluarga, kegiatan sosial → Riwayat sosial.
   - ⚠ Baris "RPSos: pekerjaan, stressor di pekerjaan? BPJS" ada di blok hasil tetapi berbentuk pertanyaan; dijadikan kunci segmen Riwayat sosial dan pembiayaan. "Merokok? Iya, berapa banyak, sejak kapan" dan "Usia berapa? Ada jantung juga kah?" campuran hasil dan pertanyaan; dijadikan temuan.
@@ -141,7 +141,7 @@ Aturan tambahan yang diputuskan saat menyusun:
   - Rehabilitation (isi "-") digabung dengan Disability limitation.
 - **tatalaksana**: Obat tekanan darah · Obat penurun lipid · Penilaian risiko kardiovaskular · Obat nyeri kepala · Terapi inisial hipertensi · Langkah lanjut hipertensi · Indikasi beta bloker · Intensitas statin
 - **edukasi**: Edukasi keluarga · Diet dan berat badan · Kebiasaan merokok · Aktivitas fisik · Edukasi komplikasi
-- **skdi** (tambahan, privat): Tekanan darah · Lipid · Nyeri kepala · Status gizi
+- **skdi** (tambahan AI): Tekanan darah · Lipid · Nyeri kepala · Status gizi
 <!-- /k02 -->
 
 <!-- k03 -->
@@ -164,9 +164,9 @@ Aturan tambahan yang diputuskan saat menyusun:
   - Tiga alasan satu baris dikelompokkan jadi dua segmen (pasien vs penyakit).
 - **edukasi**: Perjalanan penyakit dan kepatuhan obat · Gaya hidup · Edukasi komplikasi · Tanda bahaya
 - **resep**: Resep penghambat RAAS · Resep beta bloker
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
-- **skdi** (tambahan, privat): Masalah utama · Tekanan darah · Status gizi
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **pencegahan** (tambahan AI): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
+- **skdi** (tambahan AI): Masalah utama · Tekanan darah · Status gizi
 <!-- /k03 -->
 
 <!-- k04 -->
@@ -186,9 +186,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **tata-arv**: Indikasi mulai ARV · Regimen pasien ini · Kombinasi lini pertama · Waktu mulai bila ada TB · Resep obat terpisah · Resep kombinasi dosis tetap
 - **edukasi**: Penyakit dan cara minum obat · Kontrol dan dukungan · Jadwal pemantauan · Keluarga dan pembiayaan
 - **lanjutan**: Menyampaikan kabar buruk · Rujukan · Tindakan awal di puskesmas · Edukasi keluarga
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
-- **skdi** (tambahan, privat): Infeksi utama tanpa komplikasi · Infeksi utama dengan komplikasi · Infeksi mulut
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **pencegahan** (tambahan AI): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
+- **skdi** (tambahan AI): Infeksi utama tanpa komplikasi · Infeksi utama dengan komplikasi · Infeksi mulut
 <!-- /k04 -->
 
 <!-- k05 -->
@@ -205,9 +205,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **tata-nonfarmako**: Edukasi dan berat badan · Latihan fisik · Alat bantu · Nyeri dan indikasi operasi
 - **tata-farmako**: Analgetik oral pertama · Obat topikal · Antiinflamasi nonsteroid · Injeksi intraartikular · Alasan pilihan obat pada pasien · Resep
 - **edukasi**: Penjelasan penyakit · Faktor risiko · Berat badan dan latihan · Alat bantu
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
-- **skdi** (tambahan, privat): Penyakit sendi
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **pencegahan** (tambahan AI): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
+- **skdi** (tambahan AI): Penyakit sendi
 <!-- /k05 -->
 
 <!-- k06 -->
@@ -226,8 +226,8 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **tata-lanjut**: Obat setelah stabil · Gaya hidup dan rujukan · Obat pulang
 - **edukasi**: Gaya hidup sehat · Edukasi stroke · Hindari pencetus · Konferensi keluarga
 - **pencegahan**: Early diagnosis and prompt treatment · Disability limitation · Rehabilitation · Health promotion · Specific protection
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Penyebab dasar · Kondisi akut utama
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Penyebab dasar · Kondisi akut utama
 <!-- /k06 -->
 
 <!-- k07 -->
@@ -248,9 +248,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **reperfusi**: Indikasi dan pilihan reperfusi · Target waktu · Fibrinolitik non-spesifik fibrin · Fibrinolitik spesifik fibrin · Setelah fibrinolitik dan bila gagal · Onset lebih dari 12 jam · Pilihan stent dan akses · Antiplatelet pasca-PCI · Kontraindikasi fibrinolitik
 - **edukasi**: Diagnosis dan rencana · Bila dirujuk PCI · Kontrol faktor risiko
 - **nstemi**: Risiko sangat tinggi · Risiko tinggi · Risiko rendah
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **pencegahan** (tambahan, privat): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
-- **skdi** (tambahan, privat): Diagnosis utama · Kelompok sindrom
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **pencegahan** (tambahan AI): Promosi kesehatan · Perlindungan khusus · Diagnosis dini dan pengobatan segera · Pembatasan disabilitas · Rehabilitasi
+- **skdi** (tambahan AI): Diagnosis utama · Kelompok sindrom
 <!-- /k07 -->
 
 <!-- k08 -->
@@ -272,7 +272,7 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **pencegahan**: Health promotion · Specific protection · Early diagnosis · Prompt treatment · Rehabilitasi
 - **edukasi**: Suplemen dan efek sampingnya · Pola makan · Kelas ibu hamil · Kontrasepsi dan rencana kehamilan
 - **skdi**: Masalah utama
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 <!-- /k08 -->
 
 <!-- k09 -->
@@ -290,9 +290,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **abortus**: Prinsip rujukan · Iminens · Insipiens · Inkomplit · Komplit · Missed
 - **pencegahan**: Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
 - **skdi**: Jenis mengancam · Jenis inkomplit · Jenis komplit
-- **pp** (tambahan, privat): Darah dan golongan darah · Tes kehamilan · Pencitraan · Infeksi dan hemostasis
-- **edukasi** (tambahan, privat): Diagnosis dan rujukan · Tanda bahaya · Dukungan dan kontrasepsi
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **pp** (tambahan AI): Darah dan golongan darah · Tes kehamilan · Pencitraan · Infeksi dan hemostasis
+- **edukasi** (tambahan AI): Diagnosis dan rujukan · Tanda bahaya · Dukungan dan kontrasepsi
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 <!-- /k09 -->
 
 <!-- k10 -->
@@ -310,9 +310,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **tatalaksana**: Antijamur · Pasangan dan skrining · Penyulit yang perlu diwaspadai
 - **anc**: Jadwal ANC · Suplemen besi dan folat · Anemia pada kehamilan · Pencegahan preeklampsia · Imunisasi tetanus
 - **edukasi**: Perilaku seksual aman · Faktor predisposisi dan pakaian
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Penyakit utama
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Penyakit utama
 <!-- /k10 -->
 
 <!-- k11 -->
@@ -333,9 +333,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **antiht**: Pilihan obat dan dosis · Hipertensi berat akut
 - **edukasi**: Informasi penyakit dan tanda bahaya · ANC dan keluarga · Rujukan dan pembiayaan
 - **bpjs**: Jalur pendaftaran · Syarat luring · Syarat daring
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Kondisi sebelum kejang · Kondisi dengan kejang
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Kondisi sebelum kejang · Kondisi dengan kejang
 <!-- /k11 -->
 
 <!-- k12 -->
@@ -349,10 +349,10 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **pp**: Darah dan imunologi · Pencitraan sinus
 - **diagnosis**: Masalah hidung · Masalah nasofaring · Masalah telinga · Klasifikasi menurut waktu · Klasifikasi menurut berat
 - **tatalaksana**: Prinsip pada alergi · Prinsip pada sinus · Simtomatik · Pasca-virus · Bakterial · Alergi: obat oral · Rinorea hebat
-- **edukasi** (tambahan, privat): Hindari pencetus · Cara pakai obat hidung · Kontrol
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Masalah hidung · Masalah sinus · Masalah telinga
+- **edukasi** (tambahan AI): Hindari pencetus · Cara pakai obat hidung · Kontrol
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Masalah hidung · Masalah sinus · Masalah telinga
 <!-- /k12 -->
 
 <!-- k13 -->
@@ -372,10 +372,10 @@ Aturan tambahan yang diputuskan saat menyusun:
   - Label memakai nomor stadium supaya nama stadium tidak bocor.
 - **tatalaksana**: Infeksi telinga · Hidung: antihistamin · Hidung: dekongestan · Adenoid
 - **tindakan**: Miringotomi · Indikasi absolut operasi · Indikasi relatif operasi · Terapi bertahap rinitis alergi
-- **edukasi** (tambahan, privat): Telinga dan antibiotik · Alergen dan obat hidung · Cegah penularan · Tanda bahaya
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Masalah telinga · Masalah hidung
+- **edukasi** (tambahan AI): Telinga dan antibiotik · Alergen dan obat hidung · Cegah penularan · Tanda bahaya
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Masalah telinga · Masalah hidung
 <!-- /k13 -->
 
 <!-- k14 -->
@@ -392,9 +392,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **tatalaksana**: Intermiten ringan · Intermiten sedang-berat · Persisten ringan · Persisten sedang-berat · Evaluasi dan penyesuaian · Dengan asma
 - **rujuk**: Kriteria rujuk · Komplikasi pada adenoid · Komplikasi pada telinga tengah
 - **edukasi**: Cuci hidung · Hindari alergen
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Penyakit utama
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Penyakit utama
 <!-- /k14 -->
 
 <!-- k15 -->
@@ -413,7 +413,7 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **edukasi**: Penjelasan penyakit dan gejalanya · Pola makan · Kebiasaan merokok
 - **pencegahan**: Health promotion · Early detection and prompt treatment
 - **skdi**: Penyakit utama
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 <!-- /k15 -->
 
 <!-- k16 -->
@@ -434,8 +434,8 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **edukasi**: Penyakit dan penularan · Cara minum obat · Pencegahan penularan di rumah · Rokok dan nutrisi · Evaluasi selama terapi · Jadwal pemeriksaan dahak
 - **pencegahan**: Health promotion · Specific protection · Early diagnosis pada pasien · Early diagnosis pada keluarga · Disability limitation
 - **rujuk**: Gagal atau tidak konversi · Riwayat obat tidak standar, kambuh, putus · Kontak dan koinfeksi · Kegawatan dan curiga keganasan
-- **skdi** (tambahan, privat): Penyakit utama tanpa komplikasi · Dengan koinfeksi
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Penyakit utama tanpa komplikasi · Dengan koinfeksi
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 <!-- /k16 -->
 
 <!-- k17 -->
@@ -454,8 +454,8 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **skdi**: Derajat 1 dan 2 · Derajat 3 dan 4
 - **tatalaksana**: Terapi medis: indikasi dan obat lokal · Melancarkan defekasi · Atasi keluhan · Perdarahan · Pada derajat 1 · Bedah
 - **edukasi**: Serat · Cairan · Kebiasaan BAB · Rendam duduk
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 <!-- /k17 -->
 
 <!-- k18 -->
@@ -473,9 +473,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **tatalaksana**: Survei primer dan riwayat singkat · Analgetik dan antipiretik · Antibiotik · Terapi definitif · Regimen alternatif · Tata laksana nyeri menurut skala
 - **resep**: Resep analgetik · Resep antibiotik dan pelarut · Resep antiemetik · Kelengkapan resep
 - **edukasi**: Alur rujukan · Penyampaian kegawatan · Risiko bila ditunda · Jangan pulang dan bila menolak
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Penyakit utama
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Penyakit utama
 <!-- /k18 -->
 
 <!-- k19 -->
@@ -491,9 +491,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **diagnosis**: Keluhan berkemih dan penyebabnya · Fungsi ginjal
 - **tatalaksana**: Pilihan menurut ukuran · Konservatif · Intervensi ureter dan ginjal · Antibiotik · Batu di kandung kemih
 - **pencegahan**: Batu asam urat · Batu kalsium fosfat · Batu kalsium oksalat
-- **edukasi** (tambahan, privat): Asupan cairan dan berkemih · Saring urin · Tanda bahaya · Kontrol berkala
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Kondisi tanpa kolik · Kolik
+- **edukasi** (tambahan AI): Asupan cairan dan berkemih · Saring urin · Tanda bahaya · Kontrol berkala
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Kondisi tanpa kolik · Kolik
 <!-- /k19 -->
 
 <!-- k20 -->
@@ -508,10 +508,10 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **masalah**: Jenis masalah · Komplikasi
 - **tatalaksana**: Tahap bayi (0–6 bulan) · Tahap 1–5 tahun · Tahap usia sekolah · Syarat operasi
 - **edukasi**: Nutrisi dan alat bantu minum · Teknik menyusui · Setelah minum · Bila tersedak atau susu keluar hidung · Lama dan frekuensi minum · Waktu terapi
-- **pp** (tambahan, privat): Darah pra-operasi · Skrining pendengaran · Kelainan penyerta
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Kelainan utama
+- **pp** (tambahan AI): Darah pra-operasi · Skrining pendengaran · Kelainan penyerta
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Kelainan utama
 <!-- /k20 -->
 
 <!-- k21 -->
@@ -530,9 +530,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **edukasi**: Pola makan · Oralit di rumah · Imunisasi · Higiene
 - **imunisasi**: Pasif dan aktif · Efektivitas vaksin · Vaksin hidup · Vaksin inaktif · Penyimpanan di lemari es · Membaca VVM
 - **jadwal**: Usia 0–1 bulan · Usia 2–4 bulan · Usia 9 dan 18 bulan · Usia sekolah · Imunisasi dasar
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Penyakit utama
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Penyakit utama
 <!-- /k21 -->
 
 <!-- k22 -->
@@ -549,10 +549,10 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **energi**: Kebutuhan ideal menurut height age · Kebutuhan cairan · Kebutuhan energi awal · Formula dan volume · Frekuensi pemberian · Transisi · Target per fase · Pencegahan refeeding
   - ⚠ Hitungan dengan angka pasien tetap kunci karena pertanyaannya "hitung kebutuhan energi dan cairan".
 - **mikro**: Jenis mikronutrien · Dosis vitamin A dan folat · Pemantauan
-- **edukasi** (tambahan, privat): Pemberian makan · Higiene · Kontrol, imunisasi, stimulasi
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Masalah utama
+- **edukasi** (tambahan AI): Pemberian makan · Higiene · Kontrol, imunisasi, stimulasi
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Masalah utama
 <!-- /k22 -->
 
 <!-- k23 -->
@@ -572,9 +572,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **regimen**: Komposisi ASI dan MPASI · MPASI menurut usia · Kemampuan makan · Rencana pada pasien ini · Jadwal harian
 - **monitor**: Akseptabilitas dan toleransi · Kenaikan berat badan · Tanda kecukupan
 - **edukasi**: Posisi menyusui · Jadwal dan kecukupan ASI · Memerah ASI · Daya tahan ASI perah · Dukungan
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Masalah utama
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Masalah utama
 <!-- /k23 -->
 
 <!-- k24 -->
@@ -596,8 +596,8 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **resep**: Resep antipiretik · Resep antikejang
 - **edukasi**: Prognosis · Saat kejang di rumah · Pemantauan kejang · Obat kejang di rumah: kapan dan cara · Kapan ke rumah sakit
 - **pencegahan**: Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Penyakit utama
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Penyakit utama
 <!-- /k24 -->
 
 <!-- k25 -->
@@ -621,8 +621,8 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **giziburuk**: Fase awal · Transisi · Rehabilitasi dan tindak lanjut · Kriteria pulang
 - **bpjs**: Penyelenggara dan dasar hukum · Kepesertaan · Hak dan kewajiban
 - **pencegahan**: Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Infeksi utama · Status gizi
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Infeksi utama · Status gizi
 <!-- /k25 -->
 
 <!-- k26 -->
@@ -638,10 +638,10 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **gejala**: Gejala · Pencetus · Faktor risiko
 - **edukasi**: Penjelasan penyakit · Hindari alergen · Pendampingan aktivitas · Kenali tanda dan pertolongan awal
 - **pp**: Rujukan dan uji kulit · Serologi
-- **anamnesis** (tambahan, privat): Paparan dan urutan gejala · Gejala organ · Riwayat alergi · Obat, keluarga, tindakan awal
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Reaksi tanpa syok · Reaksi dengan syok
+- **anamnesis** (tambahan AI): Paparan dan urutan gejala · Gejala organ · Riwayat alergi · Obat, keluarga, tindakan awal
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Reaksi tanpa syok · Reaksi dengan syok
 <!-- /k26 -->
 
 <!-- k27 -->
@@ -660,9 +660,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **diagnosis**: Diagnosis utama · Sindrom klinis · Penyakit penyerta · Diagnosis banding
 - **tatalaksana**: Sikap dan nonfarmakologis · Terapi fase akut · Rumatan · Profilaksis · Terapi tambahan
 - **skdi**: Penyakit utama
-- **edukasi** (tambahan, privat): Penyakit dan rujukan · Kepatuhan pengobatan · Konseling dan perilaku aman
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **edukasi** (tambahan AI): Penyakit dan rujukan · Kepatuhan pengobatan · Konseling dan perilaku aman
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 <!-- /k27 -->
 
 <!-- k28 -->
@@ -679,9 +679,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **tatalaksana**: Penghambat produksi akueous sistemik · Tetes penurun produksi akueous · Tetes penambah aliran keluar · Agen hiperosmotik · Antiinflamasi tetes · Suportif
 - **bedah**: Pilihan menurut TIO · Terapi definitif dan pemantauan
 - **edukasi**: Kegawatan kondisi
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Penyakit utama
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Penyakit utama
 <!-- /k28 -->
 
 <!-- k29 -->
@@ -699,28 +699,28 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **tatalaksana**: Bila gatal dominan · Bakteri · Virus · Alergi · Gonore · Terapi suportif
 - **edukasi**: Kebiasaan menyentuh mata · Kontrol · APD dan pencegahan penularan
 - **pencegahan**: Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Penyakit utama
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Penyakit utama
 <!-- /k29 -->
 
 <!-- k30 -->
 ### k30: Anak 8 tahun, gatal-gatal sejak 2 tahun
 
-38 segmen, 5 baris temuan.
+38 segmen, 4 baris temuan.
 
 - **anamnesis**: Lokasi awal dan perjalanan gatal (+temuan) · Riwayat pengobatan (+temuan) · Gejala sistemik lain · Riwayat keluarga
   - Jawaban pasien (awal di tungkai, digaruk lalu menebal; pil hijau 1 x 5 mg selama 2 tahun) → temuan; segmennya tanpa teks kunci.
-- **pf**: Keadaan umum dan tanda vital (+temuan) · Antropometri (+temuan) · Status generalis dan kulit (+temuan) · Tanda sistemik yang dicari
-  - KU/TTV, BB 45 kg/TB 110 cm, dan status generalis pasien → temuan; daftar tanda yang dicari tetap kunci.
+- **pf**: Keadaan umum dan tanda vital (+temuan) · Antropometri (+temuan) · Status generalis dan kulit · Tanda sistemik yang dicari
+  - KU/TTV dan BB 45 kg/TB 110 cm → temuan. Status generalis dan kulit menjadi kunci karena foto klinis tampil sebagai stimulus (2026-12-03).
 - **pp**: Skrining · Mencari penyebab · Alur menurut kadar ACTH
 - **diagnosis**: Diagnosis utama · Diagnosis banding
 - **patof**: Aksis hormon · Efek kelebihan kortisol
 - **tatalaksana**: Prinsip · Cara penghentian · Yang diwaspadai · Ekivalensi dosis · Alur pemantauan kortisol
 - **lsk**: Antigatal · Steroid topikal · Potensi steroid topikal
-- **edukasi** (tambahan, privat): Penggunaan steroid · Perawatan kulit · Tanda bahaya
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Penyakit kulit · Kelainan hormonal
+- **edukasi** (tambahan AI): Penggunaan steroid · Perawatan kulit · Tanda bahaya
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Penyakit kulit · Kelainan hormonal
 <!-- /k30 -->
 
 <!-- k31 -->
@@ -736,10 +736,10 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **diagnosis**: Status permintaan · Jenis luka · Mekanisme kejadian
 - **kdrt**: Bentuk kekerasan · Siklus kekerasan · Ruang lingkup · Penyebab
 - **tatalaksana**: Aspek medikolegal · Terapi medis dan psikologis · Konsultasi · Tindak lanjut dan keluarga
-- **edukasi** (tambahan, privat): Hak melapor · Rencana keselamatan · Pendampingan dan kerahasiaan
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Kompetensi terkait
+- **edukasi** (tambahan AI): Hak melapor · Rencana keselamatan · Pendampingan dan kerahasiaan
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Kompetensi terkait
 <!-- /k31 -->
 
 <!-- k32 -->
@@ -755,13 +755,13 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **lokalis**: Luka di dada · Luka di lengan · Menilai jarak dan arah tembakan
   - ⚠ Deskripsi luka pasien tetap kunci karena pertanyaannya meminta mendeskripsikan luka secara forensik.
 - **pp**: Darah · Radiologi · Gas darah dan elektrolit · Hemostasis
+- **diagnosis** (tambahan AI): Luka di dada · Luka di lengan · Yang perlu disingkirkan
 - **tatalaksana**: Analgetik · Profilaksis tetanus · Antibiotik · Perdarahan
 - **rujuk**: Indikasi rujuk · Indikasi torakotomi · Tindakan sebelum rujuk · Lokasi pemasangan drain
-- **diagnosis** (tambahan, privat): Luka di dada · Luka di lengan · Yang perlu disingkirkan
-- **edukasi** (tambahan, privat): Kondisi dan persetujuan · Tanda bahaya · Aspek hukum
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
-- **skdi** (tambahan, privat): Kompetensi terkait
+- **edukasi** (tambahan AI): Kondisi dan persetujuan · Tanda bahaya · Aspek hukum
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **skdi** (tambahan AI): Kompetensi terkait
 <!-- /k32 -->
 
 <!-- k33 -->
@@ -781,9 +781,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **komplikasi**: Jaringan parut · Kontraktur
 - **rujuk**: Usia dan luas · Derajat dan lokasi · Penyebab khusus · Kondisi penyerta
 - **skdi**: Derajat 1–2 · Derajat 3–4
-- **edukasi** (tambahan, privat): Pertolongan pertama · Perawatan balutan dan tanda infeksi · Nutrisi dan latihan gerak
-- **pencegahan** (tambahan, privat): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
-- **holistik** (tambahan, privat): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
+- **edukasi** (tambahan AI): Pertolongan pertama · Perawatan balutan dan tanda infeksi · Nutrisi dan latihan gerak
+- **pencegahan** (tambahan AI): Health promotion · Specific protection · Early diagnosis and prompt treatment · Disability limitation · Rehabilitation
+- **holistik** (tambahan AI): Aspek personal · Aspek klinis · Risiko internal · Risiko eksternal dan psikososial · Derajat fungsional
 <!-- /k33 -->
 
 ## Gambar stimulus (2026-12-03)

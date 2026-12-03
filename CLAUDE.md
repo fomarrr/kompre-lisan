@@ -33,7 +33,12 @@ Tiap bagian berisi jawaban dibagi jadi `komponen` (segmen) lewat `tools/komponen
 - **Label segmen** harus bisa dijawab dari pertanyaan penguji + vignette saja, dan spesifik ("Profil lipid", "Gejala klasik", "Komplikasi mikrovaskular", "Lini pertama", "Edukasi minum obat"). Dilarang label generik/meta ("Hasil", "Lainnya", "Tambahan", "Catatan", "Catatan tulisan tangan", "Umum", "Lain-lain", "Data", "Slide X", "Diagnosis 1"), label sama dengan nama bagian, dan label yang membocorkan isi atau diagnosis.
 - Bila sumber hanya mencatat hasil tanpa teks kunci, segmen boleh tanpa `isi` (labelnya = yang harus diminta) dengan hasilnya di `temuan`; tidak jadi kartu Hafalan. Baris yang mencampur kunci dan hasil dalam satu kalimat tetap kunci, tandai ⚠.
 - Satu segmen = satu kategori yang wajar ditanya penguji: pisahkan yang mencampur dua kategori, gabungkan yang hanya satu kata dan tidak bisa berdiri sendiri. Uji tiap segmen: "Kalau penguji bertanya [pertanyaan bagian], bisakah mahasiswa menjawab segmen berlabel ini?"
+- Alat: `node tools/segmen.mjs dump kNN` (baris bernomor untuk menulis spec), `node tools/segmen.mjs terapkan tools/segmen/kNN.spec` (menerapkan, memvalidasi, memperbarui `docs/laporan-segmen.md`). Spec semua kasus disimpan di `tools/segmen/` dan menghasilkan data yang sama persis; ubah spec lalu terapkan ulang, jangan edit komponen langsung.
 - Validator: gabungan isi semua komponen + semua temuan + `temuanBagian` (dinormalisasi; baris yang hanya judul tebal boleh tidak dipakai) harus sama dengan jawaban bagian, dan label terlarang ditolak. Laporan: `docs/laporan-segmen.md` (⚠ = masih meragukan).
+
+## Mode Pasien
+
+Sumber kebenaran: `data/pasien/kNN.json` (skema di `docs/design.md`, keputusan dan ⚠ di `docs/laporan-pasien.md`). Untuk menulis kasus baru pakai helper `tools/pasien.mjs` (`A`, `F`, `P`, `T`, `V`, `G`, `simpan`); cek satu kasus dengan `node tools/pasien.mjs cek kNN`, ringkasan semua dengan `node tools/pasien.mjs daftar`.
 
 ## Konversi
 
