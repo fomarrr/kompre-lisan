@@ -54,3 +54,15 @@ Lima kasus contoh. Semua isi pasien buatan AI dari kunci slide; **⚠ = keputusa
 - ⚠ Tropikamid "berbahaya" dan target "asetazolamid ≤ 30 menit" buatan AI.
 - ⚠ Edukasi hanya satu butir kunci (slide memang hanya satu).
 - Status: asetazolamid + timolol atau manitol → TIO turun; lalu pilokarpin → terkendali (akhir); tanpa asetazolamid 60 menit → buruk (akhir).
+
+## Revisi pengecoh (2026-12-03)
+Semua kasus memakai aturan pengecoh baru (CLAUDE.md, design.md). Umum:
+- ⚠ Jenis pengecoh, alasan, dan respons pasien untuk pengecoh ditulis AI; alasan medis di luar slide belum diverifikasi.
+- ⚠ Aturan `waktu` (urutan atau batas menit) pada tindakan benar menghitung nilai ×0,5; batas menit ditulis AI bila slide tidak memberi angka.
+- ⚠ Klasifikasi/derajat hanya dibuat bila kasus punya klasifikasi yang jelas; varian derajat juga muncul sebagai pengecoh diagnosis.
+- ⚠ Opsi "rujuk" sebagai tindakan (kelompok Rujukan/konsultasi) dinilai terpisah dari pilihan disposisi.
+- k07: ⚠ diagnosis kerja dipendekkan jadi "STEMI inferoposterolateral", Killip dipindah ke klasifikasi; rujuk PCI jadi tindakan benar setelah streptokinase; propranolol IV berbahaya (Killip II), nifedipin SL dan lidokain profilaksis usang.
+- k01: ⚠ klasifikasi status gizi memakai kriteria IMT Asia-Pasifik (tidak ada di slide); neuropati tidak dipakai sebagai pengecoh karena monofilamen memang menurun; menunda OHO = pengecoh waktu (HbA1c ≥ 7,5%).
+- k21: ⚠ oralit rencana B dinilai netral (baku WHO, tetapi kunci slide memakai KaEN 3B IV); klasifikasi = kategori WHO A/B/C; metoklopramid "salah" (bukan berbahaya).
+- k26: ⚠ epinefrin punya batas 5 menit (aturan waktu) selain target waktu; auto-injector benar (slide: bila berisiko berulang), tanpa dosis karena slide tidak menulisnya; tanpa klasifikasi.
+- k28: ⚠ pilokarpin dinilai tepat waktu bila diberikan setelah asetazolamid (slide: setelah TIO < 40); rujuk SpM benar setelah asetazolamid; tanpa klasifikasi.
