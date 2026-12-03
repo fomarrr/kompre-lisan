@@ -26,7 +26,9 @@
  "asamfolat": {
   "anak": [
    "250 mcg",
-   "250 mg/hari"
+   "250 mg/hari",
+   "5 mg hari pertama",
+   "5 mcg hari pertama"
   ]
  },
  "bikarbonat": {
@@ -81,6 +83,13 @@
    "500 mg 2x/hari",
    "2 g 2x/hari",
    "500 mg 2x/hari, 3 hari"
+  ]
+ },
+ "f75": {
+  "anak": [
+   "8 x 100 mL",
+   "8 x 200 mL",
+   "2 x 400 mL"
   ]
  },
  "flukonazol": {
@@ -259,6 +268,12 @@
    "60 mg elemental",
    "Besi 60 mg + folat 400 mg, 1x/hari",
    "Besi 180 mg/hari"
+  ]
+ },
+ "vita": {
+  "anak": [
+   "200.000 IU",
+   "2.000.000 IU oral"
   ]
  },
  "vitc": {

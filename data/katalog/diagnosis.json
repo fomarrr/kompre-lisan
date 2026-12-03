@@ -1356,6 +1356,18 @@
   ]
  },
  {
+  "id": "kwashiorkor",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Gizi buruk tipe kwashiorkor",
+  "sinonim": []
+ },
+ {
+  "id": "gizi-kurang",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Gizi kurang",
+  "sinonim": []
+ },
+ {
   "id": "stunting",
   "grup": "Endokrin dan metabolik",
   "nama": "Perawakan pendek / stunting",

@@ -170,6 +170,17 @@
   }
  },
  {
+  "id": "an-zskor",
+  "grup": "Antropometri",
+  "label": "Z-skor (kurva WHO)",
+  "aksi": "Plot BB/U, PB/U, BB/PB pada kurva WHO",
+  "temuan": {
+   "dewasa": "Z-skor dalam batas normal (−2 sampai +2 SD).",
+   "anak": "Z-skor dalam batas normal (−2 sampai +2 SD).",
+   "bayi": "Z-skor dalam batas normal (−2 sampai +2 SD)."
+  }
+ },
+ {
   "id": "kp-bentuk",
   "grup": "Kepala",
   "label": "Kepala",

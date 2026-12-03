@@ -196,6 +196,8 @@ hipokalemia | Hipokalemia |
 hiperkalemia | Hiperkalemia |
 osteoporosis | Osteoporosis |
 gizi-buruk | Gizi buruk (marasmus/kwashiorkor) | malnutrisi berat
+kwashiorkor | Gizi buruk tipe kwashiorkor |
+gizi-kurang | Gizi kurang |
 stunting | Perawakan pendek / stunting |
 == Hematologi dan onkologi
 anemia-defisiensi-besi | Anemia defisiensi besi | ADB

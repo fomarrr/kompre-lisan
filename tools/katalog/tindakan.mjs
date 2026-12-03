@@ -49,6 +49,7 @@ cr-koloid | Koloid (gelatin) | IV | 500 mL bolus | 10 mL/kg bolus
 cr-prc | Transfusi PRC | IV | 1 kantong; 2 kantong | 10 mL/kg; 15 mL/kg
 cr-tc | Transfusi trombosit | IV | 4 kantong; 6 kantong | 10 mL/kg
 cr-ffp | Transfusi FFP | IV | 2 kantong; 10–15 mL/kg | 10–15 mL/kg
+cr-albumin | Infus albumin | IV | 20% 1 g/kg
 cr-wb | Transfusi whole blood | IV | 1 kantong; 2 kantong cepat
 == Posisi
 ps-semifowler | Posisi semi-Fowler
@@ -281,7 +282,7 @@ asamfolat | Asam folat | PO | 1 x 400 mcg; 1 x 1 mg; 1 x 5 mg
 ttd | Tablet tambah darah (Fe + folat) | PO | 1 x 1 tablet; 2 x 1 tablet
 kalsium-hamil | Kalsium (suplemen hamil) | PO | 1 x 1 g; 1,5–2 g/hari
 == Vitamin, mineral, elektrolit
-vita | Vitamin A | PO | 200.000 IU (nifas) | 100.000 IU (6–11 bulan); 200.000 IU (12–59 bulan)
+vita | Vitamin A | PO | 200.000 IU (nifas) | 100.000 IU (6–11 bulan); 200.000 IU
 vitbkomp | Vitamin B kompleks | PO | 1 x 1 tablet; 3 x 1 tablet
 tiamin | Tiamin (vitamin B1) | IV, PO | 100 mg IV; 1 x 100 mg PO
 piridoksin | Piridoksin (vitamin B6) | PO | 1 x 10 mg; 1 x 25 mg | 1 x 10 mg
@@ -294,6 +295,13 @@ vitd | Vitamin D | PO | 1 x 1.000 IU; 1 x 5.000 IU | 400 IU/hari
 kalsium-karbonat | Kalsium karbonat | PO | 3 x 500 mg
 ca-glukonas | Kalsium glukonas 10% | IV | 10 mL IV pelan dalam 10 menit; 30 mL IV pelan | 0,5 mL/kg IV pelan
 kcl | Kalium klorida | PO, IV | KSR 3 x 600 mg; KCl 25 mEq dalam 500 mL NaCl 0,9% drip | 0,5–1 mEq/kg IV pelan
+== Nutrisi khusus
+glukosa-oral | Glukosa 10% oral/NGT | PO, NGT | 50 mL
+resomal | ReSoMal | PO, NGT | 5 mL/kg tiap 30 menit (2 jam pertama)
+f75 | Formula F-75 | PO, NGT
+f100 | Formula F-100 | PO, NGT
+mineral-mix | Mineral mix (K, Mg, Zn) dalam formula | PO, NGT
+skm | Susu kental manis sebagai makanan utama | PO
 == Topikal kulit
 permetrin | Permetrin 5% krim | topikal | oles seluruh tubuh, diamkan 8–12 jam, ulang 1 minggu | oles seluruh tubuh (> 2 bulan), diamkan 8 jam
 salep24 | Salep 2-4 | topikal | 2 x oles 3 hari

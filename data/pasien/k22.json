@@ -1,83 +1,84 @@
 {
  "id": "k22",
- "setting": "IGD",
+ "format": 2,
+ "setting": "igd",
  "akut": true,
  "keterangan": "IGD RS tipe C dengan ruang perawatan gizi buruk; glukometer, elektrolit, AGD, DPL, F-75, ReSoMal, dan mineral mix tersedia.",
- "identitas": "An. F, laki-laki, 15 bulan (diantar ibu)",
+ "laporanAwal": {
+  "sumber": "Triase IGD",
+  "teks": "Anak laki-laki, usia 15 bulan, berat 6,5 kg, panjang badan 75 cm, dilarikan ke IGD karena diare berulang. Anak terlihat sangat kurus dan dari pemeriksaan fisik tampak baggy pants."
+ },
+ "identitas": {
+  "nama": "An. F",
+  "umur": 1.25,
+  "jk": "L"
+ },
  "keluhan": "Diare berulang, tampak sangat kurus",
  "pembuka": "(Ibu) Dok, anak saya mencret terus sudah berkali-kali bulan ini, badannya kurus sekali, sekarang lemas.",
- "anamnesis": [
-  {
-   "id": "a-diare",
-   "label": "Diare",
-   "aksi": "Tanyakan diare",
-   "grup": "Penyakit dasar",
-   "tanya": "Mencret sejak kapan? Berapa kali sehari? Ada darah atau lendir? Muntah? Masih mau minum?",
+ "anamnesis": {
+  "gi-diare": {
    "jawab": "Sebulan ini hilang timbul, sekarang 3 hari, 6 kali sehari cair tanpa darah. Muntah tidak. Minum masih mau, rakus.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-penyakit",
-   "label": "Penyakit dasar",
-   "aksi": "Tanyakan penyakit lain",
-   "grup": "Penyakit dasar",
-   "tanya": "Ada batuk lama, demam lama, sering sakit? Kontak batuk lama di rumah? Ibu pernah tes HIV?",
+  "rs-batuk": {
    "jawab": "Batuk pilek kadang. Tidak demam lama. Tidak ada yang batuk lama. Ibu tes HIV waktu hamil, negatif.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-diet",
-   "label": "Riwayat diet",
-   "aksi": "Tanyakan riwayat makan",
-   "grup": "Riwayat diet",
-   "tanya": "Dulu ASI sampai kapan? MPASI apa, berapa kali? Sehari makan apa?",
+  "rs-kontaktb": {
+   "jawab": "Batuk pilek kadang. Tidak demam lama. Tidak ada yang batuk lama. Ibu tes HIV waktu hamil, negatif.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  "ai-hiv": {
+   "jawab": "Batuk pilek kadang. Tidak demam lama. Tidak ada yang batuk lama. Ibu tes HIV waktu hamil, negatif.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  "tk-asi": {
    "jawab": "ASI sampai 4 bulan karena saya kerja. Lalu susu kental manis encer dan bubur nasi kecap 2 kali sehari. Jarang lauk.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-tumbuh",
-   "label": "Tumbuh kembang",
-   "aksi": "Tanyakan BB dan perkembangan",
-   "grup": "Riwayat",
-   "tanya": "BB-nya turun? Ditimbang di posyandu? Sudah bisa apa?",
-   "jawab": "Jarang ke posyandu. Baru bisa duduk, belum bisa berdiri.",
-   "kunci": false
+  "kb-makan": {
+   "jawab": "ASI sampai 4 bulan karena saya kerja. Lalu susu kental manis encer dan bubur nasi kecap 2 kali sehari. Jarang lauk.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
   },
-  {
-   "id": "a-imunisasi",
-   "label": "Imunisasi",
-   "aksi": "Tanyakan imunisasi",
-   "grup": "Riwayat",
-   "tanya": "Imunisasinya lengkap?",
-   "jawab": "Hanya sampai 4 bulan, campak belum.",
-   "kunci": false
+  "tk-kms": {
+   "jawab": "Jarang ke posyandu. Baru bisa duduk, belum bisa berdiri."
   },
-  {
-   "id": "a-sosial",
-   "label": "Sosial",
-   "aksi": "Tanyakan sosial dan sanitasi",
-   "grup": "Sosial",
-   "tanya": "Siapa yang mengasuh? Air minum dari mana? Jamban?",
-   "jawab": "Diasuh nenek. Air sumur dimasak. Jamban bersama.",
-   "kunci": false
+  "tk-motorik": {
+   "jawab": "Jarang ke posyandu. Baru bisa duduk, belum bisa berdiri."
+  },
+  "im-dasar": {
+   "jawab": "Hanya sampai 4 bulan, campak belum."
+  },
+  "im-lanjutan": {
+   "jawab": "Hanya sampai 4 bulan, campak belum."
+  },
+  "so-tinggal": {
+   "jawab": "Diasuh nenek. Air sumur dimasak. Jamban bersama."
+  },
+  "so-lingkungan": {
+   "jawab": "Diasuh nenek. Air sumur dimasak. Jamban bersama."
   }
- ],
- "pf": [
-  {
-   "id": "f-klinis",
-   "label": "Tanda klinis",
-   "aksi": "Inspeksi anak",
-   "grup": "Umum",
-   "nama": "Keadaan umum dan tanda klinis",
+ },
+ "pf": {
+  "ku-umum": {
    "temuan": "Tampak sangat kurus dan lemah, old man face, baggy pants, iga gambang, tidak ada edema. Mata cekung, haus.",
    "kunci": true,
    "segmen": [
@@ -89,33 +90,19 @@
     }
    ]
   },
-  {
-   "id": "f-ttv",
-   "label": "Tanda vital",
-   "aksi": "Ukur tanda vital",
-   "grup": "Umum",
-   "nama": "Tanda vital",
-   "temuan": "Nadi 128 x/menit kuat, napas 32 x/menit, suhu aksila 35,4 °C, CRT < 2 detik.",
-   "kunci": false
-  },
-  {
-   "id": "f-antro",
-   "label": "Antropometri",
-   "aksi": "Ukur BB dan PB",
-   "grup": "Antropometri",
-   "nama": "BB, PB",
+  "ttv-td": {},
+  "ttv-nadi": {},
+  "ttv-napas": {},
+  "ttv-suhu": {},
+  "ttv-spo2": {},
+  "an-bbtb": {
    "temuan": "BB 6,5 kg, PB 75 cm.",
    "kunci": true,
    "segmen": [
     "pf/c2"
    ]
   },
-  {
-   "id": "f-zskor",
-   "label": "Z-skor",
-   "aksi": "Plot z-skor",
-   "grup": "Antropometri",
-   "nama": "Z-skor BB/U, PB/U, BB/PB",
+  "an-zskor": {
    "temuan": "BB/U < −3 SD; PB/U antara 0 dan −2 SD; BB/PB < −3 SD.",
    "kunci": true,
    "segmen": [
@@ -127,167 +114,88 @@
     }
    ]
   },
-  {
-   "id": "f-mata",
-   "label": "Mata",
-   "aksi": "Periksa mata",
-   "grup": "Kepala",
-   "nama": "Mata",
-   "temuan": "Tidak ada bercak Bitot atau xerosis kornea; konjungtiva agak pucat.",
-   "kunci": false
+  "mt-konj": {
+   "temuan": "Tidak ada bercak Bitot atau xerosis kornea; konjungtiva agak pucat."
   },
-  {
-   "id": "f-paru",
-   "label": "Paru",
-   "aksi": "Auskultasi paru",
-   "grup": "Toraks",
-   "nama": "Paru",
-   "temuan": "Vesikuler, tidak ada ronki.",
-   "kunci": false
+  "pr-auskultasi": {
+   "temuan": "Vesikuler, tidak ada ronki."
   }
- ],
- "pp": [
-  {
-   "id": "gds",
-   "label": "Gula darah",
-   "aksi": "Cek gula darah",
-   "grup": "Lab",
-   "tes": "Gula darah kapiler",
-   "tersedia": true,
-   "waktuMenit": 5,
+ },
+ "penunjang": {
+  "gds": {
    "hasil": "GDS 48 mg/dL",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "elektrolit",
-   "label": "Elektrolit, AGD",
-   "aksi": "Pesan elektrolit dan AGD",
-   "grup": "Lab",
-   "tes": "Elektrolit dan analisis gas darah",
-   "tersedia": true,
-   "waktuMenit": 45,
+  "elektrolit": {
    "hasil": "Na 132; K 2,9; Cl 100; pH 7,32; HCO3 17",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "dpl",
-   "label": "DPL",
-   "aksi": "Pesan DPL dan penanda infeksi",
-   "grup": "Lab",
-   "tes": "DPL dan CRP",
-   "tersedia": true,
-   "waktuMenit": 30,
+  "agd": {
+   "hasil": "Na 132; K 2,9; Cl 100; pH 7,32; HCO3 17",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  "dpl": {
    "hasil": "Hb 9,8; leukosit 14.200; trombosit 310.000; CRP 18",
    "kunci": true,
    "segmen": [
     "pp/c3"
    ]
   },
-  {
-   "id": "feses",
-   "label": "Feses",
-   "aksi": "Pesan feses lengkap",
-   "grup": "Lab",
-   "tes": "Feses lengkap",
-   "tersedia": true,
-   "waktuMenit": 60,
-   "hasil": "Cair, leukosit 5–8/LPB, tanpa amuba atau telur cacing.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Mendukung mencari penyebab diare; tidak dinilai."
+  "crp": {
+   "hasil": "Hb 9,8; leukosit 14.200; trombosit 310.000; CRP 18",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
   },
-  {
-   "id": "cxr",
-   "label": "Foto toraks",
-   "aksi": "Pesan foto toraks",
-   "grup": "Pencitraan",
-   "tes": "Foto toraks",
-   "tersedia": true,
-   "waktuMenit": 60,
-   "hasil": "Paru bersih.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Mencari TB bila ada indikasi; tidak dinilai."
+  "feses": {
+   "hasil": "Cair, leukosit 5–8/LPB, tanpa amuba atau telur cacing."
+  },
+  "cxr": {
+   "hasil": "Paru bersih."
+  },
+  "hb-poct": {
+   "hasil": "Hb 9,8 g/dL"
   }
- ],
- "tindakan": [
-  {
-   "id": "glukosa",
-   "label": "Glukosa",
-   "aksi": "Atasi hipoglikemia",
-   "nama": "Glukosa 10% 50 mL oral/NGT lalu F-75",
-   "grup": "obat",
+ },
+ "tindakan": {
+  "glukosa-oral": {
    "nilai": "benar",
    "alasan": "Langkah 1: hipoglikemia (slide); GDS 48.",
-   "dosisOpsi": [],
    "respons": "GDS 30 menit kemudian 82.",
    "segmen": [
     "tatalaksana/c1"
    ]
   },
-  {
-   "id": "hangat",
-   "label": "Hangatkan",
-   "aksi": "Hangatkan anak",
-   "nama": "Kontak kulit ibu, selimut, ruangan hangat",
-   "grup": "prosedur",
+  "ps-hangat": {
    "nilai": "benar",
    "alasan": "Langkah 2: hipotermia (slide); suhu 35,4 °C.",
-   "dosisOpsi": [],
    "respons": "Suhu naik ke 36,4 °C.",
    "segmen": [
     "tatalaksana/c1"
    ]
   },
-  {
-   "id": "resomal",
-   "label": "ReSoMal",
-   "aksi": "Berikan ReSoMal",
-   "nama": "ReSoMal oral/NGT",
-   "grup": "cairan",
+  "resomal": {
    "nilai": "benar",
    "alasan": "Langkah 3: dehidrasi pada gizi buruk tanpa syok diatasi dengan ReSoMal pelan.",
-   "dosisOpsi": [],
    "respons": "Diberikan bertahap; anak lebih segar.",
    "segmen": [
     "tatalaksana/c1"
    ]
   },
-  {
-   "id": "f75",
-   "label": "F-75",
-   "aksi": "Mulai F-75",
-   "nama": "F-75 tiap 2–3 jam",
-   "grup": "obat",
+  "f75": {
    "nilai": "benar",
    "alasan": "Pemberian makan hati-hati: F-75 8 x 100 mL (cairan 130 mL/kg, energi 80–100 kkal/kg).",
-   "dosisOpsi": [
-    {
-     "teks": "8 x 100 mL",
-     "benar": true,
-     "label": "8 x 100 mL (tiap 3 jam)"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "8 x 200 mL",
-     "alasan": "Langsung kebutuhan penuh memicu refeeding syndrome (slide).",
-     "jebakan": "dosis"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "2 x 400 mL",
-     "alasan": "Dua kali sehari volume besar: hipoglikemia di antara makan dan diare osmotik.",
-     "jebakan": "frekuensi"
-    }
-   ],
+   "dosis": "8 x 100 mL",
    "respons": "Diterima baik, tidak muntah.",
    "segmen": [
     "tatalaksana/c3",
@@ -295,225 +203,153 @@
     "energi/c5"
    ]
   },
-  {
-   "id": "mineral",
-   "label": "Mineral mix",
-   "aksi": "Tambahkan mineral mix",
-   "nama": "Mineral mix (K, Mg, Zn) dalam F-75",
-   "grup": "obat",
+  "mineral-mix": {
    "nilai": "benar",
    "alasan": "Langkah 4 elektrolit dan 6 mikronutrien (slide); K 2,9.",
-   "dosisOpsi": [],
    "respons": "Ditambahkan.",
    "segmen": [
     "tatalaksana/c2",
     "mikro/c1"
    ]
   },
-  {
-   "id": "vita",
-   "label": "Vitamin A",
-   "aksi": "Berikan vitamin A",
-   "nama": "Vitamin A oral",
-   "grup": "obat",
+  "vita": {
    "nilai": "benar",
    "alasan": "Mikronutrien: vitamin A 200.000 IU (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "Vitamin A 200.000 IU",
-     "benar": true,
-     "label": "200.000 IU oral"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "2.000.000 IU oral",
-     "alasan": "Sepuluh kali dosis: intoksikasi vitamin A.",
-     "jebakan": "dosis"
-    }
-   ],
+   "dosis": "200.000 IU",
    "respons": "Diberikan.",
    "segmen": [
     "mikro/c2"
    ]
   },
-  {
-   "id": "folat",
-   "label": "Asam folat",
-   "aksi": "Berikan asam folat",
-   "nama": "Asam folat oral",
-   "grup": "obat",
+  "asamfolat": {
    "nilai": "benar",
    "alasan": "Asam folat 5 mg hari pertama lalu 1 mg/hari (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "asam folat 5 mg hari pertama",
-     "benar": true,
-     "label": "5 mg hari pertama, lalu 1 mg/hari"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "5 mcg hari pertama",
-     "alasan": "Satuan tertukar: mcg terlalu kecil.",
-     "jebakan": "mg-mcg"
-    }
-   ],
+   "dosis": "5 mg hari pertama",
    "respons": "Diberikan.",
    "segmen": [
     "mikro/c2"
    ]
   },
-  {
-   "id": "antibiotik",
-   "label": "Antibiotik",
-   "aksi": "Berikan antibiotik",
-   "nama": "Antibiotik spektrum luas",
-   "grup": "obat",
+  "ampisilin": {
    "nilai": "benar",
    "alasan": "Langkah 5 infeksi: penanda infeksi ada (leukosit 14.200, CRP 18), berikan antibiotik (slide).",
-   "dosisOpsi": [],
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c2",
     "pp/c3"
    ]
   },
-  {
-   "id": "pantau",
-   "label": "Pantau",
-   "aksi": "Pantau suhu, gula, BB",
-   "nama": "Pantau suhu, GDS, toleransi makan, BB harian",
-   "grup": "monitoring",
+  "mon-gds": {
    "nilai": "benar",
    "alasan": "Pantau akseptabilitas, toleransi, kenaikan BB 5–10 g/kg/hari (slide).",
-   "dosisOpsi": [],
    "respons": "Lembar pantau dimulai.",
    "segmen": [
     "mikro/c3"
    ]
   },
-  {
-   "id": "guyur",
-   "label": "Cairan IV guyur",
-   "aksi": "Guyur RL 20 mL/kg",
-   "nama": "RL 20 mL/kgBB IV cepat",
-   "grup": "cairan",
+  "cr-rl": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Gizi buruk tanpa syok: cairan IV cepat memicu gagal jantung; rehidrasi oral ReSoMal pelan.",
-   "dosisOpsi": [],
    "respons": "Napas cepat, hepar membesar."
   },
-  {
-   "id": "f100",
-   "label": "Makan penuh",
-   "aksi": "Langsung F-100 kebutuhan penuh",
-   "nama": "F-100 100% kebutuhan sejak hari pertama",
-   "grup": "obat",
+  "f100": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Fase stabilisasi tidak langsung 100% kebutuhan: refeeding syndrome (slide).",
-   "dosisOpsi": [],
    "respons": "Anak lemas, edema, K turun."
   },
-  {
-   "id": "besi",
-   "label": "Besi",
-   "aksi": "Berikan sirup besi",
-   "nama": "Sirup besi di fase stabilisasi",
-   "grup": "obat",
+  "sf": {
    "nilai": "salah",
-   "tipe": "waktu",
    "alasan": "Besi diberikan di rehabilitasi, tanpa besi di stabilisasi (slide).",
-   "dosisOpsi": [],
    "respons": "Diare bertambah."
   },
-  {
-   "id": "oralit",
-   "label": "Oralit standar",
-   "aksi": "Berikan oralit standar",
-   "nama": "Oralit WHO standar",
-   "grup": "cairan",
+  "oralit": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Natrium oralit standar terlalu tinggi untuk gizi buruk; gunakan ReSoMal.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "loperamid",
-   "label": "Loperamid",
-   "aksi": "Berikan loperamid",
-   "nama": "Loperamid untuk diare",
-   "grup": "obat",
+  "loperamid": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Antimotilitas dikontraindikasikan pada anak: ileus dan depresi SSP.",
-   "dosisOpsi": [],
    "respons": "Perut kembung."
   },
-  {
-   "id": "puasa",
-   "label": "Puasakan",
-   "aksi": "Puasakan sampai diare berhenti",
-   "nama": "Puasakan usus sampai diare berhenti",
-   "grup": "prosedur",
+  "nf-puasa": {
    "nilai": "salah",
-   "tipe": "usang",
    "alasan": "Praktik usang; puasa memicu hipoglikemia; F-75 tetap diberikan.",
-   "dosisOpsi": [],
    "respons": "Anak lemas, GDS turun."
   },
-  {
-   "id": "albumin",
-   "label": "Albumin",
-   "aksi": "Berikan albumin IV",
-   "nama": "Infus albumin",
-   "grup": "cairan",
+  "cr-albumin": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Tidak ada indikasi; tidak memperbaiki gizi buruk.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "susukental",
-   "label": "Susu kental manis",
-   "aksi": "Lanjutkan susu kental manis",
-   "nama": "Susu kental manis sebagai makanan utama",
-   "grup": "obat",
+  "skm": {
    "nilai": "salah",
-   "tipe": "usang",
    "alasan": "Tinggi gula, rendah protein; salah satu penyebab gizi buruk pasien.",
-   "dosisOpsi": [],
    "respons": "BB tidak naik."
   },
-  {
-   "id": "rujukdini",
-   "label": "Pulang",
-   "aksi": "Pulangkan dengan PMT",
-   "nama": "Pulang dengan makanan tambahan",
-   "grup": "rujukan",
-   "nilai": "salah",
-   "tipe": "waktu",
-   "alasan": "Gizi buruk dengan komplikasi (hipoglikemia, hipotermia, diare) harus distabilkan di rawat inap.",
-   "dosisOpsi": [],
-   "respons": "Pasien pulang."
-  },
-  {
-   "id": "o2",
-   "label": "Oksigen",
-   "aksi": "Berikan oksigen",
-   "nama": "Oksigen nasal kanul",
-   "grup": "oksigen",
+  "o2-nk": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Tidak sesak.",
-   "dosisOpsi": [],
    "respons": "Dipasang."
   }
- ],
+ },
+ "edukasi": {
+  "rawat-makan-anak": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Cara menyiapkan dan memberi formula serta makanan"
+  },
+  "gh-phbs": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ],
+   "detail": "Higiene dan oralit saat diare"
+  },
+  "obat-oralit": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  "kontrol-bb": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ],
+   "detail": "Kontrol berat badan, lengkapi imunisasi, stimulasi"
+  },
+  "rawat-imunisasi": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  "rawat-stimulasi": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  "m-kurus-keturunan": {
+   "nilai": "salah",
+   "alasan": "Penyebabnya asupan kurang dan infeksi berulang; perlu tata laksana gizi buruk."
+  },
+  "m-puasa-diare": {
+   "nilai": "salah",
+   "alasan": "Makan tetap diberikan; puasa memperburuk gizi."
+  },
+  "m-skm": {
+   "nilai": "salah",
+   "alasan": "Tinggi gula rendah protein, bukan susu pertumbuhan."
+  },
+  "b-rawat-sampai": {
+   "nilai": "berlebihan",
+   "alasan": "Setelah stabil dan nafsu makan baik, rehabilitasi bisa lanjut rawat jalan dengan kontrol."
+  }
+ },
  "status": [
   {
    "id": "awal",
@@ -529,14 +365,14 @@
     {
      "ke": "gagaljantung",
      "dengan": [
-      "guyur"
+      "cr-rl"
      ]
     },
     {
      "ke": "stabil",
      "dengan": [
-      "glukosa",
-      "hangat",
+      "glukosa-oral",
+      "ps-hangat",
       "resomal",
       "f75"
      ]
@@ -545,7 +381,7 @@
      "ke": "hipoglikemia",
      "menit": 45,
      "tanpa": [
-      "glukosa"
+      "glukosa-oral"
      ]
     }
    ]
@@ -564,14 +400,14 @@
     {
      "ke": "gagaljantung",
      "dengan": [
-      "guyur"
+      "cr-rl"
      ]
     },
     {
      "ke": "stabil",
      "dengan": [
-      "glukosa",
-      "hangat",
+      "glukosa-oral",
+      "ps-hangat",
       "resomal",
       "f75"
      ]
@@ -606,187 +442,58 @@
   }
  ],
  "diagnosis": {
-  "kerja": "Gizi buruk marasmik dengan diare berulang",
-  "sinonim": [
-   "Gizi buruk",
-   "Gizi buruk dengan severely underweight",
-   "Marasmus",
-   "Malnutrisi energi-protein berat tipe marasmus",
-   "Gizi buruk (BB/TB < −3) dengan diare"
-  ],
+  "final": "gizi-buruk",
   "dd": [],
-  "pengecoh": [
+  "penyerta": [
    {
-    "teks": "Kwashiorkor",
-    "jenis": "lookalike",
-    "alasan": "Tidak ada edema, kelainan rambut, atau dermatosis."
-   },
-   {
-    "teks": "Marasmik-kwashiorkor",
-    "jenis": "lookalike",
-    "alasan": "Tanpa edema."
-   },
-   {
-    "teks": "Gizi kurang",
-    "jenis": "derajat",
-    "alasan": "BB/PB < −3 SD: gizi buruk."
-   },
-   {
-    "teks": "Stunting berat",
-    "jenis": "derajat",
-    "alasan": "PB/U antara 0 dan −2 SD: tinggi normal."
-   },
-   {
-    "teks": "Diare akut dehidrasi berat tanpa gizi buruk",
-    "jenis": "lookalike",
-    "alasan": "Wasting berat dengan baggy pants: masalah utama gizi buruk."
-   },
-   {
-    "teks": "Intoleransi laktosa",
-    "jenis": "lookalike",
-    "alasan": "Wasting berat dengan asupan kurang lama; bukan sekadar malabsorpsi."
-   },
-   {
-    "teks": "TB anak",
-    "jenis": "komplikasi",
-    "alasan": "Tanpa kontak TB, batuk atau demam lama; belum terbukti."
-   },
-   {
-    "teks": "HIV anak",
-    "jenis": "komplikasi",
-    "alasan": "Ibu HIV negatif saat hamil; belum ada bukti."
-   },
-   {
-    "teks": "Syok hipovolemik",
-    "jenis": "komplikasi",
-    "alasan": "Nadi kuat, CRT < 2 detik."
-   },
-   {
-    "teks": "Xeroftalmia",
-    "jenis": "komplikasi",
-    "alasan": "Tidak ada bercak Bitot atau xerosis."
+    "id": "gea",
+    "alasan": "Diare cair berulang sebulan, kini 3 hari 6 kali sehari tanpa darah (slide: dengan diare berulang)."
    }
   ],
-  "klasifikasi": {
-   "tanya": "Status gizi berdasarkan BB/PB?",
-   "opsi": [
-    {
-     "teks": "Gizi baik",
-     "benar": false,
-     "alasan": "BB/PB < −3 SD."
-    },
-    {
-     "teks": "Gizi kurang",
-     "benar": false,
-     "alasan": "Gizi kurang −3 sampai < −2 SD; pasien < −3 SD."
-    },
-    {
-     "teks": "Gizi buruk",
-     "benar": true
-    },
-    {
-     "teks": "Obesitas",
-     "benar": false,
-     "alasan": "BB/PB sangat rendah."
-    }
-   ]
+  "pengecoh": {
+   "kwashiorkor": "Tidak ada edema, kelainan rambut, atau dermatosis.",
+   "gizi-kurang": "BB/PB < −3 SD: gizi buruk.",
+   "stunting": "PB/U antara 0 dan −2 SD: tinggi normal.",
+   "diare-dehidrasi-berat": "Wasting berat dengan baggy pants: masalah utama gizi buruk.",
+   "tb-paru": "Tanpa kontak TB, batuk atau demam lama; belum terbukti.",
+   "hiv": "Ibu HIV negatif saat hamil; belum ada bukti.",
+   "syok-hipovolemik": "Nadi kuat, CRT < 2 detik."
   },
-  "segmen": [
-   "diagnosis/c1",
-   "diagnosis/c2"
+  "klasifikasi": [
+   {
+    "tanya": "Status gizi berdasarkan BB/PB?",
+    "opsi": [
+     {
+      "teks": "Gizi baik",
+      "benar": false,
+      "alasan": "BB/PB < −3 SD."
+     },
+     {
+      "teks": "Gizi kurang",
+      "benar": false,
+      "alasan": "Gizi kurang −3 sampai < −2 SD; pasien < −3 SD."
+     },
+     {
+      "teks": "Gizi buruk",
+      "benar": true
+     },
+     {
+      "teks": "Obesitas",
+      "benar": false,
+      "alasan": "BB/PB sangat rendah."
+     }
+    ]
+   }
   ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Cara menyiapkan dan memberi formula serta makanan",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c1"
-   ]
-  },
-  {
-   "id": "e2",
-   "teks": "Higiene dan oralit saat diare",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c2"
-   ]
-  },
-  {
-   "id": "e3",
-   "teks": "Kontrol berat badan, lengkapi imunisasi, stimulasi",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c3"
-   ]
-  },
-  {
-   "id": "e4",
-   "teks": "Anak kurus karena keturunan, nanti gemuk sendiri",
-   "kunci": false,
-   "jenis": "mitos",
-   "alasan": "Penyebabnya asupan kurang dan infeksi berulang; perlu tata laksana gizi buruk."
-  },
-  {
-   "id": "e5",
-   "teks": "Saat diare jangan diberi makan agar usus istirahat",
-   "kunci": false,
-   "jenis": "keliru",
-   "alasan": "Makan tetap diberikan; puasa memperburuk gizi."
-  },
-  {
-   "id": "e6",
-   "teks": "Susu kental manis cukup sebagai pengganti susu",
-   "kunci": false,
-   "jenis": "keliru",
-   "alasan": "Tinggi gula rendah protein, bukan susu pertumbuhan."
-  },
-  {
-   "id": "e7",
-   "teks": "Anak harus dirawat di RS sampai gemuk",
-   "kunci": false,
-   "jenis": "berlebihan",
-   "alasan": "Setelah stabil dan nafsu makan baik, rehabilitasi bisa lanjut rawat jalan dengan kontrol."
-  }
- ],
  "disposisi": {
-  "benar": "rawat",
-  "alasanOpsi": [
-   {
-    "teks": "Rawat inap fase stabilisasi: atasi hipoglikemia, hipotermia, dehidrasi, infeksi; F-75 bertahap",
-    "benar": true,
-    "jenis": "tepat"
-   },
-   {
-    "teks": "Pulang dengan PMT dan oralit",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Gizi buruk dengan komplikasi perlu rawat."
-   },
-   {
-    "teks": "Rawat jalan, kontrol ke posyandu",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Hipoglikemia dan hipotermia butuh pemantauan ketat."
-   },
-   {
-    "teks": "Rawat di PICU dengan ventilator",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Tidak ada gagal napas atau syok."
-   },
-   {
-    "teks": "Rujuk ke RS pusat untuk nutrisi parenteral",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Nutrisi enteral F-75 adalah pilihan; RS ini punya ruang gizi buruk."
-   }
-  ],
+  "benar": "rawat-inap",
   "penjelasan": {
    "pulang": "Gizi buruk dengan hipoglikemia, hipotermia, dan diare berisiko meninggal bila dipulangkan.",
-   "kontrol": "Rawat jalan hanya untuk gizi buruk tanpa komplikasi dengan nafsu makan baik.",
-   "rujuk": "RS ini mampu menjalankan 10 langkah; rujukan tidak perlu."
+   "pulang-kontrol": "Rawat jalan hanya untuk gizi buruk tanpa komplikasi dengan nafsu makan baik.",
+   "rujuk": "RS ini mampu menjalankan 10 langkah; rujukan tidak perlu.",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
  "targetWaktu": [
@@ -794,7 +501,7 @@
    "id": "t-glu",
    "label": "Atasi hipoglikemia ≤ 30 menit",
    "jenis": "tindakan",
-   "ref": "glukosa",
+   "ref": "glukosa-oral",
    "menit": 30
   }
  ],

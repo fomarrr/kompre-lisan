@@ -347,6 +347,19 @@
    }
   },
   {
+   "id": "cr-albumin",
+   "grup": "Cairan dan darah",
+   "nama": "Infus albumin",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "20% 1 g/kg"
+    ]
+   }
+  },
+  {
    "id": "cr-wb",
    "grup": "Cairan dan darah",
    "nama": "Transfusi whole blood",
@@ -3627,7 +3640,9 @@
     ],
     "anak": [
      "250 mcg",
-     "250 mg/hari"
+     "250 mg/hari",
+     "5 mg hari pertama",
+     "5 mcg hari pertama"
     ]
    }
   },
@@ -3675,7 +3690,8 @@
     ],
     "anak": [
      "100.000 IU (6–11 bulan)",
-     "200.000 IU (12–59 bulan)"
+     "200.000 IU",
+     "2.000.000 IU oral"
     ]
    }
   },
@@ -3877,6 +3893,77 @@
      "0,5–1 mEq/kg IV pelan"
     ]
    }
+  },
+  {
+   "id": "glukosa-oral",
+   "golongan": "Nutrisi khusus",
+   "nama": "Glukosa 10% oral/NGT",
+   "rute": [
+    "PO",
+    "NGT"
+   ],
+   "dosis": {
+    "dewasa": [
+     "50 mL"
+    ]
+   }
+  },
+  {
+   "id": "resomal",
+   "golongan": "Nutrisi khusus",
+   "nama": "ReSoMal",
+   "rute": [
+    "PO",
+    "NGT"
+   ],
+   "dosis": {
+    "dewasa": [
+     "5 mL/kg tiap 30 menit (2 jam pertama)"
+    ]
+   }
+  },
+  {
+   "id": "f75",
+   "golongan": "Nutrisi khusus",
+   "nama": "Formula F-75",
+   "rute": [
+    "PO",
+    "NGT"
+   ],
+   "dosis": {
+    "dewasa": [],
+    "anak": [
+     "8 x 100 mL",
+     "8 x 200 mL",
+     "2 x 400 mL"
+    ]
+   }
+  },
+  {
+   "id": "f100",
+   "golongan": "Nutrisi khusus",
+   "nama": "Formula F-100",
+   "rute": [
+    "PO",
+    "NGT"
+   ]
+  },
+  {
+   "id": "mineral-mix",
+   "golongan": "Nutrisi khusus",
+   "nama": "Mineral mix (K, Mg, Zn) dalam formula",
+   "rute": [
+    "PO",
+    "NGT"
+   ]
+  },
+  {
+   "id": "skm",
+   "golongan": "Nutrisi khusus",
+   "nama": "Susu kental manis sebagai makanan utama",
+   "rute": [
+    "PO"
+   ]
   },
   {
    "id": "permetrin",
