@@ -226,3 +226,8 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Imunoglobulin tetanus 3000 unit IM mengikuti slide (lebih tinggi dari dosis profilaksis lazim 250–500 IU).
 - ⚠ Ketorolak ada di slide tetapi dinilai netral (risiko perdarahan); morfin bolus cepat 10 mg dinilai salah (slide: titrasi pelan).
 - ⚠ Parasetamol slide "1 x 1000 mg" dipakai apa adanya.
+
+### k33: luka bakar api pada anak, puskesmas (akut)
+- ⚠ Slide hanya foto tanpa identitas; anak 6 tahun 20 kg, IIa 18% TBSA (separuh badan depan + lengan kanan) disusun AI agar rumus Parkland, rumatan, dan kriteria rujuk bisa dinilai.
+- ⚠ Oksigen NRM 100% dinilai benar mengikuti slide primary survey walau tanpa tanda inhalasi.
+- ⚠ Silver sulfadiazin dinilai netral (slide: untuk derajat III); antibiotik sistemik profilaksis dinilai salah (bukan dari slide).
