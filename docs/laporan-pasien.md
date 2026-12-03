@@ -135,3 +135,8 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Dosis penisilin mengikuti tabel stadium (50–100 mg/kgBB/hari dibagi 4); teks slide "4 x 50–100 mg/kgBB" ambigu.
 - ⚠ Loratadin anak 1 x 2,5 mg sirup mengikuti slide (lazimnya 5 mg untuk 6 tahun).
 - ⚠ Kodein (suspek OSA) dan aspirin (Reye) sebagai berbahaya; tidak dari slide. Leukosit 15.800 dan hasil uji alergi buatan AI.
+
+### k14: rinitis alergi, puskesmas (kronik)
+- ⚠ Klasifikasi ARIA persisten ringan ditetapkan dari cerita pasien buatan AI (slide tidak memuat diagnosis akhir/klasifikasi); terapi mengikuti baris "persisten ringan" slide (loratadin + fluticasone furoate).
+- ⚠ Hasil skin prick test dari slide; TNSS 6, eosinofil 8%, IgE 380, PNIF buatan AI.
+- ⚠ Steroid oral 2 x 4 mg (slide: bila tetap tersumbat setelah evaluasi) dinilai salah tipe waktu.
