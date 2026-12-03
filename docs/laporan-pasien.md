@@ -152,3 +152,8 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ BB 48 kg buatan AI agar dosis KDT (38–54 kg: 3 tablet) bisa dinilai; TCM, BTA +2/+1, LED 62, foto toraks kavitas buatan AI.
 - ⚠ Item pp cairan pleura, kultur, dan biopsi ekstraparu dibuat kunci (segmen slide) dengan hasil "tidak ada efusi/lesi".
 - ⚠ Rifampisin monoterapi dan deksametason sebagai berbahaya (bukan dari slide).
+
+### k17: hemoroid interna derajat 1, puskesmas (kronik)
+- ⚠ Perdarahan merah segar sedikit dibuat ada agar diosmin-hesperidin (slide: untuk perdarahan) menjadi tindakan benar.
+- ⚠ Anoskopi dikerjakan di puskesmas (jam 3, 7, 11) buatan AI; kolonoskopi kunci tetapi tidak dilakukan karena tanpa tanda bahaya.
+- ⚠ Ketorolak sebagai berbahaya berdasarkan "hindari NSAID" di slide; pektin kaolin (bertanda tanya di slide) netral/usang.
