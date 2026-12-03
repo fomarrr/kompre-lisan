@@ -111,6 +111,8 @@ kotrimoksazol | Kotrimoksazol | PO | 2 x 960 mg; 2 x 480 mg | TMP 4–6 mg/kg/ka
 metronidazol | Metronidazol | PO, IV | 3 x 500 mg; 2 g dosis tunggal; 3 x 500 mg IV | 7,5 mg/kg/kali tiap 8 jam
 doksisiklin | Doksisiklin | PO | 2 x 100 mg; 1 x 100 mg
 klindamisin | Klindamisin | PO, IV | 3 x 300 mg; 4 x 300 mg; 3 x 600 mg IV | 10–13 mg/kg/kali tiap 8 jam
+pirimetamin | Pirimetamin | PO, NGT | 3 x 25 mg; 2 x 25 mg; 1 x 50 mg | 1 mg/kg/hari
+leukovorin | Leukovorin (asam folinat) | PO, IV | 10–20 mg/hari; 1 x 50 mg
 kloramfenikol | Kloramfenikol | PO, IV | 4 x 500 mg; 4 x 1 g IV | 50–100 mg/kg/hari dibagi 4
 tiamfenikol | Tiamfenikol | PO | 3 x 500 mg; 4 x 500 mg | 50 mg/kg/hari dibagi 3
 bpg | Benzatin penisilin G | IM | 2,4 juta IU IM dosis tunggal; 1,2 juta IU IM tiap 4 minggu | 50.000 IU/kg IM; 600.000 IU IM (< 27 kg)
@@ -132,6 +134,7 @@ oseltamivir | Oseltamivir | PO | 2 x 75 mg 5 hari | 2 x 30–75 mg sesuai BB
 arv-tle | ARV (tenofovir-lamivudin-efavirenz) | PO | 1 x 1 tablet malam
 arv-azt | ARV (zidovudin-lamivudin-efavirenz) | PO | AZT 2 x 300 mg + 3TC 2 x 150 mg + EFV 1 x 600 mg
 flukonazol | Flukonazol | PO, IV | 150 mg dosis tunggal; 1 x 200 mg; 1 x 400 mg IV | 6 mg/kg/hari
+amfoterisin | Amfoterisin B | IV | 0,7–1 mg/kg/hari IV | 0,7–1 mg/kg/hari IV
 nistatin | Nistatin oral | PO | 4 x 500.000 IU | 4 x 1 mL (100.000 IU) dioles di mulut
 griseofulvin | Griseofulvin | PO | 1 x 500 mg; 2 x 500 mg | 10–20 mg/kg/hari
 ketokonazol | Ketokonazol oral | PO | 1 x 200 mg
@@ -411,6 +414,7 @@ nf-tengadah | Kepala ditengadahkan dan berbaring telentang
 nf-kompres-alkohol | Kompres alkohol seluruh badan
 nf-balur | Balur bawang merah dan minyak di dada
 nf-muntah | Rangsang muntah dengan jari
+nf-restrain | Restrain fisik ketat dan sumpal mulut
 nf-sendok | Masukkan sendok atau jari ke mulut saat kejang
 nf-rendam | Rendam duduk air hangat
 nf-puasa | Puasa (persiapan operasi)

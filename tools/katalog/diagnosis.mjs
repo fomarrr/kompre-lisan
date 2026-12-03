@@ -240,6 +240,12 @@ rabies | Rabies / gigitan hewan penular rabies | GHPR
 filariasis | Filariasis |
 kusta | Kusta | lepra; Morbus Hansen
 toksoplasmosis | Toksoplasmosis |
+ensefalitis-toksoplasma | Ensefalitis toksoplasma | toksoplasmosis serebral; toxo otak
+meningitis-kriptokokus | Meningitis kriptokokus | kriptokokosis SSP
+abses-otak | Abses otak | abses serebri
+limfoma-ssp | Limfoma SSP primer |
+pml | Progressive multifocal leukoencephalopathy | PML
+psikotik-zat | Gangguan psikotik akibat zat | psikosis ganja
 fuo | Demam tanpa sebab jelas | FUO
 == Neurologi
 stroke-iskemik | Stroke iskemik | infark serebri; stroke non-hemoragik

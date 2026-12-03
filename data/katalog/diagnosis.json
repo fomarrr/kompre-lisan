@@ -1645,6 +1645,53 @@
   "sinonim": []
  },
  {
+  "id": "ensefalitis-toksoplasma",
+  "grup": "Infeksi dan tropik",
+  "nama": "Ensefalitis toksoplasma",
+  "sinonim": [
+   "toksoplasmosis serebral",
+   "toxo otak"
+  ]
+ },
+ {
+  "id": "meningitis-kriptokokus",
+  "grup": "Infeksi dan tropik",
+  "nama": "Meningitis kriptokokus",
+  "sinonim": [
+   "kriptokokosis SSP"
+  ]
+ },
+ {
+  "id": "abses-otak",
+  "grup": "Infeksi dan tropik",
+  "nama": "Abses otak",
+  "sinonim": [
+   "abses serebri"
+  ]
+ },
+ {
+  "id": "limfoma-ssp",
+  "grup": "Infeksi dan tropik",
+  "nama": "Limfoma SSP primer",
+  "sinonim": []
+ },
+ {
+  "id": "pml",
+  "grup": "Infeksi dan tropik",
+  "nama": "Progressive multifocal leukoencephalopathy",
+  "sinonim": [
+   "PML"
+  ]
+ },
+ {
+  "id": "psikotik-zat",
+  "grup": "Infeksi dan tropik",
+  "nama": "Gangguan psikotik akibat zat",
+  "sinonim": [
+   "psikosis ganja"
+  ]
+ },
+ {
   "id": "fuo",
   "grup": "Infeksi dan tropik",
   "nama": "Demam tanpa sebab jelas",

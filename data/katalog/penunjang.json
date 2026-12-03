@@ -969,6 +969,34 @@
   "rujukan": "IgM negatif"
  },
  {
+  "id": "toxo-igg",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "Anti-Toxoplasma IgG/IgM",
+  "waktuMenit": 1440,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "IgG dan IgM anti-Toxoplasma negatif.",
+  "rujukan": "Negatif"
+ },
+ {
+  "id": "crag",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "Antigen kriptokokus (CrAg) serum",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "CrAg negatif.",
+  "rujukan": "Negatif"
+ },
+ {
   "id": "bta",
   "grup": "Lab lain",
   "sub": "Mikrobiologi",
@@ -1755,6 +1783,20 @@
   },
   "normal": "Tidak tampak perdarahan, infark, massa, atau pergeseran garis tengah.",
   "rujukan": ""
+ },
+ {
+  "id": "ct-kepala-kontras",
+  "grup": "Pencitraan",
+  "sub": "CT dan MRI",
+  "label": "CT scan kepala dengan kontras",
+  "waktuMenit": 90,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak tampak lesi menyangat kontras, tidak ada edema atau pergeseran garis tengah.",
+  "rujukan": "Normal"
  },
  {
   "id": "ct-abd",

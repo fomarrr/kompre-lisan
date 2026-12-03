@@ -1087,10 +1087,49 @@
     "dewasa": [
      "3 x 300 mg",
      "4 x 300 mg",
-     "3 x 600 mg IV"
+     "3 x 600 mg IV",
+     "4 x 600 mg",
+     "4 x 60 mg"
     ],
     "anak": [
      "10–13 mg/kg/kali tiap 8 jam"
+    ]
+   }
+  },
+  {
+   "id": "pirimetamin",
+   "golongan": "Antibiotik",
+   "nama": "Pirimetamin",
+   "rute": [
+    "PO",
+    "NGT"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 25 mg",
+     "2 x 25 mg",
+     "1 x 50 mg",
+     "200 mg tiap hari",
+     "Loading 200 mcg"
+    ],
+    "anak": [
+     "1 mg/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "leukovorin",
+   "golongan": "Antibiotik",
+   "nama": "Leukovorin (asam folinat)",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "10–20 mg/hari",
+     "1 x 50 mg",
+     "Asam folat 1 mg/hari"
     ]
    }
   },
@@ -1407,6 +1446,22 @@
     ],
     "anak": [
      "6 mg/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "amfoterisin",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "Amfoterisin B",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,7–1 mg/kg/hari IV"
+    ],
+    "anak": [
+     "0,7–1 mg/kg/hari IV"
     ]
    }
   },
@@ -4943,6 +4998,11 @@
    "id": "nf-muntah",
    "grup": "Nonfarmakologis",
    "nama": "Rangsang muntah dengan jari"
+  },
+  {
+   "id": "nf-restrain",
+   "grup": "Nonfarmakologis",
+   "nama": "Restrain fisik ketat dan sumpal mulut"
   },
   {
    "id": "nf-sendok",

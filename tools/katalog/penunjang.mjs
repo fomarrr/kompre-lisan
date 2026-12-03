@@ -71,6 +71,8 @@ sifilis | Sifilis (RPR/TPHA) | 30 | poi | RPR nonreaktif; TPHA nonreaktif. | Non
 asto | ASTO | 60 | oi | ASTO 100 IU/mL. ;; ASTO 150 IU/mL. ;; ASTO < 100 IU/mL. | Dewasa < 200, anak < 250 IU/mL
 leptospira | IgM leptospira | 60 | oi | IgM leptospira negatif. | Negatif
 toxo | TORCH | 120 | o | IgM toksoplasma, rubela, CMV, HSV negatif. | IgM negatif
+toxo-igg | Anti-Toxoplasma IgG/IgM | 1440 | o | IgG dan IgM anti-Toxoplasma negatif. | Negatif
+crag | Antigen kriptokokus (CrAg) serum | 60 | o | CrAg negatif. | Negatif
 == Lab lain / Mikrobiologi
 bta | BTA sputum (SP) | 120 | poi | BTA negatif pada 2 spesimen (sewaktu, pagi). ;; BTA negatif (sputum induksi/bilas lambung). ;; BTA negatif (bilas lambung). | Negatif
 tcm | TCM (Xpert MTB/RIF) | 120 | poi | MTB not detected. | Not detected
@@ -130,6 +132,7 @@ usg-mammae | USG mammae | 30 | o | Tidak tampak massa. ;; Tidak relevan. ;; Tida
 eko | Ekokardiografi | 60 | oi | Dimensi ruang jantung normal, fungsi sistolik baik (EF 65%), tidak ada gangguan gerak dinding, katup normal. ;; Struktur dan fungsi jantung normal, tidak ada pirau. ;; Struktur dan fungsi jantung normal, tidak ada pirau. | EF ≥ 55%
 == Pencitraan / CT dan MRI
 ct-kepala | CT scan kepala tanpa kontras | 60 | oi | Tidak tampak perdarahan, infark, massa, atau pergeseran garis tengah. | –
+ct-kepala-kontras | CT scan kepala dengan kontras | 90 | oi | Tidak tampak lesi menyangat kontras, tidak ada edema atau pergeseran garis tengah. | Normal
 ct-abd | CT scan abdomen | 90 | oi | Organ intraabdomen dalam batas normal. | –
 ct-toraks | CT scan toraks | 90 | oi | Parenkim paru dan mediastinum normal. | –
 ct-sinus | CT scan sinus paranasal | 60 | o | Sinus paranasal lusen, kompleks ostiomeatal terbuka. | –

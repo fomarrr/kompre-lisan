@@ -168,6 +168,12 @@
    "3 x 50 mg"
   ]
  },
+ "klindamisin": {
+  "dewasa": [
+   "4 x 600 mg",
+   "4 x 60 mg"
+  ]
+ },
  "klotrimazol-vag": {
   "dewasa": [
    "1 g per vaginam",
@@ -179,6 +185,12 @@
    "960 mg/hari dosis tunggal",
    "480 mg/hari",
    "2 x 960 mg/hari"
+  ]
+ },
+ "leukovorin": {
+  "dewasa": [
+   "10–20 mg/hari",
+   "Asam folat 1 mg/hari"
   ]
  },
  "loratadin": {
@@ -251,6 +263,13 @@
    "10–15 mg/kg/kali",
    "10–15 mg/kg/hari dibagi 4",
    "500 mg tiap 4 jam"
+  ]
+ },
+ "pirimetamin": {
+  "dewasa": [
+   "3 x 25 mg",
+   "200 mg tiap hari",
+   "Loading 200 mcg"
   ]
  },
  "seftriakson": {
