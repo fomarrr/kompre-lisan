@@ -81,3 +81,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Ramipril (resep slide) dinilai salah bila diberikan bersama captopril (dua ACEi); captopril dipakai sebagai ACEi benar.
 - ⚠ NYHA III (slide) dibuat klasifikasi; sesak jalan 50 m dan LVEF 35% di ekokardiografi buatan AI.
 - ⚠ Alasan hipertensi tidak terkontrol (kepatuhan buruk) dimasukkan ke jawaban anamnesis obat.
+
+### k04: HIV dengan kandidiasis esofagus dan TB, poli RSUD (kronik)
+- ⚠ Setting dibuat poli RSUD dengan layanan PDP (bukan puskesmas di pertanyaan lanjutan) agar terapi OAT, PPK, ARV slide bisa dinilai; disposisi "kontrol" (rawat jalan), rawat inap dinilai salah. Pertanyaan lanjutan (puskesmas, rujuk RSUD) tidak disimulasikan.
+- ⚠ Stadium klinis 4 (daftar masalah) dipakai sebagai kunci klasifikasi, walau slide ARV menulis stadium 3.
+- ⚠ ARV satu tindakan dengan opsi regimen (AZT + 3TC + EFV benar); FDC TDF + 3TC + EFV di slide tidak dijadikan opsi karena validator hanya menerima satu opsi benar.
+- ⚠ CD4 64, viral load, BTA +2, Hb 10,2 buatan AI; foto toraks memakai gambar slide.
