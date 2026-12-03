@@ -360,6 +360,14 @@
    }
   },
   {
+   "id": "cr-parenteral",
+   "grup": "Cairan dan darah",
+   "nama": "Nutrisi parenteral perifer",
+   "rute": [
+    "IV"
+   ]
+  },
+  {
    "id": "cr-wb",
    "grup": "Cairan dan darah",
    "nama": "Transfusi whole blood",
@@ -3042,6 +3050,19 @@
    }
   },
   {
+   "id": "siproheptadin",
+   "golongan": "Alergi dan kortikosteroid",
+   "nama": "Siproheptadin (perangsang nafsu makan)",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 2 mg"
+    ]
+   }
+  },
+  {
    "id": "cetirizin",
    "golongan": "Alergi dan kortikosteroid",
    "nama": "Cetirizin",
@@ -3961,6 +3982,14 @@
    "id": "skm",
    "golongan": "Nutrisi khusus",
    "nama": "Susu kental manis sebagai makanan utama",
+   "rute": [
+    "PO"
+   ]
+  },
+  {
+   "id": "teh-botol",
+   "golongan": "Nutrisi khusus",
+   "nama": "Teh manis di botol",
    "rute": [
     "PO"
    ]
@@ -4935,6 +4964,31 @@
    "id": "nb-mpasi",
    "grup": "Nutrisi bayi",
    "nama": "Lanjutkan ASI dan makan sedikit tapi sering"
+  },
+  {
+   "id": "nb-oral",
+   "grup": "Nutrisi bayi",
+   "nama": "Optimalkan rute oral"
+  },
+  {
+   "id": "nb-asi",
+   "grup": "Nutrisi bayi",
+   "nama": "ASI on demand tiap 2–3 jam"
+  },
+  {
+   "id": "nb-mpasi-gizi",
+   "grup": "Nutrisi bayi",
+   "nama": "MPASI sesuai usia dengan protein hewani"
+  },
+  {
+   "id": "nb-jadwal",
+   "grup": "Nutrisi bayi",
+   "nama": "Susun jadwal makan dan ASI harian"
+  },
+  {
+   "id": "nb-bubur-encer",
+   "grup": "Nutrisi bayi",
+   "nama": "Bubur saring encer 2 kali sehari"
   },
   {
    "id": "nf-alergen",

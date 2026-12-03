@@ -159,6 +159,7 @@ tk-bicara | Bicara | Tanyakan perkembangan bicara dan bahasa | Tidak relevan unt
 tk-sosial | Sosial | Tanyakan interaksi sosial | Tidak relevan untuk dewasa. ;; Main dengan teman biasa, Dok. ;; Sudah senyum dan menatap, Dok.
 tk-kms | Kurva BB (KMS) | Tanyakan grafik BB di buku KIA/KMS | Tidak relevan untuk dewasa. ;; Garis di buku KIA naik terus, Dok.
 tk-asi | ASI/makan | Tanyakan riwayat ASI dan MPASI | Tidak relevan untuk dewasa. ;; ASI eksklusif 6 bulan, sekarang makan menu keluarga, Dok. ;; ASI saja, kuat menyusu, Dok.
+tk-mpasi | Riwayat MPASI | Tanyakan usia mulai, jenis, frekuensi MPASI | Mulai 6 bulan, bubur sesuai usia 3 kali sehari, Dok. ;; Mulai 6 bulan, bubur sesuai usia 3 kali sehari, Dok. ;; Mulai 6 bulan, bubur sesuai usia, Dok.
 tk-sekolah | Prestasi sekolah | Tanyakan prestasi sekolah | Tidak relevan untuk dewasa. ;; Di sekolah biasa saja, naik kelas terus, Dok. ;; Belum sekolah.
 == Riwayat penyakit dahulu
 rpd-ht | Hipertensi | Tanyakan riwayat darah tinggi | Tidak pernah dibilang darah tinggi, Dok. ;; Tidak pernah, Dok.

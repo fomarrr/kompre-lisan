@@ -1073,6 +1073,17 @@
   }
  },
  {
+  "id": "tk-mpasi",
+  "grup": "Tumbuh-kembang",
+  "label": "Riwayat MPASI",
+  "aksi": "Tanyakan usia mulai, jenis, frekuensi MPASI",
+  "jawab": {
+   "dewasa": "Mulai 6 bulan, bubur sesuai usia 3 kali sehari, Dok.",
+   "anak": "Mulai 6 bulan, bubur sesuai usia 3 kali sehari, Dok.",
+   "bayi": "Mulai 6 bulan, bubur sesuai usia, Dok."
+  }
+ },
+ {
   "id": "tk-sekolah",
   "grup": "Tumbuh-kembang",
   "label": "Prestasi sekolah",

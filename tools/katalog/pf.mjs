@@ -25,6 +25,7 @@ an-lp | Lingkar perut | Ukur lingkar perut | Lingkar perut 80 cm. ;; Tidak relev
 an-lk | Lingkar kepala | Ukur lingkar kepala | Tidak relevan untuk dewasa. ;; Lingkar kepala normal pada kurva Nellhaus. ;; Lingkar kepala normal pada kurva WHO.
 an-lila | LILA | Ukur lingkar lengan atas | LILA 27 cm. ;; LILA normal untuk usia. ;; LILA normal untuk usia.
 an-zskor | Z-skor (kurva WHO) | Plot BB/U, PB/U, BB/PB pada kurva WHO | Z-skor dalam batas normal (−2 sampai +2 SD). ;; Z-skor dalam batas normal (−2 sampai +2 SD). ;; Z-skor dalam batas normal (−2 sampai +2 SD).
+an-waterlow | Waterlow (% BB ideal) | Hitung BB aktual dibagi BB ideal | BB 100% dari BB ideal.
 == Kepala
 kp-bentuk | Kepala | Periksa bentuk kepala dan rambut | Normosefal, rambut tidak mudah dicabut. ;; Normosefal, rambut tidak mudah dicabut. ;; Normosefal, ubun-ubun besar datar.
 kp-wajah | Wajah | Periksa wajah dan kesimetrisan | Simetris, tidak ada edema, tidak ada paresis fasialis.

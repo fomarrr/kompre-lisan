@@ -50,6 +50,7 @@ cr-prc | Transfusi PRC | IV | 1 kantong; 2 kantong | 10 mL/kg; 15 mL/kg
 cr-tc | Transfusi trombosit | IV | 4 kantong; 6 kantong | 10 mL/kg
 cr-ffp | Transfusi FFP | IV | 2 kantong; 10–15 mL/kg | 10–15 mL/kg
 cr-albumin | Infus albumin | IV | 20% 1 g/kg
+cr-parenteral | Nutrisi parenteral perifer | IV
 cr-wb | Transfusi whole blood | IV | 1 kantong; 2 kantong cepat
 == Posisi
 ps-semifowler | Posisi semi-Fowler
@@ -239,6 +240,7 @@ ursodeoksikolat | Asam ursodeoksikolat | PO | 2 x 250 mg; 3 x 250 mg | 10–15 m
 oktreotid | Oktreotid | IV | 50 mcg IV bolus lalu 50 mcg/jam
 == Alergi dan kortikosteroid
 ctm | Klorfeniramin maleat (CTM) | PO | 3 x 4 mg | 0,35 mg/kg/hari dibagi 3–4
+siproheptadin | Siproheptadin (perangsang nafsu makan) | PO | 3 x 2 mg
 cetirizin | Cetirizin | PO | 1 x 10 mg | 2 x 2,5 mg (2–6 tahun); 1 x 10 mg (≥ 12 tahun)
 pseudoefedrin | Pseudoefedrin | PO | 3 x 60 mg; 3 x 120 mg
 triamsinolon-im | Triamsinolon injeksi IM | IM | 40 mg IM tiap bulan
@@ -302,6 +304,7 @@ f75 | Formula F-75 | PO, NGT
 f100 | Formula F-100 | PO, NGT
 mineral-mix | Mineral mix (K, Mg, Zn) dalam formula | PO, NGT
 skm | Susu kental manis sebagai makanan utama | PO
+teh-botol | Teh manis di botol | PO
 == Topikal kulit
 permetrin | Permetrin 5% krim | topikal | oles seluruh tubuh, diamkan 8–12 jam, ulang 1 minggu | oles seluruh tubuh (> 2 bulan), diamkan 8 jam
 salep24 | Salep 2-4 | topikal | 2 x oles 3 hari
@@ -416,6 +419,11 @@ nb-madu | Madu atau air gula pengganti ASI
 nb-formula | Hentikan ASI, ganti susu formula
 nb-dotbiasa | Dot biasa dengan lubang diperbesar
 nb-mpasi | Lanjutkan ASI dan makan sedikit tapi sering
+nb-oral | Optimalkan rute oral
+nb-asi | ASI on demand tiap 2–3 jam
+nb-mpasi-gizi | MPASI sesuai usia dengan protein hewani
+nb-jadwal | Susun jadwal makan dan ASI harian
+nb-bubur-encer | Bubur saring encer 2 kali sehari
 nf-alergen | Hindari dan eliminasi alergen
 == Evaluasi dan skrining
 ev-td-ulang | Ukur ulang TD pada kunjungan berikutnya

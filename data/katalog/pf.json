@@ -181,6 +181,13 @@
   }
  },
  {
+  "id": "an-waterlow",
+  "grup": "Antropometri",
+  "label": "Waterlow (% BB ideal)",
+  "aksi": "Hitung BB aktual dibagi BB ideal",
+  "temuan": "BB 100% dari BB ideal."
+ },
+ {
   "id": "kp-bentuk",
   "grup": "Kepala",
   "label": "Kepala",
