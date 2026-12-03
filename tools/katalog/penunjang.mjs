@@ -106,6 +106,9 @@ rf | RF dan anti-CCP | 120 | o | RF negatif; anti-CCP negatif. | Negatif
 psa | PSA | 120 | o | L: PSA 1,0 ng/mL // P: Tidak relevan untuk perempuan. ;; Tidak relevan untuk anak. | < 4 ng/mL
 cea | CEA | 1440 | o | CEA 1,8 ng/mL | < 5 ng/mL
 kortisol | Kortisol pagi | 120 | o | Kortisol pagi 12 µg/dL. | 5–25 µg/dL
+kortisol-urin | Kortisol urin 24 jam / LDDST | 1440 | o | Kortisol urin 24 jam normal; tersupresi pada LDDST. | Supresi pada LDDST
+hddst | CRH/HDDST dan pencitraan adrenal-hipofisis | 2880 | o | Tidak dilakukan tanpa skrining positif. | Sesuai indikasi
+acth | ACTH plasma | 1440 | o | ACTH 25 pg/mL. | 10–60 pg/mL
 == Lab lain / Cairan tubuh
 lcs | Analisis LCS (pungsi lumbal) | 120 | i | Jernih; tekanan normal; sel 2/µL; protein 30 mg/dL; glukosa 60 mg/dL (rasio LCS/darah 0,6); Gram dan BTA negatif. ;; Jernih; sel 3/µL; protein 25 mg/dL; glukosa 60 mg/dL; Gram negatif. ;; Jernih; sel 5/µL; protein 40 mg/dL; glukosa 55 mg/dL; Gram negatif. | Sel < 5/µL; protein 15–45 mg/dL; rasio glukosa > 0,6
 pleura | Analisis cairan pleura | 120 | oi | Tidak ada efusi untuk diaspirasi. | Transudat: protein cairan/serum < 0,5, LDH cairan/serum < 0,6 (Light)

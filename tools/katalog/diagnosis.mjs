@@ -198,6 +198,8 @@ hipotiroid | Hipotiroidisme |
 diabetes-insipidus | Diabetes insipidus |
 struma | Struma nodosa nontoksik | gondok
 cushing | Sindrom Cushing |
+penyakit-cushing | Penyakit Cushing (adenoma hipofisis) |
+tumor-adrenal | Tumor adrenal |
 insufisiensi-adrenal | Insufisiensi adrenal / krisis adrenal |
 hiponatremia | Hiponatremia |
 hipokalemia | Hipokalemia |
@@ -318,6 +320,8 @@ dermatitis-seboroik | Dermatitis seboroik |
 urtikaria | Urtikaria | biduran
 sjs | Sindrom Stevens-Johnson / NET | SJS; TEN
 psoriasis | Psoriasis |
+liken-simpleks | Liken simpleks kronikus | neurodermatitis sirkumskripta; LSK
+liken-planus | Liken planus |
 akne | Akne vulgaris | jerawat
 veruka | Veruka vulgaris | kutil
 moluskum | Moluskum kontagiosum |

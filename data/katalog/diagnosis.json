@@ -1377,6 +1377,18 @@
   "sinonim": []
  },
  {
+  "id": "penyakit-cushing",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Penyakit Cushing (adenoma hipofisis)",
+  "sinonim": []
+ },
+ {
+  "id": "tumor-adrenal",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Tumor adrenal",
+  "sinonim": []
+ },
+ {
   "id": "insufisiensi-adrenal",
   "grup": "Endokrin dan metabolik",
   "nama": "Insufisiensi adrenal / krisis adrenal",
@@ -2169,6 +2181,21 @@
   "id": "psoriasis",
   "grup": "Kulit dan kelamin",
   "nama": "Psoriasis",
+  "sinonim": []
+ },
+ {
+  "id": "liken-simpleks",
+  "grup": "Kulit dan kelamin",
+  "nama": "Liken simpleks kronikus",
+  "sinonim": [
+   "neurodermatitis sirkumskripta",
+   "LSK"
+  ]
+ },
+ {
+  "id": "liken-planus",
+  "grup": "Kulit dan kelamin",
+  "nama": "Liken planus",
   "sinonim": []
  },
  {

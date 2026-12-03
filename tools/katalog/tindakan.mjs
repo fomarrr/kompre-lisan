@@ -318,6 +318,7 @@ klotrimazol-vag | Klotrimazol vaginal | per vaginam | 1 g per vaginam; 100 mg pe
 ketokonazol-top | Ketokonazol 2% krim/sampo | topikal | 2 x oles; sampo 2 x seminggu
 hidrokortison-top | Hidrokortison 1–2,5% krim | topikal | 2 x oles tipis
 betametason | Betametason 0,1% krim | topikal | 2 x oles tipis
+klobetasol | Klobetasol 0,05% krim | topikal | 2 x oles tipis
 mupirosin | Mupirosin 2% salep | topikal | 3 x oles 5–10 hari
 asiklovir-top | Asiklovir 5% krim | topikal | 5 x oles
 kalamin | Kalamin losion | topikal | 2–3 x oles
@@ -426,6 +427,9 @@ nf-restrain | Restrain fisik ketat dan sumpal mulut
 nf-ruang-gelap | Tempatkan pasien di ruang gelap
 nf-apd | Wajibkan APD (kacamata pelindung) saat bekerja
 nf-sirih-mata | Bilas mata dengan air rebusan daun sirih
+nf-kuku | Potong kuku pendek, hindari menggaruk, pakai pelembap
+nf-stop-steroid | Hentikan steroid oral mendadak
+nf-lanjut-steroid | Lanjutkan steroid warung tanpa tapering
 nf-sendok | Masukkan sendok atau jari ke mulut saat kejang
 nf-rendam | Rendam duduk air hangat
 nf-puasa | Puasa (persiapan operasi)

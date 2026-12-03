@@ -1457,6 +1457,48 @@
   "rujukan": "5–25 µg/dL"
  },
  {
+  "id": "kortisol-urin",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "Kortisol urin 24 jam / LDDST",
+  "waktuMenit": 1440,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Kortisol urin 24 jam normal; tersupresi pada LDDST.",
+  "rujukan": "Supresi pada LDDST"
+ },
+ {
+  "id": "hddst",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "CRH/HDDST dan pencitraan adrenal-hipofisis",
+  "waktuMenit": 2880,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Tidak dilakukan tanpa skrining positif.",
+  "rujukan": "Sesuai indikasi"
+ },
+ {
+  "id": "acth",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "ACTH plasma",
+  "waktuMenit": 1440,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "ACTH 25 pg/mL.",
+  "rujukan": "10–60 pg/mL"
+ },
+ {
   "id": "lcs",
   "grup": "Lab lain",
   "sub": "Cairan tubuh",

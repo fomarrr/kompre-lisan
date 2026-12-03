@@ -731,6 +731,13 @@
   "temuan": "Parut BCG ada di lengan kanan atas."
  },
  {
+  "id": "en-cushing",
+  "grup": "Kulit",
+  "label": "Tanda Cushing",
+  "aksi": "Periksa moon face, buffalo hump, striae, kelemahan otot proksimal",
+  "temuan": "Tidak ada tanda Cushing."
+ },
+ {
   "id": "nr-gcs",
   "grup": "Neurologis",
   "label": "Status mental",

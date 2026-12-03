@@ -1,9 +1,18 @@
 {
  "id": "k30",
+ "format": 2,
  "setting": "puskesmas",
  "akut": false,
  "keterangan": "Puskesmas; lab dasar (gula darah, darah perifer) tersedia; pemeriksaan kortisol dan pencitraan hanya di RS rujukan.",
- "identitas": "An. R, laki-laki 8 tahun, diantar ibu",
+ "laporanAwal": {
+  "sumber": "Pendaftaran puskesmas",
+  "teks": "Pasien An. X, 8 tahun, datang dengan keluhan gatal-gatal sejak 2 tahun SMRS."
+ },
+ "identitas": {
+  "nama": "An. R",
+  "umur": 8,
+  "jk": "L"
+ },
  "keluhan": "Gatal-gatal sejak 2 tahun",
  "pembuka": "Bu dokter, anak saya gatal di kaki sudah 2 tahun. Sekarang badannya juga makin gemuk.",
  "vitalAwal": {
@@ -13,98 +22,109 @@
   "suhu": 36.7,
   "spo2": 99
  },
- "anamnesis": [
-  {
-   "id": "a-gatal",
-   "label": "Perjalanan gatal",
-   "aksi": "Tanyakan lokasi dan perjalanan gatal",
-   "grup": "Keluhan utama",
-   "tanya": "Gatalnya mulai di mana? Bagaimana perkembangannya?",
+ "anamnesis": {
+  "kl-gatal": {
    "jawab": "Awalnya di tungkai bawah. Makin sering digaruk, menyebar ke kulit sehat dan kulitnya menebal.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-obat",
-   "label": "Riwayat obat",
-   "aksi": "Tanyakan obat yang dipakai",
-   "grup": "Riwayat pengobatan",
-   "tanya": "Sudah diberi obat apa? Berapa lama, dari mana?",
+  "kl-ruam": {
+   "jawab": "Awalnya di tungkai bawah. Makin sering digaruk, menyebar ke kulit sehat dan kulitnya menebal.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  "ob-keluhan": {
    "jawab": "Pil hijau 5 mg sekali sehari dari warung. Gatalnya berkurang, jadi diteruskan 2 tahun.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-sistemik",
-   "label": "Gejala lain",
-   "aksi": "Tanyakan gejala sistemik",
-   "grup": "Gejala sistemik",
-   "tanya": "Ada perubahan badan? Wajah, perut, otot, kulit, tulang? Sering sakit?",
+  "ob-jamu": {
+   "jawab": "Pil hijau 5 mg sekali sehari dari warung. Gatalnya berkurang, jadi diteruskan 2 tahun.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  "um-bb": {
    "jawab": "Wajah makin bulat, perut membuncit dengan garis-garis, berat naik terus. Cepat lelah, kulit gampang memar. Pernah patah tangan karena jatuh ringan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-kel",
-   "label": "Riwayat keluarga",
-   "aksi": "Tanyakan riwayat keluarga",
-   "grup": "Riwayat",
-   "tanya": "Ada keluarga dengan keluhan serupa, alergi, asma, eksim?",
+  "um-lemas": {
+   "jawab": "Wajah makin bulat, perut membuncit dengan garis-garis, berat naik terus. Cepat lelah, kulit gampang memar. Pernah patah tangan karena jatuh ringan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "rpk-serupa": {
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-tumbuh",
-   "label": "Tumbuh kembang",
-   "aksi": "Tanyakan tumbuh kembang",
-   "grup": "Riwayat",
-   "tanya": "Bagaimana tinggi badannya dibanding teman? Sekolah?",
-   "jawab": "Paling pendek di kelas. Kelas 2 SD, nilai cukup.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Pertumbuhan terhambat pada steroid jangka panjang; tidak dinilai."
+  "tk-sekolah": {
+   "jawab": "Paling pendek di kelas. Kelas 2 SD, nilai cukup."
+  },
+  "tk-motorik": {
+   "jawab": "Paling pendek di kelas. Kelas 2 SD, nilai cukup."
   }
- ],
- "pf": [
-  {
-   "id": "f-ku",
-   "label": "KU, TTV",
-   "aksi": "Periksa keadaan umum dan tanda vital",
-   "grup": "Umum",
-   "nama": "Keadaan umum dan tanda vital",
+ },
+ "pf": {
+  "ttv-td": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-nadi": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-napas": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-suhu": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-spo2": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ku-umum": {
    "temuan": "Tampak sakit ringan, CM. TD 120/80 mmHg (tinggi untuk usia), nadi 96x, napas 20x, suhu 36,7 °C.",
    "kunci": true,
    "segmen": [
     "pf/c1"
    ]
   },
-  {
-   "id": "f-antro",
-   "label": "Antropometri",
-   "aksi": "Ukur BB dan TB",
-   "grup": "Umum",
-   "nama": "Berat dan tinggi badan",
+  "an-bbtb": {
    "temuan": "BB 45 kg, TB 110 cm.",
    "kunci": true,
    "segmen": [
     "pf/c2"
    ]
   },
-  {
-   "id": "f-kulit",
-   "label": "Status dermatologis",
-   "aksi": "Periksa kulit",
-   "grup": "Kulit",
-   "nama": "Status generalis dan dermatologis",
+  "kl-lesi": {
    "temuan": "Wajah bulat, penumpukan lemak, striae livide di perut. Tungkai bawah dan pergelangan kaki: plak hiperpigmentasi berbatas tegas, likenifikasi, ekskoriasi.",
    "kunci": true,
    "segmen": [
@@ -116,12 +136,7 @@
     }
    ]
   },
-  {
-   "id": "f-cushing",
-   "label": "Tanda Cushing",
-   "aksi": "Cari tanda sistemik",
-   "grup": "Sistemik",
-   "nama": "Moon face, buffalo hump, otot, kulit, akne, hirsutisme",
+  "en-cushing": {
    "temuan": "Moon face, buffalo hump, otot proksimal lemah, kulit tipis dengan memar, akne di wajah.",
    "kunci": true,
    "segmen": [
@@ -133,486 +148,215 @@
     }
    ]
   }
- ],
- "pp": [
-  {
-   "id": "gds",
-   "label": "Gula darah",
-   "aksi": "Periksa gula darah sewaktu",
-   "grup": "Lab",
-   "tes": "Gula darah sewaktu",
-   "tersedia": true,
-   "waktuMenit": 15,
-   "hasil": "GDS 168 mg/dL.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Mencari hiperglikemia akibat steroid; tidak dinilai."
+ },
+ "penunjang": {
+  "gds": {
+   "hasil": "GDS 168 mg/dL."
   },
-  {
-   "id": "skrining",
-   "label": "Kortisol skrining",
-   "aksi": "Pesan skrining kortisol",
-   "grup": "Lab",
-   "tes": "Kortisol urin 24 jam, kortisol tengah malam, LDDST",
-   "tersedia": false,
-   "waktuMenit": 2880,
+  "kortisol-urin": {
    "hasil": "Pada pemakaian steroid eksogen: kortisol pagi endogen rendah (2,1 mcg/dL), ACTH rendah.",
    "kunci": true,
    "segmen": [
     "pp/c1"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "penyebab",
-   "label": "Tes penyebab",
-   "aksi": "Pesan tes penyebab",
-   "grup": "Lab",
-   "tes": "CRH stimulation, HDDST, CT/MRI",
-   "tersedia": false,
-   "waktuMenit": 2880,
+  "hddst": {
    "hasil": "Tidak diperlukan: penyebab eksogen jelas dari anamnesis.",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "acth",
-   "label": "ACTH",
-   "aksi": "Periksa kadar ACTH",
-   "grup": "Lab",
-   "tes": "ACTH plasma",
-   "tersedia": false,
-   "waktuMenit": 2880,
+  "acth": {
    "hasil": "ACTH < 5 pg/mL (tertekan oleh steroid eksogen).",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tersedia": false
   }
- ],
- "tindakan": [
-  {
-   "id": "taper",
-   "label": "Tapering steroid",
-   "aksi": "Turunkan steroid bertahap",
-   "nama": "Tapering off kortikosteroid oral",
-   "grup": "obat",
+ },
+ "tindakan": {
+  "prednison": {
    "nilai": "benar",
    "alasan": "Stop kortikosteroid dengan tapering untuk mencegah krisis adrenal (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "2–4 mg/minggu",
-     "benar": true,
-     "label": "Turunkan 2–4 mg/minggu sampai dosis fisiologis"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "Turunkan 2–4 mg/hari",
-     "alasan": "Penurunan per hari terlalu cepat untuk adrenal yang atrofi: krisis adrenal.",
-     "jebakan": "harian-perkali"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "Turunkan 20 mg/minggu",
-     "alasan": "Langsung habis dalam seminggu: risiko krisis adrenal.",
-     "jebakan": "dosis"
-    }
-   ],
+   "dosis": "2–4 mg/minggu",
    "respons": "Jadwal tapering ditulis untuk ibu.",
    "segmen": [
     "tatalaksana/c1",
     "tatalaksana/c2"
    ]
   },
-  {
-   "id": "antihis",
-   "label": "Antihistamin",
-   "aksi": "Berikan antihistamin sedatif",
-   "nama": "Setirizin malam",
-   "grup": "obat",
+  "cetirizin": {
    "nilai": "benar",
    "alasan": "Antigatal dengan efek sedasi (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "cetirizine",
-     "benar": true,
-     "label": "Setirizin 5 mg 1x malam"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "Setirizin 10 mg 2x sehari",
-     "alasan": "Dosis dewasa dua kali sehari pada anak.",
-     "jebakan": "dewasa-anak"
-    }
-   ],
    "respons": "Gatal malam berkurang.",
    "segmen": [
     "lsk/c1"
    ]
   },
-  {
-   "id": "topikal",
-   "label": "Steroid topikal",
-   "aksi": "Berikan steroid topikal kuat",
-   "nama": "Kortikosteroid topikal potensi kuat pada plak",
-   "grup": "obat",
+  "betametason": {
    "nilai": "benar",
    "alasan": "Steroid topikal potensi kuat untuk LSK (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "betametason dipropionat",
-     "benar": true,
-     "label": "Betametason dipropionat 0,05% krim 2x sehari, hanya pada plak"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "Klobetasol 0,05% seluruh tubuh, dioklusi",
-     "alasan": "Ultratinggi dioklusi ke seluruh tubuh anak menambah supresi aksis HPA.",
-     "jebakan": "dosis"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "Betametason tablet oral",
-     "alasan": "Rute oral menambah steroid sistemik.",
-     "jebakan": "rute"
-    }
-   ],
    "respons": "Plak mulai menipis 2 minggu kemudian.",
    "segmen": [
     "lsk/c2",
     "lsk/c3"
    ]
   },
-  {
-   "id": "kuku",
-   "label": "Potong kuku",
-   "aksi": "Edukasi potong kuku dan pelembap",
-   "nama": "Kuku pendek, jangan menggaruk, pelembap",
-   "grup": "prosedur",
+  "nf-kuku": {
    "nilai": "benar",
    "alasan": "Memutus siklus gatal-garuk.",
-   "dosisOpsi": [],
    "respons": "Ibu mengerti.",
    "segmen": [
     "edukasi/c2"
    ]
   },
-  {
-   "id": "ttv",
-   "label": "Pantau TD, GD",
-   "aksi": "Pantau tekanan darah dan gula",
-   "nama": "Pantau TD, gula darah, BB, TB",
-   "grup": "monitoring",
+  "ev-pantau-lab": {
    "nilai": "benar",
    "alasan": "Waspadai komplikasi Cushing dan perburukan selama tapering.",
-   "dosisOpsi": [],
    "respons": "Dicatat di kartu kontrol.",
    "segmen": [
     "tatalaksana/c3"
    ]
   },
-  {
-   "id": "rujuk",
-   "label": "Rujuk Sp.A",
-   "aksi": "Rujuk ke dokter anak",
-   "nama": "Rujuk Sp.A (endokrin anak) untuk evaluasi aksis HPA",
-   "grup": "rujukan",
-   "nilai": "benar",
-   "alasan": "Sindrom Cushing SKDI 3B; pemeriksaan kortisol pagi dan pemantauan pemulihan aksis di RS.",
-   "dosisOpsi": [],
-   "waktu": {
-    "setelah": [
-     "taper"
-    ],
-    "alasan": "Mulai tapering dan edukasi tanda krisis sebelum dirujuk."
-   },
-   "respons": "Surat rujukan dibuat.",
-   "segmen": [
-    "tatalaksana/c5"
-   ]
-  },
-  {
-   "id": "stop",
-   "label": "Stop mendadak",
-   "aksi": "Hentikan steroid hari ini",
-   "nama": "Hentikan pil steroid langsung hari ini",
-   "grup": "obat",
+  "nf-stop-steroid": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Adrenal atrofi setelah 2 tahun: krisis adrenal (lemas, muntah, syok).",
-   "dosisOpsi": [],
    "respons": "Tiga hari kemudian anak lemas berat dan muntah."
   },
-  {
-   "id": "lanjut",
-   "label": "Lanjutkan pil",
-   "aksi": "Lanjutkan pil hijau",
-   "nama": "Lanjutkan pil hijau karena gatal membaik",
-   "grup": "obat",
+  "nf-lanjut-steroid": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Memperberat sindrom Cushing: fraktur, hipertensi, gangguan tumbuh.",
-   "dosisOpsi": [],
    "respons": "Berat terus naik."
   },
-  {
-   "id": "deksa",
-   "label": "Ganti deksametason",
-   "aksi": "Ganti ke deksametason",
-   "nama": "Ganti dengan deksametason 0,5 mg",
-   "grup": "obat",
+  "deksametason": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Steroid lain yang lebih poten dan lama kerja; tidak menghentikan supresi aksis.",
-   "dosisOpsi": [],
    "respons": "Tidak ada perbaikan Cushing."
   },
-  {
-   "id": "ktm",
-   "label": "Ketokonazol",
-   "aksi": "Berikan ketokonazol oral",
-   "nama": "Ketokonazol oral penghambat steroidogenesis",
-   "grup": "obat",
+  "ketokonazol": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Untuk Cushing endogen; pada kasus eksogen justru memperberat insufisiensi adrenal.",
-   "dosisOpsi": [],
    "respons": "Anak lemas."
   },
-  {
-   "id": "hidrokortison",
-   "label": "Hidrokortison pagi",
-   "aksi": "Ganti hidrokortison pagi",
-   "nama": "Langsung ganti hidrokortison pagi hari ini",
-   "grup": "obat",
+  "hidrokortison": {
    "nilai": "netral",
-   "tipe": "waktu",
    "alasan": "Tahap akhir alur setelah dosis diturunkan ke fisiologis, bukan langkah pertama.",
-   "dosisOpsi": [],
    "respons": "Dicatat untuk tahap berikutnya."
   },
-  {
-   "id": "klobetasol",
-   "label": "Klobetasol wajah",
-   "aksi": "Oles klobetasol ke wajah",
-   "nama": "Klobetasol 0,05% di wajah dan lipatan",
-   "grup": "obat",
+  "klobetasol": {
    "nilai": "salah",
-   "tipe": "kontraindikasi",
    "alasan": "Steroid ultratinggi di wajah anak: atrofi kulit dan menambah efek sistemik.",
-   "dosisOpsi": [],
    "respons": "Kulit wajah menipis."
   },
-  {
-   "id": "ct",
-   "label": "CT adrenal",
-   "aksi": "Pesan CT adrenal",
-   "nama": "CT scan adrenal",
-   "grup": "rujukan",
-   "nilai": "netral",
-   "tipe": "berlebihan",
-   "alasan": "Penyebab eksogen jelas; pencitraan tidak perlu.",
-   "dosisOpsi": [],
-   "respons": "Hasil normal."
-  },
-  {
-   "id": "salep",
-   "label": "Salep campuran",
-   "aksi": "Beri salep racikan warung",
-   "nama": "Salep racikan warung berisi steroid",
-   "grup": "obat",
+  "salep24": {
    "nilai": "salah",
-   "tipe": "usang",
    "alasan": "Isi tidak jelas, sering steroid kuat tanpa kontrol.",
-   "dosisOpsi": [],
    "respons": "Kulit makin tipis."
   },
-  {
-   "id": "infus",
-   "label": "Infus NaCl",
-   "aksi": "Pasang infus",
-   "nama": "Infus NaCl 0,9%",
-   "grup": "cairan",
+  "cr-nacl": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Tidak ada dehidrasi atau krisis adrenal saat ini.",
-   "dosisOpsi": [],
    "respons": "Infus terpasang."
   },
-  {
-   "id": "o2",
-   "label": "Oksigen",
-   "aksi": "Berikan oksigen",
-   "nama": "Oksigen nasal kanul",
-   "grup": "oksigen",
+  "o2-nk": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Tidak ada gangguan napas.",
-   "dosisOpsi": [],
    "respons": "Dipasang."
   }
- ],
- "diagnosis": {
-  "kerja": "Sindrom Cushing iatrogenik dan liken simpleks kronikus",
-  "sinonim": [
-   "Sindrom Cushing eksogen dan LSK",
-   "Sindrom Cushing ec steroid eksogen + liken simpleks kronikus",
-   "Sindrom Cushing; liken simpleks kronikus",
-   "Cushing iatrogenik dan neurodermatitis sirkumskripta"
-  ],
-  "dd": [
-   {
-    "teks": "Psoriasis",
-    "alasan": "Plak likenifikasi tanpa skuama tebal keperakan atau tanda Auspitz."
-   },
-   {
-    "teks": "Dermatitis atopik",
-    "alasan": "Tanpa riwayat atopi pribadi/keluarga dan lesi terbatas di tungkai."
-   }
-  ],
-  "pengecoh": [
-   {
-    "teks": "Penyakit Cushing (adenoma hipofisis)",
-    "jenis": "lookalike",
-    "alasan": "ACTH tertekan dan ada riwayat steroid eksogen; Cushing disease ACTH tinggi."
-   },
-   {
-    "teks": "Obesitas eksogen",
-    "jenis": "lookalike",
-    "alasan": "Ada striae livide, kelemahan otot, kulit tipis, dan pendek; obesitas biasa tinggi badan normal/tinggi."
-   },
-   {
-    "teks": "Sindrom metabolik",
-    "jenis": "lookalike",
-    "alasan": "Ada moon face, buffalo hump, dan riwayat steroid 2 tahun."
-   },
-   {
-    "teks": "Tumor adrenal",
-    "jenis": "lookalike",
-    "alasan": "ACTH rendah tapi kortisol endogen juga rendah; penyebab eksogen."
-   },
-   {
-    "teks": "Hipotiroidisme",
-    "jenis": "lookalike",
-    "alasan": "Pendek dan gemuk, tetapi ada striae, memar, dan riwayat steroid."
-   },
-   {
-    "teks": "Liken planus",
-    "jenis": "lookalike",
-    "alasan": "Plak likenifikasi akibat garukan, bukan papul poligonal ungu dengan Wickham striae."
-   },
-   {
-    "teks": "Krisis adrenal",
-    "jenis": "komplikasi",
-    "alasan": "Belum terjadi: steroid masih diminum, anak tidak syok."
-   },
-   {
-    "teks": "Osteoporosis dengan fraktur patologis",
-    "jenis": "komplikasi",
-    "alasan": "Riwayat patah ringan, tapi belum dibuktikan densitometri."
-   },
-   {
-    "teks": "Insufisiensi adrenal primer (Addison)",
-    "jenis": "derajat",
-    "alasan": "Supresi aksis bersifat sekunder akibat steroid eksogen, bukan kerusakan adrenal."
-   }
-  ],
-  "segmen": [
-   "diagnosis/c1"
-  ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Jangan membeli atau meneruskan steroid tanpa resep, dan jangan berhenti mendadak",
+ "konsul": {
+  "sp-anak": {
+   "nilai": "benar",
+   "cito": false,
+   "alasan": "Sindrom Cushing SKDI 3B; pemeriksaan kortisol pagi dan pemantauan pemulihan aksis di RS."
+  }
+ },
+ "edukasi": {
+  "obat-tanpa-resep": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Jangan membeli atau meneruskan steroid tanpa resep, dan jangan berhenti mendadak"
+  },
+  "obat-jangan-henti": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
    ]
   },
-  {
-   "id": "e2",
-   "teks": "Jangan menggaruk, potong kuku pendek, pakai pelembap",
+  "rawat-kulit": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "detail": "Jangan menggaruk, potong kuku pendek, pakai pelembap"
   },
-  {
-   "id": "e3",
-   "teks": "Segera ke IGD bila lemas berat, muntah, atau pingsan (tanda krisis adrenal)",
+  "bahaya-krisis-adrenal": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "detail": "Segera ke IGD bila lemas berat, muntah, atau pingsan (tanda krisis adrenal)"
   },
-  {
-   "id": "e4",
-   "teks": "Pil hijau aman karena dijual bebas di warung",
-   "kunci": false,
-   "jenis": "mitos",
+  "m-obat-warung": {
+   "nilai": "salah",
    "alasan": "Pil tersebut steroid keras; penjualan bebas tidak berarti aman."
   },
-  {
-   "id": "e5",
-   "teks": "Begitu gatal hilang, semua obat langsung dihentikan",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-henti-sehat": {
+   "nilai": "salah",
    "alasan": "Steroid oral harus tapering; berhenti mendadak memicu krisis adrenal."
   },
-  {
-   "id": "e6",
-   "teks": "Anak harus diet ketat dan berhenti sekolah sampai kurus",
-   "kunci": false,
-   "jenis": "berlebihan",
+  "b-diet-ketat": {
+   "nilai": "berlebihan",
    "alasan": "Berat turun setelah steroid dihentikan; anak tetap sekolah dengan pola makan seimbang."
   }
- ],
- "disposisi": {
-  "benar": "rujuk",
-  "alasanOpsi": [
+ },
+ "diagnosis": {
+  "final": "cushing",
+  "dd": [
    {
-    "teks": "Mulai tapering dan obat LSK, edukasi tanda krisis, rujuk Sp.A untuk evaluasi aksis HPA",
-    "benar": true,
-    "jenis": "tepat"
+    "id": "psoriasis",
+    "alasan": "Plak likenifikasi tanpa skuama tebal keperakan atau tanda Auspitz."
    },
    {
-    "teks": "Pulang dengan salep dan antihistamin saja",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Sindrom Cushing tidak ditangani."
-   },
-   {
-    "teks": "Kontrol bulan depan di puskesmas tanpa rujukan",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "SKDI 3B: perlu evaluasi kortisol dan pemantauan pemulihan aksis di RS."
-   },
-   {
-    "teks": "Rawat inap di puskesmas sampai berat turun",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Tidak ada kegawatan; tapering dijalankan di rumah."
-   },
-   {
-    "teks": "Rujuk IGD RS untuk infus hidrokortison",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Belum krisis adrenal."
+    "id": "dermatitis-atopik",
+    "alasan": "Tanpa riwayat atopi pribadi/keluarga dan lesi terbatas di tungkai."
    }
   ],
+  "penyerta": [
+   {
+    "id": "liken-simpleks",
+    "alasan": "Plak likenifikasi gatal di tungkai sejak 2 tahun, makin tebal karena digaruk."
+   }
+  ],
+  "pengecoh": {
+   "penyakit-cushing": "ACTH tertekan dan ada riwayat steroid eksogen; Cushing disease ACTH tinggi.",
+   "obesitas": "Ada striae livide, kelemahan otot, kulit tipis, dan pendek; obesitas biasa tinggi badan normal/tinggi.",
+   "sindrom-metabolik": "Ada moon face, buffalo hump, dan riwayat steroid 2 tahun.",
+   "tumor-adrenal": "ACTH rendah tapi kortisol endogen juga rendah; penyebab eksogen.",
+   "hipotiroid": "Pendek dan gemuk, tetapi ada striae, memar, dan riwayat steroid.",
+   "liken-planus": "Plak likenifikasi akibat garukan, bukan papul poligonal ungu dengan Wickham striae.",
+   "insufisiensi-adrenal": "Belum terjadi: steroid masih diminum, anak tidak syok.",
+   "osteoporosis": "Riwayat patah ringan, tapi belum dibuktikan densitometri."
+  },
+  "klasifikasi": []
+ },
+ "disposisi": {
+  "benar": "rujuk",
   "penjelasan": {
    "pulang": "Sindrom Cushing iatrogenik perlu tapering terpantau dan evaluasi aksis HPA.",
-   "kontrol": "Kortisol pagi dan pemantauan pemulihan aksis tidak tersedia di puskesmas.",
-   "rawat": "Anak stabil; tidak perlu rawat inap."
+   "pulang-kontrol": "Kortisol pagi dan pemantauan pemulihan aksis tidak tersedia di puskesmas.",
+   "rawat-inap": "Anak stabil; tidak perlu rawat inap.",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
+ "targetWaktu": [],
  "catatan": [
   "Jenis 'pil hijau' tidak disebut slide; dianggap kortikosteroid oral 5 mg.",
   "Dosis setirizin 5 mg anak tidak ada di slide; dipakai sebagai label tampilan."

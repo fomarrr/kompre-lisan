@@ -3313,7 +3313,10 @@
      "1 mg/kg/hari"
     ],
     "anak": [
-     "1–2 mg/kg/hari (maks 40 mg)"
+     "1–2 mg/kg/hari (maks 40 mg)",
+     "2–4 mg/minggu",
+     "Turunkan 2–4 mg/hari",
+     "Turunkan 20 mg/minggu"
     ]
    }
   },
@@ -4166,6 +4169,19 @@
    "id": "betametason",
    "golongan": "Topikal kulit",
    "nama": "Betametason 0,1% krim",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x oles tipis"
+    ]
+   }
+  },
+  {
+   "id": "klobetasol",
+   "golongan": "Topikal kulit",
+   "nama": "Klobetasol 0,05% krim",
    "rute": [
     "topikal"
    ],
@@ -5132,6 +5148,21 @@
    "id": "nf-sirih-mata",
    "grup": "Nonfarmakologis",
    "nama": "Bilas mata dengan air rebusan daun sirih"
+  },
+  {
+   "id": "nf-kuku",
+   "grup": "Nonfarmakologis",
+   "nama": "Potong kuku pendek, hindari menggaruk, pakai pelembap"
+  },
+  {
+   "id": "nf-stop-steroid",
+   "grup": "Nonfarmakologis",
+   "nama": "Hentikan steroid oral mendadak"
+  },
+  {
+   "id": "nf-lanjut-steroid",
+   "grup": "Nonfarmakologis",
+   "nama": "Lanjutkan steroid warung tanpa tapering"
   },
   {
    "id": "nf-sendok",
