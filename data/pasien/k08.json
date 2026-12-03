@@ -444,7 +444,7 @@
  "konsul": {
   "sp-og": {
    "nilai": "benar",
-   "cito": false,
+   "urgensi": "cito",
    "alasan": "Hb < 7: indikasi transfusi PRC (4 x ΔHb x BB), lalu rujuk (slide)."
   }
  },

@@ -568,7 +568,7 @@
  "konsul": {
   "sp-kardio": {
    "nilai": "benar",
-   "cito": true,
+   "urgensi": "cito",
    "alasan": "Setelah fibrinolitik pasien dirujuk ke RS PCI untuk angiografi (slide): koordinasi cito dengan SpJP penerima."
   }
  },

@@ -1,6 +1,6 @@
 // node conv.mjs kNN — migrate data/pasien/kNN.json (old format) to catalog format 2 using mig/kNN.spec.mjs
 // Spec mapping strings: "old=new" pairs; new = id | id1,id2 | - (drop) | TTV (pf: all vital-sign items) |
-//   @sp-x (tindakan → konsul; "!" suffix = cito) | id:nilai (edukasi/tindakan grade override)
+//   @sp-x (tindakan → konsul; "!" suffix = urgensi cito, otherwise elektif) | id:nilai (edukasi/tindakan grade override)
 import fs from "node:fs";
 import { execSync } from "node:child_process";
 import { ROOT, KL, bacaLama, katalog, kasus } from "./lib.mjs";
@@ -84,7 +84,7 @@ for (const x of o.tindakan) {
     const cito = cid.endsWith("!"), kid = cid.replace(/^@|!$/g, "");
     if (!ix.konsul.has(kid)) { err.push(`konsul tak dikenal: ${kid}`); continue; }
     if (p.konsul[kid]) info.push(`konsul tabrakan: ${kid} (${x.id})`);
-    p.konsul[kid] = { nilai: nilaiPaksa || x.nilai, ...(x.nilai === "benar" ? { cito } : {}), alasan: x.alasan };
+    p.konsul[kid] = { nilai: nilaiPaksa || x.nilai, ...(x.nilai === "benar" ? { urgensi: cito ? "cito" : "elektif" } : {}), alasan: x.alasan };
     tPeta.set(x.id, "@" + kid);
     continue;
   }

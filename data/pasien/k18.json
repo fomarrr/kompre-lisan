@@ -393,7 +393,7 @@
  "konsul": {
   "sp-bedah": {
    "nilai": "benar",
-   "cito": true,
+   "urgensi": "cito",
    "alasan": "Definitif operasi: rujuk dengan informed consent (slide)."
   }
  },

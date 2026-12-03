@@ -376,7 +376,7 @@
  "konsul": {
   "sp-anak": {
    "nilai": "benar",
-   "cito": false,
+   "urgensi": "cito",
    "alasan": "Langkah pertama di layanan primer: RUJUK (slide); TB milier dan gizi buruk."
   }
  },

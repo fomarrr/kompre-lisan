@@ -111,7 +111,7 @@ const p = {
     "ps-semifowler": { nilai: "netral", alasan: "Posisi nyaman setengah duduk membantu sesak; boleh, tetapi bukan terapi kunci." },
   },
   konsul: {
-    "sp-kardio": { nilai: "benar", cito: true, alasan: "Setelah fibrinolitik pasien dirujuk ke RS PCI untuk angiografi (slide): koordinasi cito dengan SpJP penerima." },
+    "sp-kardio": { nilai: "benar", urgensi: "cito", alasan: "Setelah fibrinolitik pasien dirujuk ke RS PCI untuk angiografi (slide): koordinasi cito dengan SpJP penerima." },
   },
   status,
   diagnosis: {

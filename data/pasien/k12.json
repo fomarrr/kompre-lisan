@@ -299,7 +299,7 @@
  "konsul": {
   "sp-tht": {
    "nilai": "benar",
-   "cito": false,
+   "urgensi": "elektif",
    "alasan": "Hipertrofi adenoid dan otitis media dengan gangguan dengar perlu evaluasi THT (nasoendoskopi, timpanometri)."
   }
  },

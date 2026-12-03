@@ -370,7 +370,7 @@
  "konsul": {
   "sp-btkv": {
    "nilai": "benar",
-   "cito": true,
+   "urgensi": "cito",
    "alasan": "Peluru tertinggal: rujuk torakotomi cito (slide)."
   }
  },

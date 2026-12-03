@@ -431,7 +431,7 @@
  "konsul": {
   "sp-tht": {
    "nilai": "benar",
-   "cito": false,
+   "urgensi": "elektif",
    "alasan": "Suspek KNF: rujuk THT untuk biopsi dan staging, pastikan pasien datang (slide)."
   }
  },

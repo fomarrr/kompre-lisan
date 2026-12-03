@@ -404,7 +404,7 @@
  "konsul": {
   "sp-mata": {
    "nilai": "benar",
-   "cito": false,
+   "urgensi": "cito",
    "alasan": "Iridotomi perifer adalah terapi definitif (slide); dirujuk setelah TIO diturunkan."
   }
  },

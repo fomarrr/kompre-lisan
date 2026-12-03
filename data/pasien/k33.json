@@ -328,7 +328,7 @@
  "konsul": {
   "sp-bplastik": {
    "nilai": "benar",
-   "cito": true,
+   "urgensi": "cito",
    "alasan": "Anak > 2 tahun partial thickness > 10% TBSA (slide)."
   }
  },

@@ -380,7 +380,7 @@
  "konsul": {
   "sp-og": {
    "nilai": "benar",
-   "cito": true,
+   "urgensi": "cito",
    "alasan": "Kasus ini dirujuk setelah pemberian MgSO4 (slide)."
   }
  },

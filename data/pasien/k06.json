@@ -514,7 +514,7 @@
  "konsul": {
   "sp-kardio": {
    "nilai": "benar",
-   "cito": true,
+   "urgensi": "cito",
    "alasan": "Rujuk untuk monitor gagal jantung (slide); RS ini tanpa cath lab."
   }
  },

@@ -363,7 +363,7 @@
  "konsul": {
   "sp-uro": {
    "nilai": "benar",
-   "cito": false,
+   "urgensi": "elektif",
    "alasan": "Batu dengan hidronefrosis dan kreatinin naik (AKI dd CKD) perlu evaluasi urologi; intervensi bila gagal konservatif."
   }
  },

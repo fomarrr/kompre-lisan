@@ -261,5 +261,9 @@
   "hb-poct otomatis dari DPL: Hb 13,9",
   "Rujuk ke unit luka bakar dinilai lewat konsul sp-bplastik (cito); opsi \"rujuk tanpa infus\" dibuang, diwakili target RL ≤ 30 menit.",
   "Pengecoh derajat/luas lama dipindah ke klasifikasi kedalaman dan luas."
+ ],
+ "_urgensi": [
+  "Konsul benar kini punya urgensi cito/elektif. Cito: k06, k07, k09, k11, k18, k32, k33 (dari opsi lama), ditambah k08 (Hb < 7, rujuk setelah transfusi), k25 (TB milier dengan gizi buruk), k27 (PD dan saraf: penurunan kesadaran), k28 (slide: gawat darurat, iridotomi). Elektif: k12, k13, k15, k19, k20, k30, k31.",
+  "⚠ k08, k25, k27 diubah ke cito atas pertimbangan klinis; slide tidak menulis kata cito/segera."
  ]
 }

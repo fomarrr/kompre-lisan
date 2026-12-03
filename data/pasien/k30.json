@@ -271,7 +271,7 @@
  "konsul": {
   "sp-anak": {
    "nilai": "benar",
-   "cito": false,
+   "urgensi": "elektif",
    "alasan": "Sindrom Cushing SKDI 3B; pemeriksaan kortisol pagi dan pemantauan pemulihan aksis di RS."
   }
  },

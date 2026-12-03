@@ -67,7 +67,7 @@ const PAS = () => ({
     isdn: { nilai: "benar", dosis: "5 mg SL", rute: "SL", alasan: "Nitrat.", waktu: { maksMenit: 10, alasan: "Nyeri iskemik segera diatasi." } },
     ketorolak: { nilai: "berbahaya", alasan: "NSAID pada infark." },
   },
-  konsul: { "sp-kardio": { nilai: "benar", cito: true, alasan: "STEMI." } },
+  konsul: { "sp-kardio": { nilai: "benar", urgensi: "cito", alasan: "STEMI." } },
   edukasi: {
     "peny-diagnosis": { kunci: true, segmen: ["e/c1"] },
     "gh-rokok": { kunci: true, segmen: ["e/c1"], detail: "Berhenti merokok total." },
@@ -436,10 +436,13 @@ test("skor konsul: urgensi cito/elektif di override dinilai; elektif yang dimint
   assert.equal(s.area.konsul.kena, 0.5);
 });
 
-test("cekPasien2: urgensi konsul hanya cito atau elektif", () => {
+test("cekPasien2: urgensi konsul hanya cito atau elektif; field cito lama ditolak", () => {
   const p = PAS();
   p.konsul["sp-kardio"] = { nilai: "benar", urgensi: "segera", alasan: "STEMI." };
-  assert.match(cekPasien2(p, KAT(), KASUS()).errors.join("\n"), /konsul sp-kardio: urgensi harus cito atau elektif/);
+  p.konsul["sp-bedah"] = { nilai: "benar", cito: true, alasan: "x" };
+  const e = cekPasien2(p, KAT(), KASUS()).errors.join("\n");
+  assert.match(e, /konsul sp-kardio: urgensi harus cito atau elektif/);
+  assert.match(e, /konsul sp-bedah: field cito sudah diganti urgensi/);
 });
 
 test("cekPasien2: dosis di luar teks slide boleh bila diberi dosisDiluarSlide (jadi peringatan)", () => {

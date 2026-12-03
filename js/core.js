@@ -999,8 +999,8 @@
     return sisa.length ? Math.min(...sisa) : 0;
   }
 
-  // konsul urgency: "urgensi" ("cito"/"elektif") wins over the older boolean "cito"; undefined = not graded
-  const citoKonsul = (o) => (o.urgensi ? o.urgensi === "cito" : o.cito === undefined ? undefined : !!o.cito);
+  // konsul urgency from the case override: "cito" / "elektif"; absent = urgency not graded
+  const citoKonsul = (o) => (o.urgensi ? o.urgensi === "cito" : undefined);
   const kurangi = (a, n) => { a.kena = Math.max(0, a.kena - n); a.persen = pct(a.kena, a.total); };
   function skorKatalog(ses, p, kat) {
     const ix = indeksKatalog(kat);
@@ -1223,6 +1223,7 @@
       if (!["benar", "netral", "salah", "berbahaya"].includes(o.nilai)) e(`konsul ${id}: nilai tidak dikenal`);
       if (!String(o.alasan || "").trim()) e(`konsul ${id}: tanpa alasan`);
       if (o.urgensi !== undefined && !["cito", "elektif"].includes(o.urgensi)) e(`konsul ${id}: urgensi harus cito atau elektif`);
+      if (o.cito !== undefined) e(`konsul ${id}: field cito sudah diganti urgensi ("cito"/"elektif")`);
     }
     // status graph: transitions only use treatments that exist in the catalog; every state reachable; an end state
     const graf = p.status || [];

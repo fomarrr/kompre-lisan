@@ -266,12 +266,12 @@
  "konsul": {
   "sp-mata": {
    "nilai": "benar",
-   "cito": false,
+   "urgensi": "elektif",
    "alasan": "Konsul dokter mata (slide)."
   },
   "sp-jiwa": {
    "nilai": "benar",
-   "cito": false,
+   "urgensi": "elektif",
    "alasan": "Konsul psikiatri (slide)."
   }
  },

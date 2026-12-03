@@ -448,7 +448,7 @@
  "konsul": {
   "sp-pd": {
    "nilai": "benar",
-   "cito": false,
+   "urgensi": "cito",
    "alasan": "Nonfarmakologis: rawat inap (slide)."
   },
   "sp-jiwa": {
@@ -457,6 +457,7 @@
   },
   "sp-saraf": {
    "nilai": "benar",
+   "urgensi": "cito",
    "alasan": "Lesi intrakranial dengan penurunan kesadaran: konsultasi neurologi (slide)."
   }
  },
