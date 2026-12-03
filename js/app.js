@@ -1091,6 +1091,10 @@
     drawLog(el);
   }
 
+  const biaya = (d) => `<span class="pcost">⏱ ${KL.fmtBiaya(d)}</span>`;
+  const thumbs = (gs, kunci) => (gs || []).length ? `<div class="pthumbs">${gs.map((g, i) => `<button type="button" data-thumb="${esc(kunci)}" data-i="${i}" aria-label="Perbesar gambar"><img src="${esc(g.src)}" alt="Gambar" loading="lazy"></button>`).join("")}</div>` : "";
+  // One row: short label on the left, the action (or what it revealed) on the right
+  const baris = (id, label, isi, terbuka, baru) => `<div class="prow${terbuka ? " open" : ""}" data-row="${esc(id)}"><div class="pl">${esc(label)}</div><div class="pr${baru ? " masuk" : ""}">${isi}</div></div>`;
   // Panel: search box + list for catalog tabs; the disposition tab is a form
   function drawPanel2(el) {
     const host = $("#pPanel", el), p = pasData;
@@ -1354,7 +1358,7 @@
       ${sk.konsul.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Konsul</div><ul class="poin">${sk.konsul.map((k) => li(k.ok ? "Tepat" : k.diminta ? "Urgensi salah" : "Terlewat", k.ok ? "chip-green" : k.diminta ? "chip-amber" : "chip-red", `${k.nama}${k.urgensi ? ` (${k.urgensi})` : ""}`, k.alasan)).join("")}</ul></div>` : ""}
       ${catDosis.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Catatan dosis</div><ul class="poin">${catDosis.join("")}</ul></div>` : ""}
       <div class="card"><div class="label" style="margin-bottom:8px">Disposisi</div>
-        <p class="small">${dsp ? '<span class="chip chip-red">Belum tepat</span>' : e.ses.disposisi ? '<span class="chip chip-green">Benar</span>' : '<span class="chip chip-red">Belum dipilih</span>'} Pilihanmu: <b>${esc(e.ses.disposisi ? namaKat("disposisi", e.ses.disposisi) : "(kosong)")}</b>; kunci: <b>${esc(namaKat("disposisi", sk.disposisiBenar))}</b>${dsp && dsp.alasan ? `<span class="q">${esc(dsp.alasan)}</span>` : ""}</p></div>
+        <p class="small">${dsp ? '<span class="chip chip-red">Belum tepat</span>' : e.ses.disposisi ? '<span class="chip chip-green">Benar</span>' : '<span class="chip chip-red">Belum dipilih</span>'} Pilihanmu: <b>${esc(e.ses.disposisi ? namaKat("disposisi", e.ses.disposisi) : "(kosong)")}</b>; kunci: <b>${esc(namaKat("disposisi", sk.disposisiBenar))}</b></p>${dsp && dsp.alasan ? `<p class="small muted" style="margin-top:6px">${esc(dsp.alasan)}</p>` : ""}</div>
       ${sk.target.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Target waktu</div><ul class="poin">${sk.target.map((t) => `<li><span class="chip ${t.ok ? "chip-green" : "chip-red"}">${t.ok ? "Tercapai" : "Terlewat"}</span><span>${esc(t.label)} <span class="muted">(${t.menit === null ? "tidak dilakukan" : "menit ke-" + t.menit})</span></span></li>`).join("")}</ul></div>` : ""}
       <div class="card"><details><summary class="label">Log kasus</summary><div style="margin-top:8px">${logHtml(logBaris(ses2, p))}</div></details></div>
       ${(p.catatan || []).length ? `<div class="card"><div class="label" style="margin-bottom:8px">Catatan slide</div>${p.catatan.map((t) => renderCatatan({ catatan: t })).join("")}</div>` : ""}`);
