@@ -54,24 +54,24 @@
 ## Tasks
 
 ### Task 1: Katalog global
-- [ ] Tabel ringkas per katalog + `bangun.mjs` → JSON.
-- [ ] Jumlah: anamnesis ≥ 150, PF ≥ 70, penunjang ≈ 80, obat ≈ 150, stabilisasi ≥ 30, prosedur ≥ 15, konsul ≥ 20, diagnosis ≈ 250, disposisi 6.
-- [ ] Commit `data: katalog global Mode Pasien`.
+- [x] Tabel ringkas per katalog + `bangun.mjs` → JSON.
+- [x] Jumlah: anamnesis ≥ 150, PF ≥ 70, penunjang ≈ 80, obat ≈ 150, stabilisasi ≥ 30, prosedur ≥ 15, konsul ≥ 20, diagnosis ≈ 250, disposisi 6.
+- [x] Commit `data: katalog global Mode Pasien`.
 
 ### Task 2: Mesin katalog + tes (TDD)
-- [ ] Tes gagal dulu di `test/katalog.test.mjs`: `kelompokUsia`, `pilihUsia` (L/P, fallback), resolusi default vs override, penunjang menunggu/ada/tidak tersedia, jam & biaya sekali per item, transisi status pada id katalog, skor (kunci, dosis salah, tidak perlu = penalti kecil, berbahaya, DD wajib, final & klasifikasi, konsul cito/elektif, disposisi), `cekKatalog` (normal tiap kelompok usia), `cekPasien2` (id override tak dikenal, kunci penunjang tanpa hasil, dosis tidak di katalog/kasus, kontradiksi GDP–HbA1c & Hb–Ht, grup glukosa, graf status).
-- [ ] Implementasi minimal sampai hijau; suite penuh hijau.
+- [x] Tes gagal dulu di `test/katalog.test.mjs`: `kelompokUsia`, `pilihUsia` (L/P, fallback), resolusi default vs override, penunjang menunggu/ada/tidak tersedia, jam & biaya sekali per item, transisi status pada id katalog, skor (kunci, dosis salah, tidak perlu = penalti kecil, berbahaya, DD wajib, final & klasifikasi, konsul cito/elektif, disposisi), `cekKatalog` (normal tiap kelompok usia), `cekPasien2` (id override tak dikenal, kunci penunjang tanpa hasil, dosis tidak di katalog/kasus, kontradiksi GDP–HbA1c & Hb–Ht, grup glukosa, graf status).
+- [x] Implementasi minimal sampai hijau; suite penuh hijau.
 
 ### Task 3: Migrasi k07 dan k01
-- [ ] Tulis `data/pasien/k07.json` dan `k01.json` format 2 dari data lama + slide.
-- [ ] `node tools/validate.mjs` 0 error.
+- [x] Tulis `data/pasien/k07.json` dan `k01.json` format 2 dari data lama + slide.
+- [x] `node tools/validate.mjs` 0 error.
 
 ### Task 4: Validator & alat
-- [ ] `tools/validate.mjs` menjalankan `cekKatalog` sekali dan `cekPasien2` untuk format 2; format 1 tetap `cekPasien`.
-- [ ] `tools/pasien.mjs cek kNN` mendukung format 2.
+- [x] `tools/validate.mjs` menjalankan `cekKatalog` sekali dan `cekPasien2` untuk format 2; format 1 tetap `cekPasien`.
+- [x] `tools/pasien.mjs cek kNN` mendukung format 2.
 
 ### Task 5: Tampilan
-- [ ] Kartu laporan awal + Mulai; header + Log kasus + toggle skor; 8 tab; dua panel di ≥ 1000px; kategori yang bisa dibuka + cari; panel Hasil; Differential → final di Disposisi; debrief baru + flashcard satu tap.
+- [x] Kartu laporan awal + Mulai; header + Log kasus + toggle skor; 8 tab; dua panel di ≥ 1000px; kategori yang bisa dibuka + cari; panel Hasil; Differential → final di Disposisi; debrief baru + flashcard satu tap.
 
 ### Task 6: Cek, rilis
-- [ ] Simulasi penuh k07 & k01 di 390/1440 light/dark sampai debrief; versi; commit; push; laporan.
+- [x] Simulasi penuh k07 & k01 di 390/1440 light/dark sampai debrief; versi; commit; push; laporan.

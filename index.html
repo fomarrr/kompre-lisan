@@ -312,6 +312,35 @@
     .pchip.ghost { background: none; color: rgb(var(--n-500)); }
     @media (max-width: 480px) { .mon-c b { font-size: 16px; } .mon-l, .mon-u { font-size: 9px; } .prow { grid-template-columns: 92px 1fr; } .phero { padding: 18px; } }
     @media (prefers-reduced-motion: reduce) { .pr.masuk { animation: none; } .mon.kilat { animation: none; } }
+    /* Pasien format 2: universal catalog */
+    .p2grid { display: grid; gap: 12px; }
+    @media (min-width: 1000px) { .p2grid { grid-template-columns: minmax(0, 1fr) 340px; align-items: start; }
+      .p2side { position: sticky; top: calc(var(--phdr-h, 112px) + 60px); max-height: calc(100vh - var(--phdr-h, 112px) - 76px); overflow: auto; border-radius: var(--r-card); } }
+    @media (max-width: 999px) { .p2grid:not(.tab-penunjang) .p2side { display: none; } .p2side { order: -1; } }
+    .pcari { margin-bottom: 10px; }
+    .pkat { border-top: 1px solid var(--hairline); }
+    .pkat:last-child { border-bottom: 1px solid var(--hairline); }
+    .pkat > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px; padding: 11px 2px; font-size: 14px; font-weight: 650; color: rgb(var(--n-900)); }
+    .pkat > summary::-webkit-details-marker { display: none; }
+    .pkat > summary::after { content: ""; flex: none; width: 7px; height: 7px; border-right: 2px solid rgb(var(--n-400)); border-bottom: 2px solid rgb(var(--n-400)); transform: rotate(45deg); margin: 0 4px 3px 0; transition: transform .2s; }
+    .pkat[open] > summary::after { transform: rotate(-135deg); margin-bottom: -3px; }
+    .pkat-n { margin-left: auto; font-size: 12px; font-weight: 600; color: rgb(var(--n-500)); font-variant-numeric: tabular-nums; }
+    .pkat .prows { border-top: 0; }
+    .pkat .prow:last-child { border-bottom: 0; }
+    .pkat .pchips { padding: 2px 0 12px; }
+    .ppilih { width: 100%; display: grid; gap: 8px; padding: 2px 0; }
+    .ppilih-l { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: rgb(var(--n-500)); }
+    .ptidak { color: rgb(var(--r-700)); }
+    .pkartu-g { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+    .pkartu-g b { display: block; font-size: 15px; margin-top: 2px; }
+    .phasil-i { padding: 10px 0; border-top: 1px solid var(--hairline); }
+    .phasil-i:first-of-type { margin-top: 6px; }
+    .plog { list-style: none; margin: 0; padding: 0; font-size: 13px; max-height: 320px; overflow: auto; }
+    .plog li { display: flex; gap: 10px; padding: 6px 0; border-top: 1px solid var(--hairline); line-height: 1.4; }
+    .plog li.pst { color: rgb(var(--n-900)); font-weight: 600; }
+    .plog .num { color: rgb(var(--n-500)); width: 48px; flex: none; }
+    .pempty { padding: 14px; text-align: center; color: rgb(var(--n-500)); font-size: 14px; }
+    .pinfo .switch { font-size: 13px; }
     .jenis-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 4px 12px; }
     .temuan.penguji { margin-top: 0; }
     .temuan.masuk { animation: reveal .45s var(--spring-soft) both; }
@@ -502,11 +531,11 @@
   <footer>Disusun dari catatan kasus angkatan sebelumnya<br /><span class="mono" id="verLabel"></span></footer>
 
   <noscript><p style="padding:16px">Aplikasi ini memerlukan JavaScript.</p></noscript>
-  <script>const APP_VERSION = '2026-12-03-20';</script>
-  <script src="data/pasien/index.js?v=2026-12-03-20"></script>
-  <script src="data/cases/index.js?v=2026-12-03-20"></script>
-  <script src="js/core.js?v=2026-12-03-20"></script>
-  <script src="js/qr.js?v=2026-12-03-20"></script>
-  <script src="js/app.js?v=2026-12-03-20"></script>
+  <script>const APP_VERSION = '2026-12-03-21';</script>
+  <script src="data/pasien/index.js?v=2026-12-03-21"></script>
+  <script src="data/cases/index.js?v=2026-12-03-21"></script>
+  <script src="js/core.js?v=2026-12-03-21"></script>
+  <script src="js/qr.js?v=2026-12-03-21"></script>
+  <script src="js/app.js?v=2026-12-03-21"></script>
 </body>
 </html>

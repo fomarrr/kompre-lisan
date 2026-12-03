@@ -971,9 +971,10 @@
     evaluasiStatus(ses, p);
     return ses;
   }
-  function majuJam2(ses, p, detik) {
+  // catat: an explicit wait goes into the case log; the running clock does not
+  function majuJam2(ses, p, detik, catat = false) {
     const d = Math.max(0, num(detik));
-    if (d) { ses.jam += d; ses.log.push({ t: ses.jam, jenis: "tunggu", id: "", info: String(d) }); }
+    if (d) { ses.jam += d; if (catat) ses.log.push({ t: ses.jam, jenis: "tunggu", id: "", info: String(Math.round(d)) }); }
     evaluasiStatus(ses, p);
     return ses;
   }
