@@ -115,6 +115,7 @@ nitrofurantoin | Nitrofurantoin | PO | 2 x 100 mg; 4 x 50 mg
 fosfomisin | Fosfomisin | PO | 3 g dosis tunggal
 == Antituberkulosis
 oat-kdt | OAT KDT kategori 1 (2RHZE/4RH) | PO | 2 tablet (BB 30–37 kg); 3 tablet (BB 38–54 kg); 4 tablet (BB 55–70 kg); 5 tablet (BB > 70 kg) | KDT anak sesuai BB (2RHZ/4RH)
+oat-kat2 | OAT kategori 2 (dengan streptomisin) | PO, IM | 2(HRZE)S/(HRZE)/5(HR)3E3
 isoniazid | Isoniazid | PO | 1 x 300 mg; 5 mg/kg/hari | 10 mg/kg/hari (7–15)
 rifampisin | Rifampisin | PO | 1 x 450 mg; 1 x 600 mg | 15 mg/kg/hari (10–20)
 pirazinamid | Pirazinamid | PO | 25 mg/kg/hari; 1 x 1.500 mg | 35 mg/kg/hari (30–40)
@@ -326,6 +327,7 @@ nac-iv | N-asetilsistein IV (antidot parasetamol) | IV | 150 mg/kg IV dalam 1 ja
 karbonaktif | Karbon aktif | PO | 1 g/kg PO (maks 50 g) | 1 g/kg PO
 traneksamat | Asam traneksamat | IV, PO | 1 g IV dalam 10 menit; 3 x 500 mg PO | 15 mg/kg IV
 tt | Tetanus toksoid/Td | IM | 0,5 mL IM | 0,5 mL IM (DT/Td sesuai usia)
+bcg | Vaksin BCG | intrakutan | 0,05 mL intrakutan; 0,1 mL intrakutan
 hti | Imunoglobulin antitetanus (HTIG) | IM | 250 IU IM; 500 IU IM | 250 IU IM
 sabu | Serum antibisa ular (SABU) | IV | 2 vial dalam 100 mL NaCl 0,9% IV | 2 vial (dosis sama dengan dewasa)
 var | Vaksin antirabies (VAR) | IM | 0,5 mL IM hari 0 (2 dosis), 7, 21 | 0,5 mL IM hari 0 (2 dosis), 7, 21
@@ -397,6 +399,9 @@ ev-nyeri | Evaluasi nyeri dan fungsi saat kontrol
 ev-anc | Jadwalkan kontrol ANC sesuai usia kehamilan
 ev-syarat-mg | Cek syarat MgSO4 (refleks patela, urin, siapkan Ca glukonas)
 ev-kontrol | Jadwalkan kontrol untuk evaluasi respons terapi
+ev-pmo | Tunjuk PMO dan isi kartu pengobatan TB
+ev-skrining-kontak | Skrining kontak serumah
+ev-dahak | Evaluasi dahak sesuai jadwal pengobatan TB
 `;
 
 export default { stabilisasi: bangun(STABIL, "grup"), obat: bangun(OBAT, "golongan"), prosedur: bangun(PROSEDUR, "grup") };

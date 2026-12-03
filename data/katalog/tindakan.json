@@ -1169,6 +1169,20 @@
    }
   },
   {
+   "id": "oat-kat2",
+   "golongan": "Antituberkulosis",
+   "nama": "OAT kategori 2 (dengan streptomisin)",
+   "rute": [
+    "PO",
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2(HRZE)S/(HRZE)/5(HR)3E3"
+    ]
+   }
+  },
+  {
    "id": "isoniazid",
    "golongan": "Antituberkulosis",
    "nama": "Isoniazid",
@@ -4289,6 +4303,20 @@
    }
   },
   {
+   "id": "bcg",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Vaksin BCG",
+   "rute": [
+    "intrakutan"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,05 mL intrakutan",
+     "0,1 mL intrakutan"
+    ]
+   }
+  },
+  {
    "id": "hti",
    "golongan": "Antidot dan lainnya",
    "nama": "Imunoglobulin antitetanus (HTIG)",
@@ -4685,6 +4713,21 @@
    "id": "ev-kontrol",
    "grup": "Evaluasi dan skrining",
    "nama": "Jadwalkan kontrol untuk evaluasi respons terapi"
+  },
+  {
+   "id": "ev-pmo",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Tunjuk PMO dan isi kartu pengobatan TB"
+  },
+  {
+   "id": "ev-skrining-kontak",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Skrining kontak serumah"
+  },
+  {
+   "id": "ev-dahak",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Evaluasi dahak sesuai jadwal pengobatan TB"
   }
  ]
 }

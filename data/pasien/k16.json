@@ -1,9 +1,19 @@
 {
  "id": "k16",
+ "format": 2,
  "setting": "puskesmas",
  "akut": false,
  "keterangan": "Puskesmas kecamatan dengan TCM, mikroskop BTA, DPL, tes HIV, dan rontgen; kultur dan uji kepekaan dikirim ke laboratorium rujukan.",
- "identitas": "Ny. W, 25 tahun, ibu rumah tangga, Cakung",
+ "laporanAwal": {
+  "sumber": "Pendaftaran puskesmas",
+  "teks": "Perempuan 25 tahun, ibu rumah tangga, tinggal di Cakung, dengan batuk selama 1 bulan."
+ },
+ "identitas": {
+  "nama": "Ny. W",
+  "umur": 25,
+  "jk": "P",
+  "pekerjaan": "Ibu rumah tangga"
+ },
  "keluhan": "Batuk selama 1 bulan",
  "pembuka": "Dok, saya batuk sudah sebulan, dahaknya sekarang hijau. Ayah saya dulu meninggal karena kanker paru, saya takut.",
  "vitalAwal": {
@@ -13,85 +23,120 @@
   "suhu": 37.8,
   "spo2": 97
  },
- "anamnesis": [
-  {
-   "id": "a-batuk",
-   "label": "Batuk, dahak",
-   "aksi": "Tanyakan batuk dan dahak",
-   "grup": "Gejala respiratorik",
-   "tanya": "Batuknya berdahak? Warnanya? Pernah batuk darah?",
+ "anamnesis": {
+  "rs-batuk": {
    "jawab": "Berdahak, awalnya putih, 2 minggu ini hijau. Tidak pernah batuk darah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-konstitusi",
-   "label": "Gejala sistemik",
-   "aksi": "Tanyakan demam, keringat malam, BB",
-   "grup": "Gejala konstitusional",
-   "tanya": "Ada demam, keringat malam, nafsu makan dan berat badan turun?",
+  "rs-dahak": {
+   "jawab": "Berdahak, awalnya putih, 2 minggu ini hijau. Tidak pernah batuk darah.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  "rs-batukdarah": {
+   "jawab": "Berdahak, awalnya putih, 2 minggu ini hijau. Tidak pernah batuk darah.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  "um-demam": {
    "jawab": "Demam tidak tinggi, sering keringat malam. Nafsu makan turun, berat badan tidak turun.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-sesak",
-   "label": "Sesak, nyeri dada",
-   "aksi": "Tanyakan sesak dan nyeri dada",
-   "grup": "Gejala respiratorik",
-   "tanya": "Sesak? Nyeri dada?",
+  "um-keringat": {
+   "jawab": "Demam tidak tinggi, sering keringat malam. Nafsu makan turun, berat badan tidak turun.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  "um-nafsu": {
+   "jawab": "Demam tidak tinggi, sering keringat malam. Nafsu makan turun, berat badan tidak turun.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  "um-bb": {
+   "jawab": "Demam tidak tinggi, sering keringat malam. Nafsu makan turun, berat badan tidak turun.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  "rs-sesak": {
    "jawab": "Tidak sesak. Dada nyeri kalau tarik napas, tidak menjalar.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-kontak",
-   "label": "Kontak TB",
-   "aksi": "Tanyakan kontak dan lingkungan",
-   "grup": "Faktor risiko",
-   "tanya": "Ada orang sekitar batuk lama atau minum obat TB? Rumahnya bagaimana? Dulu imunisasi BCG?",
+  "rs-nyeripleura": {
+   "jawab": "Tidak sesak. Dada nyeri kalau tarik napas, tidak menjalar.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  "rs-kontaktb": {
    "jawab": "Sekitar tidak ada yang batuk. Rumah petak padat, jendela jarang dibuka, kurang sinar matahari. BCG ada bekasnya.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-dd",
-   "label": "Penyingkir",
-   "aksi": "Tanyakan rokok, asma, maag",
-   "grup": "Penyingkir",
-   "tanya": "Merokok? Pernah asma atau mengi? Sering panas di dada atau asam naik?",
+  "so-lingkungan": {
+   "jawab": "Sekitar tidak ada yang batuk. Rumah petak padat, jendela jarang dibuka, kurang sinar matahari. BCG ada bekasnya.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  "kb-rokok": {
    "jawab": "Tidak merokok, suami merokok. Tidak pernah asma. Tidak ada keluhan maag.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-komorbid",
-   "label": "Komorbid",
-   "aksi": "Tanyakan DM, HT, HIV",
-   "grup": "Komorbid",
-   "tanya": "Ada gula, darah tinggi? Pernah tes HIV?",
+  "rpd-asma": {
+   "jawab": "Tidak merokok, suami merokok. Tidak pernah asma. Tidak ada keluhan maag.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "gi-ulu": {
+   "jawab": "Tidak merokok, suami merokok. Tidak pernah asma. Tidak ada keluhan maag.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "rpd-dm": {
    "jawab": "Tidak ada. Belum pernah tes HIV.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-rpd",
-   "label": "Riwayat TB",
-   "aksi": "Tanyakan riwayat OAT dan keluarga",
-   "grup": "Riwayat",
-   "tanya": "Pernah minum obat TB 6 bulan? Keluarga ada sakit paru? Alergi obat?",
+  "ai-hiv": {
+   "jawab": "Tidak ada. Belum pernah tes HIV.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  "rpd-tb": {
    "jawab": "Belum pernah minum obat TB. Ayah kanker paru. Tidak ada alergi.",
    "kunci": true,
    "segmen": [
@@ -99,155 +144,178 @@
     "anamnesis/c7"
    ]
   },
-  {
-   "id": "a-sosial",
-   "label": "Sosial",
-   "aksi": "Tanyakan sosial dan risiko HIV",
-   "grup": "Sosial",
-   "tanya": "Pekerjaan, narkoba suntik, pasangan lebih dari satu?",
+  "rpk-kanker": {
+   "jawab": "Belum pernah minum obat TB. Ayah kanker paru. Tidak ada alergi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5",
+    "anamnesis/c7"
+   ]
+  },
+  "ob-alergi": {
+   "jawab": "Belum pernah minum obat TB. Ayah kanker paru. Tidak ada alergi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5",
+    "anamnesis/c7"
+   ]
+  },
+  "so-pekerjaan": {
    "jawab": "Ibu rumah tangga, suami ojek. Tidak pernah narkoba. Pasangan hanya suami.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
    ]
   },
-  {
-   "id": "a-hamil",
-   "label": "Kehamilan",
-   "aksi": "Tanyakan kehamilan dan KB",
-   "grup": "Riwayat",
-   "tanya": "Sedang hamil atau menyusui? Pakai KB apa?",
-   "jawab": "Tidak hamil, anak saya 3 tahun. KB pil.",
-   "kunci": false,
-   "alasan": "Rifampisin menurunkan efektivitas pil KB; perlu disarankan KB non-hormonal."
+  "kb-narkoba": {
+   "jawab": "Ibu rumah tangga, suami ojek. Tidak pernah narkoba. Pasangan hanya suami.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c6"
+   ]
+  },
+  "kb-seks": {
+   "jawab": "Ibu rumah tangga, suami ojek. Tidak pernah narkoba. Pasangan hanya suami.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c6"
+   ]
+  },
+  "og-hamil": {
+   "jawab": "Tidak hamil, anak saya 3 tahun. KB pil."
+  },
+  "og-kb": {
+   "jawab": "Tidak hamil, anak saya 3 tahun. KB pil."
   }
- ],
- "pf": [
-  {
-   "id": "f-ku",
-   "label": "KU, TTV",
-   "aksi": "Nilai KU, BB, TB, TTV",
-   "grup": "Umum",
-   "nama": "Keadaan umum, antropometri, tanda vital",
+ },
+ "pf": {
+  "ttv-td": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-nadi": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-napas": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-suhu": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-spo2": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ku-umum": {
    "temuan": "Tampak sakit ringan, compos mentis. BB 48 kg, TB 156 cm. TD 110/70, nadi 92, napas 20, suhu 37,8 °C.",
    "kunci": true,
    "segmen": [
     "pf/c1"
    ]
   },
-  {
-   "id": "f-paru",
-   "label": "Paru",
-   "aksi": "Periksa paru",
-   "grup": "Toraks",
-   "nama": "Pemeriksaan paru",
+  "an-bbtb": {
+   "temuan": "Tampak sakit ringan, compos mentis. BB 48 kg, TB 156 cm. TD 110/70, nadi 92, napas 20, suhu 37,8 °C.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "pr-auskultasi": {
    "temuan": "Ronki basah kasar di apeks paru kanan, tidak ada suara amforik.",
    "kunci": true,
    "segmen": [
     "pf/c2"
    ]
   },
-  {
-   "id": "f-kgb",
-   "label": "KGB leher",
-   "aksi": "Palpasi KGB leher",
-   "grup": "Leher",
-   "nama": "KGB leher",
+  "lh-kgb": {
    "temuan": "Tidak teraba pembesaran.",
    "kunci": true,
    "segmen": [
     "pf/c3"
    ]
   },
-  {
-   "id": "f-jantung",
-   "label": "Jantung",
-   "aksi": "Auskultasi jantung",
-   "grup": "Toraks",
-   "nama": "Jantung",
-   "temuan": "Dalam batas normal.",
-   "kunci": false
+  "jt-auskultasi": {
+   "temuan": "Dalam batas normal."
   }
- ],
- "pp": [
-  {
-   "id": "dpl",
-   "label": "DPL, LED",
-   "aksi": "Pesan DPL, hitung jenis, LED",
-   "grup": "Lab",
-   "tes": "DPL, hitung jenis, LED",
-   "tersedia": true,
-   "waktuMenit": 30,
+ },
+ "penunjang": {
+  "dpl": {
    "hasil": "Hb 11,6; leukosit 9.200 (limfosit 38%, monosit 9%); trombosit 340.000; LED 62",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "faal",
-   "label": "Fungsi organ",
-   "aksi": "Pesan Ur/Cr, SGOT/SGPT, asam urat",
-   "grup": "Lab",
-   "tes": "Ureum, kreatinin, SGOT, SGPT, asam urat",
-   "tersedia": true,
-   "waktuMenit": 120,
+  "hitjenis": {
+   "hasil": "Hb 11,6; leukosit 9.200 (limfosit 38%, monosit 9%); trombosit 340.000; LED 62",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "led": {
+   "hasil": "Hb 11,6; leukosit 9.200 (limfosit 38%, monosit 9%); trombosit 340.000; LED 62",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  "ginjal": {
    "hasil": "Ureum 22; kreatinin 0,7; SGOT 24; SGPT 20; asam urat 4,8",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "hiv",
-   "label": "HIV",
-   "aksi": "Tawarkan tes HIV",
-   "grup": "Lab",
-   "tes": "Tes HIV (PITC)",
-   "tersedia": true,
-   "waktuMenit": 30,
+  "hati": {
+   "hasil": "Ureum 22; kreatinin 0,7; SGOT 24; SGPT 20; asam urat 4,8",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  "asamurat": {
+   "hasil": "Ureum 22; kreatinin 0,7; SGOT 24; SGPT 20; asam urat 4,8",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  "hiv": {
    "hasil": "Non-reaktif",
    "kunci": true,
    "segmen": [
     "pp/c3"
    ]
   },
-  {
-   "id": "tcm",
-   "label": "TCM",
-   "aksi": "Pesan TCM dahak",
-   "grup": "Lab",
-   "tes": "Tes cepat molekuler (Xpert MTB/RIF)",
-   "tersedia": true,
-   "waktuMenit": 120,
+  "tcm": {
    "hasil": "MTB detected, rifampicin resistance not detected",
    "kunci": true,
    "segmen": [
     "pp/c4"
    ]
   },
-  {
-   "id": "bta",
-   "label": "BTA SP",
-   "aksi": "Pesan BTA sewaktu-pagi",
-   "grup": "Lab",
-   "tes": "BTA dahak sewaktu-pagi (Ziehl-Neelsen)",
-   "tersedia": true,
-   "waktuMenit": 1440,
+  "bta": {
    "hasil": "BTA +2 / +1",
    "kunci": true,
    "segmen": [
     "pp/c4"
    ]
   },
-  {
-   "id": "cxr",
-   "label": "Foto toraks",
-   "aksi": "Pesan foto toraks",
-   "grup": "Pencitraan",
-   "tes": "Foto toraks PA",
-   "tersedia": true,
-   "waktuMenit": 60,
+  "cxr": {
    "hasil": "Infiltrat di apeks paru kanan dengan kavitas kecil; tidak ada efusi pleura.",
    "kunci": true,
    "segmen": [
@@ -259,484 +327,279 @@
     }
    ]
   },
-  {
-   "id": "pleura",
-   "label": "Cairan pleura",
-   "aksi": "Pesan analisis cairan pleura",
-   "grup": "Lab",
-   "tes": "Analisis cairan pleura",
-   "tersedia": true,
-   "waktuMenit": 60,
+  "pleura": {
    "hasil": "Tidak ada efusi pada foto toraks; pungsi tidak dilakukan.",
    "kunci": true,
    "segmen": [
     "pp/c6"
    ]
   },
-  {
-   "id": "kultur",
-   "label": "Kultur",
-   "aksi": "Kirim kultur dan uji kepekaan",
-   "grup": "Lab",
-   "tes": "Kultur Lowenstein-Jensen dan uji kepekaan",
-   "tersedia": false,
-   "waktuMenit": 60480,
+  "kultursputum": {
    "hasil": "Menunggu hasil (6–8 minggu).",
    "kunci": true,
    "segmen": [
     "pp/c7"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "biopsi",
-   "label": "Biopsi ekstraparu",
-   "aksi": "Cari lesi ekstraparu untuk biopsi",
-   "grup": "PA",
-   "tes": "Biopsi lesi ekstraparu",
-   "tersedia": true,
-   "waktuMenit": 60,
+  "biopsi": {
    "hasil": "Tidak ditemukan lesi ekstraparu.",
    "kunci": true,
    "segmen": [
     "pp/c8"
    ]
   },
-  {
-   "id": "ct",
-   "label": "CT toraks",
-   "aksi": "Pesan CT toraks",
-   "grup": "Pencitraan",
-   "tes": "CT scan toraks",
-   "tersedia": false,
-   "waktuMenit": 1440,
+  "ct-toraks": {
    "hasil": "Tidak tersedia.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "TCM positif sudah menegakkan TB; CT tidak perlu walau ada riwayat kanker paru keluarga."
+   "tersedia": false
+  },
+  "hb-poct": {
+   "hasil": "Hb 11,6 g/dL"
   }
- ],
- "tindakan": [
-  {
-   "id": "oat",
-   "label": "OAT kategori 1",
-   "aksi": "Mulai OAT kategori 1",
-   "nama": "OAT KDT kategori 1: 2(HRZE)/4(HR)",
-   "grup": "obat",
+ },
+ "tindakan": {
+  "oat-kdt": {
    "nilai": "benar",
    "alasan": "TB paru terkonfirmasi bakteriologis kasus baru: kategori 1 (slide); BB 48 kg = 3 tablet 4KDT.",
-   "dosisOpsi": [
-    {
-     "teks": "38–54 kg 3",
-     "benar": true,
-     "label": "4KDT 3 tablet/hari (BB 48 kg), intensif 56 hari"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "4KDT 2 tablet/hari",
-     "alasan": "Kurang dosis untuk BB 48 kg; memicu resistensi.",
-     "jebakan": "dosis"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "4KDT 5 tablet/hari",
-     "alasan": "Berlebihan untuk BB 48 kg; hepatotoksik.",
-     "jebakan": "dosis"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "4KDT 3 tablet 1x/minggu",
-     "alasan": "Fase intensif diminum setiap hari, bukan sekali seminggu.",
-     "jebakan": "frekuensi"
-    }
-   ],
    "respons": "OAT diberikan untuk 2 minggu pertama.",
    "segmen": [
     "tatalaksana/c1",
     "tatalaksana/c4"
    ]
   },
-  {
-   "id": "pmo",
-   "label": "PMO, TB.01",
-   "aksi": "Tunjuk PMO dan isi TB.01",
-   "nama": "Tunjuk PMO, isi kartu TB.01 dan TB.02",
-   "grup": "prosedur",
+  "ev-pmo": {
    "nilai": "benar",
    "alasan": "Pencatatan TB.01 (kartu pengobatan), TB.02 (identitas) dan pengawas minum obat.",
-   "dosisOpsi": [],
    "respons": "Suami bersedia menjadi PMO.",
    "segmen": [
     "formtb/c1"
    ]
   },
-  {
-   "id": "kontak",
-   "label": "Investigasi kontak",
-   "aksi": "Periksa kontak serumah",
-   "nama": "Skrining kontak serumah dan skoring TB anak",
-   "grup": "rujukan",
+  "ev-skrining-kontak": {
    "nilai": "benar",
    "alasan": "Early diagnosis keluarga: skoring TB anak, cek BTA serumah (slide).",
-   "dosisOpsi": [],
    "respons": "Suami dan anak dijadwalkan diperiksa.",
    "segmen": [
     "pencegahan/c4"
    ]
   },
-  {
-   "id": "evaluasi",
-   "label": "Evaluasi dahak",
-   "aksi": "Jadwalkan evaluasi dahak",
-   "nama": "Evaluasi dahak akhir bulan 2, 5, 6",
-   "grup": "monitoring",
+  "ev-dahak": {
    "nilai": "benar",
    "alasan": "Pemantauan dahak kategori 1 (slide).",
-   "dosisOpsi": [],
    "respons": "Jadwal dicatat di TB.01.",
    "segmen": [
     "edukasi/c6"
    ]
   },
-  {
-   "id": "efek",
-   "label": "Pantau efek samping",
-   "aksi": "Pantau efek samping OAT",
-   "nama": "Kontrol tiap 2 minggu untuk efek samping",
-   "grup": "monitoring",
+  "ev-kontrol": {
    "nilai": "benar",
    "alasan": "Evaluasi efek samping selama terapi (slide).",
-   "dosisOpsi": [],
    "respons": "Kontrol 2 minggu lagi.",
    "segmen": [
     "edukasi/c5"
    ]
   },
-  {
-   "id": "kat2",
-   "label": "Kategori 2",
-   "aksi": "Berikan OAT kategori 2",
-   "nama": "OAT kategori 2 dengan streptomisin",
-   "grup": "obat",
+  "oat-kat2": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Kategori 2 untuk pasien pernah diobati; pasien kasus baru.",
-   "dosisOpsi": [],
    "respons": "Pasien disuntik streptomisin tiap hari."
   },
-  {
-   "id": "mono",
-   "label": "Rifampisin saja",
-   "aksi": "Berikan rifampisin saja",
-   "nama": "Monoterapi rifampisin",
-   "grup": "obat",
+  "rifampisin": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Monoterapi memicu resistensi (TB-RR/MDR).",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "levo",
-   "label": "Levofloksasin",
-   "aksi": "Berikan levofloksasin",
-   "nama": "Levofloksasin 750 mg untuk batuk hijau",
-   "grup": "obat",
+  "levofloksasin": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Kuinolon OAT lini 2; pemakaian empiris memicu resistensi dan menyamarkan TB.",
-   "dosisOpsi": [],
    "respons": "Batuk sedikit membaik lalu kambuh."
   },
-  {
-   "id": "amoks",
-   "label": "Amoksisilin",
-   "aksi": "Berikan amoksisilin saja",
-   "nama": "Amoksisilin 7 hari dan observasi",
-   "grup": "obat",
+  "amoksisilin": {
    "nilai": "salah",
-   "tipe": "waktu",
    "alasan": "TCM sudah positif; menunda OAT memperpanjang penularan.",
-   "dosisOpsi": [],
    "respons": "Batuk tetap."
   },
-  {
-   "id": "steroid",
-   "label": "Steroid",
-   "aksi": "Berikan deksametason",
-   "nama": "Deksametason untuk batuk",
-   "grup": "obat",
+  "deksametason": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Steroid tanpa OAT pada TB aktif memperburuk infeksi.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "kodein",
-   "label": "Kodein",
-   "aksi": "Berikan kodein",
-   "nama": "Kodein penekan batuk",
-   "grup": "obat",
+  "kodein": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Batuk berdahak; penekan batuk tidak perlu.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "rawat",
-   "label": "Isolasi RS",
-   "aksi": "Rawat isolasi di RS",
-   "nama": "Rawat isolasi di RS selama fase intensif",
-   "grup": "rujukan",
+  "piridoksin": {
    "nilai": "netral",
-   "tipe": "berlebihan",
-   "alasan": "TB paru sensitif obat tanpa komplikasi diobati rawat jalan dengan PMO.",
-   "dosisOpsi": [],
-   "respons": "Tidak perlu."
-  },
-  {
-   "id": "piridoksin",
-   "label": "Piridoksin",
-   "aksi": "Berikan piridoksin",
-   "nama": "Piridoksin 50–75 mg/hari",
-   "grup": "obat",
-   "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Untuk kesemutan akibat isoniazid (slide); belum ada keluhan.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "susu",
-   "label": "Pantang",
-   "aksi": "Pantang ikan dan telur",
-   "nama": "Pantang ikan, telur, dan ayam selama OAT",
-   "grup": "prosedur",
+  "bcg": {
    "nilai": "salah",
-   "tipe": "usang",
-   "alasan": "Mitos; nutrisi protein dibutuhkan saat TB.",
-   "dosisOpsi": [],
-   "respons": "Pasien makin kurus."
-  },
-  {
-   "id": "bcg",
-   "label": "BCG ulang",
-   "aksi": "Berikan BCG ulang",
-   "nama": "Vaksin BCG ulang untuk pasien",
-   "grup": "obat",
-   "nilai": "salah",
-   "tipe": "usang",
    "alasan": "BCG tidak mengobati TB aktif dan tidak diulang pada dewasa.",
-   "dosisOpsi": [],
    "respons": "Tidak bermanfaat."
   },
-  {
-   "id": "o2",
-   "label": "Oksigen",
-   "aksi": "Berikan oksigen",
-   "nama": "Oksigen nasal kanul",
-   "grup": "oksigen",
+  "o2-nk": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "SpO2 97%, tidak sesak.",
-   "dosisOpsi": [],
    "respons": "Dipasang."
   }
- ],
- "diagnosis": {
-  "kerja": "TB paru terkonfirmasi bakteriologis, kasus baru, HIV negatif",
-  "sinonim": [
-   "TB paru terkonfirmasi bakteriologis kasus baru",
-   "TB paru BTA positif kasus baru",
-   "Tuberkulosis paru kasus baru",
-   "TB paru terkonfirmasi bakteriologis, kasus baru, status HIV tidak diketahui",
-   "TB paru"
-  ],
-  "dd": [
-   {
-    "teks": "Bronkiektasis",
-    "alasan": "TCM MTB detected dan BTA positif; infiltrat apeks dengan kavitas."
-   },
-   {
-    "teks": "Bronkitis kronis",
-    "alasan": "Tidak merokok; TCM positif."
-   },
-   {
-    "teks": "Asma",
-    "alasan": "Tanpa mengi dan riwayat asma."
-   },
-   {
-    "teks": "Kanker paru",
-    "alasan": "Usia 25 tahun, TCM positif dengan gambaran infiltrat apeks; riwayat keluarga tidak menggantikan bukti mikrobiologis."
-   }
-  ],
-  "pengecoh": [
-   {
-    "teks": "Pneumonia komunitas",
-    "jenis": "lookalike",
-    "alasan": "Batuk 1 bulan dengan keringat malam, infiltrat apeks, TCM positif."
-   },
-   {
-    "teks": "PPOK",
-    "jenis": "lookalike",
-    "alasan": "Usia muda, tidak merokok."
-   },
-   {
-    "teks": "TB resisten rifampisin",
-    "jenis": "derajat",
-    "alasan": "TCM: rifampicin resistance not detected."
-   },
-   {
-    "teks": "TB paru terkonfirmasi klinis",
-    "jenis": "derajat",
-    "alasan": "Sudah terkonfirmasi bakteriologis (TCM dan BTA positif)."
-   },
-   {
-    "teks": "Pleuritis TB",
-    "jenis": "komplikasi",
-    "alasan": "Tidak ada efusi pleura."
-   },
-   {
-    "teks": "TB-HIV",
-    "jenis": "komplikasi",
-    "alasan": "Tes HIV non-reaktif."
-   }
-  ],
-  "klasifikasi": {
-   "tanya": "Klasifikasi berdasarkan riwayat pengobatan?",
-   "opsi": [
-    {
-     "teks": "Kasus baru",
-     "benar": true
-    },
-    {
-     "teks": "Kambuh",
-     "benar": false,
-     "alasan": "Belum pernah minum OAT."
-    },
-    {
-     "teks": "Diobati setelah putus berobat",
-     "benar": false,
-     "alasan": "Belum pernah mendapat OAT."
-    },
-    {
-     "teks": "Diobati setelah gagal",
-     "benar": false,
-     "alasan": "Belum pernah mendapat OAT."
-    }
-   ]
-  },
-  "segmen": [
-   "diagnosis/c1"
-  ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Penyakit TB dan cara penularannya",
+ "edukasi": {
+  "peny-diagnosis": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Penyakit TB dan cara penularannya"
+  },
+  "peny-penularan": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
    ]
   },
-  {
-   "id": "e2",
-   "teks": "Minum obat perut kosong, sekali minum, rutin; efek samping (urin merah normal)",
+  "obat-cara": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ],
+   "detail": "Minum obat perut kosong, sekali minum, rutin; efek samping (urin merah normal)"
+  },
+  "obat-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
    ]
   },
-  {
-   "id": "e3",
-   "teks": "Etika batuk, masker, ventilasi rumah; keluarga serumah diperiksa",
+  "obat-efek-samping": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  "cegah-etika-batuk": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ],
+   "detail": "Etika batuk, masker, ventilasi rumah; keluarga serumah diperiksa"
+  },
+  "cegah-ventilasi": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
    ]
   },
-  {
-   "id": "e4",
-   "teks": "Nutrisi; suami berhenti merokok",
+  "cegah-kontak": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  "gh-diet-gizi": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ],
+   "detail": "Nutrisi; suami berhenti merokok"
+  },
+  "gh-rokok": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
    ]
   },
-  {
-   "id": "e5",
-   "teks": "Evaluasi dahak akhir bulan 2, 5, 6 dan kontrol efek samping",
+  "kontrol-evaluasi": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c5",
+    "edukasi/c6"
+   ],
+   "detail": "Evaluasi dahak akhir bulan 2, 5, 6 dan kontrol efek samping"
+  },
+  "kontrol-rutin": {
    "kunci": true,
    "segmen": [
     "edukasi/c5",
     "edukasi/c6"
    ]
   },
-  {
-   "id": "e6",
-   "teks": "Obat boleh dihentikan bila batuk hilang setelah 2 bulan",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-henti-sehat": {
+   "nilai": "salah",
    "alasan": "OAT harus 6 bulan; putus obat memicu kambuh dan resistensi."
   },
-  {
-   "id": "e7",
-   "teks": "TB penyakit keturunan dari ayah yang kanker paru",
-   "kunci": false,
-   "jenis": "mitos",
+  "m-keturunan": {
+   "nilai": "salah",
    "alasan": "TB menular lewat droplet, bukan keturunan; kanker paru penyakit berbeda."
   },
-  {
-   "id": "e8",
-   "teks": "Alat makan dan baju pasien harus dibakar",
-   "kunci": false,
-   "jenis": "berlebihan",
+  "b-bakar-barang": {
+   "nilai": "berlebihan",
    "alasan": "TB menular lewat udara; alat makan cukup dicuci biasa."
   }
- ],
- "disposisi": {
-  "benar": "kontrol",
-  "alasanOpsi": [
+ },
+ "diagnosis": {
+  "final": "tb-paru",
+  "dd": [
    {
-    "teks": "Rawat jalan dengan OAT kategori 1, PMO, kontrol 2 minggu dan evaluasi dahak",
-    "benar": true,
-    "jenis": "tepat"
+    "id": "bronkiektasis",
+    "alasan": "TCM MTB detected dan BTA positif; infiltrat apeks dengan kavitas."
    },
    {
-    "teks": "Pulang dengan obat batuk, kembali bila memburuk",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "TB terkonfirmasi harus segera OAT."
+    "id": "asma",
+    "alasan": "Tanpa mengi dan riwayat asma."
    },
    {
-    "teks": "OAT diberikan tanpa jadwal kontrol",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Efek samping dan dahak harus dipantau (slide)."
-   },
-   {
-    "teks": "Rawat isolasi di RS paru",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "TB sensitif obat tanpa komplikasi rawat jalan (SKDI 4A)."
-   },
-   {
-    "teks": "Rujuk spesialis paru untuk CT dan bronkoskopi",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Diagnosis sudah tegak dengan TCM; rujuk bila kriteria rujukan (slide)."
+    "id": "ca-paru",
+    "alasan": "Usia 25 tahun, TCM positif dengan gambaran infiltrat apeks; riwayat keluarga tidak menggantikan bukti mikrobiologis."
    }
   ],
+  "penyerta": [],
+  "pengecoh": {
+   "pneumonia": "Batuk 1 bulan dengan keringat malam, infiltrat apeks, TCM positif.",
+   "ppok": "Usia muda, tidak merokok.",
+   "tb-ro": "TCM: rifampicin resistance not detected.",
+   "efusi-pleura": "Tidak ada efusi pleura.",
+   "hiv": "Tes HIV non-reaktif."
+  },
+  "klasifikasi": [
+   {
+    "tanya": "Klasifikasi berdasarkan riwayat pengobatan?",
+    "opsi": [
+     {
+      "teks": "Kasus baru",
+      "benar": true
+     },
+     {
+      "teks": "Kambuh",
+      "benar": false,
+      "alasan": "Belum pernah minum OAT."
+     },
+     {
+      "teks": "Diobati setelah putus berobat",
+      "benar": false,
+      "alasan": "Belum pernah mendapat OAT."
+     },
+     {
+      "teks": "Diobati setelah gagal",
+      "benar": false,
+      "alasan": "Belum pernah mendapat OAT."
+     }
+    ]
+   }
+  ]
+ },
+ "disposisi": {
+  "benar": "pulang-kontrol",
   "penjelasan": {
    "pulang": "TB terkonfirmasi tanpa OAT terus menularkan dan memburuk.",
-   "rawat": "Tanpa kegawatan; rawat jalan dengan PMO.",
-   "rujuk": "Tidak memenuhi kriteria rujuk (gagal, kambuh, MDR, kegawatan, curiga keganasan)."
+   "rawat-inap": "Tanpa kegawatan; rawat jalan dengan PMO.",
+   "rujuk": "Tidak memenuhi kriteria rujuk (gagal, kambuh, MDR, kegawatan, curiga keganasan).",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
+ "targetWaktu": [],
  "catatan": [
   "Diagnosis slide 'status HIV tidak diketahui'; dalam simulasi tes HIV dikerjakan dan non-reaktif."
  ]
