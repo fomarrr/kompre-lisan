@@ -162,3 +162,8 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Regimen pertama slide (tramadol 3 x 50 mg, parasetamol, seftriakson 2 g dosis tunggal) dipakai sebagai kunci; ketorolak 30 mg (slide lain) netral.
 - ⚠ Pencahar dan "pulang dengan analgetik" sebagai berbahaya (slide: jangan pulang walau nyeri berkurang).
 - ⚠ Leukosit 16.200, USG apendiks 9 mm, status "perforasi" bila tidak dirujuk 180 menit: buatan AI.
+
+### k19: nefrolitiasis kanan dengan LUTS dan AKI dd CKD, poli RS tipe D (kronik)
+- ⚠ NSAID supositoria (kunci konservatif slide) dinilai **berbahaya** karena kreatinin 1,8; parasetamol dipakai sebagai analgetik benar (bukan dari slide).
+- ⚠ Batu pelvis renal kanan 4 mm radiolusen (asam urat) buatan AI agar terapi konservatif slide (air, tamsulosin, Na bikarbonat) dan allopurinol berlaku; disposisi "rujuk" urologi karena hidronefrosis dan fungsi ginjal turun (keputusan AI).
+- ⚠ IPSS 12 (sedang) sebagai klasifikasi; kreatinin, asam urat, USG buatan AI.
