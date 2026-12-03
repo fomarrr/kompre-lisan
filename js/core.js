@@ -905,7 +905,9 @@
     const o = ovr(p, "penunjang", id);
     return o && o.hasil ? o.hasil : hasilNormal(p, kat, id);
   }
-  const tersediaDi = (p, it) => !it || !isObj(it.tersedia) || it.tersedia[p.setting] !== false;
+  // Availability: the catalog sets it per setting; a case may mark a test unavailable here (it has to be referred out)
+  const tersediaDi = (p, it) => !it || ((ovr(p, "penunjang", it.id) || {}).tersedia !== false && (!isObj(it.tersedia) || it.tersedia[p.setting] !== false));
+  const tersediaPenunjang = (p, kat, id) => tersediaDi(p, indeksKatalog(kat).penunjang.get(id));
 
   function mulaiPasien2(p, t) {
     const st = (p.status || [])[0];
@@ -1174,7 +1176,6 @@
     for (const [id, o] of Object.entries(p.penunjang || {})) {
       if (o.kunci && !String(o.hasil || "").trim() && o.normal !== true) e(`${id}: penunjang kunci tanpa hasil (isi hasil atau normal: true)`);
       const it = ix.penunjang.get(id);
-      if (it && !tersediaDi(p, it) && o.kunci) e(`${id}: penunjang kunci tidak tersedia di ${p.setting}`);
     }
     const teksKasus = normDosis((kasus.bagian || []).map((b) => b.isi).join("\n"));
     const anak = usiaPasien(p) !== "dewasa";
@@ -1467,7 +1468,7 @@
     emptyState, normState, mergeState, bersihkanProgres, jalankanMigrasi,
     hitungJatuhTempo, BIAYA_PASIEN, mulaiPasien, aksiPasien, majuJam, evaluasiStatus, vitalPasien, statusPasien, hasilPP, sisaHasilBerikutnya, cocokDiagnosis, skorPasien, labBertentangan, cekPasien, cekJumlahPasien, BATAS_PASIEN, GRUP_TINDAKAN, TIPE_PENGECOH, JEBAKAN_DOSIS, JENIS_PENGECOH_DIAG, opsiDiagnosis, teksOpsi, createStore, dayKey, encodeTransfer, decodeTransfer,
     utcDay, syncTotal, bumpSync, syncPlan, progresBerubah,
-    BIAYA_KATALOG, KONSISTENSI, DISPOSISI_KATALOG, kelompokUsia, pilihUsia, indeksKatalog, jawabAnamnesis, temuanPF, hasilNormal, teksHasil, mulaiPasien2, sesiCocok, aksiKatalog, majuJam2, hasilPenunjang2, sisaHasil2, skorKatalog, cekKatalog, cekPasien2, normDosis,
+    BIAYA_KATALOG, KONSISTENSI, DISPOSISI_KATALOG, tersediaPenunjang, kelompokUsia, pilihUsia, indeksKatalog, jawabAnamnesis, temuanPF, hasilNormal, teksHasil, mulaiPasien2, sesiCocok, aksiKatalog, majuJam2, hasilPenunjang2, sisaHasil2, skorKatalog, cekKatalog, cekPasien2, normDosis,
     createDictation,
   };
 });

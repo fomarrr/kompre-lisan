@@ -385,3 +385,15 @@ test("cekPasien2 edukasi: id tak dikenal, tanpa kunci, kunci pada mitos, salah t
   p.edukasi = {};
   assert.match(cekPasien2(p, KAT(), KASUS()).errors.join("\n"), /edukasi tanpa butir kunci/);
 });
+
+test("penunjang: kasus bisa menandai pemeriksaan tidak tersedia (harus dirujuk); tetap boleh jadi kunci", () => {
+  const { p, kat, ses } = run();
+  p.setting = "poli";
+  p.penunjang.gdp = { tersedia: false, kunci: true, segmen: ["p/c1"], hasil: "GDP 90 mg/dL" };
+  assert.equal(KL.tersediaPenunjang(p, kat, "gdp"), false);
+  assert.equal(KL.tersediaPenunjang(p, kat, "troponin"), true);
+  aksiKatalog(ses, p, kat, "penunjang", "gdp");
+  assert.equal(ses.jam, 0);
+  assert.equal(hasilPenunjang2(ses, p, kat, "gdp").status, "tidak-tersedia");
+  assert.ok(!cekPasien2(p, kat, KASUS()).errors.some((m) => /gdp/.test(m)));
+});

@@ -1,6 +1,8 @@
 // Builds data/katalog/*.json from the compact tables in tools/katalog/*.mjs.
 //   node tools/katalog/bangun.mjs        write all catalogs, print counts, run cekKatalog
 // The tables are the source of truth; edit them and rebuild, never edit the JSON by hand.
+// tools/katalog/dosis-kasus.json adds dose chips taken from the case slides ({id: {dewasa: [], anak: []}}): the right dose of
+// a case and its wrong-dose distractors, so every case's key dose is a chip.
 // Table syntax (one item per line, fields separated by " | ", "#" starts a comment line, "== Name" starts a group):
 //   per-age values: "dewasa ;; anak ;; bayi" (missing parts reuse the previous one)
 //   per-sex values: "L: … // P: …"
@@ -10,7 +12,7 @@ import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
-const { cekKatalog } = createRequire(import.meta.url)("../../js/core.js");
+const { cekKatalog, normDosis } = createRequire(import.meta.url)("../../js/core.js");
 
 // Split a table into [group, fields[]] rows
 export function baris(teks) {
@@ -38,11 +40,27 @@ export function perUsia(s) {
 const SETTING = { p: "puskesmas", o: "poli", i: "igd" };
 export const tersedia = (kode) => Object.fromEntries(Object.entries(SETTING).map(([k, v]) => [v, kode.includes(k)]));
 
+export function tambahDosis(t, file) {
+  if (!fs.existsSync(file)) return;
+  const tambah = JSON.parse(fs.readFileSync(file, "utf8"));
+  const semua = new Map([...t.stabilisasi, ...t.obat, ...t.prosedur].map((x) => [x.id, x]));
+  for (const [id, d] of Object.entries(tambah)) {
+    const x = semua.get(id);
+    if (!x) throw new Error(`dosis-kasus: id tak dikenal ${id}`);
+    for (const k of ["dewasa", "anak"]) for (const c of d[k] || []) {
+      x.dosis = x.dosis || { dewasa: [] };
+      const ada = x.dosis[k] || (x.dosis[k] = []);
+      if (!ada.some((y) => normDosis(y) === normDosis(c))) ada.push(c);
+    }
+  }
+}
+
 const MODUL = ["anamnesis", "pf", "penunjang", "tindakan", "konsul", "diagnosis", "disposisi", "edukasi"];
 
 async function main() {
   const kat = {};
   for (const m of MODUL) kat[m] = (await import(`./${m}.mjs`)).default;
+  tambahDosis(kat.tindakan, path.join(root, "tools/katalog/dosis-kasus.json"));
   const dir = path.join(root, "data/katalog");
   fs.mkdirSync(dir, { recursive: true });
   for (const m of MODUL) fs.writeFileSync(path.join(dir, `${m}.json`), JSON.stringify(kat[m], null, 1) + "\n");

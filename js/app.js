@@ -1439,7 +1439,7 @@
       return baris(x.id, x.label, isi, buka, baru === `${jenis}:${x.id}`);
     }
     if (tab === "penunjang") {
-      const h = KL.hasilPenunjang2(pas, p, KAT, x.id), ada = !x.tersedia || x.tersedia[p.setting] !== false;
+      const h = KL.hasilPenunjang2(pas, p, KAT, x.id), ada = KL.tersediaPenunjang(p, KAT, x.id);
       const isi = h.status === "belum"
         ? `<button type="button" class="pact" data-act="penunjang" data-id="${esc(x.id)}">Pesan</button>${ada ? `${biaya(BI.penunjang)}<span class="pcost">hasil ± ${x.waktuMenit} mnt</span>` : `<span class="pcost ptidak">Tidak tersedia di ${esc(settingLabel(p))}</span>`}`
         : h.status === "menunggu" ? `<div class="pans muted">Menunggu hasil · <span class="num" data-sisa="${esc(x.id)}">${KL.fmtJam(Math.ceil(h.sisaDetik))}</span> <button type="button" class="btn btn-wait btn-sm" data-tunggu-hasil="${esc(x.id)}">Tunggu hasil ini</button></div>`
