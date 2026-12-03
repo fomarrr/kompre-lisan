@@ -1,0 +1,662 @@
+{
+ "id": "k25",
+ "setting": "puskesmas",
+ "akut": false,
+ "keterangan": "Puskesmas kecamatan; uji tuberkulin, TCM, DPL, tes HIV, dan rontgen tersedia; tata laksana TB milier dan gizi buruk di RS.",
+ "identitas": "An. L, laki-laki, 8 bulan (diantar ibu)",
+ "keluhan": "Batuk",
+ "pembuka": "(Ibu) Dok, anak saya batuk sudah lama, sebulan lebih, badannya kurus tidak naik-naik.",
+ "vitalAwal": {
+  "td": "—",
+  "nadi": 128,
+  "napas": 36,
+  "suhu": 37.6,
+  "spo2": 96
+ },
+ "anamnesis": [
+  {
+   "id": "a-batuk",
+   "label": "Batuk",
+   "aksi": "Tanyakan batuk, demam, BB",
+   "grup": "Keluhan",
+   "tanya": "Batuknya sejak kapan? Demam? Berkeringat malam? Berat badan?",
+   "jawab": "Batuk sejak 5 minggu, demam naik turun 3 minggu, keringat malam. Berat badan tidak naik.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-kontak",
+   "label": "Kontak TB",
+   "aksi": "Tanyakan kontak dan lingkungan",
+   "grup": "Faktor risiko",
+   "tanya": "Ada yang batuk lama atau minum obat TB di rumah? Rumahnya bagaimana? Sudah BCG?",
+   "jawab": "Ayahnya sedang minum obat TB, dahaknya positif. Rumah petak satu kamar, jendela jarang dibuka. Belum BCG.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-keluarga",
+   "label": "Keluarga",
+   "aksi": "Tanyakan keluarga serumah",
+   "grup": "Riwayat keluarga",
+   "tanya": "Ibu dan kakak ada yang batuk? Sudah diperiksa?",
+   "jawab": "Saya dan kakaknya belum diperiksa.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-hiv",
+   "label": "Status HIV",
+   "aksi": "Tanyakan status HIV",
+   "grup": "Faktor risiko",
+   "tanya": "Ibu pernah tes HIV?",
+   "jawab": "Belum pernah.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-alergi",
+   "label": "Alergi obat",
+   "aksi": "Tanyakan alergi obat",
+   "grup": "Riwayat",
+   "tanya": "Anak ada alergi obat?",
+   "jawab": "Tidak ada.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  {
+   "id": "a-pilar",
+   "label": "4 pilar",
+   "aksi": "Tanyakan kehamilan, imunisasi, tumbuh kembang",
+   "grup": "Riwayat",
+   "tanya": "Lahir bagaimana? Imunisasi apa saja? Tumbuh kembangnya?",
+   "jawab": "Lahir di rumah dengan dukun, cukup bulan. Imunisasi hanya HB-0. Baru bisa duduk dengan bantuan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5"
+   ]
+  },
+  {
+   "id": "a-makan",
+   "label": "Makan",
+   "aksi": "Tanyakan ASI dan MPASI",
+   "grup": "Asupan",
+   "tanya": "Masih ASI? MPASI apa?",
+   "jawab": "ASI masih. MPASI bubur tepung encer sekali sehari.",
+   "kunci": false
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-ku",
+   "label": "KU, antropometri",
+   "aksi": "Nilai KU, BB, PB, TTV",
+   "grup": "Umum",
+   "nama": "Keadaan umum, antropometri, tanda vital",
+   "temuan": "Tampak sakit sedang, compos mentis. BB 6,5 kg, PB 70 cm. Nadi 128, napas 36, suhu 37,6 °C, SpO2 96%.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-fisik",
+   "label": "Mata, KGB, paru",
+   "aksi": "Periksa konjungtiva, KGB leher, paru",
+   "grup": "Umum",
+   "nama": "Konjungtiva, KGB leher, paru",
+   "temuan": "Konjungtiva anemis. KGB leher multipel ≥ 1 cm, tidak nyeri. Ronki halus kedua paru.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-kurva",
+   "label": "Plot kurva",
+   "aksi": "Plot kurva WHO",
+   "grup": "Antropometri",
+   "nama": "Plot BB/U, PB/U, BB/PB",
+   "temuan": "BB/U < −3 SD; PB/U normal; BB/PB < −3 SD (± 75% median): gizi buruk.",
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ],
+   "gambar": [
+    {
+     "src": "img/k25/p400.jpg"
+    },
+    {
+     "src": "img/k25/p401.jpg"
+    },
+    {
+     "src": "img/k25/p402.jpg"
+    }
+   ]
+  },
+  {
+   "id": "f-bcg",
+   "label": "Parut BCG",
+   "aksi": "Cari parut BCG",
+   "grup": "Kulit",
+   "nama": "Parut BCG",
+   "temuan": "Tidak ada parut BCG.",
+   "kunci": false
+  },
+  {
+   "id": "f-neuro",
+   "label": "Neurologis",
+   "aksi": "Periksa neurologis",
+   "grup": "Neurologis",
+   "nama": "Kesadaran dan rangsang meningeal",
+   "temuan": "Sadar, UUB datar, tidak ada kaku kuduk.",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Menyingkirkan meningitis TB; tidak dinilai."
+  }
+ ],
+ "pp": [
+  {
+   "id": "dpl",
+   "label": "DPL, besi",
+   "aksi": "Pesan DPL, indeks eritrosit, status besi",
+   "grup": "Lab",
+   "tes": "DPL, MCV/MCH/MCHC, status besi",
+   "tersedia": true,
+   "waktuMenit": 60,
+   "hasil": "Hb 8,9; MCV 64; MCH 19; MCHC 29; leukosit 10.800; ferritin 9",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "tcm",
+   "label": "TCM",
+   "aksi": "Pesan TCM",
+   "grup": "Lab",
+   "tes": "TCM (bilas lambung/induksi sputum)",
+   "tersedia": true,
+   "waktuMenit": 120,
+   "hasil": "Negatif",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  {
+   "id": "mantoux",
+   "label": "Uji tuberkulin",
+   "aksi": "Lakukan uji tuberkulin",
+   "grup": "Lab",
+   "tes": "Uji tuberkulin (Mantoux)",
+   "tersedia": true,
+   "waktuMenit": 4320,
+   "hasil": "Indurasi 14 mm (> 10 mm)",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "cxr",
+   "label": "Foto toraks",
+   "aksi": "Pesan foto toraks",
+   "grup": "Pencitraan",
+   "tes": "Foto toraks",
+   "tersedia": true,
+   "waktuMenit": 60,
+   "hasil": "Gambaran milier di kedua lapang paru, pembesaran hilus.",
+   "kunci": true,
+   "segmen": [
+    "pp/c4"
+   ],
+   "gambar": [
+    {
+     "src": "img/k25/p406.jpg"
+    }
+   ]
+  },
+  {
+   "id": "dahak",
+   "label": "Dahak",
+   "aksi": "Induksi sputum, BTA, kultur",
+   "grup": "Lab",
+   "tes": "Induksi sputum: BTA 2x, kultur LJ, GeneXpert",
+   "tersedia": true,
+   "waktuMenit": 60480,
+   "hasil": "BTA negatif 2x; kultur menunggu.",
+   "kunci": true,
+   "segmen": [
+    "pp/c5"
+   ]
+  },
+  {
+   "id": "skor",
+   "label": "Skoring TB",
+   "aksi": "Hitung skoring TB anak",
+   "grup": "Skoring",
+   "tes": "Skoring TB anak",
+   "tersedia": true,
+   "waktuMenit": 5,
+   "hasil": "Kontak BTA + 3; tuberkulin + 3; gizi buruk 2; demam ≥ 2 minggu 1; batuk ≥ 3 minggu 1; KGB 1; foto sugestif 1 = 12.",
+   "kunci": true,
+   "segmen": [
+    "pp/c6"
+   ],
+   "gambar": [
+    {
+     "src": "img/k25/p397.jpg"
+    },
+    {
+     "src": "img/k25/p405.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hiv",
+   "label": "Tes HIV",
+   "aksi": "Tawarkan tes HIV",
+   "grup": "Lab",
+   "tes": "Tes HIV ibu dan anak",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Non-reaktif",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Status HIV perlu diketahui; dianjurkan, tidak dinilai pada kunci."
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "rujuk",
+   "label": "Rujuk RS",
+   "aksi": "Rujuk ke RS",
+   "nama": "Rujuk ke dokter spesialis anak di RS",
+   "grup": "rujukan",
+   "nilai": "benar",
+   "alasan": "Langkah pertama di layanan primer: RUJUK (slide); TB milier dan gizi buruk.",
+   "dosisOpsi": [],
+   "respons": "RS menerima; anak diantar hari ini.",
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  },
+  {
+   "id": "kontak",
+   "label": "Investigasi kontak",
+   "aksi": "Periksa kontak serumah",
+   "nama": "Skrining ibu dan kakak (skoring, BTA)",
+   "grup": "rujukan",
+   "nilai": "benar",
+   "alasan": "Keluarga: skoring TB anak lain, BTA serumah (slide).",
+   "dosisOpsi": [],
+   "respons": "Ibu dan kakak dijadwalkan.",
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "ayah",
+   "label": "Pastikan OAT ayah",
+   "aksi": "Cek kepatuhan OAT ayah",
+   "nama": "Pastikan ayah patuh OAT dan pakai masker",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Sumber penularan harus diobati tuntas; cegah penularan (slide).",
+   "dosisOpsi": [],
+   "respons": "Kartu TB.01 ayah dicek.",
+   "segmen": [
+    "edukasi/c2",
+    "edukasi/c4"
+   ]
+  },
+  {
+   "id": "mpasi",
+   "label": "Konseling makan",
+   "aksi": "Konseling MPASI dan feeding rules",
+   "nama": "Konseling MPASI 6–8 bulan dan feeding rules",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Meningkatkan BB: MPASI sesuai usia dan feeding rules (slide).",
+   "dosisOpsi": [],
+   "respons": "Ibu mengerti contoh menu.",
+   "segmen": [
+    "gizi/c1",
+    "gizi/c3"
+   ]
+  },
+  {
+   "id": "imunisasi",
+   "label": "Imunisasi kejar",
+   "aksi": "Rencanakan imunisasi kejar",
+   "nama": "Rencanakan imunisasi kejar (DTP-Hib, polio, HB, PCV, campak)",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Imunisasi tidak lengkap (slide); kejar sesuai jadwal IDAI.",
+   "dosisOpsi": [],
+   "respons": "Jadwal kejar dicatat.",
+   "segmen": [
+    "imunisasi/c1"
+   ]
+  },
+  {
+   "id": "tb05",
+   "label": "Formulir rujukan",
+   "aksi": "Isi formulir rujukan TB",
+   "nama": "Isi ringkasan klinis dan TB.09",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Rujukan disertai data skoring, tuberkulin, foto toraks.",
+   "dosisOpsi": [],
+   "respons": "Formulir dibuat."
+  },
+  {
+   "id": "bcg",
+   "label": "BCG",
+   "aksi": "Berikan BCG sekarang",
+   "nama": "Vaksin BCG sekarang",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Anak sakit TB aktif dengan status HIV belum diketahui: BCG tidak bermanfaat dan berisiko BCG diseminata bila imunokompromais.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "oatpkm",
+   "label": "OAT di PKM",
+   "aksi": "Mulai OAT 2HRZ/4HR di puskesmas",
+   "nama": "OAT KDT 2HRZ/4HR di puskesmas tanpa rujuk",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Regimen 2HRZ/4HR untuk TB klinis biasa; milier perlu 2HRZE/10HR dan dirujuk (slide).",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "steroid",
+   "label": "Steroid",
+   "aksi": "Berikan prednison",
+   "nama": "Prednison tanpa OAT",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Steroid tanpa OAT memperburuk TB milier.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "amoks",
+   "label": "Amoksisilin",
+   "aksi": "Berikan amoksisilin, observasi",
+   "nama": "Amoksisilin 7 hari lalu evaluasi",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "Skor TB 12 dengan foto milier: menunda rujukan memperburuk prognosis.",
+   "dosisOpsi": [],
+   "respons": "Batuk tetap."
+  },
+  {
+   "id": "besi",
+   "label": "Besi",
+   "aksi": "Berikan sirup besi sekarang",
+   "nama": "Sirup besi dosis terapi sekarang",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "Gizi buruk: besi tidak diberikan di fase stabilisasi (slide).",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "f100",
+   "label": "Makan penuh",
+   "aksi": "Langsung makan penuh",
+   "nama": "Langsung kalori penuh 150 kkal/kg",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "kontraindikasi",
+   "alasan": "Fase awal gizi buruk 80–100 kkal/kg (slide); kalori penuh memicu refeeding.",
+   "dosisOpsi": [],
+   "respons": "Anak muntah."
+  },
+  {
+   "id": "kodein",
+   "label": "Kodein",
+   "aksi": "Berikan kodein",
+   "nama": "Sirup kodein penekan batuk",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Kodein pada bayi berisiko depresi napas.",
+   "dosisOpsi": [],
+   "respons": "Anak tidur sangat dalam."
+  },
+  {
+   "id": "nebu",
+   "label": "Nebulisasi",
+   "aksi": "Nebulisasi salbutamol rutin",
+   "nama": "Nebulisasi salbutamol 3x sehari",
+   "grup": "oksigen",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Tanpa mengi; nebulisasi hanya untuk induksi sputum (slide).",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "rawatpkm",
+   "label": "Rawat di PKM",
+   "aksi": "Rawat di puskesmas",
+   "nama": "Rawat inap di puskesmas",
+   "grup": "rujukan",
+   "nilai": "salah",
+   "tipe": "lain",
+   "alasan": "TB milier SKDI 3B dan gizi buruk dengan komplikasi perlu RS.",
+   "dosisOpsi": [],
+   "respons": "Pasien dirawat."
+  },
+  {
+   "id": "balur",
+   "label": "Balur bawang",
+   "aksi": "Balur bawang dan kerok",
+   "nama": "Balur bawang merah dan minyak untuk batuk",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Praktik tradisional; tidak mengobati TB dan menunda rujukan.",
+   "dosisOpsi": [],
+   "respons": "Batuk tetap."
+  },
+  {
+   "id": "o2",
+   "label": "Oksigen",
+   "aksi": "Berikan oksigen",
+   "nama": "Oksigen nasal kanul",
+   "grup": "oksigen",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "SpO2 96%, tidak sesak berat.",
+   "dosisOpsi": [],
+   "respons": "Dipasang."
+  }
+ ],
+ "diagnosis": {
+  "kerja": "TB milier anak terkonfirmasi klinis, kasus baru, dengan gizi buruk",
+  "sinonim": [
+   "TB milier anak",
+   "TB milier anak terkonfirmasi klinis, kasus baru, status HIV belum diketahui",
+   "Tuberkulosis milier",
+   "TB milier dengan gizi buruk dan imunisasi tidak lengkap"
+  ],
+  "dd": [],
+  "pengecoh": [
+   {
+    "teks": "TB paru anak (bukan milier)",
+    "jenis": "derajat",
+    "alasan": "Foto toraks milier di kedua lapang paru."
+   },
+   {
+    "teks": "TB terkonfirmasi bakteriologis",
+    "jenis": "derajat",
+    "alasan": "TCM dan BTA negatif: terkonfirmasi klinis (skor 12)."
+   },
+   {
+    "teks": "TB resisten obat",
+    "jenis": "derajat",
+    "alasan": "Tidak ada data resistensi; ayah TB sensitif."
+   },
+   {
+    "teks": "Pneumonia bakterial",
+    "jenis": "lookalike",
+    "alasan": "Batuk 5 minggu, kontak TB, tuberkulin positif, gambaran milier."
+   },
+   {
+    "teks": "Pertusis",
+    "jenis": "lookalike",
+    "alasan": "Tanpa batuk paroksismal dengan whoop; ada kontak TB dan milier."
+   },
+   {
+    "teks": "Bronkiolitis",
+    "jenis": "lookalike",
+    "alasan": "Bukan infeksi akut; tidak ada mengi."
+   },
+   {
+    "teks": "Talasemia",
+    "jenis": "lookalike",
+    "alasan": "Ferritin rendah mengarah ke defisiensi besi."
+   },
+   {
+    "teks": "Gizi kurang",
+    "jenis": "derajat",
+    "alasan": "BB/PB < −3 SD: gizi buruk."
+   },
+   {
+    "teks": "Meningitis TB",
+    "jenis": "komplikasi",
+    "alasan": "Sadar, UUB datar, tanpa kaku kuduk."
+   },
+   {
+    "teks": "TB-HIV",
+    "jenis": "komplikasi",
+    "alasan": "Status HIV belum diketahui; belum terbukti."
+   }
+  ],
+  "segmen": [
+   "diagnosis/c1",
+   "diagnosis/c2",
+   "diagnosis/c3",
+   "diagnosis/c4"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "PHBS, nutrisi, aktivitas fisik",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Masker, ventilasi dan sinar matahari",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e3",
+   "teks": "Skrining anak lain dan BTA orang serumah",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "e4",
+   "teks": "Terapi OAT teratur",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ]
+  },
+  {
+   "id": "e5",
+   "teks": "TB pada bayi tidak menular, jadi ayah tidak perlu masker",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Sumber penularan dari ayah; masker dan pengobatan ayah mencegah penularan."
+  },
+  {
+   "id": "e6",
+   "teks": "Anak batuk lama karena kena angin malam",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Penyebabnya infeksi TB dari kontak serumah."
+  },
+  {
+   "id": "e7",
+   "teks": "Ayah harus dipisahkan dari keluarga selamanya",
+   "kunci": false,
+   "jenis": "berlebihan",
+   "alasan": "Setelah pengobatan efektif dan etika batuk, tidak perlu dipisahkan selamanya."
+  }
+ ],
+ "disposisi": {
+  "benar": "rujuk",
+  "alasanOpsi": [
+   {
+    "teks": "Rujuk ke spesialis anak di RS untuk TB milier dan gizi buruk; skrining kontak serumah",
+    "benar": true,
+    "jenis": "tepat"
+   },
+   {
+    "teks": "OAT di puskesmas, kontrol 2 minggu",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "TB milier perlu rujuk dan regimen 2HRZE/10HR (slide)."
+   },
+   {
+    "teks": "Pulang dengan obat batuk dan vitamin",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Skor TB 12 dengan gizi buruk berbahaya bila tidak ditangani."
+   },
+   {
+    "teks": "Rawat di puskesmas",
+    "benar": false,
+    "jenis": "lain",
+    "alasan": "Puskesmas tidak menangani TB milier dan gizi buruk dengan komplikasi."
+   },
+   {
+    "teks": "Rujuk PICU untuk ventilator",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Tidak gagal napas; SpO2 96%."
+   }
+  ],
+  "penjelasan": {
+   "pulang": "TB milier dan gizi buruk berisiko meninggal; harus dirujuk.",
+   "kontrol": "Kontrol rawat jalan tidak cukup; langkah pertama rujuk (slide).",
+   "rawat": "Puskesmas tidak memiliki fasilitas untuk TB milier anak dan gizi buruk dengan komplikasi."
+  }
+ },
+ "catatan": [
+  "Tidak ada dosis yang dinilai karena langkah di layanan primer adalah rujuk (slide); OAT diberikan di RS."
+ ]
+}

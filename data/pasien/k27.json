@@ -1,0 +1,807 @@
+{
+ "id": "k27",
+ "setting": "IGD",
+ "akut": true,
+ "keterangan": "IGD RS tipe B; lab, tes HIV, CD4, GeneXpert, CT scan kepala, pungsi lumbal, dan rawat inap penyakit dalam/saraf tersedia.",
+ "identitas": "Tn. B, 37 tahun (diantar kakak)",
+ "keluhan": "Bicara meracau sejak 2 hari",
+ "pembuka": "(Kakak) Dok, adik saya 2 hari ini bicaranya meracau, tadi pagi susah dibangunkan, badannya panas.",
+ "anamnesis": [
+  {
+   "id": "a-onset",
+   "label": "Onset, neurologis",
+   "aksi": "Tanyakan onset dan gejala neurologis",
+   "grup": "Keluhan utama",
+   "tanya": "Mulainya mendadak atau pelan-pelan? Ada trauma, sakit kepala, demam, kejang, muntah, lemah sesisi?",
+   "jawab": "Sakit kepala sejak 3 bulan, suka melamun. Seminggu tidak bisa tidur, mondar-mandir, teriak, seperti bicara dengan orang. Dua hari meracau, demam. Kaki-tangan kiri lemah sejak kemarin. Tidak kejang, tidak jatuh.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-hivtb",
+   "label": "Gejala HIV, TB",
+   "aksi": "Tanyakan gejala HIV dan TB",
+   "grup": "Infeksi kronik",
+   "tanya": "Ada batuk lama, berat badan turun, diare lama, sariawan, keringat malam?",
+   "jawab": "Batuk 2 bulan, berat badan turun, keringat malam. Kadang diare.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-rpd",
+   "label": "RPD, RPK",
+   "aksi": "Tanyakan riwayat penyakit",
+   "grup": "Riwayat",
+   "tanya": "Pernah seperti ini? Jantung, darah tinggi, stroke, gula, ginjal, hati? Keluarga ada yang serupa?",
+   "jawab": "Belum pernah. Tidak ada penyakit tersebut. Keluarga tidak ada.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-sosial",
+   "label": "Sosial, risiko",
+   "aksi": "Tanyakan perilaku berisiko",
+   "grup": "Sosial",
+   "tanya": "Kerja apa? Pernah pakai narkoba suntik atau zat? Hubungan seksual berganti pasangan? Pelihara kucing?",
+   "jawab": "Sopir. Dulu pakai ganja, berhenti 5 tahun lalu, tidak pernah suntik. Sering berhubungan dengan mantan pacar dan pekerja seks. Ada kucing di rumah.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  {
+   "id": "a-zat",
+   "label": "Zat, alkohol",
+   "aksi": "Tanyakan alkohol dan obat",
+   "grup": "Penyingkir",
+   "tanya": "Minum alkohol atau obat-obatan beberapa hari ini?",
+   "jawab": "Tidak, Dok.",
+   "kunci": false,
+   "alasan": "Menyingkirkan intoksikasi akut."
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-gcs",
+   "label": "Kesadaran",
+   "aksi": "Nilai GCS dan gizi",
+   "grup": "Umum",
+   "nama": "Kesadaran dan status gizi",
+   "temuan": "Tidak sadar, GCS E2M4V2 (8). Gizi cukup.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-airway",
+   "label": "Jalan napas",
+   "aksi": "Nilai jalan napas",
+   "grup": "Primary survey",
+   "nama": "Airway dan breathing",
+   "temuan": "Ada suara mengorok, lendir di mulut; napas spontan 20 x/menit, SpO2 93%.",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Penilaian awal; jalan napas diamankan lewat tindakan."
+  },
+  {
+   "id": "f-ttv",
+   "label": "Tanda vital",
+   "aksi": "Ukur tanda vital",
+   "grup": "Umum",
+   "nama": "Tanda vital",
+   "temuan": "TD 120/80, nadi 96, napas 20, suhu 39,5 °C.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-mata",
+   "label": "Mata, leher",
+   "aksi": "Periksa pupil, konjungtiva, kaku kuduk",
+   "grup": "Kepala-leher",
+   "nama": "Mata dan leher",
+   "temuan": "Pupil isokor, refleks cahaya +, konjungtiva anemis. Kaku kuduk positif.",
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  {
+   "id": "f-generalis",
+   "label": "Status generalis",
+   "aksi": "Periksa jantung, paru, abdomen, akral",
+   "grup": "Umum",
+   "nama": "Status generalis",
+   "temuan": "Jantung, paru, abdomen normal; kandidiasis oral; akral hangat, CRT < 2 detik.",
+   "kunci": true,
+   "segmen": [
+    "pf/c4"
+   ]
+  },
+  {
+   "id": "f-psikiatri",
+   "label": "Status psikiatri",
+   "aksi": "Nilai status psikiatri",
+   "grup": "Psikiatri",
+   "nama": "Status psikiatri",
+   "temuan": "Saat ini tidak dapat dinilai karena penurunan kesadaran; sebelumnya halusinasi auditorik dan perilaku kacau (dari keluarga).",
+   "kunci": true,
+   "segmen": [
+    "pf/c5"
+   ]
+  },
+  {
+   "id": "f-neuro",
+   "label": "Neurologis",
+   "aksi": "Periksa neurologis",
+   "grup": "Neurologis",
+   "nama": "Pemeriksaan neurologis",
+   "temuan": "Nervus kranial normal. Refleks fisiologis meningkat, Babinski +, hipertonus kiri, klonus −. Motorik 5555/4444 (kanan/kiri). Laseque dan Kernig −.",
+   "kunci": true,
+   "segmen": [
+    "pf/c6"
+   ]
+  }
+ ],
+ "pp": [
+  {
+   "id": "lab",
+   "label": "Lab dasar",
+   "aksi": "Pesan DPL, GDS, elektrolit",
+   "grup": "Lab",
+   "tes": "DPL, LED, GDS, elektrolit",
+   "tersedia": true,
+   "waktuMenit": 45,
+   "hasil": "Hb 10,8; leukosit 12.600; LED 58; GDS 112; Na 134; K 3,8",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "hiv",
+   "label": "HIV, CD4",
+   "aksi": "Pesan rapid test HIV dan CD4",
+   "grup": "Lab",
+   "tes": "Rapid test HIV, CD4",
+   "tersedia": true,
+   "waktuMenit": 120,
+   "hasil": "HIV reaktif (3 metode); CD4 45 sel/µL",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  {
+   "id": "paru",
+   "label": "Foto toraks, GeneXpert",
+   "aksi": "Pesan foto toraks dan GeneXpert",
+   "grup": "Lab",
+   "tes": "Foto toraks dan GeneXpert sputum",
+   "tersedia": true,
+   "waktuMenit": 180,
+   "hasil": "Infiltrat apeks kanan; GeneXpert MTB detected, rifampicin resistance not detected.",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "ct",
+   "label": "CT kepala",
+   "aksi": "Pesan CT kepala kontras",
+   "grup": "Pencitraan",
+   "tes": "CT scan kepala dengan kontras",
+   "tersedia": true,
+   "waktuMenit": 60,
+   "hasil": "Lesi multipel ring enhancement di ganglia basal kanan dan frontal dengan edema vasogenik; tanpa herniasi (lihat gambar).",
+   "kunci": true,
+   "segmen": [
+    "pp/c5"
+   ],
+   "gambar": [
+    {
+     "src": "img/k27/p452.jpg"
+    }
+   ]
+  },
+  {
+   "id": "lp",
+   "label": "Pungsi lumbal",
+   "aksi": "Lakukan pungsi lumbal",
+   "grup": "Lab",
+   "tes": "Analisis CSS (setelah CT tanpa herniasi)",
+   "tersedia": true,
+   "waktuMenit": 120,
+   "hasil": "Tekanan normal, jernih, sel 4/µL, protein dan glukosa normal, tinta India negatif.",
+   "kunci": true,
+   "segmen": [
+    "pp/c4"
+   ]
+  },
+  {
+   "id": "toxo",
+   "label": "Anti-toxo IgG",
+   "aksi": "Pesan serologi toksoplasma",
+   "grup": "Lab",
+   "tes": "Anti-Toxoplasma IgG",
+   "tersedia": true,
+   "waktuMenit": 1440,
+   "hasil": "IgG positif tinggi",
+   "kunci": true,
+   "segmen": [
+    "pp/c6"
+   ]
+  },
+  {
+   "id": "crag",
+   "label": "CrAg serum",
+   "aksi": "Pesan antigen kriptokokus",
+   "grup": "Lab",
+   "tes": "Cryptococcal antigen serum",
+   "tersedia": true,
+   "waktuMenit": 120,
+   "hasil": "Negatif",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Membantu menyingkirkan kriptokokus; tidak dinilai."
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "airway",
+   "label": "Jalan napas",
+   "aksi": "Amankan jalan napas",
+   "nama": "Posisi miring, suction lendir, head tilt",
+   "grup": "oksigen",
+   "nilai": "benar",
+   "alasan": "GCS 8 dengan lendir: amankan jalan napas sebelum yang lain.",
+   "dosisOpsi": [],
+   "respons": "Suara mengorok hilang."
+  },
+  {
+   "id": "o2",
+   "label": "Oksigen",
+   "aksi": "Berikan oksigen",
+   "nama": "Oksigen nasal kanul",
+   "grup": "oksigen",
+   "nilai": "benar",
+   "alasan": "Nonfarmakologis: oksigen (slide).",
+   "dosisOpsi": [],
+   "respons": "SpO2 naik ke 98%.",
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  },
+  {
+   "id": "ivline",
+   "label": "IV line",
+   "aksi": "Pasang IV line",
+   "nama": "IV line NaCl 0,9%",
+   "grup": "cairan",
+   "nilai": "benar",
+   "alasan": "Akses vena, cairan isotonik rumatan.",
+   "dosisOpsi": [],
+   "respons": "IV line terpasang."
+  },
+  {
+   "id": "para",
+   "label": "Parasetamol",
+   "aksi": "Berikan parasetamol",
+   "nama": "Parasetamol IV",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Simtomatik demam 39,5 °C.",
+   "dosisOpsi": [],
+   "respons": "Suhu turun ke 38,3 °C.",
+   "segmen": [
+    "tatalaksana/c5"
+   ]
+  },
+  {
+   "id": "pirimetamin",
+   "label": "Pirimetamin",
+   "aksi": "Berikan pirimetamin",
+   "nama": "Pirimetamin oral/NGT",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Fase akut: pirimetamin loading 200 mg lalu 3 x 25 mg (BB > 50 kg) (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "pirimetamin loading 200 mg",
+     "benar": true,
+     "label": "Loading 200 mg, lalu 3 x 25 mg (BB 60 kg)"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "200 mg tiap hari",
+     "alasan": "Loading 200 mg hanya sekali; tiap hari toksik (supresi sumsum tulang).",
+     "jebakan": "frekuensi"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "Loading 200 mcg",
+     "alasan": "Satuan tertukar: mcg tidak berefek.",
+     "jebakan": "mg-mcg"
+    }
+   ],
+   "respons": "Diberikan lewat NGT.",
+   "segmen": [
+    "tatalaksana/c2"
+   ]
+  },
+  {
+   "id": "klinda",
+   "label": "Klindamisin",
+   "aksi": "Berikan klindamisin",
+   "nama": "Klindamisin oral/NGT",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Klindamisin 4 x 600 mg PO (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "klindamisin 4 x 600 mg PO",
+     "benar": true,
+     "label": "4 x 600 mg"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "4 x 60 mg",
+     "alasan": "Sepersepuluh dosis: tidak efektif.",
+     "jebakan": "dosis"
+    }
+   ],
+   "respons": "Diberikan.",
+   "segmen": [
+    "tatalaksana/c2"
+   ]
+  },
+  {
+   "id": "leukovorin",
+   "label": "Leukovorin",
+   "aksi": "Berikan leukovorin",
+   "nama": "Leukovorin (asam folinat)",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Leukovorin 10–20 mg/hari mencegah supresi sumsum akibat pirimetamin (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "leukovorin 10–20 mg/hari",
+     "benar": true,
+     "label": "10–20 mg/hari"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "Asam folat 1 mg/hari",
+     "alasan": "Asam folat biasa tidak menggantikan asam folinat dan bisa mengganggu kerja pirimetamin.",
+     "jebakan": "dosis"
+    }
+   ],
+   "respons": "Diberikan.",
+   "segmen": [
+    "tatalaksana/c2"
+   ]
+  },
+  {
+   "id": "deksa",
+   "label": "Kortikosteroid",
+   "aksi": "Berikan deksametason",
+   "nama": "Deksametason IV untuk edema serebri",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Kortikosteroid pada lesi fokal dengan edema (slide).",
+   "dosisOpsi": [],
+   "respons": "Diberikan.",
+   "segmen": [
+    "tatalaksana/c5"
+   ]
+  },
+  {
+   "id": "rawat",
+   "label": "Rawat inap",
+   "aksi": "Rawat inap",
+   "nama": "Rawat inap dan konsultasi penyakit dalam/saraf",
+   "grup": "rujukan",
+   "nilai": "benar",
+   "alasan": "Nonfarmakologis: rawat inap (slide).",
+   "dosisOpsi": [],
+   "respons": "Ruang rawat disiapkan.",
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  },
+  {
+   "id": "arv",
+   "label": "ARV hari ini",
+   "aksi": "Mulai ARV sekarang",
+   "nama": "Mulai ARV di IGD hari ini",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "ARV ditunda ± 2 minggu setelah terapi infeksi oportunistik dan OAT dimulai untuk mencegah IRIS.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "haloperidol",
+   "label": "Haloperidol bolus",
+   "aksi": "Berikan haloperidol berulang",
+   "nama": "Haloperidol 10 mg IV berulang untuk meracau",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Pasien GCS 8: sedasi memperburuk kesadaran dan jalan napas; meracau akibat ensefalitis, bukan psikosis primer.",
+   "dosisOpsi": [],
+   "respons": "GCS turun ke 6, napas lambat."
+  },
+  {
+   "id": "d5",
+   "label": "Cairan hipotonik",
+   "aksi": "Guyur D5%",
+   "nama": "Dekstrosa 5% 2 L cepat",
+   "grup": "cairan",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Cairan hipotonik memperberat edema serebri.",
+   "dosisOpsi": [],
+   "respons": "Kesadaran turun."
+  },
+  {
+   "id": "ampho",
+   "label": "Amfoterisin B",
+   "aksi": "Berikan amfoterisin B",
+   "nama": "Amfoterisin B + flukonazol",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Untuk meningitis kriptokokus; tinta India negatif, CT lesi ring enhancement.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "acyclovir",
+   "label": "Asiklovir",
+   "aksi": "Berikan asiklovir",
+   "nama": "Asiklovir IV",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "segolongan",
+   "alasan": "Untuk ensefalitis herpes; gambaran CT dan serologi mengarah toksoplasma.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "ceftri",
+   "label": "Seftriakson",
+   "aksi": "Berikan seftriakson",
+   "nama": "Seftriakson 2 x 2 g IV",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "segolongan",
+   "alasan": "Untuk meningitis bakterial; CSS normal.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "rujukjiwa",
+   "label": "Rujuk RSJ",
+   "aksi": "Rujuk ke RS jiwa",
+   "nama": "Rujuk ke RS jiwa karena halusinasi",
+   "grup": "rujukan",
+   "nilai": "salah",
+   "tipe": "lain",
+   "alasan": "Demam, kaku kuduk, hemiparesis, dan GCS 8: penyebab organik.",
+   "dosisOpsi": [],
+   "respons": "Ditolak RSJ."
+  },
+  {
+   "id": "kotri",
+   "label": "Kotrimoksazol",
+   "aksi": "Berikan kotrimoksazol profilaksis",
+   "nama": "TMP-SMX 960 mg/hari sekarang",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "waktu",
+   "alasan": "Profilaksis bila CD4 < 100 (slide); saat fase akut pasien sudah mendapat terapi toksoplasma, profilaksis dilanjutkan setelahnya.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "intubasi",
+   "label": "Intubasi",
+   "aksi": "Intubasi",
+   "nama": "Intubasi dan ventilator",
+   "grup": "oksigen",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Jalan napas terjaga dengan posisi dan suction, SpO2 98% dengan oksigen; dipertimbangkan bila memburuk.",
+   "dosisOpsi": [],
+   "respons": "Persiapan intubasi."
+  },
+  {
+   "id": "ikat",
+   "label": "Ikat pasien",
+   "aksi": "Ikat dan sumpal mulut",
+   "nama": "Restrain fisik ketat dan sumpal mulut saat gelisah",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Praktik usang; sumpal mulut berbahaya bagi jalan napas pada penurunan kesadaran.",
+   "dosisOpsi": [],
+   "respons": "Napas terdengar mengorok."
+  },
+  {
+   "id": "pulang",
+   "label": "Pulang",
+   "aksi": "Pulangkan dengan obat",
+   "nama": "Rawat jalan dengan obat oral",
+   "grup": "rujukan",
+   "nilai": "salah",
+   "tipe": "lain",
+   "alasan": "GCS 8 dengan ensefalitis tidak boleh rawat jalan.",
+   "dosisOpsi": [],
+   "respons": "Ditolak keluarga."
+  }
+ ],
+ "status": [
+  {
+   "id": "awal",
+   "vital": {
+    "td": "120/80",
+    "nadi": 96,
+    "napas": 20,
+    "suhu": 39.5,
+    "spo2": 93
+   },
+   "deskripsi": "Tidak sadar (GCS 8), mengorok, lendir di mulut, demam tinggi.",
+   "transisi": [
+    {
+     "ke": "memburuk",
+     "dengan": [
+      "haloperidol"
+     ]
+    },
+    {
+     "ke": "memburuk",
+     "dengan": [
+      "d5"
+     ]
+    },
+    {
+     "ke": "stabil",
+     "dengan": [
+      "airway",
+      "o2",
+      "ivline",
+      "para"
+     ]
+    },
+    {
+     "ke": "aspirasi",
+     "menit": 20,
+     "tanpa": [
+      "airway"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stabil",
+   "akhir": true,
+   "vital": {
+    "td": "120/78",
+    "nadi": 90,
+    "napas": 18,
+    "suhu": 38.3,
+    "spo2": 98
+   },
+   "deskripsi": "Jalan napas aman, saturasi baik, demam turun; GCS tetap 8, siap rawat inap dan terapi definitif.",
+   "transisi": []
+  },
+  {
+   "id": "aspirasi",
+   "akhir": true,
+   "vital": {
+    "td": "118/76",
+    "nadi": 118,
+    "napas": 30,
+    "suhu": 39.6,
+    "spo2": 86
+   },
+   "deskripsi": "Lendir teraspirasi: napas cepat, ronki, saturasi 86%.",
+   "transisi": []
+  },
+  {
+   "id": "memburuk",
+   "akhir": true,
+   "vital": {
+    "td": "140/90",
+    "nadi": 60,
+    "napas": 10,
+    "suhu": 39.5,
+    "spo2": 88
+   },
+   "deskripsi": "Kesadaran turun ke GCS 6, napas lambat.",
+   "transisi": []
+  }
+ ],
+ "diagnosis": {
+  "kerja": "Ensefalitis toksoplasma pada HIV dengan TB paru",
+  "sinonim": [
+   "Ensefalitis toksoplasma",
+   "Toksoplasmosis serebral",
+   "Toxoplasma encephalitis",
+   "Ensefalitis toksoplasma pada HIV positif",
+   "Meningoensefalitis toksoplasma"
+  ],
+  "dd": [
+   {
+    "teks": "Meningitis kriptokokus",
+    "alasan": "Tinta India dan CrAg negatif; CT lesi fokal ring enhancement."
+   },
+   {
+    "teks": "Meningitis TB",
+    "alasan": "CSS normal (meningitis TB: protein naik, glukosa turun, MN)."
+   },
+   {
+    "teks": "Ensefalitis virus",
+    "alasan": "Lesi multipel ring enhancement dengan IgG toksoplasma positif dan CD4 45."
+   },
+   {
+    "teks": "Ensefalitis bakterial",
+    "alasan": "CSS normal, lesi khas toksoplasma."
+   },
+   {
+    "teks": "Meningitis bakterial",
+    "alasan": "CSS jernih dengan sel 4/µL dan glukosa normal."
+   }
+  ],
+  "pengecoh": [
+   {
+    "teks": "Gangguan psikotik akibat ganja",
+    "jenis": "lookalike",
+    "alasan": "Demam, kaku kuduk, hemiparesis, dan GCS 8; ganja dihentikan 5 tahun lalu."
+   },
+   {
+    "teks": "Limfoma SSP primer",
+    "jenis": "lookalike",
+    "alasan": "Lesi multipel dengan IgG toksoplasma positif; limfoma umumnya soliter dan IgG negatif."
+   },
+   {
+    "teks": "Abses otak bakterial",
+    "jenis": "lookalike",
+    "alasan": "Pasien HIV CD4 45 dengan IgG toksoplasma positif tanpa fokus bakteri."
+   },
+   {
+    "teks": "Stroke iskemik",
+    "jenis": "lookalike",
+    "alasan": "Onset gradual 3 bulan dengan demam dan lesi ring enhancement."
+   },
+   {
+    "teks": "Progressive multifocal leukoencephalopathy",
+    "jenis": "lookalike",
+    "alasan": "PML tanpa enhancement dan tanpa efek massa."
+   },
+   {
+    "teks": "Herniasi otak",
+    "jenis": "komplikasi",
+    "alasan": "Pupil isokor, refleks cahaya positif, CT tanpa herniasi."
+   }
+  ],
+  "segmen": [
+   "diagnosis/c1",
+   "diagnosis/c2",
+   "diagnosis/c3"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "Jelaskan penyakit dan perlunya rawat inap",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Kepatuhan obat toksoplasma, ARV, dan OAT",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e3",
+   "teks": "Konseling HIV, kerahasiaan, pemeriksaan pasangan, kondom",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "e4",
+   "teks": "Meracau karena guna-guna atau kesurupan",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Penyebabnya infeksi otak (toksoplasma) pada HIV."
+  },
+  {
+   "id": "e5",
+   "teks": "HIV bisa sembuh total bila obat diminum 6 bulan",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "ARV seumur hidup; menekan virus, bukan menyembuhkan."
+  },
+  {
+   "id": "e6",
+   "teks": "Keluarga harus pisah alat makan dan tidak boleh menyentuh pasien",
+   "kunci": false,
+   "jenis": "berlebihan",
+   "alasan": "HIV tidak menular lewat sentuhan atau alat makan."
+  }
+ ],
+ "disposisi": {
+  "benar": "rawat",
+  "alasanOpsi": [
+   {
+    "teks": "Rawat inap: terapi toksoplasma akut, deksametason, OAT, ARV ditunda 2 minggu",
+    "benar": true,
+    "jenis": "tepat"
+   },
+   {
+    "teks": "Pulang dengan obat oral",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "GCS 8 dengan ensefalitis harus dirawat."
+   },
+   {
+    "teks": "Rujuk RS jiwa",
+    "benar": false,
+    "jenis": "lain",
+    "alasan": "Penyebab organik, bukan psikosis primer."
+   },
+   {
+    "teks": "Observasi IGD 6 jam lalu pulang",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Ensefalitis dengan penurunan kesadaran butuh rawat inap."
+   },
+   {
+    "teks": "Rawat ICU dengan ventilator walau jalan napas aman",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Jalan napas aman dengan posisi dan oksigen; ICU bila memburuk."
+   }
+  ],
+  "penjelasan": {
+   "pulang": "Penurunan kesadaran dan ensefalitis berisiko meninggal bila pulang.",
+   "kontrol": "Rawat jalan tidak mungkin pada GCS 8.",
+   "rujuk": "RS tipe B ini memiliki CT dan dokter spesialis; pasien dirawat di sini."
+  }
+ },
+ "targetWaktu": [
+  {
+   "id": "t-airway",
+   "label": "Amankan jalan napas ≤ 5 menit",
+   "jenis": "tindakan",
+   "ref": "airway",
+   "menit": 5
+  }
+ ],
+ "catatan": [
+  "SKDI 2 (slide: rujuk); simulasi berlangsung di RS tipe B sehingga disposisi rawat inap."
+ ]
+}

@@ -81,7 +81,7 @@ export function validateCases(cases, { root, files, namaTerlarang }) {
 }
 
 // Mode Pasien files: data/pasien/index.js lists ids, each with data/pasien/<id>.json checked against its case
-const { cekPasien } = createRequire(import.meta.url)("../js/core.js");
+const { cekPasien, cekJumlahPasien } = createRequire(import.meta.url)("../js/core.js");
 export function validatePasien(root, cases) {
   const errors = [], warnings = [];
   const idx = path.join(root, "data/pasien/index.js");
@@ -94,7 +94,8 @@ export function validatePasien(root, cases) {
     let p;
     try { p = JSON.parse(fs.readFileSync(f, "utf8")); } catch (e) { errors.push(`pasien ${id}: JSON rusak: ${e.message}`); continue; }
     if (p.id !== id) errors.push(`pasien ${id}: id di file ${p.id}`);
-    const r = cekPasien(p, cases.find((c) => c.id === id));
+    const r = cekPasien(p, cases.find((c) => c.id === id)), j = cekJumlahPasien(p);
+    r.errors.push(...j.errors); r.warnings.push(...j.warnings);
     r.errors.forEach((x) => errors.push(`pasien ${id}: ${x}`));
     r.warnings.forEach((x) => warnings.push(`pasien ${id}: ${x}`));
     for (const g of [...(p.pf || []), ...(p.pp || [])].flatMap((x) => x.gambar || []))

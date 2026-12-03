@@ -273,21 +273,20 @@
    "label": "Paparan",
    "aksi": "Hentikan paparan alergen",
    "nama": "Hentikan paparan alergen",
-   "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "benar",
    "alasan": "Stop antigen adalah langkah pertama (slide).",
    "segmen": [
     "awal/c1"
    ],
-   "respons": "Sisa makanan dijauhkan."
+   "respons": "Sisa makanan dijauhkan.",
+   "grup": "prosedur"
   },
   {
    "id": "posisi",
    "label": "Posisi",
    "aksi": "Baringkan, angkat tungkai",
    "nama": "Baringkan dan angkat tungkai (Trendelenburg)",
-   "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "benar",
    "alasan": "Posisi Trendelenburg pada syok (slide).",
@@ -295,14 +294,14 @@
     "awal/c1",
     "lengkap/c1"
    ],
-   "respons": "Pasien dibaringkan, tungkai diangkat."
+   "respons": "Pasien dibaringkan, tungkai diangkat.",
+   "grup": "oksigen"
   },
   {
    "id": "epi",
    "label": "Epinefrin",
    "aksi": "Berikan epinefrin",
    "nama": "Epinefrin 1:1000 IM",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "0,01 mg/kg/kali, maks 0,3 mg, IM",
@@ -312,45 +311,61 @@
     {
      "teks": "x",
      "benar": false,
-     "label": "0,25 mg IV bolus cepat"
+     "label": "0,25 mg IV bolus cepat",
+     "alasan": "Epinefrin 1:1000 bolus IV cepat memicu aritmia dan krisis hipertensi; rute pertama IM paha anterolateral.",
+     "jebakan": "rute"
     },
     {
      "teks": "x",
      "benar": false,
-     "label": "1 mg IM"
+     "label": "1 mg IM",
+     "alasan": "Satu ampul penuh (1 mg) adalah 4x dosis anak 25 kg; slide 0,01 mg/kg, maks 0,3 mg.",
+     "jebakan": "dewasa-anak"
     },
     {
      "teks": "x",
      "benar": false,
-     "label": "0,25 mg SC lengan atas"
+     "label": "0,25 mg SC lengan atas",
+     "alasan": "Absorpsi SC lambat saat syok; slide: IM paha anterolateral.",
+     "jebakan": "rute"
+    },
+    {
+     "teks": "0,25 mcg IM",
+     "benar": false,
+     "alasan": "Satuan salah: 0,25 mcg seribu kali lebih kecil dari 0,25 mg; tidak berefek.",
+     "jebakan": "mg-mcg"
     }
    ],
    "nilai": "benar",
    "alasan": "Lini pertama: 0,01 mg/kg, maks 0,3 mg, IM paha anterolateral; boleh diulang tiap 10–15 menit (slide).",
    "segmen": [
     "emergensi/c1"
-   ]
+   ],
+   "grup": "obat",
+   "waktu": {
+    "maksMenit": 5,
+    "alasan": "Epinefrin IM adalah obat pertama dan diberikan secepatnya; keterlambatan meningkatkan kematian anafilaksis."
+   }
   },
   {
    "id": "o2",
    "label": "Oksigen",
    "aksi": "Berikan oksigen",
    "nama": "Oksigen 6–8 L/menit",
-   "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "benar",
    "alasan": "Oksigen 6–8 L/menit (slide).",
    "segmen": [
     "lengkap/c1"
    ],
-   "respons": "SpO2 naik sedikit."
+   "respons": "SpO2 naik sedikit.",
+   "grup": "oksigen"
   },
   {
    "id": "cairan",
    "label": "Kristaloid",
    "aksi": "Berikan kristaloid IV",
    "nama": "Kristaloid IV",
-   "jenis": "cairan",
    "dosisOpsi": [
     {
      "teks": "20 mL/kg dalam 1 jam",
@@ -360,26 +375,30 @@
     {
      "teks": "x",
      "benar": false,
-     "label": "250 mL (10 mL/kg) dalam 8 jam"
+     "label": "250 mL (10 mL/kg) dalam 8 jam",
+     "alasan": "Itu kecepatan rumatan; syok butuh 20 mL/kg dalam 1 jam (slide).",
+     "jebakan": "dosis"
     },
     {
      "teks": "x",
      "benar": false,
-     "label": "1.500 mL diguyur dalam 5 menit"
+     "label": "1.500 mL diguyur dalam 5 menit",
+     "alasan": "60 mL/kg sekaligus berisiko kelebihan cairan; beri 20 mL/kg lalu evaluasi.",
+     "jebakan": "dosis"
     }
    ],
    "nilai": "benar",
    "alasan": "IV line dan kristaloid 20 mL/kg dalam 1 jam (slide).",
    "segmen": [
     "emergensi/c2"
-   ]
+   ],
+   "grup": "cairan"
   },
   {
    "id": "difen",
    "label": "Difenhidramin",
    "aksi": "Berikan difenhidramin",
    "nama": "Difenhidramin IM",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "1–2 mg/kg/kali, maks 50 mg IM",
@@ -389,12 +408,16 @@
     {
      "teks": "x",
      "benar": false,
-     "label": "5 mg IM"
+     "label": "5 mg IM",
+     "alasan": "Terlalu kecil; slide 1–2 mg/kg (25–50 mg untuk 25 kg).",
+     "jebakan": "dosis"
     },
     {
      "teks": "x",
      "benar": false,
-     "label": "100 mg IV"
+     "label": "100 mg IV",
+     "alasan": "Melebihi dosis maksimal 50 mg (slide).",
+     "jebakan": "dewasa-anak"
     }
    ],
    "nilai": "benar",
@@ -402,14 +425,14 @@
    "segmen": [
     "emergensi/c3"
    ],
-   "respons": "Gatal berkurang."
+   "respons": "Gatal berkurang.",
+   "grup": "obat"
   },
   {
    "id": "mp",
    "label": "Metilprednisolon",
    "aksi": "Berikan metilprednisolon",
    "nama": "Metilprednisolon IV",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "1–2 mg/kg maks 125 mg IV",
@@ -419,12 +442,16 @@
     {
      "teks": "x",
      "benar": false,
-     "label": "500 mg IV"
+     "label": "500 mg IV",
+     "alasan": "Dosis pulse jauh di atas 1–2 mg/kg (maks 125 mg) di slide.",
+     "jebakan": "dosis"
     },
     {
      "teks": "x",
      "benar": false,
-     "label": "5 mg oral"
+     "label": "5 mg oral",
+     "alasan": "Terlalu kecil dan per oral lambat saat syok; slide 1–2 mg/kg IV.",
+     "jebakan": "rute"
     }
    ],
    "nilai": "benar",
@@ -432,73 +459,162 @@
    "segmen": [
     "lengkap/c2"
    ],
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "grup": "obat"
   },
   {
    "id": "duduk",
    "label": "Posisi tegak",
    "aksi": "Dudukkan pasien",
    "nama": "Dudukkan atau berdirikan pasien",
-   "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "berbahaya",
    "alasan": "Pada syok anafilaksis posisi tegak dapat memicu henti jantung; berbaringkan dan angkat tungkai (slide).",
-   "respons": "Pasien makin lemas, hampir pingsan."
+   "respons": "Pasien makin lemas, hampir pingsan.",
+   "grup": "prosedur",
+   "tipe": "kontraindikasi"
   },
   {
    "id": "steroidsaja",
    "label": "Steroid saja",
    "aksi": "Berikan steroid tanpa epinefrin",
    "nama": "Kortikosteroid saja tanpa epinefrin",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "salah",
    "alasan": "Steroid bekerja lambat dan bukan lini pertama; epinefrin IM adalah lini pertama (slide).",
-   "respons": "Tidak ada perubahan."
+   "respons": "Tidak ada perubahan.",
+   "grup": "obat",
+   "tipe": "usang"
   },
   {
    "id": "amox",
    "label": "Amoksisilin",
    "aksi": "Berikan amoksisilin",
    "nama": "Amoksisilin oral",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "salah",
    "alasan": "Tidak ada infeksi; antibiotik justru dapat menjadi pencetus alergi.",
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "grup": "obat",
+   "tipe": "berlebihan"
   },
   {
    "id": "salbu",
    "label": "Salbutamol",
    "aksi": "Berikan salbutamol nebulisasi",
    "nama": "Salbutamol nebulisasi",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "netral",
    "alasan": "Diberikan bila ada bronkospasme; pasien ini tidak mengi.",
-   "respons": "Tidak ada perubahan."
+   "respons": "Tidak ada perubahan.",
+   "grup": "obat",
+   "tipe": "berlebihan"
   },
   {
    "id": "dopamin",
    "label": "Dopamin",
    "aksi": "Mulai dopamin drip",
    "nama": "Dopamin drip",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "netral",
    "alasan": "Hanya bila hipotensi menetap setelah epinefrin dan cairan (slide).",
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "grup": "obat",
+   "tipe": "waktu"
   },
   {
    "id": "ranitidin",
    "label": "Ranitidin",
    "aksi": "Berikan ranitidin",
    "nama": "Ranitidin",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "netral",
    "alasan": "Untuk gejala gastrointestinal; pasien ini tidak muntah atau nyeri perut.",
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "grup": "obat",
+   "tipe": "berlebihan"
+  },
+  {
+   "id": "monitor",
+   "label": "Pantau klinis",
+   "aksi": "Pantau TTV berkala",
+   "nama": "Monitor TTV dan klinis berkala",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Evaluasi dan monitor klinis setelah terapi awal (slide).",
+   "dosisOpsi": [],
+   "respons": "TTV dicatat tiap 15 menit.",
+   "segmen": [
+    "emergensi/c4"
+   ]
+  },
+  {
+   "id": "autoinj",
+   "label": "Auto-injector",
+   "aksi": "Resepkan auto-injector",
+   "nama": "Resepkan epinefrin auto-injector sebelum pulang",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Sebelum pulang nilai risiko berulang; bila berisiko, resepkan epinefrin auto-injector (slide).",
+   "dosisOpsi": [],
+   "waktu": {
+    "setelah": [
+     "epi"
+    ],
+    "alasan": "Auto-injector disiapkan untuk pulang; di IGD epinefrin IM diberikan dulu."
+   },
+   "respons": "Resep dibuat; ibu diajari cara pakai.",
+   "segmen": [
+    "lengkap/c5"
+   ]
+  },
+  {
+   "id": "loratadin",
+   "label": "Antihistamin oral",
+   "aksi": "Berikan loratadin oral",
+   "nama": "Loratadin 10 mg per oral",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Antihistamin oral bekerja lambat dan tidak mengatasi syok; pilihan slide difenhidramin IM/IV setelah epinefrin.",
+   "dosisOpsi": [],
+   "respons": "Ditelan dengan susah payah; tidak ada perubahan."
+  },
+  {
+   "id": "muntah",
+   "label": "Rangsang muntah",
+   "aksi": "Rangsang muntah",
+   "nama": "Rangsang muntah untuk mengeluarkan udang",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Alergen sudah terserap; memuntahkan tidak menghentikan reaksi dan berisiko aspirasi pada bibir/lidah yang bengkak.",
+   "dosisOpsi": [],
+   "respons": "Anak tersedak dan makin gelisah."
+  },
+  {
+   "id": "intubasi",
+   "label": "Intubasi",
+   "aksi": "Intubasi sekarang",
+   "nama": "Intubasi endotrakeal segera",
+   "grup": "oksigen",
+   "nilai": "salah",
+   "tipe": "berlebihan",
+   "alasan": "Jalan napas bebas, suara tidak serak, tanpa stridor; intubasi tanpa indikasi berisiko. Siapkan bila muncul tanda obstruksi.",
+   "dosisOpsi": [],
+   "respons": "Persiapan intubasi memakan waktu; terapi lain tertunda."
+  },
+  {
+   "id": "rujukdulu",
+   "label": "Rujuk segera",
+   "aksi": "Rujuk sekarang",
+   "nama": "Rujuk ke RS sebelum epinefrin dan cairan",
+   "grup": "rujukan",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "Anafilaksis ditangani di tempat lebih dulu: epinefrin IM dan cairan, baru rujuk bila perlu setelah stabil.",
+   "dosisOpsi": [],
+   "respons": "Ambulans dipanggil; anak makin pucat selama menunggu."
   }
  ],
  "status": [
@@ -624,13 +740,61 @@
    "Anaphylactic shock"
   ],
   "dd": [
-   "Urtikaria akut dengan angioedema",
-   "Asma eksaserbasi akut"
+   {
+    "teks": "Urtikaria akut dengan angioedema",
+    "alasan": "Selain kulit ada gangguan sirkulasi (akral dingin, CRT 3 detik, mottling) dan napas cepat: sudah anafilaksis."
+   },
+   {
+    "teks": "Asma eksaserbasi akut",
+    "alasan": "Tidak ada mengi; ada urtikaria luas dan angioedema setelah makan udang."
+   }
   ],
   "pengecoh": [
-   "Sindrom nefrotik",
-   "Keracunan makanan",
-   "Gagal jantung akut"
+   {
+    "teks": "Anafilaksis tanpa syok",
+    "jenis": "derajat",
+    "alasan": "Ada gangguan sirkulasi: nadi lemah 120, akral dingin, CRT 3 detik, mottling."
+   },
+   {
+    "teks": "Urtikaria akut",
+    "jenis": "derajat",
+    "alasan": "Bukan kulit saja: ada takipnea, retraksi, dan gangguan perfusi."
+   },
+   {
+    "teks": "Angioedema herediter",
+    "jenis": "lookalike",
+    "alasan": "Angioedema herediter tanpa urtikaria dan tidak dipicu makanan; di sini urtikaria luas menit setelah udang."
+   },
+   {
+    "teks": "Reaksi vasovagal",
+    "jenis": "lookalike",
+    "alasan": "Vasovagal disertai bradikardia tanpa urtikaria; di sini takikardia 120 dengan urtikaria dan angioedema."
+   },
+   {
+    "teks": "Syok septik",
+    "jenis": "lookalike",
+    "alasan": "Tidak demam, onset menit setelah paparan udang, ada urtikaria."
+   },
+   {
+    "teks": "Keracunan makanan",
+    "jenis": "lookalike",
+    "alasan": "Keracunan didominasi muntah-diare; di sini urtikaria, angioedema, dan syok dalam menit."
+   },
+   {
+    "teks": "Sindrom nefrotik",
+    "jenis": "lookalike",
+    "alasan": "Bengkak kelopak mendadak bersama urtikaria; tidak ada edema pitting tungkai dan protein urin negatif."
+   },
+   {
+    "teks": "Edema laring",
+    "jenis": "komplikasi",
+    "alasan": "Suara tidak serak dan tidak ada stridor: belum ada obstruksi jalan napas atas."
+   },
+   {
+    "teks": "Reaksi anafilaksis bifasik",
+    "jenis": "komplikasi",
+    "alasan": "Ini reaksi fase awal; bifasik adalah kekambuhan jam kemudian (alasan observasi)."
+   }
   ],
   "segmen": [
    "diagnosis/c1",
@@ -675,12 +839,23 @@
   {
    "id": "e5",
    "teks": "Alergi akan hilang sendiri, boleh makan udang lagi minggu depan",
-   "kunci": false
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Alergi makanan laut biasanya menetap; paparan ulang bisa memicu anafilaksis lebih berat."
   },
   {
    "id": "e6",
    "teks": "Bila bengkak lagi cukup diolesi minyak kayu putih",
-   "kunci": false
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Minyak kayu putih tidak menghentikan reaksi alergi; bengkak bibir/lidah atau sesak harus segera ke IGD."
+  },
+  {
+   "id": "e7",
+   "teks": "Bila sesak muncul lagi cukup minum antihistamin di rumah",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Sesak atau pusing adalah tanda anafilaksis: pakai epinefrin auto-injector dan segera ke IGD."
   }
  ],
  "disposisi": {
@@ -688,21 +863,39 @@
   "alasanOpsi": [
    {
     "teks": "Observasi 12–24 jam karena ada gangguan sirkulasi (risiko reaksi bifasik)",
-    "benar": true
+    "benar": true,
+    "jenis": "tepat"
    },
    {
     "teks": "Pulang setelah bengkak berkurang",
-    "benar": false
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Gangguan sirkulasi butuh observasi 12–24 jam (slide); reaksi bifasik bisa muncul jam kemudian."
    },
    {
     "teks": "Observasi 1 jam lalu pulang",
-    "benar": false
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Terlalu singkat; minimal 4 jam bila hanya urtikaria, 12–24 jam bila gangguan sirkulasi (slide)."
    },
    {
     "teks": "Rujuk segera untuk skin prick test",
-    "benar": false
+    "benar": false,
+    "jenis": "lain",
+    "alasan": "Tes kulit bukan tindakan darurat dan dilakukan setelah pulih; prioritas sekarang stabilisasi dan observasi."
+   },
+   {
+    "teks": "Rawat di ICU dengan ventilator",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Jalan napas bebas dan respons terhadap epinefrin; tidak perlu ventilator."
    }
-  ]
+  ],
+  "penjelasan": {
+   "pulang": "Syok anafilaksis tidak boleh langsung pulang: risiko reaksi bifasik, observasi 12–24 jam.",
+   "kontrol": "Rawat jalan terlalu ringan untuk syok anafilaksis yang baru ditangani.",
+   "rujuk": "Puskesmas 24 jam mampu menangani dan mengobservasi; rujuk hanya bila tidak respons. Tes alergi menyusul setelah pulih."
+  }
  },
  "targetWaktu": [
   {

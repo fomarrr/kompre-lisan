@@ -1,0 +1,709 @@
+{
+ "id": "k12",
+ "setting": "puskesmas",
+ "akut": false,
+ "keterangan": "Poli umum puskesmas; DPL dengan hitung jenis tersedia; IgE, foto sinus, nasoendoskopi, dan audiometri harus dirujuk.",
+ "identitas": "An. D, 8 tahun (diantar ibu)",
+ "keluhan": "Bersin-bersin dan hidung mampet sejak 1 tahun",
+ "pembuka": "(Ibu) Dok, anak saya bersin-bersin dan hidungnya mampet terus sudah setahun. Gurunya bilang dia sering tidak dengar kalau dipanggil.",
+ "vitalAwal": {
+  "td": "100/65",
+  "nadi": 88,
+  "napas": 20,
+  "suhu": 36.7,
+  "spo2": 99
+ },
+ "anamnesis": [
+  {
+   "id": "a-bersin",
+   "label": "Pola bersin",
+   "aksi": "Tanyakan pola bersin",
+   "grup": "Gejala hidung",
+   "tanya": "Bersinnya kapan saja? Berapa hari dalam seminggu? Ingusnya seperti apa?",
+   "jawab": "Tiap pagi bangun tidur dan malam, hampir setiap hari. Ingusnya encer bening.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-gatal",
+   "label": "Gatal, mata",
+   "aksi": "Tanyakan gatal dan mata",
+   "grup": "Gejala hidung",
+   "tanya": "Hidung atau mata gatal? Mata merah dan berair?",
+   "jawab": "Sering gosok-gosok hidung, matanya juga gatal dan berair.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-pencetus",
+   "label": "Pencetus",
+   "aksi": "Tanyakan pencetus",
+   "grup": "Gejala hidung",
+   "tanya": "Kambuh kalau kena apa? Kamarnya seperti apa?",
+   "jawab": "Kalau kena debu. Tidur pakai AC, kamarnya banyak mainan boneka dan tumpukan komik.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-atopi",
+   "label": "Atopi",
+   "aksi": "Tanyakan riwayat alergi",
+   "grup": "Riwayat",
+   "tanya": "Ada riwayat alergi, eksim, atau asma? Keluarga ada alergi?",
+   "jawab": "Waktu bayi eksim. Bapaknya juga sering bersin-bersin.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-obat",
+   "label": "Obat",
+   "aksi": "Tanyakan obat yang dipakai",
+   "grup": "Riwayat",
+   "tanya": "Sudah minum atau semprot obat apa?",
+   "jawab": "Kadang obat flu dari warung, membaik sebentar lalu kambuh.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-gangguan",
+   "label": "Gangguan aktivitas",
+   "aksi": "Tanyakan gangguan tidur dan sekolah",
+   "grup": "Dampak",
+   "tanya": "Tidurnya terganggu? Sekolah dan main terganggu?",
+   "jawab": "Tidur mengorok dan napas lewat mulut, sering terbangun. Nilai sekolah turun.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-dengar",
+   "label": "Pendengaran",
+   "aksi": "Tanyakan pendengaran",
+   "grup": "Telinga",
+   "tanya": "Pendengarannya bagaimana? Telinga sakit atau keluar cairan?",
+   "jawab": "Nonton TV suaranya harus keras. Telinga tidak sakit, tidak keluar cairan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-sinus",
+   "label": "Gejala sinus",
+   "aksi": "Tanyakan nyeri wajah dan penciuman",
+   "grup": "Sinus",
+   "tanya": "Ada nyeri di pipi atau dahi? Ingus kental kuning-hijau? Penciuman berkurang?",
+   "jawab": "Tidak ada nyeri wajah. Ingus tidak pernah kental. Penciuman baik.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-bakteri",
+   "label": "Demam",
+   "aksi": "Tanyakan demam",
+   "grup": "Sinus",
+   "tanya": "Pernah demam tinggi, atau sudah membaik lalu memburuk lagi?",
+   "jawab": "Tidak pernah demam.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-ttv",
+   "label": "Tanda vital",
+   "aksi": "Ukur tanda vital dan BB",
+   "grup": "Umum",
+   "nama": "Tanda vital dan antropometri",
+   "temuan": "Nadi 88, napas 20, suhu 36,7 °C. BB 25 kg, TB 125 cm.",
+   "kunci": false
+  },
+  {
+   "id": "f-wajah",
+   "label": "Wajah",
+   "aksi": "Inspeksi wajah",
+   "grup": "Wajah",
+   "nama": "Inspeksi wajah",
+   "temuan": "Allergic shiner, allergic salute, allergic crease di dorsum nasi; bernapas lewat mulut (adenoid face).",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-rinoskopi",
+   "label": "Rinoskopi anterior",
+   "aksi": "Lakukan rinoskopi anterior",
+   "grup": "Hidung",
+   "nama": "Rinoskopi anterior",
+   "temuan": "Mukosa konka edema, basah, pucat livide; sekret serosa; tidak ada pus di meatus medius; septum lurus, tidak ada polip.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1",
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-mulut",
+   "label": "Rongga mulut",
+   "aksi": "Periksa rongga mulut",
+   "grup": "Mulut",
+   "nama": "Rongga mulut dan orofaring",
+   "temuan": "Palatum tinggi; dinding faring belakang tanpa post nasal drip purulen; tonsil T1-T1.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1",
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-sinus",
+   "label": "Nyeri sinus",
+   "aksi": "Tekan sinus",
+   "grup": "Sinus",
+   "nama": "Nyeri tekan sinus",
+   "temuan": "Tidak ada nyeri tekan atau bengkak di pipi dan dahi.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-otoskopi",
+   "label": "Otoskopi",
+   "aksi": "Lakukan otoskopi",
+   "grup": "Telinga",
+   "nama": "Otoskopi",
+   "temuan": "Membran timpani kedua telinga suram, retraksi, tampak gambaran cairan di belakang membran; tidak hiperemis, tidak perforasi.",
+   "kunci": true
+  },
+  {
+   "id": "f-garpu",
+   "label": "Garpu tala",
+   "aksi": "Tes garpu tala",
+   "grup": "Telinga",
+   "nama": "Tes Rinne dan Weber",
+   "temuan": "Rinne negatif bilateral, Weber tidak ada lateralisasi: tuli konduktif bilateral.",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Mendukung otitis media efusi; boleh tetapi tidak dinilai."
+  }
+ ],
+ "pp": [
+  {
+   "id": "eos",
+   "label": "Eosinofil",
+   "aksi": "Pesan hitung jenis",
+   "grup": "Lab",
+   "tes": "Darah perifer lengkap dengan hitung jenis",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Leukosit 7.800; eosinofil 9% (meningkat)",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "ige",
+   "label": "IgE total",
+   "aksi": "Pesan IgE total",
+   "grup": "Lab",
+   "tes": "IgE total serum",
+   "tersedia": false,
+   "waktuMenit": 1440,
+   "hasil": "IgE total 420 IU/mL (meningkat)",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "waters",
+   "label": "Foto sinus",
+   "aksi": "Pesan foto Waters",
+   "grup": "Pencitraan",
+   "tes": "Foto sinus Waters, PA, lateral",
+   "tersedia": false,
+   "waktuMenit": 1440,
+   "hasil": "Sinus paranasal tidak tampak perselubungan atau air fluid level. Lateral: bayangan adenoid membesar menyempitkan jalan napas nasofaring.",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  {
+   "id": "ctsinus",
+   "label": "CT sinus",
+   "aksi": "Pesan CT sinus",
+   "grup": "Pencitraan",
+   "tes": "CT scan sinus paranasal",
+   "tersedia": false,
+   "waktuMenit": 1440,
+   "hasil": "Tidak tersedia.",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Tidak ada gejala rinosinusitis; CT bukan langkah awal."
+  },
+  {
+   "id": "skin",
+   "label": "Tes cukit kulit",
+   "aksi": "Pesan tes cukit kulit",
+   "grup": "Lab",
+   "tes": "Skin prick test",
+   "tersedia": false,
+   "waktuMenit": 1440,
+   "hasil": "Positif tungau debu rumah.",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Mendukung, dilakukan di layanan rujukan; tidak dinilai."
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "hindari",
+   "label": "Hindari alergen",
+   "aksi": "Edukasi hindari alergen",
+   "nama": "Avoidance dan eliminasi alergen",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Prinsip rinitis alergi: avoidance, eliminasi alergen (slide).",
+   "dosisOpsi": [],
+   "respons": "Ibu mengerti cara membersihkan kamar.",
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  },
+  {
+   "id": "setirizin",
+   "label": "Setirizin",
+   "aksi": "Berikan setirizin",
+   "nama": "Setirizin oral",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Antihistamin H1: setirizin 1 x 10 mg (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "setirizin 1 x 10 mg",
+     "benar": true,
+     "label": "1 x 10 mg"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "3 x 10 mg",
+     "alasan": "Tiga kali lipat dosis harian; mengantuk.",
+     "jebakan": "harian-perkali"
+    }
+   ],
+   "respons": "Resep diberikan.",
+   "segmen": [
+    "tatalaksana/c1",
+    "tatalaksana/c6"
+   ]
+  },
+  {
+   "id": "mometason",
+   "label": "Steroid semprot",
+   "aksi": "Berikan steroid semprot hidung",
+   "nama": "Mometason furoat semprot hidung",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Kortikosteroid intranasal untuk sumbatan persisten (slide: Nasonex 1 x 2 puff).",
+   "dosisOpsi": [
+    {
+     "teks": "Nasonex 1 x 2 puff",
+     "benar": true,
+     "label": "1 x 2 puff tiap lubang"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "2 puff tiap 2 jam",
+     "alasan": "Dua puff tiap 2 jam jauh melebihi dosis.",
+     "jebakan": "frekuensi"
+    }
+   ],
+   "respons": "Diajari cara semprot.",
+   "segmen": [
+    "tatalaksana/c7"
+   ]
+  },
+  {
+   "id": "cuci",
+   "label": "Cuci hidung",
+   "aksi": "Ajarkan cuci hidung",
+   "nama": "Cuci hidung NaCl 0,9%",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Cuci hidung NaCl 0,9% (slide).",
+   "dosisOpsi": [],
+   "respons": "Ibu mencoba dengan spuit.",
+   "segmen": [
+    "tatalaksana/c3"
+   ]
+  },
+  {
+   "id": "rujuk",
+   "label": "Rujuk THT",
+   "aksi": "Rujuk ke THT",
+   "nama": "Rujuk ke THT untuk evaluasi adenoid dan telinga",
+   "grup": "rujukan",
+   "nilai": "benar",
+   "alasan": "Hipertrofi adenoid dan otitis media dengan gangguan dengar perlu evaluasi THT (nasoendoskopi, timpanometri).",
+   "dosisOpsi": [],
+   "respons": "Surat rujukan dibuat."
+  },
+  {
+   "id": "kontrol",
+   "label": "Kontrol",
+   "aksi": "Jadwalkan kontrol",
+   "nama": "Kontrol 2 minggu untuk respons terapi",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Evaluasi respons antihistamin dan steroid semprot.",
+   "dosisOpsi": [],
+   "respons": "Jadwal dicatat."
+  },
+  {
+   "id": "pseudo",
+   "label": "Pseudoefedrin",
+   "aksi": "Berikan pseudoefedrin",
+   "nama": "Pseudoefedrin 3 x 120 mg",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Dosis dewasa pada anak 8 tahun: takikardia, hipertensi, gelisah, insomnia.",
+   "dosisOpsi": [],
+   "respons": "Anak berdebar dan tidak bisa tidur."
+  },
+  {
+   "id": "depo",
+   "label": "Steroid injeksi",
+   "aksi": "Suntik steroid depot",
+   "nama": "Triamsinolon injeksi IM tiap bulan",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Steroid sistemik berulang pada anak menghambat pertumbuhan dan menekan adrenal.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "oksimetazolin",
+   "label": "Tetes dekongestan",
+   "aksi": "Berikan oksimetazolin rutin",
+   "nama": "Oksimetazolin tetes hidung tiap hari selama 1 bulan",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Dekongestan topikal hanya < 10 hari (slide); lebih lama menimbulkan rinitis medikamentosa.",
+   "dosisOpsi": [],
+   "respons": "Hidung makin mampet setelah 2 minggu."
+  },
+  {
+   "id": "ctm",
+   "label": "CTM",
+   "aksi": "Berikan CTM",
+   "nama": "CTM 3 x 4 mg",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Antihistamin generasi 1 menyebabkan kantuk dan mengganggu belajar; setirizin dipilih.",
+   "dosisOpsi": [],
+   "respons": "Anak mengantuk di sekolah."
+  },
+  {
+   "id": "amoksiklav",
+   "label": "Amoksiklav",
+   "aksi": "Berikan amoksiklav",
+   "nama": "Amoksisilin-klavulanat 10–14 hari",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "berlebihan",
+   "alasan": "Tidak ada tanda rinosinusitis bakterial (demam, nyeri wajah, sekret purulen).",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "prednison",
+   "label": "Prednison oral",
+   "aksi": "Berikan prednison",
+   "nama": "Prednison oral 1 bulan",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "kontraindikasi",
+   "alasan": "Steroid oral jangka panjang tidak untuk rinitis alergi anak; steroid intranasal cukup.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "adenoidektomi",
+   "label": "Adenoidektomi",
+   "aksi": "Jadwalkan adenoidektomi",
+   "nama": "Langsung adenoidektomi tanpa terapi medis",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "Operasi setelah evaluasi THT dan terapi medis; bukan langkah pertama di puskesmas.",
+   "dosisOpsi": [],
+   "respons": "Tidak dilakukan."
+  },
+  {
+   "id": "imuno",
+   "label": "Imunoterapi",
+   "aksi": "Mulai imunoterapi",
+   "nama": "Imunoterapi alergen subkutan",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Untuk yang gagal terapi medis dan avoidance; dilakukan spesialis.",
+   "dosisOpsi": [],
+   "respons": "Tidak tersedia."
+  },
+  {
+   "id": "bulu",
+   "label": "Hindari susu",
+   "aksi": "Pantang susu dan telur",
+   "nama": "Pantang susu, telur, ikan untuk alergi hidung",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Pencetus inhalan (tungau debu); pantang makanan tidak bermanfaat dan mengganggu gizi.",
+   "dosisOpsi": [],
+   "respons": "Ibu bingung menyiapkan makanan."
+  },
+  {
+   "id": "o2",
+   "label": "Oksigen",
+   "aksi": "Berikan oksigen",
+   "nama": "Oksigen nasal kanul",
+   "grup": "oksigen",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "SpO2 99% tanpa sesak.",
+   "dosisOpsi": [],
+   "respons": "Dipasang."
+  },
+  {
+   "id": "tetesTelinga",
+   "label": "Tetes telinga",
+   "aksi": "Berikan tetes telinga antibiotik",
+   "nama": "Ofloksasin tetes telinga",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Membran timpani utuh tanpa otore; tetes telinga tidak menembus ke telinga tengah.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  }
+ ],
+ "diagnosis": {
+  "kerja": "Rhinitis alergi persisten sedang-berat dengan hipertrofi adenoid dan otitis media efusi",
+  "sinonim": [
+   "Rhinitis alergi",
+   "Rinitis alergi kronik",
+   "Rhinitis alergi kronik dengan hipertrofi adenoid",
+   "Rinitis alergi dengan hipertrofi adenoid dan otitis media",
+   "Allergic rhinitis"
+  ],
+  "dd": [
+   {
+    "teks": "Rhinosinusitis",
+    "alasan": "Tanpa nyeri wajah, sekret purulen, atau gangguan penghidu; foto sinus bersih."
+   }
+  ],
+  "pengecoh": [
+   {
+    "teks": "Rhinitis vasomotor",
+    "jenis": "lookalike",
+    "alasan": "Ada tanda atopi (shiner, eksim, riwayat keluarga) dan eosinofil meningkat."
+   },
+   {
+    "teks": "Common cold",
+    "jenis": "lookalike",
+    "alasan": "Keluhan sudah 1 tahun berulang, bukan infeksi virus akut."
+   },
+   {
+    "teks": "Polip nasi",
+    "jenis": "lookalike",
+    "alasan": "Rinoskopi tanpa polip."
+   },
+   {
+    "teks": "Deviasi septum",
+    "jenis": "lookalike",
+    "alasan": "Septum lurus."
+   },
+   {
+    "teks": "Benda asing hidung",
+    "jenis": "lookalike",
+    "alasan": "Bilateral, sekret serosa tidak berbau."
+   },
+   {
+    "teks": "Rhinosinusitis bakterial akut",
+    "jenis": "derajat",
+    "alasan": "Tanpa demam, nyeri wajah unilateral, atau sekret purulen."
+   },
+   {
+    "teks": "Otitis media akut",
+    "jenis": "derajat",
+    "alasan": "Telinga tidak nyeri, tidak demam, membran timpani tidak hiperemis."
+   },
+   {
+    "teks": "Otitis media supuratif kronik",
+    "jenis": "komplikasi",
+    "alasan": "Membran timpani utuh tanpa otore."
+   },
+   {
+    "teks": "Asma",
+    "jenis": "komplikasi",
+    "alasan": "Tanpa riwayat mengi atau sesak; belum terbukti."
+   },
+   {
+    "teks": "Rhinitis medikamentosa",
+    "jenis": "lain",
+    "alasan": "Hanya kadang memakai obat flu, bukan dekongestan topikal jangka panjang."
+   }
+  ],
+  "klasifikasi": {
+   "tanya": "Klasifikasi rinitis alergi (ARIA)?",
+   "opsi": [
+    {
+     "teks": "Intermiten ringan",
+     "benar": false,
+     "alasan": "Gejala hampir setiap hari selama 1 tahun dan mengganggu tidur serta sekolah."
+    },
+    {
+     "teks": "Intermiten sedang-berat",
+     "benar": false,
+     "alasan": "Gejala > 4 hari/minggu dan > 4 minggu: persisten."
+    },
+    {
+     "teks": "Persisten ringan",
+     "benar": false,
+     "alasan": "Tidur terganggu dan nilai sekolah turun: sedang-berat."
+    },
+    {
+     "teks": "Persisten sedang-berat",
+     "benar": true
+    }
+   ]
+  },
+  "segmen": [
+   "diagnosis/c1",
+   "diagnosis/c2",
+   "diagnosis/c3"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "Hindari pencetus: debu, mainan berbulu, buku berdebu; atur suhu AC dan bersihkan filter",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Cara pakai obat semprot hidung dan cuci hidung",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e3",
+   "teks": "Kontrol, terutama untuk pendengaran",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "e4",
+   "teks": "Alergi akan sembuh total kalau minum obat sebulan",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Rinitis alergi kronik; dikendalikan dengan avoidance dan obat, bisa kambuh."
+  },
+  {
+   "id": "e5",
+   "teks": "Semprot hidung steroid membuat anak kecanduan, pakai seperlunya saja",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Steroid intranasal aman dan perlu dipakai teratur."
+  },
+  {
+   "id": "e6",
+   "teks": "Anak tidak boleh minum es dan makan gorengan agar tidak bersin",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Pencetusnya tungau debu, bukan es atau gorengan."
+  },
+  {
+   "id": "e7",
+   "teks": "Anak harus berhenti sekolah sampai sembuh",
+   "kunci": false,
+   "jenis": "berlebihan",
+   "alasan": "Tetap sekolah; beri tahu guru soal pendengaran dan posisi duduk."
+  }
+ ],
+ "disposisi": {
+  "benar": "rujuk",
+  "alasanOpsi": [
+   {
+    "teks": "Mulai terapi rinitis alergi dan rujuk THT untuk evaluasi adenoid dan otitis media efusi",
+    "benar": true,
+    "jenis": "tepat"
+   },
+   {
+    "teks": "Pulang dengan obat flu warung",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Rinitis alergi persisten perlu avoidance dan antihistamin/steroid semprot."
+   },
+   {
+    "teks": "Kontrol rutin tanpa evaluasi telinga",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Gangguan dengar dan adenoid butuh evaluasi THT."
+   },
+   {
+    "teks": "Rawat inap untuk operasi adenoid segera",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Tidak gawat; operasi diputuskan THT setelah evaluasi."
+   },
+   {
+    "teks": "Rujuk ke dokter spesialis anak untuk asma",
+    "benar": false,
+    "jenis": "lain",
+    "alasan": "Tidak ada bukti asma; masalah di hidung, adenoid, telinga."
+   }
+  ],
+  "penjelasan": {
+   "pulang": "Gejala persisten dengan gangguan dengar dan tidur tidak boleh hanya dipulangkan.",
+   "kontrol": "Rinitis alergi bisa dikelola, tetapi hipertrofi adenoid dan otitis media efusi dengan gangguan dengar perlu evaluasi THT.",
+   "rawat": "Tidak ada kegawatan."
+  }
+ },
+ "catatan": [
+  "Sebagian dosis slide adalah dosis dewasa (pseudoefedrin 3 x 120 mg); pada anak 8 tahun dinilai berbahaya."
+ ]
+}

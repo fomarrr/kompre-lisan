@@ -1,0 +1,613 @@
+{
+ "id": "k29",
+ "setting": "poli",
+ "akut": false,
+ "keterangan": "Klinik perusahaan; kartu Snellen, tonometer Schiotz, lampu senter dengan lup, fluorescein, kertas Schirmer, dan fenilefrin 10% tersedia; swab dikirim ke lab rujukan.",
+ "identitas": "Tn. A, 29 tahun, juru las",
+ "keluhan": "Mata merah sejak 2 bulan",
+ "pembuka": "Dok, dua mata saya merah sudah 2 bulan, perih dan agak gatal. Pas libur biasanya membaik.",
+ "vitalAwal": {
+  "td": "120/80",
+  "nadi": 76,
+  "napas": 16,
+  "suhu": 36.6,
+  "spo2": 99
+ },
+ "anamnesis": [
+  {
+   "id": "a-merah",
+   "label": "Mata merah",
+   "aksi": "Tanyakan karakteristik mata merah",
+   "grup": "Keluhan utama",
+   "tanya": "Merahnya satu atau dua mata? Merata atau di satu titik? Gatal atau perih yang dominan? Ada kotoran, silau, penglihatan turun?",
+   "jawab": "Dua mata, merah merata. Perih lebih dominan, gatal sedikit. Kotoran mata sedikit bening. Tidak silau, penglihatan tidak turun.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-waktu",
+   "label": "Pola waktu",
+   "aksi": "Tanyakan pola waktu",
+   "grup": "Keluhan utama",
+   "tanya": "Kapan memburuk dan membaik?",
+   "jawab": "Memburuk saat kerja, membaik saat libur.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-kerja",
+   "label": "Pajanan kerja",
+   "aksi": "Tanyakan pekerjaan dan APD",
+   "grup": "Pajanan",
+   "tanya": "Kerja di bagian apa? Pakai kacamata pelindung? Kontak bahan kimia atau asap?",
+   "jawab": "Bagian las. Kacamata las jarang dipakai karena panas. Sering kena asap timah, bahan kimia, dan cairan pembersih logam.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1",
+    "anamnesis/c4"
+   ]
+  },
+  {
+   "id": "a-demam",
+   "label": "Demam",
+   "aksi": "Tanyakan demam dan ISPA",
+   "grup": "Penyingkir",
+   "tanya": "Ada demam, batuk pilek, atau teman kerja yang matanya merah?",
+   "jawab": "Tidak demam. Teman tidak ada yang sakit mata.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-risiko",
+   "label": "Faktor risiko",
+   "aksi": "Tanyakan lensa kontak, obat, trauma",
+   "grup": "Faktor risiko",
+   "tanya": "Pakai lensa kontak? Pakai obat tetes atau pengencer darah? Pernah kemasukan benda atau kena cairan kimia langsung? Merokok?",
+   "jawab": "Tidak pakai lensa kontak. Pernah beli tetes mata warung, tidak membaik. Tidak pernah kemasukan serpihan. Merokok setengah bungkus.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-rpd",
+   "label": "RPD, RPK",
+   "aksi": "Tanyakan riwayat penyakit",
+   "grup": "Riwayat",
+   "tanya": "Pernah sakit mata berulang? Alergi, eksim, darah tinggi? Keluarga ada alergi?",
+   "jawab": "Tidak pernah. Tidak ada alergi atau darah tinggi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-sosial",
+   "label": "Sosial",
+   "aksi": "Tanyakan sosial",
+   "grup": "Sosial",
+   "tanya": "Sudah menikah? Pakai BPJS? Lingkungan rumah?",
+   "jawab": "Menikah, satu anak. BPJS dari perusahaan. Rumah tidak berdebu.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-td",
+   "label": "Tekanan darah",
+   "aksi": "Ukur tekanan darah",
+   "grup": "Umum",
+   "nama": "Tekanan darah",
+   "temuan": "TD 120/80 mmHg.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-visus",
+   "label": "Visus, TIO, gerak",
+   "aksi": "Periksa visus, TIO, lapang pandang, gerak bola mata",
+   "grup": "Fungsi visual",
+   "nama": "Visus, TIO, lapang pandang, kedudukan, gerak bola mata",
+   "temuan": "Visus 6/6 kedua mata; TIO normal palpasi; lapang pandang konfrontasi normal; Hirschberg ortoforia; gerak bola mata normal.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-palpebra",
+   "label": "Palpebra",
+   "aksi": "Periksa palpebra",
+   "grup": "Segmen anterior",
+   "nama": "Palpebra",
+   "temuan": "Edema ringan, tidak ada entropion atau trikiasis.",
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  {
+   "id": "f-konj",
+   "label": "Konjungtiva",
+   "aksi": "Periksa konjungtiva dan eversi",
+   "grup": "Segmen anterior",
+   "nama": "Konjungtiva (inspeksi dan eversi)",
+   "temuan": "Injeksi konjungtiva difus bilateral, papil halus di tarsal, tidak ada folikel atau pseudomembran, sekret serosa sedikit.",
+   "kunci": true,
+   "segmen": [
+    "pf/c4"
+   ],
+   "gambar": [
+    {
+     "src": "img/k29/p482.jpg"
+    }
+   ]
+  },
+  {
+   "id": "f-anterior",
+   "label": "Kornea, BMD",
+   "aksi": "Periksa kornea, BMD, iris, lensa",
+   "grup": "Segmen anterior",
+   "nama": "Kornea, bilik mata depan, iris/pupil, lensa",
+   "temuan": "Kornea jernih, fluorescein negatif; BMD dalam; pupil bulat, refleks cahaya +; lensa jernih.",
+   "kunci": true,
+   "segmen": [
+    "pf/c5"
+   ]
+  },
+  {
+   "id": "f-kgb",
+   "label": "KGB preaurikular",
+   "aksi": "Palpasi KGB preaurikular",
+   "grup": "Kepala-leher",
+   "nama": "KGB preaurikular",
+   "temuan": "Tidak membesar.",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Membantu menyingkirkan konjungtivitis viral; tidak dinilai."
+  }
+ ],
+ "pp": [
+  {
+   "id": "swab",
+   "label": "Swab konjungtiva",
+   "aksi": "Pesan swab konjungtiva",
+   "grup": "Lab",
+   "tes": "Swab dan Gram konjungtiva",
+   "tersedia": false,
+   "waktuMenit": 1440,
+   "hasil": "Tidak ditemukan bakteri; sel radang sedikit.",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "schirmer",
+   "label": "Schirmer, TBUT",
+   "aksi": "Lakukan Schirmer dan TBUT",
+   "grup": "Lab",
+   "tes": "Schirmer I dan TBUT",
+   "tersedia": true,
+   "waktuMenit": 15,
+   "hasil": "Schirmer I 14 mm/5 menit; TBUT 11 detik (normal).",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  {
+   "id": "rose",
+   "label": "Rose bengal",
+   "aksi": "Pewarnaan rose bengal",
+   "grup": "Lab",
+   "tes": "Rose bengal",
+   "tersedia": true,
+   "waktuMenit": 10,
+   "hasil": "Negatif.",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "fenil",
+   "label": "Tes fenilefrin",
+   "aksi": "Tetes fenilefrin 10%",
+   "grup": "Lab",
+   "tes": "Tes fenilefrin 10%",
+   "tersedia": true,
+   "waktuMenit": 15,
+   "hasil": "Injeksi menghilang (pembuluh superfisial).",
+   "kunci": true,
+   "segmen": [
+    "pp/c4"
+   ]
+  },
+  {
+   "id": "usg",
+   "label": "USG mata",
+   "aksi": "Pesan USG mata",
+   "grup": "Pencitraan",
+   "tes": "USG mata",
+   "tersedia": false,
+   "waktuMenit": 1440,
+   "hasil": "Tidak diindikasikan: tanpa nyeri dalam atau tanda skleritis posterior.",
+   "kunci": true,
+   "segmen": [
+    "pp/c5"
+   ]
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "airmata",
+   "label": "Air mata buatan",
+   "aksi": "Berikan air mata buatan",
+   "nama": "Air mata buatan",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Terapi suportif: air mata buatan (slide).",
+   "dosisOpsi": [],
+   "respons": "Diberikan.",
+   "segmen": [
+    "tatalaksana/c6"
+   ]
+  },
+  {
+   "id": "apd",
+   "label": "APD",
+   "aksi": "Wajibkan kacamata pelindung",
+   "nama": "Edukasi dan wajibkan kacamata las/APD",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Pakai APD (slide); pajanan kerja adalah pencetus.",
+   "dosisOpsi": [],
+   "respons": "Pasien setuju memakai kacamata las.",
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "kompres",
+   "label": "Kompres dingin",
+   "aksi": "Ajarkan kompres dingin",
+   "nama": "Kompres dingin",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Kompres dingin pada konjungtivitis non-infeksi (slide: alergi).",
+   "dosisOpsi": [],
+   "respons": "Pasien mengerti.",
+   "segmen": [
+    "tatalaksana/c4"
+   ]
+  },
+  {
+   "id": "k3",
+   "label": "Lapor K3",
+   "aksi": "Koordinasi dengan K3 perusahaan",
+   "nama": "Koordinasi dengan K3: ventilasi bengkel dan APD",
+   "grup": "rujukan",
+   "nilai": "benar",
+   "alasan": "Pajanan kerja: pengendalian di tempat kerja agar tidak berulang.",
+   "dosisOpsi": [],
+   "respons": "Surat ke bagian K3 dibuat."
+  },
+  {
+   "id": "kontrol",
+   "label": "Kontrol",
+   "aksi": "Jadwalkan kontrol",
+   "nama": "Kontrol 1–2 minggu atau bila berulang",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Kontrol bila berulang (slide).",
+   "dosisOpsi": [],
+   "respons": "Jadwal dicatat.",
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "steroid",
+   "label": "Steroid tetes",
+   "aksi": "Berikan steroid tetes jangka panjang",
+   "nama": "Deksametason tetes mata terus-menerus tanpa kontrol",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Steroid tetes lama tanpa pemantauan TIO memicu glaukoma, katarak, dan memperberat infeksi herpes/jamur.",
+   "dosisOpsi": [],
+   "respons": "TIO naik setelah beberapa minggu."
+  },
+  {
+   "id": "ofloks",
+   "label": "Ofloksasin",
+   "aksi": "Berikan ofloksasin tetes",
+   "nama": "Ofloksasin 0,3% 4 x 1 tetes 10 hari",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Untuk konjungtivitis bakteri (slide); sekret serosa, swab tanpa bakteri.",
+   "dosisOpsi": [],
+   "respons": "Tidak membaik."
+  },
+  {
+   "id": "kloram",
+   "label": "Kloramfenikol salep",
+   "aksi": "Berikan kloramfenikol salep",
+   "nama": "Kloramfenikol salep 1% malam",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Antibiotik tanpa bukti infeksi.",
+   "dosisOpsi": [],
+   "respons": "Tidak membaik."
+  },
+  {
+   "id": "asiklovir",
+   "label": "Asiklovir salep",
+   "aksi": "Berikan asiklovir salep",
+   "nama": "Asiklovir salep 3% 5x/hari",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "segolongan",
+   "alasan": "Untuk HSV (slide); tidak ada vesikel atau dendrit kornea.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "cetirizin",
+   "label": "Setirizin",
+   "aksi": "Berikan setirizin",
+   "nama": "Setirizin 10 mg",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Antihistamin bila gatal dominan (slide); pada pasien perih dominan.",
+   "dosisOpsi": [],
+   "respons": "Gatal sedikit berkurang."
+  },
+  {
+   "id": "irigasi",
+   "label": "Irigasi 30 menit",
+   "aksi": "Irigasi mata 30 menit",
+   "nama": "Irigasi NaCl 0,9% 30 menit sampai pH netral",
+   "grup": "prosedur",
+   "nilai": "netral",
+   "tipe": "waktu",
+   "alasan": "Tepat untuk trauma kimia akut; keluhan 2 bulan tanpa percikan kimia langsung.",
+   "dosisOpsi": [],
+   "respons": "Mata terasa sedikit segar."
+  },
+  {
+   "id": "sirih",
+   "label": "Air sirih",
+   "aksi": "Bilas dengan air sirih",
+   "nama": "Bilas mata dengan air rebusan daun sirih",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Tidak steril dan iritatif.",
+   "dosisOpsi": [],
+   "respons": "Mata makin perih."
+  },
+  {
+   "id": "tetesvaso",
+   "label": "Tetes vasokonstriktor",
+   "aksi": "Lanjutkan tetes warung",
+   "nama": "Tetes mata vasokonstriktor (tetrahidrozolin) rutin",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Hanya menyamarkan merah dan menimbulkan rebound bila dipakai lama.",
+   "dosisOpsi": [],
+   "respons": "Merah kembali saat berhenti."
+  },
+  {
+   "id": "rujuk",
+   "label": "Rujuk Sp.M",
+   "aksi": "Rujuk spesialis mata segera",
+   "nama": "Rujuk segera ke spesialis mata",
+   "grup": "rujukan",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Visus normal, tanpa tanda bahaya; SKDI 4A.",
+   "dosisOpsi": [],
+   "respons": "Pasien dirujuk."
+  },
+  {
+   "id": "istirahat",
+   "label": "Cuti 1 bulan",
+   "aksi": "Beri cuti sakit 1 bulan",
+   "nama": "Surat cuti sakit 1 bulan",
+   "grup": "prosedur",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Cukup APD dan pengendalian pajanan; tidak perlu cuti panjang.",
+   "dosisOpsi": [],
+   "respons": "Surat dibuat."
+  },
+  {
+   "id": "o2",
+   "label": "Oksigen",
+   "aksi": "Berikan oksigen",
+   "nama": "Oksigen nasal kanul",
+   "grup": "oksigen",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Tidak ada gangguan napas.",
+   "dosisOpsi": [],
+   "respons": "Dipasang."
+  }
+ ],
+ "diagnosis": {
+  "kerja": "Konjungtivitis non-infeksi (iritan) akibat kerja",
+  "sinonim": [
+   "Konjungtivitis non-infeksi",
+   "Konjungtivitis iritan",
+   "Konjungtivitis toksik akibat pajanan kerja",
+   "Konjungtivitis kronik non-infeksi",
+   "Konjungtivitis ec infeksi dd non-infeksi"
+  ],
+  "dd": [
+   {
+    "teks": "Benda asing konjungtiva/kornea",
+    "alasan": "Bilateral, eversi tanpa benda asing, fluorescein negatif."
+   },
+   {
+    "teks": "Trauma kimia",
+    "alasan": "Tidak ada percikan kimia langsung; keluhan kronik, kornea jernih."
+   }
+  ],
+  "pengecoh": [
+   {
+    "teks": "Konjungtivitis bakteri",
+    "jenis": "lookalike",
+    "alasan": "Sekret serosa bukan mukopurulen, swab tanpa bakteri, kronik dan membaik saat libur."
+   },
+   {
+    "teks": "Konjungtivitis viral",
+    "jenis": "lookalike",
+    "alasan": "Tanpa folikel, KGB preaurikular, atau riwayat kontak."
+   },
+   {
+    "teks": "Konjungtivitis alergi",
+    "jenis": "lookalike",
+    "alasan": "Perih lebih dominan daripada gatal, tanpa atopi; membaik saat lepas pajanan kerja."
+   },
+   {
+    "teks": "Dry eye syndrome",
+    "jenis": "lookalike",
+    "alasan": "Schirmer dan TBUT normal."
+   },
+   {
+    "teks": "Episkleritis",
+    "jenis": "lookalike",
+    "alasan": "Merah difus bilateral, bukan sektoral."
+   },
+   {
+    "teks": "Skleritis",
+    "jenis": "lookalike",
+    "alasan": "Injeksi hilang dengan fenilefrin, tanpa nyeri dalam."
+   },
+   {
+    "teks": "Uveitis anterior",
+    "jenis": "lookalike",
+    "alasan": "Visus normal, tanpa injeksi siliar, pupil normal."
+   },
+   {
+    "teks": "Keratitis",
+    "jenis": "komplikasi",
+    "alasan": "Kornea jernih, fluorescein negatif."
+   },
+   {
+    "teks": "Konjungtivitis gonore",
+    "jenis": "derajat",
+    "alasan": "Tanpa sekret purulen hebat."
+   }
+  ],
+  "segmen": [
+   "diagnosis/c1"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "Jangan mengucek mata, cuci tangan sebelum menyentuh mata",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Kontrol bila berulang",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e3",
+   "teks": "Pakai APD, jangan berbagi handuk",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "e4",
+   "teks": "Mata merah sembuh dengan meneteskan ASI atau air sirih",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Tidak steril dan memperberat iritasi."
+  },
+  {
+   "id": "e5",
+   "teks": "Tetes mata warung boleh dipakai terus karena membuat putih",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Vasokonstriktor hanya menutupi gejala dan menimbulkan rebound."
+  },
+  {
+   "id": "e6",
+   "teks": "Harus berhenti kerja sebagai juru las",
+   "kunci": false,
+   "jenis": "berlebihan",
+   "alasan": "Cukup APD dan pengendalian pajanan."
+  }
+ ],
+ "disposisi": {
+  "benar": "kontrol",
+  "alasanOpsi": [
+   {
+    "teks": "Rawat jalan: air mata buatan, APD, kompres, koordinasi K3; kontrol bila berulang",
+    "benar": true,
+    "jenis": "tepat"
+   },
+   {
+    "teks": "Pulang dengan tetes antibiotik saja",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Tidak ada infeksi; pajanan kerja tidak ditangani."
+   },
+   {
+    "teks": "Pulang tanpa edukasi APD",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Pajanan berlanjut, keluhan berulang."
+   },
+   {
+    "teks": "Rujuk spesialis mata segera",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Visus normal, tanpa tanda bahaya."
+   },
+   {
+    "teks": "Rawat inap untuk irigasi",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Bukan trauma kimia akut."
+   }
+  ],
+  "penjelasan": {
+   "pulang": "Tanpa kontrol dan pengendalian pajanan, keluhan akan berulang.",
+   "rawat": "Tidak ada kegawatan mata.",
+   "rujuk": "Konjungtivitis SKDI 4A dengan visus normal ditangani di layanan primer."
+  }
+ },
+ "catatan": [
+  "Slide menulis diagnosis 'konjungtivitis ec infeksi dd non-infeksi'; cerita pasien (perih, membaik saat libur, pajanan las) mengarah non-infeksi."
+ ]
+}

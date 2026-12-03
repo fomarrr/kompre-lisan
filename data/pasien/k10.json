@@ -1,0 +1,714 @@
+{
+ "id": "k10",
+ "setting": "puskesmas",
+ "akut": false,
+ "keterangan": "Poli KIA puskesmas; sediaan basah, Gram, pH vagina, Hb, dan tes cepat HIV/sifilis tersedia; USG harus dirujuk.",
+ "identitas": "Ny. M, 30 tahun, hamil anak pertama, model",
+ "keluhan": "Keputihan gatal",
+ "pembuka": "Dok, saya sedang hamil anak pertama. Sudah seminggu keputihan, gatal sekali, putih kental sampai basah celana dalamnya.",
+ "vitalAwal": {
+  "td": "110/70",
+  "nadi": 84,
+  "napas": 18,
+  "suhu": 36.6,
+  "spo2": 99
+ },
+ "anamnesis": [
+  {
+   "id": "a-hpht",
+   "label": "HPHT",
+   "aksi": "Tanyakan HPHT",
+   "grup": "Kehamilan",
+   "tanya": "Hari pertama haid terakhir kapan?",
+   "jawab": "Awal November 2011, Dok, tanggal 3.",
+   "kunci": true,
+   "segmen": [
+    "hamil/c1",
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-anc",
+   "label": "ANC",
+   "aksi": "Tanyakan ANC sebelumnya",
+   "grup": "Kehamilan",
+   "tanya": "Sudah periksa hamil di mana? Keluhan lain selama hamil? Sudah dapat vitamin dan suntik TT?",
+   "jawab": "Baru sekali ke bidan waktu 2 bulan. Mual sudah hilang. Belum pernah suntik TT dan tidak tahu status imunisasinya. Tablet tambah darah belum minum.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-riwayat",
+   "label": "RPD, RPK",
+   "aksi": "Tanyakan riwayat penyakit",
+   "grup": "Riwayat",
+   "tanya": "Ada penyakit gula, darah tinggi, asma, atau alergi? Keluarga?",
+   "jawab": "Tidak ada, Dok. Ibu saya darah tinggi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-obstetri",
+   "label": "Obstetri",
+   "aksi": "Tanyakan riwayat obstetri",
+   "grup": "Riwayat",
+   "tanya": "Ini kehamilan keberapa? Pernah keguguran?",
+   "jawab": "Hamil pertama, belum pernah keguguran.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-seks",
+   "label": "Riwayat seksual",
+   "aksi": "Tanyakan faktor risiko IMS",
+   "grup": "Faktor risiko",
+   "tanya": "Pasangan seksual ada berapa? Ada pasangan baru sebulan terakhir? Pernah kena penyakit kelamin? Pasangan berisiko?",
+   "jawab": "Hanya suami, Dok. Belum pernah sakit kelamin. Suami tidak ada keluhan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-gejala",
+   "label": "Gejala penyerta",
+   "aksi": "Tanyakan gatal, nyeri, bau",
+   "grup": "Keluhan",
+   "tanya": "Gatal di mana? Nyeri kencing atau nyeri saat berhubungan? Duhnya seperti apa, berbau?",
+   "jawab": "Gatal dan panas di bibir kemaluan, perih kalau kencing, sakit kalau berhubungan. Putih menggumpal seperti susu basi, tidak amis.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-pakaian",
+   "label": "Kebiasaan",
+   "aksi": "Tanyakan pakaian dan higiene",
+   "grup": "Faktor predisposisi",
+   "tanya": "Sering pakai celana ketat? Pakai sabun pembersih kewanitaan?",
+   "jawab": "Kerja pemotretan seharian pakai celana ketat. Sering pakai sabun sirih.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-ketuban",
+   "label": "Air ketuban",
+   "aksi": "Tanyakan cairan atau mulas",
+   "grup": "Penyulit",
+   "tanya": "Ada keluar air merembes, mulas, atau gerak janin berkurang?",
+   "jawab": "Tidak ada. Gerak bayi aktif.",
+   "kunci": false,
+   "alasan": "Menyingkirkan KPD dan korioamnionitis."
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-umum",
+   "label": "Status umum",
+   "aksi": "Ukur TTV, BB, LILA, status generalis",
+   "grup": "Umum",
+   "nama": "Status umum dan generalis",
+   "temuan": "TD 110/70, nadi 84, suhu 36,6 °C. BB 62 kg, TB 168 cm, LILA 25 cm. Tidak pucat, tidak edema; status generalis dalam batas normal.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-tfu",
+   "label": "TFU, DJJ",
+   "aksi": "Ukur TFU dan DJJ",
+   "grup": "Obstetri",
+   "nama": "Tinggi fundus dan DJJ",
+   "temuan": "TFU 28 cm, DJJ 144 x/menit.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2",
+    "hamil/c2"
+   ],
+   "gambar": [
+    {
+     "src": "img/k10/p152.jpg"
+    }
+   ]
+  },
+  {
+   "id": "f-leopold",
+   "label": "Leopold",
+   "aksi": "Lakukan Leopold",
+   "grup": "Obstetri",
+   "nama": "Leopold I–IV",
+   "temuan": "Leopold I bokong; II punggung kiri; III presentasi kepala, belum masuk PAP.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2",
+    "hamil/c3"
+   ],
+   "gambar": [
+    {
+     "src": "img/k10/p157.jpg"
+    }
+   ]
+  },
+  {
+   "id": "f-vulva",
+   "label": "Vulva",
+   "aksi": "Inspeksi vulva",
+   "grup": "Genital",
+   "nama": "Vulva dan perineum",
+   "temuan": "Vulva eritema dan edema, ada lecet garukan; tidak ada kondiloma, varises, atau vesikel.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2",
+    "pf/c3"
+   ]
+  },
+  {
+   "id": "f-spekulo",
+   "label": "Inspekulo",
+   "aksi": "Lakukan inspekulo",
+   "grup": "Genital",
+   "nama": "Inspekulo",
+   "temuan": "Duh putih susu bergumpal melekat di dinding vagina; serviks tenang, tidak ada strawberry cervix, tidak ada cairan ketuban.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2",
+    "pf/c3"
+   ]
+  }
+ ],
+ "pp": [
+  {
+   "id": "basah",
+   "label": "Sediaan basah",
+   "aksi": "Pesan sediaan basah KOH",
+   "grup": "Lab",
+   "tes": "Sediaan basah dan KOH 10%",
+   "tersedia": true,
+   "waktuMenit": 15,
+   "hasil": "Pseudohifa dan ragi bertunas; tidak ada flagel bergerak; tidak ada clue cell.",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "gram",
+   "label": "Gram",
+   "aksi": "Pesan pewarnaan Gram",
+   "grup": "Lab",
+   "tes": "Pewarnaan Gram duh",
+   "tersedia": true,
+   "waktuMenit": 20,
+   "hasil": "PMN sedikit, ragi bertunas dan pseudohifa.",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "ph",
+   "label": "pH vagina",
+   "aksi": "Ukur pH vagina",
+   "grup": "Lab",
+   "tes": "pH vagina",
+   "tersedia": true,
+   "waktuMenit": 5,
+   "hasil": "pH 4,0",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "whiff",
+   "label": "Whiff test",
+   "aksi": "Lakukan whiff test",
+   "grup": "Lab",
+   "tes": "Whiff test (KOH)",
+   "tersedia": true,
+   "waktuMenit": 5,
+   "hasil": "Negatif, tidak amis",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Untuk vaginosis bakterial; boleh tetapi tidak dinilai."
+  },
+  {
+   "id": "anc1",
+   "label": "Lab ANC",
+   "aksi": "Pesan lab kunjungan pertama",
+   "grup": "Lab",
+   "tes": "Hb, golongan darah dan rhesus, HIV, sifilis, HBsAg",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Hb 11,6; golongan darah A rhesus positif; HIV, sifilis, HBsAg non-reaktif",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  {
+   "id": "urin",
+   "label": "Protein urin",
+   "aksi": "Pesan protein urin",
+   "grup": "Lab",
+   "tes": "Protein urin dan gula darah",
+   "tersedia": true,
+   "waktuMenit": 15,
+   "hasil": "Protein negatif; GDS 98",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "usg",
+   "label": "USG",
+   "aksi": "Pesan USG",
+   "grup": "Pencitraan",
+   "tes": "USG obstetri",
+   "tersedia": false,
+   "waktuMenit": 30,
+   "hasil": "Janin tunggal hidup intrauterin, biometri sesuai 26 minggu, ketuban cukup, plasenta di fundus.",
+   "kunci": true,
+   "segmen": [
+    "pp/c4"
+   ]
+  },
+  {
+   "id": "kultur",
+   "label": "Kultur jamur",
+   "aksi": "Pesan kultur jamur",
+   "grup": "Lab",
+   "tes": "Kultur jamur",
+   "tersedia": false,
+   "waktuMenit": 4320,
+   "hasil": "Candida albicans",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Kultur untuk kasus rekuren atau gagal terapi; sediaan basah cukup."
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "klotri",
+   "label": "Klotrimazol",
+   "aksi": "Berikan klotrimazol",
+   "nama": "Klotrimazol vaginal",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Kandidosis pada kehamilan: azol topikal per vaginam (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "Klotrimazol 1 g per vaginam",
+     "benar": true,
+     "label": "1 g per vaginam"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "1 g oral",
+     "alasan": "Klotrimazol tidak diberikan oral untuk vulvovaginitis; rute salah.",
+     "jebakan": "rute"
+    }
+   ],
+   "respons": "Resep diberikan dengan cara pakai.",
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  },
+  {
+   "id": "pasangan",
+   "label": "Notifikasi",
+   "aksi": "Notifikasi pasangan",
+   "nama": "Notifikasi pasangan",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Notifikasi pasangan (slide).",
+   "dosisOpsi": [],
+   "respons": "Pasien setuju memberi tahu suami.",
+   "segmen": [
+    "tatalaksana/c2"
+   ]
+  },
+  {
+   "id": "pitc",
+   "label": "Tes HIV, sifilis",
+   "aksi": "Tawarkan tes HIV dan sifilis",
+   "nama": "Konseling dan tes HIV dan sifilis (PITC)",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Provider initiated testing and counseling: skrining sifilis dan HIV (slide).",
+   "dosisOpsi": [],
+   "respons": "Pasien setuju diperiksa.",
+   "segmen": [
+    "tatalaksana/c2"
+   ]
+  },
+  {
+   "id": "besi",
+   "label": "Besi, folat",
+   "aksi": "Berikan besi dan folat",
+   "nama": "Tablet besi dan asam folat",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Suplemen ANC: besi 60 mg elemental + asam folat 400 mcg sehari (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "60 mg elemental",
+     "benar": true,
+     "label": "Besi 60 mg + folat 400 mcg, 1x/hari"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "Besi 60 mg + folat 400 mg, 1x/hari",
+     "alasan": "Asam folat dalam mg seribu kali lipat; tertukar mg dan mcg.",
+     "jebakan": "mg-mcg"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "Besi 180 mg/hari",
+     "alasan": "Dosis terapi anemia; Hb 11,6 tidak anemia.",
+     "jebakan": "dosis"
+    }
+   ],
+   "respons": "Diberikan; minum dengan air putih, jangan dengan teh.",
+   "segmen": [
+    "anc/c2"
+   ]
+  },
+  {
+   "id": "tt",
+   "label": "Imunisasi TT",
+   "aksi": "Berikan TT",
+   "nama": "Tetanus toksoid",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Status tidak diketahui: TT 0,5 mL IM lengan atas sesuai jadwal (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "0,5 mL IM",
+     "benar": true,
+     "label": "0,5 mL IM lengan atas"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "5 mL IM",
+     "alasan": "Sepuluh kali volume dosis.",
+     "jebakan": "dosis"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "0,5 mL IV",
+     "alasan": "Vaksin TT diberikan IM, bukan IV.",
+     "jebakan": "rute"
+    }
+   ],
+   "respons": "TT1 diberikan; jadwal TT2 4 minggu lagi.",
+   "segmen": [
+    "anc/c5"
+   ]
+  },
+  {
+   "id": "jadwal",
+   "label": "Jadwal ANC",
+   "aksi": "Atur jadwal ANC",
+   "nama": "Kontrol ANC tiap 4 minggu sampai 28 minggu",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Usia < 28 minggu: ANC tiap 4 minggu (slide).",
+   "dosisOpsi": [],
+   "respons": "Jadwal dicatat di buku KIA.",
+   "segmen": [
+    "anc/c1"
+   ]
+  },
+  {
+   "id": "fluko",
+   "label": "Flukonazol",
+   "aksi": "Berikan flukonazol",
+   "nama": "Flukonazol 150 mg tablet tunggal",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Flukonazol oral dikontraindikasikan pada kehamilan (slide).",
+   "dosisOpsi": [],
+   "respons": "Resep ditulis."
+  },
+  {
+   "id": "ketokonazol",
+   "label": "Ketokonazol",
+   "aksi": "Berikan ketokonazol",
+   "nama": "Ketokonazol 2 x 200 mg oral",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Azol oral sistemik hepatotoksik dan dihindari pada kehamilan.",
+   "dosisOpsi": [],
+   "respons": "Resep ditulis."
+  },
+  {
+   "id": "itra",
+   "label": "Itrakonazol",
+   "aksi": "Berikan itrakonazol",
+   "nama": "Itrakonazol 2 x 200 mg selama 2 hari",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Azol oral; pada ibu hamil topikal per vaginam adalah pilihan.",
+   "dosisOpsi": [],
+   "respons": "Resep ditulis."
+  },
+  {
+   "id": "metro",
+   "label": "Metronidazol",
+   "aksi": "Berikan metronidazol",
+   "nama": "Metronidazol 2 x 500 mg 7 hari",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Untuk trikomoniasis dan vaginosis bakterial; sediaan basah menunjukkan pseudohifa.",
+   "dosisOpsi": [],
+   "respons": "Resep ditulis."
+  },
+  {
+   "id": "douching",
+   "label": "Bilas vagina",
+   "aksi": "Anjurkan bilas antiseptik",
+   "nama": "Bilas vagina dengan antiseptik atau sabun sirih",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Douching mengganggu flora normal dan memperberat iritasi.",
+   "dosisOpsi": [],
+   "respons": "Iritasi bertambah."
+  },
+  {
+   "id": "aspirin",
+   "label": "Aspirin",
+   "aksi": "Berikan aspirin",
+   "nama": "Aspirin 75 mg/hari",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Pencegahan preeklampsia hanya bila ada faktor risiko (slide); pasien tanpa faktor risiko.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "suami",
+   "label": "Obati suami",
+   "aksi": "Obati suami dengan antijamur",
+   "nama": "Antijamur rutin untuk suami tanpa keluhan",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Pasangan tanpa keluhan cukup dinotifikasi; tidak perlu diobati rutin.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "rujuk",
+   "label": "Rujuk SpOG",
+   "aksi": "Rujuk ke SpOG",
+   "nama": "Rujuk ke SpOG untuk keputihan",
+   "grup": "rujukan",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Kandidosis vulvovaginal SKDI 4A, tuntas di puskesmas.",
+   "dosisOpsi": [],
+   "respons": "Pasien ke RS."
+  },
+  {
+   "id": "ttulang",
+   "label": "TT nanti",
+   "aksi": "Tunda TT sampai pascasalin",
+   "nama": "Tunda imunisasi TT sampai setelah melahirkan",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "TT diberikan selama kehamilan untuk mencegah tetanus neonatorum.",
+   "dosisOpsi": [],
+   "respons": "TT tidak diberikan."
+  },
+  {
+   "id": "kalsium",
+   "label": "Kalsium",
+   "aksi": "Berikan kalsium dosis tinggi",
+   "nama": "Kalsium 1,5–2 g/hari",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Slide: pencegahan preeklampsia pada risiko; pasien tanpa faktor risiko.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  }
+ ],
+ "diagnosis": {
+  "kerja": "G1P0A0 hamil 26 minggu dengan kandidosis vulvovaginalis",
+  "sinonim": [
+   "Kandidosis vulvovaginalis",
+   "Kandidiasis vulvovaginal pada kehamilan",
+   "Vulvovaginitis kandida",
+   "Kandidosis vulvovaginitis",
+   "Vaginal candidiasis"
+  ],
+  "dd": [
+   {
+    "teks": "Trikomoniasis",
+    "alasan": "Tidak ada strawberry cervix, duh tidak berbusa, sediaan basah tanpa flagel bergerak."
+   },
+   {
+    "teks": "Vaginosis bakterial",
+    "alasan": "Duh bergumpal tidak amis, pH 4,0, whiff test negatif, tanpa clue cell."
+   }
+  ],
+  "pengecoh": [
+   {
+    "teks": "Servisitis gonore",
+    "jenis": "lookalike",
+    "alasan": "Serviks tenang tanpa duh mukopurulen; Gram tanpa diplokokus intrasel."
+   },
+   {
+    "teks": "Keputihan fisiologis kehamilan",
+    "jenis": "lookalike",
+    "alasan": "Fisiologis tidak gatal dan tanpa eritema; ditemukan pseudohifa."
+   },
+   {
+    "teks": "Herpes genitalis",
+    "jenis": "lookalike",
+    "alasan": "Tidak ada vesikel atau ulkus nyeri."
+   },
+   {
+    "teks": "Dermatitis kontak vulva",
+    "jenis": "lookalike",
+    "alasan": "Ada duh bergumpal dan pseudohifa, bukan hanya iritasi kulit."
+   },
+   {
+    "teks": "Kandidosis vulvovaginal rekuren",
+    "jenis": "derajat",
+    "alasan": "Episode pertama; rekuren bila ≥ 4 episode setahun."
+   },
+   {
+    "teks": "Korioamnionitis",
+    "jenis": "komplikasi",
+    "alasan": "Afebris, tidak ada nyeri uterus, DJJ normal."
+   },
+   {
+    "teks": "Ketuban pecah dini",
+    "jenis": "komplikasi",
+    "alasan": "Tidak ada rembesan dan tidak tampak cairan ketuban saat inspekulo."
+   },
+   {
+    "teks": "HIV dengan kandidosis oportunistik",
+    "jenis": "komplikasi",
+    "alasan": "HIV non-reaktif."
+   }
+  ],
+  "segmen": [
+   "diagnosis/c1"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "Perilaku seksual aman ABCD: abstinence, be faithful, condom, drugs",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Faktor predisposisi; hindari pakaian ketat dan bahan iritan",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e3",
+   "teks": "Keputihan saat hamil berarti bayinya perempuan",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Tidak ada hubungan; keputihan gatal adalah infeksi jamur."
+  },
+  {
+   "id": "e4",
+   "teks": "Bersihkan bagian dalam vagina dengan sabun sirih tiap hari",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Merusak flora normal dan memperberat iritasi."
+  },
+  {
+   "id": "e5",
+   "teks": "Obat vagina berbahaya bagi janin, tunggu sampai melahirkan",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Klotrimazol vaginal aman pada kehamilan."
+  },
+  {
+   "id": "e6",
+   "teks": "Berhenti bekerja sampai melahirkan",
+   "kunci": false,
+   "jenis": "berlebihan",
+   "alasan": "Cukup hindari pakaian ketat; tidak perlu berhenti bekerja."
+  }
+ ],
+ "disposisi": {
+  "benar": "kontrol",
+  "alasanOpsi": [
+   {
+    "teks": "Rawat jalan dengan klotrimazol vaginal, lanjut ANC tiap 4 minggu",
+    "benar": true,
+    "jenis": "tepat"
+   },
+   {
+    "teks": "Tidak perlu obat, keputihan hamil normal",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Ada infeksi jamur bergejala dengan pseudohifa."
+   },
+   {
+    "teks": "Pulang tanpa jadwal ANC",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "ANC baru sekali; perlu jadwal rutin dan TT."
+   },
+   {
+    "teks": "Rawat inap untuk antijamur IV",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Infeksi lokal tanpa komplikasi."
+   },
+   {
+    "teks": "Rujuk SpOG karena hamil",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Kehamilan normal dengan KVV ditangani di puskesmas."
+   }
+  ],
+  "penjelasan": {
+   "pulang": "Tanpa kontrol, respons terapi, TT2, dan ANC berikutnya tidak terpantau.",
+   "rawat": "Tidak ada kegawatan; rawat inap berlebihan.",
+   "rujuk": "SKDI 4A dan kehamilan tanpa penyulit: tuntas di puskesmas."
+  }
+ },
+ "catatan": [
+  "Itrakonazol dicantumkan di slide padahal pasien hamil; dinilai salah karena azol oral dihindari.",
+  "Rumus TFU di slide '(usia kehamilan + 2) cm', coretan menghitung 28 − 2 = 26 minggu."
+ ]
+}

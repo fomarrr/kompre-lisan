@@ -1,0 +1,760 @@
+{
+ "id": "k18",
+ "setting": "IGD",
+ "akut": true,
+ "keterangan": "IGD puskesmas rawat inap; DPL, tes kehamilan, dan USG sederhana tersedia; operasi harus di RS.",
+ "identitas": "Ny. X, 32 tahun",
+ "keluhan": "Nyeri perut kanan bawah makin berat",
+ "pembuka": "Dok, perut kanan bawah saya sakit sekali, awalnya di ulu hati kemarin, sekarang pindah ke kanan bawah dan makin parah.",
+ "anamnesis": [
+  {
+   "id": "a-nyeri",
+   "label": "Karakteristik nyeri",
+   "aksi": "Tanyakan SOCRATES nyeri",
+   "grup": "Nyeri",
+   "tanya": "Di mana, sejak kapan, berpindah? Terus-menerus? Apa yang memperberat dan memperingan? Skala?",
+   "jawab": "Mulai kemarin di ulu hati, 5 jam ini pindah ke kanan bawah, terus-menerus. Bergerak dan batuk sakit, enak kalau paha ditekuk. Skalanya 7.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-penyerta",
+   "label": "Gejala penyerta",
+   "aksi": "Tanyakan demam, mual, BAB, BAK",
+   "grup": "Penyerta",
+   "tanya": "Ada demam, mual, muntah? BAB dan kencing bagaimana?",
+   "jawab": "Demam sejak tadi pagi, mual, muntah 2 kali, tidak nafsu makan. BAB terakhir kemarin biasa. Kencing tidak sakit.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-gine",
+   "label": "Ginekologi",
+   "aksi": "Tanyakan haid, hamil, keputihan",
+   "grup": "Ginekologi",
+   "tanya": "Haid terakhir kapan? Mungkin hamil? Pakai KB apa? Keputihan berbau?",
+   "jawab": "Haid terakhir 2 minggu lalu, teratur. KB suntik 3 bulan. Tidak ada keputihan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-rpd",
+   "label": "Riwayat",
+   "aksi": "Tanyakan riwayat dan kebiasaan",
+   "grup": "Riwayat",
+   "tanya": "Pernah operasi atau trauma perut? Keluarga ada usus buntu? Kebiasaan makan?",
+   "jawab": "Belum pernah operasi. Kakak saya dulu operasi usus buntu. Jarang makan sayur.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  {
+   "id": "a-sosial",
+   "label": "Sosial, harapan",
+   "aksi": "Tanyakan sosial dan harapan",
+   "grup": "Sosial",
+   "tanya": "Kerja apa? Pakai BPJS? Tinggal dengan siapa? Apa yang dikhawatirkan?",
+   "jawab": "Guru SD, pakai BPJS, tinggal dengan suami dan 2 anak. Takut dioperasi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5"
+   ]
+  },
+  {
+   "id": "a-ample",
+   "label": "AMPLE",
+   "aksi": "Tanyakan alergi, obat, makan terakhir",
+   "grup": "AMPLE",
+   "tanya": "Ada alergi obat? Minum obat apa? Makan terakhir kapan?",
+   "jawab": "Tidak ada alergi. Belum minum obat. Makan terakhir tadi malam.",
+   "kunci": true,
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-abcd",
+   "label": "Survei primer",
+   "aksi": "Nilai ABCD",
+   "grup": "Survei primer",
+   "nama": "Primary survey",
+   "temuan": "Jalan napas bebas, napas spontan, sirkulasi baik, sadar penuh.",
+   "kunci": true,
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  },
+  {
+   "id": "f-ttv",
+   "label": "Tanda vital",
+   "aksi": "Ukur tanda vital",
+   "grup": "Umum",
+   "nama": "Tanda vital",
+   "temuan": "TD 118/80 mmHg, nadi 88 x/menit, napas 20 x/menit, SpO2 96%, suhu 38,4 °C.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-generalis",
+   "label": "Status generalis",
+   "aksi": "Periksa mata, leher, paru, jantung, ekstremitas",
+   "grup": "Umum",
+   "nama": "Status generalis",
+   "temuan": "Dalam batas normal.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-inspeksi",
+   "label": "Inspeksi abdomen",
+   "aksi": "Inspeksi abdomen",
+   "grup": "Abdomen",
+   "nama": "Inspeksi abdomen",
+   "temuan": "Datar, tidak ada massa atau venektasi; pasien berbaring dengan paha kanan ditekuk.",
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  {
+   "id": "f-palpasi",
+   "label": "Palpasi abdomen",
+   "aksi": "Palpasi abdomen",
+   "grup": "Abdomen",
+   "nama": "Palpasi abdomen",
+   "temuan": "Nyeri tekan McBurney, nyeri lepas (Blumberg +), defans muskular lokal kanan bawah; tidak nyeri seluruh perut.",
+   "kunci": true,
+   "segmen": [
+    "pf/c4"
+   ]
+  },
+  {
+   "id": "f-manuver",
+   "label": "Tanda khusus",
+   "aksi": "Lakukan Rovsing, psoas, obturator",
+   "grup": "Abdomen",
+   "nama": "Rovsing, psoas, obturator, Dunphy",
+   "temuan": "Rovsing +, psoas +, obturator −, Dunphy +.",
+   "kunci": true,
+   "segmen": [
+    "pf/c5"
+   ]
+  },
+  {
+   "id": "f-auskultasi",
+   "label": "Perkusi, auskultasi",
+   "aksi": "Perkusi dan auskultasi abdomen",
+   "grup": "Abdomen",
+   "nama": "Perkusi dan auskultasi",
+   "temuan": "Timpani, tidak ada asites; bising usus menurun.",
+   "kunci": true,
+   "segmen": [
+    "pf/c6"
+   ]
+  },
+  {
+   "id": "f-vt",
+   "label": "Pemeriksaan dalam",
+   "aksi": "Periksa dalam vagina",
+   "grup": "Genital",
+   "nama": "Pemeriksaan dalam",
+   "temuan": "Tidak ada nyeri goyang porsio, adneksa tidak teraba massa, tidak ada duh.",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Membantu menyingkirkan KET/PID; boleh tetapi tidak dinilai."
+  }
+ ],
+ "pp": [
+  {
+   "id": "dpl",
+   "label": "DPL, LED",
+   "aksi": "Pesan DPL dan LED",
+   "grup": "Lab",
+   "tes": "DPL dengan hitung jenis, LED",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Hb 12,9; leukosit 16.200 (neutrofil segmen 84%, batang 6%); trombosit 290.000; LED 30",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "hcg",
+   "label": "Tes kehamilan",
+   "aksi": "Pesan beta-hCG urin",
+   "grup": "Lab",
+   "tes": "Beta-hCG urin",
+   "tersedia": true,
+   "waktuMenit": 10,
+   "hasil": "Negatif",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  {
+   "id": "usg",
+   "label": "USG",
+   "aksi": "Pesan USG abdomen",
+   "grup": "Pencitraan",
+   "tes": "USG abdomen",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Apendiks diameter 9 mm, tidak kompresibel, dengan cairan periapendiks minimal; adneksa normal, tidak ada cairan bebas di kavum Douglas.",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "urin",
+   "label": "Urinalisis",
+   "aksi": "Pesan urinalisis",
+   "grup": "Lab",
+   "tes": "Urinalisis",
+   "tersedia": true,
+   "waktuMenit": 15,
+   "hasil": "Leukosit 0–2, eritrosit 0–1, nitrit negatif",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Menyingkirkan ISK/batu; boleh tetapi tidak dinilai."
+  },
+  {
+   "id": "ct",
+   "label": "CT abdomen",
+   "aksi": "Pesan CT abdomen",
+   "grup": "Pencitraan",
+   "tes": "CT scan abdomen",
+   "tersedia": false,
+   "waktuMenit": 120,
+   "hasil": "Tidak tersedia.",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Klinis dan USG sudah cukup."
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "ivline",
+   "label": "IV line",
+   "aksi": "Pasang IV line",
+   "nama": "IV line RL",
+   "grup": "cairan",
+   "nilai": "benar",
+   "alasan": "Akses vena untuk obat IV dan rumatan karena puasa.",
+   "dosisOpsi": [],
+   "respons": "IV line terpasang."
+  },
+  {
+   "id": "puasa",
+   "label": "Puasa",
+   "aksi": "Puasakan pasien",
+   "nama": "Puasa dan tirah baring",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Persiapan operasi: puasa, tirah baring (slide).",
+   "dosisOpsi": [],
+   "respons": "Pasien dipuasakan.",
+   "segmen": [
+    "tatalaksana/c4"
+   ]
+  },
+  {
+   "id": "ceftri",
+   "label": "Seftriakson",
+   "aksi": "Berikan seftriakson",
+   "nama": "Seftriakson IV",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Antibiotik seftriakson IV 2 g dosis tunggal sebelum rujuk (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "seftriakson IV 2 g dosis tunggal",
+     "benar": true,
+     "label": "2 g IV dosis tunggal"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "2 g oral",
+     "alasan": "Antibiotik oral tidak tepat pada pasien puasa dengan apendisitis akut.",
+     "jebakan": "rute"
+    }
+   ],
+   "respons": "Diberikan.",
+   "segmen": [
+    "tatalaksana/c3"
+   ]
+  },
+  {
+   "id": "tramadol",
+   "label": "Tramadol",
+   "aksi": "Berikan tramadol",
+   "nama": "Tramadol",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Nyeri VAS 7: tramadol 3 x 50 mg (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "tramadol 3 x 50 mg",
+     "benar": true,
+     "label": "3 x 50 mg"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "3 x 500 mg",
+     "alasan": "Sepuluh kali dosis; kejang dan depresi napas.",
+     "jebakan": "dosis"
+    }
+   ],
+   "respons": "Nyeri turun ke 4.",
+   "segmen": [
+    "tatalaksana/c2",
+    "tatalaksana/c6"
+   ]
+  },
+  {
+   "id": "para",
+   "label": "Parasetamol",
+   "aksi": "Berikan parasetamol",
+   "nama": "Parasetamol",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Antipiretik parasetamol 3 x 500 mg (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "parasetamol 3 x 500 mg",
+     "benar": true,
+     "label": "3 x 500 mg"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "3 x 500 mcg",
+     "alasan": "Satuan tertukar: mcg tidak berefek.",
+     "jebakan": "mg-mcg"
+    }
+   ],
+   "respons": "Diberikan.",
+   "segmen": [
+    "tatalaksana/c2"
+   ]
+  },
+  {
+   "id": "ondan",
+   "label": "Ondansetron",
+   "aksi": "Berikan ondansetron",
+   "nama": "Ondansetron injeksi bila mual",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Antiemetik prn mual (resep slide).",
+   "dosisOpsi": [],
+   "respons": "Mual berkurang.",
+   "segmen": [
+    "resep/c3"
+   ]
+  },
+  {
+   "id": "rujuk",
+   "label": "Rujuk bedah",
+   "aksi": "Rujuk ke RS untuk operasi",
+   "nama": "Rujuk ke RS untuk apendektomi dengan informed consent",
+   "grup": "rujukan",
+   "nilai": "benar",
+   "alasan": "Definitif operasi: rujuk dengan informed consent (slide).",
+   "dosisOpsi": [],
+   "waktu": {
+    "setelah": [
+     "ivline",
+     "ceftri"
+    ],
+    "alasan": "Pasang IV line dan beri antibiotik sebelum transportasi."
+   },
+   "respons": "RS menerima rujukan.",
+   "segmen": [
+    "tatalaksana/c4"
+   ]
+  },
+  {
+   "id": "pencahar",
+   "label": "Pencahar",
+   "aksi": "Berikan pencahar",
+   "nama": "Bisakodil supositoria / pencahar",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Pencahar atau enema pada apendisitis akut meningkatkan tekanan dan risiko perforasi.",
+   "dosisOpsi": [],
+   "respons": "Nyeri tiba-tiba menyebar ke seluruh perut."
+  },
+  {
+   "id": "kompres",
+   "label": "Kompres hangat",
+   "aksi": "Kompres hangat perut",
+   "nama": "Kompres hangat di perut kanan bawah",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Tidak mengobati dan bisa mempercepat perforasi; menunda rujukan.",
+   "dosisOpsi": [],
+   "respons": "Nyeri tetap."
+  },
+  {
+   "id": "ketorolak",
+   "label": "Ketorolak",
+   "aksi": "Berikan ketorolak",
+   "nama": "Ketorolak 30 mg IV",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "segolongan",
+   "alasan": "Regimen alternatif slide; tramadol dipilih untuk VAS 7 di slide lain.",
+   "dosisOpsi": [],
+   "respons": "Nyeri berkurang."
+  },
+  {
+   "id": "morfin",
+   "label": "Morfin",
+   "aksi": "Berikan morfin bolus besar",
+   "nama": "Morfin 10 mg IV bolus",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Opioid boleh untuk nyeri berat, tetapi bolus besar berisiko depresi napas; titrasi.",
+   "dosisOpsi": [],
+   "respons": "Pasien mengantuk berat."
+  },
+  {
+   "id": "metro",
+   "label": "Metronidazol oral",
+   "aksi": "Berikan metronidazol oral",
+   "nama": "Metronidazol oral lalu pulang",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "kontraindikasi",
+   "alasan": "Antibiotik oral rawat jalan tidak cukup; apendisitis akut perlu operasi.",
+   "dosisOpsi": [],
+   "respons": "Pasien minta pulang."
+  },
+  {
+   "id": "observasi",
+   "label": "Observasi 24 jam",
+   "aksi": "Observasi di puskesmas",
+   "nama": "Observasi 24 jam di puskesmas sebelum rujuk",
+   "grup": "rujukan",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "Apendisitis dengan demam dan nyeri lepas: tunda 24 jam meningkatkan risiko perforasi.",
+   "dosisOpsi": [],
+   "respons": "Nyeri makin luas."
+  },
+  {
+   "id": "pulangAnalgetik",
+   "label": "Pulang",
+   "aksi": "Pulangkan dengan analgetik",
+   "nama": "Pulang dengan analgetik oral",
+   "grup": "rujukan",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Analgetik menutupi gejala; perforasi di rumah (slide: jangan pulang walau nyeri berkurang).",
+   "dosisOpsi": [],
+   "respons": "Pasien pulang."
+  },
+  {
+   "id": "ngt",
+   "label": "NGT",
+   "aksi": "Pasang NGT",
+   "nama": "Pasang NGT dekompresi",
+   "grup": "prosedur",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Tanpa ileus atau muntah berulang; tidak rutin.",
+   "dosisOpsi": [],
+   "respons": "NGT terpasang."
+  },
+  {
+   "id": "kateter",
+   "label": "Kateter urin",
+   "aksi": "Pasang kateter urin",
+   "nama": "Kateter urin",
+   "grup": "monitoring",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Hemodinamik stabil.",
+   "dosisOpsi": [],
+   "respons": "Kateter terpasang."
+  },
+  {
+   "id": "o2",
+   "label": "Oksigen",
+   "aksi": "Berikan oksigen",
+   "nama": "Oksigen nasal kanul",
+   "grup": "oksigen",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "SpO2 96%, tidak sesak.",
+   "dosisOpsi": [],
+   "respons": "Dipasang."
+  },
+  {
+   "id": "guyur",
+   "label": "Cairan guyur",
+   "aksi": "Guyur RL 2 L",
+   "nama": "RL 2 L diguyur",
+   "grup": "cairan",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Tidak syok.",
+   "dosisOpsi": [],
+   "respons": "Cairan masuk."
+  }
+ ],
+ "status": [
+  {
+   "id": "awal",
+   "vital": {
+    "td": "118/80",
+    "nadi": 88,
+    "napas": 20,
+    "suhu": 38.4,
+    "spo2": 96
+   },
+   "deskripsi": "Berbaring menekuk paha kanan, menahan nyeri, demam.",
+   "transisi": [
+    {
+     "ke": "perforasi",
+     "dengan": [
+      "pencahar"
+     ]
+    },
+    {
+     "ke": "siap",
+     "dengan": [
+      "ivline",
+      "ceftri",
+      "tramadol"
+     ]
+    },
+    {
+     "ke": "perforasi",
+     "menit": 180,
+     "tanpa": [
+      "rujuk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siap",
+   "akhir": true,
+   "vital": {
+    "td": "116/76",
+    "nadi": 84,
+    "napas": 18,
+    "suhu": 37.8,
+    "spo2": 97
+   },
+   "deskripsi": "Nyeri berkurang, antibiotik masuk, puasa; siap dirujuk untuk operasi.",
+   "transisi": []
+  },
+  {
+   "id": "perforasi",
+   "akhir": true,
+   "vital": {
+    "td": "100/64",
+    "nadi": 118,
+    "napas": 26,
+    "suhu": 39.2,
+    "spo2": 95
+   },
+   "deskripsi": "Nyeri seluruh perut, perut papan, demam tinggi: curiga perforasi dan peritonitis.",
+   "transisi": []
+  }
+ ],
+ "diagnosis": {
+  "kerja": "Apendisitis akut",
+  "sinonim": [
+   "Appendicitis akut",
+   "Apendisitis akut nonperforasi",
+   "Acute appendicitis"
+  ],
+  "dd": [
+   {
+    "teks": "Kehamilan ektopik terganggu",
+    "alasan": "Beta-hCG negatif, hemodinamik stabil, tanpa cairan bebas di kavum Douglas."
+   },
+   {
+    "teks": "Pelvic inflammatory disease",
+    "alasan": "Tanpa keputihan, nyeri goyang porsio, atau kelainan adneksa."
+   },
+   {
+    "teks": "Kolitis ulseratif",
+    "alasan": "Tanpa diare berdarah atau keluhan kronik."
+   },
+   {
+    "teks": "Divertikulosis",
+    "alasan": "Usia 32, nyeri berpindah klasik dengan apendiks membesar di USG."
+   }
+  ],
+  "pengecoh": [
+   {
+    "teks": "Apendisitis perforasi",
+    "jenis": "derajat",
+    "alasan": "Nyeri masih lokal kanan bawah, defans lokal, tidak nyeri seluruh perut."
+   },
+   {
+    "teks": "Abses periapendikular",
+    "jenis": "komplikasi",
+    "alasan": "Tidak teraba massa; keluhan 1 hari."
+   },
+   {
+    "teks": "Peritonitis generalisata",
+    "jenis": "komplikasi",
+    "alasan": "Nyeri dan defans hanya di kanan bawah."
+   },
+   {
+    "teks": "Infeksi saluran kemih",
+    "jenis": "lookalike",
+    "alasan": "Kencing tidak sakit, urinalisis normal."
+   },
+   {
+    "teks": "Torsi kista ovarium",
+    "jenis": "lookalike",
+    "alasan": "Adneksa normal di USG; nyeri berpindah dari epigastrium."
+   },
+   {
+    "teks": "Gastroenteritis akut",
+    "jenis": "lookalike",
+    "alasan": "Tidak diare; ada nyeri lepas dan defans lokal."
+   },
+   {
+    "teks": "Batu ureter kanan",
+    "jenis": "lookalike",
+    "alasan": "Nyeri tidak kolik menjalar ke selangkangan, urin tanpa hematuria."
+   }
+  ],
+  "segmen": [
+   "diagnosis/c1"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "Rujukan tetap berjenjang; ke RS yang bisa menangani",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Sampaikan kegawatan dengan bahasa awam",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e3",
+   "teks": "Bila ditunda bisa pecah: peritonitis, abses, sepsis, kematian",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "e4",
+   "teks": "Jangan pulang walau nyeri berkurang; bila menolak, informed refusal",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ]
+  },
+  {
+   "id": "e5",
+   "teks": "Usus buntu karena makan biji cabai dan jambu",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Penyebabnya sumbatan lumen (fekalit, hiperplasia limfoid), bukan biji tertentu."
+  },
+  {
+   "id": "e6",
+   "teks": "Cukup minum antibiotik, usus buntu bisa sembuh tanpa operasi",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Definitif operasi (slide); antibiotik hanya sementara."
+  },
+  {
+   "id": "e7",
+   "teks": "Setelah operasi harus tirah baring 2 minggu",
+   "kunci": false,
+   "jenis": "berlebihan",
+   "alasan": "Mobilisasi dini dianjurkan setelah operasi."
+  }
+ ],
+ "disposisi": {
+  "benar": "rujuk",
+  "alasanOpsi": [
+   {
+    "teks": "Stabilkan (IV line, antibiotik, analgetik, puasa), rujuk RS untuk apendektomi",
+    "benar": true,
+    "jenis": "tepat"
+   },
+   {
+    "teks": "Pulang dengan analgetik dan antibiotik oral",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Analgetik menutupi gejala; risiko perforasi."
+   },
+   {
+    "teks": "Observasi di puskesmas sampai besok",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Menunda operasi meningkatkan risiko perforasi."
+   },
+   {
+    "teks": "Rujuk tanpa IV line dan antibiotik",
+    "benar": false,
+    "jenis": "lain",
+    "alasan": "Stabilisasi awal dulu."
+   },
+   {
+    "teks": "Rujuk ICU karena sepsis berat",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Hemodinamik stabil, belum sepsis berat."
+   }
+  ],
+  "penjelasan": {
+   "pulang": "Apendisitis akut harus dioperasi; pulang berisiko perforasi.",
+   "kontrol": "Rawat jalan tidak tepat untuk akut abdomen bedah.",
+   "rawat": "Puskesmas tidak bisa operasi; apendisitis SKDI 3B harus dirujuk."
+  }
+ },
+ "targetWaktu": [
+  {
+   "id": "t-ab",
+   "label": "Antibiotik ≤ 60 menit",
+   "jenis": "tindakan",
+   "ref": "ceftri",
+   "menit": 60
+  }
+ ],
+ "catatan": [
+  "Dua slide memberi regimen berbeda (tramadol + seftriakson 2 g dosis tunggal vs ketorolak + seftriakson 1 g tiap 12 jam); simulasi memakai yang pertama."
+ ]
+}

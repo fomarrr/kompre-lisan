@@ -532,7 +532,6 @@
    "label": "Terapi gizi",
    "aksi": "Berikan terapi gizi medis",
    "nama": "Terapi gizi medis (diet DM sesuai hitungan kalori)",
-   "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "benar",
    "alasan": "Komposisi KH 45–65%, kalori wanita 25 kkal/kg BB ideal dengan koreksi usia, status gizi, aktivitas (slide).",
@@ -541,28 +540,28 @@
     "tata-nonfarmako/c2",
     "tata-nonfarmako/c3"
    ],
-   "respons": "Pasien mengerti rencana diet."
+   "respons": "Pasien mengerti rencana diet.",
+   "grup": "prosedur"
   },
   {
    "id": "aktivitas",
    "label": "Aktivitas fisik",
    "aksi": "Berikan program aktivitas",
    "nama": "Program aktivitas fisik",
-   "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "benar",
    "alasan": "30–60 menit, 3–5 x/minggu, intensitas sedang (slide).",
    "segmen": [
     "tata-nonfarmako/c4"
    ],
-   "respons": "Pasien bersedia jalan pagi."
+   "respons": "Pasien bersedia jalan pagi.",
+   "grup": "prosedur"
   },
   {
    "id": "metformin",
    "label": "Metformin",
    "aksi": "Resepkan metformin",
    "nama": "Metformin",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "3 x 500 mg pc",
@@ -570,11 +569,15 @@
     },
     {
      "teks": "3 x 1.000 mg ac",
-     "benar": false
+     "benar": false,
+     "alasan": "Metformin diminum bersama/sesudah makan (pc) untuk mengurangi dispepsia, dan dimulai dosis kecil.",
+     "jebakan": "dosis"
     },
     {
      "teks": "1 x 3.000 mg",
-     "benar": false
+     "benar": false,
+     "alasan": "3.000 mg adalah dosis harian maksimal, bukan dosis sekali minum; mulai 500 mg.",
+     "jebakan": "harian-perkali"
     }
    ],
    "nilai": "benar",
@@ -583,14 +586,14 @@
     "tata-farmako/c1",
     "tata-farmako/c6"
    ],
-   "respons": "Diresepkan."
+   "respons": "Diresepkan.",
+   "grup": "obat"
   },
   {
    "id": "glimepiride",
    "label": "Glimepiride",
    "aksi": "Resepkan glimepiride",
    "nama": "Glimepiride",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "1 mg",
@@ -598,11 +601,15 @@
     },
     {
      "teks": "8 mg",
-     "benar": false
+     "benar": false,
+     "alasan": "8 mg adalah dosis harian maksimal; mulai 1 mg untuk menghindari hipoglikemia.",
+     "jebakan": "dosis"
     },
     {
      "teks": "3 x 4 mg",
-     "benar": false
+     "benar": false,
+     "alasan": "Glimepiride kerja 24 jam, diberikan 1x/hari; 3 x 4 mg melebihi dosis maksimal.",
+     "jebakan": "frekuensi"
     }
    ],
    "nilai": "benar",
@@ -611,14 +618,14 @@
     "tata-farmako/c2",
     "tata-farmako/c5"
    ],
-   "respons": "Diresepkan."
+   "respons": "Diresepkan.",
+   "grup": "obat"
   },
   {
    "id": "simva",
    "label": "Simvastatin",
    "aksi": "Resepkan simvastatin",
    "nama": "Simvastatin",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "1 x 10 mg",
@@ -626,11 +633,15 @@
     },
     {
      "teks": "1 x 80 mg",
-     "benar": false
+     "benar": false,
+     "alasan": "Dosis tinggi berisiko miopati; slide 1 x 10 mg.",
+     "jebakan": "dosis"
     },
     {
      "teks": "3 x 10 mg",
-     "benar": false
+     "benar": false,
+     "alasan": "Statin diberikan sekali sehari (malam), bukan tiga kali.",
+     "jebakan": "frekuensi"
     }
    ],
    "nilai": "benar",
@@ -638,73 +649,166 @@
    "segmen": [
     "tata-farmako/c4"
    ],
-   "respons": "Diresepkan."
+   "respons": "Diresepkan.",
+   "grup": "obat"
   },
   {
    "id": "acarbose",
    "label": "Acarbose",
    "aksi": "Resepkan acarbose",
    "nama": "Acarbose",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "netral",
    "alasan": "Alternatif obat kedua; tidak perlu bila sudah memakai sulfonilurea.",
-   "respons": "Diresepkan."
+   "respons": "Diresepkan.",
+   "grup": "obat",
+   "tipe": "segolongan"
   },
   {
    "id": "insulin",
    "label": "Insulin basal",
    "aksi": "Mulai insulin basal",
    "nama": "Insulin basal",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "salah",
    "alasan": "HbA1c 8,2% (< 9%) belum indikasi insulin menurut algoritme slide; mulai kombinasi 2 obat oral.",
-   "respons": "Diresepkan."
+   "respons": "Diresepkan.",
+   "grup": "obat",
+   "tipe": "segolongan"
   },
   {
    "id": "dexa",
    "label": "Deksametason",
    "aksi": "Berikan deksametason",
    "nama": "Deksametason untuk lemas",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "berbahaya",
    "alasan": "Kortikosteroid menaikkan gula darah dan memperburuk kontrol glikemik.",
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "grup": "obat",
+   "tipe": "kontraindikasi"
   },
   {
    "id": "d40",
    "label": "D40%",
    "aksi": "Berikan infus D40%",
    "nama": "Infus D40%",
-   "jenis": "cairan",
    "dosisOpsi": [],
    "nilai": "berbahaya",
    "alasan": "Pasien hiperglikemia, bukan hipoglikemia; dekstrosa memperberat hiperglikemia.",
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "grup": "cairan",
+   "tipe": "kontraindikasi"
   },
   {
    "id": "amox",
    "label": "Amoksisilin",
    "aksi": "Resepkan amoksisilin",
    "nama": "Amoksisilin 3 x 500 mg",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "salah",
    "alasan": "Tidak ada tanda infeksi bakteri.",
-   "respons": "Diresepkan."
+   "respons": "Diresepkan.",
+   "grup": "obat",
+   "tipe": "berlebihan"
   },
   {
    "id": "vitb",
    "label": "Vitamin B",
    "aksi": "Resepkan vitamin B",
    "nama": "Vitamin B kompleks",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "netral",
    "alasan": "Tidak mengatasi penyebab lemas; tidak wajib.",
-   "respons": "Diresepkan."
+   "respons": "Diresepkan.",
+   "grup": "obat",
+   "tipe": "berlebihan"
+  },
+  {
+   "id": "evala1c",
+   "label": "Evaluasi HbA1c",
+   "aksi": "Jadwalkan evaluasi HbA1c",
+   "nama": "Evaluasi HbA1c setelah 3 bulan terapi",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Algoritme slide: bila target belum tercapai dalam 3 bulan, naik ke 3 obat lalu insulin; evaluasi dengan HbA1c 3 bulan.",
+   "dosisOpsi": [],
+   "respons": "Jadwal kontrol HbA1c 3 bulan lagi dicatat.",
+   "segmen": [
+    "tata-farmako/c5"
+   ]
+  },
+  {
+   "id": "a1c2",
+   "label": "HbA1c berkala",
+   "aksi": "Cek HbA1c tiap 2 minggu",
+   "nama": "Pemeriksaan HbA1c tiap 2 minggu",
+   "grup": "monitoring",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "HbA1c mencerminkan rata-rata glukosa sekitar 3 bulan; diperiksa ulang tiap 3 bulan, bukan 2 minggu.",
+   "dosisOpsi": [],
+   "respons": "Dicatat."
+  },
+  {
+   "id": "glib",
+   "label": "Glibenklamid",
+   "aksi": "Tambahkan glibenklamid",
+   "nama": "Glibenklamid 5 mg di samping glimepiride",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Dua sulfonilurea sekaligus tidak menambah manfaat dan melipatgandakan risiko hipoglikemia; kombinasi harus beda mekanisme (slide).",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "aspirin",
+   "label": "Aspirin",
+   "aksi": "Berikan aspirin",
+   "nama": "Aspirin 1 x 80 mg pencegahan primer",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Belum ada penyakit kardiovaskular (EKG dan ABI normal); aspirin bukan bagian kunci slide untuk kasus ini.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "dietmitos",
+   "label": "Diet tanpa nasi",
+   "aksi": "Larang nasi total",
+   "nama": "Larang nasi sama sekali, ganti dengan madu dan singkong",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Mitos: madu tetap gula sederhana; diet DM mengatur jumlah kalori dan komposisi (karbohidrat 45–65%), bukan melarang nasi.",
+   "dosisOpsi": [],
+   "respons": "Pasien bingung harus makan apa."
+  },
+  {
+   "id": "tundaoho",
+   "label": "Tunda obat",
+   "aksi": "Gaya hidup dulu 3 bulan",
+   "nama": "Tunda OHO, coba modifikasi gaya hidup saja 3 bulan",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "HbA1c 8,2% (≥ 7,5%): algoritme slide langsung kombinasi 2 obat bersama gaya hidup; menunda obat membiarkan glukosa tinggi.",
+   "dosisOpsi": [],
+   "respons": "Dicatat; gula darah tetap tinggi."
+  },
+  {
+   "id": "rujukspd",
+   "label": "Rujuk",
+   "aksi": "Rujuk ke spesialis",
+   "nama": "Rujuk ke spesialis penyakit dalam karena HbA1c > 7%",
+   "grup": "rujukan",
+   "nilai": "salah",
+   "tipe": "berlebihan",
+   "alasan": "DM tipe 2 tanpa komplikasi akut ditangani rawat jalan dengan OHO; HbA1c > 7% bukan indikasi rujuk.",
+   "dosisOpsi": [],
+   "respons": "Surat rujukan dibuat."
   }
  ],
  "status": [],
@@ -720,14 +824,86 @@
    "DM tipe 2 dengan hipertensi"
   ],
   "dd": [
-   "Diabetes insipidus",
-   "Hipertiroidisme"
+   {
+    "teks": "Diabetes insipidus",
+    "alasan": "Poliuria pada diabetes insipidus tanpa hiperglikemia; di sini GDP 186, HbA1c 8,2%, glukosuria +2."
+   },
+   {
+    "teks": "Hipertiroidisme",
+    "alasan": "Tiroid tidak membesar, nadi 84, tidak tremor; BB justru berlebih (IMT 32,5)."
+   }
   ],
   "pengecoh": [
-   "DM tipe 1",
-   "Gagal ginjal kronik",
-   "Sindrom Cushing"
+   {
+    "teks": "DM tipe 1",
+    "jenis": "lookalike",
+    "alasan": "Usia 55 tahun, obesitas dengan akantosis nigrikans, keton urin negatif: profil resistensi insulin (tipe 2)."
+   },
+   {
+    "teks": "Sindrom Cushing",
+    "jenis": "lookalike",
+    "alasan": "Tidak ada moon face, striae lebar, atau buffalo hump; obesitas sentral dengan akantosis."
+   },
+   {
+    "teks": "Prediabetes",
+    "jenis": "derajat",
+    "alasan": "HbA1c 8,2% dan GDP 186 sudah di atas batas diabetes (≥ 6,5% dan ≥ 126)."
+   },
+   {
+    "teks": "DM tipe 2 terkontrol",
+    "jenis": "derajat",
+    "alasan": "HbA1c 8,2% di atas target < 7%: belum terkontrol."
+   },
+   {
+    "teks": "Hiperglikemia hiperosmolar",
+    "jenis": "komplikasi",
+    "alasan": "Kompos mentis, tidak dehidrasi berat, GDS 262 (HHS biasanya > 600)."
+   },
+   {
+    "teks": "Nefropati diabetik",
+    "jenis": "komplikasi",
+    "alasan": "Protein urin negatif, kreatinin 0,8, eGFR 82: belum ada bukti nefropati."
+   },
+   {
+    "teks": "Retinopati diabetik",
+    "jenis": "komplikasi",
+    "alasan": "Funduskopi belum tampak retinopati."
+   },
+   {
+    "teks": "Penyakit arteri perifer",
+    "jenis": "komplikasi",
+    "alasan": "Pulsasi dorsalis pedis kuat dan ABI 1,0."
+   },
+   {
+    "teks": "Gagal ginjal kronik",
+    "jenis": "komplikasi",
+    "alasan": "Kreatinin 0,8 dan eGFR 82: fungsi ginjal baik."
+   }
   ],
+  "klasifikasi": {
+   "tanya": "Status gizi (IMT kriteria Asia-Pasifik)?",
+   "opsi": [
+    {
+     "teks": "Normoweight",
+     "benar": false,
+     "alasan": "IMT 32,5 jauh di atas 18,5–22,9."
+    },
+    {
+     "teks": "Berat badan lebih",
+     "benar": false,
+     "alasan": "Berat badan lebih adalah IMT 23–24,9; pasien 32,5."
+    },
+    {
+     "teks": "Obesitas I",
+     "benar": false,
+     "alasan": "Obesitas I adalah IMT 25–29,9; pasien 32,5."
+    },
+    {
+     "teks": "Obesitas II",
+     "benar": true
+    }
+   ]
+  },
   "segmen": [
    "diagnosis/c3",
    "diagnosis/c5"
@@ -793,17 +969,30 @@
   {
    "id": "e8",
    "teks": "Obat boleh dihentikan bila gula sudah normal",
-   "kunci": false
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "DM tidak sembuh; obat dihentikan sendiri membuat gula naik lagi. Penyesuaian obat hanya oleh dokter."
   },
   {
    "id": "e9",
    "teks": "Gula aren aman, boleh dikonsumsi bebas",
-   "kunci": false
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Gula aren tetap gula sederhana yang menaikkan glukosa darah."
   },
   {
    "id": "e10",
    "teks": "Kaki kesemutan cukup direndam air panas",
-   "kunci": false
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Kaki dengan sensasi berkurang mudah melepuh karena air panas tanpa terasa; periksa kaki setiap hari, jangan rendam air panas."
+  },
+  {
+   "id": "e11",
+   "teks": "Makan sebanyak-banyaknya buah karena manis alami tidak menaikkan gula",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Buah tetap mengandung gula; porsi diatur dalam jatah kalori."
   }
  ],
  "disposisi": {
@@ -811,21 +1000,39 @@
   "alasanOpsi": [
    {
     "teks": "Tanpa komplikasi akut: rawat jalan, modifikasi gaya hidup dan OHO, evaluasi HbA1c dalam 3 bulan",
-    "benar": true
+    "benar": true,
+    "jenis": "tepat"
    },
    {
     "teks": "Perlu rawat inap untuk mulai insulin",
-    "benar": false
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "HbA1c 8,2% tanpa gejala berat: OHO kombinasi cukup, tidak perlu insulin atau rawat inap."
    },
    {
     "teks": "Pulang tanpa kontrol karena keluhan ringan",
-    "benar": false
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "DM butuh pemantauan berkala dan penyesuaian obat."
    },
    {
     "teks": "Rujuk ke spesialis karena HbA1c di atas 7%",
-    "benar": false
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "HbA1c > 7% tanpa komplikasi bukan indikasi rujuk."
+   },
+   {
+    "teks": "Kontrol bila ada keluhan saja",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "DM sering tanpa gejala; kontrol harus terjadwal, bukan menunggu keluhan."
    }
-  ]
+  ],
+  "penjelasan": {
+   "pulang": "Pulang tanpa jadwal kontrol membuat target HbA1c dan efek samping obat tidak terpantau.",
+   "rawat": "Tidak ada komplikasi akut (sadar, tidak dehidrasi, tidak ketosis): rawat inap berlebihan.",
+   "rujuk": "DM tipe 2 tanpa komplikasi berat ditangani di layanan ini; tidak perlu dirujuk."
+  }
  },
  "targetWaktu": [],
  "catatan": [

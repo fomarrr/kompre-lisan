@@ -613,34 +613,33 @@
    "label": "Monitor, IV",
    "aksi": "Pasang monitor dan akses IV",
    "nama": "Pasang monitor EKG dan akses IV",
-   "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "benar",
    "alasan": "Monitor, oksigen, dan IV line adalah langkah awal terapi (slide).",
    "segmen": [
     "tata-mona/c2"
    ],
-   "respons": "Monitor terpasang: irama sinus 60 x/menit. IV line terpasang."
+   "respons": "Monitor terpasang: irama sinus 60 x/menit. IV line terpasang.",
+   "grup": "monitoring"
   },
   {
    "id": "o2",
    "label": "Oksigen",
    "aksi": "Berikan oksigen",
    "nama": "Oksigen nasal kanul",
-   "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "benar",
    "alasan": "SpO2 93%, di bawah 95%: berikan oksigen (slide).",
    "segmen": [
     "tata-mona/c2"
-   ]
+   ],
+   "grup": "oksigen"
   },
   {
    "id": "isdn",
    "label": "ISDN",
    "aksi": "Berikan ISDN",
    "nama": "ISDN sublingual",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "5 mg SL",
@@ -648,25 +647,29 @@
     },
     {
      "teks": "10 mg SL",
-     "benar": false
+     "benar": false,
+     "alasan": "Slide: ISDN 5 mg SL, boleh diulang 3x tiap 5 menit; 10 mg sekali beri berisiko hipotensi.",
+     "jebakan": "dosis"
     },
     {
      "teks": "5 mg IV bolus",
-     "benar": false
+     "benar": false,
+     "alasan": "ISDN untuk nyeri iskemik diberikan sublingual, bukan bolus IV.",
+     "jebakan": "rute"
     }
    ],
    "nilai": "benar",
    "alasan": "Nitrat untuk nyeri iskemik; tidak ada kontraindikasi (TD 140/90, nadi 60, tanpa sildenafil).",
    "segmen": [
     "tata-mona/c3"
-   ]
+   ],
+   "grup": "obat"
   },
   {
    "id": "asa",
    "label": "Aspirin",
    "aksi": "Berikan aspirin",
    "nama": "Aspirin",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "160–325 mg dikunyah",
@@ -674,11 +677,15 @@
     },
     {
      "teks": "80 mg ditelan",
-     "benar": false
+     "benar": false,
+     "alasan": "80 mg adalah dosis pemeliharaan; loading 160–325 mg dan dikunyah agar cepat diserap.",
+     "jebakan": "dosis"
     },
     {
      "teks": "500 mg ditelan",
-     "benar": false
+     "benar": false,
+     "alasan": "Di atas dosis loading slide (160–325 mg) dan ditelan, bukan dikunyah.",
+     "jebakan": "dosis"
     }
    ],
    "nilai": "benar",
@@ -686,14 +693,14 @@
    "segmen": [
     "tata-mona/c4"
    ],
-   "respons": "Diberikan, dikunyah."
+   "respons": "Diberikan, dikunyah.",
+   "grup": "obat"
   },
   {
    "id": "clopi",
    "label": "Clopidogrel",
    "aksi": "Berikan clopidogrel",
    "nama": "Clopidogrel",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "300 mg",
@@ -701,11 +708,15 @@
     },
     {
      "teks": "75 mg",
-     "benar": false
+     "benar": false,
+     "alasan": "75 mg adalah dosis harian pemeliharaan, bukan loading.",
+     "jebakan": "harian-perkali"
     },
     {
      "teks": "150 mg",
-     "benar": false
+     "benar": false,
+     "alasan": "Bukan dosis loading; slide: 300 mg (600 mg hanya bila PCI primer).",
+     "jebakan": "dosis"
     }
    ],
    "nilai": "benar",
@@ -713,14 +724,14 @@
    "segmen": [
     "tata-mona/c4"
    ],
-   "respons": "Diberikan."
+   "respons": "Diberikan.",
+   "grup": "obat"
   },
   {
    "id": "morfin",
    "label": "Morfin",
    "aksi": "Berikan morfin",
    "nama": "Morfin IV",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "2 mg dalam 10–30 menit",
@@ -728,11 +739,15 @@
     },
     {
      "teks": "10 mg bolus cepat",
-     "benar": false
+     "benar": false,
+     "alasan": "Satu ampul utuh bolus cepat berisiko depresi napas dan hipotensi; slide: diencerkan, 2 mg pelan.",
+     "jebakan": "dosis"
     },
     {
      "teks": "0,5 mg",
-     "benar": false
+     "benar": false,
+     "alasan": "Terlalu kecil untuk meredakan nyeri; slide 2 mg (1–5 mg) bisa diulang.",
+     "jebakan": "dosis"
     }
    ],
    "nilai": "benar",
@@ -740,14 +755,14 @@
    "segmen": [
     "tata-mona/c5"
    ],
-   "respons": "Nyeri berkurang sedikit."
+   "respons": "Nyeri berkurang sedikit.",
+   "grup": "obat"
   },
   {
    "id": "strepto",
    "label": "Streptokinase",
    "aksi": "Berikan streptokinase",
    "nama": "Streptokinase (fibrinolitik)",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "1,5 juta unit dalam 100 cc NS/D5 selama 30–60 menit",
@@ -755,11 +770,15 @@
     },
     {
      "teks": "250.000 unit bolus IV",
-     "benar": false
+     "benar": false,
+     "alasan": "Dosis terlalu kecil; slide 1,5 juta unit.",
+     "jebakan": "dosis"
     },
     {
      "teks": "1,5 juta unit bolus IV cepat",
-     "benar": false
+     "benar": false,
+     "alasan": "Streptokinase diinfus 30–60 menit; bolus cepat memicu hipotensi berat.",
+     "jebakan": "rute"
     }
    ],
    "nilai": "benar",
@@ -767,14 +786,18 @@
    "segmen": [
     "reperfusi/c1",
     "reperfusi/c3"
-   ]
+   ],
+   "grup": "obat",
+   "waktu": {
+    "maksMenit": 30,
+    "alasan": "Door-to-needle fibrinolitik < 30 menit (slide); makin lambat, makin banyak miokard yang mati."
+   }
   },
   {
    "id": "fonda",
    "label": "Fondaparinux",
    "aksi": "Berikan fondaparinux",
    "nama": "Fondaparinux",
-   "jenis": "obat",
    "dosisOpsi": [
     {
      "teks": "2,5 mg IV bolus",
@@ -782,7 +805,15 @@
     },
     {
      "teks": "10 mg IV bolus",
-     "benar": false
+     "benar": false,
+     "alasan": "Empat kali dosis slide (2,5 mg); risiko perdarahan setelah fibrinolitik.",
+     "jebakan": "dosis"
+    },
+    {
+     "teks": "2,5 mg IM",
+     "benar": false,
+     "alasan": "Antikoagulan tidak diberikan IM (hematoma); slide: 2,5 mg IV bolus lalu SC.",
+     "jebakan": "rute"
     }
    ],
    "nilai": "benar",
@@ -790,62 +821,200 @@
    "segmen": [
     "reperfusi/c3"
    ],
-   "respons": "Diberikan; tidak ada perdarahan."
+   "respons": "Diberikan; tidak ada perdarahan.",
+   "grup": "obat"
   },
   {
    "id": "ketorolak",
    "label": "Ketorolak",
    "aksi": "Berikan ketorolak",
    "nama": "Ketorolak 30 mg IV",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "berbahaya",
    "alasan": "NSAID dihindari pada infark akut: menambah risiko kejadian kardiovaskular dan perdarahan bersama antiplatelet/fibrinolitik. Nyeri diatasi nitrat dan morfin.",
-   "respons": "Nyeri sedikit berkurang."
+   "respons": "Nyeri sedikit berkurang.",
+   "grup": "obat",
+   "tipe": "kontraindikasi"
   },
   {
    "id": "guyur",
    "label": "NaCl guyur",
    "aksi": "Guyur NaCl 0,9%",
    "nama": "NaCl 0,9% 1.000 mL diguyur",
-   "jenis": "cairan",
    "dosisOpsi": [],
    "nilai": "salah",
    "alasan": "Ada tanda kongesti (ronki basal, S3; Killip II): cairan bolus memperberat edema paru.",
-   "respons": "Sesak bertambah, ronki makin luas."
+   "respons": "Sesak bertambah, ronki makin luas.",
+   "grup": "cairan",
+   "tipe": "kontraindikasi"
   },
   {
    "id": "tunda",
    "label": "Tunda reperfusi",
    "aksi": "Tunggu troponin dulu",
    "nama": "Tunda reperfusi sampai hasil troponin keluar",
-   "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "salah",
    "alasan": "Reperfusi STEMI < 12 jam tidak menunggu marker; door-to-needle < 30 menit (slide).",
-   "respons": "Menunggu hasil; nyeri tetap."
+   "respons": "Menunggu hasil; nyeri tetap.",
+   "grup": "monitoring",
+   "tipe": "waktu"
   },
   {
    "id": "antasida",
    "label": "Antasida",
    "aksi": "Berikan antasida",
    "nama": "Antasida 15 mL",
-   "jenis": "obat",
    "dosisOpsi": [],
    "nilai": "netral",
    "alasan": "Tidak mengatasi iskemia; bukan prioritas.",
-   "respons": "Tidak ada perubahan."
+   "respons": "Tidak ada perubahan.",
+   "grup": "obat",
+   "tipe": "berlebihan"
   },
   {
    "id": "kateter",
    "label": "Kateter urin",
    "aksi": "Pasang kateter urin",
    "nama": "Pasang kateter urin",
-   "jenis": "prosedur",
    "dosisOpsi": [],
    "nilai": "netral",
    "alasan": "Tidak wajib pada keadaan ini; tidak memengaruhi reperfusi.",
-   "respons": "Urin 50 mL, jernih."
+   "respons": "Urin 50 mL, jernih.",
+   "grup": "prosedur",
+   "tipe": "berlebihan"
+  },
+  {
+   "id": "paha",
+   "label": "Pantau infus",
+   "aksi": "Pantau selama infus",
+   "nama": "Pantau perdarahan, aritmia, hipotensi, alergi (PAHA) selama streptokinase",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Streptokinase dipantau PAHA: perdarahan, aritmia, hipotensi, alergi (slide).",
+   "dosisOpsi": [],
+   "respons": "Tidak ada perdarahan; irama sinus; TD stabil.",
+   "segmen": [
+    "reperfusi/c3"
+   ]
+  },
+  {
+   "id": "nalokson",
+   "label": "Siapkan antidot",
+   "aksi": "Siapkan antidot dan intubasi",
+   "nama": "Siapkan nalokson dan alat intubasi",
+   "grup": "oksigen",
+   "nilai": "benar",
+   "alasan": "Morfin dapat menekan napas: siapkan nalokson dan alat intubasi (slide).",
+   "dosisOpsi": [],
+   "respons": "Nalokson dan set intubasi siap di samping tempat tidur.",
+   "segmen": [
+    "tata-mona/c5"
+   ]
+  },
+  {
+   "id": "rujukpci",
+   "label": "Rujuk PCI",
+   "aksi": "Rujuk ke RS PCI",
+   "nama": "Rujuk ke RS dengan fasilitas PCI untuk angiografi",
+   "grup": "rujukan",
+   "nilai": "benar",
+   "alasan": "Setelah fibrinolitik, rujuk ke faskes PCI untuk angiografi rutin (slide).",
+   "dosisOpsi": [],
+   "waktu": {
+    "setelah": [
+     "strepto"
+    ],
+    "alasan": "PCI lebih dari 2 jam: fibrinolitik dulu, baru rujuk untuk angiografi (slide). Merujuk sebelum fibrinolitik menunda reperfusi."
+   },
+   "respons": "RS PCI menerima rujukan; ambulans disiapkan.",
+   "segmen": [
+    "reperfusi/c5"
+   ]
+  },
+  {
+   "id": "tika",
+   "label": "Ticagrelor",
+   "aksi": "Tambahkan ticagrelor",
+   "nama": "Ticagrelor 180 mg di samping clopidogrel",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Dua penghambat P2Y12 sekaligus menambah perdarahan; bersama fibrinolitik, P2Y12 pilihan slide adalah clopidogrel.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "warfarin",
+   "label": "Warfarin",
+   "aksi": "Berikan warfarin",
+   "nama": "Warfarin 5 mg per oral",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Antikoagulan oral bukan antikoagulan fase akut STEMI; slide memakai fondaparinux setelah streptokinase.",
+   "dosisOpsi": [],
+   "respons": "Diberikan; efek baru muncul berhari-hari."
+  },
+  {
+   "id": "propranolol",
+   "label": "Propranolol IV",
+   "aksi": "Berikan propranolol IV",
+   "nama": "Propranolol 1 mg IV",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Ada tanda gagal jantung (ronki basal, S3; Killip II) dan nadi 60: beta-blocker IV fase akut dapat memicu syok kardiogenik dan bradikardia berat.",
+   "dosisOpsi": [],
+   "respons": "Nadi turun ke 48 x/menit, sesak bertambah."
+  },
+  {
+   "id": "nifedipin",
+   "label": "Nifedipin SL",
+   "aksi": "Berikan nifedipin SL",
+   "nama": "Nifedipin 10 mg sublingual",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "usang",
+   "alasan": "Nifedipin kerja cepat sublingual sudah ditinggalkan: hipotensi mendadak dan takikardia refleks memperberat iskemia.",
+   "dosisOpsi": [],
+   "respons": "TD turun ke 105/70, nadi naik, nyeri tetap."
+  },
+  {
+   "id": "lidokain",
+   "label": "Lidokain",
+   "aksi": "Berikan lidokain",
+   "nama": "Lidokain 1 mg/kg IV profilaksis aritmia",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Lidokain profilaksis pada infark sudah ditinggalkan: tidak menurunkan kematian dan menambah risiko asistol.",
+   "dosisOpsi": [],
+   "respons": "Tidak ada perubahan."
+  },
+  {
+   "id": "ceftri",
+   "label": "Antibiotik",
+   "aksi": "Berikan antibiotik",
+   "nama": "Seftriakson 1 g IV",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Leukositosis ringan pada infark adalah reaksi stres, bukan infeksi; antibiotik tidak perlu.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "rujuklangsung",
+   "label": "Rujuk segera",
+   "aksi": "Rujuk sekarang juga",
+   "nama": "Rujuk segera ke RS PCI sebelum fibrinolitik",
+   "grup": "rujukan",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "PCI tidak tercapai < 120 menit: merujuk tanpa fibrinolitik menunda reperfusi lebih dari 2 jam (slide: fibrinolitik dulu).",
+   "dosisOpsi": [],
+   "respons": "Ambulans dipanggil; nyeri tetap selama menunggu."
   }
  ],
  "status": [
@@ -1024,9 +1193,9 @@
   }
  ],
  "diagnosis": {
-  "kerja": "STEMI inferoposterolateral onset 4 jam, Killip II",
+  "kerja": "STEMI inferoposterolateral",
   "sinonim": [
-   "STEMI inferoposterolateral",
+   "STEMI inferoposterolateral onset 4 jam, Killip II",
    "STEMI inferior posterior lateral",
    "STEMI inferoposterolateral Killip II",
    "STEMI",
@@ -1035,14 +1204,91 @@
    "IMA STEMI"
   ],
   "dd": [
-   "Diseksi aorta",
-   "Emboli paru"
+   {
+    "teks": "Diseksi aorta",
+    "alasan": "Nyeri menekan, bukan merobek; pulsasi radialis kanan-kiri sama; mediastinum tidak melebar di foto toraks."
+   },
+   {
+    "teks": "Emboli paru",
+    "alasan": "Tidak ada imobilisasi, operasi, atau perjalanan jauh; elevasi ST mengikuti teritori koroner (inferior, posterior, lateral)."
+   }
   ],
   "pengecoh": [
-   "NSTEMI",
-   "Angina pektoris stabil",
-   "Kolik bilier"
+   {
+    "teks": "NSTEMI",
+    "jenis": "derajat",
+    "alasan": "Ada elevasi ST di II, III, aVF, V5–V9; NSTEMI tanpa elevasi ST."
+   },
+   {
+    "teks": "Angina pektoris tidak stabil",
+    "jenis": "derajat",
+    "alasan": "Troponin naik (hs-troponin T 143) dan ada elevasi ST; UAP tanpa kenaikan marker."
+   },
+   {
+    "teks": "STEMI anterior",
+    "jenis": "derajat",
+    "alasan": "Elevasi di II, III, aVF dan V5–V9; V1–V3 justru ST depresi (cermin posterior), bukan elevasi anterior."
+   },
+   {
+    "teks": "STEMI inferior",
+    "jenis": "derajat",
+    "alasan": "Elevasi juga di V5–V6 (lateral) dan V7–V9 (posterior); menyebut inferior saja tidak lengkap."
+   },
+   {
+    "teks": "Angina pektoris stabil",
+    "jenis": "lookalike",
+    "alasan": "Nyeri muncul saat istirahat dan menetap > 30 menit; angina stabil dipicu aktivitas dan hilang dengan istirahat."
+   },
+   {
+    "teks": "Perikarditis akut",
+    "jenis": "lookalike",
+    "alasan": "Nyeri tidak berubah dengan posisi atau napas; elevasi ST regional dengan depresi resiprokal, bukan difus."
+   },
+   {
+    "teks": "Pneumotoraks",
+    "jenis": "lookalike",
+    "alasan": "Tidak ada trauma atau penyakit paru; suara napas vesikuler simetris."
+   },
+   {
+    "teks": "Dispepsia",
+    "jenis": "lookalike",
+    "alasan": "Nyeri tidak berhubungan dengan makan dan ada gejala otonom berat; EKG elevasi ST."
+   },
+   {
+    "teks": "Syok kardiogenik",
+    "jenis": "komplikasi",
+    "alasan": "TD 140/90 dan perfusi masih cukup; syok baru terjadi bila reperfusi terlambat."
+   },
+   {
+    "teks": "Ruptur otot papilaris",
+    "jenis": "komplikasi",
+    "alasan": "Tidak ada murmur holosistolik baru di apeks."
+   }
   ],
+  "klasifikasi": {
+   "tanya": "Kelas Killip?",
+   "opsi": [
+    {
+     "teks": "Killip I",
+     "benar": false,
+     "alasan": "Ada ronki basah halus basal dan S3: sudah ada tanda gagal jantung."
+    },
+    {
+     "teks": "Killip II",
+     "benar": true
+    },
+    {
+     "teks": "Killip III",
+     "benar": false,
+     "alasan": "Ronki hanya di basal, belum edema paru akut di seluruh lapang paru."
+    },
+    {
+     "teks": "Killip IV",
+     "benar": false,
+     "alasan": "TD 140/90 dan perfusi cukup: belum syok kardiogenik."
+    }
+   ]
+  },
   "segmen": [
    "diagnosis/c1",
    "diagnosis/c2"
@@ -1092,17 +1338,30 @@
   {
    "id": "e6",
    "teks": "Boleh pulang bila nyerinya sudah hilang",
-   "kunci": false
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Nyeri yang reda tidak berarti infark selesai; tetap perlu reperfusi, rujukan PCI, dan pemantauan."
   },
   {
    "id": "e7",
    "teks": "Kemungkinan hanya maag, cukup minum obat lambung",
-   "kunci": false
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "EKG menunjukkan STEMI; menyebutnya maag menunda terapi yang menyelamatkan nyawa."
   },
   {
    "id": "e8",
    "teks": "Segera kembali bekerja dan olahraga berat untuk melatih jantung",
-   "kunci": false
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Aktivitas berat segera setelah infark berbahaya; latihan dilakukan bertahap lewat rehabilitasi jantung."
+  },
+  {
+   "id": "e9",
+   "teks": "Aspirin dan clopidogrel boleh dihentikan sendiri bila nyeri sudah hilang",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Antiplatelet ganda dilanjutkan sampai 12 bulan dan aspirin seumur hidup (slide); berhenti sendiri memicu trombosis ulang."
   }
  ],
  "disposisi": {
@@ -1110,21 +1369,39 @@
   "alasanOpsi": [
    {
     "teks": "Setelah fibrinolitik, rujuk ke faskes PCI untuk angiografi",
-    "benar": true
+    "benar": true,
+    "jenis": "tepat"
    },
    {
     "teks": "Nyeri sudah berkurang sehingga cukup rawat jalan",
-    "benar": false
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "STEMI tetap butuh pemantauan dan angiografi meski nyeri reda."
    },
    {
     "teks": "Rawat di bangsal biasa tanpa monitor",
-    "benar": false
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Pasca-fibrinolitik berisiko aritmia reperfusi dan perdarahan; butuh monitor dan rujukan PCI."
    },
    {
     "teks": "Rujuk langsung tanpa reperfusi karena PCI lebih dari 120 menit",
-    "benar": false
+    "benar": false,
+    "jenis": "lain",
+    "alasan": "Justru karena PCI > 120 menit, fibrinolitik diberikan dulu di sini (slide)."
+   },
+   {
+    "teks": "Intubasi elektif dan pasang ventilator di ICU sebelum dirujuk",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Napas spontan dan SpO2 membaik dengan oksigen; intubasi tanpa indikasi menambah risiko."
    }
-  ]
+  ],
+  "penjelasan": {
+   "pulang": "STEMI dengan Killip II tidak boleh dipulangkan: risiko syok, aritmia, dan kematian.",
+   "kontrol": "Rawat jalan terlalu ringan untuk infark akut yang baru difibrinolisis.",
+   "rawat": "RS ini tidak punya cath lab; setelah fibrinolitik pasien perlu angiografi di RS PCI (slide)."
+  }
  },
  "targetWaktu": [
   {
