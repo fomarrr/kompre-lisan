@@ -395,6 +395,15 @@ nf-douching | Bilas vagina dengan antiseptik atau sabun sirih
 nf-tengadah | Kepala ditengadahkan dan berbaring telentang
 nf-rendam | Rendam duduk air hangat
 nf-puasa | Puasa (persiapan operasi)
+== Nutrisi bayi
+nb-teknik | Ajarkan teknik memberi minum (posisi tegak, dot di atas lidah)
+nb-haberman | Dot khusus (Haberman)
+nb-laktasi | Konseling laktasi dan perah ASI
+nb-sendawa | Tegakkan dan sendawakan setelah minum
+nb-telentang | Minum dalam posisi telentang
+nb-madu | Madu atau air gula pengganti ASI
+nb-formula | Hentikan ASI, ganti susu formula
+nb-dotbiasa | Dot biasa dengan lubang diperbesar
 nf-alergen | Hindari dan eliminasi alergen
 == Evaluasi dan skrining
 ev-td-ulang | Ukur ulang TD pada kunjungan berikutnya
@@ -411,6 +420,8 @@ ev-kontrol | Jadwalkan kontrol untuk evaluasi respons terapi
 ev-pmo | Tunjuk PMO dan isi kartu pengobatan TB
 ev-skrining-kontak | Skrining kontak serumah
 ev-dahak | Evaluasi dahak sesuai jadwal pengobatan TB
+ev-timbang | Timbang berat badan berkala
+ev-psikososial | Konseling psikososial pasien dan keluarga
 `;
 
 export default { stabilisasi: bangun(STABIL, "grup"), obat: bangun(OBAT, "golongan"), prosedur: bangun(PROSEDUR, "grup") };

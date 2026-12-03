@@ -1,9 +1,18 @@
 {
  "id": "k20",
+ "format": 2,
  "setting": "puskesmas",
  "akut": false,
  "keterangan": "Poli KIA puskesmas; timbangan bayi, glukometer, dan DPL tersedia; tim celah bibir (bedah plastik, ortodontis, THT) di RS rujukan.",
- "identitas": "By. Ny. Z, 2 hari (diantar tante dan nenek)",
+ "laporanAwal": {
+  "sumber": "Pendaftaran puskesmas",
+  "teks": "Pasien By. Ny. Z, usia 2 hari, bibir sumbing, tampak tenang, diantar oleh tante dan neneknya."
+ },
+ "identitas": {
+  "nama": "By. Ny. Z",
+  "umur": 0.01,
+  "jk": "L"
+ },
  "keluhan": "Bibir sumbing",
  "pembuka": "(Nenek) Dok, cucu saya lahir bibirnya sumbing. Sudah 2 hari belum bisa menyusu, ASI ibunya belum keluar.",
  "vitalAwal": {
@@ -13,109 +22,83 @@
   "suhu": 36.8,
   "spo2": 97
  },
- "anamnesis": [
-  {
-   "id": "a-identitas",
-   "label": "Identitas",
-   "aksi": "Tanyakan identitas bayi dan orang tua",
-   "grup": "Identitas",
-   "tanya": "Siapa nama bayi dan orang tuanya? Usia dan pekerjaan orang tua?",
+ "anamnesis": {
+  "ku-identitas": {
    "jawab": "Bayi Ny. Z, lahir 2 hari lalu. Ibunya 17 tahun, ayahnya 21 tahun, tukang ojek.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-pengantar",
-   "label": "Pengantar",
-   "aksi": "Tanyakan mengapa orang tua tidak ikut",
-   "grup": "Psikososial",
-   "tanya": "Mengapa ibu atau ayahnya tidak ikut mengantar?",
+  "so-tinggal": {
    "jawab": "Ibunya malu dan menangis terus di rumah, ayahnya narik ojek.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-keluarga",
-   "label": "Keluarga",
-   "aksi": "Tanyakan urutan anak dan keluarga",
-   "grup": "Riwayat keluarga",
-   "tanya": "Anak ke berapa? Ada keluarga yang sumbing juga?",
+  "ps-stres": {
+   "jawab": "Ibunya malu dan menangis terus di rumah, ayahnya narik ojek.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  "rpk-serupa": {
    "jawab": "Anak pertama. Paman dari pihak ayah juga sumbing.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-hamil",
-   "label": "Kehamilan",
-   "aksi": "Tanyakan riwayat kehamilan",
-   "grup": "Kehamilan",
-   "tanya": "Selama hamil periksa ke mana? Ada USG? Minum asam folat? Sakit, obat, rokok, atau alkohol?",
+  "og-anc": {
    "jawab": "Periksa ke bidan 2 kali, USG umur 16 minggu sudah kelihatan sumbing. Asam folat tidak rutin. Waktu hamil muda sempat demam dan minum obat warung. Tidak merokok, tapi suami merokok di rumah.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-lahir",
-   "label": "Kelahiran",
-   "aksi": "Tanyakan riwayat kelahiran",
-   "grup": "Kelahiran",
-   "tanya": "Lahir di mana, cukup bulan? Langsung menangis? Berat lahir?",
+  "og-kelahiran": {
    "jawab": "Lahir normal di bidan, cukup bulan, langsung menangis. Berat 3.000 gram.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-menyusu",
-   "label": "Menyusu",
-   "aksi": "Tanyakan masalah menyusu",
-   "grup": "Pascalahir",
-   "tanya": "Bisa menyusu? Tersedak? Susu keluar dari hidung? Menangis kuat?",
+  "og-bblahir": {
+   "jawab": "Lahir normal di bidan, cukup bulan, langsung menangis. Berat 3.000 gram.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  "tk-asi": {
    "jawab": "Belum bisa menyusu langsung, ASI belum keluar, 2 hari hanya diberi sedikit air gula pakai sendok, sering keluar dari hidung. Menangis masih kuat.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
    ]
   },
-  {
-   "id": "a-bak",
-   "label": "BAK, BAB",
-   "aksi": "Tanyakan BAK dan BAB",
-   "grup": "Pascalahir",
-   "tanya": "Sudah BAK dan BAB?",
-   "jawab": "BAK 3 kali hari ini, sudah BAB hitam.",
-   "kunci": false
-  }
- ],
- "pf": [
-  {
-   "id": "f-umum",
-   "label": "KU, antropometri",
-   "aksi": "Nilai KU, BB, tanda vital",
-   "grup": "Umum",
-   "nama": "Keadaan umum dan antropometri",
-   "temuan": "Tampak tenang, menangis kuat, tidak sianosis. BB 2.850 g (turun 5%), PB 49 cm. Nadi 140, napas 44, suhu 36,8 °C. Ubun-ubun datar, mukosa agak kering.",
-   "kunci": false
+  "gi-bab": {
+   "jawab": "BAK 3 kali hari ini, sudah BAB hitam."
   },
-  {
-   "id": "f-celah",
-   "label": "Inspeksi celah",
-   "aksi": "Inspeksi bibir dan langit-langit",
-   "grup": "Mulut",
-   "nama": "Inspeksi bibir, palatum durum, palatum mole, uvula",
-   "temuan": "Celah bibir kiri meluas ke dasar hidung, alveolus terbelah, celah palatum durum dan mole hingga uvula.",
+  "gu-volume": {
+   "jawab": "BAK 3 kali hari ini, sudah BAB hitam."
+  }
+ },
+ "pf": {
+  "ku-umum": {
+   "temuan": "Tampak tenang, menangis kuat, tidak sianosis. BB 2.850 g (turun 5%), PB 49 cm. Nadi 140, napas 44, suhu 36,8 °C. Ubun-ubun datar, mukosa agak kering."
+  },
+  "an-bbtb": {
+   "temuan": "Tampak tenang, menangis kuat, tidak sianosis. BB 2.850 g (turun 5%), PB 49 cm. Nadi 140, napas 44, suhu 36,8 °C. Ubun-ubun datar, mukosa agak kering."
+  },
+  "kp-mulut": {
+   "temuan": "Celah bibir kiri meluas ke dasar hidung, alveolus terbelah, celah palatum durum dan mole hingga uvula. Unilateral kiri, komplet (bibir, alveolus, palatum penuh).",
    "kunci": true,
    "segmen": [
-    "pf/c1"
+    "pf/c1",
+    "pf/c2"
    ],
    "gambar": [
     {
@@ -123,24 +106,7 @@
     }
    ]
   },
-  {
-   "id": "f-luas",
-   "label": "Lokasi dan luas",
-   "aksi": "Tentukan sisi dan luas celah",
-   "grup": "Mulut",
-   "nama": "Lokasi dan luas celah",
-   "temuan": "Unilateral kiri, komplet (bibir, alveolus, palatum penuh).",
-   "kunci": true,
-   "segmen": [
-    "pf/c2"
-   ]
-  },
-  {
-   "id": "f-tessier",
-   "label": "Celah wajah lain",
-   "aksi": "Cari celah wajah lain (Tessier)",
-   "grup": "Wajah",
-   "nama": "Klasifikasi Tessier",
+  "kp-wajah": {
    "temuan": "Tidak ada celah wajah lain; mata, hidung, telinga normal.",
    "kunci": true,
    "segmen": [
@@ -152,513 +118,255 @@
     }
    ]
   },
-  {
-   "id": "f-rahang",
-   "label": "Rahang, lidah",
-   "aksi": "Periksa rahang dan lidah",
-   "grup": "Mulut",
-   "nama": "Mandibula dan lidah",
-   "temuan": "Mandibula normal, tidak ada glossoptosis.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Menyingkirkan sekuens Pierre Robin."
+  "kp-bentuk": {
+   "temuan": "Mandibula normal, tidak ada glossoptosis."
   },
-  {
-   "id": "f-jantung",
-   "label": "Jantung, paru",
-   "aksi": "Auskultasi jantung dan paru",
-   "grup": "Toraks",
-   "nama": "Jantung dan paru",
-   "temuan": "Bunyi jantung normal tanpa murmur; paru bersih, tidak ada ronki.",
-   "kunci": false
+  "jt-auskultasi": {
+   "temuan": "Bunyi jantung normal tanpa murmur; paru bersih, tidak ada ronki."
+  },
+  "pr-auskultasi": {
+   "temuan": "Bunyi jantung normal tanpa murmur; paru bersih, tidak ada ronki."
   }
- ],
- "pp": [
-  {
-   "id": "dpl",
-   "label": "DPL",
-   "aksi": "Pesan DPL",
-   "grup": "Lab",
-   "tes": "DPL pra-operasi",
-   "tersedia": true,
-   "waktuMenit": 30,
+ },
+ "penunjang": {
+  "dpl": {
    "hasil": "Hb 16,8; leukosit 12.000; trombosit 250.000 (nilai neonatus)",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "oae",
-   "label": "Skrining dengar",
-   "aksi": "Pesan skrining pendengaran",
-   "grup": "THT",
-   "tes": "OAE (otoacoustic emission)",
-   "tersedia": false,
-   "waktuMenit": 1440,
+  "oae": {
    "hasil": "Dirujuk; dijadwalkan di RS.",
    "kunci": true,
    "segmen": [
     "pp/c2"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "eko",
-   "label": "Ekokardiografi",
-   "aksi": "Pesan ekokardiografi",
-   "grup": "Pencitraan",
-   "tes": "Ekokardiografi",
-   "tersedia": false,
-   "waktuMenit": 1440,
+  "eko": {
    "hasil": "Tidak diindikasikan: tanpa murmur atau sianosis.",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "gds",
-   "label": "Gula darah",
-   "aksi": "Cek gula darah",
-   "grup": "Lab",
-   "tes": "Gula darah kapiler",
-   "tersedia": true,
-   "waktuMenit": 5,
-   "hasil": "GDS 58 mg/dL",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Asupan kurang 2 hari; boleh dicek, tidak dinilai."
+  "gds": {
+   "hasil": "GDS 58 mg/dL"
   },
-  {
-   "id": "kromosom",
-   "label": "Analisis kromosom",
-   "aksi": "Pesan analisis kromosom",
-   "grup": "Lab",
-   "tes": "Analisis kromosom",
-   "tersedia": false,
-   "waktuMenit": 20160,
+  "kariotip": {
    "hasil": "Tidak tersedia.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tanpa kelainan penyerta yang mengarah sindrom."
+   "tersedia": false
+  },
+  "hb-poct": {
+   "hasil": "Hb 16,8 g/dL"
   }
- ],
- "tindakan": [
-  {
-   "id": "teknik",
-   "label": "Teknik menyusui",
-   "aksi": "Ajarkan teknik menyusui",
-   "nama": "Ajarkan posisi tegak, dot di atas lidah, jari di bawah dagu",
-   "grup": "prosedur",
+ },
+ "tindakan": {
+  "nb-teknik": {
    "nilai": "benar",
    "alasan": "Teknik menyusui bayi celah (slide).",
-   "dosisOpsi": [],
    "respons": "Bayi mulai mengisap ASI perah.",
    "segmen": [
     "edukasi/c2"
    ]
   },
-  {
-   "id": "haberman",
-   "label": "Dot khusus",
-   "aksi": "Berikan dot Haberman",
-   "nama": "Dot Haberman bila tidak bisa menyusu langsung",
-   "grup": "prosedur",
+  "nb-haberman": {
    "nilai": "benar",
    "alasan": "Nutrisi biasa dengan dot Haberman, tidak perlu NGT (slide).",
-   "dosisOpsi": [],
    "respons": "Dot diberikan.",
    "segmen": [
     "edukasi/c1"
    ]
   },
-  {
-   "id": "perah",
-   "label": "ASI perah",
-   "aksi": "Bantu perah ASI",
-   "nama": "Konseling laktasi dan perah ASI",
-   "grup": "prosedur",
+  "nb-laktasi": {
    "nilai": "benar",
    "alasan": "ASI tetap nutrisi utama; perah agar produksi meningkat.",
-   "dosisOpsi": [],
    "respons": "Nenek diajari memijat dan memerah."
   },
-  {
-   "id": "sendawa",
-   "label": "Sendawakan",
-   "aksi": "Ajarkan sendawa dan posisi",
-   "nama": "Tegakkan 20 menit dan sendawakan setelah minum",
-   "grup": "prosedur",
+  "nb-sendawa": {
    "nilai": "benar",
    "alasan": "Setelah minum tegakkan 20 menit, sering sendawakan (slide).",
-   "dosisOpsi": [],
    "respons": "Dicontohkan.",
    "segmen": [
     "edukasi/c3"
    ]
   },
-  {
-   "id": "timbang",
-   "label": "Timbang BB",
-   "aksi": "Timbang BB tiap minggu",
-   "nama": "Timbang BB tiap minggu",
-   "grup": "monitoring",
+  "ev-timbang": {
    "nilai": "benar",
    "alasan": "Pantau BB tiap minggu (slide); syarat operasi ≥ 5 kg.",
-   "dosisOpsi": [],
    "respons": "Jadwal timbang dicatat.",
    "segmen": [
     "edukasi/c1",
     "tatalaksana/c4"
    ]
   },
-  {
-   "id": "rujuk",
-   "label": "Rujuk tim celah",
-   "aksi": "Rujuk ke tim celah bibir",
-   "nama": "Rujuk bedah plastik/tim celah: NAM, labioplasti 3–6 bulan",
-   "grup": "rujukan",
-   "nilai": "benar",
-   "alasan": "Tahapan: mouth feeder/NAM neonatus, labioplasti 3–6 bulan, palatoplasti 12–24 bulan (slide).",
-   "dosisOpsi": [],
-   "respons": "Rujukan terjadwal.",
-   "segmen": [
-    "tatalaksana/c1",
-    "tatalaksana/c2"
-   ]
-  },
-  {
-   "id": "konseling",
-   "label": "Konseling ibu",
-   "aksi": "Libatkan dan konseling ibu",
-   "nama": "Konseling psikososial ibu dan keluarga",
-   "grup": "rujukan",
+  "ev-psikososial": {
    "nilai": "benar",
    "alasan": "Masalah psikis keluarga (slide); ibu remaja malu.",
-   "dosisOpsi": [],
    "respons": "Kunjungan rumah dijadwalkan."
   },
-  {
-   "id": "telentang",
-   "label": "Susu telentang",
-   "aksi": "Beri susu sambil telentang",
-   "nama": "Minum susu dalam posisi telentang",
-   "grup": "prosedur",
+  "nb-telentang": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Bayi celah palatum berisiko aspirasi; posisi harus tegak (slide).",
-   "dosisOpsi": [],
    "respons": "Bayi tersedak dan batuk."
   },
-  {
-   "id": "madu",
-   "label": "Madu",
-   "aksi": "Beri madu atau air gula",
-   "nama": "Madu atau air gula pengganti ASI",
-   "grup": "prosedur",
+  "nb-madu": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Madu pada bayi berisiko botulisme; air gula tidak cukup gizi.",
-   "dosisOpsi": [],
    "respons": "Bayi tetap lapar."
   },
-  {
-   "id": "ngt",
-   "label": "NGT",
-   "aksi": "Pasang NGT rutin",
-   "nama": "Pasang NGT untuk semua minum",
-   "grup": "prosedur",
+  "kt-ngt": {
    "nilai": "salah",
-   "tipe": "berlebihan",
    "alasan": "Slide: nutrisi biasa, tidak perlu NGT; bayi bisa minum dengan dot khusus.",
-   "dosisOpsi": [],
    "respons": "NGT terpasang, bayi rewel."
   },
-  {
-   "id": "labiosegera",
-   "label": "Operasi segera",
-   "aksi": "Labioplasti sekarang",
-   "nama": "Labioplasti segera usia 2 hari",
-   "grup": "rujukan",
+  "nb-formula": {
    "nilai": "salah",
-   "tipe": "waktu",
-   "alasan": "Rule of 10: ≥ 10 minggu, ≥ 5 kg, Hb > 10 (slide).",
-   "dosisOpsi": [],
-   "respons": "Ditolak tim bedah."
-  },
-  {
-   "id": "tunda10",
-   "label": "Tunda operasi",
-   "aksi": "Tunda semua sampai 2 tahun",
-   "nama": "Tunda labioplasti dan palatoplasti sampai usia 2 tahun",
-   "grup": "rujukan",
-   "nilai": "salah",
-   "tipe": "waktu",
-   "alasan": "Labioplasti 3–6 bulan; terapi sebaiknya sebelum 10 bulan agar bicara terlatih (slide).",
-   "dosisOpsi": [],
-   "respons": "Rencana mundur."
-  },
-  {
-   "id": "susuformula",
-   "label": "Ganti formula",
-   "aksi": "Ganti susu formula saja",
-   "nama": "Hentikan ASI, ganti susu formula",
-   "grup": "prosedur",
-   "nilai": "salah",
-   "tipe": "usang",
    "alasan": "Bayi celah tetap bisa diberi ASI perah dengan dot khusus.",
-   "dosisOpsi": [],
    "respons": "ASI ibu berhenti."
   },
-  {
-   "id": "infus",
-   "label": "Infus D10",
-   "aksi": "Pasang infus dekstrosa",
-   "nama": "Infus D10% rutin",
-   "grup": "cairan",
+  "cr-d10": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Bayi menangis kuat dan bisa minum dengan teknik benar; infus bila tidak bisa minum atau hipoglikemia berat.",
-   "dosisOpsi": [],
    "respons": "Infus dipasang."
   },
-  {
-   "id": "antibiotik",
-   "label": "Antibiotik",
-   "aksi": "Berikan antibiotik profilaksis",
-   "nama": "Amoksisilin profilaksis otitis media",
-   "grup": "obat",
+  "amoksisilin": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Belum ada infeksi; otitis media dipantau.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "dotbiasa",
-   "label": "Dot biasa",
-   "aksi": "Pakai dot biasa lubang besar",
-   "nama": "Dot biasa dengan lubang diperbesar",
-   "grup": "prosedur",
+  "nb-dotbiasa": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Aliran deras berisiko tersedak; dot Haberman mengatur aliran.",
-   "dosisOpsi": [],
    "respons": "Bayi tersedak."
   },
-  {
-   "id": "o2",
-   "label": "Oksigen",
-   "aksi": "Berikan oksigen",
-   "nama": "Oksigen nasal kanul",
-   "grup": "oksigen",
+  "o2-nk": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "SpO2 97%, tidak sesak.",
-   "dosisOpsi": [],
    "respons": "Dipasang."
   }
- ],
- "diagnosis": {
-  "kerja": "Cleft lip and palate unilateral sinistra komplet",
-  "sinonim": [
-   "Cleft lip and palate",
-   "Labiopalatoskisis",
-   "Labiognatopalatoskisis unilateral sinistra",
-   "Celah bibir dan langit-langit",
-   "Bibir dan langit-langit sumbing"
-  ],
-  "dd": [],
-  "pengecoh": [
-   {
-    "teks": "Labioskisis saja",
-    "jenis": "derajat",
-    "alasan": "Celah meluas ke alveolus dan palatum."
-   },
-   {
-    "teks": "Palatoskisis saja",
-    "jenis": "derajat",
-    "alasan": "Bibir juga terbelah."
-   },
-   {
-    "teks": "Uvula bifida",
-    "jenis": "derajat",
-    "alasan": "Celah mengenai bibir dan seluruh palatum, bukan hanya uvula."
-   },
-   {
-    "teks": "Celah palatum submukosa",
-    "jenis": "derajat",
-    "alasan": "Celah terbuka terlihat jelas."
-   },
-   {
-    "teks": "Sekuens Pierre Robin",
-    "jenis": "lookalike",
-    "alasan": "Mandibula normal, tidak ada glossoptosis."
-   },
-   {
-    "teks": "Celah wajah Tessier",
-    "jenis": "lookalike",
-    "alasan": "Tidak ada celah wajah di luar bibir dan palatum."
-   },
-   {
-    "teks": "Sindrom Patau",
-    "jenis": "lookalike",
-    "alasan": "Tanpa kelainan multipel (polidaktili, mikroftalmia, kelainan jantung)."
-   },
-   {
-    "teks": "Otitis media",
-    "jenis": "komplikasi",
-    "alasan": "Belum ada tanda infeksi telinga; risiko di kemudian hari."
-   },
-   {
-    "teks": "Pneumonia aspirasi",
-    "jenis": "komplikasi",
-    "alasan": "Paru bersih, tidak sesak, tidak demam."
-   },
-   {
-    "teks": "Gizi buruk",
-    "jenis": "komplikasi",
-    "alasan": "BB turun 5% di hari kedua masih fisiologis."
-   }
-  ],
-  "klasifikasi": {
-   "tanya": "Lokasi dan luas celah?",
-   "opsi": [
-    {
-     "teks": "Celah bibir unilateral inkomplet",
-     "benar": false,
-     "alasan": "Celah meluas ke dasar hidung, alveolus, dan palatum."
-    },
-    {
-     "teks": "Celah bibir dan palatum anterior unilateral",
-     "benar": false,
-     "alasan": "Palatum mole hingga uvula juga terbelah."
-    },
-    {
-     "teks": "Celah bibir dan palatum unilateral komplet",
-     "benar": true
-    },
-    {
-     "teks": "Celah bibir dan palatum bilateral komplet",
-     "benar": false,
-     "alasan": "Hanya sisi kiri."
-    }
-   ]
-  },
-  "segmen": [
-   "diagnosis/c1"
-  ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Nutrisi biasa, dot Haberman bila tidak bisa menyusu langsung, timbang BB tiap minggu",
+ "konsul": {
+  "sp-bplastik": {
+   "nilai": "benar",
+   "cito": false,
+   "alasan": "Tahapan: mouth feeder/NAM neonatus, labioplasti 3–6 bulan, palatoplasti 12–24 bulan (slide)."
+  }
+ },
+ "edukasi": {
+  "rawat-makan-anak": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Nutrisi biasa, dot Haberman bila tidak bisa menyusu langsung, timbang BB tiap minggu"
+  },
+  "kontrol-bb": {
    "kunci": true,
    "segmen": [
     "edukasi/c1"
    ]
   },
-  {
-   "id": "e2",
-   "teks": "Posisi tegak, jari di bawah dagu, dot di atas lidah",
+  "rawat-dot": {
    "kunci": true,
    "segmen": [
     "edukasi/c2"
-   ]
+   ],
+   "detail": "Posisi tegak, jari di bawah dagu, dot di atas lidah"
   },
-  {
-   "id": "e3",
-   "teks": "Tegakkan 20 menit dan sendawakan setelah minum",
+  "rawat-sendawa": {
    "kunci": true,
    "segmen": [
     "edukasi/c3"
-   ]
+   ],
+   "detail": "Tegakkan 20 menit dan sendawakan setelah minum"
   },
-  {
-   "id": "e4",
-   "teks": "Siapkan alat isap bila susu keluar hidung; hati-hati tersedak",
+  "rawat-tersedak": {
    "kunci": true,
    "segmen": [
     "edukasi/c4"
-   ]
+   ],
+   "detail": "Siapkan alat isap bila susu keluar hidung; hati-hati tersedak"
   },
-  {
-   "id": "e5",
-   "teks": "Catat lama dan frekuensi minum: ± 35 menit tiap 3–4 jam",
+  "rawat-catat-minum": {
    "kunci": true,
    "segmen": [
     "edukasi/c5"
-   ]
+   ],
+   "detail": "Catat lama dan frekuensi minum: ± 35 menit tiap 3–4 jam"
   },
-  {
-   "id": "e6",
-   "teks": "Terapi sebaiknya sebelum 10 bulan",
+  "peny-tindakan": {
    "kunci": true,
    "segmen": [
     "edukasi/c6"
-   ]
+   ],
+   "detail": "Terapi sebaiknya sebelum 10 bulan"
   },
-  {
-   "id": "e7",
-   "teks": "Sumbing karena ibu melanggar pantangan saat hamil",
-   "kunci": false,
-   "jenis": "mitos",
+  "m-pantangan-hamil": {
+   "nilai": "salah",
    "alasan": "Etiologi genetik dan lingkungan (asam folat, rokok, obat); bukan pantangan."
   },
-  {
-   "id": "e8",
-   "teks": "Bayi sumbing tidak boleh diberi ASI",
-   "kunci": false,
-   "jenis": "keliru",
+  "m-asi-dilarang": {
+   "nilai": "salah",
    "alasan": "ASI tetap diberikan dengan teknik dan dot khusus."
   },
-  {
-   "id": "e9",
-   "teks": "Bayi harus dirawat di RS sampai dioperasi",
-   "kunci": false,
-   "jenis": "berlebihan",
+  "b-rawat-sampai": {
+   "nilai": "berlebihan",
    "alasan": "Dirawat di rumah dengan teknik minum benar; operasi terjadwal."
   }
- ],
+ },
+ "diagnosis": {
+  "final": "celah-bibir-langit",
+  "dd": [],
+  "penyerta": [],
+  "pengecoh": {
+   "labioskisis": "Celah meluas ke alveolus dan palatum.",
+   "palatoskisis": "Bibir juga terbelah.",
+   "pierre-robin": "Mandibula normal, tidak ada glossoptosis.",
+   "oma": "Belum ada tanda infeksi telinga; risiko di kemudian hari.",
+   "pneumonia-aspirasi": "Paru bersih, tidak sesak, tidak demam.",
+   "gizi-buruk": "BB turun 5% di hari kedua masih fisiologis."
+  },
+  "klasifikasi": [
+   {
+    "tanya": "Lokasi dan luas celah?",
+    "opsi": [
+     {
+      "teks": "Celah bibir unilateral inkomplet",
+      "benar": false,
+      "alasan": "Celah meluas ke dasar hidung, alveolus, dan palatum."
+     },
+     {
+      "teks": "Celah bibir dan palatum anterior unilateral",
+      "benar": false,
+      "alasan": "Palatum mole hingga uvula juga terbelah."
+     },
+     {
+      "teks": "Celah bibir dan palatum unilateral komplet",
+      "benar": true
+     },
+     {
+      "teks": "Celah bibir dan palatum bilateral komplet",
+      "benar": false,
+      "alasan": "Hanya sisi kiri."
+     }
+    ]
+   }
+  ]
+ },
  "disposisi": {
   "benar": "rujuk",
-  "alasanOpsi": [
-   {
-    "teks": "Ajarkan teknik minum, pantau BB, rujuk terencana ke tim celah bibir",
-    "benar": true,
-    "jenis": "tepat"
-   },
-   {
-    "teks": "Pulang, operasi nanti saja kalau sudah besar",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Labioplasti 3–6 bulan, sebelum 10 bulan (slide)."
-   },
-   {
-    "teks": "Pulang tanpa edukasi menyusui",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Bayi 2 hari belum menyusu; risiko dehidrasi dan aspirasi."
-   },
-   {
-    "teks": "Rujuk IGD untuk operasi darurat",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Bukan kegawatan; operasi mengikuti rule of 10."
-   },
-   {
-    "teks": "Rawat inap di NICU sampai usia operasi",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Bayi stabil; dirawat di rumah."
-   }
-  ],
   "penjelasan": {
    "pulang": "Tanpa rujukan, tahapan operasi dan terapi wicara terlewat; tanpa edukasi menyusui, bayi berisiko dehidrasi.",
-   "kontrol": "Timbang BB di puskesmas tetap dilakukan, tetapi kelainan SKDI 2 perlu rujukan tim celah bibir.",
-   "rawat": "Bayi stabil; rawat inap tidak perlu."
+   "pulang-kontrol": "Timbang BB di puskesmas tetap dilakukan, tetapi kelainan SKDI 2 perlu rujukan tim celah bibir.",
+   "rawat-inap": "Bayi stabil; rawat inap tidak perlu.",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
+ "targetWaktu": [],
  "catatan": [
   "Tidak ada obat dalam kunci slide; tidak ada jebakan dosis."
  ]

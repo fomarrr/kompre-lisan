@@ -4763,8 +4763,48 @@
    "nama": "Puasa (persiapan operasi)"
   },
   {
+   "id": "nb-teknik",
+   "grup": "Nutrisi bayi",
+   "nama": "Ajarkan teknik memberi minum (posisi tegak, dot di atas lidah)"
+  },
+  {
+   "id": "nb-haberman",
+   "grup": "Nutrisi bayi",
+   "nama": "Dot khusus (Haberman)"
+  },
+  {
+   "id": "nb-laktasi",
+   "grup": "Nutrisi bayi",
+   "nama": "Konseling laktasi dan perah ASI"
+  },
+  {
+   "id": "nb-sendawa",
+   "grup": "Nutrisi bayi",
+   "nama": "Tegakkan dan sendawakan setelah minum"
+  },
+  {
+   "id": "nb-telentang",
+   "grup": "Nutrisi bayi",
+   "nama": "Minum dalam posisi telentang"
+  },
+  {
+   "id": "nb-madu",
+   "grup": "Nutrisi bayi",
+   "nama": "Madu atau air gula pengganti ASI"
+  },
+  {
+   "id": "nb-formula",
+   "grup": "Nutrisi bayi",
+   "nama": "Hentikan ASI, ganti susu formula"
+  },
+  {
+   "id": "nb-dotbiasa",
+   "grup": "Nutrisi bayi",
+   "nama": "Dot biasa dengan lubang diperbesar"
+  },
+  {
    "id": "nf-alergen",
-   "grup": "Nonfarmakologis",
+   "grup": "Nutrisi bayi",
    "nama": "Hindari dan eliminasi alergen"
   },
   {
@@ -4836,6 +4876,16 @@
    "id": "ev-dahak",
    "grup": "Evaluasi dan skrining",
    "nama": "Evaluasi dahak sesuai jadwal pengobatan TB"
+  },
+  {
+   "id": "ev-timbang",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Timbang berat badan berkala"
+  },
+  {
+   "id": "ev-psikososial",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Konseling psikososial pasien dan keluarga"
   }
  ]
 }

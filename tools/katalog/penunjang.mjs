@@ -94,6 +94,7 @@ pnif | Peak nasal inspiratory flow | 10 | o | PNIF 120 L/menit | Anak > 80 L/men
 besi | Profil besi (SI, TIBC, feritin) | 120 | o | L: SI 100 µg/dL; TIBC 300 µg/dL; saturasi transferin 33%; feritin 150 ng/mL // P: SI 90 µg/dL; TIBC 310 µg/dL; saturasi transferin 29%; feritin 80 ng/mL ;; SI 80 µg/dL; TIBC 320 µg/dL; saturasi transferin 25%; feritin 40 ng/mL ;; SI 70 µg/dL; TIBC 330 µg/dL; saturasi transferin 21%; feritin 50 ng/mL | Feritin L 30–400, P 13–150 ng/mL; saturasi transferin 20–50%
 elektroforesis-hb | Elektroforesis hemoglobin | 4320 | o | HbA 97%; HbA2 2,5%; HbF 0,5% | HbA2 < 3,5%; HbF < 1%
 ana | ANA dan anti-dsDNA | 1440 | o | ANA negatif; anti-dsDNA negatif. | Negatif
+kariotip | Analisis kromosom (kariotip) | 20160 | o | 46,XX atau 46,XY normal. | –
 rf | RF dan anti-CCP | 120 | o | RF negatif; anti-CCP negatif. | Negatif
 psa | PSA | 120 | o | L: PSA 1,0 ng/mL // P: Tidak relevan untuk perempuan. ;; Tidak relevan untuk anak. | < 4 ng/mL
 cea | CEA | 1440 | o | CEA 1,8 ng/mL | < 5 ng/mL
@@ -146,6 +147,7 @@ eeg | EEG | 120 | o | Gelombang dasar normal, tidak ada gelombang epileptiform. 
 tonometri | Tonometri | 10 | oi | TIO 15 mmHg kanan dan kiri. | 10–21 mmHg
 funduskopi | Funduskopi (konsul mata) | 60 | o | Retina dan papil normal, tidak ada retinopati. | –
 audiometri | Audiometri | 30 | o | Ambang dengar normal (< 25 dB) kedua telinga. ;; Ambang dengar normal kedua telinga. ;; OAE pass kedua telinga. | < 25 dB
+oae | OAE (otoacoustic emission) | 30 | o | OAE pass kedua telinga. | Pass
 emg | ENMG | 120 | o | Konduksi saraf motorik dan sensorik normal. | –
 biopsi | Biopsi/FNAB | 4320 | o | Tidak ada lesi untuk dibiopsi. | –
 `;

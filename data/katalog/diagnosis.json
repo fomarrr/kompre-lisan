@@ -1034,6 +1034,34 @@
   "sinonim": []
  },
  {
+  "id": "celah-bibir-langit",
+  "grup": "Gastrointestinal",
+  "nama": "Celah bibir dan langit-langit",
+  "sinonim": [
+   "labiopalatoskisis",
+   "CLP",
+   "bibir sumbing"
+  ]
+ },
+ {
+  "id": "labioskisis",
+  "grup": "Gastrointestinal",
+  "nama": "Celah bibir saja (labioskisis)",
+  "sinonim": []
+ },
+ {
+  "id": "palatoskisis",
+  "grup": "Gastrointestinal",
+  "nama": "Celah langit-langit saja (palatoskisis)",
+  "sinonim": []
+ },
+ {
+  "id": "pierre-robin",
+  "grup": "Gastrointestinal",
+  "nama": "Sekuens Pierre Robin",
+  "sinonim": []
+ },
+ {
   "id": "isk",
   "grup": "Ginjal dan urologi",
   "nama": "Infeksi saluran kemih bawah (sistitis)",

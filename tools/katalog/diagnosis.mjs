@@ -148,6 +148,10 @@ intususepsi | Intususepsi | invaginasi
 stenosis-pilorus | Stenosis pilorus hipertrofik |
 hirschsprung | Penyakit Hirschsprung |
 atresia-bilier | Atresia bilier |
+celah-bibir-langit | Celah bibir dan langit-langit | labiopalatoskisis; CLP; bibir sumbing
+labioskisis | Celah bibir saja (labioskisis) |
+palatoskisis | Celah langit-langit saja (palatoskisis) |
+pierre-robin | Sekuens Pierre Robin |
 == Ginjal dan urologi
 isk | Infeksi saluran kemih bawah (sistitis) | ISK; sistitis
 pielonefritis | Pielonefritis akut |

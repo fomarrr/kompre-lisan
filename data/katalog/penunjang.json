@@ -1278,6 +1278,20 @@
   "rujukan": "Negatif"
  },
  {
+  "id": "kariotip",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "Analisis kromosom (kariotip)",
+  "waktuMenit": 20160,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "46,XX atau 46,XY normal.",
+  "rujukan": ""
+ },
+ {
   "id": "rf",
   "grup": "Lab lain",
   "sub": "Hormon dan imunologi",
@@ -1977,6 +1991,20 @@
    "bayi": "OAE pass kedua telinga."
   },
   "rujukan": "< 25 dB"
+ },
+ {
+  "id": "oae",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "OAE (otoacoustic emission)",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "OAE pass kedua telinga.",
+  "rujukan": "Pass"
  },
  {
   "id": "emg",
