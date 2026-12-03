@@ -97,10 +97,29 @@
    "500 mg IV sekali sehari"
   ]
  },
+ "mgso4": {
+  "dewasa": [
+   "4 g (10 mL MgSO4 40%)",
+   "4 g IV bolus cepat",
+   "40 g IV"
+  ]
+ },
+ "mgso4-rumatan": {
+  "dewasa": [
+   "6 g (15 mL) dalam 500 mL RL",
+   "6 g/jam"
+  ]
+ },
  "morfin": {
   "dewasa": [
    "2–4 mg",
    "10 mg IV bolus"
+  ]
+ },
+ "nifedipin": {
+  "dewasa": [
+   "10 mg oral",
+   "60 mg oral sekaligus"
   ]
  },
  "ntg": {

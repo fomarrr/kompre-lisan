@@ -320,6 +320,7 @@ hiperemesis | Hiperemesis gravidarum |
 preeklamsia | Preeklamsia |
 preeklamsia-berat | Preeklamsia berat |
 eklamsia | Eklamsia |
+hellp | Sindrom HELLP |
 ht-gestasional | Hipertensi gestasional |
 plasenta-previa | Plasenta previa |
 solusio | Solusio plasenta |

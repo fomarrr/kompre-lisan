@@ -266,6 +266,7 @@ misoprostol | Misoprostol | PO, SL, pervaginam | 600 mcg PO; 800 mcg SL; 25 mcg 
 metilergometrin | Metilergometrin | IM | 0,2 mg IM
 progesteron | Progesteron (penguat kandungan) | PO | 2 x 200 mg; 3 x 10 mg
 mgso4 | Magnesium sulfat (preeklamsia) | IV, IM | 4 g IV dalam 15–20 menit lalu 1 g/jam; 4 g IV lalu 10 g IM (5 g tiap bokong); 2 g IV bolus cepat
+mgso4-rumatan | Magnesium sulfat rumatan (preeklamsia) | IV | 1 g/jam; 6 g/jam
 asamfolat | Asam folat | PO | 1 x 400 mcg; 1 x 1 mg; 1 x 5 mg
 ttd | Tablet tambah darah (Fe + folat) | PO | 1 x 1 tablet; 2 x 1 tablet
 kalsium-hamil | Kalsium (suplemen hamil) | PO | 1 x 1 g; 1,5–2 g/hari
@@ -384,6 +385,7 @@ ev-vct | Konseling pra-tes dan persetujuan tes HIV
 ev-tes-pasangan | Tawarkan konseling dan tes untuk pasangan
 ev-nyeri | Evaluasi nyeri dan fungsi saat kontrol
 ev-anc | Jadwalkan kontrol ANC sesuai usia kehamilan
+ev-syarat-mg | Cek syarat MgSO4 (refleks patela, urin, siapkan Ca glukonas)
 `;
 
 export default { stabilisasi: bangun(STABIL, "grup"), obat: bangun(OBAT, "golongan"), prosedur: bangun(PROSEDUR, "grup") };

@@ -1,563 +1,448 @@
 {
  "id": "k11",
- "setting": "IGD",
+ "format": 2,
+ "setting": "igd",
  "akut": true,
  "keterangan": "Puskesmas PONED; MgSO4, Ca glukonas, nifedipin, dipstick urin, dan DPL tersedia; fungsi hati-ginjal, CTG, USG, dan terminasi harus di RS.",
- "identitas": "Ny. Y, 44 tahun, G1, hamil 8 bulan",
+ "laporanAwal": {
+  "sumber": "Triase IGD",
+  "teks": "Pasien Ny. Y, usia 44 tahun, hamil 8 bulan, G1, datang dengan keluhan sakit kepala."
+ },
+ "identitas": {
+  "nama": "Ny. Y",
+  "umur": 44,
+  "jk": "P",
+  "pekerjaan": "G1"
+ },
  "keluhan": "Sakit kepala",
  "pembuka": "Dok, kepala saya sakit sekali sudah 2 hari, makin lama makin berat. Saya hamil 8 bulan, anak pertama.",
- "anamnesis": [
-  {
-   "id": "a-nyeri",
-   "label": "Nyeri kepala",
-   "aksi": "Tanyakan karakteristik nyeri kepala",
-   "grup": "Keluhan utama",
-   "tanya": "Sejak kapan? Terus-menerus? Seperti apa? Sudah minum obat? Skala 0–10?",
+ "anamnesis": {
+  "nr-sakitkepala": {
    "jawab": "Dua hari, terus-menerus dan makin berat. Seperti ditekan di dua sisi. Obat warung tidak mempan. Tidak dipengaruhi aktivitas. Skalanya 8.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-penyerta",
-   "label": "Gejala penyerta",
-   "aksi": "Tanyakan gejala penyerta",
-   "grup": "Penyerta",
-   "tanya": "Ada mual muntah, silau, pandangan kabur, sesak, nyeri ulu hati, bengkak, nyeri pinggang, kencing berkurang, kejang?",
+  "mt-buram": {
    "jawab": "Tidak ada semua itu, Dok.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-anc",
-   "label": "ANC",
-   "aksi": "Tanyakan ANC dan pemeriksaan",
-   "grup": "Kehamilan",
-   "tanya": "Selama hamil pernah periksa ke bidan atau dokter? HPHT kapan?",
+  "gi-ulu": {
+   "jawab": "Tidak ada semua itu, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  "gi-mual": {
+   "jawab": "Tidak ada semua itu, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  "og-anc": {
    "jawab": "Tidak pernah periksa, Dok. HPHT sekitar 33 minggu lalu.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-rpd",
-   "label": "RPD",
-   "aksi": "Tanyakan riwayat penyakit",
-   "grup": "Riwayat",
-   "tanya": "Sebelum hamil pernah darah tinggi atau gula? Penyakit ginjal, lupus?",
+  "og-haid": {
+   "jawab": "Tidak pernah periksa, Dok. HPHT sekitar 33 minggu lalu.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "rpd-ht": {
    "jawab": "Tidak tahu, Dok, tidak pernah periksa.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-rpk",
-   "label": "RPK, sosial",
-   "aksi": "Tanyakan keluarga dan sosial",
-   "grup": "Riwayat",
-   "tanya": "Keluarga ada darah tinggi atau keluhan serupa saat hamil? Suami? Pembiayaan?",
+  "rpk-serupa": {
    "jawab": "Kakak perempuan saya dulu kejang waktu hamil. Suami pedagang. Belum punya BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-gerak",
-   "label": "Gerak janin",
-   "aksi": "Tanyakan gerak janin",
-   "grup": "Janin",
-   "tanya": "Gerak janin bagaimana? Ada mulas atau air merembes?",
-   "jawab": "Masih bergerak aktif. Tidak mulas, tidak merembes.",
-   "kunci": false
+  "so-pekerjaan": {
+   "jawab": "Kakak perempuan saya dulu kejang waktu hamil. Suami pedagang. Belum punya BPJS.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "so-biaya": {
+   "jawab": "Kakak perempuan saya dulu kejang waktu hamil. Suami pedagang. Belum punya BPJS.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  "og-gerakjanin": {
+   "jawab": "Masih bergerak aktif. Tidak mulas, tidak merembes."
   }
- ],
- "pf": [
-  {
-   "id": "f-ttv",
-   "label": "KU, TTV",
-   "aksi": "Nilai KU dan tanda vital",
-   "grup": "Umum",
-   "nama": "Keadaan umum dan tanda vital",
+ },
+ "pf": {
+  "ttv-td": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-nadi": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-napas": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-suhu": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ttv-spo2": {
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "ku-umum": {
    "temuan": "Tampak sakit sedang, compos mentis. TD 160/90 mmHg (ulang 15 menit: 162/94), nadi 90 x/menit, napas 18 x/menit, afebris, SpO2 95%.",
    "kunci": true,
    "segmen": [
     "pf/c1"
    ]
   },
-  {
-   "id": "f-generalis",
-   "label": "Status generalis",
-   "aksi": "Periksa BB, TB, LILA, neurologis, jantung, abdomen",
-   "grup": "Umum",
-   "nama": "Status generalis",
+  "an-bbtb": {
    "temuan": "BB 78 kg, TB 155 cm, LILA 30 cm. Refleks patela normal (+2), tanpa defisit neurologis. Jantung normal. Abdomen tanpa nyeri kanan atas.",
    "kunci": true,
    "segmen": [
     "pf/c2"
    ]
   },
-  {
-   "id": "f-paru",
-   "label": "Paru",
-   "aksi": "Auskultasi paru",
-   "grup": "Toraks",
-   "nama": "Paru",
+  "nr-refleks": {
+   "temuan": "BB 78 kg, TB 155 cm, LILA 30 cm. Refleks patela normal (+2), tanpa defisit neurologis. Jantung normal. Abdomen tanpa nyeri kanan atas.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  "pr-auskultasi": {
    "temuan": "Ronki basah halus di basal kedua paru.",
    "kunci": true,
    "segmen": [
     "pf/c3"
    ]
   },
-  {
-   "id": "f-eks",
-   "label": "Ekstremitas",
-   "aksi": "Periksa ekstremitas",
-   "grup": "Ekstremitas",
-   "nama": "Ekstremitas",
+  "ek-edema": {
    "temuan": "Edema pitting kedua pergelangan kaki.",
    "kunci": true,
    "segmen": [
     "pf/c4"
    ]
   },
-  {
-   "id": "f-obstetri",
-   "label": "Status obstetri",
-   "aksi": "Lakukan Leopold, DJJ, VT",
-   "grup": "Obstetri",
-   "nama": "Status obstetri",
+  "ob-leopold": {
    "temuan": "TFU 30 cm; punggung kanan, presentasi kepala, belum masuk PAP; DJJ 146 x/menit; tidak ada kontraksi. VT: portio tertutup.",
    "kunci": true,
    "segmen": [
     "pf/c5"
    ]
   },
-  {
-   "id": "f-funduskopi",
-   "label": "Funduskopi",
-   "aksi": "Periksa funduskopi",
-   "grup": "Neurologis",
-   "nama": "Funduskopi",
-   "temuan": "Tidak ada papiledema.",
-   "kunci": false
+  "ob-tfu": {
+   "temuan": "TFU 30 cm; punggung kanan, presentasi kepala, belum masuk PAP; DJJ 146 x/menit; tidak ada kontraksi. VT: portio tertutup.",
+   "kunci": true,
+   "segmen": [
+    "pf/c5"
+   ]
+  },
+  "mt-funduskopi": {
+   "temuan": "Tidak ada papiledema."
   }
- ],
- "pp": [
-  {
-   "id": "urin",
-   "label": "Protein urin",
-   "aksi": "Pesan protein urin",
-   "grup": "Lab",
-   "tes": "Urinalisis dipstick",
-   "tersedia": true,
-   "waktuMenit": 10,
+ },
+ "penunjang": {
+  "dipstik": {
    "hasil": "Protein +3",
    "kunci": true,
    "segmen": [
     "pp/c1"
    ]
   },
-  {
-   "id": "dpl",
-   "label": "DPL, apusan",
-   "aksi": "Pesan hematologi dan apusan",
-   "grup": "Lab",
-   "tes": "Darah perifer lengkap dan apusan darah tepi",
-   "tersedia": true,
-   "waktuMenit": 30,
+  "dpl": {
    "hasil": "Hb 11,8; leukosit 10.200; trombosit 182.000; apusan tanpa sel fragmen",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "faal",
-   "label": "Ginjal, hati, LDH",
-   "aksi": "Pesan ureum, kreatinin, SGOT/SGPT, bilirubin, LDH",
-   "grup": "Lab",
-   "tes": "Fungsi ginjal, hati, LDH",
-   "tersedia": false,
-   "waktuMenit": 120,
+  "apusan": {
+   "hasil": "Hb 11,8; leukosit 10.200; trombosit 182.000; apusan tanpa sel fragmen",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  "ginjal": {
    "hasil": "Ureum 28; kreatinin 0,9; SGOT 30; SGPT 26; bilirubin total 0,6; LDH 380",
    "kunci": true,
    "segmen": [
     "pp/c3"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "cxr",
-   "label": "Foto toraks",
-   "aksi": "Pesan foto toraks",
-   "grup": "Pencitraan",
-   "tes": "Foto toraks dengan pelindung abdomen",
-   "tersedia": false,
-   "waktuMenit": 60,
+  "hati": {
+   "hasil": "Ureum 28; kreatinin 0,9; SGOT 30; SGPT 26; bilirubin total 0,6; LDH 380",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ],
+   "tersedia": false
+  },
+  "ldh": {
+   "hasil": "Ureum 28; kreatinin 0,9; SGOT 30; SGPT 26; bilirubin total 0,6; LDH 380",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ],
+   "tersedia": false
+  },
+  "cxr": {
    "hasil": "Kesan edema paru ringan, tidak ada kardiomegali.",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "gds",
-   "label": "GDS",
-   "aksi": "Pesan gula darah sewaktu",
-   "grup": "Lab",
-   "tes": "Gula darah sewaktu",
-   "tersedia": true,
-   "waktuMenit": 10,
+  "gds": {
    "hasil": "GDS 102 mg/dL",
    "kunci": true,
    "segmen": [
     "pp/c4"
    ]
   },
-  {
-   "id": "ctg",
-   "label": "USG, CTG",
-   "aksi": "Pesan USG Doppler dan CTG",
-   "grup": "Janin",
-   "tes": "USG Doppler dan CTG",
-   "tersedia": false,
-   "waktuMenit": 60,
+  "ctg": {
    "hasil": "Janin tunggal hidup, biometri sesuai 33 minggu; CTG reaktif.",
    "kunci": true,
    "segmen": [
     "pp/c5"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "ctkepala",
-   "label": "CT kepala",
-   "aksi": "Pesan CT kepala",
-   "grup": "Pencitraan",
-   "tes": "CT scan kepala",
-   "tersedia": false,
-   "waktuMenit": 120,
+  "usg-obs": {
+   "hasil": "Janin tunggal hidup, biometri sesuai 33 minggu; CTG reaktif.",
+   "kunci": true,
+   "segmen": [
+    "pp/c5"
+   ],
+   "tersedia": false
+  },
+  "ct-kepala": {
    "hasil": "Tidak tersedia.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Nyeri kepala dijelaskan preeklampsia berat; tanpa defisit neurologis."
+   "tersedia": false
+  },
+  "hb-poct": {
+   "hasil": "Hb 11,8 g/dL"
   }
- ],
- "tindakan": [
-  {
-   "id": "ivline",
-   "label": "IV line",
-   "aksi": "Pasang IV line",
-   "nama": "IV line RL",
-   "grup": "cairan",
+ },
+ "tindakan": {
+  "iv-perifer": {
    "nilai": "benar",
    "alasan": "Akses vena untuk MgSO4 dan rumatan.",
-   "dosisOpsi": [],
    "respons": "IV line terpasang."
   },
-  {
-   "id": "syarat",
-   "label": "Syarat MgSO4",
-   "aksi": "Cek syarat MgSO4",
-   "nama": "Siapkan Ca glukonas 10%, cek refleks patela dan urin",
-   "grup": "monitoring",
+  "ev-syarat-mg": {
    "nilai": "benar",
    "alasan": "Syarat MgSO4: Ca glukonas 10% tersedia, refleks patela ada, urin ≥ 0,5 mL/kgBB/jam (slide).",
-   "dosisOpsi": [],
    "respons": "Ca glukonas siap; refleks patela +2.",
    "segmen": [
     "mgso4/c1"
    ]
   },
-  {
-   "id": "kateter",
-   "label": "Kateter urin",
-   "aksi": "Pasang kateter urin",
-   "nama": "Kateter urin untuk pantau produksi urin",
-   "grup": "monitoring",
+  "kt-urin": {
    "nilai": "benar",
    "alasan": "Syarat MgSO4: produksi urin dipantau (slide).",
-   "dosisOpsi": [],
    "respons": "Urin 60 mL/jam.",
    "segmen": [
     "mgso4/c1",
     "mgso4/c4"
    ]
   },
-  {
-   "id": "mgso4",
-   "label": "MgSO4 awal",
-   "aksi": "Berikan MgSO4 dosis awal",
-   "nama": "MgSO4 dosis awal",
-   "grup": "obat",
+  "mgso4": {
    "nilai": "benar",
    "alasan": "PEB: MgSO4 dosis awal 4 g IV pelan 20 menit (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "4 g (10 mL MgSO4 40%)",
-     "benar": true,
-     "label": "4 g (10 mL MgSO4 40%) + 10 mL akuades IV pelan 20 menit"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "4 g IV bolus cepat",
-     "alasan": "Bolus cepat memicu henti napas dan henti jantung.",
-     "jebakan": "rute"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "40 g IV",
-     "alasan": "Sepuluh kali dosis awal: intoksikasi magnesium.",
-     "jebakan": "dosis"
-    }
-   ],
+   "dosis": "4 g (10 mL MgSO4 40%)",
    "respons": "Pasien merasa panas di badan.",
    "segmen": [
     "prinsip/c2",
     "mgso4/c2"
    ]
   },
-  {
-   "id": "rumatan",
-   "label": "MgSO4 rumatan",
-   "aksi": "Berikan MgSO4 rumatan",
-   "nama": "MgSO4 rumatan",
-   "grup": "obat",
+  "mgso4-rumatan": {
    "nilai": "benar",
    "alasan": "Rumatan 6 g dalam 500 mL RL 28 tetes/menit selama 6 jam (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "6 g (15 mL) dalam 500 mL RL",
-     "benar": true,
-     "label": "6 g (15 mL) dalam 500 mL RL, 28 tpm 6 jam"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "6 g/jam",
-     "alasan": "6 g per jam = enam kali kecepatan rumatan.",
-     "jebakan": "frekuensi"
-    }
-   ],
+   "dosis": "6 g (15 mL) dalam 500 mL RL",
    "respons": "Infus rumatan berjalan.",
    "segmen": [
     "mgso4/c3"
    ]
   },
-  {
-   "id": "nife",
-   "label": "Nifedipin",
-   "aksi": "Berikan nifedipin",
-   "nama": "Nifedipin oral",
-   "grup": "obat",
+  "nifedipin": {
    "nilai": "benar",
    "alasan": "Hipertensi berat: nifedipin 10 mg oral, 20 mg setelah 30 menit bila masih tinggi (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "Nifedipine 10 mg oral",
-     "benar": true,
-     "label": "10 mg oral"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "60 mg oral sekaligus",
-     "alasan": "Dosis besar sekaligus memicu hipotensi ibu dan gawat janin.",
-     "jebakan": "dosis"
-    }
-   ],
+   "dosis": "10 mg oral",
    "respons": "TD turun ke 148/90.",
    "segmen": [
     "prinsip/c2",
     "antiht/c2"
    ]
   },
-  {
-   "id": "pantau",
-   "label": "Monitor 15 menit",
-   "aksi": "Pantau tiap 15 menit",
-   "nama": "Pantau TD, refleks, napas, urin, DJJ tiap 15 menit",
-   "grup": "monitoring",
+  "mon-ttv": {
    "nilai": "benar",
    "alasan": "Monitor tiap 15 menit (slide).",
-   "dosisOpsi": [],
    "respons": "Lembar observasi dimulai.",
    "segmen": [
     "prinsip/c2",
     "mgso4/c4"
    ]
   },
-  {
-   "id": "rujuk",
-   "label": "Rujuk",
-   "aksi": "Rujuk ke RS",
-   "nama": "Rujuk ke RS dengan SpOG",
-   "grup": "rujukan",
-   "nilai": "benar",
-   "alasan": "Kasus ini dirujuk setelah pemberian MgSO4 (slide).",
-   "dosisOpsi": [],
-   "waktu": {
-    "setelah": [
-     "mgso4"
-    ],
-    "alasan": "MgSO4 dosis awal diberikan sebelum rujuk untuk mencegah kejang di perjalanan."
-   },
-   "respons": "RS menerima rujukan.",
-   "segmen": [
-    "prinsip/c4"
-   ]
-  },
-  {
-   "id": "captopril",
-   "label": "Captopril",
-   "aksi": "Berikan captopril",
-   "nama": "Captopril 25 mg oral",
-   "grup": "obat",
+  "kaptopril": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "ACE inhibitor kontraindikasi pada kehamilan (fetotoksik: gagal ginjal janin, oligohidramnion).",
-   "dosisOpsi": [],
    "respons": "Obat diberikan."
   },
-  {
-   "id": "guyur",
-   "label": "Cairan guyur",
-   "aksi": "Guyur RL 1 L",
-   "nama": "RL 1.000 mL diguyur",
-   "grup": "cairan",
+  "cr-rl": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Ronki dan edema: PEB dengan kebocoran kapiler, cairan bolus memicu edema paru berat.",
-   "dosisOpsi": [],
    "respons": "Napas makin cepat, ronki meluas."
   },
-  {
-   "id": "diazepam",
-   "label": "Diazepam",
-   "aksi": "Berikan diazepam",
-   "nama": "Diazepam 10 mg IV sebagai pencegah kejang",
-   "grup": "obat",
+  "diazepam": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Pencegahan dan terapi kejang eklampsia adalah MgSO4, bukan diazepam.",
-   "dosisOpsi": [],
    "respons": "Pasien mengantuk."
   },
-  {
-   "id": "metildopa",
-   "label": "Metildopa",
-   "aksi": "Berikan metildopa saja",
-   "nama": "Metildopa 2 x 250 mg sebagai satu-satunya terapi",
-   "grup": "obat",
+  "metildopa": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Metildopa untuk hipertensi kronik/rawat jalan; hipertensi berat akut perlu nifedipin/hidralazin/labetalol (slide).",
-   "dosisOpsi": [],
    "respons": "TD tetap 160/94."
   },
-  {
-   "id": "furosemid",
-   "label": "Furosemid",
-   "aksi": "Berikan furosemid",
-   "nama": "Furosemid 40 mg IV rutin untuk edema kaki",
-   "grup": "obat",
+  "furosemid": {
    "nilai": "netral",
-   "tipe": "usang",
    "alasan": "Diuretik bukan terapi PE; edema kaki tidak perlu diuretik.",
-   "dosisOpsi": [],
    "respons": "Kencing bertambah."
   },
-  {
-   "id": "tirah",
-   "label": "Tirah baring saja",
-   "aksi": "Rawat jalan, tirah baring",
-   "nama": "Istirahat di rumah dan diet rendah garam",
-   "grup": "prosedur",
+  "nf-tirah": {
    "nilai": "salah",
-   "tipe": "usang",
    "alasan": "Itu untuk PE tanpa tanda berat (slide); pasien ini PEB perlu MgSO4 dan rujuk.",
-   "dosisOpsi": [],
    "respons": "Pasien dipulangkan."
   },
-  {
-   "id": "terminasi",
-   "label": "Induksi di PKM",
-   "aksi": "Induksi persalinan sekarang",
-   "nama": "Induksi persalinan dengan oksitosin di puskesmas",
-   "grup": "prosedur",
+  "oksitosin": {
    "nilai": "salah",
-   "tipe": "waktu",
    "alasan": "Terminasi dilakukan di RS setelah stabil (slide); 33 minggu perlu evaluasi janin.",
-   "dosisOpsi": [],
    "respons": "Rencana dibatalkan."
   },
-  {
-   "id": "rujukdini",
-   "label": "Rujuk dulu",
-   "aksi": "Rujuk sebelum MgSO4",
-   "nama": "Langsung rujuk tanpa MgSO4",
-   "grup": "rujukan",
-   "nilai": "salah",
-   "tipe": "waktu",
-   "alasan": "Risiko kejang di perjalanan; slide: rujuk setelah MgSO4.",
-   "dosisOpsi": [],
-   "respons": "Ambulans dipanggil."
-  },
-  {
-   "id": "o2",
-   "label": "Oksigen",
-   "aksi": "Berikan oksigen",
-   "nama": "Oksigen nasal kanul 2–4 L/menit",
-   "grup": "oksigen",
+  "o2-nk": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "SpO2 95% tanpa sesak; boleh tetapi bukan kunci.",
-   "dosisOpsi": [],
    "respons": "Dipasang."
   },
-  {
-   "id": "parasetamol",
-   "label": "Parasetamol",
-   "aksi": "Berikan parasetamol saja",
-   "nama": "Parasetamol 500 mg untuk sakit kepala",
-   "grup": "obat",
+  "parasetamol": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Nyeri kepala adalah tanda berat PE; obati hipertensi dan cegah kejang.",
-   "dosisOpsi": [],
    "respons": "Nyeri sedikit berkurang."
   },
-  {
-   "id": "intubasi",
-   "label": "Intubasi",
-   "aksi": "Intubasi profilaksis",
-   "nama": "Intubasi untuk proteksi jalan napas",
-   "grup": "oksigen",
+  "jn-intubasi": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Intubasi untuk eklampsia dengan gangguan jalan napas; pasien sadar tanpa kejang.",
-   "dosisOpsi": [],
    "respons": "Persiapan intubasi dimulai."
   },
-  {
-   "id": "cagluk",
-   "label": "Ca glukonas",
-   "aksi": "Berikan Ca glukonas",
-   "nama": "Ca glukonas 10% 10 mL IV sekarang",
-   "grup": "obat",
+  "ca-glukonas": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Ca glukonas disiapkan sebagai antidot, diberikan hanya bila intoksikasi magnesium.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   }
- ],
+ },
+ "konsul": {
+  "sp-og": {
+   "nilai": "benar",
+   "cito": true,
+   "alasan": "Kasus ini dirujuk setelah pemberian MgSO4 (slide)."
+  }
+ },
+ "edukasi": {
+  "peny-diagnosis": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Informasi penyakit; bila ada keluhan segera berobat"
+  },
+  "bahaya-hamil": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  "rawat-anc": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ],
+   "detail": "ANC rutin; suami dan keluarga mendampingi selama pengobatan"
+  },
+  "cegah-keluarga": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  "rujuk-perlu": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3",
+    "bpjs/c1"
+   ],
+   "detail": "Harus dirujuk ke spesialis; tanyakan dan urus BPJS"
+  },
+  "rujuk-bpjs": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3",
+    "bpjs/c1"
+   ]
+  },
+  "m-sembuh-sendiri": {
+   "nilai": "salah",
+   "alasan": "PEB bisa berlanjut eklampsia dan kematian; perlu MgSO4 dan rujuk."
+  },
+  "m-panas-suntik": {
+   "nilai": "salah",
+   "alasan": "Rasa panas efek wajar MgSO4 (slide: beri tahu pasien)."
+  },
+  "m-pantang-total": {
+   "nilai": "salah",
+   "alasan": "Pembatasan berlebihan tidak mencegah PE; ikuti terapi."
+  },
+  "m-gaib": {
+   "nilai": "salah",
+   "alasan": "Kejang saat hamil adalah eklampsia; riwayat keluarga faktor risiko PE."
+  }
+ },
  "status": [
   {
    "id": "awal",
@@ -574,8 +459,8 @@
      "ke": "terkontrol",
      "dengan": [
       "mgso4",
-      "rumatan",
-      "nife"
+      "mgso4-rumatan",
+      "nifedipin"
      ]
     },
     {
@@ -588,7 +473,7 @@
     {
      "ke": "kejang",
      "dengan": [
-      "guyur"
+      "cr-rl"
      ]
     },
     {
@@ -613,14 +498,14 @@
     {
      "ke": "terkontrol",
      "dengan": [
-      "rumatan",
-      "nife"
+      "mgso4-rumatan",
+      "nifedipin"
      ]
     },
     {
      "ke": "edemaparu",
      "dengan": [
-      "guyur"
+      "cr-rl"
      ]
     }
    ]
@@ -665,8 +550,8 @@
     {
      "ke": "terkontrol",
      "dengan": [
-      "rumatan",
-      "nife"
+      "mgso4-rumatan",
+      "nifedipin"
      ]
     }
    ]
@@ -686,8 +571,8 @@
      "ke": "terkontrol",
      "menit": 30,
      "dengan": [
-      "rumatan",
-      "nife"
+      "mgso4-rumatan",
+      "nifedipin"
      ]
     }
    ]
@@ -720,187 +605,65 @@
   }
  ],
  "diagnosis": {
-  "kerja": "G1 hamil 33 minggu JPKTH dengan preeklampsia berat",
-  "sinonim": [
-   "Preeklampsia berat",
-   "PEB",
-   "Preeklampsia dengan severe features",
-   "Preeklampsia",
-   "G1 JPKTH preeklampsia berat"
-  ],
+  "final": "preeklamsia-berat",
   "dd": [
    {
-    "teks": "Hipertensi gestasional",
+    "id": "ht-gestasional",
     "alasan": "Ada proteinuria +3 dan tanda berat (nyeri kepala, edema paru)."
    },
    {
-    "teks": "Hipertensi kronik",
+    "id": "hipertensi",
     "alasan": "Tanpa riwayat hipertensi sebelum 20 minggu dan ada proteinuria serta tanda berat."
-   },
-   {
-    "teks": "Hipertensi kronik superimposed preeklampsia",
-    "alasan": "Tidak ada bukti hipertensi sebelum hamil (tidak pernah periksa); dipikirkan bila riwayat HT terbukti."
    }
   ],
-  "pengecoh": [
+  "penyerta": [
    {
-    "teks": "Tension type headache",
-    "jenis": "lookalike",
-    "alasan": "Nyeri tekan dua sisi tetapi TD 160/90 dengan proteinuria +3."
-   },
-   {
-    "teks": "Migrain",
-    "jenis": "lookalike",
-    "alasan": "Tanpa fotofobia, fonofobia, atau mual; ada hipertensi dan proteinuria."
-   },
-   {
-    "teks": "Kardiomiopati peripartum",
-    "jenis": "lookalike",
-    "alasan": "Ronki ada, tetapi hipertensi dengan proteinuria +3 dan jantung tidak membesar."
-   },
-   {
-    "teks": "Sindrom nefrotik pada kehamilan",
-    "jenis": "lookalike",
-    "alasan": "Proteinuria dengan hipertensi baru di kehamilan lanjut dan nyeri kepala: preeklampsia."
-   },
-   {
-    "teks": "Sindrom HELLP",
-    "jenis": "komplikasi",
-    "alasan": "Trombosit 182.000, SGOT 30, LDH 380."
-   },
-   {
-    "teks": "Solusio plasenta",
-    "jenis": "komplikasi",
-    "alasan": "Tanpa perdarahan, nyeri perut, atau uterus tegang; DJJ normal."
-   },
-   {
-    "teks": "Stroke perdarahan",
-    "jenis": "komplikasi",
-    "alasan": "Tanpa defisit neurologis atau penurunan kesadaran."
+    "id": "hamil-normal",
+    "alasan": "G1 hamil 33 minggu, janin tunggal hidup presentasi kepala."
    }
   ],
-  "klasifikasi": {
-   "tanya": "Derajat gangguan hipertensi kehamilan?",
-   "opsi": [
-    {
-     "teks": "Preeklampsia tanpa gejala berat",
-     "benar": false,
-     "alasan": "Ada nyeri kepala berat, TD ≥ 160, dan ronki (edema paru): gejala berat."
-    },
-    {
-     "teks": "Preeklampsia dengan gejala berat",
-     "benar": true
-    },
-    {
-     "teks": "Eklampsia",
-     "benar": false,
-     "alasan": "Belum kejang."
-    },
-    {
-     "teks": "Sindrom HELLP",
-     "benar": false,
-     "alasan": "Tanpa hemolisis, transaminase normal, trombosit > 100.000."
-    }
-   ]
+  "pengecoh": {
+   "tth": "Nyeri tekan dua sisi tetapi TD 160/90 dengan proteinuria +3.",
+   "migrain": "Tanpa fotofobia, fonofobia, atau mual; ada hipertensi dan proteinuria.",
+   "hellp": "Trombosit 182.000, SGOT 30, LDH 380.",
+   "solusio": "Tanpa perdarahan, nyeri perut, atau uterus tegang; DJJ normal.",
+   "stroke-hemoragik": "Tanpa defisit neurologis atau penurunan kesadaran."
   },
-  "segmen": [
-   "diagnosis/c1",
-   "diagnosis/c2",
-   "diagnosis/c4"
+  "klasifikasi": [
+   {
+    "tanya": "Derajat gangguan hipertensi kehamilan?",
+    "opsi": [
+     {
+      "teks": "Preeklampsia tanpa gejala berat",
+      "benar": false,
+      "alasan": "Ada nyeri kepala berat, TD ≥ 160, dan ronki (edema paru): gejala berat."
+     },
+     {
+      "teks": "Preeklampsia dengan gejala berat",
+      "benar": true
+     },
+     {
+      "teks": "Eklampsia",
+      "benar": false,
+      "alasan": "Belum kejang."
+     },
+     {
+      "teks": "Sindrom HELLP",
+      "benar": false,
+      "alasan": "Tanpa hemolisis, transaminase normal, trombosit > 100.000."
+     }
+    ]
+   }
   ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Informasi penyakit; bila ada keluhan segera berobat",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c1"
-   ]
-  },
-  {
-   "id": "e2",
-   "teks": "ANC rutin; suami dan keluarga mendampingi selama pengobatan",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c2"
-   ]
-  },
-  {
-   "id": "e3",
-   "teks": "Harus dirujuk ke spesialis; tanyakan dan urus BPJS",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c3",
-    "bpjs/c1"
-   ]
-  },
-  {
-   "id": "e4",
-   "teks": "Darah tinggi saat hamil akan hilang sendiri, tidak perlu ke RS",
-   "kunci": false,
-   "jenis": "keliru",
-   "alasan": "PEB bisa berlanjut eklampsia dan kematian; perlu MgSO4 dan rujuk."
-  },
-  {
-   "id": "e5",
-   "teks": "Rasa panas setelah suntikan berarti alergi, minta obat dihentikan",
-   "kunci": false,
-   "jenis": "keliru",
-   "alasan": "Rasa panas efek wajar MgSO4 (slide: beri tahu pasien)."
-  },
-  {
-   "id": "e6",
-   "teks": "Pantang garam total dan tidak boleh minum agar bengkak hilang",
-   "kunci": false,
-   "jenis": "mitos",
-   "alasan": "Pembatasan berlebihan tidak mencegah PE; ikuti terapi."
-  },
-  {
-   "id": "e7",
-   "teks": "Kakak pernah kejang saat hamil karena gangguan makhluk halus",
-   "kunci": false,
-   "jenis": "mitos",
-   "alasan": "Kejang saat hamil adalah eklampsia; riwayat keluarga faktor risiko PE."
-  }
- ],
  "disposisi": {
   "benar": "rujuk",
-  "alasanOpsi": [
-   {
-    "teks": "Setelah MgSO4 dan nifedipin, rujuk ke RS dengan SpOG untuk evaluasi dan terminasi",
-    "benar": true,
-    "jenis": "tepat"
-   },
-   {
-    "teks": "Pulang dengan metildopa, kontrol minggu depan",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "PEB tidak boleh rawat jalan (slide: MgSO4, rujuk)."
-   },
-   {
-    "teks": "Rawat jalan, tirah baring dan diet rendah garam",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Tata laksana PE tanpa gejala berat."
-   },
-   {
-    "teks": "Rawat di puskesmas sampai persalinan",
-    "benar": false,
-    "jenis": "lain",
-    "alasan": "Puskesmas tanpa CTG, USG, dan fasilitas terminasi."
-   },
-   {
-    "teks": "Rujuk untuk seksio sesarea darurat sekarang tanpa MgSO4",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Stabilkan dan beri MgSO4 dulu; cara persalinan ditentukan di RS."
-   }
-  ],
   "penjelasan": {
    "pulang": "Preeklampsia berat berisiko kejang dan kematian ibu-janin; tidak boleh pulang.",
-   "kontrol": "Rawat jalan hanya untuk PE tanpa gejala berat.",
-   "rawat": "Puskesmas tidak bisa memantau janin dan melakukan terminasi; rujuk setelah MgSO4."
+   "pulang-kontrol": "Rawat jalan hanya untuk PE tanpa gejala berat.",
+   "rawat-inap": "Puskesmas tidak bisa memantau janin dan melakukan terminasi; rujuk setelah MgSO4.",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
  "targetWaktu": [
@@ -915,7 +678,7 @@
    "id": "t-nife",
    "label": "Antihipertensi ≤ 60 menit",
    "jenis": "tindakan",
-   "ref": "nife",
+   "ref": "nifedipin",
    "menit": 60
   }
  ],

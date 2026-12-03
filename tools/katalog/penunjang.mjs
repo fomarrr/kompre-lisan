@@ -35,6 +35,7 @@ kalsium | Kalsium dan magnesium | 45 | oi | Kalsium 9,4 mg/dL; magnesium 2,0 mg/
 ginjal | Ureum dan kreatinin | 45 | oi | L: Ureum 25 mg/dL; kreatinin 0,9 mg/dL; eGFR 100 mL/menit/1,73 m² // P: Ureum 22 mg/dL; kreatinin 0,7 mg/dL; eGFR 100 mL/menit/1,73 m² ;; Ureum 15 mg/dL; kreatinin 0,4 mg/dL. ;; Ureum 10 mg/dL; kreatinin 0,3 mg/dL. | Ureum 10–50 mg/dL; kreatinin L 0,7–1,3, P 0,6–1,1, anak 0,3–0,7 mg/dL
 asamurat | Asam urat | 45 | poi | L: Asam urat 5,5 mg/dL // P: Asam urat 4,5 mg/dL ;; Asam urat 3,5 mg/dL | L 3,4–7,0; P 2,4–5,7 mg/dL
 hati | SGOT/SGPT | 45 | oi | SGOT 22 U/L; SGPT 20 U/L. ;; SGOT 28 U/L; SGPT 18 U/L. ;; SGOT 35 U/L; SGPT 25 U/L. | SGOT < 40, SGPT < 41 U/L (bayi sampai 60)
+ldh | LDH | 60 | oi | LDH 180 U/L | 140–280 U/L
 bilirubin | Bilirubin total/direk | 45 | oi | Bilirubin total 0,7 mg/dL; direk 0,2 mg/dL. | Total < 1,2; direk < 0,3 mg/dL
 albumin | Albumin dan protein total | 45 | oi | Albumin 4,2 g/dL; protein total 7,0 g/dL. ;; Albumin 4,2 g/dL; protein total 6,8 g/dL. ;; Albumin 3,8 g/dL; protein total 6,0 g/dL. | Albumin 3,5–5,0 g/dL
 alp | Alkali fosfatase dan GGT | 45 | oi | ALP 80 U/L; GGT 25 U/L. ;; ALP 250 U/L (normal untuk anak); GGT 15 U/L. ;; ALP 300 U/L (normal untuk bayi); GGT 30 U/L. | ALP dewasa 40–130 U/L (anak lebih tinggi); GGT < 60 U/L

@@ -476,6 +476,20 @@
   "rujukan": "SGOT < 40, SGPT < 41 U/L (bayi sampai 60)"
  },
  {
+  "id": "ldh",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "LDH",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "LDH 180 U/L",
+  "rujukan": "140–280 U/L"
+ },
+ {
   "id": "bilirubin",
   "grup": "Laboratorium",
   "sub": "Kimia klinik",

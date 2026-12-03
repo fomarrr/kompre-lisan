@@ -1539,7 +1539,9 @@
      "3 x 10 mg",
      "1 x 30 mg lepas lambat",
      "10 mg SL",
-     "10 mg PO tiap 15 menit (tokolitik, maks 40 mg)"
+     "10 mg PO tiap 15 menit (tokolitik, maks 40 mg)",
+     "10 mg oral",
+     "60 mg oral sekaligus"
     ]
    }
   },
@@ -3431,7 +3433,25 @@
     "dewasa": [
      "4 g IV dalam 15–20 menit lalu 1 g/jam",
      "4 g IV lalu 10 g IM (5 g tiap bokong)",
-     "2 g IV bolus cepat"
+     "2 g IV bolus cepat",
+     "4 g (10 mL MgSO4 40%)",
+     "4 g IV bolus cepat",
+     "40 g IV"
+    ]
+   }
+  },
+  {
+   "id": "mgso4-rumatan",
+   "golongan": "Obstetri",
+   "nama": "Magnesium sulfat rumatan (preeklamsia)",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 g/jam",
+     "6 g/jam",
+     "6 g (15 mL) dalam 500 mL RL"
     ]
    }
   },
@@ -4549,6 +4569,11 @@
    "id": "ev-anc",
    "grup": "Evaluasi dan skrining",
    "nama": "Jadwalkan kontrol ANC sesuai usia kehamilan"
+  },
+  {
+   "id": "ev-syarat-mg",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Cek syarat MgSO4 (refleks patela, urin, siapkan Ca glukonas)"
   }
  ]
 }
