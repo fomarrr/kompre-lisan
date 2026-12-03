@@ -1,0 +1,188 @@
+# Sinonim anamnesis: id | sinonim; sinonim; … (singkatan, istilah awam, Inggris). Minimal 2 per item.
+ku-identitas | data diri; nama umur alamat; identity
+ku-kronologi | kronologi; kejadian kekerasan; mekanisme; chronology
+ku-kekerasan | kekerasan sebelumnya; KDRT; dipukul; abuse
+ku-aman | keamanan; tempat aman; safety
+ku-onset | sejak kapan; mulai kapan; kapan mulai; since when
+ku-lokasi | letak keluhan; di mana sakitnya; location
+ku-kualitas | sifat nyeri; karakter keluhan; seperti apa rasanya; quality
+ku-durasi | lama keluhan; pola keluhan; terus menerus atau hilang timbul; duration
+ku-skala | skala nyeri; VAS; NRS; derajat nyeri; severity
+ku-penjalaran | menjalar; radiasi; radiation
+ku-pemberat | faktor pemberat; memperberat; bertambah berat; aggravating
+ku-peringan | faktor peringan; memperingan; berkurang dengan; relieving
+ku-berulang | keluhan serupa sebelumnya; pernah seperti ini; kambuh; recurrent
+ku-upaya | sudah berobat; riwayat pengobatan; berobat ke mana; treatment history
+um-demam | panas; febris; suhu tinggi; fever
+um-menggigil | kedinginan; rigor; chills
+um-lemas | lelah; letih; lesu; fatigue; malaise
+um-bb | berat badan turun; penurunan berat badan; BB naik; weight loss
+um-nafsu | nafsu makan turun; anoreksia; selera makan; appetite
+um-keringat | keringat malam hari; berkeringat; night sweats
+um-tidur | gangguan tidur; insomnia; pola tidur; sleep
+um-adl | aktivitas sehari-hari; ADL; kemandirian; daily activities
+mt-buram | penglihatan kabur; pandangan buram; visus turun; blurred vision
+mt-merah | mata merah; red eye; hiperemis mata
+mt-nyeri | sakit mata; nyeri bola mata; eye pain
+mt-sekret | belekan; kotoran mata; mata berair; discharge
+mt-ganda | diplopia; melihat dobel; double vision
+mt-silau | fotofobia; halo; pelangi di sekitar lampu; photophobia
+mt-pencetus | pencetus mata; ruang gelap; obat tetes mata baru; trigger
+th-pendengaran | tuli; kurang dengar; hearing loss; pendengaran turun
+th-telinga | otalgia; sakit telinga; cairan telinga; otore; ear pain
+th-pilek | hidung tersumbat; rinore; ingus; meler; runny nose
+th-mimisan | epistaksis; hidung berdarah; nosebleed
+th-tenggorok | sakit tenggorokan; nyeri menelan; odinofagia; sore throat
+th-suara | serak; disfonia; hoarseness
+th-sariawan | sariawan; stomatitis; bercak putih mulut; oral thrush
+th-tinitus | tinnitus; telinga berdenging; ringing ears
+th-vertigo | vertigo; pusing berputar; dizziness
+th-sinus | sinusitis; nyeri wajah; ingus kental; penciuman turun; anosmia
+th-skor | TNSS; NOSE; ESS; skor gejala hidung
+kv-nyeridada | sakit dada; angina; dada terasa berat; chest pain
+kv-berdebar | palpitasi; jantung berdebar; deg-degan; palpitation
+kv-sesakaktivitas | DOE; sesak saat aktivitas; dyspnea on exertion; mudah sesak
+kv-ortopnea | orthopnea; sesak berbaring; jumlah bantal
+kv-pnd | PND; paroxysmal nocturnal dyspnea; terbangun sesak malam
+kv-edema | edema tungkai; kaki bengkak; leg swelling
+kv-klaudikasio | klaudikasio; nyeri betis berjalan; claudication
+kv-sinkop | sinkop; pingsan; tidak sadar sebentar; syncope
+kv-biru | sianosis; kebiruan; bibir biru; cyanosis
+rs-batuk | batuk; cough; batuk lama
+rs-dahak | sputum; dahak; riak; warna dahak; phlegm
+rs-batukdarah | hemoptisis; batuk berdarah; hemoptysis
+rs-sesak | dispnea; sesak napas; napas pendek; shortness of breath
+rs-mengi | wheezing; mengi; napas berbunyi; ngik-ngik
+rs-nyeripleura | nyeri pleuritik; nyeri dada saat napas; pleuritic pain
+rs-kontaktb | kontak TB; kontak tuberkulosis; serumah batuk lama; TB contact
+rs-ngorok | mendengkur; ngorok; henti napas tidur; OSA; snoring
+gi-mual | nausea; eneg; mual-mual
+gi-muntah | vomitus; muntah; isi muntahan; vomiting
+gi-nyeriperut | sakit perut; nyeri abdomen; abdominal pain
+gi-ulu | nyeri epigastrium; sakit maag; dispepsia; heartburn
+gi-bab | buang air besar; defekasi; frekuensi BAB; bowel habit
+gi-diare | mencret; BAB cair; diarrhea
+gi-darah | melena; hematokezia; BAB hitam; BAB berdarah
+gi-konstipasi | sembelit; konstipasi; susah BAB; constipation
+gi-kuning | ikterus; jaundice; mata kuning; kulit kuning
+gi-disfagia | disfagia; susah menelan; dysphagia
+gi-kembung | distensi; perut membesar; begah; bloating
+gi-flatus | flatus; buang angin; kentut
+gu-frekuensi | sering kencing; nokturia; frekuensi BAK; frequency
+gu-nyeri | disuria; anyang-anyangan; sakit kencing; dysuria
+gu-darah | hematuria; kencing berdarah; urin merah
+gu-busa | proteinuria; urin berbusa; foamy urine
+gu-pancaran | pancaran lemah; mengedan saat kencing; hesitansi; LUTS
+gu-volume | oliguria; kencing sedikit; produksi urin turun
+gu-pinggang | nyeri ketok CVA; sakit pinggang; flank pain; kolik
+gu-keputihan | fluor albus; duh tubuh; keluar cairan kelamin; discharge
+gu-ereksi | impotensi; disfungsi ereksi; DE; erectile dysfunction
+gu-ipss | IPSS; skor prostat; kualitas hidup BAK
+nr-sakitkepala | sefalgia; pusing; nyeri kepala; headache
+nr-kejang | konvulsi; seizure; step; kejang-kejang
+nr-lemahsisi | hemiparesis; lumpuh separuh; lemah sebelah; weakness
+nr-pelo | disartria; bicara cadel; mulut mencong; slurred speech
+nr-kesemutan | parestesia; baal; kebas; mati rasa; numbness
+nr-kesadaran | penurunan kesadaran; tidak sadar; mengantuk; somnolen
+nr-penglihatan | lapang pandang; hemianopia; pandangan hilang sebagian
+nr-tremor | tremor; gemetar; tangan bergetar
+nr-kakukuduk | kaku kuduk; leher kaku; neck stiffness
+nr-trauma | cedera kepala; benturan kepala; head injury
+hm-pucat | anemia; pucat; pale
+hm-perdarahan | gusi berdarah; perdarahan; sulit berhenti berdarah; bleeding
+hm-memar | lebam; memar; bruising; ekimosis
+hm-benjolan | limfadenopati; pembesaran KGB; benjolan ketiak; lump
+hm-transfusi | transfusi darah; pernah transfusi; transfusion
+en-haus | polidipsia; sering haus; thirst
+en-poliuri | poliuria; sering kencing; banyak kencing
+en-lapar | polifagia; sering lapar; hunger
+en-panas | intoleransi panas; tidak tahan dingin; heat intolerance
+en-leher | gondok; struma; benjolan leher depan; goiter
+en-luka | luka lama sembuh; ulkus; wound healing
+en-hipo | hipoglikemia; keringat dingin; gemetar lapar; hypoglycemia
+kl-ruam | ruam; bercak kulit; rash; eflorensi
+kl-gatal | pruritus; gatal; itch
+kl-luka | luka kulit; lesi kulit; ulkus kulit; wound
+kl-rambut | alopesia; rambut rontok; hair loss
+kl-kuku | kuku; kelainan kuku; nail
+kl-bercak | bercak mati rasa; hipoestesi; kusta; numb patch
+ms-sendi | artralgia; nyeri sendi; joint pain
+ms-bengkak | sendi bengkak; artritis; sendi merah; joint swelling
+ms-kaku | kaku pagi; morning stiffness; kaku sendi
+ms-punggung | nyeri punggung; low back pain; LBP; sakit pinggang bawah
+ms-otot | mialgia; nyeri otot; pegal; myalgia
+ms-trauma | trauma; jatuh; cedera; injury
+ms-gerak | keterbatasan gerak; ROM; sulit bergerak
+ai-gatal | urtikaria; biduran; kaligata; hives
+ai-bengkak | angioedema; bibir bengkak; mata bengkak; swelling
+ai-atopi | atopi; riwayat alergi; eksim; rinitis alergi
+ai-pemicu | pemicu alergi; alergen; trigger; sengatan
+ai-infeksi | infeksi berulang; sering sakit; recurrent infection
+ai-hiv | faktor risiko HIV; jarum suntik; seks berisiko; HIV risk
+ps-mood | depresi; sedih; mood; kehilangan minat; anhedonia
+ps-cemas | ansietas; cemas; khawatir; anxiety
+ps-tidur | insomnia; sulit tidur; terbangun dini
+ps-halusinasi | halusinasi; mendengar bisikan; melihat bayangan; hallucination
+ps-bunuhdiri | bunuh diri; menyakiti diri; suicide; self harm
+ps-stres | stres; stresor; masalah keluarga; masalah pekerjaan
+ps-harapan | ICE; kekhawatiran pasien; harapan pasien; concern
+og-haid | menstruasi; HPHT; siklus haid; menarche; menses
+og-menopause | menopause; sudah tidak haid; mati haid
+og-hamil | telat haid; kemungkinan hamil; amenore; pregnancy
+og-paritas | GPA; gravida para abortus; jumlah anak; obstetric history
+og-bblahir | berat lahir bayi sebelumnya; makrosomia; birth weight
+og-kb | KB; kontrasepsi; pil KB; IUD; contraception
+og-perdarahan | perdarahan pervaginam; flek; spotting; vaginal bleeding
+og-jaringan | keluar jaringan; gumpalan darah; abortus; products of conception
+og-anc | ANC; antenatal care; periksa kehamilan; kontrol hamil
+og-gerakjanin | gerakan janin; janin bergerak; fetal movement
+og-kelahiran | riwayat kelahiran; riwayat persalinan anak; BBL; birth history
+tk-motorik | tumbuh kembang motorik; milestone; duduk berdiri berjalan; motor development
+tk-bicara | perkembangan bahasa; bicara; speech delay
+tk-sosial | perkembangan sosial; interaksi; social
+tk-kms | KMS; buku KIA; grafik berat badan; growth chart
+tk-asi | ASI; ASI eksklusif; menyusui; breastfeeding
+tk-mpasi | MPASI; makanan pendamping ASI; complementary feeding
+tk-sekolah | prestasi sekolah; nilai sekolah; school performance
+rpd-ht | riwayat hipertensi; darah tinggi; tensi tinggi; hypertension
+rpd-dm | riwayat diabetes; kencing manis; gula darah tinggi; DM
+rpd-jantung | riwayat penyakit jantung; sakit jantung; heart disease
+rpd-stroke | riwayat stroke; pernah stroke; CVA
+rpd-asma | riwayat asma; asthma; bengek
+rpd-tb | riwayat TB; OAT; minum obat 6 bulan; tuberkulosis
+rpd-ginjal | riwayat penyakit ginjal; CKD; sakit ginjal; kidney disease
+rpd-hati | riwayat hepatitis; sakit kuning; penyakit hati; liver disease
+rpd-kolesterol | dislipidemia; kolesterol tinggi; lemak darah
+rpd-operasi | riwayat operasi; pernah dioperasi; surgery
+rpd-rawat | riwayat rawat inap; pernah dirawat; mondok; hospitalization
+rpd-kejang | riwayat kejang; kejang demam; epilepsi; step
+rpk-dm | riwayat keluarga diabetes; keluarga kencing manis; family history DM
+rpk-ht | riwayat keluarga hipertensi; keluarga darah tinggi
+rpk-jantung | riwayat keluarga jantung; keluarga meninggal mendadak; sudden death
+rpk-kanker | riwayat keluarga kanker; keluarga tumor; family cancer
+rpk-atopi | riwayat keluarga alergi; keluarga asma; family atopy
+rpk-serupa | keluarga keluhan sama; tetangga sakit serupa; wabah
+rpk-tb | keluarga TB; serumah batuk lama; kontak serumah
+rpk-mata | keluarga glaukoma; penyakit mata keluarga; family glaucoma
+so-pekerjaan | pekerjaan; kerja; occupation; profesi
+so-tinggal | tinggal bersama; kondisi rumah; living situation
+so-biaya | BPJS; asuransi; pembiayaan; biaya berobat
+so-lingkungan | sanitasi; air bersih; lingkungan rumah; jamban
+so-pendidikan | pendidikan; sekolah terakhir; education
+so-perjalanan | bepergian; daerah endemis; travel history; mudik
+kb-rokok | merokok; rokok; smoking; perokok; indeks Brinkman
+kb-alkohol | alkohol; minuman keras; miras; alcohol
+kb-olahraga | olahraga; aktivitas fisik; exercise; jalan kaki
+kb-makan | pola makan; diet; kebiasaan makan; makan berlemak
+kb-narkoba | narkoba; NAPZA; obat terlarang; drugs
+kb-seks | perilaku seksual; berganti pasangan; seks bebas; sexual history
+kb-higiene | kebersihan kelamin; higiene; celana ketat; hygiene
+ob-rutin | obat rutin; obat yang diminum; current medication
+ob-keluhan | obat sebelumnya; sudah minum obat apa; swamedikasi
+ob-jamu | jamu; herbal; suplemen; obat tradisional
+ob-alergi | alergi obat; alergi makanan; drug allergy
+ob-kepatuhan | kepatuhan; minum obat teratur; adherence; compliance
+ob-pde5 | obat kuat; sildenafil; tadalafil; viagra
+im-dasar | imunisasi dasar; vaksin; vaksinasi; immunization
+im-lanjutan | imunisasi lanjutan; booster; vaksin dewasa
+im-tt | imunisasi TT; vaksin tetanus; tetanus toxoid

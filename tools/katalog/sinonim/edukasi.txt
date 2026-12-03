@@ -1,0 +1,195 @@
+# Sinonim edukasi: id | a; b; c
+peny-diagnosis | jelaskan penyakit; nama penyakit; diagnosis; penyebab penyakit
+peny-perjalanan | patofisiologi; proses penyakit; bagaimana penyakit terjadi
+peny-faktor-risiko | faktor risiko; penyebab risiko; risk factor
+peny-komplikasi | komplikasi; akibat tidak diobati; bahaya penyakit
+peny-prognosis | prognosis; kemungkinan sembuh; kambuh; berulang
+peny-kronik | penyakit kronik; seumur hidup; pengobatan jangka panjang; tidak bisa sembuh total
+peny-gawat | gawat darurat; kondisi darurat; emergency; harus segera ditangani
+peny-rawat | rawat inap; mondok; opname; perlu dirawat
+peny-tindakan | rencana operasi; tindakan; manfaat risiko operasi; prosedur
+peny-consent | informed consent; persetujuan tindakan; tanda tangan persetujuan
+peny-penolakan | menolak tindakan; penolakan; pulang atas permintaan sendiri; APS
+peny-penularan | cara penularan; menular; transmisi
+peny-hamil | pengaruh pada kehamilan; janin; obat saat hamil
+peny-emosional | dukungan emosional; empati; kesempatan bertanya; support
+peny-bahasa | bahasa awam; tanpa istilah medis; bahasa sederhana
+m-masuk-angin | masuk angin; kerokan; angin malam
+m-panas-dalam | panas dalam; air kelapa; panas
+m-gaib | guna-guna; santet; makhluk halus; gaib
+m-keturunan | keturunan; diturunkan orang tua; genetik
+m-pantangan-hamil | pantangan hamil; melanggar pantangan; kerja berat saat hamil
+m-makanan-penyebab | biji cabai; jambu; nanas; usus buntu karena makanan
+m-duduk-dingin | duduk di lantai; lantai dingin; ambeien karena duduk
+m-tanda-janin | jenis kelamin bayi; tanda janin; mitos hamil
+m-kejang-bodoh | kejang bikin bodoh; rusak otak; kejang demam bahaya
+m-alergi-hilang | alergi hilang sendiri; sembuh total alergi; alergi sembuh
+m-tidak-berbahaya | tidak berbahaya; tidak nyeri; aman
+m-sembuh-sendiri | sembuh sendiri; tidak perlu berobat; tidak perlu ke RS
+m-benjolan-jinak | benjolan jinak; tidak nyeri pasti jinak; benjolan aman
+m-tular-sentuh | menular lewat sentuh; makan bersama; bersalaman
+m-tidak-menular | tidak menular; tidak perlu masker; keluarga aman
+m-hiv-sembuh | HIV sembuh; jamu HIV; HIV bisa disembuhkan
+m-tidak-boleh-hamil | tidak boleh hamil lagi; larang hamil
+m-pasti-operasi | pasti operasi; harus dioperasi sekarang
+m-antibiotik-cukup | antibiotik saja; tidak perlu operasi; cukup obat
+m-cukup-istirahat | cukup istirahat; besok membaik; istirahat di rumah
+m-hanya-maag | cuma maag; obat lambung; maag
+m-kdrt-pribadi | KDRT urusan pribadi; urusan suami istri; jangan dibicarakan
+m-benda-keluar | benda keluar sendiri; benda asing keluar
+m-organ-lain-aman | organ lain aman; sisi lain aman; tidak perlu diperiksa
+obat-rutin | minum obat rutin; teratur; patuh obat; kepatuhan
+obat-habiskan | habiskan antibiotik; habiskan obat; sesuai lama resep
+obat-cara | cara minum obat; waktu minum obat; sebelum makan; sesudah makan
+obat-efek-samping | efek samping; ESO; side effect
+obat-jangan-henti | jangan berhenti obat; jangan ubah dosis; jangan putus obat
+obat-pmo | PMO; pengawas minum obat; jam minum obat
+obat-semprot | cara pakai inhaler; semprot hidung; teknik inhaler; spray
+obat-cuci-hidung | cuci hidung; NaCl; irigasi hidung
+obat-tetes | cara tetes mata; tetes telinga; cara pakai tetes
+obat-rektal | obat dubur; supositoria; diazepam rektal; stesolid rektal
+obat-tanpa-resep | tanpa resep; obat bebas; steroid tanpa resep; beli sendiri
+obat-besi | tablet tambah darah; TTD; tablet besi; BAB hitam
+obat-oralit | oralit; cara beri oralit; takaran oralit; ORS
+obat-interaksi | interaksi obat; jangan diminum bersamaan
+obat-pantau-lab | pantau lab; cek lab berkala; monitoring obat
+m-obat-saat-gejala | minum obat saat keluhan; obat kalau perlu; tidak rutin
+m-henti-sehat | berhenti kalau sehat; stop obat; sudah sembuh berhenti
+m-antibiotik-henti | stop antibiotik demam turun; antibiotik dihentikan
+m-jamu-ganti | jamu; herbal; suplemen ganti obat; jus
+m-obat-warung | obat warung; pegal linu; obat bebas rutin
+m-steroid-semprot | semprot steroid kecanduan; steroid hidung bahaya
+m-besi-bahaya | tablet besi bayi besar; BAB hitam berdarah; stop besi
+m-diuretik-henti | stop obat jantung; berhenti diuretik; bengkak hilang
+m-obat-kuat | obat kuat; sildenafil; viagra
+m-antihistamin-cukup | antihistamin cukup; minum CTM di rumah; alergi cukup obat
+m-oralit-teh | teh garam; pengganti oralit; oralit rumahan
+m-oralit-sekaligus | oralit sekaligus; minum banyak sekaligus
+m-obat-hamil | semua obat bahaya; tunggu melahirkan; obat hamil
+m-panas-suntik | panas setelah suntik; alergi suntikan; stop MgSO4
+m-pil-warung | pil warung; obat bebas aman; pil bebas
+gh-diet-gizi | gizi seimbang; diet; pola makan; kebutuhan kalori
+gh-rendah-garam | rendah garam; kurangi garam; diet garam; low salt
+gh-rendah-lemak | rendah lemak; kurangi gorengan; jeroan; lemak jenuh
+gh-rendah-gula | kurangi gula; rendah gula; minuman manis; diet gula
+gh-serat | tinggi serat; sayur buah; fiber; serat
+gh-minum-cukup | minum air cukup; 8 gelas; hidrasi
+gh-batas-cairan | batasi cairan; restriksi cairan; pembatasan minum
+gh-tkpt | tinggi kalori tinggi protein; TKTP; makan protein
+gh-besi | makanan sumber besi; daging merah; hati; vitamin C
+gh-sering | makan sedikit sering; porsi kecil; makanan lunak
+gh-berat-badan | turunkan berat badan; berat ideal; diet turun BB
+gh-olahraga | olahraga; aktivitas fisik; latihan; exercise; 150 menit
+gh-low-impact | low impact; penguatan otot paha; berenang; bersepeda
+gh-latih-gerak | latihan gerak; ROM; mobilisasi; latih anggota tubuh
+gh-rokok | berhenti merokok; stop rokok; asap rokok; smoking
+gh-alkohol | hindari alkohol; stop minum alkohol; alcohol
+gh-istirahat | istirahat cukup; kelola stres; tidur cukup
+gh-bab | jangan menahan BAB; jangan mengedan; duduk lama di toilet
+gh-bak | jangan menahan kencing; jangan menahan BAK
+gh-pencetus | hindari pencetus; alergen; trigger
+gh-lingkungan | bersihkan debu; tungau; filter AC; ventilasi rumah
+gh-awetan | ikan asin; makanan dibakar; makanan kaleng; makanan awetan
+gh-seks-aman | seks aman; ABCD; setia pasangan; kondom
+gh-pakaian | pakaian longgar; jangan ketat; area kering
+gh-phbs | PHBS; cuci tangan; air dimasak; jamban
+gh-apd | APD; alat pelindung diri; pelindung kerja
+m-minum-banyak | minum sebanyak-banyaknya; 3 liter; bersihkan ginjal
+m-garam-alami | garam laut; garam himalaya; garam alami
+m-pantang-total | pantang garam total; jangan minum; puasa air
+m-makan-asin | perbanyak asin; makan asin
+m-manis-bebas | durian; tape; manis bebas
+m-jus-ajaib | air kelapa muda; jus ajaib; jus menyembuhkan
+m-ceker | ceker ayam; tulang rawan; ceker
+m-pantang-protein | pantang ikan; pantang telur; pantangan makanan
+m-es-gorengan | minum es; gorengan; alergi karena es
+m-puasa-diare | puasa saat diare; stop makan diare; stop ASI diare
+m-skm | susu kental manis; SKM; pengganti susu
+m-asi-tidak-bergizi | ASI tidak bergizi; ganti formula; ibu bekerja
+m-kurus-keturunan | kurus keturunan; gemuk sendiri
+m-olahraga-berat | olahraga berat; kerja berat segera
+m-gula-alami | gula aren; madu; gula batu
+m-buah-bebas | buah bebas; manis alami; buah sepuasnya
+b-makan-besar | 6 kali makan besar; makan banyak; cepat gemuk
+b-diet-ketat | diet ketat anak; berhenti sekolah
+bahaya-umum | tanda bahaya; kembali bila memberat; red flag; segera kembali
+bahaya-sesak | sesak; nyeri dada; IGD; batuk malam
+bahaya-stroke | tanda stroke; FAST; wajah mencong; bicara pelo
+bahaya-perdarahan | perdarahan; berdarah banyak; bleeding
+bahaya-infeksi | tanda infeksi; demam tinggi; luka bernanah; luka berbau
+bahaya-dehidrasi | tanda dehidrasi; lemas; jarang kencing; malas minum
+bahaya-kejang | kejang lama; kejang berulang; kejang 5 menit
+bahaya-anafilaksis | anafilaksis; syok alergi; reaksi alergi berat
+bahaya-krisis-adrenal | krisis adrenal; lemas berat; pingsan
+bahaya-hamil | tanda bahaya kehamilan; pandangan kabur; gerak janin berkurang; nyeri kepala hebat
+bahaya-ginjal | tidak kencing; kencing darah; nyeri pinggang hebat
+bahaya-mata | mata makin merah; penglihatan menurun; mata nyeri
+bahaya-telinga | cairan telinga; bengkak belakang telinga; mastoiditis
+kontrol-rutin | kontrol rutin; kontrol berkala; follow up; jadwal kontrol
+kontrol-evaluasi | evaluasi pengobatan; HbA1c; cek dahak; jadwal evaluasi
+kontrol-bb | timbang berat badan; catat BB; pantau berat
+rawat-kaki | perawatan kaki; kaki diabetik; alas kaki; potong kuku lurus
+rawat-luka | rawat luka; balutan bersih; ganti perban; jaga luka kering
+rawat-luka-bakar | luka bakar; dinginkan air mengalir; jangan pecah lepuh
+rawat-asi | posisi menyusui; pelekatan; latch on; teknik menyusui
+rawat-asi-cukup | kecukupan ASI; tanda lapar bayi; ASI cukup
+rawat-asi-perah | ASI perah; memerah ASI; simpan ASI
+rawat-makan-anak | makanan anak; formula sesuai usia; menyiapkan makanan
+rawat-dot | dot khusus; posisi tegak; minum bayi
+rawat-sendawa | sendawa; burping; tegakkan bayi
+rawat-tersedak | tersedak; alat isap; aspirasi
+rawat-catat-minum | catat minum; catat makan; frekuensi minum
+rawat-kejang | pertolongan kejang; miringkan; jangan masukkan benda ke mulut
+rawat-catat-kejang | catat kejang; ukur suhu; rekam video kejang
+rawat-imunisasi | imunisasi; vaksin; imunisasi kejar; lengkapi imunisasi
+rawat-stimulasi | stimulasi; tumbuh kembang; perkembangan anak
+rawat-kulit | jangan menggaruk; pelembap; potong kuku; emolien
+rawat-mata | jangan kucek mata; cuci tangan; jangan berbagi handuk
+rawat-telinga | jangan korek telinga; jaga telinga kering; cotton bud
+rawat-rendam | rendam duduk; sitz bath; air hangat
+rawat-saring-urin | saring urin; tampung batu; batu keluar
+rawat-alat-bantu | alat bantu jalan; tongkat; pelindung sendi
+rawat-anc | ANC; periksa kehamilan; kelas ibu hamil
+rawat-kb | KB; kontrasepsi; jarak kehamilan; keluarga berencana
+rawat-selang | jaga kateter; jaga selang; jangan cabut selang
+rawat-dampingi | dampingi anak; awasi saat olahraga; berenang didampingi
+m-oles-bahan | pasta gigi; mentega; minyak kayu putih; oles luka
+m-pecah-lepuh | pecahkan lepuh; pecah bula
+m-tetes-alami | tetes ASI; air sirih mata
+m-sabun-vagina | sabun sirih; douching; bersihkan vagina
+m-cabut-selang | cabut kateter; cabut selang sendiri
+m-tanpa-tindakan | jamu sisa jaringan; tidak perlu kuret; keluar sendiri
+m-asi-dilarang | tidak boleh ASI; ASI dilarang; bayi kelainan bawaan
+m-rendam-panas | rendam air panas; kaki kesemutan
+b-tirah-total | tirah baring total; jangan bergerak; bed rest total
+b-tidak-mandi | tidak boleh mandi; jangan bergerak
+cegah-skrining | skrining keluarga; periksa keluarga; screening
+cegah-kontak | periksa kontak; kontak serumah; skrining kontak
+cegah-etika-batuk | etika batuk; masker; tutup mulut batuk
+cegah-ventilasi | ventilasi; buka jendela; sinar matahari
+cegah-pasangan | tes pasangan; konseling pasangan; notifikasi pasangan
+cegah-kondom | kondom; condom; pengaman
+cegah-rahasia | kerahasiaan; rahasia medis; confidentiality
+cegah-keluarga | dukungan keluarga; libatkan keluarga
+cegah-konferensi | konferensi keluarga; family conference; peran keluarga
+cegah-kambuh | cegah kambuh; hindari pencetus kambuh; relaps
+m-kondom-pasangan | tidak perlu kondom; pasangan tetap
+b-isolasi | pisah alat makan; isolasi pasien; tidak boleh menyentuh
+b-bakar-barang | bakar barang; bakar baju pasien
+b-pindah-rumah | pindah rumah; ganti rumah; pindah tempat tinggal
+rujuk-perlu | rujuk; rujukan; referral; ke spesialis
+rujuk-jenjang | rujukan berjenjang; alur rujukan; RS rujukan
+rujuk-bpjs | BPJS; JKN; asuransi
+rujuk-jangan-pulang | jangan pulang; tetap dirawat; jangan APS
+rujuk-lapor | lapor polisi; unit PPA; hak melapor; perlindungan korban
+rujuk-visum | visum; permintaan penyidik; VeR
+rujuk-aman | rencana keselamatan; safety plan; kontak darurat
+rujuk-dampingan | pendampingan korban; layanan korban; P2TP2A
+rujuk-surat | surat sakit; surat istirahat; surat keterangan
+m-visum-langsung | visum langsung; tanpa polisi
+m-pulang-reda | pulang kalau reda; boleh pulang
+b-berhenti-kerja | berhenti kerja; berhenti sekolah
+b-rawat-sampai | dirawat sampai sembuh; rawat lama
+b-obat-setahun | obat setahun; pencegahan setahun
+b-cerai | cerai; bercerai
+b-amputasi | amputasi; potong anggota gerak

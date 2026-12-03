@@ -1,0 +1,155 @@
+# Sinonim penunjang: id | sinonim; … (minimal 2)
+gds | gula darah; gula darah sewaktu; GDS; blood sugar; glukometer; glukosa
+ekg | EKG; ECG; elektrokardiogram; rekam jantung
+ekg-kanan | EKG kanan; V3R V4R; EKG posterior; right sided ECG
+spo2 | oksimetri; saturasi oksigen; SpO2; pulse oximetry
+hcg | tes kehamilan; test pack; beta hCG; pregnancy test
+dipstik | urin dipstik; carik celup; dipstick; urine strip
+hb-poct | Hb cepat; hemoglobin POCT; Hb meter; point of care hemoglobin
+ape | APE; peak flow; PEF; arus puncak
+ctg | CTG; kardiotokografi; NST; fetal monitoring
+dpl | darah lengkap; darah perifer lengkap; DL; CBC; hemoglobin; Hb; leukosit; trombosit
+hitjenis | hitung jenis; diff count; differential count; eosinofil
+led | LED; laju endap darah; ESR
+apusan | apusan darah tepi; morfologi darah; blood smear; SADT
+retikulosit | retikulosit; reticulocyte; retic
+hemostasis | PT; aPTT; INR; faal hemostasis; koagulasi; coagulation
+ddimer | D-dimer; d dimer; fibrin degradation
+goldar | golongan darah; crossmatch; uji silang; blood type
+fibrinogen | fibrinogen; faktor koagulasi; fibrinogen level
+gdp | gula darah puasa; GDP; GDN; fasting glucose; fasting blood sugar
+gd2pp | gula darah 2 jam PP; GD2PP; postprandial; post prandial
+ttgo | TTGO; tes toleransi glukosa oral; OGTT; beban glukosa
+hba1c | HbA1c; A1c; hemoglobin terglikasi; gula 3 bulan
+elektrolit | elektrolit; natrium; kalium; klorida; Na K Cl; electrolytes
+kalsium | kalsium; magnesium; Ca Mg; calcium
+ginjal | fungsi ginjal; ureum; kreatinin; BUN; renal function; eGFR
+asamurat | asam urat; uric acid; urat
+hati | fungsi hati; SGOT; SGPT; AST; ALT; transaminase; liver function
+ldh | LDH; laktat dehidrogenase; lactate dehydrogenase
+bilirubin | bilirubin; bilirubin direk; bilirubin indirek; ikterus lab
+albumin | albumin; protein total; serum albumin
+alp | alkali fosfatase; ALP; GGT; gamma GT
+lipid | profil lipid; kolesterol; trigliserida; LDL; HDL; lipid panel
+lpa | lipoprotein a; Lp(a); Apo B; apolipoprotein
+pankreas | amilase; lipase; enzim pankreas; pancreatic enzymes
+crp | CRP; C-reactive protein; penanda inflamasi
+pct | prokalsitonin; procalcitonin; PCT
+laktat | laktat; asam laktat; lactate
+agd | AGD; analisa gas darah; BGA; blood gas; ABG
+keton | keton; keton darah; beta hidroksibutirat; ketone
+amonia | amonia; ammonia; NH3
+troponin | troponin; trop T; hs-troponin; enzim jantung; cardiac enzyme
+ckmb | CK-MB; creatine kinase MB; enzim jantung CKMB
+ntprobnp | NT-proBNP; BNP; natriuretic peptide; penanda gagal jantung
+urinalisis | urinalisis; urin lengkap; urin rutin; UL; urinalysis
+albuminurin | UACR; albuminuria; mikroalbuminuria; albumin urin
+feses | feses rutin; tinja; stool; analisa feses
+fobt | darah samar; FOBT; occult blood; darah samar feses
+ns1 | NS1; antigen dengue; NS1 dengue; DBD
+dengueig | IgM IgG dengue; serologi dengue; anti dengue
+widal | Widal; Tubex; tifoid; typhoid serology
+malaria | malaria; RDT malaria; apusan tebal tipis; plasmodium
+hbsag | HBsAg; hepatitis B; HBV
+antihcv | anti HCV; hepatitis C; HCV
+hiv | tes HIV; anti HIV; rapid HIV; VCT
+cd4 | CD4; hitung CD4; CD4 count
+vl-hiv | viral load; VL HIV; HIV RNA
+sifilis | sifilis; RPR; TPHA; VDRL; syphilis
+asto | ASTO; ASO; antistreptolisin O
+leptospira | leptospira; leptospirosis; IgM lepto
+toxo | TORCH; toksoplasma rubela CMV herpes; TORCH panel
+toxo-igg | toksoplasma; anti toxoplasma; toxo IgG IgM
+crag | CrAg; kriptokokus; cryptococcal antigen
+bta | BTA; sputum BTA; SPS; acid fast bacilli; dahak TB
+tcm | TCM; GeneXpert; Xpert MTB RIF; tes cepat molekuler
+mantoux | Mantoux; tuberkulin; PPD; TST
+skor-tb | skoring TB; skor TB anak; TB score
+kulturdarah | kultur darah; biakan darah; blood culture
+swab-pcr | PCR COVID; swab PCR; SARS-CoV-2; antigen covid
+kulturuin | kultur urin; biakan urin; urine culture
+kultur-feses | kultur feses; biakan tinja; stool culture
+kultursputum | kultur sputum; biakan dahak; sputum culture; uji kepekaan
+kultur-sekret | kultur sekret; kultur telinga; kultur luka; wound culture
+gram | Gram; pewarnaan Gram; Gram stain
+swab-tenggorok | swab tenggorok; kultur tenggorok; throat swab
+koh | KOH; kerokan kulit; jamur kulit; KOH prep
+sediaan-basah | sediaan basah; wet mount; duh vagina; clue cell
+ph-vagina | pH vagina; keasaman vagina; vaginal pH
+whiff | whiff test; tes amin; bau amis
+kultur-jamur | kultur jamur; biakan jamur; fungal culture
+tiroid | TSH; FT4; fungsi tiroid; thyroid function
+ige | IgE; IgE total; alergi lab
+triptase | triptase; tryptase; mast cell
+ebv | EBV; IgA VCA; EA EBV; Epstein Barr
+skin-prick | skin prick; uji tusuk kulit; tes alergi kulit
+pnif | PNIF; peak nasal inspiratory flow; aliran udara hidung
+besi | profil besi; feritin; SI TIBC; serum iron; ferritin
+elektroforesis-hb | elektroforesis Hb; talasemia; hemoglobin electrophoresis; HbA2
+ana | ANA; anti dsDNA; lupus; antinuclear antibody
+kariotip | kariotipe; analisis kromosom; karyotype
+rf | RF; faktor reumatoid; anti CCP; rheumatoid factor
+psa | PSA; prostate specific antigen; penanda prostat
+cea | CEA; carcinoembryonic antigen; tumor marker
+kortisol | kortisol; kortisol pagi; cortisol
+kortisol-urin | kortisol urin; LDDST; deksametason dosis rendah; 24 hour urine cortisol
+hddst | HDDST; CRH; deksametason dosis tinggi; pencitraan adrenal
+acth | ACTH; adrenokortikotropik; ACTH plasma
+lcs | LCS; pungsi lumbal; cairan serebrospinal; CSF; LP
+pleura | cairan pleura; torakosentesis; pleural fluid; Light criteria
+asites | cairan asites; parasentesis; SAAG; ascitic fluid
+sendi | cairan sendi; artrosentesis; synovial fluid; kristal
+cxr | foto toraks; rontgen dada; thorax PA; CXR; chest x-ray
+cxr-ap | toraks AP; foto dada portabel; CXR AP; rontgen dada AP
+foto-humerus | rontgen humerus; foto lengan atas; humerus x-ray
+foto-trauma | serial trauma; foto servikal; foto panggul; trauma series
+bno | BNO; foto polos abdomen; KUB; abdominal x-ray
+bno3 | BNO 3 posisi; foto abdomen 3 posisi; ileus x-ray
+ro-ekstremitas | rontgen tangan kaki; foto ekstremitas; x-ray extremity; foto tulang
+ro-vertebra | rontgen tulang belakang; foto vertebra; spine x-ray
+ro-kepala | rontgen kepala; SPN; Waters; skull x-ray
+ro-pelvis | rontgen panggul; foto pelvis; pelvic x-ray
+usg-abd | USG abdomen; ultrasonografi perut; abdominal ultrasound
+usg-obs | USG kehamilan; USG obstetri; obstetric ultrasound
+usg-fast | FAST; eFAST; USG trauma; focused assessment
+usg-doppler | Doppler vena; DVT ultrasound; USG kaki; compression ultrasound
+usg-renal | Doppler renal; stenosis arteri renalis; renal artery doppler
+usg-karotis | Doppler karotis; USG leher karotis; carotid ultrasound
+usg-tiroid | USG tiroid; nodul tiroid; thyroid ultrasound
+usg-mammae | USG payudara; USG mammae; breast ultrasound
+eko | ekokardiografi; echo; USG jantung; echocardiography; EF
+ct-kepala | CT kepala; CT scan otak; head CT; CT non kontras
+foto-orbita | foto orbita; Waters; rontgen orbita; orbital x-ray
+ct-kepala-kontras | CT kepala kontras; CT otak kontras; contrast head CT
+ct-abd | CT abdomen; CT perut; abdominal CT
+ct-toraks | CT toraks; CT dada; chest CT; HRCT
+ct-sinus | CT sinus; CT SPN; sinus CT
+ct-nasofaring | CT nasofaring; CT KNF; nasopharynx CT
+ct-urografi | CT urografi; CTU; urografi; batu saluran kemih CT
+ct-temporal | CT temporal; CT mastoid; temporal bone CT
+cta | CT angiografi; CTA; angiografi aorta; CTPA; diseksi aorta CT
+mri-kepala | MRI otak; MRI kepala; brain MRI
+mri-lumbal | MRI lumbal; MRI tulang belakang; lumbar MRI; HNP MRI
+mri-sendi | MRI sendi; MRI lutut; joint MRI
+mamografi | mamografi; mammogram; skrining payudara
+spirometri | spirometri; faal paru; FEV1; lung function test
+treadmill | treadmill; uji latih; exercise stress test; ETT
+holter | Holter; EKG 24 jam; ambulatory ECG
+endoskopi | endoskopi; EGD; gastroskopi; OGD; teropong lambung
+kolonoskopi | kolonoskopi; teropong usus besar; colonoscopy
+anoskopi | anoskopi; proktoskopi; anoscopy
+eeg | EEG; elektroensefalografi; rekam otak
+tonometri | tonometri; tekanan bola mata; TIO; IOP; Schiotz
+slit-lamp | slit lamp; biomikroskop; lampu celah
+gonioskopi | gonioskopi; sudut bilik mata; gonioscopy
+fluoresein | fluoresein; tes fluorescein; erosi kornea; fluorescein stain
+swab-konj | swab konjungtiva; Gram konjungtiva; conjunctival swab
+schirmer | Schirmer; TBUT; mata kering; tear break up time
+rose-bengal | rose bengal; pewarnaan rose bengal; mata kering berat
+fenilefrin-mata | fenilefrin 10%; blanching test; tes fenilefrin
+usg-mata | USG mata; ocular ultrasound; USG bola mata
+funduskopi | funduskopi; oftalmoskopi; funduscopy; papil saraf optik
+audiometri | audiometri; tes pendengaran; audiogram
+oae | OAE; otoacoustic emission; skrining pendengaran bayi
+emg | ENMG; EMG; elektromiografi; konduksi saraf; nerve conduction
+biopsi | biopsi; FNAB; aspirasi jarum halus; histopatologi; PA

@@ -1,0 +1,112 @@
+# Sinonim pemeriksaan fisik: id | sinonim; … (minimal 2)
+ku-umum | KU; keadaan umum; tampak sakit; general appearance
+ku-pat | PAT; segitiga asesmen pediatrik; pediatric assessment
+ku-gcs | GCS; Glasgow Coma Scale; kesadaran; consciousness
+ku-avpu | AVPU; respons alert verbal pain; tingkat kesadaran cepat
+ku-airway | jalan napas; airway; sumbatan jalan napas; A
+ku-breathing | pernapasan; breathing; look listen feel; B
+ku-circulation | sirkulasi; circulation; perfusi; C
+ku-dehidrasi | dehidrasi; status hidrasi; tanda dehidrasi; hydration
+ttv-td | TD; tensi; tekanan darah; blood pressure
+ttv-nadi | nadi; denyut nadi; HR; heart rate; pulse
+ttv-napas | RR; frekuensi napas; respiratory rate; laju pernapasan
+ttv-suhu | suhu tubuh; temperatur; temperature; demam
+ttv-spo2 | SpO2; saturasi oksigen; oksimetri; pulse oximetry
+ttv-nyeri | VAS; NRS; skala nyeri; pain score
+ttv-ortostatik | hipotensi ortostatik; TD berdiri; orthostatic; tilt test
+an-bbtb | IMT; BMI; berat badan; tinggi badan; antropometri
+an-lp | lingkar pinggang; lingkar perut; waist circumference; obesitas sentral
+an-lk | lingkar kepala; head circumference; LK
+an-lila | LILA; lingkar lengan atas; MUAC
+an-zskor | z-score; kurva WHO; status gizi anak; growth chart
+an-waterlow | Waterlow; BB ideal; persen berat badan ideal
+kp-bentuk | kepala; bentuk kepala; rambut; head
+kp-wajah | wajah; simetris wajah; face; moon face
+kp-mulut | mulut; lidah; gigi; mukosa mulut; mouth
+mt-konj | konjungtiva; anemis; konjungtiva pucat; conjunctiva
+mt-sklera | sklera; ikterik; mata kuning; sclera
+mt-pupil | pupil; refleks cahaya; isokor; pupillary reflex
+mt-visus | visus; tajam penglihatan; snellen; visual acuity
+mt-funduskopi | funduskopi; oftalmoskopi; fundus; papil; fundoscopy
+mt-gerak | gerak bola mata; okulomotor; eye movement; EOM
+mt-lensa | lensa; katarak; kekeruhan lensa; lens
+mt-tio | TIO; tekanan intraokular; tonometri; IOP
+mt-lapang | lapang pandang; konfrontasi; visual field
+mt-kornea | kornea; bilik mata depan; BMD; iris; cornea
+th-telinga | otoskopi; membran timpani; liang telinga; otoscopy
+th-hidung | rinoskopi anterior; hidung; konka; nose
+th-faring | faring; tenggorokan; pharynx; dinding faring
+th-tonsil | tonsil; amandel; T1 T2; tonsils
+th-garpu | garpu tala; Rinne; Weber; Schwabach; tuning fork
+th-sinus | nyeri tekan sinus; sinus maksila; sinus frontal; sinus tenderness
+th-rinoposterior | rinoskopi posterior; nasofaring; posterior rhinoscopy
+th-tnss | TNSS; ESS; Epworth; skor kantuk
+lh-kgb | KGB; kelenjar getah bening; limfadenopati; lymph nodes
+lh-tiroid | tiroid; gondok; struma; thyroid
+lh-jvp | JVP; tekanan vena jugularis; jugular venous pressure
+lh-trakea | trakea; deviasi trakea; trachea
+lh-kaku | kaku kuduk; neck stiffness; meningismus
+lh-bruit | bruit karotis; karotis; carotid bruit
+jt-inspeksi | iktus kordis; prekordium; palpasi jantung; thrill
+jt-perkusi | batas jantung; kardiomegali; perkusi jantung
+jt-auskultasi | bunyi jantung; murmur; gallop; heart sounds; BJ
+pr-inspeksi | inspeksi dada; bentuk dada; retraksi; simetris dada; chest inspection
+pr-palpasi | fremitus; taktil fremitus; ekspansi dada; chest palpation
+pr-perkusi | perkusi paru; sonor; redup; hipersonor; percussion
+pr-auskultasi | suara napas; ronki; wheezing; suara napas tambahan; vesikuler; lung sounds
+ab-inspeksi | inspeksi abdomen; perut buncit; distensi; caput medusae
+ab-auskultasi | bising usus; BU; peristaltik; bowel sounds
+ab-palpasi | nyeri tekan abdomen; massa abdomen; defans; abdominal palpation
+ab-hepar | hepatomegali; hati; liver span; liver
+ab-lien | splenomegali; limpa; Schuffner; spleen
+ab-perkusi | asites; shifting dullness; perkusi abdomen; ascites
+ab-mcburney | McBurney; Rovsing; psoas; obturator; apendisitis
+ab-murphy | Murphy sign; kandung empedu; kolesistitis
+ab-rt | RT; rectal toucher; colok dubur; DRE; prostat
+ab-anus | perianal; hemoroid; fisura ani; anus
+gn-eksterna | genitalia eksterna; kelamin; vulva; penis; genitals
+gn-inguinal | hernia inguinal; lipat paha; KGB inguinal; groin
+gn-testis | testis; skrotum; buah zakar; scrotum
+gn-inspekulo | inspekulo; spekulum; serviks; speculum
+gn-bimanual | bimanual; vaginal toucher; uterus adneksa; pelvic exam
+pg-cva | CVA; nyeri ketok ginjal; costovertebral angle; nyeri ketok pinggang
+pg-vertebra | tulang belakang; vertebra; spine; gibbus
+pg-sakral | edema sakral; dekubitus; luka tekan; sacral
+ek-akral | akral; CRT; capillary refill; perfusi perifer; akral dingin
+ek-edema | edema; pitting edema; tungkai bengkak; kaki bengkak
+ek-nadi | pulsasi perifer; nadi dorsalis pedis; peripheral pulse
+ek-sendi | sendi; artritis; pemeriksaan sendi; joint
+ek-kaki | kaki diabetik; foot exam; ulkus kaki; deformitas kaki
+ek-monofilamen | monofilamen; neuropati; sensasi kaki; monofilament
+ek-abi | ABI; ankle brachial index; PAD; ankle-brachial
+ek-jari | clubbing; jari tabuh; sianosis; clubbing finger
+ek-gait | gait; cara berjalan; postur; berjalan
+kl-umum | kulit; inspeksi kulit; skin
+kl-turgor | turgor kulit; turgor; skin turgor; dehidrasi
+kl-ptekie | ptekie; purpura; bintik merah; petechiae
+kl-rumpeleede | Rumpel-Leede; uji tourniquet; tourniquet test
+kl-akantosis | akantosis nigrikans; acanthosis; kulit leher gelap
+kl-lesi | efloresensi; lesi kulit; ruam; UKK; skin lesion
+kl-bcg | BCG; parut BCG; scar BCG
+en-cushing | Cushing; moon face; buffalo hump; striae
+nr-gcs | status mental; orientasi; mental status; MMSE
+nr-rangsang | rangsang meningeal; Brudzinski; Kernig; meningeal signs
+nr-kranial | saraf kranial; nervus kranialis; N VII; cranial nerves
+nr-motorik | kekuatan motorik; tonus; kekuatan otot; motor strength
+nr-sensorik | sensorik; raba; sensibilitas; sensory
+nr-refleks | refleks fisiologis; refleks tendon; KPR APR; reflexes
+nr-patologis | Babinski; refleks patologis; Hoffmann; pathologic reflex
+nr-koordinasi | koordinasi; Romberg; tes jari hidung; cerebellar
+nr-primitif | refleks primitif; Moro; refleks hisap; genggam
+sl-lokalis | status lokalis; lokalis; local status
+sl-luka | deskripsi luka; luka; wound; vulnus
+sl-look | look; inspeksi lokal; deformitas; bengkak
+sl-feel | feel; palpasi lokal; krepitasi; nyeri tekan lokal
+sl-move | move; ROM; range of motion; gerak sendi
+lb-derajat | derajat luka bakar; kedalaman luka bakar; burn depth
+lb-luas | luas luka bakar; rule of nines; TBSA; luas permukaan tubuh
+ob-leopold | Leopold; palpasi abdomen hamil; letak janin
+ob-djj | DJJ; denyut jantung janin; fetal heart rate; Doppler
+ob-tfu | TFU; tinggi fundus uteri; fundal height
+ob-his | his; kontraksi rahim; kontraksi; uterine contractions
+ob-vt | VT; pemeriksaan dalam; vaginal toucher; pembukaan serviks

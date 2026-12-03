@@ -16,7 +16,15 @@
    "bayi": "GDS 85 mg/dL"
   },
   "rujukan": "GDS < 200 mg/dL; hipoglikemia < 70 mg/dL",
-  "konsistensi": "glukosa"
+  "konsistensi": "glukosa",
+  "sinonim": [
+   "gula darah",
+   "gula darah sewaktu",
+   "GDS",
+   "blood sugar",
+   "glukometer",
+   "glukosa"
+  ]
  },
  {
   "id": "ekg",
@@ -34,7 +42,13 @@
    "anak": "Irama sinus 95 x/menit, aksis normal, tidak ada perubahan ST-T.",
    "bayi": "Irama sinus 130 x/menit, aksis kanan sesuai usia, tidak ada perubahan ST-T."
   },
-  "rujukan": "Dewasa: HR 60–100, PR 0,12–0,20 s, QRS < 0,12 s"
+  "rujukan": "Dewasa: HR 60–100, PR 0,12–0,20 s, QRS < 0,12 s",
+  "sinonim": [
+   "EKG",
+   "ECG",
+   "elektrokardiogram",
+   "rekam jantung"
+  ]
  },
  {
   "id": "ekg-kanan",
@@ -52,7 +66,13 @@
    "anak": "Tidak ada elevasi ST di sadapan kanan dan posterior.",
    "bayi": "Tidak ada kelainan."
   },
-  "rujukan": "Elevasi ST ≥ 0,5 mm (V7–V9) atau ≥ 1 mm (V4R) bermakna"
+  "rujukan": "Elevasi ST ≥ 0,5 mm (V7–V9) atau ≥ 1 mm (V4R) bermakna",
+  "sinonim": [
+   "EKG kanan",
+   "V3R V4R",
+   "EKG posterior",
+   "right sided ECG"
+  ]
  },
  {
   "id": "spo2",
@@ -66,7 +86,13 @@
    "igd": true
   },
   "normal": "SpO2 98% udara ruang.",
-  "rujukan": "SpO2 ≥ 95%"
+  "rujukan": "SpO2 ≥ 95%",
+  "sinonim": [
+   "oksimetri",
+   "saturasi oksigen",
+   "SpO2",
+   "pulse oximetry"
+  ]
  },
  {
   "id": "hcg",
@@ -80,7 +106,13 @@
    "igd": true
   },
   "normal": "Tes kehamilan (β-hCG urin) negatif.",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "tes kehamilan",
+   "test pack",
+   "beta hCG",
+   "pregnancy test"
+  ]
  },
  {
   "id": "dipstik",
@@ -94,7 +126,13 @@
    "igd": true
   },
   "normal": "Protein −, glukosa −, keton −, darah −, nitrit −, leukosit esterase −.",
-  "rujukan": "Semua negatif"
+  "rujukan": "Semua negatif",
+  "sinonim": [
+   "urin dipstik",
+   "carik celup",
+   "dipstick",
+   "urine strip"
+  ]
  },
  {
   "id": "hb-poct",
@@ -116,7 +154,13 @@
    "bayi": "Hb 11,4 g/dL"
   },
   "rujukan": "L 13–17, P 12–15, anak 11,5–15,5, bayi 10,5–13,5 g/dL",
-  "konsistensi": "hb"
+  "konsistensi": "hb",
+  "sinonim": [
+   "Hb cepat",
+   "hemoglobin POCT",
+   "Hb meter",
+   "point of care hemoglobin"
+  ]
  },
  {
   "id": "ape",
@@ -134,7 +178,13 @@
    "anak": "APE 95% nilai prediksi.",
    "bayi": "Tidak dapat dilakukan pada bayi."
   },
-  "rujukan": "≥ 80% prediksi"
+  "rujukan": "≥ 80% prediksi",
+  "sinonim": [
+   "APE",
+   "peak flow",
+   "PEF",
+   "arus puncak"
+  ]
  },
  {
   "id": "ctg",
@@ -152,7 +202,13 @@
    "anak": "Tidak relevan.",
    "bayi": "Tidak relevan."
   },
-  "rujukan": "DJJ 110–160, variabilitas 5–25"
+  "rujukan": "DJJ 110–160, variabilitas 5–25",
+  "sinonim": [
+   "CTG",
+   "kardiotokografi",
+   "NST",
+   "fetal monitoring"
+  ]
  },
  {
   "id": "dpl",
@@ -174,7 +230,17 @@
    "bayi": "Hb 11,5 g/dL; Ht 34%; eritrosit 4,3 juta/µL; leukosit 10.000/µL; trombosit 320.000/µL; MCV 78 fL; MCH 26 pg; MCHC 33 g/dL"
   },
   "rujukan": "Hb L 13–17, P 12–15 g/dL; leukosit 4.000–10.000 (anak 5.000–14.500, bayi 6.000–17.500); trombosit 150.000–400.000",
-  "konsistensi": "hb"
+  "konsistensi": "hb",
+  "sinonim": [
+   "darah lengkap",
+   "darah perifer lengkap",
+   "DL",
+   "CBC",
+   "hemoglobin",
+   "Hb",
+   "leukosit",
+   "trombosit"
+  ]
  },
  {
   "id": "hitjenis",
@@ -192,7 +258,13 @@
    "anak": "Basofil 0%, eosinofil 2%, batang 2%, segmen 50%, limfosit 40%, monosit 6%.",
    "bayi": "Basofil 0%, eosinofil 2%, batang 2%, segmen 32%, limfosit 58%, monosit 6%."
   },
-  "rujukan": "Dewasa: segmen 50–70%, limfosit 20–40%"
+  "rujukan": "Dewasa: segmen 50–70%, limfosit 20–40%",
+  "sinonim": [
+   "hitung jenis",
+   "diff count",
+   "differential count",
+   "eosinofil"
+  ]
  },
  {
   "id": "led",
@@ -213,7 +285,12 @@
    "anak": "LED 8 mm/jam",
    "bayi": "LED 8 mm/jam"
   },
-  "rujukan": "L < 15, P < 20 mm/jam"
+  "rujukan": "L < 15, P < 20 mm/jam",
+  "sinonim": [
+   "LED",
+   "laju endap darah",
+   "ESR"
+  ]
  },
  {
   "id": "apusan",
@@ -227,7 +304,13 @@
    "igd": true
   },
   "normal": "Eritrosit normokrom normositer, leukosit jumlah dan morfologi normal, trombosit cukup, tidak ada sel muda atau parasit.",
-  "rujukan": "Normal"
+  "rujukan": "Normal",
+  "sinonim": [
+   "apusan darah tepi",
+   "morfologi darah",
+   "blood smear",
+   "SADT"
+  ]
  },
  {
   "id": "retikulosit",
@@ -245,7 +328,12 @@
    "anak": "Retikulosit 1,0%.",
    "bayi": "Retikulosit 1,2%."
   },
-  "rujukan": "0,5–2,5%"
+  "rujukan": "0,5–2,5%",
+  "sinonim": [
+   "retikulosit",
+   "reticulocyte",
+   "retic"
+  ]
  },
  {
   "id": "hemostasis",
@@ -259,7 +347,15 @@
    "igd": true
   },
   "normal": "PT 12,0 detik (kontrol 11,5); aPTT 32 detik (kontrol 31); INR 1,0.",
-  "rujukan": "PT 11–14 s, aPTT 25–35 s, INR 0,8–1,2"
+  "rujukan": "PT 11–14 s, aPTT 25–35 s, INR 0,8–1,2",
+  "sinonim": [
+   "PT",
+   "aPTT",
+   "INR",
+   "faal hemostasis",
+   "koagulasi",
+   "coagulation"
+  ]
  },
  {
   "id": "ddimer",
@@ -273,7 +369,12 @@
    "igd": true
   },
   "normal": "D-dimer 0,3 mg/L.",
-  "rujukan": "< 0,5 mg/L"
+  "rujukan": "< 0,5 mg/L",
+  "sinonim": [
+   "D-dimer",
+   "d dimer",
+   "fibrin degradation"
+  ]
  },
  {
   "id": "goldar",
@@ -287,7 +388,13 @@
    "igd": true
   },
   "normal": "Golongan darah O, rhesus positif.",
-  "rujukan": "Kompatibel pada crossmatch mayor dan minor"
+  "rujukan": "Kompatibel pada crossmatch mayor dan minor",
+  "sinonim": [
+   "golongan darah",
+   "crossmatch",
+   "uji silang",
+   "blood type"
+  ]
  },
  {
   "id": "fibrinogen",
@@ -301,7 +408,12 @@
    "igd": true
   },
   "normal": "Fibrinogen 300 mg/dL.",
-  "rujukan": "200–400 mg/dL"
+  "rujukan": "200–400 mg/dL",
+  "sinonim": [
+   "fibrinogen",
+   "faktor koagulasi",
+   "fibrinogen level"
+  ]
  },
  {
   "id": "gdp",
@@ -320,7 +432,14 @@
    "bayi": "GD puasa (sebelum menyusu) 80 mg/dL"
   },
   "rujukan": "< 100 normal; 100–125 prediabetes; ≥ 126 diabetes",
-  "konsistensi": "glukosa"
+  "konsistensi": "glukosa",
+  "sinonim": [
+   "gula darah puasa",
+   "GDP",
+   "GDN",
+   "fasting glucose",
+   "fasting blood sugar"
+  ]
  },
  {
   "id": "gd2pp",
@@ -339,7 +458,13 @@
    "bayi": "GD sesudah menyusu 95 mg/dL"
   },
   "rujukan": "< 140 mg/dL",
-  "konsistensi": "glukosa"
+  "konsistensi": "glukosa",
+  "sinonim": [
+   "gula darah 2 jam PP",
+   "GD2PP",
+   "postprandial",
+   "post prandial"
+  ]
  },
  {
   "id": "ttgo",
@@ -358,7 +483,13 @@
    "bayi": "Tidak dilakukan pada bayi; glukosa puasa 80 mg/dL."
   },
   "rujukan": "2 jam < 140 normal; 140–199 TGT; ≥ 200 diabetes",
-  "konsistensi": "glukosa"
+  "konsistensi": "glukosa",
+  "sinonim": [
+   "TTGO",
+   "tes toleransi glukosa oral",
+   "OGTT",
+   "beban glukosa"
+  ]
  },
  {
   "id": "hba1c",
@@ -377,7 +508,13 @@
    "bayi": "HbA1c 5,0%."
   },
   "rujukan": "< 5,7% normal; 5,7–6,4% prediabetes; ≥ 6,5% diabetes",
-  "konsistensi": "glukosa"
+  "konsistensi": "glukosa",
+  "sinonim": [
+   "HbA1c",
+   "A1c",
+   "hemoglobin terglikasi",
+   "gula 3 bulan"
+  ]
  },
  {
   "id": "elektrolit",
@@ -395,7 +532,15 @@
    "anak": "Natrium 138 mEq/L; kalium 4,2 mEq/L; klorida 103 mEq/L.",
    "bayi": "Natrium 138 mEq/L; kalium 4,8 mEq/L; klorida 104 mEq/L."
   },
-  "rujukan": "Na 135–145; K 3,5–5,0 (bayi 3,5–6,0); Cl 98–107 mEq/L"
+  "rujukan": "Na 135–145; K 3,5–5,0 (bayi 3,5–6,0); Cl 98–107 mEq/L",
+  "sinonim": [
+   "elektrolit",
+   "natrium",
+   "kalium",
+   "klorida",
+   "Na K Cl",
+   "electrolytes"
+  ]
  },
  {
   "id": "kalsium",
@@ -413,7 +558,13 @@
    "anak": "Kalsium 9,8 mg/dL; magnesium 2,0 mg/dL.",
    "bayi": "Kalsium 10,0 mg/dL; magnesium 2,0 mg/dL."
   },
-  "rujukan": "Ca 8,5–10,5 mg/dL; Mg 1,7–2,4 mg/dL"
+  "rujukan": "Ca 8,5–10,5 mg/dL; Mg 1,7–2,4 mg/dL",
+  "sinonim": [
+   "kalsium",
+   "magnesium",
+   "Ca Mg",
+   "calcium"
+  ]
  },
  {
   "id": "ginjal",
@@ -434,7 +585,15 @@
    "anak": "Ureum 15 mg/dL; kreatinin 0,4 mg/dL.",
    "bayi": "Ureum 10 mg/dL; kreatinin 0,3 mg/dL."
   },
-  "rujukan": "Ureum 10–50 mg/dL; kreatinin L 0,7–1,3, P 0,6–1,1, anak 0,3–0,7 mg/dL"
+  "rujukan": "Ureum 10–50 mg/dL; kreatinin L 0,7–1,3, P 0,6–1,1, anak 0,3–0,7 mg/dL",
+  "sinonim": [
+   "fungsi ginjal",
+   "ureum",
+   "kreatinin",
+   "BUN",
+   "renal function",
+   "eGFR"
+  ]
  },
  {
   "id": "asamurat",
@@ -455,7 +614,12 @@
    "anak": "Asam urat 3,5 mg/dL",
    "bayi": "Asam urat 3,5 mg/dL"
   },
-  "rujukan": "L 3,4–7,0; P 2,4–5,7 mg/dL"
+  "rujukan": "L 3,4–7,0; P 2,4–5,7 mg/dL",
+  "sinonim": [
+   "asam urat",
+   "uric acid",
+   "urat"
+  ]
  },
  {
   "id": "hati",
@@ -473,7 +637,16 @@
    "anak": "SGOT 28 U/L; SGPT 18 U/L.",
    "bayi": "SGOT 35 U/L; SGPT 25 U/L."
   },
-  "rujukan": "SGOT < 40, SGPT < 41 U/L (bayi sampai 60)"
+  "rujukan": "SGOT < 40, SGPT < 41 U/L (bayi sampai 60)",
+  "sinonim": [
+   "fungsi hati",
+   "SGOT",
+   "SGPT",
+   "AST",
+   "ALT",
+   "transaminase",
+   "liver function"
+  ]
  },
  {
   "id": "ldh",
@@ -487,7 +660,12 @@
    "igd": true
   },
   "normal": "LDH 180 U/L",
-  "rujukan": "140–280 U/L"
+  "rujukan": "140–280 U/L",
+  "sinonim": [
+   "LDH",
+   "laktat dehidrogenase",
+   "lactate dehydrogenase"
+  ]
  },
  {
   "id": "bilirubin",
@@ -501,7 +679,13 @@
    "igd": true
   },
   "normal": "Bilirubin total 0,7 mg/dL; direk 0,2 mg/dL.",
-  "rujukan": "Total < 1,2; direk < 0,3 mg/dL"
+  "rujukan": "Total < 1,2; direk < 0,3 mg/dL",
+  "sinonim": [
+   "bilirubin",
+   "bilirubin direk",
+   "bilirubin indirek",
+   "ikterus lab"
+  ]
  },
  {
   "id": "albumin",
@@ -519,7 +703,12 @@
    "anak": "Albumin 4,2 g/dL; protein total 6,8 g/dL.",
    "bayi": "Albumin 3,8 g/dL; protein total 6,0 g/dL."
   },
-  "rujukan": "Albumin 3,5–5,0 g/dL"
+  "rujukan": "Albumin 3,5–5,0 g/dL",
+  "sinonim": [
+   "albumin",
+   "protein total",
+   "serum albumin"
+  ]
  },
  {
   "id": "alp",
@@ -537,7 +726,13 @@
    "anak": "ALP 250 U/L (normal untuk anak); GGT 15 U/L.",
    "bayi": "ALP 300 U/L (normal untuk bayi); GGT 30 U/L."
   },
-  "rujukan": "ALP dewasa 40–130 U/L (anak lebih tinggi); GGT < 60 U/L"
+  "rujukan": "ALP dewasa 40–130 U/L (anak lebih tinggi); GGT < 60 U/L",
+  "sinonim": [
+   "alkali fosfatase",
+   "ALP",
+   "GGT",
+   "gamma GT"
+  ]
  },
  {
   "id": "lipid",
@@ -558,7 +753,15 @@
    "anak": "Kolesterol total 150 mg/dL; LDL 90 mg/dL; HDL 55 mg/dL; TG 75 mg/dL",
    "bayi": "Kolesterol total 140 mg/dL; LDL 80 mg/dL; HDL 45 mg/dL; TG 90 mg/dL"
   },
-  "rujukan": "Kolesterol total < 200; LDL < 100; HDL L > 40, P > 50; TG < 150 mg/dL"
+  "rujukan": "Kolesterol total < 200; LDL < 100; HDL L > 40, P > 50; TG < 150 mg/dL",
+  "sinonim": [
+   "profil lipid",
+   "kolesterol",
+   "trigliserida",
+   "LDL",
+   "HDL",
+   "lipid panel"
+  ]
  },
  {
   "id": "lpa",
@@ -572,7 +775,13 @@
    "igd": false
   },
   "normal": "Lp(a) 18 mg/dL; Apo B 85 mg/dL",
-  "rujukan": "Lp(a) < 30 mg/dL; Apo B < 100 mg/dL"
+  "rujukan": "Lp(a) < 30 mg/dL; Apo B < 100 mg/dL",
+  "sinonim": [
+   "lipoprotein a",
+   "Lp(a)",
+   "Apo B",
+   "apolipoprotein"
+  ]
  },
  {
   "id": "pankreas",
@@ -586,7 +795,13 @@
    "igd": true
   },
   "normal": "Amilase 60 U/L; lipase 40 U/L.",
-  "rujukan": "Amilase < 100; lipase < 60 U/L"
+  "rujukan": "Amilase < 100; lipase < 60 U/L",
+  "sinonim": [
+   "amilase",
+   "lipase",
+   "enzim pankreas",
+   "pancreatic enzymes"
+  ]
  },
  {
   "id": "crp",
@@ -600,7 +815,12 @@
    "igd": true
   },
   "normal": "CRP 3 mg/L.",
-  "rujukan": "< 5 mg/L (kuantitatif)"
+  "rujukan": "< 5 mg/L (kuantitatif)",
+  "sinonim": [
+   "CRP",
+   "C-reactive protein",
+   "penanda inflamasi"
+  ]
  },
  {
   "id": "pct",
@@ -614,7 +834,12 @@
    "igd": true
   },
   "normal": "Prokalsitonin 0,05 ng/mL.",
-  "rujukan": "< 0,5 ng/mL"
+  "rujukan": "< 0,5 ng/mL",
+  "sinonim": [
+   "prokalsitonin",
+   "procalcitonin",
+   "PCT"
+  ]
  },
  {
   "id": "laktat",
@@ -628,7 +853,12 @@
    "igd": true
   },
   "normal": "Laktat 1,2 mmol/L.",
-  "rujukan": "< 2 mmol/L"
+  "rujukan": "< 2 mmol/L",
+  "sinonim": [
+   "laktat",
+   "asam laktat",
+   "lactate"
+  ]
  },
  {
   "id": "agd",
@@ -646,7 +876,14 @@
    "anak": "pH 7,40; pCO2 38 mmHg; pO2 95 mmHg; HCO3 23 mEq/L; BE −1; SaO2 98%.",
    "bayi": "pH 7,40; pCO2 38 mmHg; pO2 90 mmHg; HCO3 22 mEq/L; BE −2; SaO2 97%."
   },
-  "rujukan": "pH 7,35–7,45; pCO2 35–45; HCO3 22–26"
+  "rujukan": "pH 7,35–7,45; pCO2 35–45; HCO3 22–26",
+  "sinonim": [
+   "AGD",
+   "analisa gas darah",
+   "BGA",
+   "blood gas",
+   "ABG"
+  ]
  },
  {
   "id": "keton",
@@ -660,7 +897,13 @@
    "igd": true
   },
   "normal": "Keton darah (β-hidroksibutirat) 0,2 mmol/L.",
-  "rujukan": "< 0,6 mmol/L"
+  "rujukan": "< 0,6 mmol/L",
+  "sinonim": [
+   "keton",
+   "keton darah",
+   "beta hidroksibutirat",
+   "ketone"
+  ]
  },
  {
   "id": "amonia",
@@ -674,7 +917,12 @@
    "igd": true
   },
   "normal": "Amonia 30 µmol/L.",
-  "rujukan": "< 50 µmol/L"
+  "rujukan": "< 50 µmol/L",
+  "sinonim": [
+   "amonia",
+   "ammonia",
+   "NH3"
+  ]
  },
  {
   "id": "troponin",
@@ -688,7 +936,14 @@
    "igd": true
   },
   "normal": "hs-troponin T 8 ng/L.",
-  "rujukan": "< 14 ng/L"
+  "rujukan": "< 14 ng/L",
+  "sinonim": [
+   "troponin",
+   "trop T",
+   "hs-troponin",
+   "enzim jantung",
+   "cardiac enzyme"
+  ]
  },
  {
   "id": "ckmb",
@@ -702,7 +957,12 @@
    "igd": true
   },
   "normal": "CK-MB 12 U/L.",
-  "rujukan": "< 24 U/L"
+  "rujukan": "< 24 U/L",
+  "sinonim": [
+   "CK-MB",
+   "creatine kinase MB",
+   "enzim jantung CKMB"
+  ]
  },
  {
   "id": "ntprobnp",
@@ -720,7 +980,13 @@
    "anak": "NT-proBNP 60 pg/mL.",
    "bayi": "NT-proBNP 200 pg/mL (normal untuk bayi)."
   },
-  "rujukan": "< 125 pg/mL (usia < 75 tahun)"
+  "rujukan": "< 125 pg/mL (usia < 75 tahun)",
+  "sinonim": [
+   "NT-proBNP",
+   "BNP",
+   "natriuretic peptide",
+   "penanda gagal jantung"
+  ]
  },
  {
   "id": "urinalisis",
@@ -734,7 +1000,14 @@
    "igd": true
   },
   "normal": "Kuning jernih; BJ 1,015; pH 6,0; protein −; glukosa −; keton −; darah −; nitrit −; leukosit esterase −; sedimen eritrosit 0–1/LPB, leukosit 0–2/LPB, silinder −, kristal −, bakteri −.",
-  "rujukan": "Protein, glukosa, keton, darah, nitrit negatif; leukosit < 5/LPB"
+  "rujukan": "Protein, glukosa, keton, darah, nitrit negatif; leukosit < 5/LPB",
+  "sinonim": [
+   "urinalisis",
+   "urin lengkap",
+   "urin rutin",
+   "UL",
+   "urinalysis"
+  ]
  },
  {
   "id": "albuminurin",
@@ -748,7 +1021,13 @@
    "igd": false
   },
   "normal": "UACR 12 mg/g.",
-  "rujukan": "< 30 mg/g"
+  "rujukan": "< 30 mg/g",
+  "sinonim": [
+   "UACR",
+   "albuminuria",
+   "mikroalbuminuria",
+   "albumin urin"
+  ]
  },
  {
   "id": "feses",
@@ -766,7 +1045,13 @@
    "anak": "Lembek, coklat; lendir −; darah −; telur cacing −; amuba −.",
    "bayi": "Lembek, kuning; lendir −; darah −; leukosit 0–1/LPB."
   },
-  "rujukan": "Tidak ada darah, lendir, leukosit, parasit"
+  "rujukan": "Tidak ada darah, lendir, leukosit, parasit",
+  "sinonim": [
+   "feses rutin",
+   "tinja",
+   "stool",
+   "analisa feses"
+  ]
  },
  {
   "id": "fobt",
@@ -780,7 +1065,13 @@
    "igd": true
   },
   "normal": "Darah samar feses negatif.",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "darah samar",
+   "FOBT",
+   "occult blood",
+   "darah samar feses"
+  ]
  },
  {
   "id": "ns1",
@@ -794,7 +1085,13 @@
    "igd": true
   },
   "normal": "NS1 negatif.",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "NS1",
+   "antigen dengue",
+   "NS1 dengue",
+   "DBD"
+  ]
  },
  {
   "id": "dengueig",
@@ -808,7 +1105,12 @@
    "igd": true
   },
   "normal": "IgM dan IgG anti-dengue negatif.",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "IgM IgG dengue",
+   "serologi dengue",
+   "anti dengue"
+  ]
  },
  {
   "id": "widal",
@@ -822,7 +1124,13 @@
    "igd": true
   },
   "normal": "Tubex skor 2 (negatif); Widal titer O dan H < 1/80.",
-  "rujukan": "Tubex ≤ 3 negatif"
+  "rujukan": "Tubex ≤ 3 negatif",
+  "sinonim": [
+   "Widal",
+   "Tubex",
+   "tifoid",
+   "typhoid serology"
+  ]
  },
  {
   "id": "malaria",
@@ -836,7 +1144,13 @@
    "igd": true
   },
   "normal": "RDT malaria negatif; apusan tebal dan tipis tidak ditemukan plasmodium.",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "malaria",
+   "RDT malaria",
+   "apusan tebal tipis",
+   "plasmodium"
+  ]
  },
  {
   "id": "hbsag",
@@ -850,7 +1164,12 @@
    "igd": true
   },
   "normal": "HBsAg nonreaktif.",
-  "rujukan": "Nonreaktif"
+  "rujukan": "Nonreaktif",
+  "sinonim": [
+   "HBsAg",
+   "hepatitis B",
+   "HBV"
+  ]
  },
  {
   "id": "antihcv",
@@ -864,7 +1183,12 @@
    "igd": true
   },
   "normal": "Anti-HCV nonreaktif.",
-  "rujukan": "Nonreaktif"
+  "rujukan": "Nonreaktif",
+  "sinonim": [
+   "anti HCV",
+   "hepatitis C",
+   "HCV"
+  ]
  },
  {
   "id": "hiv",
@@ -878,7 +1202,13 @@
    "igd": true
   },
   "normal": "Anti-HIV nonreaktif (R1).",
-  "rujukan": "Nonreaktif"
+  "rujukan": "Nonreaktif",
+  "sinonim": [
+   "tes HIV",
+   "anti HIV",
+   "rapid HIV",
+   "VCT"
+  ]
  },
  {
   "id": "cd4",
@@ -892,7 +1222,12 @@
    "igd": false
   },
   "normal": "CD4 850 sel/mm³",
-  "rujukan": "500–1.500 sel/mm³"
+  "rujukan": "500–1.500 sel/mm³",
+  "sinonim": [
+   "CD4",
+   "hitung CD4",
+   "CD4 count"
+  ]
  },
  {
   "id": "vl-hiv",
@@ -906,7 +1241,12 @@
    "igd": false
   },
   "normal": "HIV RNA tidak terdeteksi",
-  "rujukan": "Tidak terdeteksi"
+  "rujukan": "Tidak terdeteksi",
+  "sinonim": [
+   "viral load",
+   "VL HIV",
+   "HIV RNA"
+  ]
  },
  {
   "id": "sifilis",
@@ -920,7 +1260,14 @@
    "igd": true
   },
   "normal": "RPR nonreaktif; TPHA nonreaktif.",
-  "rujukan": "Nonreaktif"
+  "rujukan": "Nonreaktif",
+  "sinonim": [
+   "sifilis",
+   "RPR",
+   "TPHA",
+   "VDRL",
+   "syphilis"
+  ]
  },
  {
   "id": "asto",
@@ -938,7 +1285,12 @@
    "anak": "ASTO 150 IU/mL.",
    "bayi": "ASTO < 100 IU/mL."
   },
-  "rujukan": "Dewasa < 200, anak < 250 IU/mL"
+  "rujukan": "Dewasa < 200, anak < 250 IU/mL",
+  "sinonim": [
+   "ASTO",
+   "ASO",
+   "antistreptolisin O"
+  ]
  },
  {
   "id": "leptospira",
@@ -952,7 +1304,12 @@
    "igd": true
   },
   "normal": "IgM leptospira negatif.",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "leptospira",
+   "leptospirosis",
+   "IgM lepto"
+  ]
  },
  {
   "id": "toxo",
@@ -966,7 +1323,12 @@
    "igd": false
   },
   "normal": "IgM toksoplasma, rubela, CMV, HSV negatif.",
-  "rujukan": "IgM negatif"
+  "rujukan": "IgM negatif",
+  "sinonim": [
+   "TORCH",
+   "toksoplasma rubela CMV herpes",
+   "TORCH panel"
+  ]
  },
  {
   "id": "toxo-igg",
@@ -980,7 +1342,12 @@
    "igd": false
   },
   "normal": "IgG dan IgM anti-Toxoplasma negatif.",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "toksoplasma",
+   "anti toxoplasma",
+   "toxo IgG IgM"
+  ]
  },
  {
   "id": "crag",
@@ -994,7 +1361,12 @@
    "igd": false
   },
   "normal": "CrAg negatif.",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "CrAg",
+   "kriptokokus",
+   "cryptococcal antigen"
+  ]
  },
  {
   "id": "bta",
@@ -1012,7 +1384,14 @@
    "anak": "BTA negatif (sputum induksi/bilas lambung).",
    "bayi": "BTA negatif (bilas lambung)."
   },
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "BTA",
+   "sputum BTA",
+   "SPS",
+   "acid fast bacilli",
+   "dahak TB"
+  ]
  },
  {
   "id": "tcm",
@@ -1026,7 +1405,13 @@
    "igd": true
   },
   "normal": "MTB not detected.",
-  "rujukan": "Not detected"
+  "rujukan": "Not detected",
+  "sinonim": [
+   "TCM",
+   "GeneXpert",
+   "Xpert MTB RIF",
+   "tes cepat molekuler"
+  ]
  },
  {
   "id": "mantoux",
@@ -1040,7 +1425,13 @@
    "igd": true
   },
   "normal": "Indurasi 0 mm (negatif).",
-  "rujukan": "< 5 mm negatif; ≥ 10 mm positif (≥ 5 mm pada gizi buruk/HIV)"
+  "rujukan": "< 5 mm negatif; ≥ 10 mm positif (≥ 5 mm pada gizi buruk/HIV)",
+  "sinonim": [
+   "Mantoux",
+   "tuberkulin",
+   "PPD",
+   "TST"
+  ]
  },
  {
   "id": "skor-tb",
@@ -1058,7 +1449,12 @@
    "anak": "Skor total 2 (< 6).",
    "bayi": "Skor total 2 (< 6)."
   },
-  "rujukan": "≥ 6 sugestif TB anak"
+  "rujukan": "≥ 6 sugestif TB anak",
+  "sinonim": [
+   "skoring TB",
+   "skor TB anak",
+   "TB score"
+  ]
  },
  {
   "id": "kulturdarah",
@@ -1072,7 +1468,12 @@
    "igd": true
   },
   "normal": "Kultur darah 2 botol: tidak ada pertumbuhan kuman setelah 5 hari.",
-  "rujukan": "Steril"
+  "rujukan": "Steril",
+  "sinonim": [
+   "kultur darah",
+   "biakan darah",
+   "blood culture"
+  ]
  },
  {
   "id": "swab-pcr",
@@ -1086,7 +1487,13 @@
    "igd": true
   },
   "normal": "Negatif",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "PCR COVID",
+   "swab PCR",
+   "SARS-CoV-2",
+   "antigen covid"
+  ]
  },
  {
   "id": "kulturuin",
@@ -1100,7 +1507,12 @@
    "igd": true
   },
   "normal": "Tidak ada pertumbuhan kuman bermakna (< 10.000 CFU/mL).",
-  "rujukan": "< 100.000 CFU/mL"
+  "rujukan": "< 100.000 CFU/mL",
+  "sinonim": [
+   "kultur urin",
+   "biakan urin",
+   "urine culture"
+  ]
  },
  {
   "id": "kultur-feses",
@@ -1114,7 +1526,12 @@
    "igd": true
   },
   "normal": "Tidak tumbuh kuman patogen.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "kultur feses",
+   "biakan tinja",
+   "stool culture"
+  ]
  },
  {
   "id": "kultursputum",
@@ -1128,7 +1545,13 @@
    "igd": true
   },
   "normal": "Flora normal saluran napas.",
-  "rujukan": "Flora normal"
+  "rujukan": "Flora normal",
+  "sinonim": [
+   "kultur sputum",
+   "biakan dahak",
+   "sputum culture",
+   "uji kepekaan"
+  ]
  },
  {
   "id": "kultur-sekret",
@@ -1142,7 +1565,13 @@
    "igd": true
   },
   "normal": "Tidak tumbuh kuman patogen.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "kultur sekret",
+   "kultur telinga",
+   "kultur luka",
+   "wound culture"
+  ]
  },
  {
   "id": "gram",
@@ -1156,7 +1585,12 @@
    "igd": true
   },
   "normal": "Tidak ditemukan kuman patogen.",
-  "rujukan": "Tidak ada kuman patogen"
+  "rujukan": "Tidak ada kuman patogen",
+  "sinonim": [
+   "Gram",
+   "pewarnaan Gram",
+   "Gram stain"
+  ]
  },
  {
   "id": "swab-tenggorok",
@@ -1170,7 +1604,12 @@
    "igd": true
   },
   "normal": "Flora normal.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "swab tenggorok",
+   "kultur tenggorok",
+   "throat swab"
+  ]
  },
  {
   "id": "koh",
@@ -1184,7 +1623,13 @@
    "igd": true
   },
   "normal": "KOH 10%: tidak ditemukan hifa atau spora.",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "KOH",
+   "kerokan kulit",
+   "jamur kulit",
+   "KOH prep"
+  ]
  },
  {
   "id": "sediaan-basah",
@@ -1198,7 +1643,13 @@
    "igd": true
   },
   "normal": "Tidak tampak pseudohifa, ragi, flagel, atau clue cell.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "sediaan basah",
+   "wet mount",
+   "duh vagina",
+   "clue cell"
+  ]
  },
  {
   "id": "ph-vagina",
@@ -1212,7 +1663,12 @@
    "igd": true
   },
   "normal": "pH 4,0",
-  "rujukan": "3,8–4,5"
+  "rujukan": "3,8–4,5",
+  "sinonim": [
+   "pH vagina",
+   "keasaman vagina",
+   "vaginal pH"
+  ]
  },
  {
   "id": "whiff",
@@ -1226,7 +1682,12 @@
    "igd": true
   },
   "normal": "Negatif, tidak amis.",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "whiff test",
+   "tes amin",
+   "bau amis"
+  ]
  },
  {
   "id": "kultur-jamur",
@@ -1240,7 +1701,12 @@
    "igd": false
   },
   "normal": "Tidak tumbuh jamur.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "kultur jamur",
+   "biakan jamur",
+   "fungal culture"
+  ]
  },
  {
   "id": "tiroid",
@@ -1258,7 +1724,13 @@
    "anak": "TSH 2,0 mIU/L; FT4 1,3 ng/dL.",
    "bayi": "TSH 3,0 mIU/L; FT4 1,4 ng/dL."
   },
-  "rujukan": "TSH 0,4–4,0 mIU/L; FT4 0,8–1,8 ng/dL"
+  "rujukan": "TSH 0,4–4,0 mIU/L; FT4 0,8–1,8 ng/dL",
+  "sinonim": [
+   "TSH",
+   "FT4",
+   "fungsi tiroid",
+   "thyroid function"
+  ]
  },
  {
   "id": "ige",
@@ -1272,7 +1744,12 @@
    "igd": false
   },
   "normal": "IgE total 60 IU/mL",
-  "rujukan": "< 100 IU/mL (dewasa)"
+  "rujukan": "< 100 IU/mL (dewasa)",
+  "sinonim": [
+   "IgE",
+   "IgE total",
+   "alergi lab"
+  ]
  },
  {
   "id": "triptase",
@@ -1286,7 +1763,12 @@
    "igd": false
   },
   "normal": "Triptase 4 ng/mL.",
-  "rujukan": "< 11,4 ng/mL"
+  "rujukan": "< 11,4 ng/mL",
+  "sinonim": [
+   "triptase",
+   "tryptase",
+   "mast cell"
+  ]
  },
  {
   "id": "ebv",
@@ -1300,7 +1782,13 @@
    "igd": false
   },
   "normal": "Nonreaktif",
-  "rujukan": "Nonreaktif"
+  "rujukan": "Nonreaktif",
+  "sinonim": [
+   "EBV",
+   "IgA VCA",
+   "EA EBV",
+   "Epstein Barr"
+  ]
  },
  {
   "id": "skin-prick",
@@ -1314,7 +1802,12 @@
    "igd": false
   },
   "normal": "Negatif terhadap alergen yang diuji.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "skin prick",
+   "uji tusuk kulit",
+   "tes alergi kulit"
+  ]
  },
  {
   "id": "pnif",
@@ -1328,7 +1821,12 @@
    "igd": false
   },
   "normal": "PNIF 120 L/menit",
-  "rujukan": "Anak > 80 L/menit; dewasa > 100 L/menit"
+  "rujukan": "Anak > 80 L/menit; dewasa > 100 L/menit",
+  "sinonim": [
+   "PNIF",
+   "peak nasal inspiratory flow",
+   "aliran udara hidung"
+  ]
  },
  {
   "id": "besi",
@@ -1349,7 +1847,14 @@
    "anak": "SI 80 µg/dL; TIBC 320 µg/dL; saturasi transferin 25%; feritin 40 ng/mL",
    "bayi": "SI 70 µg/dL; TIBC 330 µg/dL; saturasi transferin 21%; feritin 50 ng/mL"
   },
-  "rujukan": "Feritin L 30–400, P 13–150 ng/mL; saturasi transferin 20–50%"
+  "rujukan": "Feritin L 30–400, P 13–150 ng/mL; saturasi transferin 20–50%",
+  "sinonim": [
+   "profil besi",
+   "feritin",
+   "SI TIBC",
+   "serum iron",
+   "ferritin"
+  ]
  },
  {
   "id": "elektroforesis-hb",
@@ -1363,7 +1868,13 @@
    "igd": false
   },
   "normal": "HbA 97%; HbA2 2,5%; HbF 0,5%",
-  "rujukan": "HbA2 < 3,5%; HbF < 1%"
+  "rujukan": "HbA2 < 3,5%; HbF < 1%",
+  "sinonim": [
+   "elektroforesis Hb",
+   "talasemia",
+   "hemoglobin electrophoresis",
+   "HbA2"
+  ]
  },
  {
   "id": "ana",
@@ -1377,7 +1888,13 @@
    "igd": false
   },
   "normal": "ANA negatif; anti-dsDNA negatif.",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "ANA",
+   "anti dsDNA",
+   "lupus",
+   "antinuclear antibody"
+  ]
  },
  {
   "id": "kariotip",
@@ -1391,7 +1908,12 @@
    "igd": false
   },
   "normal": "46,XX atau 46,XY normal.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "kariotipe",
+   "analisis kromosom",
+   "karyotype"
+  ]
  },
  {
   "id": "rf",
@@ -1405,7 +1927,13 @@
    "igd": false
   },
   "normal": "RF negatif; anti-CCP negatif.",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "RF",
+   "faktor reumatoid",
+   "anti CCP",
+   "rheumatoid factor"
+  ]
  },
  {
   "id": "psa",
@@ -1426,7 +1954,12 @@
    "anak": "Tidak relevan untuk anak.",
    "bayi": "Tidak relevan untuk anak."
   },
-  "rujukan": "< 4 ng/mL"
+  "rujukan": "< 4 ng/mL",
+  "sinonim": [
+   "PSA",
+   "prostate specific antigen",
+   "penanda prostat"
+  ]
  },
  {
   "id": "cea",
@@ -1440,7 +1973,12 @@
    "igd": false
   },
   "normal": "CEA 1,8 ng/mL",
-  "rujukan": "< 5 ng/mL"
+  "rujukan": "< 5 ng/mL",
+  "sinonim": [
+   "CEA",
+   "carcinoembryonic antigen",
+   "tumor marker"
+  ]
  },
  {
   "id": "kortisol",
@@ -1454,7 +1992,12 @@
    "igd": false
   },
   "normal": "Kortisol pagi 12 µg/dL.",
-  "rujukan": "5–25 µg/dL"
+  "rujukan": "5–25 µg/dL",
+  "sinonim": [
+   "kortisol",
+   "kortisol pagi",
+   "cortisol"
+  ]
  },
  {
   "id": "kortisol-urin",
@@ -1468,7 +2011,13 @@
    "igd": false
   },
   "normal": "Kortisol urin 24 jam normal; tersupresi pada LDDST.",
-  "rujukan": "Supresi pada LDDST"
+  "rujukan": "Supresi pada LDDST",
+  "sinonim": [
+   "kortisol urin",
+   "LDDST",
+   "deksametason dosis rendah",
+   "24 hour urine cortisol"
+  ]
  },
  {
   "id": "hddst",
@@ -1482,7 +2031,13 @@
    "igd": false
   },
   "normal": "Tidak dilakukan tanpa skrining positif.",
-  "rujukan": "Sesuai indikasi"
+  "rujukan": "Sesuai indikasi",
+  "sinonim": [
+   "HDDST",
+   "CRH",
+   "deksametason dosis tinggi",
+   "pencitraan adrenal"
+  ]
  },
  {
   "id": "acth",
@@ -1496,7 +2051,12 @@
    "igd": false
   },
   "normal": "ACTH 25 pg/mL.",
-  "rujukan": "10–60 pg/mL"
+  "rujukan": "10–60 pg/mL",
+  "sinonim": [
+   "ACTH",
+   "adrenokortikotropik",
+   "ACTH plasma"
+  ]
  },
  {
   "id": "lcs",
@@ -1514,7 +2074,14 @@
    "anak": "Jernih; sel 3/µL; protein 25 mg/dL; glukosa 60 mg/dL; Gram negatif.",
    "bayi": "Jernih; sel 5/µL; protein 40 mg/dL; glukosa 55 mg/dL; Gram negatif."
   },
-  "rujukan": "Sel < 5/µL; protein 15–45 mg/dL; rasio glukosa > 0,6"
+  "rujukan": "Sel < 5/µL; protein 15–45 mg/dL; rasio glukosa > 0,6",
+  "sinonim": [
+   "LCS",
+   "pungsi lumbal",
+   "cairan serebrospinal",
+   "CSF",
+   "LP"
+  ]
  },
  {
   "id": "pleura",
@@ -1528,7 +2095,13 @@
    "igd": true
   },
   "normal": "Tidak ada efusi untuk diaspirasi.",
-  "rujukan": "Transudat: protein cairan/serum < 0,5, LDH cairan/serum < 0,6 (Light)"
+  "rujukan": "Transudat: protein cairan/serum < 0,5, LDH cairan/serum < 0,6 (Light)",
+  "sinonim": [
+   "cairan pleura",
+   "torakosentesis",
+   "pleural fluid",
+   "Light criteria"
+  ]
  },
  {
   "id": "asites",
@@ -1542,7 +2115,13 @@
    "igd": true
   },
   "normal": "Tidak ada asites untuk diaspirasi.",
-  "rujukan": "SAAG ≥ 1,1 g/dL: hipertensi portal; PMN ≥ 250/µL: PBS"
+  "rujukan": "SAAG ≥ 1,1 g/dL: hipertensi portal; PMN ≥ 250/µL: PBS",
+  "sinonim": [
+   "cairan asites",
+   "parasentesis",
+   "SAAG",
+   "ascitic fluid"
+  ]
  },
  {
   "id": "sendi",
@@ -1556,7 +2135,13 @@
    "igd": true
   },
   "normal": "Tidak ada efusi sendi untuk diaspirasi.",
-  "rujukan": "Leukosit < 200/µL, jernih, kristal −"
+  "rujukan": "Leukosit < 200/µL, jernih, kristal −",
+  "sinonim": [
+   "cairan sendi",
+   "artrosentesis",
+   "synovial fluid",
+   "kristal"
+  ]
  },
  {
   "id": "cxr",
@@ -1574,7 +2159,14 @@
    "anak": "Cor tidak membesar (CTR < 50%); pulmo tidak tampak infiltrat; sinus tajam.",
    "bayi": "Cor tidak membesar (CTR < 55%, normal untuk bayi); timus tampak; pulmo bersih."
   },
-  "rujukan": "CTR < 50% (bayi < 55–60%)"
+  "rujukan": "CTR < 50% (bayi < 55–60%)",
+  "sinonim": [
+   "foto toraks",
+   "rontgen dada",
+   "thorax PA",
+   "CXR",
+   "chest x-ray"
+  ]
  },
  {
   "id": "cxr-ap",
@@ -1588,7 +2180,13 @@
    "igd": true
   },
   "normal": "Cor tidak membesar; pulmo tidak tampak infiltrat; sinus tajam (proyeksi AP).",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "toraks AP",
+   "foto dada portabel",
+   "CXR AP",
+   "rontgen dada AP"
+  ]
  },
  {
   "id": "foto-humerus",
@@ -1602,7 +2200,12 @@
    "igd": true
   },
   "normal": "Tidak tampak fraktur atau benda asing.",
-  "rujukan": "Normal"
+  "rujukan": "Normal",
+  "sinonim": [
+   "rontgen humerus",
+   "foto lengan atas",
+   "humerus x-ray"
+  ]
  },
  {
   "id": "foto-trauma",
@@ -1616,7 +2219,13 @@
    "igd": true
   },
   "normal": "Tidak tampak fraktur atau kelainan.",
-  "rujukan": "Normal"
+  "rujukan": "Normal",
+  "sinonim": [
+   "serial trauma",
+   "foto servikal",
+   "foto panggul",
+   "trauma series"
+  ]
  },
  {
   "id": "bno",
@@ -1630,7 +2239,13 @@
    "igd": true
   },
   "normal": "Distribusi udara usus normal, tidak ada dilatasi atau air-fluid level, tidak tampak batu radioopak.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "BNO",
+   "foto polos abdomen",
+   "KUB",
+   "abdominal x-ray"
+  ]
  },
  {
   "id": "bno3",
@@ -1644,7 +2259,12 @@
    "igd": true
   },
   "normal": "Tidak tampak air-fluid level, step ladder, atau udara bebas.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "BNO 3 posisi",
+   "foto abdomen 3 posisi",
+   "ileus x-ray"
+  ]
  },
  {
   "id": "ro-ekstremitas",
@@ -1658,7 +2278,13 @@
    "igd": true
   },
   "normal": "Tidak tampak fraktur, dislokasi, atau lesi litik.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "rontgen tangan kaki",
+   "foto ekstremitas",
+   "x-ray extremity",
+   "foto tulang"
+  ]
  },
  {
   "id": "ro-vertebra",
@@ -1672,7 +2298,12 @@
    "igd": true
   },
   "normal": "Alignment baik, tidak tampak fraktur, listesis, atau destruksi korpus.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "rontgen tulang belakang",
+   "foto vertebra",
+   "spine x-ray"
+  ]
  },
  {
   "id": "ro-kepala",
@@ -1686,7 +2317,13 @@
    "igd": true
   },
   "normal": "Tidak tampak fraktur; sinus paranasal lusen.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "rontgen kepala",
+   "SPN",
+   "Waters",
+   "skull x-ray"
+  ]
  },
  {
   "id": "ro-pelvis",
@@ -1700,7 +2337,12 @@
    "igd": true
   },
   "normal": "Tidak tampak fraktur atau dislokasi.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "rontgen panggul",
+   "foto pelvis",
+   "pelvic x-ray"
+  ]
  },
  {
   "id": "usg-abd",
@@ -1714,7 +2356,12 @@
    "igd": true
   },
   "normal": "Hepar, kandung empedu, pankreas, lien, ginjal, vesika urinaria dalam batas normal; tidak ada cairan bebas.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "USG abdomen",
+   "ultrasonografi perut",
+   "abdominal ultrasound"
+  ]
  },
  {
   "id": "usg-obs",
@@ -1732,7 +2379,12 @@
    "anak": "Tidak relevan.",
    "bayi": "Tidak relevan."
   },
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "USG kehamilan",
+   "USG obstetri",
+   "obstetric ultrasound"
+  ]
  },
  {
   "id": "usg-fast",
@@ -1746,7 +2398,13 @@
    "igd": true
   },
   "normal": "Tidak ada cairan bebas di hepatorenal, splenorenal, pelvis, dan perikardium.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "FAST",
+   "eFAST",
+   "USG trauma",
+   "focused assessment"
+  ]
  },
  {
   "id": "usg-doppler",
@@ -1760,7 +2418,13 @@
    "igd": true
   },
   "normal": "Vena kompresibel, tidak ada trombus.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "Doppler vena",
+   "DVT ultrasound",
+   "USG kaki",
+   "compression ultrasound"
+  ]
  },
  {
   "id": "usg-renal",
@@ -1774,7 +2438,12 @@
    "igd": false
   },
   "normal": "Ukuran kedua ginjal normal; aliran arteri renalis kedua sisi normal.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "Doppler renal",
+   "stenosis arteri renalis",
+   "renal artery doppler"
+  ]
  },
  {
   "id": "usg-karotis",
@@ -1788,7 +2457,12 @@
    "igd": false
   },
   "normal": "Ketebalan intima-media normal, tidak ada plak.",
-  "rujukan": "IMT < 0,9 mm"
+  "rujukan": "IMT < 0,9 mm",
+  "sinonim": [
+   "Doppler karotis",
+   "USG leher karotis",
+   "carotid ultrasound"
+  ]
  },
  {
   "id": "usg-tiroid",
@@ -1802,7 +2476,12 @@
    "igd": false
   },
   "normal": "Tiroid ukuran normal, ekoparenkim homogen, tidak ada nodul.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "USG tiroid",
+   "nodul tiroid",
+   "thyroid ultrasound"
+  ]
  },
  {
   "id": "usg-mammae",
@@ -1820,7 +2499,12 @@
    "anak": "Tidak relevan.",
    "bayi": "Tidak relevan."
   },
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "USG payudara",
+   "USG mammae",
+   "breast ultrasound"
+  ]
  },
  {
   "id": "eko",
@@ -1838,7 +2522,14 @@
    "anak": "Struktur dan fungsi jantung normal, tidak ada pirau.",
    "bayi": "Struktur dan fungsi jantung normal, tidak ada pirau."
   },
-  "rujukan": "EF ≥ 55%"
+  "rujukan": "EF ≥ 55%",
+  "sinonim": [
+   "ekokardiografi",
+   "echo",
+   "USG jantung",
+   "echocardiography",
+   "EF"
+  ]
  },
  {
   "id": "ct-kepala",
@@ -1852,7 +2543,13 @@
    "igd": true
   },
   "normal": "Tidak tampak perdarahan, infark, massa, atau pergeseran garis tengah.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "CT kepala",
+   "CT scan otak",
+   "head CT",
+   "CT non kontras"
+  ]
  },
  {
   "id": "foto-orbita",
@@ -1866,7 +2563,13 @@
    "igd": true
   },
   "normal": "Tidak tampak fraktur tulang orbita.",
-  "rujukan": "Normal"
+  "rujukan": "Normal",
+  "sinonim": [
+   "foto orbita",
+   "Waters",
+   "rontgen orbita",
+   "orbital x-ray"
+  ]
  },
  {
   "id": "ct-kepala-kontras",
@@ -1880,7 +2583,12 @@
    "igd": true
   },
   "normal": "Tidak tampak lesi menyangat kontras, tidak ada edema atau pergeseran garis tengah.",
-  "rujukan": "Normal"
+  "rujukan": "Normal",
+  "sinonim": [
+   "CT kepala kontras",
+   "CT otak kontras",
+   "contrast head CT"
+  ]
  },
  {
   "id": "ct-abd",
@@ -1894,7 +2602,12 @@
    "igd": true
   },
   "normal": "Organ intraabdomen dalam batas normal.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "CT abdomen",
+   "CT perut",
+   "abdominal CT"
+  ]
  },
  {
   "id": "ct-toraks",
@@ -1908,7 +2621,13 @@
    "igd": true
   },
   "normal": "Parenkim paru dan mediastinum normal.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "CT toraks",
+   "CT dada",
+   "chest CT",
+   "HRCT"
+  ]
  },
  {
   "id": "ct-sinus",
@@ -1922,7 +2641,12 @@
    "igd": false
   },
   "normal": "Sinus paranasal lusen, kompleks ostiomeatal terbuka.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "CT sinus",
+   "CT SPN",
+   "sinus CT"
+  ]
  },
  {
   "id": "ct-nasofaring",
@@ -1936,7 +2660,12 @@
    "igd": false
   },
   "normal": "Nasofaring simetris, fossa Rosenmuller terbuka, tidak tampak massa.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "CT nasofaring",
+   "CT KNF",
+   "nasopharynx CT"
+  ]
  },
  {
   "id": "ct-urografi",
@@ -1950,7 +2679,13 @@
    "igd": false
   },
   "normal": "Sistem pelviokalises dan ureter normal, tidak tampak batu.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "CT urografi",
+   "CTU",
+   "urografi",
+   "batu saluran kemih CT"
+  ]
  },
  {
   "id": "ct-temporal",
@@ -1964,7 +2699,12 @@
    "igd": false
   },
   "normal": "Mastoid dan telinga tengah terpneumatisasi baik, tidak ada destruksi tulang.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "CT temporal",
+   "CT mastoid",
+   "temporal bone CT"
+  ]
  },
  {
   "id": "cta",
@@ -1978,7 +2718,14 @@
    "igd": true
   },
   "normal": "Aorta normal, tidak ada diseksi; arteri pulmonalis tanpa emboli.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "CT angiografi",
+   "CTA",
+   "angiografi aorta",
+   "CTPA",
+   "diseksi aorta CT"
+  ]
  },
  {
   "id": "mri-kepala",
@@ -1992,7 +2739,12 @@
    "igd": false
   },
   "normal": "Tidak tampak kelainan parenkim otak.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "MRI otak",
+   "MRI kepala",
+   "brain MRI"
+  ]
  },
  {
   "id": "mri-lumbal",
@@ -2006,7 +2758,13 @@
    "igd": false
   },
   "normal": "Alignment baik, diskus intervertebralis normal, tidak ada penekanan radiks.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "MRI lumbal",
+   "MRI tulang belakang",
+   "lumbar MRI",
+   "HNP MRI"
+  ]
  },
  {
   "id": "mri-sendi",
@@ -2020,7 +2778,12 @@
    "igd": false
   },
   "normal": "Kartilago, meniskus, dan ligamen dalam batas normal.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "MRI sendi",
+   "MRI lutut",
+   "joint MRI"
+  ]
  },
  {
   "id": "mamografi",
@@ -2038,7 +2801,12 @@
    "anak": "Tidak relevan.",
    "bayi": "Tidak relevan."
   },
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "mamografi",
+   "mammogram",
+   "skrining payudara"
+  ]
  },
  {
   "id": "spirometri",
@@ -2056,7 +2824,13 @@
    "anak": "FEV1 95% prediksi; FEV1/FVC 85%.",
    "bayi": "Tidak dapat dilakukan pada bayi."
   },
-  "rujukan": "FEV1/FVC ≥ 70% (dewasa)"
+  "rujukan": "FEV1/FVC ≥ 70% (dewasa)",
+  "sinonim": [
+   "spirometri",
+   "faal paru",
+   "FEV1",
+   "lung function test"
+  ]
  },
  {
   "id": "treadmill",
@@ -2074,7 +2848,13 @@
    "anak": "Tidak dilakukan pada anak.",
    "bayi": "Tidak dilakukan pada bayi."
   },
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "treadmill",
+   "uji latih",
+   "exercise stress test",
+   "ETT"
+  ]
  },
  {
   "id": "holter",
@@ -2088,7 +2868,12 @@
    "igd": false
   },
   "normal": "Irama sinus sepanjang perekaman, tidak ada aritmia bermakna.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "Holter",
+   "EKG 24 jam",
+   "ambulatory ECG"
+  ]
  },
  {
   "id": "endoskopi",
@@ -2102,7 +2887,14 @@
    "igd": false
   },
   "normal": "Esofagus, gaster, duodenum dalam batas normal.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "endoskopi",
+   "EGD",
+   "gastroskopi",
+   "OGD",
+   "teropong lambung"
+  ]
  },
  {
   "id": "kolonoskopi",
@@ -2116,7 +2908,12 @@
    "igd": false
   },
   "normal": "Mukosa kolon normal.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "kolonoskopi",
+   "teropong usus besar",
+   "colonoscopy"
+  ]
  },
  {
   "id": "anoskopi",
@@ -2130,7 +2927,12 @@
    "igd": false
   },
   "normal": "Mukosa anus dan rektum distal normal, tidak tampak benjolan vaskular.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "anoskopi",
+   "proktoskopi",
+   "anoscopy"
+  ]
  },
  {
   "id": "eeg",
@@ -2144,7 +2946,12 @@
    "igd": false
   },
   "normal": "Gelombang dasar normal, tidak ada gelombang epileptiform.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "EEG",
+   "elektroensefalografi",
+   "rekam otak"
+  ]
  },
  {
   "id": "tonometri",
@@ -2158,7 +2965,14 @@
    "igd": true
   },
   "normal": "TIO 15 mmHg kanan dan kiri.",
-  "rujukan": "10–21 mmHg"
+  "rujukan": "10–21 mmHg",
+  "sinonim": [
+   "tonometri",
+   "tekanan bola mata",
+   "TIO",
+   "IOP",
+   "Schiotz"
+  ]
  },
  {
   "id": "slit-lamp",
@@ -2172,7 +2986,12 @@
    "igd": false
   },
   "normal": "Segmen anterior normal kedua mata.",
-  "rujukan": "Normal"
+  "rujukan": "Normal",
+  "sinonim": [
+   "slit lamp",
+   "biomikroskop",
+   "lampu celah"
+  ]
  },
  {
   "id": "gonioskopi",
@@ -2186,7 +3005,12 @@
    "igd": false
   },
   "normal": "Sudut bilik mata terbuka kedua mata.",
-  "rujukan": "Sudut terbuka"
+  "rujukan": "Sudut terbuka",
+  "sinonim": [
+   "gonioskopi",
+   "sudut bilik mata",
+   "gonioscopy"
+  ]
  },
  {
   "id": "fluoresein",
@@ -2200,7 +3024,13 @@
    "igd": true
   },
   "normal": "Tidak ada defek epitel kornea.",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "fluoresein",
+   "tes fluorescein",
+   "erosi kornea",
+   "fluorescein stain"
+  ]
  },
  {
   "id": "swab-konj",
@@ -2214,7 +3044,12 @@
    "igd": false
   },
   "normal": "Tidak ditemukan kuman; sel radang tidak ada.",
-  "rujukan": "Tidak ada kuman"
+  "rujukan": "Tidak ada kuman",
+  "sinonim": [
+   "swab konjungtiva",
+   "Gram konjungtiva",
+   "conjunctival swab"
+  ]
  },
  {
   "id": "schirmer",
@@ -2228,7 +3063,13 @@
    "igd": false
   },
   "normal": "Schirmer I 15 mm/5 menit; TBUT 12 detik.",
-  "rujukan": "Schirmer I ≥ 10 mm/5 menit; TBUT ≥ 10 detik"
+  "rujukan": "Schirmer I ≥ 10 mm/5 menit; TBUT ≥ 10 detik",
+  "sinonim": [
+   "Schirmer",
+   "TBUT",
+   "mata kering",
+   "tear break up time"
+  ]
  },
  {
   "id": "rose-bengal",
@@ -2242,7 +3083,12 @@
    "igd": false
   },
   "normal": "Negatif.",
-  "rujukan": "Negatif"
+  "rujukan": "Negatif",
+  "sinonim": [
+   "rose bengal",
+   "pewarnaan rose bengal",
+   "mata kering berat"
+  ]
  },
  {
   "id": "fenilefrin-mata",
@@ -2256,7 +3102,12 @@
    "igd": false
   },
   "normal": "Tidak ada injeksi yang perlu diuji.",
-  "rujukan": "Injeksi hilang: episkleritis; menetap: skleritis"
+  "rujukan": "Injeksi hilang: episkleritis; menetap: skleritis",
+  "sinonim": [
+   "fenilefrin 10%",
+   "blanching test",
+   "tes fenilefrin"
+  ]
  },
  {
   "id": "usg-mata",
@@ -2270,7 +3121,12 @@
    "igd": false
   },
   "normal": "Segmen posterior normal.",
-  "rujukan": "Normal"
+  "rujukan": "Normal",
+  "sinonim": [
+   "USG mata",
+   "ocular ultrasound",
+   "USG bola mata"
+  ]
  },
  {
   "id": "funduskopi",
@@ -2284,7 +3140,13 @@
    "igd": false
   },
   "normal": "Retina dan papil normal, tidak ada retinopati.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "funduskopi",
+   "oftalmoskopi",
+   "funduscopy",
+   "papil saraf optik"
+  ]
  },
  {
   "id": "audiometri",
@@ -2302,7 +3164,12 @@
    "anak": "Ambang dengar normal kedua telinga.",
    "bayi": "OAE pass kedua telinga."
   },
-  "rujukan": "< 25 dB"
+  "rujukan": "< 25 dB",
+  "sinonim": [
+   "audiometri",
+   "tes pendengaran",
+   "audiogram"
+  ]
  },
  {
   "id": "oae",
@@ -2316,7 +3183,12 @@
    "igd": false
   },
   "normal": "OAE pass kedua telinga.",
-  "rujukan": "Pass"
+  "rujukan": "Pass",
+  "sinonim": [
+   "OAE",
+   "otoacoustic emission",
+   "skrining pendengaran bayi"
+  ]
  },
  {
   "id": "emg",
@@ -2330,7 +3202,14 @@
    "igd": false
   },
   "normal": "Konduksi saraf motorik dan sensorik normal.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "ENMG",
+   "EMG",
+   "elektromiografi",
+   "konduksi saraf",
+   "nerve conduction"
+  ]
  },
  {
   "id": "biopsi",
@@ -2344,6 +3223,13 @@
    "igd": false
   },
   "normal": "Tidak ada lesi untuk dibiopsi.",
-  "rujukan": ""
+  "rujukan": "",
+  "sinonim": [
+   "biopsi",
+   "FNAB",
+   "aspirasi jarum halus",
+   "histopatologi",
+   "PA"
+  ]
  }
 ]

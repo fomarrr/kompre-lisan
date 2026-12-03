@@ -3,91 +3,174 @@
   "id": "peny-diagnosis",
   "grup": "Penyakit dan prognosis",
   "label": "Diagnosis",
-  "teks": "Jelaskan nama penyakit dan penyebabnya dengan bahasa awam"
+  "teks": "Jelaskan nama penyakit dan penyebabnya dengan bahasa awam",
+  "sinonim": [
+   "jelaskan penyakit",
+   "nama penyakit",
+   "diagnosis",
+   "penyebab penyakit"
+  ]
  },
  {
   "id": "peny-perjalanan",
   "grup": "Penyakit dan prognosis",
   "label": "Proses penyakit",
-  "teks": "Jelaskan bagaimana penyakit terjadi (mis. degeneratif, infeksi, sumbatan)"
+  "teks": "Jelaskan bagaimana penyakit terjadi (mis. degeneratif, infeksi, sumbatan)",
+  "sinonim": [
+   "patofisiologi",
+   "proses penyakit",
+   "bagaimana penyakit terjadi"
+  ]
  },
  {
   "id": "peny-faktor-risiko",
   "grup": "Penyakit dan prognosis",
   "label": "Faktor risiko",
-  "teks": "Jelaskan faktor risiko yang dimiliki pasien"
+  "teks": "Jelaskan faktor risiko yang dimiliki pasien",
+  "sinonim": [
+   "faktor risiko",
+   "penyebab risiko",
+   "risk factor"
+  ]
  },
  {
   "id": "peny-komplikasi",
   "grup": "Penyakit dan prognosis",
   "label": "Komplikasi",
-  "teks": "Jelaskan komplikasi bila tidak diobati atau terlambat ditangani"
+  "teks": "Jelaskan komplikasi bila tidak diobati atau terlambat ditangani",
+  "sinonim": [
+   "komplikasi",
+   "akibat tidak diobati",
+   "bahaya penyakit"
+  ]
  },
  {
   "id": "peny-prognosis",
   "grup": "Penyakit dan prognosis",
   "label": "Prognosis",
-  "teks": "Jelaskan prognosis dan kemungkinan berulang"
+  "teks": "Jelaskan prognosis dan kemungkinan berulang",
+  "sinonim": [
+   "prognosis",
+   "kemungkinan sembuh",
+   "kambuh",
+   "berulang"
+  ]
  },
  {
   "id": "peny-kronik",
   "grup": "Penyakit dan prognosis",
   "label": "Penyakit kronik",
-  "teks": "Jelaskan bahwa penyakit ini kronik dan perlu pengobatan serta kontrol jangka panjang"
+  "teks": "Jelaskan bahwa penyakit ini kronik dan perlu pengobatan serta kontrol jangka panjang",
+  "sinonim": [
+   "penyakit kronik",
+   "seumur hidup",
+   "pengobatan jangka panjang",
+   "tidak bisa sembuh total"
+  ]
  },
  {
   "id": "peny-gawat",
   "grup": "Penyakit dan prognosis",
   "label": "Kegawatan",
-  "teks": "Jelaskan bahwa ini kondisi gawat darurat yang harus segera ditangani"
+  "teks": "Jelaskan bahwa ini kondisi gawat darurat yang harus segera ditangani",
+  "sinonim": [
+   "gawat darurat",
+   "kondisi darurat",
+   "emergency",
+   "harus segera ditangani"
+  ]
  },
  {
   "id": "peny-rawat",
   "grup": "Penyakit dan prognosis",
   "label": "Rawat inap",
-  "teks": "Jelaskan perlunya rawat inap"
+  "teks": "Jelaskan perlunya rawat inap",
+  "sinonim": [
+   "rawat inap",
+   "mondok",
+   "opname",
+   "perlu dirawat"
+  ]
  },
  {
   "id": "peny-tindakan",
   "grup": "Penyakit dan prognosis",
   "label": "Rencana tindakan",
-  "teks": "Jelaskan rencana tindakan atau operasi beserta manfaat dan risikonya"
+  "teks": "Jelaskan rencana tindakan atau operasi beserta manfaat dan risikonya",
+  "sinonim": [
+   "rencana operasi",
+   "tindakan",
+   "manfaat risiko operasi",
+   "prosedur"
+  ]
  },
  {
   "id": "peny-consent",
   "grup": "Penyakit dan prognosis",
   "label": "Persetujuan",
-  "teks": "Minta persetujuan tindakan (informed consent) setelah penjelasan"
+  "teks": "Minta persetujuan tindakan (informed consent) setelah penjelasan",
+  "sinonim": [
+   "informed consent",
+   "persetujuan tindakan",
+   "tanda tangan persetujuan"
+  ]
  },
  {
   "id": "peny-penolakan",
   "grup": "Penyakit dan prognosis",
   "label": "Penolakan",
-  "teks": "Bila menolak, jelaskan risikonya dan minta tanda tangan penolakan tindakan"
+  "teks": "Bila menolak, jelaskan risikonya dan minta tanda tangan penolakan tindakan",
+  "sinonim": [
+   "menolak tindakan",
+   "penolakan",
+   "pulang atas permintaan sendiri",
+   "APS"
+  ]
  },
  {
   "id": "peny-penularan",
   "grup": "Penyakit dan prognosis",
   "label": "Penularan",
-  "teks": "Jelaskan cara penularan dan hal yang tidak menularkan"
+  "teks": "Jelaskan cara penularan dan hal yang tidak menularkan",
+  "sinonim": [
+   "cara penularan",
+   "menular",
+   "transmisi"
+  ]
  },
  {
   "id": "peny-hamil",
   "grup": "Penyakit dan prognosis",
   "label": "Kehamilan",
-  "teks": "Jelaskan pengaruh penyakit dan pengobatannya pada kehamilan dan janin"
+  "teks": "Jelaskan pengaruh penyakit dan pengobatannya pada kehamilan dan janin",
+  "sinonim": [
+   "pengaruh pada kehamilan",
+   "janin",
+   "obat saat hamil"
+  ]
  },
  {
   "id": "peny-emosional",
   "grup": "Penyakit dan prognosis",
   "label": "Dukungan emosional",
-  "teks": "Beri dukungan emosional dan kesempatan bertanya"
+  "teks": "Beri dukungan emosional dan kesempatan bertanya",
+  "sinonim": [
+   "dukungan emosional",
+   "empati",
+   "kesempatan bertanya",
+   "support"
+  ]
  },
  {
   "id": "peny-bahasa",
   "grup": "Penyakit dan prognosis",
   "label": "Bahasa awam",
-  "teks": "Sampaikan kondisi dengan bahasa awam, tanpa istilah medis"
+  "teks": "Sampaikan kondisi dengan bahasa awam, tanpa istilah medis",
+  "sinonim": [
+   "bahasa awam",
+   "tanpa istilah medis",
+   "bahasa sederhana"
+  ]
  },
  {
   "id": "m-masuk-angin",
@@ -95,7 +178,12 @@
   "label": "Masuk angin",
   "teks": "Keluhan ini karena masuk angin atau angin malam, cukup dikerok",
   "jenis": "mitos",
-  "alasan": "Keluhan punya penyebab medis yang perlu diobati; kerokan tidak mengobati penyebabnya."
+  "alasan": "Keluhan punya penyebab medis yang perlu diobati; kerokan tidak mengobati penyebabnya.",
+  "sinonim": [
+   "masuk angin",
+   "kerokan",
+   "angin malam"
+  ]
  },
  {
   "id": "m-panas-dalam",
@@ -103,7 +191,12 @@
   "label": "Panas dalam",
   "teks": "Keluhan ini karena panas dalam, cukup minum air kelapa",
   "jenis": "mitos",
-  "alasan": "\"Panas dalam\" bukan diagnosis; penyebab sebenarnya perlu diperiksa dan diobati."
+  "alasan": "\"Panas dalam\" bukan diagnosis; penyebab sebenarnya perlu diperiksa dan diobati.",
+  "sinonim": [
+   "panas dalam",
+   "air kelapa",
+   "panas"
+  ]
  },
  {
   "id": "m-gaib",
@@ -111,7 +204,13 @@
   "label": "Guna-guna",
   "teks": "Penyakit ini karena guna-guna atau gangguan makhluk halus",
   "jenis": "mitos",
-  "alasan": "Ada penyebab medis yang bisa diperiksa dan diobati; keyakinan ini menunda pengobatan."
+  "alasan": "Ada penyebab medis yang bisa diperiksa dan diobati; keyakinan ini menunda pengobatan.",
+  "sinonim": [
+   "guna-guna",
+   "santet",
+   "makhluk halus",
+   "gaib"
+  ]
  },
  {
   "id": "m-keturunan",
@@ -119,7 +218,12 @@
   "label": "Keturunan",
   "teks": "Penyakit infeksi ini diturunkan dari orang tua",
   "jenis": "mitos",
-  "alasan": "Infeksi ditularkan, bukan diturunkan; keluarga serumah tertular karena kontak."
+  "alasan": "Infeksi ditularkan, bukan diturunkan; keluarga serumah tertular karena kontak.",
+  "sinonim": [
+   "keturunan",
+   "diturunkan orang tua",
+   "genetik"
+  ]
  },
  {
   "id": "m-pantangan-hamil",
@@ -127,7 +231,12 @@
   "label": "Pantangan hamil",
   "teks": "Kelainan ini terjadi karena ibu melanggar pantangan atau terlalu banyak bekerja saat hamil",
   "jenis": "mitos",
-  "alasan": "Tidak ada hubungan dengan pantangan; menyalahkan ibu menambah beban tanpa dasar."
+  "alasan": "Tidak ada hubungan dengan pantangan; menyalahkan ibu menambah beban tanpa dasar.",
+  "sinonim": [
+   "pantangan hamil",
+   "melanggar pantangan",
+   "kerja berat saat hamil"
+  ]
  },
  {
   "id": "m-makanan-penyebab",
@@ -135,7 +244,13 @@
   "label": "Makanan pemicu",
   "teks": "Penyakit ini karena makan biji cabai, jambu, atau nanas",
   "jenis": "mitos",
-  "alasan": "Tidak terbukti menjadi penyebab."
+  "alasan": "Tidak terbukti menjadi penyebab.",
+  "sinonim": [
+   "biji cabai",
+   "jambu",
+   "nanas",
+   "usus buntu karena makanan"
+  ]
  },
  {
   "id": "m-duduk-dingin",
@@ -143,7 +258,12 @@
   "label": "Duduk di lantai",
   "teks": "Penyakit ini karena sering duduk di lantai dingin",
   "jenis": "mitos",
-  "alasan": "Tidak terbukti; faktor risiko sebenarnya adalah konstipasi, mengedan, dan kurang serat."
+  "alasan": "Tidak terbukti; faktor risiko sebenarnya adalah konstipasi, mengedan, dan kurang serat.",
+  "sinonim": [
+   "duduk di lantai",
+   "lantai dingin",
+   "ambeien karena duduk"
+  ]
  },
  {
   "id": "m-tanda-janin",
@@ -151,7 +271,12 @@
   "label": "Tanda janin",
   "teks": "Keluhan saat hamil menandakan jenis kelamin bayi",
   "jenis": "mitos",
-  "alasan": "Keluhan tidak berhubungan dengan jenis kelamin janin."
+  "alasan": "Keluhan tidak berhubungan dengan jenis kelamin janin.",
+  "sinonim": [
+   "jenis kelamin bayi",
+   "tanda janin",
+   "mitos hamil"
+  ]
  },
  {
   "id": "m-kejang-bodoh",
@@ -159,7 +284,12 @@
   "label": "Kejang merusak otak",
   "teks": "Kejang demam merusak otak dan membuat anak bodoh",
   "jenis": "mitos",
-  "alasan": "Kejang demam sederhana tidak merusak otak dan prognosisnya baik."
+  "alasan": "Kejang demam sederhana tidak merusak otak dan prognosisnya baik.",
+  "sinonim": [
+   "kejang bikin bodoh",
+   "rusak otak",
+   "kejang demam bahaya"
+  ]
  },
  {
   "id": "m-alergi-hilang",
@@ -167,7 +297,12 @@
   "label": "Alergi pasti hilang",
   "teks": "Alergi ini akan hilang sendiri atau sembuh total dengan obat sebulan",
   "jenis": "mitos",
-  "alasan": "Alergi dikendalikan dengan menghindari pencetus; obat meredakan, tidak menyembuhkan total."
+  "alasan": "Alergi dikendalikan dengan menghindari pencetus; obat meredakan, tidak menyembuhkan total.",
+  "sinonim": [
+   "alergi hilang sendiri",
+   "sembuh total alergi",
+   "alergi sembuh"
+  ]
  },
  {
   "id": "m-tidak-berbahaya",
@@ -175,7 +310,12 @@
   "label": "Tidak berbahaya",
   "teks": "Penyakit ini tidak berbahaya selama tidak terasa nyeri",
   "jenis": "keliru",
-  "alasan": "Tidak nyeri bukan berarti aman; komplikasi dapat berjalan diam-diam."
+  "alasan": "Tidak nyeri bukan berarti aman; komplikasi dapat berjalan diam-diam.",
+  "sinonim": [
+   "tidak berbahaya",
+   "tidak nyeri",
+   "aman"
+  ]
  },
  {
   "id": "m-sembuh-sendiri",
@@ -183,7 +323,12 @@
   "label": "Hilang sendiri",
   "teks": "Penyakit ini akan hilang sendiri, tidak perlu berobat ke RS",
   "jenis": "keliru",
-  "alasan": "Tanpa penanganan, penyakit dapat memburuk dan menimbulkan komplikasi."
+  "alasan": "Tanpa penanganan, penyakit dapat memburuk dan menimbulkan komplikasi.",
+  "sinonim": [
+   "sembuh sendiri",
+   "tidak perlu berobat",
+   "tidak perlu ke RS"
+  ]
  },
  {
   "id": "m-benjolan-jinak",
@@ -191,7 +336,12 @@
   "label": "Benjolan jinak",
   "teks": "Benjolan yang tidak nyeri pasti jinak, tidak perlu diperiksa",
   "jenis": "keliru",
-  "alasan": "Keganasan sering tidak nyeri; benjolan perlu dievaluasi."
+  "alasan": "Keganasan sering tidak nyeri; benjolan perlu dievaluasi.",
+  "sinonim": [
+   "benjolan jinak",
+   "tidak nyeri pasti jinak",
+   "benjolan aman"
+  ]
  },
  {
   "id": "m-tular-sentuh",
@@ -199,7 +349,12 @@
   "label": "Tertular sentuhan",
   "teks": "Makan bersama, bersalaman, atau berbagi alat makan bisa menularkan penyakit ini",
   "jenis": "mitos",
-  "alasan": "Tidak menular lewat kontak sosial sehari-hari (mis. HIV)."
+  "alasan": "Tidak menular lewat kontak sosial sehari-hari (mis. HIV).",
+  "sinonim": [
+   "menular lewat sentuh",
+   "makan bersama",
+   "bersalaman"
+  ]
  },
  {
   "id": "m-tidak-menular",
@@ -207,7 +362,12 @@
   "label": "Tidak menular",
   "teks": "Penyakit ini tidak menular, jadi keluarga tidak perlu masker atau diperiksa",
   "jenis": "keliru",
-  "alasan": "Kontak serumah berisiko tertular dan perlu diperiksa."
+  "alasan": "Kontak serumah berisiko tertular dan perlu diperiksa.",
+  "sinonim": [
+   "tidak menular",
+   "tidak perlu masker",
+   "keluarga aman"
+  ]
  },
  {
   "id": "m-hiv-sembuh",
@@ -215,7 +375,12 @@
   "label": "HIV sembuh",
   "teks": "HIV bisa sembuh total dengan obat beberapa bulan atau jamu",
   "jenis": "mitos",
-  "alasan": "HIV belum bisa disembuhkan; ARV diminum seumur hidup untuk menekan virus."
+  "alasan": "HIV belum bisa disembuhkan; ARV diminum seumur hidup untuk menekan virus.",
+  "sinonim": [
+   "HIV sembuh",
+   "jamu HIV",
+   "HIV bisa disembuhkan"
+  ]
  },
  {
   "id": "m-tidak-boleh-hamil",
@@ -223,7 +388,11 @@
   "label": "Tidak boleh hamil",
   "teks": "Setelah kejadian ini ibu tidak boleh hamil lagi selamanya",
   "jenis": "keliru",
-  "alasan": "Kehamilan berikutnya umumnya bisa direncanakan dengan aman."
+  "alasan": "Kehamilan berikutnya umumnya bisa direncanakan dengan aman.",
+  "sinonim": [
+   "tidak boleh hamil lagi",
+   "larang hamil"
+  ]
  },
  {
   "id": "m-pasti-operasi",
@@ -231,7 +400,11 @@
   "label": "Pasti operasi",
   "teks": "Penyakit ini pasti harus dioperasi sekarang juga",
   "jenis": "keliru",
-  "alasan": "Banyak kasus ditangani konservatif dulu; operasi sesuai indikasi."
+  "alasan": "Banyak kasus ditangani konservatif dulu; operasi sesuai indikasi.",
+  "sinonim": [
+   "pasti operasi",
+   "harus dioperasi sekarang"
+  ]
  },
  {
   "id": "m-antibiotik-cukup",
@@ -239,7 +412,12 @@
   "label": "Cukup antibiotik",
   "teks": "Cukup minum antibiotik, tindakan atau operasi tidak perlu",
   "jenis": "keliru",
-  "alasan": "Antibiotik tidak menggantikan tindakan yang diindikasikan."
+  "alasan": "Antibiotik tidak menggantikan tindakan yang diindikasikan.",
+  "sinonim": [
+   "antibiotik saja",
+   "tidak perlu operasi",
+   "cukup obat"
+  ]
  },
  {
   "id": "m-cukup-istirahat",
@@ -247,7 +425,12 @@
   "label": "Cukup istirahat",
   "teks": "Cukup istirahat di rumah, besok juga membaik",
   "jenis": "keliru",
-  "alasan": "Menunda penanganan memperburuk kondisi."
+  "alasan": "Menunda penanganan memperburuk kondisi.",
+  "sinonim": [
+   "cukup istirahat",
+   "besok membaik",
+   "istirahat di rumah"
+  ]
  },
  {
   "id": "m-hanya-maag",
@@ -255,7 +438,12 @@
   "label": "Hanya maag",
   "teks": "Keluhan ini kemungkinan hanya maag, cukup minum obat lambung",
   "jenis": "keliru",
-  "alasan": "Keluhan dan temuan menunjukkan penyakit yang lebih serius; menyebutnya maag menunda terapi."
+  "alasan": "Keluhan dan temuan menunjukkan penyakit yang lebih serius; menyebutnya maag menunda terapi.",
+  "sinonim": [
+   "cuma maag",
+   "obat lambung",
+   "maag"
+  ]
  },
  {
   "id": "m-kdrt-pribadi",
@@ -263,7 +451,12 @@
   "label": "Urusan pribadi",
   "teks": "Kekerasan dalam rumah tangga adalah urusan pribadi suami-istri, tidak perlu dibicarakan",
   "jenis": "mitos",
-  "alasan": "KDRT adalah tindak pidana; korban berhak dilindungi dan didampingi."
+  "alasan": "KDRT adalah tindak pidana; korban berhak dilindungi dan didampingi.",
+  "sinonim": [
+   "KDRT urusan pribadi",
+   "urusan suami istri",
+   "jangan dibicarakan"
+  ]
  },
  {
   "id": "m-benda-keluar",
@@ -271,7 +464,11 @@
   "label": "Keluar sendiri",
   "teks": "Benda asing di dalam tubuh akan keluar sendiri",
   "jenis": "mitos",
-  "alasan": "Benda asing perlu dievaluasi dan dikeluarkan sesuai indikasi."
+  "alasan": "Benda asing perlu dievaluasi dan dikeluarkan sesuai indikasi.",
+  "sinonim": [
+   "benda keluar sendiri",
+   "benda asing keluar"
+  ]
  },
  {
   "id": "m-organ-lain-aman",
@@ -279,97 +476,183 @@
   "label": "Sisi lain aman",
   "teks": "Organ di sisi lain pasti aman, tidak perlu diperiksa",
   "jenis": "keliru",
-  "alasan": "Sisi lain berisiko mengalami hal yang sama dan perlu diperiksa."
+  "alasan": "Sisi lain berisiko mengalami hal yang sama dan perlu diperiksa.",
+  "sinonim": [
+   "organ lain aman",
+   "sisi lain aman",
+   "tidak perlu diperiksa"
+  ]
  },
  {
   "id": "obat-rutin",
   "grup": "Obat dan kepatuhan",
   "label": "Minum rutin",
-  "teks": "Minum obat rutin setiap hari sesuai jadwal walaupun tidak ada keluhan"
+  "teks": "Minum obat rutin setiap hari sesuai jadwal walaupun tidak ada keluhan",
+  "sinonim": [
+   "minum obat rutin",
+   "teratur",
+   "patuh obat",
+   "kepatuhan"
+  ]
  },
  {
   "id": "obat-habiskan",
   "grup": "Obat dan kepatuhan",
   "label": "Habiskan antibiotik",
-  "teks": "Habiskan antibiotik atau obat sesuai lama yang diresepkan"
+  "teks": "Habiskan antibiotik atau obat sesuai lama yang diresepkan",
+  "sinonim": [
+   "habiskan antibiotik",
+   "habiskan obat",
+   "sesuai lama resep"
+  ]
  },
  {
   "id": "obat-cara",
   "grup": "Obat dan kepatuhan",
   "label": "Cara minum",
-  "teks": "Jelaskan cara dan waktu minum obat (sebelum atau sesudah makan, perut kosong)"
+  "teks": "Jelaskan cara dan waktu minum obat (sebelum atau sesudah makan, perut kosong)",
+  "sinonim": [
+   "cara minum obat",
+   "waktu minum obat",
+   "sebelum makan",
+   "sesudah makan"
+  ]
  },
  {
   "id": "obat-efek-samping",
   "grup": "Obat dan kepatuhan",
   "label": "Efek samping",
-  "teks": "Jelaskan efek samping yang wajar dan yang perlu diwaspadai"
+  "teks": "Jelaskan efek samping yang wajar dan yang perlu diwaspadai",
+  "sinonim": [
+   "efek samping",
+   "ESO",
+   "side effect"
+  ]
  },
  {
   "id": "obat-jangan-henti",
   "grup": "Obat dan kepatuhan",
   "label": "Jangan berhenti sendiri",
-  "teks": "Jangan menghentikan atau mengubah dosis obat tanpa konsultasi"
+  "teks": "Jangan menghentikan atau mengubah dosis obat tanpa konsultasi",
+  "sinonim": [
+   "jangan berhenti obat",
+   "jangan ubah dosis",
+   "jangan putus obat"
+  ]
  },
  {
   "id": "obat-pmo",
   "grup": "Obat dan kepatuhan",
   "label": "Pengawas minum obat",
-  "teks": "Tunjuk pengawas minum obat dan rencanakan tempat serta jam minum obat"
+  "teks": "Tunjuk pengawas minum obat dan rencanakan tempat serta jam minum obat",
+  "sinonim": [
+   "PMO",
+   "pengawas minum obat",
+   "jam minum obat"
+  ]
  },
  {
   "id": "obat-semprot",
   "grup": "Obat dan kepatuhan",
   "label": "Obat semprot",
-  "teks": "Ajarkan cara memakai obat semprot hidung atau inhaler"
+  "teks": "Ajarkan cara memakai obat semprot hidung atau inhaler",
+  "sinonim": [
+   "cara pakai inhaler",
+   "semprot hidung",
+   "teknik inhaler",
+   "spray"
+  ]
  },
  {
   "id": "obat-cuci-hidung",
   "grup": "Obat dan kepatuhan",
   "label": "Cuci hidung",
-  "teks": "Ajarkan cuci hidung dengan NaCl 0,9%"
+  "teks": "Ajarkan cuci hidung dengan NaCl 0,9%",
+  "sinonim": [
+   "cuci hidung",
+   "NaCl",
+   "irigasi hidung"
+  ]
  },
  {
   "id": "obat-tetes",
   "grup": "Obat dan kepatuhan",
   "label": "Obat tetes",
-  "teks": "Ajarkan cara memakai obat tetes mata atau telinga"
+  "teks": "Ajarkan cara memakai obat tetes mata atau telinga",
+  "sinonim": [
+   "cara tetes mata",
+   "tetes telinga",
+   "cara pakai tetes"
+  ]
  },
  {
   "id": "obat-rektal",
   "grup": "Obat dan kepatuhan",
   "label": "Obat rektal",
-  "teks": "Ajarkan kapan dan cara memberi obat lewat dubur di rumah"
+  "teks": "Ajarkan kapan dan cara memberi obat lewat dubur di rumah",
+  "sinonim": [
+   "obat dubur",
+   "supositoria",
+   "diazepam rektal",
+   "stesolid rektal"
+  ]
  },
  {
   "id": "obat-tanpa-resep",
   "grup": "Obat dan kepatuhan",
   "label": "Obat tanpa resep",
-  "teks": "Jangan membeli atau meneruskan obat (mis. steroid) tanpa resep dokter"
+  "teks": "Jangan membeli atau meneruskan obat (mis. steroid) tanpa resep dokter",
+  "sinonim": [
+   "tanpa resep",
+   "obat bebas",
+   "steroid tanpa resep",
+   "beli sendiri"
+  ]
  },
  {
   "id": "obat-besi",
   "grup": "Obat dan kepatuhan",
   "label": "Tablet besi",
-  "teks": "Minum tablet tambah darah rutin; mual, sulit BAB, dan BAB hitam bisa terjadi"
+  "teks": "Minum tablet tambah darah rutin; mual, sulit BAB, dan BAB hitam bisa terjadi",
+  "sinonim": [
+   "tablet tambah darah",
+   "TTD",
+   "tablet besi",
+   "BAB hitam"
+  ]
  },
  {
   "id": "obat-oralit",
   "grup": "Obat dan kepatuhan",
   "label": "Oralit",
-  "teks": "Beri oralit sesuai takaran setiap kali diare atau muntah"
+  "teks": "Beri oralit sesuai takaran setiap kali diare atau muntah",
+  "sinonim": [
+   "oralit",
+   "cara beri oralit",
+   "takaran oralit",
+   "ORS"
+  ]
  },
  {
   "id": "obat-interaksi",
   "grup": "Obat dan kepatuhan",
   "label": "Interaksi obat",
-  "teks": "Jelaskan obat yang tidak boleh diminum bersamaan"
+  "teks": "Jelaskan obat yang tidak boleh diminum bersamaan",
+  "sinonim": [
+   "interaksi obat",
+   "jangan diminum bersamaan"
+  ]
  },
  {
   "id": "obat-pantau-lab",
   "grup": "Obat dan kepatuhan",
   "label": "Pemantauan lab",
-  "teks": "Jelaskan jadwal pemeriksaan lab untuk memantau pengobatan dan efek samping"
+  "teks": "Jelaskan jadwal pemeriksaan lab untuk memantau pengobatan dan efek samping",
+  "sinonim": [
+   "pantau lab",
+   "cek lab berkala",
+   "monitoring obat"
+  ]
  },
  {
   "id": "m-obat-saat-gejala",
@@ -377,7 +660,12 @@
   "label": "Minum saat gejala",
   "teks": "Obat darah tinggi atau gula cukup diminum saat ada keluhan",
   "jenis": "keliru",
-  "alasan": "Obat penyakit kronik diminum rutin; tekanan darah atau gula tinggi sering tanpa gejala tetapi tetap merusak organ."
+  "alasan": "Obat penyakit kronik diminum rutin; tekanan darah atau gula tinggi sering tanpa gejala tetapi tetap merusak organ.",
+  "sinonim": [
+   "minum obat saat keluhan",
+   "obat kalau perlu",
+   "tidak rutin"
+  ]
  },
  {
   "id": "m-henti-sehat",
@@ -385,7 +673,12 @@
   "label": "Berhenti saat sehat",
   "teks": "Obat boleh dihentikan begitu badan terasa sehat",
   "jenis": "keliru",
-  "alasan": "Menghentikan obat sendiri membuat penyakit kambuh atau kuman kebal obat."
+  "alasan": "Menghentikan obat sendiri membuat penyakit kambuh atau kuman kebal obat.",
+  "sinonim": [
+   "berhenti kalau sehat",
+   "stop obat",
+   "sudah sembuh berhenti"
+  ]
  },
  {
   "id": "m-antibiotik-henti",
@@ -393,7 +686,11 @@
   "label": "Antibiotik dihentikan",
   "teks": "Antibiotik dihentikan begitu demam turun",
   "jenis": "keliru",
-  "alasan": "Antibiotik dihabiskan sesuai lama terapi agar tidak kambuh dan resisten."
+  "alasan": "Antibiotik dihabiskan sesuai lama terapi agar tidak kambuh dan resisten.",
+  "sinonim": [
+   "stop antibiotik demam turun",
+   "antibiotik dihentikan"
+  ]
  },
  {
   "id": "m-jamu-ganti",
@@ -401,7 +698,13 @@
   "label": "Jamu pengganti",
   "teks": "Jamu, herbal, jus, atau suplemen bisa menggantikan obat dokter",
   "jenis": "mitos",
-  "alasan": "Tidak ada bukti dapat menggantikan obat; menunda terapi yang efektif."
+  "alasan": "Tidak ada bukti dapat menggantikan obat; menunda terapi yang efektif.",
+  "sinonim": [
+   "jamu",
+   "herbal",
+   "suplemen ganti obat",
+   "jus"
+  ]
  },
  {
   "id": "m-obat-warung",
@@ -409,7 +712,12 @@
   "label": "Obat warung",
   "teks": "Obat warung (pegal linu, antidiare, tetes mata merah) boleh dipakai rutin",
   "jenis": "keliru",
-  "alasan": "Obat bebas tanpa pengawasan bisa menutupi gejala, berinteraksi, atau mengandung steroid tersembunyi."
+  "alasan": "Obat bebas tanpa pengawasan bisa menutupi gejala, berinteraksi, atau mengandung steroid tersembunyi.",
+  "sinonim": [
+   "obat warung",
+   "pegal linu",
+   "obat bebas rutin"
+  ]
  },
  {
   "id": "m-steroid-semprot",
@@ -417,7 +725,11 @@
   "label": "Steroid semprot berbahaya",
   "teks": "Obat semprot hidung steroid membuat kecanduan dan menghambat pertumbuhan",
   "jenis": "mitos",
-  "alasan": "Steroid intranasal dosis anjuran aman dengan efek sistemik minimal."
+  "alasan": "Steroid intranasal dosis anjuran aman dengan efek sistemik minimal.",
+  "sinonim": [
+   "semprot steroid kecanduan",
+   "steroid hidung bahaya"
+  ]
  },
  {
   "id": "m-besi-bahaya",
@@ -425,7 +737,12 @@
   "label": "Tablet besi berbahaya",
   "teks": "Tablet besi membuat bayi terlalu besar; BAB hitam berarti perdarahan sehingga obat dihentikan",
   "jenis": "mitos",
-  "alasan": "BAB hitam wajar saat minum besi; anemia justru membahayakan ibu dan janin."
+  "alasan": "BAB hitam wajar saat minum besi; anemia justru membahayakan ibu dan janin.",
+  "sinonim": [
+   "tablet besi bayi besar",
+   "BAB hitam berdarah",
+   "stop besi"
+  ]
  },
  {
   "id": "m-diuretik-henti",
@@ -433,7 +750,12 @@
   "label": "Obat jantung dihentikan",
   "teks": "Obat jantung dan obat kencing dihentikan begitu bengkak hilang",
   "jenis": "keliru",
-  "alasan": "Obat gagal jantung diteruskan untuk mencegah kekambuhan dan rawat ulang."
+  "alasan": "Obat gagal jantung diteruskan untuk mencegah kekambuhan dan rawat ulang.",
+  "sinonim": [
+   "stop obat jantung",
+   "berhenti diuretik",
+   "bengkak hilang"
+  ]
  },
  {
   "id": "m-obat-kuat",
@@ -441,7 +763,12 @@
   "label": "Obat kuat",
   "teks": "Boleh minum obat kuat (sildenafil) kapan saja",
   "jenis": "keliru",
-  "alasan": "Berbahaya bersama nitrat dan pada penyakit jantung tertentu."
+  "alasan": "Berbahaya bersama nitrat dan pada penyakit jantung tertentu.",
+  "sinonim": [
+   "obat kuat",
+   "sildenafil",
+   "viagra"
+  ]
  },
  {
   "id": "m-antihistamin-cukup",
@@ -449,7 +776,12 @@
   "label": "Cukup antihistamin",
   "teks": "Bila sesak atau bengkak alergi muncul lagi, cukup minum antihistamin di rumah",
   "jenis": "keliru",
-  "alasan": "Reaksi berat butuh adrenalin dan pertolongan segera di fasilitas kesehatan."
+  "alasan": "Reaksi berat butuh adrenalin dan pertolongan segera di fasilitas kesehatan.",
+  "sinonim": [
+   "antihistamin cukup",
+   "minum CTM di rumah",
+   "alergi cukup obat"
+  ]
  },
  {
   "id": "m-oralit-teh",
@@ -457,7 +789,12 @@
   "label": "Pengganti oralit",
   "teks": "Larutan teh dan garam cukup sebagai pengganti oralit",
   "jenis": "mitos",
-  "alasan": "Komposisinya tidak sesuai; gunakan oralit."
+  "alasan": "Komposisinya tidak sesuai; gunakan oralit.",
+  "sinonim": [
+   "teh garam",
+   "pengganti oralit",
+   "oralit rumahan"
+  ]
  },
  {
   "id": "m-oralit-sekaligus",
@@ -465,7 +802,11 @@
   "label": "Oralit sekaligus",
   "teks": "Oralit diminum sekaligus banyak supaya cepat pulih",
   "jenis": "keliru",
-  "alasan": "Diberikan sedikit-sedikit tetapi sering agar tidak muntah."
+  "alasan": "Diberikan sedikit-sedikit tetapi sering agar tidak muntah.",
+  "sinonim": [
+   "oralit sekaligus",
+   "minum banyak sekaligus"
+  ]
  },
  {
   "id": "m-obat-hamil",
@@ -473,7 +814,12 @@
   "label": "Semua obat berbahaya",
   "teks": "Semua obat berbahaya bagi janin, tunggu sampai melahirkan",
   "jenis": "keliru",
-  "alasan": "Banyak obat aman saat hamil; penyakit yang tidak diobati justru membahayakan janin."
+  "alasan": "Banyak obat aman saat hamil; penyakit yang tidak diobati justru membahayakan janin.",
+  "sinonim": [
+   "semua obat bahaya",
+   "tunggu melahirkan",
+   "obat hamil"
+  ]
  },
  {
   "id": "m-panas-suntik",
@@ -481,7 +827,12 @@
   "label": "Panas = alergi",
   "teks": "Rasa panas setelah suntikan berarti alergi, minta obatnya dihentikan",
   "jenis": "keliru",
-  "alasan": "Rasa panas atau hangat sesaat adalah efek yang wajar pada obat tertentu, bukan alergi."
+  "alasan": "Rasa panas atau hangat sesaat adalah efek yang wajar pada obat tertentu, bukan alergi.",
+  "sinonim": [
+   "panas setelah suntik",
+   "alergi suntikan",
+   "stop MgSO4"
+  ]
  },
  {
   "id": "m-pil-warung",
@@ -489,163 +840,312 @@
   "label": "Pil warung aman",
   "teks": "Pil yang dijual bebas di warung pasti aman",
   "jenis": "mitos",
-  "alasan": "Obat tanpa izin edar dapat mengandung steroid atau zat berbahaya."
+  "alasan": "Obat tanpa izin edar dapat mengandung steroid atau zat berbahaya.",
+  "sinonim": [
+   "pil warung",
+   "obat bebas aman",
+   "pil bebas"
+  ]
  },
  {
   "id": "gh-diet-gizi",
   "grup": "Gaya hidup dan diet",
   "label": "Diet seimbang",
-  "teks": "Makan gizi seimbang sesuai kebutuhan kalori"
+  "teks": "Makan gizi seimbang sesuai kebutuhan kalori",
+  "sinonim": [
+   "gizi seimbang",
+   "diet",
+   "pola makan",
+   "kebutuhan kalori"
+  ]
  },
  {
   "id": "gh-rendah-garam",
   "grup": "Gaya hidup dan diet",
   "label": "Rendah garam",
-  "teks": "Batasi garam (kurang dari 1 sendok teh sehari) dan makanan asin"
+  "teks": "Batasi garam (kurang dari 1 sendok teh sehari) dan makanan asin",
+  "sinonim": [
+   "rendah garam",
+   "kurangi garam",
+   "diet garam",
+   "low salt"
+  ]
  },
  {
   "id": "gh-rendah-lemak",
   "grup": "Gaya hidup dan diet",
   "label": "Rendah lemak",
-  "teks": "Kurangi lemak jenuh, gorengan, dan jeroan"
+  "teks": "Kurangi lemak jenuh, gorengan, dan jeroan",
+  "sinonim": [
+   "rendah lemak",
+   "kurangi gorengan",
+   "jeroan",
+   "lemak jenuh"
+  ]
  },
  {
   "id": "gh-rendah-gula",
   "grup": "Gaya hidup dan diet",
   "label": "Batasi gula",
-  "teks": "Batasi gula dan makanan atau minuman manis"
+  "teks": "Batasi gula dan makanan atau minuman manis",
+  "sinonim": [
+   "kurangi gula",
+   "rendah gula",
+   "minuman manis",
+   "diet gula"
+  ]
  },
  {
   "id": "gh-serat",
   "grup": "Gaya hidup dan diet",
   "label": "Tinggi serat",
-  "teks": "Makan tinggi serat (sayur, buah, kacang) 25–30 g sehari"
+  "teks": "Makan tinggi serat (sayur, buah, kacang) 25–30 g sehari",
+  "sinonim": [
+   "tinggi serat",
+   "sayur buah",
+   "fiber",
+   "serat"
+  ]
  },
  {
   "id": "gh-minum-cukup",
   "grup": "Gaya hidup dan diet",
   "label": "Minum cukup",
-  "teks": "Minum air cukup 6–8 gelas sehari"
+  "teks": "Minum air cukup 6–8 gelas sehari",
+  "sinonim": [
+   "minum air cukup",
+   "8 gelas",
+   "hidrasi"
+  ]
  },
  {
   "id": "gh-batas-cairan",
   "grup": "Gaya hidup dan diet",
   "label": "Batasi cairan",
-  "teks": "Batasi asupan cairan sesuai anjuran dokter"
+  "teks": "Batasi asupan cairan sesuai anjuran dokter",
+  "sinonim": [
+   "batasi cairan",
+   "restriksi cairan",
+   "pembatasan minum"
+  ]
  },
  {
   "id": "gh-tkpt",
   "grup": "Gaya hidup dan diet",
   "label": "Tinggi kalori-protein",
-  "teks": "Makan tinggi kalori dan protein untuk penyembuhan"
+  "teks": "Makan tinggi kalori dan protein untuk penyembuhan",
+  "sinonim": [
+   "tinggi kalori tinggi protein",
+   "TKTP",
+   "makan protein"
+  ]
  },
  {
   "id": "gh-besi",
   "grup": "Gaya hidup dan diet",
   "label": "Sumber zat besi",
-  "teks": "Makan daging merah, hati, sayur hijau, dan buah sumber vitamin C; hindari teh dan kopi saat minum obat"
+  "teks": "Makan daging merah, hati, sayur hijau, dan buah sumber vitamin C; hindari teh dan kopi saat minum obat",
+  "sinonim": [
+   "makanan sumber besi",
+   "daging merah",
+   "hati",
+   "vitamin C"
+  ]
  },
  {
   "id": "gh-sering",
   "grup": "Gaya hidup dan diet",
   "label": "Porsi kecil sering",
-  "teks": "Makan porsi kecil tetapi sering, makanan lunak yang mudah dicerna"
+  "teks": "Makan porsi kecil tetapi sering, makanan lunak yang mudah dicerna",
+  "sinonim": [
+   "makan sedikit sering",
+   "porsi kecil",
+   "makanan lunak"
+  ]
  },
  {
   "id": "gh-berat-badan",
   "grup": "Gaya hidup dan diet",
   "label": "Turunkan berat badan",
-  "teks": "Turunkan berat badan bertahap sampai ideal"
+  "teks": "Turunkan berat badan bertahap sampai ideal",
+  "sinonim": [
+   "turunkan berat badan",
+   "berat ideal",
+   "diet turun BB"
+  ]
  },
  {
   "id": "gh-olahraga",
   "grup": "Gaya hidup dan diet",
   "label": "Aktivitas fisik",
-  "teks": "Aktivitas fisik teratur intensitas sedang 30 menit, 5 kali seminggu"
+  "teks": "Aktivitas fisik teratur intensitas sedang 30 menit, 5 kali seminggu",
+  "sinonim": [
+   "olahraga",
+   "aktivitas fisik",
+   "latihan",
+   "exercise",
+   "150 menit"
+  ]
  },
  {
   "id": "gh-low-impact",
   "grup": "Gaya hidup dan diet",
   "label": "Latihan sendi",
-  "teks": "Latihan low-impact dan penguatan otot paha"
+  "teks": "Latihan low-impact dan penguatan otot paha",
+  "sinonim": [
+   "low impact",
+   "penguatan otot paha",
+   "berenang",
+   "bersepeda"
+  ]
  },
  {
   "id": "gh-latih-gerak",
   "grup": "Gaya hidup dan diet",
   "label": "Latihan gerak",
-  "teks": "Latih gerak anggota tubuh agar tidak kaku"
+  "teks": "Latih gerak anggota tubuh agar tidak kaku",
+  "sinonim": [
+   "latihan gerak",
+   "ROM",
+   "mobilisasi",
+   "latih anggota tubuh"
+  ]
  },
  {
   "id": "gh-rokok",
   "grup": "Gaya hidup dan diet",
   "label": "Berhenti merokok",
-  "teks": "Berhenti merokok dan hindari asap rokok"
+  "teks": "Berhenti merokok dan hindari asap rokok",
+  "sinonim": [
+   "berhenti merokok",
+   "stop rokok",
+   "asap rokok",
+   "smoking"
+  ]
  },
  {
   "id": "gh-alkohol",
   "grup": "Gaya hidup dan diet",
   "label": "Alkohol",
-  "teks": "Hindari alkohol"
+  "teks": "Hindari alkohol",
+  "sinonim": [
+   "hindari alkohol",
+   "stop minum alkohol",
+   "alcohol"
+  ]
  },
  {
   "id": "gh-istirahat",
   "grup": "Gaya hidup dan diet",
   "label": "Istirahat cukup",
-  "teks": "Istirahat cukup dan kelola stres"
+  "teks": "Istirahat cukup dan kelola stres",
+  "sinonim": [
+   "istirahat cukup",
+   "kelola stres",
+   "tidur cukup"
+  ]
  },
  {
   "id": "gh-bab",
   "grup": "Gaya hidup dan diet",
   "label": "Kebiasaan BAB",
-  "teks": "Jangan menahan BAB, hindari mengedan dan duduk lama di toilet"
+  "teks": "Jangan menahan BAB, hindari mengedan dan duduk lama di toilet",
+  "sinonim": [
+   "jangan menahan BAB",
+   "jangan mengedan",
+   "duduk lama di toilet"
+  ]
  },
  {
   "id": "gh-bak",
   "grup": "Gaya hidup dan diet",
   "label": "Kebiasaan BAK",
-  "teks": "Jangan menahan BAK"
+  "teks": "Jangan menahan BAK",
+  "sinonim": [
+   "jangan menahan kencing",
+   "jangan menahan BAK"
+  ]
  },
  {
   "id": "gh-pencetus",
   "grup": "Gaya hidup dan diet",
   "label": "Hindari pencetus",
-  "teks": "Kenali dan hindari pencetus (alergen, makanan, obat)"
+  "teks": "Kenali dan hindari pencetus (alergen, makanan, obat)",
+  "sinonim": [
+   "hindari pencetus",
+   "alergen",
+   "trigger"
+  ]
  },
  {
   "id": "gh-lingkungan",
   "grup": "Gaya hidup dan diet",
   "label": "Lingkungan rumah",
-  "teks": "Bersihkan rumah dari debu dan tungau, bersihkan filter AC, jaga ventilasi"
+  "teks": "Bersihkan rumah dari debu dan tungau, bersihkan filter AC, jaga ventilasi",
+  "sinonim": [
+   "bersihkan debu",
+   "tungau",
+   "filter AC",
+   "ventilasi rumah"
+  ]
  },
  {
   "id": "gh-awetan",
   "grup": "Gaya hidup dan diet",
   "label": "Makanan diawetkan",
-  "teks": "Hindari ikan asin, makanan dibakar, dan makanan kaleng"
+  "teks": "Hindari ikan asin, makanan dibakar, dan makanan kaleng",
+  "sinonim": [
+   "ikan asin",
+   "makanan dibakar",
+   "makanan kaleng",
+   "makanan awetan"
+  ]
  },
  {
   "id": "gh-seks-aman",
   "grup": "Gaya hidup dan diet",
   "label": "Seks aman",
-  "teks": "Perilaku seksual aman (ABCD): setia pada pasangan dan memakai kondom"
+  "teks": "Perilaku seksual aman (ABCD): setia pada pasangan dan memakai kondom",
+  "sinonim": [
+   "seks aman",
+   "ABCD",
+   "setia pasangan",
+   "kondom"
+  ]
  },
  {
   "id": "gh-pakaian",
   "grup": "Gaya hidup dan diet",
   "label": "Pakaian",
-  "teks": "Hindari pakaian ketat dan bahan iritan; jaga area tetap kering"
+  "teks": "Hindari pakaian ketat dan bahan iritan; jaga area tetap kering",
+  "sinonim": [
+   "pakaian longgar",
+   "jangan ketat",
+   "area kering"
+  ]
  },
  {
   "id": "gh-phbs",
   "grup": "Gaya hidup dan diet",
   "label": "PHBS",
-  "teks": "Cuci tangan pakai sabun, air minum dimasak, BAB di jamban"
+  "teks": "Cuci tangan pakai sabun, air minum dimasak, BAB di jamban",
+  "sinonim": [
+   "PHBS",
+   "cuci tangan",
+   "air dimasak",
+   "jamban"
+  ]
  },
  {
   "id": "gh-apd",
   "grup": "Gaya hidup dan diet",
   "label": "Pelindung kerja",
-  "teks": "Pakai alat pelindung diri saat bekerja"
+  "teks": "Pakai alat pelindung diri saat bekerja",
+  "sinonim": [
+   "APD",
+   "alat pelindung diri",
+   "pelindung kerja"
+  ]
  },
  {
   "id": "m-minum-banyak",
@@ -653,7 +1153,12 @@
   "label": "Minum sebanyak-banyaknya",
   "teks": "Minum air sebanyak-banyaknya, minimal 3 liter sehari, supaya ginjal bersih",
   "jenis": "keliru",
-  "alasan": "Pada gagal jantung atau ginjal cairan justru dibatasi."
+  "alasan": "Pada gagal jantung atau ginjal cairan justru dibatasi.",
+  "sinonim": [
+   "minum sebanyak-banyaknya",
+   "3 liter",
+   "bersihkan ginjal"
+  ]
  },
  {
   "id": "m-garam-alami",
@@ -661,7 +1166,12 @@
   "label": "Garam alami",
   "teks": "Garam laut atau garam himalaya aman dipakai bebas",
   "jenis": "mitos",
-  "alasan": "Semua garam mengandung natrium; asupan tetap dibatasi."
+  "alasan": "Semua garam mengandung natrium; asupan tetap dibatasi.",
+  "sinonim": [
+   "garam laut",
+   "garam himalaya",
+   "garam alami"
+  ]
  },
  {
   "id": "m-pantang-total",
@@ -669,7 +1179,12 @@
   "label": "Pantang total",
   "teks": "Pantang garam total dan jangan minum agar bengkak cepat hilang",
   "jenis": "mitos",
-  "alasan": "Tidak sesuai anjuran; berisiko dehidrasi dan gangguan elektrolit."
+  "alasan": "Tidak sesuai anjuran; berisiko dehidrasi dan gangguan elektrolit.",
+  "sinonim": [
+   "pantang garam total",
+   "jangan minum",
+   "puasa air"
+  ]
  },
  {
   "id": "m-makan-asin",
@@ -677,7 +1192,11 @@
   "label": "Makan asin",
   "teks": "Perbanyak makan asin supaya badan kuat",
   "jenis": "mitos",
-  "alasan": "Garam memperberat retensi cairan dan tekanan darah."
+  "alasan": "Garam memperberat retensi cairan dan tekanan darah.",
+  "sinonim": [
+   "perbanyak asin",
+   "makan asin"
+  ]
  },
  {
   "id": "m-manis-bebas",
@@ -685,7 +1204,12 @@
   "label": "Manis bebas",
   "teks": "Durian, tape, dan makanan manis boleh dimakan sepuasnya",
   "jenis": "mitos",
-  "alasan": "Makanan tinggi gula dan \"beralkohol\" memperburuk kontrol penyakit metabolik."
+  "alasan": "Makanan tinggi gula dan \"beralkohol\" memperburuk kontrol penyakit metabolik.",
+  "sinonim": [
+   "durian",
+   "tape",
+   "manis bebas"
+  ]
  },
  {
   "id": "m-jus-ajaib",
@@ -693,7 +1217,12 @@
   "label": "Jus ajaib",
   "teks": "Air kelapa muda atau jus tertentu tiap hari pasti menyembuhkan penyakit ini",
   "jenis": "mitos",
-  "alasan": "Tidak ada bukti; boleh sebagai bagian diet sehat, bukan pengobatan."
+  "alasan": "Tidak ada bukti; boleh sebagai bagian diet sehat, bukan pengobatan.",
+  "sinonim": [
+   "air kelapa muda",
+   "jus ajaib",
+   "jus menyembuhkan"
+  ]
  },
  {
   "id": "m-ceker",
@@ -701,7 +1230,12 @@
   "label": "Ceker ayam",
   "teks": "Banyak makan ceker ayam untuk mengganti tulang rawan",
   "jenis": "mitos",
-  "alasan": "Tidak terbukti memperbaiki tulang rawan."
+  "alasan": "Tidak terbukti memperbaiki tulang rawan.",
+  "sinonim": [
+   "ceker ayam",
+   "tulang rawan",
+   "ceker"
+  ]
  },
  {
   "id": "m-pantang-protein",
@@ -709,7 +1243,12 @@
   "label": "Pantang ikan-telur",
   "teks": "Ibu hamil, ibu menyusui, atau bayi harus pantang ikan dan telur",
   "jenis": "mitos",
-  "alasan": "Ikan dan telur adalah sumber protein penting dan tidak menyebabkan cacingan."
+  "alasan": "Ikan dan telur adalah sumber protein penting dan tidak menyebabkan cacingan.",
+  "sinonim": [
+   "pantang ikan",
+   "pantang telur",
+   "pantangan makanan"
+  ]
  },
  {
   "id": "m-es-gorengan",
@@ -717,7 +1256,12 @@
   "label": "Es dan gorengan",
   "teks": "Alergi dan bersin karena minum es dan makan gorengan",
   "jenis": "mitos",
-  "alasan": "Pencetus alergi adalah alergen (tungau, debu, bulu), bukan es atau gorengan."
+  "alasan": "Pencetus alergi adalah alergen (tungau, debu, bulu), bukan es atau gorengan.",
+  "sinonim": [
+   "minum es",
+   "gorengan",
+   "alergi karena es"
+  ]
  },
  {
   "id": "m-puasa-diare",
@@ -725,7 +1269,12 @@
   "label": "Puasa saat diare",
   "teks": "Saat diare jangan diberi makan atau ASI agar usus istirahat",
   "jenis": "keliru",
-  "alasan": "Makan dan ASI diteruskan untuk mencegah dehidrasi dan malnutrisi."
+  "alasan": "Makan dan ASI diteruskan untuk mencegah dehidrasi dan malnutrisi.",
+  "sinonim": [
+   "puasa saat diare",
+   "stop makan diare",
+   "stop ASI diare"
+  ]
  },
  {
   "id": "m-skm",
@@ -733,7 +1282,12 @@
   "label": "Susu kental manis",
   "teks": "Susu kental manis cukup sebagai pengganti susu",
   "jenis": "keliru",
-  "alasan": "Susu kental manis tinggi gula dan rendah protein, bukan susu pertumbuhan."
+  "alasan": "Susu kental manis tinggi gula dan rendah protein, bukan susu pertumbuhan.",
+  "sinonim": [
+   "susu kental manis",
+   "SKM",
+   "pengganti susu"
+  ]
  },
  {
   "id": "m-asi-tidak-bergizi",
@@ -741,7 +1295,12 @@
   "label": "ASI tidak bergizi",
   "teks": "ASI ibu bekerja sudah tidak bergizi, ganti saja dengan formula",
   "jenis": "mitos",
-  "alasan": "ASI tetap bergizi dan dapat diperah serta disimpan."
+  "alasan": "ASI tetap bergizi dan dapat diperah serta disimpan.",
+  "sinonim": [
+   "ASI tidak bergizi",
+   "ganti formula",
+   "ibu bekerja"
+  ]
  },
  {
   "id": "m-kurus-keturunan",
@@ -749,7 +1308,11 @@
   "label": "Kurus keturunan",
   "teks": "Anak kurus karena keturunan, nanti gemuk sendiri",
   "jenis": "mitos",
-  "alasan": "Gizi kurang perlu ditangani; pertumbuhan tidak membaik sendiri."
+  "alasan": "Gizi kurang perlu ditangani; pertumbuhan tidak membaik sendiri.",
+  "sinonim": [
+   "kurus keturunan",
+   "gemuk sendiri"
+  ]
  },
  {
   "id": "m-olahraga-berat",
@@ -757,7 +1320,11 @@
   "label": "Olahraga berat",
   "teks": "Segera kembali bekerja berat dan olahraga keras untuk melatih tubuh",
   "jenis": "mitos",
-  "alasan": "Aktivitas ditingkatkan bertahap sesuai kondisi; aktivitas berat terlalu cepat berbahaya."
+  "alasan": "Aktivitas ditingkatkan bertahap sesuai kondisi; aktivitas berat terlalu cepat berbahaya.",
+  "sinonim": [
+   "olahraga berat",
+   "kerja berat segera"
+  ]
  },
  {
   "id": "m-gula-alami",
@@ -765,7 +1332,12 @@
   "label": "Gula alami",
   "teks": "Gula aren, madu, atau gula batu aman dikonsumsi bebas",
   "jenis": "mitos",
-  "alasan": "Tetap gula sederhana yang menaikkan glukosa darah."
+  "alasan": "Tetap gula sederhana yang menaikkan glukosa darah.",
+  "sinonim": [
+   "gula aren",
+   "madu",
+   "gula batu"
+  ]
  },
  {
   "id": "m-buah-bebas",
@@ -773,7 +1345,12 @@
   "label": "Buah bebas",
   "teks": "Buah boleh dimakan sebanyak-banyaknya karena manisnya alami",
   "jenis": "mitos",
-  "alasan": "Buah tetap mengandung gula; porsinya diatur dalam jatah kalori."
+  "alasan": "Buah tetap mengandung gula; porsinya diatur dalam jatah kalori.",
+  "sinonim": [
+   "buah bebas",
+   "manis alami",
+   "buah sepuasnya"
+  ]
  },
  {
   "id": "b-makan-besar",
@@ -781,7 +1358,12 @@
   "label": "Makan besar",
   "teks": "Anak harus makan 6 kali makan besar sehari agar cepat gemuk",
   "jenis": "berlebihan",
-  "alasan": "Jadwal makan 3 kali utama dan 2–3 kali selingan; porsi berlebihan memicu muntah dan menolak makan."
+  "alasan": "Jadwal makan 3 kali utama dan 2–3 kali selingan; porsi berlebihan memicu muntah dan menolak makan.",
+  "sinonim": [
+   "6 kali makan besar",
+   "makan banyak",
+   "cepat gemuk"
+  ]
  },
  {
   "id": "b-diet-ketat",
@@ -789,253 +1371,476 @@
   "label": "Diet ketat",
   "teks": "Anak harus diet ketat dan berhenti sekolah sampai kurus",
   "jenis": "berlebihan",
-  "alasan": "Penurunan berat badan anak bertahap tanpa mengganggu sekolah dan tumbuh kembang."
+  "alasan": "Penurunan berat badan anak bertahap tanpa mengganggu sekolah dan tumbuh kembang.",
+  "sinonim": [
+   "diet ketat anak",
+   "berhenti sekolah"
+  ]
  },
  {
   "id": "bahaya-umum",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Tanda bahaya",
-  "teks": "Kembali segera bila keluhan memberat atau muncul tanda bahaya"
+  "teks": "Kembali segera bila keluhan memberat atau muncul tanda bahaya",
+  "sinonim": [
+   "tanda bahaya",
+   "kembali bila memberat",
+   "red flag",
+   "segera kembali"
+  ]
  },
  {
   "id": "bahaya-sesak",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Sesak",
-  "teks": "Segera ke IGD bila sesak, nyeri dada, atau batuk malam memberat"
+  "teks": "Segera ke IGD bila sesak, nyeri dada, atau batuk malam memberat",
+  "sinonim": [
+   "sesak",
+   "nyeri dada",
+   "IGD",
+   "batuk malam"
+  ]
  },
  {
   "id": "bahaya-stroke",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Tanda stroke",
-  "teks": "Kenali tanda stroke (wajah mencong, lemah sesisi, bicara pelo) dan segera ke RS"
+  "teks": "Kenali tanda stroke (wajah mencong, lemah sesisi, bicara pelo) dan segera ke RS",
+  "sinonim": [
+   "tanda stroke",
+   "FAST",
+   "wajah mencong",
+   "bicara pelo"
+  ]
  },
  {
   "id": "bahaya-perdarahan",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Perdarahan",
-  "teks": "Segera kembali bila terjadi perdarahan banyak"
+  "teks": "Segera kembali bila terjadi perdarahan banyak",
+  "sinonim": [
+   "perdarahan",
+   "berdarah banyak",
+   "bleeding"
+  ]
  },
  {
   "id": "bahaya-infeksi",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Tanda infeksi",
-  "teks": "Segera kembali bila demam tinggi, luka berbau, bernanah, atau bengkak"
+  "teks": "Segera kembali bila demam tinggi, luka berbau, bernanah, atau bengkak",
+  "sinonim": [
+   "tanda infeksi",
+   "demam tinggi",
+   "luka bernanah",
+   "luka berbau"
+  ]
  },
  {
   "id": "bahaya-dehidrasi",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Dehidrasi",
-  "teks": "Kenali tanda dehidrasi (malas minum, lemas, jarang kencing) dan segera kembali"
+  "teks": "Kenali tanda dehidrasi (malas minum, lemas, jarang kencing) dan segera kembali",
+  "sinonim": [
+   "tanda dehidrasi",
+   "lemas",
+   "jarang kencing",
+   "malas minum"
+  ]
  },
  {
   "id": "bahaya-kejang",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Kejang",
-  "teks": "Ke RS bila kejang 5 menit atau lebih, berulang, sesisi, atau anak tidak sadar"
+  "teks": "Ke RS bila kejang 5 menit atau lebih, berulang, sesisi, atau anak tidak sadar",
+  "sinonim": [
+   "kejang lama",
+   "kejang berulang",
+   "kejang 5 menit"
+  ]
  },
  {
   "id": "bahaya-anafilaksis",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Anafilaksis",
-  "teks": "Kenali tanda anafilaksis dan pertolongan awalnya"
+  "teks": "Kenali tanda anafilaksis dan pertolongan awalnya",
+  "sinonim": [
+   "anafilaksis",
+   "syok alergi",
+   "reaksi alergi berat"
+  ]
  },
  {
   "id": "bahaya-krisis-adrenal",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Krisis adrenal",
-  "teks": "Segera ke IGD bila lemas berat, muntah, atau pingsan"
+  "teks": "Segera ke IGD bila lemas berat, muntah, atau pingsan",
+  "sinonim": [
+   "krisis adrenal",
+   "lemas berat",
+   "pingsan"
+  ]
  },
  {
   "id": "bahaya-hamil",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Tanda bahaya hamil",
-  "teks": "Kenali tanda bahaya kehamilan (nyeri kepala hebat, pandangan kabur, perdarahan, gerak janin berkurang)"
+  "teks": "Kenali tanda bahaya kehamilan (nyeri kepala hebat, pandangan kabur, perdarahan, gerak janin berkurang)",
+  "sinonim": [
+   "tanda bahaya kehamilan",
+   "pandangan kabur",
+   "gerak janin berkurang",
+   "nyeri kepala hebat"
+  ]
  },
  {
   "id": "bahaya-ginjal",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Tidak kencing",
-  "teks": "Segera kembali bila tidak kencing, nyeri hebat, atau kencing darah banyak"
+  "teks": "Segera kembali bila tidak kencing, nyeri hebat, atau kencing darah banyak",
+  "sinonim": [
+   "tidak kencing",
+   "kencing darah",
+   "nyeri pinggang hebat"
+  ]
  },
  {
   "id": "bahaya-mata",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Mata memburuk",
-  "teks": "Segera kembali bila mata makin merah, nyeri, atau penglihatan menurun"
+  "teks": "Segera kembali bila mata makin merah, nyeri, atau penglihatan menurun",
+  "sinonim": [
+   "mata makin merah",
+   "penglihatan menurun",
+   "mata nyeri"
+  ]
  },
  {
   "id": "bahaya-telinga",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Telinga",
-  "teks": "Segera kembali bila keluar cairan atau bengkak di belakang telinga"
+  "teks": "Segera kembali bila keluar cairan atau bengkak di belakang telinga",
+  "sinonim": [
+   "cairan telinga",
+   "bengkak belakang telinga",
+   "mastoiditis"
+  ]
  },
  {
   "id": "kontrol-rutin",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Kontrol rutin",
-  "teks": "Kontrol rutin sesuai jadwal"
+  "teks": "Kontrol rutin sesuai jadwal",
+  "sinonim": [
+   "kontrol rutin",
+   "kontrol berkala",
+   "follow up",
+   "jadwal kontrol"
+  ]
  },
  {
   "id": "kontrol-evaluasi",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Evaluasi terapi",
-  "teks": "Jelaskan jadwal evaluasi hasil pengobatan (mis. dahak, HbA1c, pencitraan)"
+  "teks": "Jelaskan jadwal evaluasi hasil pengobatan (mis. dahak, HbA1c, pencitraan)",
+  "sinonim": [
+   "evaluasi pengobatan",
+   "HbA1c",
+   "cek dahak",
+   "jadwal evaluasi"
+  ]
  },
  {
   "id": "kontrol-bb",
   "grup": "Tanda bahaya dan kapan kembali",
   "label": "Pantau berat badan",
-  "teks": "Timbang berat badan berkala dan catat"
+  "teks": "Timbang berat badan berkala dan catat",
+  "sinonim": [
+   "timbang berat badan",
+   "catat BB",
+   "pantau berat"
+  ]
  },
  {
   "id": "rawat-kaki",
   "grup": "Perawatan khusus",
   "label": "Perawatan kaki",
-  "teks": "Periksa kaki tiap hari, pakai alas kaki, potong kuku lurus"
+  "teks": "Periksa kaki tiap hari, pakai alas kaki, potong kuku lurus",
+  "sinonim": [
+   "perawatan kaki",
+   "kaki diabetik",
+   "alas kaki",
+   "potong kuku lurus"
+  ]
  },
  {
   "id": "rawat-luka",
   "grup": "Perawatan khusus",
   "label": "Perawatan luka",
-  "teks": "Jaga luka atau balutan tetap bersih dan kering, ganti sesuai anjuran"
+  "teks": "Jaga luka atau balutan tetap bersih dan kering, ganti sesuai anjuran",
+  "sinonim": [
+   "rawat luka",
+   "balutan bersih",
+   "ganti perban",
+   "jaga luka kering"
+  ]
  },
  {
   "id": "rawat-luka-bakar",
   "grup": "Perawatan khusus",
   "label": "Pertolongan luka bakar",
-  "teks": "Dinginkan luka bakar dengan air mengalir; jangan olesi bahan rumah tangga atau pecahkan lepuh"
+  "teks": "Dinginkan luka bakar dengan air mengalir; jangan olesi bahan rumah tangga atau pecahkan lepuh",
+  "sinonim": [
+   "luka bakar",
+   "dinginkan air mengalir",
+   "jangan pecah lepuh"
+  ]
  },
  {
   "id": "rawat-asi",
   "grup": "Perawatan khusus",
   "label": "Menyusui",
-  "teks": "Ajarkan posisi dan pelekatan menyusui yang benar"
+  "teks": "Ajarkan posisi dan pelekatan menyusui yang benar",
+  "sinonim": [
+   "posisi menyusui",
+   "pelekatan",
+   "latch on",
+   "teknik menyusui"
+  ]
  },
  {
   "id": "rawat-asi-cukup",
   "grup": "Perawatan khusus",
   "label": "Kecukupan ASI",
-  "teks": "Kenali tanda lapar bayi, kosongkan payudara bergantian, nilai kecukupan ASI"
+  "teks": "Kenali tanda lapar bayi, kosongkan payudara bergantian, nilai kecukupan ASI",
+  "sinonim": [
+   "kecukupan ASI",
+   "tanda lapar bayi",
+   "ASI cukup"
+  ]
  },
  {
   "id": "rawat-asi-perah",
   "grup": "Perawatan khusus",
   "label": "ASI perah",
-  "teks": "Ajarkan memerah dan menyimpan ASI perah sesuai daya tahannya"
+  "teks": "Ajarkan memerah dan menyimpan ASI perah sesuai daya tahannya",
+  "sinonim": [
+   "ASI perah",
+   "memerah ASI",
+   "simpan ASI"
+  ]
  },
  {
   "id": "rawat-makan-anak",
   "grup": "Perawatan khusus",
   "label": "Makanan anak",
-  "teks": "Ajarkan menyiapkan dan memberi makanan atau formula sesuai usia"
+  "teks": "Ajarkan menyiapkan dan memberi makanan atau formula sesuai usia",
+  "sinonim": [
+   "makanan anak",
+   "formula sesuai usia",
+   "menyiapkan makanan"
+  ]
  },
  {
   "id": "rawat-dot",
   "grup": "Perawatan khusus",
   "label": "Teknik minum bayi",
-  "teks": "Ajarkan posisi tegak dan dot khusus saat memberi minum"
+  "teks": "Ajarkan posisi tegak dan dot khusus saat memberi minum",
+  "sinonim": [
+   "dot khusus",
+   "posisi tegak",
+   "minum bayi"
+  ]
  },
  {
   "id": "rawat-sendawa",
   "grup": "Perawatan khusus",
   "label": "Sendawa",
-  "teks": "Tegakkan dan sendawakan bayi setelah minum"
+  "teks": "Tegakkan dan sendawakan bayi setelah minum",
+  "sinonim": [
+   "sendawa",
+   "burping",
+   "tegakkan bayi"
+  ]
  },
  {
   "id": "rawat-tersedak",
   "grup": "Perawatan khusus",
   "label": "Tersedak",
-  "teks": "Siapkan alat isap dan waspadai tersedak"
+  "teks": "Siapkan alat isap dan waspadai tersedak",
+  "sinonim": [
+   "tersedak",
+   "alat isap",
+   "aspirasi"
+  ]
  },
  {
   "id": "rawat-catat-minum",
   "grup": "Perawatan khusus",
   "label": "Catat minum",
-  "teks": "Catat lama dan frekuensi minum atau makan"
+  "teks": "Catat lama dan frekuensi minum atau makan",
+  "sinonim": [
+   "catat minum",
+   "catat makan",
+   "frekuensi minum"
+  ]
  },
  {
   "id": "rawat-kejang",
   "grup": "Perawatan khusus",
   "label": "Saat kejang",
-  "teks": "Saat kejang: tetap tenang, miringkan, longgarkan pakaian, jangan masukkan apa pun ke mulut"
+  "teks": "Saat kejang: tetap tenang, miringkan, longgarkan pakaian, jangan masukkan apa pun ke mulut",
+  "sinonim": [
+   "pertolongan kejang",
+   "miringkan",
+   "jangan masukkan benda ke mulut"
+  ]
  },
  {
   "id": "rawat-catat-kejang",
   "grup": "Perawatan khusus",
   "label": "Catat kejang",
-  "teks": "Ukur suhu, catat lama dan pola kejang, rekam video bila bisa"
+  "teks": "Ukur suhu, catat lama dan pola kejang, rekam video bila bisa",
+  "sinonim": [
+   "catat kejang",
+   "ukur suhu",
+   "rekam video kejang"
+  ]
  },
  {
   "id": "rawat-imunisasi",
   "grup": "Perawatan khusus",
   "label": "Imunisasi",
-  "teks": "Lengkapi atau kejar imunisasi yang tertinggal"
+  "teks": "Lengkapi atau kejar imunisasi yang tertinggal",
+  "sinonim": [
+   "imunisasi",
+   "vaksin",
+   "imunisasi kejar",
+   "lengkapi imunisasi"
+  ]
  },
  {
   "id": "rawat-stimulasi",
   "grup": "Perawatan khusus",
   "label": "Stimulasi",
-  "teks": "Lakukan stimulasi tumbuh kembang sesuai usia"
+  "teks": "Lakukan stimulasi tumbuh kembang sesuai usia",
+  "sinonim": [
+   "stimulasi",
+   "tumbuh kembang",
+   "perkembangan anak"
+  ]
  },
  {
   "id": "rawat-kulit",
   "grup": "Perawatan khusus",
   "label": "Perawatan kulit",
-  "teks": "Jangan menggaruk, potong kuku pendek, pakai pelembap"
+  "teks": "Jangan menggaruk, potong kuku pendek, pakai pelembap",
+  "sinonim": [
+   "jangan menggaruk",
+   "pelembap",
+   "potong kuku",
+   "emolien"
+  ]
  },
  {
   "id": "rawat-mata",
   "grup": "Perawatan khusus",
   "label": "Kebersihan mata",
-  "teks": "Jangan mengucek mata, cuci tangan sebelum menyentuh mata, jangan berbagi handuk"
+  "teks": "Jangan mengucek mata, cuci tangan sebelum menyentuh mata, jangan berbagi handuk",
+  "sinonim": [
+   "jangan kucek mata",
+   "cuci tangan",
+   "jangan berbagi handuk"
+  ]
  },
  {
   "id": "rawat-telinga",
   "grup": "Perawatan khusus",
   "label": "Kebersihan telinga",
-  "teks": "Jangan memasukkan air atau benda apa pun ke telinga"
+  "teks": "Jangan memasukkan air atau benda apa pun ke telinga",
+  "sinonim": [
+   "jangan korek telinga",
+   "jaga telinga kering",
+   "cotton bud"
+  ]
  },
  {
   "id": "rawat-rendam",
   "grup": "Perawatan khusus",
   "label": "Rendam duduk",
-  "teks": "Rendam duduk air hangat 10–15 menit, 2–3 kali sehari"
+  "teks": "Rendam duduk air hangat 10–15 menit, 2–3 kali sehari",
+  "sinonim": [
+   "rendam duduk",
+   "sitz bath",
+   "air hangat"
+  ]
  },
  {
   "id": "rawat-saring-urin",
   "grup": "Perawatan khusus",
   "label": "Saring urin",
-  "teks": "Saring urin untuk menampung batu yang keluar"
+  "teks": "Saring urin untuk menampung batu yang keluar",
+  "sinonim": [
+   "saring urin",
+   "tampung batu",
+   "batu keluar"
+  ]
  },
  {
   "id": "rawat-alat-bantu",
   "grup": "Perawatan khusus",
   "label": "Alat bantu",
-  "teks": "Pakai alat bantu jalan dan pelindung sendi"
+  "teks": "Pakai alat bantu jalan dan pelindung sendi",
+  "sinonim": [
+   "alat bantu jalan",
+   "tongkat",
+   "pelindung sendi"
+  ]
  },
  {
   "id": "rawat-anc",
   "grup": "Perawatan khusus",
   "label": "Periksa hamil",
-  "teks": "Periksa kehamilan rutin dan ikut kelas ibu hamil"
+  "teks": "Periksa kehamilan rutin dan ikut kelas ibu hamil",
+  "sinonim": [
+   "ANC",
+   "periksa kehamilan",
+   "kelas ibu hamil"
+  ]
  },
  {
   "id": "rawat-kb",
   "grup": "Perawatan khusus",
   "label": "Kontrasepsi",
-  "teks": "Rencanakan kontrasepsi dan jarak kehamilan berikutnya"
+  "teks": "Rencanakan kontrasepsi dan jarak kehamilan berikutnya",
+  "sinonim": [
+   "KB",
+   "kontrasepsi",
+   "jarak kehamilan",
+   "keluarga berencana"
+  ]
  },
  {
   "id": "rawat-selang",
   "grup": "Perawatan khusus",
   "label": "Selang dan kateter",
-  "teks": "Jaga selang atau kateter, jangan dicabut sendiri"
+  "teks": "Jaga selang atau kateter, jangan dicabut sendiri",
+  "sinonim": [
+   "jaga kateter",
+   "jaga selang",
+   "jangan cabut selang"
+  ]
  },
  {
   "id": "rawat-dampingi",
   "grup": "Perawatan khusus",
   "label": "Pendampingan anak",
-  "teks": "Dampingi anak saat olahraga atau aktivitas berisiko"
+  "teks": "Dampingi anak saat olahraga atau aktivitas berisiko",
+  "sinonim": [
+   "dampingi anak",
+   "awasi saat olahraga",
+   "berenang didampingi"
+  ]
  },
  {
   "id": "m-oles-bahan",
@@ -1043,7 +1848,13 @@
   "label": "Oles bahan rumah",
   "teks": "Luka atau bengkak cukup diolesi pasta gigi, mentega, atau minyak kayu putih",
   "jenis": "mitos",
-  "alasan": "Bahan rumah tangga tidak mengobati dan dapat memperparah luka atau menunda pertolongan."
+  "alasan": "Bahan rumah tangga tidak mengobati dan dapat memperparah luka atau menunda pertolongan.",
+  "sinonim": [
+   "pasta gigi",
+   "mentega",
+   "minyak kayu putih",
+   "oles luka"
+  ]
  },
  {
   "id": "m-pecah-lepuh",
@@ -1051,7 +1862,11 @@
   "label": "Pecahkan lepuh",
   "teks": "Lepuh harus dipecahkan supaya cairannya keluar dan cepat kering",
   "jenis": "keliru",
-  "alasan": "Lepuh utuh melindungi luka dari infeksi."
+  "alasan": "Lepuh utuh melindungi luka dari infeksi.",
+  "sinonim": [
+   "pecahkan lepuh",
+   "pecah bula"
+  ]
  },
  {
   "id": "m-tetes-alami",
@@ -1059,7 +1874,11 @@
   "label": "Tetes alami",
   "teks": "Mata merah sembuh dengan ditetesi ASI atau air sirih",
   "jenis": "mitos",
-  "alasan": "Tidak steril dan berisiko infeksi."
+  "alasan": "Tidak steril dan berisiko infeksi.",
+  "sinonim": [
+   "tetes ASI",
+   "air sirih mata"
+  ]
  },
  {
   "id": "m-sabun-vagina",
@@ -1067,7 +1886,12 @@
   "label": "Sabun kewanitaan",
   "teks": "Bersihkan bagian dalam vagina dengan sabun sirih tiap hari",
   "jenis": "keliru",
-  "alasan": "Membilas bagian dalam mengganggu flora normal dan memicu infeksi."
+  "alasan": "Membilas bagian dalam mengganggu flora normal dan memicu infeksi.",
+  "sinonim": [
+   "sabun sirih",
+   "douching",
+   "bersihkan vagina"
+  ]
  },
  {
   "id": "m-cabut-selang",
@@ -1075,7 +1899,11 @@
   "label": "Cabut selang",
   "teks": "Selang atau kateter boleh dicabut sendiri bila sudah terasa enak",
   "jenis": "keliru",
-  "alasan": "Mencabut sendiri berisiko perdarahan, infeksi, dan kondisi kembali memburuk."
+  "alasan": "Mencabut sendiri berisiko perdarahan, infeksi, dan kondisi kembali memburuk.",
+  "sinonim": [
+   "cabut kateter",
+   "cabut selang sendiri"
+  ]
  },
  {
   "id": "m-tanpa-tindakan",
@@ -1083,7 +1911,12 @@
   "label": "Keluar sendiri",
   "teks": "Tidak perlu tindakan, sisa jaringan akan keluar sendiri dengan jamu",
   "jenis": "keliru",
-  "alasan": "Sisa jaringan berisiko perdarahan dan infeksi; tindakan sesuai indikasi."
+  "alasan": "Sisa jaringan berisiko perdarahan dan infeksi; tindakan sesuai indikasi.",
+  "sinonim": [
+   "jamu sisa jaringan",
+   "tidak perlu kuret",
+   "keluar sendiri"
+  ]
  },
  {
   "id": "m-asi-dilarang",
@@ -1091,7 +1924,12 @@
   "label": "ASI dilarang",
   "teks": "Bayi dengan kelainan bawaan tidak boleh diberi ASI",
   "jenis": "keliru",
-  "alasan": "ASI tetap diberikan dengan teknik atau dot khusus."
+  "alasan": "ASI tetap diberikan dengan teknik atau dot khusus.",
+  "sinonim": [
+   "tidak boleh ASI",
+   "ASI dilarang",
+   "bayi kelainan bawaan"
+  ]
  },
  {
   "id": "m-rendam-panas",
@@ -1099,7 +1937,11 @@
   "label": "Rendam air panas",
   "teks": "Kaki kesemutan atau pegal cukup direndam air panas",
   "jenis": "keliru",
-  "alasan": "Kaki dengan sensasi berkurang mudah melepuh tanpa terasa; jangan rendam air panas."
+  "alasan": "Kaki dengan sensasi berkurang mudah melepuh tanpa terasa; jangan rendam air panas.",
+  "sinonim": [
+   "rendam air panas",
+   "kaki kesemutan"
+  ]
  },
  {
   "id": "b-tirah-total",
@@ -1107,7 +1949,12 @@
   "label": "Tirah baring total",
   "teks": "Tirah baring total, jangan bergerak sama sekali sampai sembuh",
   "jenis": "berlebihan",
-  "alasan": "Imobilisasi lama berisiko trombosis, kaku sendi, dan kelemahan otot."
+  "alasan": "Imobilisasi lama berisiko trombosis, kaku sendi, dan kelemahan otot.",
+  "sinonim": [
+   "tirah baring total",
+   "jangan bergerak",
+   "bed rest total"
+  ]
  },
  {
   "id": "b-tidak-mandi",
@@ -1115,67 +1962,120 @@
   "label": "Tidak boleh mandi",
   "teks": "Tidak boleh mandi dan bergerak sampai sembuh total",
   "jenis": "berlebihan",
-  "alasan": "Kebersihan justru mencegah infeksi."
+  "alasan": "Kebersihan justru mencegah infeksi.",
+  "sinonim": [
+   "tidak boleh mandi",
+   "jangan bergerak"
+  ]
  },
  {
   "id": "cegah-skrining",
   "grup": "Pencegahan dan skrining keluarga",
   "label": "Skrining keluarga",
-  "teks": "Anjurkan keluarga memeriksakan faktor risiko (skrining)"
+  "teks": "Anjurkan keluarga memeriksakan faktor risiko (skrining)",
+  "sinonim": [
+   "skrining keluarga",
+   "periksa keluarga",
+   "screening"
+  ]
  },
  {
   "id": "cegah-kontak",
   "grup": "Pencegahan dan skrining keluarga",
   "label": "Periksa kontak",
-  "teks": "Periksa orang serumah dan kontak erat"
+  "teks": "Periksa orang serumah dan kontak erat",
+  "sinonim": [
+   "periksa kontak",
+   "kontak serumah",
+   "skrining kontak"
+  ]
  },
  {
   "id": "cegah-etika-batuk",
   "grup": "Pencegahan dan skrining keluarga",
   "label": "Etika batuk",
-  "teks": "Etika batuk, pakai masker, jaga jarak dari yang sakit"
+  "teks": "Etika batuk, pakai masker, jaga jarak dari yang sakit",
+  "sinonim": [
+   "etika batuk",
+   "masker",
+   "tutup mulut batuk"
+  ]
  },
  {
   "id": "cegah-ventilasi",
   "grup": "Pencegahan dan skrining keluarga",
   "label": "Ventilasi",
-  "teks": "Buka jendela agar udara dan sinar matahari masuk"
+  "teks": "Buka jendela agar udara dan sinar matahari masuk",
+  "sinonim": [
+   "ventilasi",
+   "buka jendela",
+   "sinar matahari"
+  ]
  },
  {
   "id": "cegah-pasangan",
   "grup": "Pencegahan dan skrining keluarga",
   "label": "Pasangan",
-  "teks": "Konseling dan tes untuk pasangan"
+  "teks": "Konseling dan tes untuk pasangan",
+  "sinonim": [
+   "tes pasangan",
+   "konseling pasangan",
+   "notifikasi pasangan"
+  ]
  },
  {
   "id": "cegah-kondom",
   "grup": "Pencegahan dan skrining keluarga",
   "label": "Kondom",
-  "teks": "Pakai kondom saat berhubungan seksual"
+  "teks": "Pakai kondom saat berhubungan seksual",
+  "sinonim": [
+   "kondom",
+   "condom",
+   "pengaman"
+  ]
  },
  {
   "id": "cegah-rahasia",
   "grup": "Pencegahan dan skrining keluarga",
   "label": "Kerahasiaan",
-  "teks": "Jelaskan bahwa status dan rekam medis dijaga kerahasiaannya"
+  "teks": "Jelaskan bahwa status dan rekam medis dijaga kerahasiaannya",
+  "sinonim": [
+   "kerahasiaan",
+   "rahasia medis",
+   "confidentiality"
+  ]
  },
  {
   "id": "cegah-keluarga",
   "grup": "Pencegahan dan skrining keluarga",
   "label": "Dukungan keluarga",
-  "teks": "Libatkan keluarga untuk mendukung pengobatan"
+  "teks": "Libatkan keluarga untuk mendukung pengobatan",
+  "sinonim": [
+   "dukungan keluarga",
+   "libatkan keluarga"
+  ]
  },
  {
   "id": "cegah-konferensi",
   "grup": "Pencegahan dan skrining keluarga",
   "label": "Konferensi keluarga",
-  "teks": "Konferensi keluarga: faktor pendukung, penghambat, dan peran tiap anggota"
+  "teks": "Konferensi keluarga: faktor pendukung, penghambat, dan peran tiap anggota",
+  "sinonim": [
+   "konferensi keluarga",
+   "family conference",
+   "peran keluarga"
+  ]
  },
  {
   "id": "cegah-kambuh",
   "grup": "Pencegahan dan skrining keluarga",
   "label": "Cegah kambuh",
-  "teks": "Hindari pencetus kambuh (putus obat, infeksi)"
+  "teks": "Hindari pencetus kambuh (putus obat, infeksi)",
+  "sinonim": [
+   "cegah kambuh",
+   "hindari pencetus kambuh",
+   "relaps"
+  ]
  },
  {
   "id": "m-kondom-pasangan",
@@ -1183,7 +2083,11 @@
   "label": "Pasangan tetap",
   "teks": "Dengan pasangan tetap tidak perlu kondom",
   "jenis": "keliru",
-  "alasan": "Pasangan tetap tetap berisiko tertular; kondom dipakai sampai status pasangan jelas."
+  "alasan": "Pasangan tetap tetap berisiko tertular; kondom dipakai sampai status pasangan jelas.",
+  "sinonim": [
+   "tidak perlu kondom",
+   "pasangan tetap"
+  ]
  },
  {
   "id": "b-isolasi",
@@ -1191,7 +2095,12 @@
   "label": "Isolasi keluarga",
   "teks": "Keluarga harus pisah alat makan, tidak boleh menyentuh, atau pasien dipisahkan dari keluarga",
   "jenis": "berlebihan",
-  "alasan": "Tidak perlu; stigma ini merugikan pasien. Cukup langkah pencegahan sesuai cara penularan."
+  "alasan": "Tidak perlu; stigma ini merugikan pasien. Cukup langkah pencegahan sesuai cara penularan.",
+  "sinonim": [
+   "pisah alat makan",
+   "isolasi pasien",
+   "tidak boleh menyentuh"
+  ]
  },
  {
   "id": "b-bakar-barang",
@@ -1199,7 +2108,11 @@
   "label": "Bakar barang",
   "teks": "Barang dan baju pasien harus dibakar",
   "jenis": "berlebihan",
-  "alasan": "Cukup dicuci dan dijemur; kuman tidak menular lewat barang."
+  "alasan": "Cukup dicuci dan dijemur; kuman tidak menular lewat barang.",
+  "sinonim": [
+   "bakar barang",
+   "bakar baju pasien"
+  ]
  },
  {
   "id": "b-pindah-rumah",
@@ -1207,61 +2120,113 @@
   "label": "Pindah rumah",
   "teks": "Keluarga harus pindah rumah agar sembuh",
   "jenis": "berlebihan",
-  "alasan": "Cukup membersihkan lingkungan dan menghindari pencetus."
+  "alasan": "Cukup membersihkan lingkungan dan menghindari pencetus.",
+  "sinonim": [
+   "pindah rumah",
+   "ganti rumah",
+   "pindah tempat tinggal"
+  ]
  },
  {
   "id": "rujuk-perlu",
   "grup": "Rujukan, BPJS, dan hak pasien",
   "label": "Perlu rujukan",
-  "teks": "Jelaskan perlunya rujukan ke spesialis atau RS"
+  "teks": "Jelaskan perlunya rujukan ke spesialis atau RS",
+  "sinonim": [
+   "rujuk",
+   "rujukan",
+   "referral",
+   "ke spesialis"
+  ]
  },
  {
   "id": "rujuk-jenjang",
   "grup": "Rujukan, BPJS, dan hak pasien",
   "label": "Rujukan berjenjang",
-  "teks": "Jelaskan alur rujukan berjenjang ke RS yang mampu menangani"
+  "teks": "Jelaskan alur rujukan berjenjang ke RS yang mampu menangani",
+  "sinonim": [
+   "rujukan berjenjang",
+   "alur rujukan",
+   "RS rujukan"
+  ]
  },
  {
   "id": "rujuk-bpjs",
   "grup": "Rujukan, BPJS, dan hak pasien",
   "label": "BPJS",
-  "teks": "Urus atau daftarkan BPJS/JKN"
+  "teks": "Urus atau daftarkan BPJS/JKN",
+  "sinonim": [
+   "BPJS",
+   "JKN",
+   "asuransi"
+  ]
  },
  {
   "id": "rujuk-jangan-pulang",
   "grup": "Rujukan, BPJS, dan hak pasien",
   "label": "Jangan pulang",
-  "teks": "Jangan pulang walaupun keluhan berkurang"
+  "teks": "Jangan pulang walaupun keluhan berkurang",
+  "sinonim": [
+   "jangan pulang",
+   "tetap dirawat",
+   "jangan APS"
+  ]
  },
  {
   "id": "rujuk-lapor",
   "grup": "Rujukan, BPJS, dan hak pasien",
   "label": "Lapor polisi",
-  "teks": "Jelaskan hak melapor ke polisi (unit PPA) dan perlindungan sebagai korban"
+  "teks": "Jelaskan hak melapor ke polisi (unit PPA) dan perlindungan sebagai korban",
+  "sinonim": [
+   "lapor polisi",
+   "unit PPA",
+   "hak melapor",
+   "perlindungan korban"
+  ]
  },
  {
   "id": "rujuk-visum",
   "grup": "Rujukan, BPJS, dan hak pasien",
   "label": "Visum",
-  "teks": "Jelaskan bahwa visum dibuat atas permintaan penyidik"
+  "teks": "Jelaskan bahwa visum dibuat atas permintaan penyidik",
+  "sinonim": [
+   "visum",
+   "permintaan penyidik",
+   "VeR"
+  ]
  },
  {
   "id": "rujuk-aman",
   "grup": "Rujukan, BPJS, dan hak pasien",
   "label": "Rencana keselamatan",
-  "teks": "Buat rencana keselamatan dan kontak darurat"
+  "teks": "Buat rencana keselamatan dan kontak darurat",
+  "sinonim": [
+   "rencana keselamatan",
+   "safety plan",
+   "kontak darurat"
+  ]
  },
  {
   "id": "rujuk-dampingan",
   "grup": "Rujukan, BPJS, dan hak pasien",
   "label": "Pendampingan korban",
-  "teks": "Jelaskan layanan pendampingan korban yang tersedia"
+  "teks": "Jelaskan layanan pendampingan korban yang tersedia",
+  "sinonim": [
+   "pendampingan korban",
+   "layanan korban",
+   "P2TP2A"
+  ]
  },
  {
   "id": "rujuk-surat",
   "grup": "Rujukan, BPJS, dan hak pasien",
   "label": "Surat keterangan",
-  "teks": "Beri surat keterangan sakit atau istirahat bila perlu"
+  "teks": "Beri surat keterangan sakit atau istirahat bila perlu",
+  "sinonim": [
+   "surat sakit",
+   "surat istirahat",
+   "surat keterangan"
+  ]
  },
  {
   "id": "m-visum-langsung",
@@ -1269,7 +2234,11 @@
   "label": "Visum langsung",
   "teks": "Visum bisa langsung dibuat dokter sekarang tanpa ke polisi",
   "jenis": "keliru",
-  "alasan": "Visum et repertum dibuat atas permintaan tertulis penyidik."
+  "alasan": "Visum et repertum dibuat atas permintaan tertulis penyidik.",
+  "sinonim": [
+   "visum langsung",
+   "tanpa polisi"
+  ]
  },
  {
   "id": "m-pulang-reda",
@@ -1277,7 +2246,11 @@
   "label": "Pulang saat reda",
   "teks": "Boleh pulang begitu keluhan reda",
   "jenis": "keliru",
-  "alasan": "Keluhan yang reda belum berarti penyakit selesai; tetap perlu terapi dan pemantauan."
+  "alasan": "Keluhan yang reda belum berarti penyakit selesai; tetap perlu terapi dan pemantauan.",
+  "sinonim": [
+   "pulang kalau reda",
+   "boleh pulang"
+  ]
  },
  {
   "id": "b-berhenti-kerja",
@@ -1285,7 +2258,11 @@
   "label": "Berhenti kerja",
   "teks": "Berhenti bekerja atau sekolah sampai benar-benar sembuh",
   "jenis": "berlebihan",
-  "alasan": "Cukup istirahat sesuai kondisi; berhenti total tidak perlu."
+  "alasan": "Cukup istirahat sesuai kondisi; berhenti total tidak perlu.",
+  "sinonim": [
+   "berhenti kerja",
+   "berhenti sekolah"
+  ]
  },
  {
   "id": "b-rawat-sampai",
@@ -1293,7 +2270,11 @@
   "label": "Rawat sampai sembuh",
   "teks": "Harus dirawat di RS sampai benar-benar sembuh",
   "jenis": "berlebihan",
-  "alasan": "Rawat jalan cukup bila kondisi stabil."
+  "alasan": "Rawat jalan cukup bila kondisi stabil.",
+  "sinonim": [
+   "dirawat sampai sembuh",
+   "rawat lama"
+  ]
  },
  {
   "id": "b-obat-setahun",
@@ -1301,7 +2282,11 @@
   "label": "Obat setahun",
   "teks": "Minum obat pencegah setiap hari selama setahun",
   "jenis": "berlebihan",
-  "alasan": "Profilaksis rutin tidak diindikasikan untuk kasus ini."
+  "alasan": "Profilaksis rutin tidak diindikasikan untuk kasus ini.",
+  "sinonim": [
+   "obat setahun",
+   "pencegahan setahun"
+  ]
  },
  {
   "id": "b-cerai",
@@ -1309,7 +2294,11 @@
   "label": "Bercerai",
   "teks": "Harus segera bercerai hari ini juga",
   "jenis": "berlebihan",
-  "alasan": "Keputusan ada pada korban; fokus pada keselamatan dan pendampingan."
+  "alasan": "Keputusan ada pada korban; fokus pada keselamatan dan pendampingan.",
+  "sinonim": [
+   "cerai",
+   "bercerai"
+  ]
  },
  {
   "id": "b-amputasi",
@@ -1317,6 +2306,10 @@
   "label": "Amputasi",
   "teks": "Anggota gerak harus diamputasi agar tidak infeksi",
   "jenis": "berlebihan",
-  "alasan": "Tidak ada indikasi; tindakan sesuai temuan."
+  "alasan": "Tidak ada indikasi; tindakan sesuai temuan.",
+  "sinonim": [
+   "amputasi",
+   "potong anggota gerak"
+  ]
  }
 ]

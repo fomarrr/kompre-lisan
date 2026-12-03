@@ -3,32 +3,66 @@
   {
    "id": "mon-ekg",
    "grup": "Monitoring",
-   "nama": "Pasang monitor EKG kontinu"
+   "nama": "Pasang monitor EKG kontinu",
+   "sinonim": [
+    "monitor EKG",
+    "monitor jantung",
+    "cardiac monitor",
+    "bedside monitor"
+   ]
   },
   {
    "id": "mon-spo2",
    "grup": "Monitoring",
-   "nama": "Pasang pulse oksimetri kontinu"
+   "nama": "Pasang pulse oksimetri kontinu",
+   "sinonim": [
+    "monitor saturasi",
+    "oksimetri kontinu",
+    "pulse oximeter",
+    "SpO2 monitor"
+   ]
   },
   {
    "id": "mon-ttv",
    "grup": "Monitoring",
-   "nama": "Observasi TTV tiap 15 menit"
+   "nama": "Observasi TTV tiap 15 menit",
+   "sinonim": [
+    "observasi tanda vital",
+    "pantau TTV",
+    "vital signs monitoring",
+    "observasi"
+   ]
   },
   {
    "id": "mon-urin",
    "grup": "Monitoring",
-   "nama": "Pantau produksi urin per jam"
+   "nama": "Pantau produksi urin per jam",
+   "sinonim": [
+    "produksi urin",
+    "urine output",
+    "diuresis per jam",
+    "balans cairan"
+   ]
   },
   {
    "id": "mon-gds",
    "grup": "Monitoring",
-   "nama": "Pantau GDS berkala"
+   "nama": "Pantau GDS berkala",
+   "sinonim": [
+    "pantau gula darah",
+    "cek GDS berkala",
+    "glucose monitoring"
+   ]
   },
   {
    "id": "mon-tio",
    "grup": "Monitoring",
-   "nama": "Ukur ulang TIO berkala"
+   "nama": "Ukur ulang TIO berkala",
+   "sinonim": [
+    "ukur ulang TIO",
+    "pantau tekanan bola mata",
+    "IOP monitoring"
+   ]
   },
   {
    "id": "o2-nk",
@@ -46,7 +80,14 @@
      "1 L/menit",
      "2 L/menit"
     ]
-   }
+   },
+   "sinonim": [
+    "oksigen",
+    "nasal kanul",
+    "O2 nasal",
+    "nasal cannula",
+    "kanul hidung"
+   ]
   },
   {
    "id": "o2-sm",
@@ -64,7 +105,13 @@
     "anak": [
      "6 L/menit"
     ]
-   }
+   },
+   "sinonim": [
+    "simple mask",
+    "sungkup sederhana",
+    "masker oksigen",
+    "face mask"
+   ]
   },
   {
    "id": "o2-nrm",
@@ -81,7 +128,13 @@
     "anak": [
      "10 L/menit"
     ]
-   }
+   },
+   "sinonim": [
+    "NRM",
+    "non rebreathing mask",
+    "masker reservoir",
+    "O2 tinggi"
+   ]
   },
   {
    "id": "o2-bvm",
@@ -97,72 +150,152 @@
     "anak": [
      "20–30 x/menit dengan O2 15 L/menit"
     ]
-   }
+   },
+   "sinonim": [
+    "BVM",
+    "ambu bag",
+    "bagging",
+    "bag valve mask",
+    "ventilasi tekanan positif"
+   ]
   },
   {
    "id": "jn-manuver",
    "grup": "Oksigen dan jalan napas",
-   "nama": "Head tilt–chin lift / jaw thrust"
+   "nama": "Head tilt–chin lift / jaw thrust",
+   "sinonim": [
+    "head tilt chin lift",
+    "jaw thrust",
+    "buka jalan napas",
+    "airway maneuver"
+   ]
   },
   {
    "id": "jn-suction",
    "grup": "Oksigen dan jalan napas",
-   "nama": "Suction jalan napas"
+   "nama": "Suction jalan napas",
+   "sinonim": [
+    "suction",
+    "isap lendir",
+    "suctioning",
+    "sedot jalan napas"
+   ]
   },
   {
    "id": "jn-opa",
    "grup": "Oksigen dan jalan napas",
-   "nama": "Pasang OPA"
+   "nama": "Pasang OPA",
+   "sinonim": [
+    "OPA",
+    "orofaringeal airway",
+    "mayo",
+    "guedel"
+   ]
   },
   {
    "id": "jn-npa",
    "grup": "Oksigen dan jalan napas",
-   "nama": "Pasang NPA"
+   "nama": "Pasang NPA",
+   "sinonim": [
+    "NPA",
+    "nasofaringeal airway",
+    "nasal airway"
+   ]
   },
   {
    "id": "jn-siap",
    "grup": "Oksigen dan jalan napas",
-   "nama": "Siapkan alat intubasi dan antidot"
+   "nama": "Siapkan alat intubasi dan antidot",
+   "sinonim": [
+    "siapkan intubasi",
+    "persiapan airway definitif",
+    "set intubasi"
+   ]
   },
   {
    "id": "jn-intubasi",
    "grup": "Oksigen dan jalan napas",
-   "nama": "Intubasi endotrakeal"
+   "nama": "Intubasi endotrakeal",
+   "sinonim": [
+    "intubasi",
+    "ETT",
+    "pasang selang napas",
+    "endotracheal intubation"
+   ]
   },
   {
    "id": "jn-lma",
    "grup": "Oksigen dan jalan napas",
-   "nama": "Pasang LMA"
+   "nama": "Pasang LMA",
+   "sinonim": [
+    "LMA",
+    "laryngeal mask airway",
+    "sungkup laring"
+   ]
   },
   {
    "id": "jn-krikotiroid",
    "grup": "Oksigen dan jalan napas",
-   "nama": "Krikotiroidotomi"
+   "nama": "Krikotiroidotomi",
+   "sinonim": [
+    "krikotiroidotomi",
+    "cricothyroidotomy",
+    "surgical airway"
+   ]
   },
   {
    "id": "jn-servikal",
    "grup": "Oksigen dan jalan napas",
-   "nama": "Imobilisasi servikal (neck collar)"
+   "nama": "Imobilisasi servikal (neck collar)",
+   "sinonim": [
+    "neck collar",
+    "collar brace",
+    "imobilisasi leher",
+    "c-spine"
+   ]
   },
   {
    "id": "iv-perifer",
    "grup": "Akses vaskular",
-   "nama": "Pasang IV line perifer (kateter besar)"
+   "nama": "Pasang IV line perifer (kateter besar)",
+   "sinonim": [
+    "infus",
+    "IV line",
+    "akses vena",
+    "IV cannula",
+    "pasang infus"
+   ]
   },
   {
    "id": "iv-kedua",
    "grup": "Akses vaskular",
-   "nama": "Pasang IV line kedua"
+   "nama": "Pasang IV line kedua",
+   "sinonim": [
+    "IV line kedua",
+    "dua jalur infus",
+    "second IV"
+   ]
   },
   {
    "id": "iv-io",
    "grup": "Akses vaskular",
-   "nama": "Akses intraoseus"
+   "nama": "Akses intraoseus",
+   "sinonim": [
+    "intraoseus",
+    "IO",
+    "intraosseous access"
+   ]
   },
   {
    "id": "iv-cvc",
    "grup": "Akses vaskular",
-   "nama": "Pasang kateter vena sentral"
+   "nama": "Pasang kateter vena sentral",
+   "sinonim": [
+    "CVC",
+    "CVP",
+    "kateter vena sentral",
+    "central line"
+   ]
   },
   {
    "id": "cr-nacl",
@@ -185,7 +318,14 @@
      "250 mL (10 mL/kg) dalam 8 jam",
      "1.500 mL diguyur dalam 5 menit"
     ]
-   }
+   },
+   "sinonim": [
+    "NaCl",
+    "normal saline",
+    "NS",
+    "salin",
+    "cairan kristaloid"
+   ]
   },
   {
    "id": "cr-rl",
@@ -211,7 +351,13 @@
      "Parkland saja tanpa rumatan",
      "4 mL × 20 kg × 27% = 2160 mL"
     ]
-   }
+   },
+   "sinonim": [
+    "RL",
+    "ringer laktat",
+    "Ringer lactate",
+    "kristaloid"
+   ]
   },
   {
    "id": "cr-d5",
@@ -228,7 +374,13 @@
     "anak": [
      "rumatan sesuai Holliday-Segar"
     ]
-   }
+   },
+   "sinonim": [
+    "D5",
+    "dekstrosa 5%",
+    "glukosa 5%",
+    "dextrose"
+   ]
   },
   {
    "id": "cr-d10",
@@ -246,7 +398,13 @@
      "2 mL/kg bolus",
      "rumatan"
     ]
-   }
+   },
+   "sinonim": [
+    "D10",
+    "dekstrosa 10%",
+    "glukosa 10%",
+    "dextrose 10"
+   ]
   },
   {
    "id": "cr-d5ns",
@@ -262,7 +420,13 @@
     "anak": [
      "rumatan sesuai Holliday-Segar"
     ]
-   }
+   },
+   "sinonim": [
+    "D5 1/2 NS",
+    "D5 1/4 NS",
+    "cairan rumatan anak",
+    "maintenance fluid"
+   ]
   },
   {
    "id": "cr-kaen3b",
@@ -279,7 +443,12 @@
      "135 mL/kg/hari",
      "1.840 mL dalam 1 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "KaEN 3B",
+    "cairan rumatan",
+    "KAEN"
+   ]
   },
   {
    "id": "cr-kaen1b",
@@ -287,6 +456,10 @@
    "nama": "KaEN 1B",
    "rute": [
     "IV"
+   ],
+   "sinonim": [
+    "KaEN 1B",
+    "cairan inisial"
    ]
   },
   {
@@ -303,7 +476,13 @@
     "anak": [
      "10 mL/kg bolus"
     ]
-   }
+   },
+   "sinonim": [
+    "koloid",
+    "gelatin",
+    "gelofusin",
+    "colloid"
+   ]
   },
   {
    "id": "cr-prc",
@@ -321,7 +500,13 @@
      "10 mL/kg",
      "15 mL/kg"
     ]
-   }
+   },
+   "sinonim": [
+    "PRC",
+    "transfusi darah merah",
+    "packed red cells",
+    "sel darah merah"
+   ]
   },
   {
    "id": "cr-tc",
@@ -338,7 +523,13 @@
     "anak": [
      "10 mL/kg"
     ]
-   }
+   },
+   "sinonim": [
+    "trombosit konsentrat",
+    "TC",
+    "transfusi trombosit",
+    "platelet transfusion"
+   ]
   },
   {
    "id": "cr-ffp",
@@ -355,7 +546,12 @@
     "anak": [
      "10–15 mL/kg"
     ]
-   }
+   },
+   "sinonim": [
+    "FFP",
+    "plasma segar beku",
+    "fresh frozen plasma"
+   ]
   },
   {
    "id": "cr-albumin",
@@ -368,7 +564,12 @@
     "dewasa": [
      "20% 1 g/kg"
     ]
-   }
+   },
+   "sinonim": [
+    "albumin infus",
+    "human albumin",
+    "albumin 20%"
+   ]
   },
   {
    "id": "cr-parenteral",
@@ -376,6 +577,12 @@
    "nama": "Nutrisi parenteral perifer",
    "rute": [
     "IV"
+   ],
+   "sinonim": [
+    "nutrisi parenteral",
+    "PPN",
+    "TPN",
+    "infus nutrisi"
    ]
   },
   {
@@ -390,7 +597,13 @@
      "1 kantong",
      "2 kantong cepat"
     ]
-   }
+   },
+   "sinonim": [
+    "whole blood",
+    "darah lengkap",
+    "WB",
+    "transfusi darah utuh"
+   ]
   },
   {
    "id": "cr-siapdarah",
@@ -398,62 +611,131 @@
    "nama": "Cross-match dan siapkan darah",
    "rute": [
     "IV"
+   ],
+   "sinonim": [
+    "crossmatch",
+    "siapkan darah",
+    "pesan darah",
+    "blood preparation"
    ]
   },
   {
    "id": "ps-semifowler",
    "grup": "Posisi",
-   "nama": "Posisi semi-Fowler"
+   "nama": "Posisi semi-Fowler",
+   "sinonim": [
+    "semi fowler",
+    "setengah duduk",
+    "posisi duduk 30-45",
+    "head up"
+   ]
   },
   {
    "id": "ps-recovery",
    "grup": "Posisi",
-   "nama": "Posisi recovery"
+   "nama": "Posisi recovery",
+   "sinonim": [
+    "posisi recovery",
+    "posisi miring stabil",
+    "recovery position"
+   ]
   },
   {
    "id": "ps-tungkai",
    "grup": "Posisi",
-   "nama": "Posisi syok (tungkai diangkat)"
+   "nama": "Posisi syok (tungkai diangkat)",
+   "sinonim": [
+    "posisi syok",
+    "tungkai diangkat",
+    "passive leg raise",
+    "Trendelenburg"
+   ]
   },
   {
    "id": "ps-miringkiri",
    "grup": "Posisi",
-   "nama": "Posisi miring kiri"
+   "nama": "Posisi miring kiri",
+   "sinonim": [
+    "miring kiri",
+    "left lateral",
+    "posisi lateral kiri"
+   ]
   },
   {
    "id": "ps-logroll",
    "grup": "Posisi",
-   "nama": "Log roll dan alas keras"
+   "nama": "Log roll dan alas keras",
+   "sinonim": [
+    "log roll",
+    "long spine board",
+    "alas keras",
+    "spinal precaution"
+   ]
   },
   {
    "id": "ps-hangat",
    "grup": "Posisi",
-   "nama": "Baringkan dan hangatkan pasien"
+   "nama": "Baringkan dan hangatkan pasien",
+   "sinonim": [
+    "hangatkan",
+    "selimut",
+    "cegah hipotermia",
+    "warming"
+   ]
   },
   {
    "id": "ps-tegak",
    "grup": "Posisi",
-   "nama": "Dudukkan atau berdirikan pasien"
+   "nama": "Dudukkan atau berdirikan pasien",
+   "sinonim": [
+    "dudukkan pasien",
+    "posisi tegak",
+    "berdiri",
+    "upright"
+   ]
   },
   {
    "id": "kt-urin",
    "grup": "Kateter dan selang",
-   "nama": "Pasang kateter urin"
+   "nama": "Pasang kateter urin",
+   "sinonim": [
+    "kateter urin",
+    "DC",
+    "dower catheter",
+    "foley"
+   ]
   },
   {
    "id": "kt-ngt",
    "grup": "Kateter dan selang",
-   "nama": "Pasang NGT"
+   "nama": "Pasang NGT",
+   "sinonim": [
+    "NGT",
+    "selang lambung",
+    "nasogastric tube",
+    "sonde"
+   ]
   },
   {
    "id": "kt-dekompresi",
    "grup": "Kateter dan selang",
-   "nama": "NGT untuk dekompresi lambung"
+   "nama": "NGT untuk dekompresi lambung",
+   "sinonim": [
+    "dekompresi lambung",
+    "NGT dekompresi",
+    "gastric decompression"
+   ]
   },
   {
    "id": "rs-rjp",
    "grup": "Resusitasi",
-   "nama": "RJP (kompresi dada)"
+   "nama": "RJP (kompresi dada)",
+   "sinonim": [
+    "RJP",
+    "CPR",
+    "kompresi dada",
+    "resusitasi jantung paru"
+   ]
   },
   {
    "id": "rs-defib",
@@ -467,7 +749,14 @@
      "2 J/kg",
      "4 J/kg"
     ]
-   }
+   },
+   "sinonim": [
+    "defibrilasi",
+    "DC shock",
+    "kejut listrik",
+    "defibrillation",
+    "unsynchronized"
+   ]
   },
   {
    "id": "rs-kardioversi",
@@ -480,22 +769,46 @@
     "dewasa": [
      "0,5–1 J/kg"
     ]
-   }
+   },
+   "sinonim": [
+    "kardioversi",
+    "synchronized cardioversion",
+    "kejut sinkron"
+   ]
   },
   {
    "id": "rs-pacu",
    "grup": "Resusitasi",
-   "nama": "Pacu jantung transkutan"
+   "nama": "Pacu jantung transkutan",
+   "sinonim": [
+    "pacu jantung",
+    "transcutaneous pacing",
+    "TCP",
+    "pacemaker eksternal"
+   ]
   },
   {
    "id": "rs-needle",
    "grup": "Resusitasi",
-   "nama": "Dekompresi jarum (needle thoracocentesis)"
+   "nama": "Dekompresi jarum (needle thoracocentesis)",
+   "sinonim": [
+    "needle decompression",
+    "dekompresi jarum",
+    "needle thoracostomy",
+    "tension pneumothorax"
+   ]
   },
   {
    "id": "rs-hentiperdarahan",
    "grup": "Resusitasi",
-   "nama": "Balut tekan / hentikan perdarahan"
+   "nama": "Balut tekan / hentikan perdarahan",
+   "sinonim": [
+    "balut tekan",
+    "hentikan perdarahan",
+    "bebat tekan",
+    "hemostasis",
+    "tourniquet"
+   ]
   }
  ],
  "obat": [
@@ -526,7 +839,14 @@
      "10–15 mg/kg/hari dibagi 4",
      "500 mg tiap 4 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "paracetamol",
+    "asetaminofen",
+    "acetaminophen",
+    "PCT",
+    "sanmol"
+   ]
   },
   {
    "id": "ibuprofen",
@@ -546,7 +866,13 @@
     "anak": [
      "5–10 mg/kg/kali tiap 6–8 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "ibuprofen",
+    "proris",
+    "NSAID",
+    "brufen"
+   ]
   },
   {
    "id": "mefenamat",
@@ -560,7 +886,12 @@
      "3 x 500 mg",
      "500 mg dosis tunggal"
     ]
-   }
+   },
+   "sinonim": [
+    "asam mefenamat",
+    "ponstan",
+    "mefenamic acid"
+   ]
   },
   {
    "id": "diklofenak",
@@ -574,7 +905,13 @@
      "2 x 50 mg",
      "3 x 50 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "diklofenak",
+    "voltaren",
+    "diclofenac",
+    "kalium diklofenak"
+   ]
   },
   {
    "id": "ketorolak",
@@ -590,7 +927,12 @@
      "3 x 30 mg IV",
      "10 mg PO"
     ]
-   }
+   },
+   "sinonim": [
+    "ketorolak",
+    "toradol",
+    "ketorolac"
+   ]
   },
   {
    "id": "metamizol",
@@ -605,7 +947,13 @@
      "1 g IV",
      "3 x 500 mg PO"
     ]
-   }
+   },
+   "sinonim": [
+    "metamizol",
+    "antalgin",
+    "dipiron",
+    "metamizole"
+   ]
   },
   {
    "id": "meloksikam",
@@ -619,7 +967,12 @@
      "1 x 7,5 mg",
      "1 x 15 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "meloxicam",
+    "meloksikam",
+    "mobic"
+   ]
   },
   {
    "id": "piroksikam",
@@ -633,7 +986,12 @@
      "1 x 20 mg",
      "1 x 10 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "piroxicam",
+    "piroksikam",
+    "feldene"
+   ]
   },
   {
    "id": "celecoxib",
@@ -647,7 +1005,13 @@
      "1–2 x 100 mg",
      "1 x 200 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "celecoxib",
+    "selekoksib",
+    "COX-2",
+    "celebrex"
+   ]
   },
   {
    "id": "tramadol",
@@ -667,7 +1031,12 @@
      "Tramadol 500 mg",
      "Tramadol 50 mg tiap 30 menit"
     ]
-   }
+   },
+   "sinonim": [
+    "tramadol",
+    "opioid lemah",
+    "tramal"
+   ]
   },
   {
    "id": "kodein",
@@ -681,7 +1050,12 @@
      "3 x 10 mg",
      "3 x 20 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "codeine",
+    "kodein",
+    "antitusif opioid"
+   ]
   },
   {
    "id": "morfin",
@@ -704,7 +1078,13 @@
      "10 mg IV bolus",
      "0,5–1 mg/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "morfin",
+    "morphine",
+    "opioid kuat",
+    "MO"
+   ]
   },
   {
    "id": "petidin",
@@ -719,7 +1099,13 @@
      "50 mg IM",
      "25 mg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "petidin",
+    "pethidine",
+    "meperidine",
+    "demerol"
+   ]
   },
   {
    "id": "fentanil",
@@ -736,7 +1122,12 @@
     "anak": [
      "1 mcg/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "fentanyl",
+    "fentanil",
+    "opioid"
+   ]
   },
   {
    "id": "amoksisilin",
@@ -755,7 +1146,12 @@
      "25–50 mg/kg/hari dibagi 3",
      "80–90 mg/kg/hari dibagi 2"
     ]
-   }
+   },
+   "sinonim": [
+    "amoxicillin",
+    "amoksisilin",
+    "amox"
+   ]
   },
   {
    "id": "amoksiklav",
@@ -777,7 +1173,13 @@
     "anak": [
      "25–45 mg/kg/hari dibagi 2"
     ]
-   }
+   },
+   "sinonim": [
+    "amoxiclav",
+    "co-amoxiclav",
+    "augmentin",
+    "amoksisilin klavulanat"
+   ]
   },
   {
    "id": "ampisilin",
@@ -800,7 +1202,11 @@
      "50–100 mg/kgBB tiap dosis, 4 x sehari",
      "Hanya 3 hari"
     ]
-   }
+   },
+   "sinonim": [
+    "ampicillin",
+    "ampisilin"
+   ]
   },
   {
    "id": "ampisulbaktam",
@@ -817,7 +1223,12 @@
     "anak": [
      "50 mg/kg/kali tiap 6 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "ampicillin sulbactam",
+    "unasyn",
+    "ampisilin sulbaktam"
+   ]
   },
   {
    "id": "sefadroksil",
@@ -834,7 +1245,12 @@
     "anak": [
      "30 mg/kg/hari dibagi 2"
     ]
-   }
+   },
+   "sinonim": [
+    "cefadroxil",
+    "sefadroksil",
+    "sefalosporin generasi 1"
+   ]
   },
   {
    "id": "sefiksim",
@@ -851,7 +1267,12 @@
     "anak": [
      "8 mg/kg/hari dibagi 2"
     ]
-   }
+   },
+   "sinonim": [
+    "cefixime",
+    "sefiksim",
+    "sefalosporin oral"
+   ]
   },
   {
    "id": "seftriakson",
@@ -873,7 +1294,12 @@
      "50–80 mg/kg/hari",
      "100 mg/kg/hari (meningitis)"
     ]
-   }
+   },
+   "sinonim": [
+    "ceftriaxone",
+    "seftriakson",
+    "sefalosporin generasi 3"
+   ]
   },
   {
    "id": "sefotaksim",
@@ -890,7 +1316,12 @@
     "anak": [
      "50 mg/kg/kali tiap 8 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "cefotaxime",
+    "sefotaksim",
+    "claforan"
+   ]
   },
   {
    "id": "seftazidim",
@@ -907,7 +1338,12 @@
     "anak": [
      "50 mg/kg/kali tiap 8 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "ceftazidime",
+    "seftazidim",
+    "fortum"
+   ]
   },
   {
    "id": "meropenem",
@@ -925,7 +1361,12 @@
      "20 mg/kg/kali tiap 8 jam",
      "40 mg/kg/kali tiap 8 jam (meningitis)"
     ]
-   }
+   },
+   "sinonim": [
+    "meropenem",
+    "karbapenem",
+    "merem"
+   ]
   },
   {
    "id": "gentamisin",
@@ -945,7 +1386,12 @@
     "anak": [
      "7,5 mg/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "gentamicin",
+    "gentamisin",
+    "aminoglikosida"
+   ]
   },
   {
    "id": "amikasin",
@@ -961,7 +1407,12 @@
     "anak": [
      "15 mg/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "amikacin",
+    "amikasin",
+    "aminoglikosida"
+   ]
   },
   {
    "id": "azitromisin",
@@ -980,7 +1431,13 @@
     "anak": [
      "10 mg/kg/hari 3 hari"
     ]
-   }
+   },
+   "sinonim": [
+    "azithromycin",
+    "azitromisin",
+    "zithromax",
+    "makrolida"
+   ]
   },
   {
    "id": "eritromisin",
@@ -997,7 +1454,12 @@
     "anak": [
      "30–50 mg/kg/hari dibagi 4"
     ]
-   }
+   },
+   "sinonim": [
+    "erythromycin",
+    "eritromisin",
+    "makrolida"
+   ]
   },
   {
    "id": "klaritromisin",
@@ -1014,7 +1476,12 @@
     "anak": [
      "15 mg/kg/hari dibagi 2"
     ]
-   }
+   },
+   "sinonim": [
+    "clarithromycin",
+    "klaritromisin",
+    "makrolida"
+   ]
   },
   {
    "id": "siprofloksasin",
@@ -1030,7 +1497,13 @@
      "2 x 750 mg",
      "2 x 400 mg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "ciprofloxacin",
+    "siprofloksasin",
+    "cipro",
+    "kuinolon"
+   ]
   },
   {
    "id": "levofloksasin",
@@ -1045,7 +1518,12 @@
      "1 x 500 mg",
      "1 x 750 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "levofloxacin",
+    "levofloksasin",
+    "kuinolon"
+   ]
   },
   {
    "id": "kotrimoksazol",
@@ -1065,7 +1543,13 @@
     "anak": [
      "TMP 4–6 mg/kg/kali tiap 12 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "cotrimoxazole",
+    "kotrimoksazol",
+    "TMP-SMX",
+    "bactrim"
+   ]
   },
   {
    "id": "metronidazol",
@@ -1086,7 +1570,12 @@
     "anak": [
      "7,5 mg/kg/kali tiap 8 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "metronidazole",
+    "metronidazol",
+    "flagyl"
+   ]
   },
   {
    "id": "doksisiklin",
@@ -1100,7 +1589,12 @@
      "2 x 100 mg",
      "1 x 100 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "doxycycline",
+    "doksisiklin",
+    "tetrasiklin"
+   ]
   },
   {
    "id": "klindamisin",
@@ -1121,7 +1615,11 @@
     "anak": [
      "10–13 mg/kg/kali tiap 8 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "clindamycin",
+    "klindamisin"
+   ]
   },
   {
    "id": "pirimetamin",
@@ -1142,7 +1640,12 @@
     "anak": [
      "1 mg/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "pyrimethamine",
+    "pirimetamin",
+    "antitoksoplasma"
+   ]
   },
   {
    "id": "leukovorin",
@@ -1158,7 +1661,12 @@
      "1 x 50 mg",
      "Asam folat 1 mg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "leucovorin",
+    "asam folinat",
+    "folinic acid"
+   ]
   },
   {
    "id": "kloramfenikol",
@@ -1176,7 +1684,12 @@
     "anak": [
      "50–100 mg/kg/hari dibagi 4"
     ]
-   }
+   },
+   "sinonim": [
+    "chloramphenicol",
+    "kloramfenikol",
+    "antibiotik tifoid"
+   ]
   },
   {
    "id": "tiamfenikol",
@@ -1193,7 +1706,11 @@
     "anak": [
      "50 mg/kg/hari dibagi 3"
     ]
-   }
+   },
+   "sinonim": [
+    "thiamphenicol",
+    "tiamfenikol"
+   ]
   },
   {
    "id": "bpg",
@@ -1211,7 +1728,13 @@
      "50.000 IU/kg IM",
      "600.000 IU IM (< 27 kg)"
     ]
-   }
+   },
+   "sinonim": [
+    "benzathine penicillin",
+    "BPG",
+    "penisilin benzatin",
+    "benzatin"
+   ]
   },
   {
    "id": "prokainpen",
@@ -1228,7 +1751,12 @@
     "anak": [
      "50.000 IU/kg/hari IM"
     ]
-   }
+   },
+   "sinonim": [
+    "procaine penicillin",
+    "prokain penisilin",
+    "PP"
+   ]
   },
   {
    "id": "vankomisin",
@@ -1245,7 +1773,12 @@
     "anak": [
      "15 mg/kg/kali tiap 6 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "vancomycin",
+    "vankomisin",
+    "MRSA"
+   ]
   },
   {
    "id": "nitrofurantoin",
@@ -1259,7 +1792,12 @@
      "2 x 100 mg",
      "4 x 50 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "nitrofurantoin",
+    "macrobid",
+    "antiseptik saluran kemih"
+   ]
   },
   {
    "id": "fosfomisin",
@@ -1272,7 +1810,12 @@
     "dewasa": [
      "3 g dosis tunggal"
     ]
-   }
+   },
+   "sinonim": [
+    "fosfomycin",
+    "fosfomisin",
+    "monurol"
+   ]
   },
   {
    "id": "oat-kdt",
@@ -1291,7 +1834,14 @@
     "anak": [
      "KDT anak sesuai BB (2RHZ/4RH)"
     ]
-   }
+   },
+   "sinonim": [
+    "OAT",
+    "KDT",
+    "2RHZE/4RH",
+    "obat TB kategori 1",
+    "FDC"
+   ]
   },
   {
    "id": "oat-kat2",
@@ -1305,7 +1855,13 @@
     "dewasa": [
      "2(HRZE)S/(HRZE)/5(HR)3E3"
     ]
-   }
+   },
+   "sinonim": [
+    "OAT kategori 2",
+    "streptomisin",
+    "2RHZES",
+    "TB kambuh"
+   ]
   },
   {
    "id": "isoniazid",
@@ -1322,7 +1878,12 @@
     "anak": [
      "10 mg/kg/hari (7–15)"
     ]
-   }
+   },
+   "sinonim": [
+    "INH",
+    "isoniazid",
+    "obat TB"
+   ]
   },
   {
    "id": "rifampisin",
@@ -1339,7 +1900,12 @@
     "anak": [
      "15 mg/kg/hari (10–20)"
     ]
-   }
+   },
+   "sinonim": [
+    "rifampicin",
+    "rifampisin",
+    "RIF"
+   ]
   },
   {
    "id": "pirazinamid",
@@ -1356,7 +1922,12 @@
     "anak": [
      "35 mg/kg/hari (30–40)"
     ]
-   }
+   },
+   "sinonim": [
+    "pyrazinamide",
+    "pirazinamid",
+    "PZA"
+   ]
   },
   {
    "id": "etambutol",
@@ -1373,7 +1944,12 @@
     "anak": [
      "20 mg/kg/hari (15–25)"
     ]
-   }
+   },
+   "sinonim": [
+    "ethambutol",
+    "etambutol",
+    "EMB"
+   ]
   },
   {
    "id": "inh-profilaksis",
@@ -1389,7 +1965,13 @@
     "anak": [
      "10 mg/kg/hari 6 bulan"
     ]
-   }
+   },
+   "sinonim": [
+    "INH profilaksis",
+    "TPT",
+    "terapi pencegahan TB",
+    "profilaksis TB"
+   ]
   },
   {
    "id": "asiklovir",
@@ -1408,7 +1990,13 @@
     "anak": [
      "20 mg/kg/kali 4 x sehari"
     ]
-   }
+   },
+   "sinonim": [
+    "acyclovir",
+    "asiklovir",
+    "antivirus herpes",
+    "zovirax"
+   ]
   },
   {
    "id": "oseltamivir",
@@ -1424,7 +2012,12 @@
     "anak": [
      "2 x 30–75 mg sesuai BB"
     ]
-   }
+   },
+   "sinonim": [
+    "oseltamivir",
+    "tamiflu",
+    "antivirus influenza"
+   ]
   },
   {
    "id": "arv-tle",
@@ -1437,7 +2030,13 @@
     "dewasa": [
      "1 x 1 tablet malam"
     ]
-   }
+   },
+   "sinonim": [
+    "ARV",
+    "TLE",
+    "tenofovir lamivudin efavirenz",
+    "antiretroviral"
+   ]
   },
   {
    "id": "arv-azt",
@@ -1453,7 +2052,13 @@
      "AZT 2 x 300 mg + 3TC 2 x 150 mg saja",
      "AZT + 3TC + nevirapin 2 x 200 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "AZT",
+    "zidovudin",
+    "ARV lini pertama alternatif",
+    "ZLE"
+   ]
   },
   {
    "id": "flukonazol",
@@ -1474,7 +2079,12 @@
     "anak": [
      "6 mg/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "fluconazole",
+    "flukonazol",
+    "antijamur"
+   ]
   },
   {
    "id": "amfoterisin",
@@ -1490,7 +2100,12 @@
     "anak": [
      "0,7–1 mg/kg/hari IV"
     ]
-   }
+   },
+   "sinonim": [
+    "amphotericin",
+    "amfoterisin B",
+    "antijamur IV"
+   ]
   },
   {
    "id": "nistatin",
@@ -1506,7 +2121,12 @@
     "anak": [
      "4 x 1 mL (100.000 IU) dioles di mulut"
     ]
-   }
+   },
+   "sinonim": [
+    "nystatin",
+    "nistatin",
+    "kandidiasis oral"
+   ]
   },
   {
    "id": "griseofulvin",
@@ -1523,7 +2143,12 @@
     "anak": [
      "10–20 mg/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "griseofulvin",
+    "antijamur oral",
+    "tinea kapitis"
+   ]
   },
   {
    "id": "ketokonazol",
@@ -1536,7 +2161,12 @@
     "dewasa": [
      "1 x 200 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "ketoconazole oral",
+    "ketokonazol tablet",
+    "antijamur"
+   ]
   },
   {
    "id": "itrakonazol",
@@ -1550,7 +2180,12 @@
      "2 x 100 mg",
      "1 x 200 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "itraconazole",
+    "itrakonazol",
+    "antijamur"
+   ]
   },
   {
    "id": "albendazol",
@@ -1568,7 +2203,12 @@
      "200 mg dosis tunggal (1–2 tahun)",
      "400 mg dosis tunggal (> 2 tahun)"
     ]
-   }
+   },
+   "sinonim": [
+    "albendazole",
+    "albendazol",
+    "obat cacing"
+   ]
   },
   {
    "id": "pirantel",
@@ -1584,7 +2224,13 @@
     "anak": [
      "10 mg/kg dosis tunggal"
     ]
-   }
+   },
+   "sinonim": [
+    "pyrantel",
+    "pirantel pamoat",
+    "combantrin",
+    "obat cacing"
+   ]
   },
   {
    "id": "mebendazol",
@@ -1601,7 +2247,13 @@
     "anak": [
      "2 x 100 mg 3 hari"
     ]
-   }
+   },
+   "sinonim": [
+    "mebendazole",
+    "mebendazol",
+    "vermox",
+    "obat cacing"
+   ]
   },
   {
    "id": "dhp",
@@ -1618,7 +2270,13 @@
     "anak": [
      "sesuai BB 1 x sehari 3 hari"
     ]
-   }
+   },
+   "sinonim": [
+    "DHP",
+    "dihidroartemisinin piperakuin",
+    "ACT",
+    "obat malaria"
+   ]
   },
   {
    "id": "primakuin",
@@ -1635,7 +2293,12 @@
     "anak": [
      "0,25 mg/kg/hari 14 hari"
     ]
-   }
+   },
+   "sinonim": [
+    "primaquine",
+    "primakuin",
+    "malaria vivax"
+   ]
   },
   {
    "id": "artesunat",
@@ -1651,7 +2314,12 @@
     "anak": [
      "3 mg/kg IV (BB < 20 kg)"
     ]
-   }
+   },
+   "sinonim": [
+    "artesunate",
+    "artesunat",
+    "malaria berat"
+   ]
   },
   {
    "id": "amlodipin",
@@ -1668,7 +2336,13 @@
     "anak": [
      "0,1 mg/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "amlodipine",
+    "amlodipin",
+    "CCB",
+    "norvask"
+   ]
   },
   {
    "id": "diltiazem",
@@ -1682,7 +2356,12 @@
      "3 x 30 mg",
      "1 x 180 mg SR"
     ]
-   }
+   },
+   "sinonim": [
+    "diltiazem",
+    "herbesser",
+    "CCB non-DHP"
+   ]
   },
   {
    "id": "nifedipin",
@@ -1701,7 +2380,13 @@
      "10 mg oral",
      "60 mg oral sekaligus"
     ]
-   }
+   },
+   "sinonim": [
+    "nifedipine",
+    "nifedipin",
+    "adalat",
+    "CCB"
+   ]
   },
   {
    "id": "kaptopril",
@@ -1726,7 +2411,13 @@
     "anak": [
      "0,1–0,5 mg/kg/kali"
     ]
-   }
+   },
+   "sinonim": [
+    "captopril",
+    "kaptopril",
+    "ACE inhibitor",
+    "ACEi"
+   ]
   },
   {
    "id": "lisinopril",
@@ -1740,7 +2431,12 @@
      "1 x 5 mg",
      "1 x 10 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "lisinopril",
+    "ACE inhibitor",
+    "ACEi"
+   ]
   },
   {
    "id": "ramipril",
@@ -1755,7 +2451,12 @@
      "1 x 5 mg",
      "1 x 10 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "ramipril",
+    "ACE inhibitor",
+    "ACEi"
+   ]
   },
   {
    "id": "candesartan",
@@ -1769,7 +2470,12 @@
      "1 x 8 mg",
      "1 x 16 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "candesartan",
+    "ARB",
+    "blopress"
+   ]
   },
   {
    "id": "valsartan",
@@ -1783,7 +2489,12 @@
      "1 x 80 mg",
      "1 x 160 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "valsartan",
+    "ARB",
+    "diovan"
+   ]
   },
   {
    "id": "losartan",
@@ -1797,7 +2508,12 @@
      "1 x 50 mg",
      "1 x 100 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "losartan",
+    "ARB",
+    "cozaar"
+   ]
   },
   {
    "id": "bisoprolol",
@@ -1814,7 +2530,12 @@
      "1 x 5 mcg",
      "3 x 5 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "bisoprolol",
+    "beta blocker",
+    "concor"
+   ]
   },
   {
    "id": "propranolol",
@@ -1833,7 +2554,12 @@
     "anak": [
      "0,5–1 mg/kg/hari dibagi 3"
     ]
-   }
+   },
+   "sinonim": [
+    "propranolol",
+    "beta blocker non-selektif",
+    "inderal"
+   ]
   },
   {
    "id": "metoprolol",
@@ -1849,7 +2575,12 @@
      "2 x 50 mg",
      "5 mg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "metoprolol",
+    "beta blocker",
+    "lopressor"
+   ]
   },
   {
    "id": "hct",
@@ -1866,7 +2597,14 @@
     "anak": [
      "1 mg/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "HCT",
+    "hidroklorotiazid",
+    "tiazid",
+    "hydrochlorothiazide",
+    "diuretik"
+   ]
   },
   {
    "id": "spironolakton",
@@ -1885,7 +2623,13 @@
     "anak": [
      "1–3 mg/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "spironolactone",
+    "spironolakton",
+    "aldactone",
+    "MRA"
+   ]
   },
   {
    "id": "furosemid",
@@ -1909,7 +2653,13 @@
     "anak": [
      "1 mg/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "furosemide",
+    "furosemid",
+    "lasix",
+    "diuretik loop"
+   ]
   },
   {
    "id": "klonidin",
@@ -1924,7 +2674,12 @@
      "3 x 0,15 mg",
      "0,15 mg IV pelan"
     ]
-   }
+   },
+   "sinonim": [
+    "clonidine",
+    "klonidin",
+    "catapres"
+   ]
   },
   {
    "id": "nikardipin",
@@ -1937,7 +2692,13 @@
     "dewasa": [
      "5 mg/jam IV, naik 2,5 mg/jam tiap 5–15 menit"
     ]
-   }
+   },
+   "sinonim": [
+    "nicardipine",
+    "nikardipin",
+    "perdipine",
+    "antihipertensi IV"
+   ]
   },
   {
    "id": "metildopa",
@@ -1951,7 +2712,13 @@
      "2 x 250 mg",
      "3 x 500 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "methyldopa",
+    "metildopa",
+    "dopamet",
+    "antihipertensi hamil"
+   ]
   },
   {
    "id": "manitol",
@@ -1970,7 +2737,12 @@
     "anak": [
      "0,5–1 g/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "mannitol",
+    "manitol",
+    "diuretik osmotik"
+   ]
   },
   {
    "id": "aspirin",
@@ -1990,7 +2762,14 @@
      "80–100 mg/kg/hari dibagi 4 (Kawasaki)",
      "3–5 mg/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "aspirin",
+    "asetosal",
+    "ASA",
+    "asam asetilsalisilat",
+    "aspilet"
+   ]
   },
   {
    "id": "clopidogrel",
@@ -2005,7 +2784,13 @@
      "600 mg",
      "1 x 75 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "clopidogrel",
+    "plavix",
+    "CPG",
+    "antiplatelet"
+   ]
   },
   {
    "id": "ticagrelor",
@@ -2019,7 +2804,12 @@
      "180 mg loading",
      "2 x 90 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "ticagrelor",
+    "brilinta",
+    "antiplatelet"
+   ]
   },
   {
    "id": "isdn",
@@ -2036,7 +2826,14 @@
      "3 x 5 mg PO",
      "3 x 10 mg PO"
     ]
-   }
+   },
+   "sinonim": [
+    "ISDN",
+    "isosorbid dinitrat",
+    "nitrat",
+    "isosorbide dinitrate",
+    "cedocard"
+   ]
   },
   {
    "id": "ntg",
@@ -2051,7 +2848,13 @@
      "10–20 mg/menit",
      "Bolus 200 IV sekaligus"
     ]
-   }
+   },
+   "sinonim": [
+    "nitrogliserin",
+    "NTG",
+    "glyceryl trinitrate",
+    "nitrat drip"
+   ]
   },
   {
    "id": "streptokinase",
@@ -2066,7 +2869,13 @@
      "250.000 unit bolus IV",
      "1,5 juta unit bolus IV cepat"
     ]
-   }
+   },
+   "sinonim": [
+    "streptokinase",
+    "fibrinolitik",
+    "SK",
+    "trombolitik"
+   ]
   },
   {
    "id": "alteplase",
@@ -2081,7 +2890,13 @@
      "0,9 mg/kg (stroke iskemik)",
      "100 mg bolus IV cepat"
     ]
-   }
+   },
+   "sinonim": [
+    "alteplase",
+    "rtPA",
+    "tPA",
+    "trombolitik"
+   ]
   },
   {
    "id": "heparin",
@@ -2097,7 +2912,12 @@
      "60 IU/kg bolus lalu 12 IU/kg/jam",
      "2 x 5.000 IU SC"
     ]
-   }
+   },
+   "sinonim": [
+    "heparin",
+    "UFH",
+    "antikoagulan"
+   ]
   },
   {
    "id": "enoksaparin",
@@ -2113,7 +2933,13 @@
      "1 x 40 mg SC",
      "0,3 cc IV lalu 0,6 cc SC tiap 12 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "enoxaparin",
+    "enoksaparin",
+    "LMWH",
+    "lovenox"
+   ]
   },
   {
    "id": "fondaparinux",
@@ -2129,7 +2955,12 @@
      "1 x 2,5 mg SC",
      "7,5 mg SC"
     ]
-   }
+   },
+   "sinonim": [
+    "fondaparinux",
+    "arixtra",
+    "antikoagulan"
+   ]
   },
   {
    "id": "warfarin",
@@ -2143,7 +2974,12 @@
      "1 x 2 mg",
      "1 x 5 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "warfarin",
+    "simarc",
+    "antikoagulan oral"
+   ]
   },
   {
    "id": "atorvastatin",
@@ -2158,7 +2994,12 @@
      "1 x 40 mg",
      "1 x 80 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "atorvastatin",
+    "statin",
+    "lipitor"
+   ]
   },
   {
    "id": "simvastatin",
@@ -2176,7 +3017,12 @@
      "1 x 80 mg",
      "3 x 20 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "simvastatin",
+    "statin",
+    "zocor"
+   ]
   },
   {
    "id": "fenofibrat",
@@ -2190,7 +3036,12 @@
      "1 x 160 mg",
      "1 x 300 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "fenofibrate",
+    "fenofibrat",
+    "fibrat"
+   ]
   },
   {
    "id": "gemfibrozil",
@@ -2203,7 +3054,12 @@
     "dewasa": [
      "2 x 600 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "gemfibrozil",
+    "fibrat",
+    "lopid"
+   ]
   },
   {
    "id": "digoksin",
@@ -2221,7 +3077,12 @@
     "anak": [
      "8–10 mcg/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "digoxin",
+    "digoksin",
+    "lanoxin"
+   ]
   },
   {
    "id": "amiodaron",
@@ -2240,7 +3101,13 @@
     "anak": [
      "5 mg/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "amiodarone",
+    "amiodaron",
+    "cordarone",
+    "antiaritmia"
+   ]
   },
   {
    "id": "adenosin",
@@ -2256,7 +3123,12 @@
     "anak": [
      "0,1 mg/kg IV cepat"
     ]
-   }
+   },
+   "sinonim": [
+    "adenosine",
+    "adenosin",
+    "SVT"
+   ]
   },
   {
    "id": "atropin",
@@ -2274,7 +3146,13 @@
     "anak": [
      "0,02 mg/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "atropine",
+    "sulfas atropin",
+    "SA",
+    "antikolinergik"
+   ]
   },
   {
    "id": "epinefrin",
@@ -2299,7 +3177,13 @@
      "0,25 mg SC lengan atas",
      "0,25 mcg IM"
     ]
-   }
+   },
+   "sinonim": [
+    "epinephrine",
+    "adrenalin",
+    "epinefrin",
+    "adrenaline"
+   ]
   },
   {
    "id": "norepinefrin",
@@ -2315,7 +3199,13 @@
     "anak": [
      "0,05–1 mcg/kg/menit"
     ]
-   }
+   },
+   "sinonim": [
+    "norepinephrine",
+    "noradrenalin",
+    "vasopresor",
+    "levophed"
+   ]
   },
   {
    "id": "dobutamin",
@@ -2331,7 +3221,12 @@
     "anak": [
      "2–20 mcg/kg/menit"
     ]
-   }
+   },
+   "sinonim": [
+    "dobutamine",
+    "dobutamin",
+    "inotropik"
+   ]
   },
   {
    "id": "dopamin",
@@ -2347,7 +3242,12 @@
     "anak": [
      "5–20 mcg/kg/menit"
     ]
-   }
+   },
+   "sinonim": [
+    "dopamine",
+    "dopamin",
+    "vasopresor"
+   ]
   },
   {
    "id": "lidokain",
@@ -2364,7 +3264,13 @@
     "anak": [
      "1 mg/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "lidocaine IV",
+    "lidokain",
+    "xylocaine",
+    "antiaritmia"
+   ]
   },
   {
    "id": "bikarbonat",
@@ -2384,7 +3290,13 @@
     "anak": [
      "1 mEq/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "bicarbonate",
+    "meylon",
+    "natrium bikarbonat",
+    "bicnat"
+   ]
   },
   {
    "id": "metformin",
@@ -2401,7 +3313,12 @@
      "3 x 1.000 mg ac",
      "1 x 3.000 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "metformin",
+    "glucophage",
+    "biguanid"
+   ]
   },
   {
    "id": "glibenklamid",
@@ -2416,7 +3333,13 @@
      "1 x 5 mg",
      "2 x 5 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "glibenclamide",
+    "glibenklamid",
+    "sulfonilurea",
+    "daonil"
+   ]
   },
   {
    "id": "glimepiride",
@@ -2433,7 +3356,13 @@
      "8 mg",
      "3 x 4 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "glimepiride",
+    "glimepirid",
+    "amaryl",
+    "sulfonilurea"
+   ]
   },
   {
    "id": "gliklazid",
@@ -2447,7 +3376,13 @@
      "1 x 80 mg",
      "2 x 80 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "gliclazide",
+    "gliklazid",
+    "diamicron",
+    "sulfonilurea"
+   ]
   },
   {
    "id": "gliquidon",
@@ -2461,7 +3396,13 @@
      "1 x 30 mg",
      "3 x 30 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "gliquidone",
+    "gliquidon",
+    "glurenorm",
+    "sulfonilurea"
+   ]
   },
   {
    "id": "acarbose",
@@ -2475,7 +3416,12 @@
      "3 x 50 mg",
      "3 x 100 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "acarbose",
+    "akarbosa",
+    "glucobay"
+   ]
   },
   {
    "id": "pioglitazon",
@@ -2489,7 +3435,12 @@
      "1 x 15 mg",
      "1 x 30 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "pioglitazone",
+    "pioglitazon",
+    "TZD"
+   ]
   },
   {
    "id": "sitagliptin",
@@ -2504,7 +3455,12 @@
      "1 x 50 mg",
      "1 x 100 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "sitagliptin",
+    "DPP-4 inhibitor",
+    "januvia"
+   ]
   },
   {
    "id": "insulin-rapid",
@@ -2521,7 +3477,13 @@
     "anak": [
      "0,1 unit/kg SC"
     ]
-   }
+   },
+   "sinonim": [
+    "insulin aspart",
+    "insulin lispro",
+    "novorapid",
+    "rapid acting insulin"
+   ]
   },
   {
    "id": "insulin-regular",
@@ -2539,7 +3501,13 @@
     "anak": [
      "0,05–0,1 unit/kg/jam IV"
     ]
-   }
+   },
+   "sinonim": [
+    "insulin regular",
+    "RI",
+    "actrapid",
+    "short acting insulin"
+   ]
   },
   {
    "id": "insulin-basal",
@@ -2556,7 +3524,13 @@
     "anak": [
      "0,2–0,3 unit/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "insulin glargine",
+    "lantus",
+    "insulin basal",
+    "long acting insulin"
+   ]
   },
   {
    "id": "insulin-nph",
@@ -2570,7 +3544,12 @@
      "2 x 10 unit SC",
      "0,2 unit/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "insulin NPH",
+    "insulatard",
+    "intermediate insulin"
+   ]
   },
   {
    "id": "d40",
@@ -2587,7 +3566,13 @@
     "anak": [
      "D10% 2 mL/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "D40",
+    "dekstrosa 40%",
+    "glukosa 40%",
+    "bolus dekstrosa"
+   ]
   },
   {
    "id": "salbutamol-neb",
@@ -2606,7 +3591,13 @@
      "2,5 mg nebul",
      "0,15 mg/kg nebul"
     ]
-   }
+   },
+   "sinonim": [
+    "salbutamol nebu",
+    "ventolin nebules",
+    "albuterol nebulizer",
+    "nebulisasi"
+   ]
   },
   {
    "id": "salbutamol-po",
@@ -2623,7 +3614,12 @@
     "anak": [
      "0,1 mg/kg/kali 3 x sehari"
     ]
-   }
+   },
+   "sinonim": [
+    "salbutamol tablet",
+    "salbutamol oral",
+    "albuterol oral"
+   ]
   },
   {
    "id": "ipra-salbu",
@@ -2640,7 +3636,13 @@
     "anak": [
      "½–1 respul nebul"
     ]
-   }
+   },
+   "sinonim": [
+    "combivent",
+    "ipratropium salbutamol",
+    "berodual",
+    "nebulisasi kombinasi"
+   ]
   },
   {
    "id": "budesonid-neb",
@@ -2657,7 +3659,12 @@
     "anak": [
      "0,25–0,5 mg nebul"
     ]
-   }
+   },
+   "sinonim": [
+    "budesonide nebu",
+    "pulmicort",
+    "budesonid nebulisasi"
+   ]
   },
   {
    "id": "budeform",
@@ -2671,7 +3678,13 @@
      "2 x 1 hirup (160/4,5)",
      "2 x 2 hirup (160/4,5)"
     ]
-   }
+   },
+   "sinonim": [
+    "symbicort",
+    "budesonide formoterol",
+    "ICS LABA",
+    "inhaler"
+   ]
   },
   {
    "id": "aminofilin",
@@ -2688,7 +3701,12 @@
     "anak": [
      "5 mg/kg IV bolus pelan"
     ]
-   }
+   },
+   "sinonim": [
+    "aminophylline",
+    "aminofilin",
+    "xantin"
+   ]
   },
   {
    "id": "teofilin",
@@ -2702,7 +3720,12 @@
      "2 x 150 mg",
      "2 x 300 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "theophylline",
+    "teofilin",
+    "xantin oral"
+   ]
   },
   {
    "id": "mgso4-asma",
@@ -2718,7 +3741,12 @@
     "anak": [
      "25–50 mg/kg IV dalam 20 menit"
     ]
-   }
+   },
+   "sinonim": [
+    "MgSO4 asma",
+    "magnesium sulfat asma",
+    "magnesium IV"
+   ]
   },
   {
    "id": "ambroksol",
@@ -2734,7 +3762,12 @@
     "anak": [
      "0,5 mg/kg/kali 3 x sehari"
     ]
-   }
+   },
+   "sinonim": [
+    "ambroxol",
+    "ambroksol",
+    "mukolitik"
+   ]
   },
   {
    "id": "nac",
@@ -2748,7 +3781,13 @@
      "3 x 200 mg",
      "1 x 600 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "acetylcysteine",
+    "NAC",
+    "N-asetilsistein",
+    "fluimucil"
+   ]
   },
   {
    "id": "dmp",
@@ -2761,7 +3800,13 @@
     "dewasa": [
      "3 x 15 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "dextromethorphan",
+    "DMP",
+    "dekstrometorfan",
+    "antitusif"
+   ]
   },
   {
    "id": "ggs",
@@ -2774,7 +3819,13 @@
     "dewasa": [
      "3 x 100 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "GG",
+    "guaifenesin",
+    "gliseril guaiakolat",
+    "ekspektoran"
+   ]
   },
   {
    "id": "omeprazol",
@@ -2793,7 +3844,13 @@
     "anak": [
      "1 mg/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "omeprazole",
+    "omeprazol",
+    "PPI",
+    "proton pump inhibitor"
+   ]
   },
   {
    "id": "lansoprazol",
@@ -2807,7 +3864,12 @@
      "1 x 30 mg",
      "2 x 30 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "lansoprazole",
+    "lansoprazol",
+    "PPI"
+   ]
   },
   {
    "id": "pantoprazol",
@@ -2822,7 +3884,12 @@
      "1 x 40 mg IV",
      "1 x 40 mg PO"
     ]
-   }
+   },
+   "sinonim": [
+    "pantoprazole",
+    "pantoprazol",
+    "PPI"
+   ]
   },
   {
    "id": "ranitidin",
@@ -2840,7 +3907,12 @@
     "anak": [
      "2–4 mg/kg/hari dibagi 2"
     ]
-   }
+   },
+   "sinonim": [
+    "ranitidine",
+    "ranitidin",
+    "H2 blocker"
+   ]
   },
   {
    "id": "antasida",
@@ -2857,7 +3929,13 @@
     "anak": [
      "0,5 mL/kg/kali"
     ]
-   }
+   },
+   "sinonim": [
+    "antasida",
+    "antacid",
+    "obat maag",
+    "magnesium hidroksida"
+   ]
   },
   {
    "id": "sukralfat",
@@ -2871,7 +3949,12 @@
      "4 x 1 g",
      "3 x 1 g"
     ]
-   }
+   },
+   "sinonim": [
+    "sucralfate",
+    "sukralfat",
+    "inpepsa"
+   ]
   },
   {
    "id": "metoklopramid",
@@ -2889,7 +3972,13 @@
     "anak": [
      "0,1 mg/kg/kali"
     ]
-   }
+   },
+   "sinonim": [
+    "metoclopramide",
+    "metoklopramid",
+    "primperan",
+    "antiemetik"
+   ]
   },
   {
    "id": "domperidon",
@@ -2905,7 +3994,13 @@
     "anak": [
      "0,25 mg/kg/kali 3 x sehari"
     ]
-   }
+   },
+   "sinonim": [
+    "domperidone",
+    "domperidon",
+    "motilium",
+    "antiemetik"
+   ]
   },
   {
    "id": "ondansetron",
@@ -2924,7 +4019,13 @@
     "anak": [
      "0,15 mg/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "ondansetron",
+    "zofran",
+    "antiemetik",
+    "anti muntah"
+   ]
   },
   {
    "id": "oralit",
@@ -2943,7 +4044,13 @@
      "100–200 mL tiap BAB cair (1–4 tahun)",
      "75 mL/kg dalam 3 jam (rencana B)"
     ]
-   }
+   },
+   "sinonim": [
+    "oralit",
+    "ORS",
+    "cairan rehidrasi oral",
+    "oral rehydration"
+   ]
   },
   {
    "id": "zinc",
@@ -2964,7 +4071,13 @@
      "10 mg selama 3 hari",
      "50 mg zinc sulfat"
     ]
-   }
+   },
+   "sinonim": [
+    "zinc",
+    "zink",
+    "seng",
+    "zinc sulfate"
+   ]
   },
   {
    "id": "loperamid",
@@ -2977,7 +4090,13 @@
     "dewasa": [
      "4 mg lalu 2 mg tiap BAB cair (maks 16 mg)"
     ]
-   }
+   },
+   "sinonim": [
+    "loperamide",
+    "loperamid",
+    "imodium",
+    "antidiare"
+   ]
   },
   {
    "id": "attapulgit",
@@ -2990,7 +4109,12 @@
     "dewasa": [
      "2 tablet tiap BAB cair"
     ]
-   }
+   },
+   "sinonim": [
+    "attapulgite",
+    "attapulgit",
+    "antidiare adsorben"
+   ]
   },
   {
    "id": "probiotik",
@@ -3003,7 +4127,12 @@
     "dewasa": [
      "1 x 1 sachet"
     ]
-   }
+   },
+   "sinonim": [
+    "probiotik",
+    "probiotic",
+    "lacto-B"
+   ]
   },
   {
    "id": "laktulosa",
@@ -3020,7 +4149,12 @@
     "anak": [
      "1 mL/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "lactulose",
+    "laktulosa",
+    "pencahar osmotik"
+   ]
   },
   {
    "id": "bisakodil",
@@ -3038,7 +4172,13 @@
     "anak": [
      "5 mg supositoria"
     ]
-   }
+   },
+   "sinonim": [
+    "bisacodyl",
+    "bisakodil",
+    "dulcolax",
+    "pencahar"
+   ]
   },
   {
    "id": "diosmin",
@@ -3054,7 +4194,13 @@
      "2 g 2x/hari",
      "500 mg 2x/hari, 3 hari"
     ]
-   }
+   },
+   "sinonim": [
+    "diosmin hesperidin",
+    "ardium",
+    "daflon",
+    "flavonoid"
+   ]
   },
   {
    "id": "supp-hemoroid",
@@ -3069,7 +4215,12 @@
      "2 g",
      "2 g diminum"
     ]
-   }
+   },
+   "sinonim": [
+    "supositoria hemoroid",
+    "ambeven",
+    "anti wasir supositoria"
+   ]
   },
   {
    "id": "psyllium",
@@ -3082,7 +4233,13 @@
     "dewasa": [
      "1–3 x 1 sachet"
     ]
-   }
+   },
+   "sinonim": [
+    "psyllium",
+    "ispaghula",
+    "serat",
+    "fiber supplement"
+   ]
   },
   {
    "id": "hiosin",
@@ -3100,7 +4257,13 @@
     "anak": [
      "0,3–0,6 mg/kg/kali"
     ]
-   }
+   },
+   "sinonim": [
+    "hyoscine butylbromide",
+    "hiosin",
+    "buscopan",
+    "antispasmodik"
+   ]
   },
   {
    "id": "ursodeoksikolat",
@@ -3117,7 +4280,13 @@
     "anak": [
      "10–15 mg/kg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "UDCA",
+    "ursodeoxycholic acid",
+    "asam ursodeoksikolat",
+    "urdafalk"
+   ]
   },
   {
    "id": "oktreotid",
@@ -3130,7 +4299,12 @@
     "dewasa": [
      "50 mcg IV bolus lalu 50 mcg/jam"
     ]
-   }
+   },
+   "sinonim": [
+    "octreotide",
+    "oktreotid",
+    "sandostatin"
+   ]
   },
   {
    "id": "ctm",
@@ -3146,7 +4320,13 @@
     "anak": [
      "0,35 mg/kg/hari dibagi 3–4"
     ]
-   }
+   },
+   "sinonim": [
+    "CTM",
+    "klorfeniramin",
+    "chlorpheniramine",
+    "antihistamin"
+   ]
   },
   {
    "id": "siproheptadin",
@@ -3159,7 +4339,12 @@
     "dewasa": [
      "3 x 2 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "cyproheptadine",
+    "siproheptadin",
+    "perangsang nafsu makan"
+   ]
   },
   {
    "id": "cetirizin",
@@ -3178,7 +4363,13 @@
      "1 x 10 mg",
      "3 x 10 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "cetirizine",
+    "cetirizin",
+    "antihistamin",
+    "zyrtec"
+   ]
   },
   {
    "id": "pseudoefedrin",
@@ -3192,7 +4383,12 @@
      "3 x 60 mg",
      "3 x 120 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "pseudoephedrine",
+    "pseudoefedrin",
+    "dekongestan oral"
+   ]
   },
   {
    "id": "triamsinolon-im",
@@ -3205,7 +4401,12 @@
     "dewasa": [
      "40 mg IM tiap bulan"
     ]
-   }
+   },
+   "sinonim": [
+    "triamcinolone",
+    "triamsinolon injeksi",
+    "kenacort"
+   ]
   },
   {
    "id": "loratadin",
@@ -3225,7 +4426,13 @@
      "Dewasa 1 x 10 mg",
      "3 x 2,5 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "loratadine",
+    "loratadin",
+    "claritin",
+    "antihistamin"
+   ]
   },
   {
    "id": "montelukast",
@@ -3239,7 +4446,12 @@
      "1 x 10 mg",
      "1 x 4 mg kunyah"
     ]
-   }
+   },
+   "sinonim": [
+    "montelukast",
+    "singulair",
+    "antileukotrien"
+   ]
   },
   {
    "id": "difenhidramin",
@@ -3259,7 +4471,13 @@
      "5 mg IM",
      "100 mg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "diphenhydramine",
+    "difenhidramin",
+    "benadryl",
+    "antihistamin"
+   ]
   },
   {
    "id": "deksametason",
@@ -3281,7 +4499,13 @@
      "0,15–0,6 mg/kg IV",
      "0,6 mg/kg PO dosis tunggal (croup)"
     ]
-   }
+   },
+   "sinonim": [
+    "dexamethasone",
+    "deksametason",
+    "dexa",
+    "kortikosteroid"
+   ]
   },
   {
    "id": "metilprednisolon",
@@ -3303,7 +4527,14 @@
      "500 mg IV",
      "5 mg oral"
     ]
-   }
+   },
+   "sinonim": [
+    "methylprednisolone",
+    "metilprednisolon",
+    "MP",
+    "medrol",
+    "kortikosteroid"
+   ]
   },
   {
    "id": "hidrokortison",
@@ -3320,7 +4551,12 @@
     "anak": [
      "4 mg/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "hydrocortisone",
+    "hidrokortison",
+    "kortikosteroid IV"
+   ]
   },
   {
    "id": "prednison",
@@ -3341,7 +4577,12 @@
      "Turunkan 2–4 mg/hari",
      "Turunkan 20 mg/minggu"
     ]
-   }
+   },
+   "sinonim": [
+    "prednisone",
+    "prednison",
+    "kortikosteroid oral"
+   ]
   },
   {
    "id": "diazepam",
@@ -3365,7 +4606,13 @@
      "20 mg rektal",
      "5 mg rektal tiap 8 jam rutin"
     ]
-   }
+   },
+   "sinonim": [
+    "diazepam",
+    "valium",
+    "benzodiazepin",
+    "stesolid"
+   ]
   },
   {
    "id": "midazolam",
@@ -3386,7 +4633,12 @@
      "0,2 mg/kg IM/bukal",
      "0,1–0,2 mg/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "midazolam",
+    "dormicum",
+    "benzodiazepin"
+   ]
   },
   {
    "id": "fenitoin",
@@ -3405,7 +4657,13 @@
      "20 mg/kg IV dalam 20 menit",
      "5–8 mg/kg/hari PO"
     ]
-   }
+   },
+   "sinonim": [
+    "phenytoin",
+    "fenitoin",
+    "dilantin",
+    "antikonvulsan"
+   ]
   },
   {
    "id": "fenobarbital",
@@ -3424,7 +4682,13 @@
      "20 mg/kg IV",
      "3–5 mg/kg/hari PO"
     ]
-   }
+   },
+   "sinonim": [
+    "phenobarbital",
+    "fenobarbital",
+    "luminal",
+    "antikonvulsan"
+   ]
   },
   {
    "id": "valproat",
@@ -3441,7 +4705,13 @@
     "anak": [
      "10–15 mg/kg/hari dibagi 2"
     ]
-   }
+   },
+   "sinonim": [
+    "valproic acid",
+    "asam valproat",
+    "depakene",
+    "antiepilepsi"
+   ]
   },
   {
    "id": "karbamazepin",
@@ -3458,7 +4728,12 @@
     "anak": [
      "10–20 mg/kg/hari dibagi 2"
     ]
-   }
+   },
+   "sinonim": [
+    "carbamazepine",
+    "karbamazepin",
+    "tegretol"
+   ]
   },
   {
    "id": "levetirasetam",
@@ -3476,7 +4751,12 @@
     "anak": [
      "10–20 mg/kg/kali 2 x sehari"
     ]
-   }
+   },
+   "sinonim": [
+    "levetiracetam",
+    "levetirasetam",
+    "keppra"
+   ]
   },
   {
    "id": "amitriptilin",
@@ -3490,7 +4770,12 @@
      "1 x 12,5 mg malam",
      "1 x 25 mg malam"
     ]
-   }
+   },
+   "sinonim": [
+    "amitriptyline",
+    "amitriptilin",
+    "TCA"
+   ]
   },
   {
    "id": "gabapentin",
@@ -3504,7 +4789,12 @@
      "1 x 300 mg malam",
      "3 x 300 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "gabapentin",
+    "neurontin",
+    "nyeri neuropatik"
+   ]
   },
   {
    "id": "flunarizin",
@@ -3518,7 +4808,12 @@
      "1 x 5 mg malam",
      "1 x 10 mg malam"
     ]
-   }
+   },
+   "sinonim": [
+    "flunarizine",
+    "flunarizin",
+    "sibelium"
+   ]
   },
   {
    "id": "ergotamin",
@@ -3531,7 +4826,13 @@
     "dewasa": [
      "1 tablet (1 mg/100 mg) saat serangan, maks 6 tablet/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "ergotamine",
+    "ergotamin kafein",
+    "cafergot",
+    "migren"
+   ]
   },
   {
    "id": "betahistin",
@@ -3545,7 +4846,13 @@
      "3 x 6 mg",
      "3 x 12 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "betahistine",
+    "betahistin",
+    "betaserc",
+    "vertigo"
+   ]
   },
   {
    "id": "piridostigmin",
@@ -3558,7 +4865,12 @@
     "dewasa": [
      "3 x 60 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "pyridostigmine",
+    "piridostigmin",
+    "mestinon"
+   ]
   },
   {
    "id": "haloperidol",
@@ -3574,7 +4886,12 @@
      "2 x 5 mg",
      "5 mg IM"
     ]
-   }
+   },
+   "sinonim": [
+    "haloperidol",
+    "haldol",
+    "antipsikotik"
+   ]
   },
   {
    "id": "risperidon",
@@ -3588,7 +4905,13 @@
      "2 x 1 mg",
      "2 x 2 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "risperidone",
+    "risperidon",
+    "risperdal",
+    "antipsikotik"
+   ]
   },
   {
    "id": "klorpromazin",
@@ -3603,7 +4926,13 @@
      "3 x 25 mg",
      "25–50 mg IM"
     ]
-   }
+   },
+   "sinonim": [
+    "chlorpromazine",
+    "klorpromazin",
+    "CPZ",
+    "antipsikotik"
+   ]
   },
   {
    "id": "fluoksetin",
@@ -3616,7 +4945,13 @@
     "dewasa": [
      "1 x 20 mg pagi"
     ]
-   }
+   },
+   "sinonim": [
+    "fluoxetine",
+    "fluoksetin",
+    "prozac",
+    "SSRI"
+   ]
   },
   {
    "id": "sertralin",
@@ -3629,7 +4964,13 @@
     "dewasa": [
      "1 x 50 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "sertraline",
+    "sertralin",
+    "zoloft",
+    "SSRI"
+   ]
   },
   {
    "id": "alprazolam",
@@ -3643,7 +4984,12 @@
      "1 x 0,25 mg",
      "2 x 0,5 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "alprazolam",
+    "xanax",
+    "benzodiazepin"
+   ]
   },
   {
    "id": "lorazepam",
@@ -3658,7 +5004,12 @@
      "1 x 1 mg",
      "2 mg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "lorazepam",
+    "ativan",
+    "benzodiazepin"
+   ]
   },
   {
    "id": "oksitosin",
@@ -3674,7 +5025,13 @@
      "20 IU dalam 500 mL drip 40 tpm",
      "10 IU dalam 500 mL drip mulai 8 tpm (induksi)"
     ]
-   }
+   },
+   "sinonim": [
+    "oxytocin",
+    "oksitosin",
+    "pitocin",
+    "uterotonika"
+   ]
   },
   {
    "id": "misoprostol",
@@ -3691,7 +5048,12 @@
      "800 mcg SL",
      "25 mcg pervaginam tiap 6 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "misoprostol",
+    "cytotec",
+    "prostaglandin"
+   ]
   },
   {
    "id": "metilergometrin",
@@ -3704,7 +5066,13 @@
     "dewasa": [
      "0,2 mg IM"
     ]
-   }
+   },
+   "sinonim": [
+    "methylergometrine",
+    "metilergometrin",
+    "methergin",
+    "uterotonika"
+   ]
   },
   {
    "id": "progesteron",
@@ -3718,7 +5086,13 @@
      "2 x 200 mg",
      "3 x 10 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "progesterone",
+    "progesteron",
+    "duphaston",
+    "penguat kandungan"
+   ]
   },
   {
    "id": "mgso4",
@@ -3737,7 +5111,13 @@
      "4 g IV bolus cepat",
      "40 g IV"
     ]
-   }
+   },
+   "sinonim": [
+    "MgSO4",
+    "magnesium sulfat",
+    "MgSO4 dosis awal",
+    "antikejang eklamsia"
+   ]
   },
   {
    "id": "mgso4-rumatan",
@@ -3752,7 +5132,12 @@
      "6 g/jam",
      "6 g (15 mL) dalam 500 mL RL"
     ]
-   }
+   },
+   "sinonim": [
+    "MgSO4 rumatan",
+    "magnesium sulfat maintenance",
+    "rumatan preeklamsia"
+   ]
   },
   {
    "id": "asamfolat",
@@ -3773,7 +5158,12 @@
      "5 mg hari pertama",
      "5 mcg hari pertama"
     ]
-   }
+   },
+   "sinonim": [
+    "folic acid",
+    "asam folat",
+    "folat"
+   ]
   },
   {
    "id": "ttd",
@@ -3790,7 +5180,13 @@
      "Besi 60 mg + folat 400 mg, 1x/hari",
      "Besi 180 mg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "TTD",
+    "tablet tambah darah",
+    "tablet Fe",
+    "zat besi hamil"
+   ]
   },
   {
    "id": "kalsium-hamil",
@@ -3804,7 +5200,12 @@
      "1 x 1 g",
      "1,5–2 g/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "kalsium hamil",
+    "suplemen kalsium",
+    "calcium supplement"
+   ]
   },
   {
    "id": "vita",
@@ -3822,7 +5223,12 @@
      "200.000 IU",
      "2.000.000 IU oral"
     ]
-   }
+   },
+   "sinonim": [
+    "vitamin A",
+    "retinol",
+    "kapsul vitamin A"
+   ]
   },
   {
    "id": "vitbkomp",
@@ -3836,7 +5242,12 @@
      "1 x 1 tablet",
      "3 x 1 tablet"
     ]
-   }
+   },
+   "sinonim": [
+    "vitamin B kompleks",
+    "B complex",
+    "neurobion"
+   ]
   },
   {
    "id": "tiamin",
@@ -3851,7 +5262,12 @@
      "100 mg IV",
      "1 x 100 mg PO"
     ]
-   }
+   },
+   "sinonim": [
+    "thiamine",
+    "tiamin",
+    "vitamin B1"
+   ]
   },
   {
    "id": "piridoksin",
@@ -3868,7 +5284,12 @@
     "anak": [
      "1 x 10 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "pyridoxine",
+    "piridoksin",
+    "vitamin B6"
+   ]
   },
   {
    "id": "vitb12",
@@ -3883,7 +5304,13 @@
      "1.000 mcg IM",
      "1 x 50 mcg PO"
     ]
-   }
+   },
+   "sinonim": [
+    "vitamin B12",
+    "sianokobalamin",
+    "cyanocobalamin",
+    "mecobalamin"
+   ]
   },
   {
    "id": "vitc",
@@ -3902,7 +5329,12 @@
      "60 mg",
      "2 g/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "vitamin C",
+    "asam askorbat",
+    "ascorbic acid"
+   ]
   },
   {
    "id": "besi-iv",
@@ -3916,7 +5348,13 @@
      "100 mg IV",
      "200 mg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "besi IV",
+    "iron sucrose",
+    "venofer",
+    "besi dekstran"
+   ]
   },
   {
    "id": "sf",
@@ -3937,7 +5375,13 @@
      "180 mg 3 x sehari",
      "60 mg/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "sulfas ferosus",
+    "SF",
+    "ferrous sulfate",
+    "tablet besi"
+   ]
   },
   {
    "id": "vitk",
@@ -3956,7 +5400,13 @@
      "1 mg IM (bayi baru lahir)",
      "2–3 mg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "vitamin K",
+    "fitomenadion",
+    "phytomenadione",
+    "vit K"
+   ]
   },
   {
    "id": "vitd",
@@ -3973,7 +5423,12 @@
     "anak": [
      "400 IU/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "vitamin D",
+    "kolekalsiferol",
+    "cholecalciferol"
+   ]
   },
   {
    "id": "kalsium-karbonat",
@@ -3986,7 +5441,12 @@
     "dewasa": [
      "3 x 500 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "calcium carbonate",
+    "kalsium karbonat",
+    "CaCO3"
+   ]
   },
   {
    "id": "ca-glukonas",
@@ -4003,7 +5463,12 @@
     "anak": [
      "0,5 mL/kg IV pelan"
     ]
-   }
+   },
+   "sinonim": [
+    "kalsium glukonas",
+    "calcium gluconate",
+    "Ca glukonas"
+   ]
   },
   {
    "id": "kcl",
@@ -4023,7 +5488,13 @@
     "anak": [
      "0,5–1 mEq/kg IV pelan"
     ]
-   }
+   },
+   "sinonim": [
+    "KCl",
+    "kalium klorida",
+    "potassium chloride",
+    "ksr"
+   ]
   },
   {
    "id": "glukosa-oral",
@@ -4037,7 +5508,13 @@
     "dewasa": [
      "50 mL"
     ]
-   }
+   },
+   "sinonim": [
+    "glukosa oral",
+    "air gula",
+    "glukosa 10%",
+    "gula oral"
+   ]
   },
   {
    "id": "resomal",
@@ -4051,7 +5528,11 @@
     "dewasa": [
      "5 mL/kg tiap 30 menit (2 jam pertama)"
     ]
-   }
+   },
+   "sinonim": [
+    "ReSoMal",
+    "cairan rehidrasi gizi buruk"
+   ]
   },
   {
    "id": "f75",
@@ -4068,7 +5549,13 @@
      "8 x 200 mL",
      "2 x 400 mL"
     ]
-   }
+   },
+   "sinonim": [
+    "F75",
+    "formula 75",
+    "susu F-75",
+    "stabilisasi gizi buruk"
+   ]
   },
   {
    "id": "f100",
@@ -4077,6 +5564,12 @@
    "rute": [
     "PO",
     "NGT"
+   ],
+   "sinonim": [
+    "F100",
+    "formula 100",
+    "susu F-100",
+    "rehabilitasi gizi buruk"
    ]
   },
   {
@@ -4086,6 +5579,11 @@
    "rute": [
     "PO",
     "NGT"
+   ],
+   "sinonim": [
+    "mineral mix",
+    "mineral mix gizi buruk",
+    "K Mg Zn"
    ]
   },
   {
@@ -4094,6 +5592,11 @@
    "nama": "Susu kental manis sebagai makanan utama",
    "rute": [
     "PO"
+   ],
+   "sinonim": [
+    "susu kental manis",
+    "SKM",
+    "susu manis"
    ]
   },
   {
@@ -4102,6 +5605,11 @@
    "nama": "Teh manis di botol",
    "rute": [
     "PO"
+   ],
+   "sinonim": [
+    "teh manis",
+    "teh botol",
+    "minuman manis"
    ]
   },
   {
@@ -4118,7 +5626,13 @@
     "anak": [
      "oles seluruh tubuh (> 2 bulan), diamkan 8 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "permethrin",
+    "permetrin",
+    "scabimite",
+    "obat skabies"
+   ]
   },
   {
    "id": "salep24",
@@ -4131,7 +5645,12 @@
     "dewasa": [
      "2 x oles 3 hari"
     ]
-   }
+   },
+   "sinonim": [
+    "salep 2-4",
+    "salep belerang",
+    "sulfur salisilat"
+   ]
   },
   {
    "id": "mikonazol",
@@ -4144,7 +5663,13 @@
     "dewasa": [
      "2 x oles 2–4 minggu"
     ]
-   }
+   },
+   "sinonim": [
+    "miconazole",
+    "mikonazol",
+    "daktarin",
+    "antijamur topikal"
+   ]
   },
   {
    "id": "klotrimazol-vag",
@@ -4159,7 +5684,12 @@
      "100 mg per vaginam 6 hari",
      "1 g oral"
     ]
-   }
+   },
+   "sinonim": [
+    "clotrimazole vaginal",
+    "klotrimazol ovula",
+    "canesten vaginal"
+   ]
   },
   {
    "id": "ketokonazol-top",
@@ -4173,7 +5703,12 @@
      "2 x oles",
      "sampo 2 x seminggu"
     ]
-   }
+   },
+   "sinonim": [
+    "ketoconazole krim",
+    "ketokonazol sampo",
+    "nizoral"
+   ]
   },
   {
    "id": "hidrokortison-top",
@@ -4186,7 +5721,12 @@
     "dewasa": [
      "2 x oles tipis"
     ]
-   }
+   },
+   "sinonim": [
+    "hidrokortison krim",
+    "hydrocortisone cream",
+    "steroid ringan"
+   ]
   },
   {
    "id": "betametason",
@@ -4199,7 +5739,12 @@
     "dewasa": [
      "2 x oles tipis"
     ]
-   }
+   },
+   "sinonim": [
+    "betamethasone",
+    "betametason krim",
+    "steroid topikal"
+   ]
   },
   {
    "id": "klobetasol",
@@ -4212,7 +5757,13 @@
     "dewasa": [
      "2 x oles tipis"
     ]
-   }
+   },
+   "sinonim": [
+    "clobetasol",
+    "klobetasol",
+    "dermovate",
+    "steroid poten"
+   ]
   },
   {
    "id": "mupirosin",
@@ -4225,7 +5776,12 @@
     "dewasa": [
      "3 x oles 5–10 hari"
     ]
-   }
+   },
+   "sinonim": [
+    "mupirocin",
+    "mupirosin",
+    "bactroban"
+   ]
   },
   {
    "id": "asiklovir-top",
@@ -4238,7 +5794,12 @@
     "dewasa": [
      "5 x oles"
     ]
-   }
+   },
+   "sinonim": [
+    "asiklovir krim",
+    "acyclovir cream",
+    "zovirax krim"
+   ]
   },
   {
    "id": "kalamin",
@@ -4251,7 +5812,12 @@
     "dewasa": [
      "2–3 x oles"
     ]
-   }
+   },
+   "sinonim": [
+    "calamine",
+    "kalamin",
+    "caladine"
+   ]
   },
   {
    "id": "capsaicin",
@@ -4266,7 +5832,12 @@
      "Krim 0,1% tiap jam",
      "Kapsul capsaicin per oral"
     ]
-   }
+   },
+   "sinonim": [
+    "capsaicin",
+    "kapsaisin",
+    "krim cabai"
+   ]
   },
   {
    "id": "silversulfadiazin",
@@ -4279,7 +5850,13 @@
     "dewasa": [
      "1–2 x oles pada luka bakar"
     ]
-   }
+   },
+   "sinonim": [
+    "silver sulfadiazine",
+    "SSD",
+    "burnazin",
+    "dermazin"
+   ]
   },
   {
    "id": "podofilin",
@@ -4292,7 +5869,12 @@
     "dewasa": [
      "oles lesi, cuci 4 jam kemudian, ulang tiap minggu"
     ]
-   }
+   },
+   "sinonim": [
+    "podophyllin",
+    "podofilin",
+    "kutil kelamin"
+   ]
   },
   {
    "id": "tca",
@@ -4305,7 +5887,12 @@
     "dewasa": [
      "oles lesi tiap minggu"
     ]
-   }
+   },
+   "sinonim": [
+    "TCA",
+    "asam trikloroasetat",
+    "trichloroacetic acid"
+   ]
   },
   {
    "id": "asamsalisilat",
@@ -4318,7 +5905,12 @@
     "dewasa": [
      "2 x oles"
     ]
-   }
+   },
+   "sinonim": [
+    "salicylic acid",
+    "asam salisilat",
+    "salep salisil"
+   ]
   },
   {
    "id": "lidokain-top",
@@ -4331,7 +5923,12 @@
     "dewasa": [
      "Oles 2–3 x sehari"
     ]
-   }
+   },
+   "sinonim": [
+    "lidocaine gel",
+    "lidokain topikal",
+    "xylocaine jelly"
+   ]
   },
   {
    "id": "kloramfenikol-mata",
@@ -4345,7 +5942,12 @@
      "4–6 x 1 tetes",
      "1 tetes tiap 2 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "kloramfenikol tetes mata",
+    "cendo fenicol",
+    "chloramphenicol eye drops"
+   ]
   },
   {
    "id": "levofloksasin-mata",
@@ -4359,7 +5961,12 @@
      "4 x 1 tetes",
      "1 tetes tiap 2 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "levofloxacin eye drops",
+    "levofloksasin tetes mata",
+    "cravit"
+   ]
   },
   {
    "id": "gentamisin-mata",
@@ -4373,7 +5980,12 @@
      "4 x 1 tetes",
      "3 x oles salep"
     ]
-   }
+   },
+   "sinonim": [
+    "gentamicin eye",
+    "gentamisin tetes mata",
+    "genoint"
+   ]
   },
   {
    "id": "timolol",
@@ -4388,7 +6000,13 @@
      "2% tiap jam",
      "0,5% 6 x 2 tetes"
     ]
-   }
+   },
+   "sinonim": [
+    "timolol",
+    "timol",
+    "tetes mata glaukoma",
+    "beta blocker topikal"
+   ]
   },
   {
    "id": "deksametason-mata",
@@ -4403,7 +6021,13 @@
      "1 tetes tiap jam",
      "1 tetes tiap 10 menit"
     ]
-   }
+   },
+   "sinonim": [
+    "dexamethasone eye drops",
+    "deksametason tetes mata",
+    "cendo xitrol",
+    "steroid mata"
+   ]
   },
   {
    "id": "tropikamid",
@@ -4416,7 +6040,13 @@
     "dewasa": [
      "1 tetes"
     ]
-   }
+   },
+   "sinonim": [
+    "tropicamide",
+    "tropikamid",
+    "midriatik",
+    "mydriatyl"
+   ]
   },
   {
    "id": "latanoprost",
@@ -4429,7 +6059,12 @@
     "dewasa": [
      "1 x 1 tetes malam"
     ]
-   }
+   },
+   "sinonim": [
+    "latanoprost",
+    "xalatan",
+    "prostaglandin analog"
+   ]
   },
   {
    "id": "nafazolin",
@@ -4442,7 +6077,13 @@
     "dewasa": [
      "3 x 1 tetes"
     ]
-   }
+   },
+   "sinonim": [
+    "naphazoline",
+    "nafazolin",
+    "visine",
+    "vasokonstriktor mata"
+   ]
   },
   {
    "id": "pilokarpin",
@@ -4459,7 +6100,13 @@
      "4% 1 x sehari",
      "2% 1 tetes saja"
     ]
-   }
+   },
+   "sinonim": [
+    "pilocarpine",
+    "pilokarpin",
+    "miotik",
+    "cendo carpine"
+   ]
   },
   {
    "id": "asetazolamid",
@@ -4477,7 +6124,13 @@
      "125 mg IV dosis tunggal",
      "2 g IV"
     ]
-   }
+   },
+   "sinonim": [
+    "acetazolamide",
+    "asetazolamid",
+    "diamox",
+    "CAI"
+   ]
   },
   {
    "id": "airmata",
@@ -4490,7 +6143,13 @@
     "dewasa": [
      "4–6 x 1 tetes"
     ]
-   }
+   },
+   "sinonim": [
+    "air mata buatan",
+    "artificial tears",
+    "lubrikan mata",
+    "cendo lyteers"
+   ]
   },
   {
    "id": "ofloksasin-mata",
@@ -4504,7 +6163,12 @@
      "4 x 1 tetes 10 hari",
      "1 tetes tiap 2 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "ofloxacin eye drops",
+    "ofloksasin tetes mata",
+    "floxa"
+   ]
   },
   {
    "id": "kloramfenikol-salep",
@@ -4518,7 +6182,11 @@
      "1 x oles malam",
      "3 x oles"
     ]
-   }
+   },
+   "sinonim": [
+    "kloramfenikol salep mata",
+    "chloramphenicol ointment"
+   ]
   },
   {
    "id": "asiklovir-mata",
@@ -4531,7 +6199,11 @@
     "dewasa": [
      "5x/hari 10 hari"
     ]
-   }
+   },
+   "sinonim": [
+    "acyclovir eye ointment",
+    "asiklovir salep mata"
+   ]
   },
   {
    "id": "ofloksasin-telinga",
@@ -4545,7 +6217,12 @@
      "2 x 5 tetes",
      "2 x 10 tetes"
     ]
-   }
+   },
+   "sinonim": [
+    "ofloxacin ear drops",
+    "ofloksasin tetes telinga",
+    "tarivid otic"
+   ]
   },
   {
    "id": "karbogliserin",
@@ -4558,7 +6235,12 @@
     "dewasa": [
      "3 x 3–5 tetes 3 hari"
     ]
-   }
+   },
+   "sinonim": [
+    "karbogliserin",
+    "carbolglycerin",
+    "tetes telinga serumen"
+   ]
   },
   {
    "id": "h2o2",
@@ -4571,7 +6253,13 @@
     "dewasa": [
      "3 x 5 tetes"
     ]
-   }
+   },
+   "sinonim": [
+    "H2O2",
+    "hidrogen peroksida",
+    "perhidrol",
+    "tetes telinga"
+   ]
   },
   {
    "id": "dekongestan",
@@ -4589,7 +6277,13 @@
      "Dewasa 2 x 2 puff",
      "1 puff tiap 2 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "oksimetazolin",
+    "oxymetazoline",
+    "afrin",
+    "dekongestan semprot"
+   ]
   },
   {
    "id": "mometason-nasal",
@@ -4606,7 +6300,12 @@
      "1 x 2 puff",
      "2 puff tiap 2 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "mometasone nasal",
+    "nasonex",
+    "steroid semprot hidung"
+   ]
   },
   {
    "id": "flutikason-nasal",
@@ -4623,7 +6322,12 @@
      "1 x 1 puff",
      "Dewasa 1 x 2 puff"
     ]
-   }
+   },
+   "sinonim": [
+    "fluticasone furoate",
+    "avamys",
+    "steroid hidung"
+   ]
   },
   {
    "id": "nacl-nasal",
@@ -4636,7 +6340,13 @@
     "dewasa": [
      "3 x 2 semprot"
     ]
-   }
+   },
+   "sinonim": [
+    "cuci hidung",
+    "irigasi hidung",
+    "nasal saline",
+    "NaCl semprot"
+   ]
   },
   {
    "id": "nalokson",
@@ -4654,7 +6364,13 @@
     "anak": [
      "0,1 mg/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "naloxone",
+    "nalokson",
+    "antidot opioid",
+    "narcan"
+   ]
   },
   {
    "id": "flumazenil",
@@ -4667,7 +6383,12 @@
     "dewasa": [
      "0,2 mg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "flumazenil",
+    "anexate",
+    "antidot benzodiazepin"
+   ]
   },
   {
    "id": "pralidoksim",
@@ -4683,7 +6404,13 @@
     "anak": [
      "25–50 mg/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "pralidoxime",
+    "pralidoksim",
+    "PAM",
+    "antidot organofosfat"
+   ]
   },
   {
    "id": "nac-iv",
@@ -4696,7 +6423,13 @@
     "dewasa": [
      "150 mg/kg IV dalam 1 jam, lalu 50 mg/kg 4 jam, lalu 100 mg/kg 16 jam"
     ]
-   }
+   },
+   "sinonim": [
+    "NAC IV",
+    "asetilsistein IV",
+    "antidot parasetamol",
+    "acetylcysteine"
+   ]
   },
   {
    "id": "karbonaktif",
@@ -4712,7 +6445,13 @@
     "anak": [
      "1 g/kg PO"
     ]
-   }
+   },
+   "sinonim": [
+    "arang aktif",
+    "karbon aktif",
+    "activated charcoal",
+    "norit"
+   ]
   },
   {
    "id": "traneksamat",
@@ -4730,7 +6469,13 @@
     "anak": [
      "15 mg/kg IV"
     ]
-   }
+   },
+   "sinonim": [
+    "asam traneksamat",
+    "tranexamic acid",
+    "TXA",
+    "kalnex"
+   ]
   },
   {
    "id": "tt",
@@ -4749,7 +6494,13 @@
     "anak": [
      "0,5 mL IM (DT/Td sesuai usia)"
     ]
-   }
+   },
+   "sinonim": [
+    "TT",
+    "Td",
+    "tetanus toksoid",
+    "vaksin tetanus"
+   ]
   },
   {
    "id": "bcg",
@@ -4763,7 +6514,12 @@
      "0,05 mL intrakutan",
      "0,1 mL intrakutan"
     ]
-   }
+   },
+   "sinonim": [
+    "BCG",
+    "vaksin BCG",
+    "vaksin TB"
+   ]
   },
   {
    "id": "hti",
@@ -4782,7 +6538,13 @@
     "anak": [
      "250 IU IM"
     ]
-   }
+   },
+   "sinonim": [
+    "HTIG",
+    "ATS",
+    "antitetanus serum",
+    "imunoglobulin tetanus"
+   ]
   },
   {
    "id": "sabu",
@@ -4798,7 +6560,13 @@
     "anak": [
      "2 vial (dosis sama dengan dewasa)"
     ]
-   }
+   },
+   "sinonim": [
+    "SABU",
+    "antibisa ular",
+    "antivenom",
+    "serum anti bisa"
+   ]
   },
   {
    "id": "var",
@@ -4814,7 +6582,12 @@
     "anak": [
      "0,5 mL IM hari 0 (2 dosis), 7, 21"
     ]
-   }
+   },
+   "sinonim": [
+    "VAR",
+    "vaksin rabies",
+    "rabies vaccine"
+   ]
   },
   {
    "id": "sar",
@@ -4830,7 +6603,13 @@
     "anak": [
      "40 IU/kg infiltrasi"
     ]
-   }
+   },
+   "sinonim": [
+    "SAR",
+    "serum antirabies",
+    "rabies immunoglobulin",
+    "RIG"
+   ]
   },
   {
    "id": "alopurinol",
@@ -4845,7 +6624,12 @@
      "1 x 300 mg",
      "1 x 900 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "allopurinol",
+    "alopurinol",
+    "zyloric"
+   ]
   },
   {
    "id": "tamsulosin",
@@ -4860,7 +6644,12 @@
      "0,4 g 1x/hari",
      "0,4 mg 3x/hari"
     ]
-   }
+   },
+   "sinonim": [
+    "tamsulosin",
+    "harnal",
+    "alfa blocker"
+   ]
   },
   {
    "id": "finasterid",
@@ -4873,7 +6662,12 @@
     "dewasa": [
      "1 x 5 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "finasteride",
+    "finasterid",
+    "proscar"
+   ]
   },
   {
    "id": "glukosamin",
@@ -4886,7 +6680,12 @@
     "dewasa": [
      "1 x 1.500 mg"
     ]
-   }
+   },
+   "sinonim": [
+    "glucosamine",
+    "glukosamin kondroitin",
+    "suplemen sendi"
+   ]
   },
   {
    "id": "kolkisin",
@@ -4900,589 +6699,1247 @@
      "2 x 0,5 mg",
      "1,2 mg lalu 0,6 mg 1 jam kemudian"
     ]
-   }
+   },
+   "sinonim": [
+    "colchicine",
+    "kolkisin",
+    "colchicin",
+    "gout akut"
+   ]
   }
  ],
  "prosedur": [
   {
    "id": "pr-nebulisasi",
    "grup": "Prosedur",
-   "nama": "Nebulisasi"
+   "nama": "Nebulisasi",
+   "sinonim": [
+    "nebu",
+    "uap",
+    "inhalasi",
+    "nebulizer"
+   ]
   },
   {
    "id": "pr-wsd",
    "grup": "Prosedur",
-   "nama": "Pemasangan WSD"
+   "nama": "Pemasangan WSD",
+   "sinonim": [
+    "WSD",
+    "chest tube",
+    "selang dada",
+    "water sealed drainage",
+    "drainase toraks"
+   ]
   },
   {
    "id": "pr-torakosentesis",
    "grup": "Prosedur",
-   "nama": "Torakosentesis"
+   "nama": "Torakosentesis",
+   "sinonim": [
+    "pungsi pleura",
+    "thoracentesis",
+    "aspirasi cairan pleura"
+   ]
   },
   {
    "id": "pr-parasentesis",
    "grup": "Prosedur",
-   "nama": "Parasentesis"
+   "nama": "Parasentesis",
+   "sinonim": [
+    "pungsi asites",
+    "paracentesis",
+    "tap asites"
+   ]
   },
   {
    "id": "pr-perikardiosentesis",
    "grup": "Prosedur",
-   "nama": "Perikardiosentesis"
+   "nama": "Perikardiosentesis",
+   "sinonim": [
+    "pericardiocentesis",
+    "pungsi perikard",
+    "aspirasi perikard"
+   ]
   },
   {
    "id": "pr-jahit",
    "grup": "Prosedur",
-   "nama": "Jahit luka (hecting)"
+   "nama": "Jahit luka (hecting)",
+   "sinonim": [
+    "hecting",
+    "heacting",
+    "jahit",
+    "suturing",
+    "hekting"
+   ]
   },
   {
    "id": "pr-debridemen",
    "grup": "Prosedur",
-   "nama": "Debridemen luka"
+   "nama": "Debridemen luka",
+   "sinonim": [
+    "debridement",
+    "bersihkan jaringan nekrotik",
+    "nekrotomi"
+   ]
   },
   {
    "id": "pr-insisi",
    "grup": "Prosedur",
-   "nama": "Insisi dan drainase abses"
+   "nama": "Insisi dan drainase abses",
+   "sinonim": [
+    "insisi drainase",
+    "I&D",
+    "incision drainage",
+    "buka abses"
+   ]
   },
   {
    "id": "pr-ekstraksikuku",
    "grup": "Prosedur",
-   "nama": "Ekstraksi kuku"
+   "nama": "Ekstraksi kuku",
+   "sinonim": [
+    "cabut kuku",
+    "ekstraksi kuku",
+    "nail extraction",
+    "kuku cantengan"
+   ]
   },
   {
    "id": "pr-bendaasing",
    "grup": "Prosedur",
-   "nama": "Ekstraksi benda asing (mata/telinga/hidung)"
+   "nama": "Ekstraksi benda asing (mata/telinga/hidung)",
+   "sinonim": [
+    "ambil benda asing",
+    "foreign body removal",
+    "corpus alienum"
+   ]
   },
   {
    "id": "pr-irigasimata",
    "grup": "Prosedur",
-   "nama": "Irigasi mata"
+   "nama": "Irigasi mata",
+   "sinonim": [
+    "bilas mata",
+    "irigasi mata",
+    "eye irrigation",
+    "cuci mata"
+   ]
   },
   {
    "id": "pr-tampon",
    "grup": "Prosedur",
-   "nama": "Tampon hidung anterior"
+   "nama": "Tampon hidung anterior",
+   "sinonim": [
+    "tampon anterior",
+    "tampon hidung",
+    "nasal packing"
+   ]
   },
   {
    "id": "pr-tampon-post",
    "grup": "Prosedur",
-   "nama": "Tampon posterior (Bellocq)"
+   "nama": "Tampon posterior (Bellocq)",
+   "sinonim": [
+    "tampon bellocq",
+    "posterior packing",
+    "tampon belakang"
+   ]
   },
   {
    "id": "pr-epistaksis",
    "grup": "Prosedur",
-   "nama": "Duduk condong ke depan, tekan cuping hidung 10 menit"
+   "nama": "Duduk condong ke depan, tekan cuping hidung 10 menit",
+   "sinonim": [
+    "tekan hidung",
+    "pencet cuping hidung",
+    "condong ke depan",
+    "mimisan"
+   ]
   },
   {
    "id": "pr-biopsi",
    "grup": "Prosedur",
-   "nama": "Biopsi jaringan di tempat"
+   "nama": "Biopsi jaringan di tempat",
+   "sinonim": [
+    "biopsi",
+    "biopsy",
+    "ambil jaringan"
+   ]
   },
   {
    "id": "pr-rbl",
    "grup": "Prosedur",
-   "nama": "Ligasi pita karet (rubber band ligation)"
+   "nama": "Ligasi pita karet (rubber band ligation)",
+   "sinonim": [
+    "RBL",
+    "rubber band ligation",
+    "ligasi hemoroid",
+    "ligasi pita"
+   ]
   },
   {
    "id": "pr-bidai",
    "grup": "Prosedur",
-   "nama": "Pasang bidai/imobilisasi fraktur"
+   "nama": "Pasang bidai/imobilisasi fraktur",
+   "sinonim": [
+    "bidai",
+    "spalk",
+    "splint",
+    "imobilisasi"
+   ]
   },
   {
    "id": "pr-reposisi",
    "grup": "Prosedur",
-   "nama": "Reposisi dislokasi"
+   "nama": "Reposisi dislokasi",
+   "sinonim": [
+    "reposisi",
+    "reduksi dislokasi",
+    "reduction"
+   ]
   },
   {
    "id": "pr-rawatluka",
    "grup": "Prosedur",
-   "nama": "Rawat luka dan cuci luka"
+   "nama": "Rawat luka dan cuci luka",
+   "sinonim": [
+    "rawat luka",
+    "wound care",
+    "ganti verban",
+    "cuci luka"
+   ]
   },
   {
    "id": "pr-kompres",
    "grup": "Prosedur",
-   "nama": "Kompres (hangat/dingin)"
+   "nama": "Kompres (hangat/dingin)",
+   "sinonim": [
+    "kompres",
+    "compress",
+    "kompres dingin",
+    "kompres hangat"
+   ]
   },
   {
    "id": "pr-cuciluka-rabies",
    "grup": "Prosedur",
-   "nama": "Cuci luka dengan sabun di air mengalir 15 menit"
+   "nama": "Cuci luka dengan sabun di air mengalir 15 menit",
+   "sinonim": [
+    "cuci luka gigitan",
+    "cuci sabun",
+    "wound washing",
+    "luka gigitan anjing"
+   ]
   },
   {
    "id": "pr-dinginkan",
    "grup": "Prosedur",
-   "nama": "Dinginkan luka bakar dengan air mengalir suhu ruang 20 menit"
+   "nama": "Dinginkan luka bakar dengan air mengalir suhu ruang 20 menit",
+   "sinonim": [
+    "dinginkan luka bakar",
+    "air mengalir",
+    "cooling burn",
+    "siram air"
+   ]
   },
   {
    "id": "pr-balut-lb",
    "grup": "Prosedur",
-   "nama": "Tutup luka bakar dengan tulle/kasa lembap atau foam dressing"
+   "nama": "Tutup luka bakar dengan tulle/kasa lembap atau foam dressing",
+   "sinonim": [
+    "balut luka bakar",
+    "tulle",
+    "dressing luka bakar",
+    "foam dressing"
+   ]
   },
   {
    "id": "pr-eskarotomi",
    "grup": "Prosedur",
-   "nama": "Eskarotomi"
+   "nama": "Eskarotomi",
+   "sinonim": [
+    "escharotomy",
+    "eskarotomi",
+    "insisi eskar"
+   ]
   },
   {
    "id": "pr-persalinan",
    "grup": "Prosedur",
-   "nama": "Pertolongan persalinan normal (APN)"
+   "nama": "Pertolongan persalinan normal (APN)",
+   "sinonim": [
+    "APN",
+    "pertolongan persalinan",
+    "partus normal",
+    "delivery"
+   ]
   },
   {
    "id": "pr-mak3",
    "grup": "Prosedur",
-   "nama": "Manajemen aktif kala III"
+   "nama": "Manajemen aktif kala III",
+   "sinonim": [
+    "MAK III",
+    "manajemen aktif kala tiga",
+    "AMTSL",
+    "kala III"
+   ]
   },
   {
    "id": "pr-kbi",
    "grup": "Prosedur",
-   "nama": "Kompresi bimanual interna"
+   "nama": "Kompresi bimanual interna",
+   "sinonim": [
+    "KBI",
+    "kompresi bimanual",
+    "bimanual compression"
+   ]
   },
   {
    "id": "pr-manualplasenta",
    "grup": "Prosedur",
-   "nama": "Manual plasenta"
+   "nama": "Manual plasenta",
+   "sinonim": [
+    "manual plasenta",
+    "manual removal placenta",
+    "lepas plasenta"
+   ]
   },
   {
    "id": "pr-terminasi",
    "grup": "Prosedur",
-   "nama": "Terminasi kehamilan (induksi)"
+   "nama": "Terminasi kehamilan (induksi)",
+   "sinonim": [
+    "induksi persalinan",
+    "terminasi kehamilan",
+    "induction of labor"
+   ]
   },
   {
    "id": "pr-akdr",
    "grup": "Prosedur",
-   "nama": "Pemasangan AKDR"
+   "nama": "Pemasangan AKDR",
+   "sinonim": [
+    "AKDR",
+    "IUD",
+    "spiral",
+    "pasang KB spiral"
+   ]
   },
   {
    "id": "pr-kuret",
    "grup": "Prosedur",
-   "nama": "Kuretase/aspirasi vakum manual (AVM)"
+   "nama": "Kuretase/aspirasi vakum manual (AVM)",
+   "sinonim": [
+    "kuret",
+    "AVM",
+    "MVA",
+    "kuretase"
+   ]
   },
   {
    "id": "pr-imunoterapi",
    "grup": "Prosedur",
-   "nama": "Imunoterapi alergen subkutan"
+   "nama": "Imunoterapi alergen subkutan",
+   "sinonim": [
+    "imunoterapi",
+    "desensitisasi",
+    "allergen immunotherapy",
+    "SCIT"
+   ]
   },
   {
    "id": "pr-injeksi-ia",
    "grup": "Prosedur",
-   "nama": "Injeksi kortikosteroid intraartikular"
+   "nama": "Injeksi kortikosteroid intraartikular",
+   "sinonim": [
+    "injeksi intraartikular",
+    "suntik sendi",
+    "intra-articular injection"
+   ]
   },
   {
    "id": "nf-gizi",
    "grup": "Nonfarmakologis",
-   "nama": "Terapi gizi medis (diet sesuai kebutuhan kalori)"
+   "nama": "Terapi gizi medis (diet sesuai kebutuhan kalori)",
+   "sinonim": [
+    "diet",
+    "terapi gizi medis",
+    "TGM",
+    "medical nutrition therapy"
+   ]
   },
   {
    "id": "nf-rendahgaram",
    "grup": "Nonfarmakologis",
-   "nama": "Diet rendah garam"
+   "nama": "Diet rendah garam",
+   "sinonim": [
+    "diet rendah garam",
+    "low salt",
+    "DASH",
+    "kurangi garam"
+   ]
   },
   {
    "id": "nf-tkp",
    "grup": "Nonfarmakologis",
-   "nama": "Diet tinggi kalori tinggi protein"
+   "nama": "Diet tinggi kalori tinggi protein",
+   "sinonim": [
+    "TKTP",
+    "tinggi kalori tinggi protein",
+    "high calorie high protein"
+   ]
   },
   {
    "id": "nf-aktivitas",
    "grup": "Nonfarmakologis",
-   "nama": "Program aktivitas fisik terstruktur"
+   "nama": "Program aktivitas fisik terstruktur",
+   "sinonim": [
+    "olahraga",
+    "latihan fisik",
+    "exercise",
+    "aktivitas fisik"
+   ]
   },
   {
    "id": "nf-tirah",
    "grup": "Nonfarmakologis",
-   "nama": "Tirah baring"
+   "nama": "Tirah baring",
+   "sinonim": [
+    "bed rest",
+    "tirah baring",
+    "istirahat total"
+   ]
   },
   {
    "id": "nf-rokok",
    "grup": "Nonfarmakologis",
-   "nama": "Konseling berhenti merokok"
+   "nama": "Konseling berhenti merokok",
+   "sinonim": [
+    "berhenti merokok",
+    "smoking cessation",
+    "stop rokok",
+    "konseling rokok"
+   ]
   },
   {
    "id": "nf-fisioterapi",
    "grup": "Nonfarmakologis",
-   "nama": "Fisioterapi dada"
+   "nama": "Fisioterapi dada",
+   "sinonim": [
+    "fisioterapi dada",
+    "chest physiotherapy",
+    "clapping",
+    "postural drainage"
+   ]
   },
   {
    "id": "nf-elevasi",
    "grup": "Nonfarmakologis",
-   "nama": "Elevasi tungkai"
+   "nama": "Elevasi tungkai",
+   "sinonim": [
+    "angkat kaki",
+    "elevasi kaki",
+    "leg elevation",
+    "tinggikan tungkai"
+   ]
   },
   {
    "id": "nf-hidrasi",
    "grup": "Nonfarmakologis",
-   "nama": "Minum air putih cukup"
+   "nama": "Minum air putih cukup",
+   "sinonim": [
+    "banyak minum",
+    "hidrasi",
+    "minum air",
+    "cukup cairan"
+   ]
   },
   {
    "id": "nf-postur",
    "grup": "Nonfarmakologis",
-   "nama": "Perbaiki postur, hindari mengangkat beban berat"
+   "nama": "Perbaiki postur, hindari mengangkat beban berat",
+   "sinonim": [
+    "postur",
+    "ergonomi",
+    "jangan angkat berat",
+    "posture"
+   ]
   },
   {
    "id": "nf-turunbb",
    "grup": "Nonfarmakologis",
-   "nama": "Program penurunan berat badan"
+   "nama": "Program penurunan berat badan",
+   "sinonim": [
+    "turunkan berat badan",
+    "diet turun BB",
+    "weight loss"
+   ]
   },
   {
    "id": "nf-latihan",
    "grup": "Nonfarmakologis",
-   "nama": "Latihan low-impact dan penguatan otot"
+   "nama": "Latihan low-impact dan penguatan otot",
+   "sinonim": [
+    "latihan penguatan",
+    "low impact exercise",
+    "strengthening",
+    "berenang"
+   ]
   },
   {
    "id": "nf-alatbantu",
    "grup": "Nonfarmakologis",
-   "nama": "Alat bantu jalan dan pelindung sendi"
+   "nama": "Alat bantu jalan dan pelindung sendi",
+   "sinonim": [
+    "tongkat",
+    "walker",
+    "alat bantu jalan",
+    "knee brace"
+   ]
   },
   {
    "id": "nf-urut",
    "grup": "Nonfarmakologis",
-   "nama": "Pijat/urut keras di area nyeri"
+   "nama": "Pijat/urut keras di area nyeri",
+   "sinonim": [
+    "pijat",
+    "urut",
+    "massage",
+    "tukang urut"
+   ]
   },
   {
    "id": "nf-torniket",
    "grup": "Nonfarmakologis",
-   "nama": "Rotating tourniquet di keempat tungkai"
+   "nama": "Rotating tourniquet di keempat tungkai",
+   "sinonim": [
+    "rotating tourniquet",
+    "torniket bergantian",
+    "tourniquet"
+   ]
   },
   {
    "id": "nf-douching",
    "grup": "Nonfarmakologis",
-   "nama": "Bilas vagina dengan antiseptik atau sabun sirih"
+   "nama": "Bilas vagina dengan antiseptik atau sabun sirih",
+   "sinonim": [
+    "douching",
+    "bilas vagina",
+    "sabun sirih",
+    "cebok antiseptik"
+   ]
   },
   {
    "id": "nf-tengadah",
    "grup": "Nonfarmakologis",
-   "nama": "Kepala ditengadahkan dan berbaring telentang"
+   "nama": "Kepala ditengadahkan dan berbaring telentang",
+   "sinonim": [
+    "kepala tengadah",
+    "mendongak",
+    "tilt kepala ke belakang"
+   ]
   },
   {
    "id": "nf-kompres-alkohol",
    "grup": "Nonfarmakologis",
-   "nama": "Kompres alkohol seluruh badan"
+   "nama": "Kompres alkohol seluruh badan",
+   "sinonim": [
+    "kompres alkohol",
+    "alcohol sponge",
+    "seka alkohol"
+   ]
   },
   {
    "id": "nf-balur",
    "grup": "Nonfarmakologis",
-   "nama": "Balur bawang merah dan minyak di dada"
+   "nama": "Balur bawang merah dan minyak di dada",
+   "sinonim": [
+    "balur bawang",
+    "minyak bawang",
+    "olesi dada"
+   ]
   },
   {
    "id": "nf-muntah",
    "grup": "Nonfarmakologis",
-   "nama": "Rangsang muntah dengan jari"
+   "nama": "Rangsang muntah dengan jari",
+   "sinonim": [
+    "rangsang muntah",
+    "induksi muntah",
+    "korek tenggorokan"
+   ]
   },
   {
    "id": "nf-restrain",
    "grup": "Nonfarmakologis",
-   "nama": "Restrain fisik ketat dan sumpal mulut"
+   "nama": "Restrain fisik ketat dan sumpal mulut",
+   "sinonim": [
+    "ikat pasien",
+    "restrain",
+    "sumpal mulut",
+    "fiksasi fisik"
+   ]
   },
   {
    "id": "nf-ruang-gelap",
    "grup": "Nonfarmakologis",
-   "nama": "Tempatkan pasien di ruang gelap"
+   "nama": "Tempatkan pasien di ruang gelap",
+   "sinonim": [
+    "ruang gelap",
+    "kamar gelap",
+    "dark room",
+    "kurangi rangsang"
+   ]
   },
   {
    "id": "nf-apd",
    "grup": "Nonfarmakologis",
-   "nama": "Wajibkan APD (kacamata pelindung) saat bekerja"
+   "nama": "Wajibkan APD (kacamata pelindung) saat bekerja",
+   "sinonim": [
+    "APD",
+    "kacamata pelindung",
+    "safety goggles",
+    "alat pelindung diri"
+   ]
   },
   {
    "id": "nf-sirih-mata",
    "grup": "Nonfarmakologis",
-   "nama": "Bilas mata dengan air rebusan daun sirih"
+   "nama": "Bilas mata dengan air rebusan daun sirih",
+   "sinonim": [
+    "daun sirih",
+    "air sirih mata",
+    "bilas sirih"
+   ]
   },
   {
    "id": "nf-kuku",
    "grup": "Nonfarmakologis",
-   "nama": "Potong kuku pendek, hindari menggaruk, pakai pelembap"
+   "nama": "Potong kuku pendek, hindari menggaruk, pakai pelembap",
+   "sinonim": [
+    "potong kuku",
+    "jangan garuk",
+    "pelembap",
+    "emolien"
+   ]
   },
   {
    "id": "nf-kompres-hangat",
    "grup": "Nonfarmakologis",
-   "nama": "Kompres hangat segera"
+   "nama": "Kompres hangat segera",
+   "sinonim": [
+    "kompres hangat",
+    "warm compress",
+    "handuk hangat"
+   ]
   },
   {
    "id": "nf-probe",
    "grup": "Nonfarmakologis",
-   "nama": "Eksplorasi luka tembak dengan jari atau klem"
+   "nama": "Eksplorasi luka tembak dengan jari atau klem",
+   "sinonim": [
+    "eksplorasi luka tembak",
+    "probe luka",
+    "colok luka"
+   ]
   },
   {
    "id": "nf-kopi",
    "grup": "Nonfarmakologis",
-   "nama": "Taburkan bubuk kopi pada luka"
+   "nama": "Taburkan bubuk kopi pada luka",
+   "sinonim": [
+    "bubuk kopi",
+    "kopi di luka",
+    "taburi kopi"
+   ]
   },
   {
    "id": "nf-es",
    "grup": "Nonfarmakologis",
-   "nama": "Tempel es batu langsung di luka"
+   "nama": "Tempel es batu langsung di luka",
+   "sinonim": [
+    "es batu",
+    "kompres es",
+    "tempel es",
+    "ice"
+   ]
   },
   {
    "id": "nf-oles-pasta",
    "grup": "Nonfarmakologis",
-   "nama": "Oles pasta gigi, mentega, atau kecap pada luka"
+   "nama": "Oles pasta gigi, mentega, atau kecap pada luka",
+   "sinonim": [
+    "pasta gigi",
+    "odol",
+    "mentega",
+    "kecap luka bakar"
+   ]
   },
   {
    "id": "nf-pecah-bula",
    "grup": "Nonfarmakologis",
-   "nama": "Pecahkan dan kupas semua bula"
+   "nama": "Pecahkan dan kupas semua bula",
+   "sinonim": [
+    "pecahkan bula",
+    "kupas lepuh",
+    "pecah lepuh",
+    "buka bula"
+   ]
   },
   {
    "id": "nf-stop-steroid",
    "grup": "Nonfarmakologis",
-   "nama": "Hentikan steroid oral mendadak"
+   "nama": "Hentikan steroid oral mendadak",
+   "sinonim": [
+    "stop steroid mendadak",
+    "hentikan steroid",
+    "abrupt steroid withdrawal"
+   ]
   },
   {
    "id": "nf-lanjut-steroid",
    "grup": "Nonfarmakologis",
-   "nama": "Lanjutkan steroid warung tanpa tapering"
+   "nama": "Lanjutkan steroid warung tanpa tapering",
+   "sinonim": [
+    "steroid warung",
+    "lanjut steroid",
+    "jamu steroid"
+   ]
   },
   {
    "id": "nf-sendok",
    "grup": "Nonfarmakologis",
-   "nama": "Masukkan sendok atau jari ke mulut saat kejang"
+   "nama": "Masukkan sendok atau jari ke mulut saat kejang",
+   "sinonim": [
+    "sendok di mulut",
+    "ganjal mulut",
+    "jari di mulut saat kejang"
+   ]
   },
   {
    "id": "nf-rendam",
    "grup": "Nonfarmakologis",
-   "nama": "Rendam duduk air hangat"
+   "nama": "Rendam duduk air hangat",
+   "sinonim": [
+    "sitz bath",
+    "rendam duduk",
+    "berendam air hangat"
+   ]
   },
   {
    "id": "nf-puasa",
    "grup": "Nonfarmakologis",
-   "nama": "Puasa (persiapan operasi)"
+   "nama": "Puasa (persiapan operasi)",
+   "sinonim": [
+    "puasa",
+    "NPO",
+    "nil per os",
+    "persiapan operasi"
+   ]
   },
   {
    "id": "nb-teknik",
    "grup": "Nutrisi bayi",
-   "nama": "Ajarkan teknik memberi minum (posisi tegak, dot di atas lidah)"
+   "nama": "Ajarkan teknik memberi minum (posisi tegak, dot di atas lidah)",
+   "sinonim": [
+    "teknik minum",
+    "posisi tegak saat menyusu",
+    "cara memberi minum",
+    "feeding technique"
+   ]
   },
   {
    "id": "nb-haberman",
    "grup": "Nutrisi bayi",
-   "nama": "Dot khusus (Haberman)"
+   "nama": "Dot khusus (Haberman)",
+   "sinonim": [
+    "dot haberman",
+    "dot khusus",
+    "special feeder",
+    "dot celah bibir"
+   ]
   },
   {
    "id": "nb-laktasi",
    "grup": "Nutrisi bayi",
-   "nama": "Konseling laktasi dan perah ASI"
+   "nama": "Konseling laktasi dan perah ASI",
+   "sinonim": [
+    "konseling menyusui",
+    "perah ASI",
+    "laktasi",
+    "breastfeeding counseling"
+   ]
   },
   {
    "id": "nb-sendawa",
    "grup": "Nutrisi bayi",
-   "nama": "Tegakkan dan sendawakan setelah minum"
+   "nama": "Tegakkan dan sendawakan setelah minum",
+   "sinonim": [
+    "sendawakan",
+    "burping",
+    "tegakkan bayi"
+   ]
   },
   {
    "id": "nb-telentang",
    "grup": "Nutrisi bayi",
-   "nama": "Minum dalam posisi telentang"
+   "nama": "Minum dalam posisi telentang",
+   "sinonim": [
+    "minum telentang",
+    "menyusu berbaring",
+    "posisi telentang"
+   ]
   },
   {
    "id": "nb-madu",
    "grup": "Nutrisi bayi",
-   "nama": "Madu atau air gula pengganti ASI"
+   "nama": "Madu atau air gula pengganti ASI",
+   "sinonim": [
+    "madu",
+    "air gula",
+    "pengganti ASI",
+    "honey"
+   ]
   },
   {
    "id": "nb-formula",
    "grup": "Nutrisi bayi",
-   "nama": "Hentikan ASI, ganti susu formula"
+   "nama": "Hentikan ASI, ganti susu formula",
+   "sinonim": [
+    "susu formula",
+    "sufor",
+    "stop ASI",
+    "formula"
+   ]
   },
   {
    "id": "nb-dotbiasa",
    "grup": "Nutrisi bayi",
-   "nama": "Dot biasa dengan lubang diperbesar"
+   "nama": "Dot biasa dengan lubang diperbesar",
+   "sinonim": [
+    "dot biasa",
+    "perbesar lubang dot",
+    "dot dilubangi"
+   ]
   },
   {
    "id": "nb-mpasi",
    "grup": "Nutrisi bayi",
-   "nama": "Lanjutkan ASI dan makan sedikit tapi sering"
+   "nama": "Lanjutkan ASI dan makan sedikit tapi sering",
+   "sinonim": [
+    "makan sedikit sering",
+    "lanjut ASI",
+    "small frequent feeding"
+   ]
   },
   {
    "id": "nb-oral",
    "grup": "Nutrisi bayi",
-   "nama": "Optimalkan rute oral"
+   "nama": "Optimalkan rute oral",
+   "sinonim": [
+    "rute oral",
+    "makan lewat mulut",
+    "per oral",
+    "optimalkan oral"
+   ]
   },
   {
    "id": "nb-asi",
    "grup": "Nutrisi bayi",
-   "nama": "ASI on demand tiap 2–3 jam"
+   "nama": "ASI on demand tiap 2–3 jam",
+   "sinonim": [
+    "ASI on demand",
+    "menyusui",
+    "ASI eksklusif",
+    "breastfeeding"
+   ]
   },
   {
    "id": "nb-mpasi-gizi",
    "grup": "Nutrisi bayi",
-   "nama": "MPASI sesuai usia dengan protein hewani"
+   "nama": "MPASI sesuai usia dengan protein hewani",
+   "sinonim": [
+    "MPASI",
+    "makanan pendamping ASI",
+    "protein hewani",
+    "complementary feeding"
+   ]
   },
   {
    "id": "nb-jadwal",
    "grup": "Nutrisi bayi",
-   "nama": "Susun jadwal makan dan ASI harian"
+   "nama": "Susun jadwal makan dan ASI harian",
+   "sinonim": [
+    "jadwal makan",
+    "feeding schedule",
+    "atur jadwal makan"
+   ]
   },
   {
    "id": "nb-bubur-encer",
    "grup": "Nutrisi bayi",
-   "nama": "Bubur saring encer 2 kali sehari"
+   "nama": "Bubur saring encer 2 kali sehari",
+   "sinonim": [
+    "bubur encer",
+    "bubur saring",
+    "bubur cair"
+   ]
   },
   {
    "id": "nf-alergen",
    "grup": "Nutrisi bayi",
-   "nama": "Hindari dan eliminasi alergen"
+   "nama": "Hindari dan eliminasi alergen",
+   "sinonim": [
+    "hindari alergen",
+    "eliminasi alergen",
+    "avoidance",
+    "hindari pencetus"
+   ]
   },
   {
    "id": "ev-td-ulang",
    "grup": "Evaluasi dan skrining",
-   "nama": "Ukur ulang TD pada kunjungan berikutnya"
+   "nama": "Ukur ulang TD pada kunjungan berikutnya",
+   "sinonim": [
+    "ukur ulang tensi",
+    "cek TD ulang",
+    "konfirmasi hipertensi",
+    "follow up TD"
+   ]
   },
   {
    "id": "ev-skor-kv",
    "grup": "Evaluasi dan skrining",
-   "nama": "Hitung skor risiko kardiovaskular (Framingham/SCORE)"
+   "nama": "Hitung skor risiko kardiovaskular (Framingham/SCORE)",
+   "sinonim": [
+    "Framingham",
+    "SCORE",
+    "risiko kardiovaskular",
+    "skor ASCVD"
+   ]
   },
   {
    "id": "ev-abpm",
    "grup": "Evaluasi dan skrining",
-   "nama": "Pemantauan TD ambulatori 24 jam (ABPM)"
+   "nama": "Pemantauan TD ambulatori 24 jam (ABPM)",
+   "sinonim": [
+    "ABPM",
+    "holter TD",
+    "ambulatory blood pressure",
+    "tensi 24 jam"
+   ]
   },
   {
    "id": "ev-bb",
    "grup": "Evaluasi dan skrining",
-   "nama": "Pantau berat badan harian dan kepatuhan obat"
+   "nama": "Pantau berat badan harian dan kepatuhan obat",
+   "sinonim": [
+    "timbang harian",
+    "pantau BB",
+    "kepatuhan obat",
+    "daily weight"
+   ]
   },
   {
    "id": "ev-pantau-lab",
    "grup": "Evaluasi dan skrining",
-   "nama": "Jadwalkan pemantauan lab dan kontrol berkala"
+   "nama": "Jadwalkan pemantauan lab dan kontrol berkala",
+   "sinonim": [
+    "pantau lab",
+    "kontrol berkala",
+    "monitoring lab",
+    "follow up lab"
+   ]
   },
   {
    "id": "ev-vct",
    "grup": "Evaluasi dan skrining",
-   "nama": "Konseling pra-tes dan persetujuan tes HIV"
+   "nama": "Konseling pra-tes dan persetujuan tes HIV",
+   "sinonim": [
+    "VCT",
+    "konseling pra tes HIV",
+    "informed consent HIV",
+    "KTS"
+   ]
   },
   {
    "id": "ev-tes-pasangan",
    "grup": "Evaluasi dan skrining",
-   "nama": "Tawarkan konseling dan tes untuk pasangan"
+   "nama": "Tawarkan konseling dan tes untuk pasangan",
+   "sinonim": [
+    "tes pasangan",
+    "notifikasi pasangan",
+    "partner testing"
+   ]
   },
   {
    "id": "ev-nyeri",
    "grup": "Evaluasi dan skrining",
-   "nama": "Evaluasi nyeri dan fungsi saat kontrol"
+   "nama": "Evaluasi nyeri dan fungsi saat kontrol",
+   "sinonim": [
+    "evaluasi nyeri",
+    "VAS",
+    "skala nyeri",
+    "nilai fungsi"
+   ]
   },
   {
    "id": "ev-anc",
    "grup": "Evaluasi dan skrining",
-   "nama": "Jadwalkan kontrol ANC sesuai usia kehamilan"
+   "nama": "Jadwalkan kontrol ANC sesuai usia kehamilan",
+   "sinonim": [
+    "ANC",
+    "kontrol kehamilan",
+    "antenatal care",
+    "jadwal ANC"
+   ]
   },
   {
    "id": "ev-syarat-mg",
    "grup": "Evaluasi dan skrining",
-   "nama": "Cek syarat MgSO4 (refleks patela, urin, siapkan Ca glukonas)"
+   "nama": "Cek syarat MgSO4 (refleks patela, urin, siapkan Ca glukonas)",
+   "sinonim": [
+    "syarat MgSO4",
+    "refleks patela",
+    "produksi urin",
+    "siapkan antidot Ca glukonas"
+   ]
   },
   {
    "id": "ev-kontrol",
    "grup": "Evaluasi dan skrining",
-   "nama": "Jadwalkan kontrol untuk evaluasi respons terapi"
+   "nama": "Jadwalkan kontrol untuk evaluasi respons terapi",
+   "sinonim": [
+    "kontrol ulang",
+    "follow up",
+    "jadwal kontrol",
+    "evaluasi respons"
+   ]
   },
   {
    "id": "ev-pmo",
    "grup": "Evaluasi dan skrining",
-   "nama": "Tunjuk PMO dan isi kartu pengobatan TB"
+   "nama": "Tunjuk PMO dan isi kartu pengobatan TB",
+   "sinonim": [
+    "PMO",
+    "pengawas minum obat",
+    "kartu TB",
+    "TB 01"
+   ]
   },
   {
    "id": "ev-skrining-kontak",
    "grup": "Evaluasi dan skrining",
-   "nama": "Skrining kontak serumah"
+   "nama": "Skrining kontak serumah",
+   "sinonim": [
+    "skrining kontak",
+    "investigasi kontak",
+    "contact tracing",
+    "periksa keluarga"
+   ]
   },
   {
    "id": "ev-sumber-tb",
    "grup": "Evaluasi dan skrining",
-   "nama": "Pastikan sumber penularan berobat teratur dan bermasker"
+   "nama": "Pastikan sumber penularan berobat teratur dan bermasker",
+   "sinonim": [
+    "sumber penularan",
+    "kasus indeks",
+    "masker sumber TB"
+   ]
   },
   {
    "id": "ev-imunisasi-kejar",
    "grup": "Evaluasi dan skrining",
-   "nama": "Rencanakan imunisasi kejar"
+   "nama": "Rencanakan imunisasi kejar",
+   "sinonim": [
+    "imunisasi kejar",
+    "catch up immunization",
+    "lengkapi imunisasi"
+   ]
   },
   {
    "id": "ev-resume",
    "grup": "Evaluasi dan skrining",
-   "nama": "Isi resume klinis dan formulir rujukan"
+   "nama": "Isi resume klinis dan formulir rujukan",
+   "sinonim": [
+    "resume medis",
+    "surat rujukan",
+    "formulir rujukan",
+    "referral letter"
+   ]
   },
   {
    "id": "ev-rencana-alergi",
    "grup": "Evaluasi dan skrining",
-   "nama": "Resepkan epinefrin auto-injector dan rencana aksi alergi"
+   "nama": "Resepkan epinefrin auto-injector dan rencana aksi alergi",
+   "sinonim": [
+    "epipen",
+    "auto-injector",
+    "rencana aksi anafilaksis",
+    "allergy action plan"
+   ]
   },
   {
    "id": "ev-k3",
    "grup": "Evaluasi dan skrining",
-   "nama": "Koordinasi dengan K3 tempat kerja (ventilasi, APD)"
+   "nama": "Koordinasi dengan K3 tempat kerja (ventilasi, APD)",
+   "sinonim": [
+    "K3",
+    "kesehatan kerja",
+    "ventilasi tempat kerja",
+    "occupational health"
+   ]
   },
   {
    "id": "ev-surat-sakit",
    "grup": "Evaluasi dan skrining",
-   "nama": "Buat surat keterangan sakit"
+   "nama": "Buat surat keterangan sakit",
+   "sinonim": [
+    "surat sakit",
+    "surat keterangan sakit",
+    "sick note",
+    "izin sakit"
+   ]
   },
   {
    "id": "ev-skm",
    "grup": "Evaluasi dan skrining",
-   "nama": "Lengkapi rekam medis dan surat keterangan medis"
+   "nama": "Lengkapi rekam medis dan surat keterangan medis",
+   "sinonim": [
+    "rekam medis",
+    "surat keterangan medis",
+    "dokumentasi",
+    "SKM"
+   ]
   },
   {
    "id": "ev-psikoterapi",
    "grup": "Evaluasi dan skrining",
-   "nama": "Psikoterapi suportif"
+   "nama": "Psikoterapi suportif",
+   "sinonim": [
+    "psikoterapi",
+    "konseling",
+    "supportive therapy",
+    "terapi bicara"
+   ]
   },
   {
    "id": "ev-ppt",
    "grup": "Evaluasi dan skrining",
-   "nama": "Hubungkan ke PPT/unit PPA dan pendampingan korban"
+   "nama": "Hubungkan ke PPT/unit PPA dan pendampingan korban",
+   "sinonim": [
+    "PPT",
+    "PPA",
+    "pusat pelayanan terpadu",
+    "pendampingan korban"
+   ]
   },
   {
    "id": "ev-visum",
    "grup": "Evaluasi dan skrining",
-   "nama": "Buat visum et repertum atas permintaan pasien"
+   "nama": "Buat visum et repertum atas permintaan pasien",
+   "sinonim": [
+    "visum",
+    "VeR",
+    "visum et repertum",
+    "laporan forensik"
+   ]
   },
   {
    "id": "ev-panggil-pelaku",
    "grup": "Evaluasi dan skrining",
-   "nama": "Telepon pelaku untuk menjemput pasien"
+   "nama": "Telepon pelaku untuk menjemput pasien",
+   "sinonim": [
+    "telepon pelaku",
+    "panggil suami",
+    "hubungi pelaku"
+   ]
   },
   {
    "id": "ev-damai",
    "grup": "Evaluasi dan skrining",
-   "nama": "Sarankan memaafkan pelaku dan tidak melapor"
+   "nama": "Sarankan memaafkan pelaku dan tidak melapor",
+   "sinonim": [
+    "damai",
+    "maafkan pelaku",
+    "jangan lapor"
+   ]
   },
   {
    "id": "ev-lapor-tanpa-izin",
    "grup": "Evaluasi dan skrining",
-   "nama": "Laporkan pelaku ke polisi tanpa persetujuan pasien"
+   "nama": "Laporkan pelaku ke polisi tanpa persetujuan pasien",
+   "sinonim": [
+    "lapor polisi",
+    "laporkan tanpa izin",
+    "lapor pelaku"
+   ]
   },
   {
    "id": "ev-bukti",
    "grup": "Evaluasi dan skrining",
-   "nama": "Simpan pakaian dan proyektil dalam amplop bersegel"
+   "nama": "Simpan pakaian dan proyektil dalam amplop bersegel",
+   "sinonim": [
+    "simpan barang bukti",
+    "chain of custody",
+    "amplop bersegel",
+    "proyektil"
+   ]
   },
   {
    "id": "ev-buang-bukti",
    "grup": "Evaluasi dan skrining",
-   "nama": "Gunting dan buang pakaian berdarah"
+   "nama": "Gunting dan buang pakaian berdarah",
+   "sinonim": [
+    "buang pakaian",
+    "gunting baju",
+    "buang barang bukti"
+   ]
   },
   {
    "id": "ev-dahak",
    "grup": "Evaluasi dan skrining",
-   "nama": "Evaluasi dahak sesuai jadwal pengobatan TB"
+   "nama": "Evaluasi dahak sesuai jadwal pengobatan TB",
+   "sinonim": [
+    "evaluasi BTA",
+    "dahak akhir fase intensif",
+    "follow up sputum",
+    "TCM ulang"
+   ]
   },
   {
    "id": "ev-timbang",
    "grup": "Evaluasi dan skrining",
-   "nama": "Timbang berat badan berkala"
+   "nama": "Timbang berat badan berkala",
+   "sinonim": [
+    "timbang BB",
+    "pantau berat badan",
+    "growth monitoring"
+   ]
   },
   {
    "id": "ev-psikososial",
    "grup": "Evaluasi dan skrining",
-   "nama": "Konseling psikososial pasien dan keluarga"
+   "nama": "Konseling psikososial pasien dan keluarga",
+   "sinonim": [
+    "konseling keluarga",
+    "dukungan psikososial",
+    "psychosocial support"
+   ]
   },
   {
    "id": "ev-dehidrasi",
    "grup": "Evaluasi dan skrining",
-   "nama": "Nilai ulang derajat dehidrasi berkala"
+   "nama": "Nilai ulang derajat dehidrasi berkala",
+   "sinonim": [
+    "nilai ulang dehidrasi",
+    "reassessment dehidrasi",
+    "evaluasi cairan"
+   ]
   }
  ]
 }

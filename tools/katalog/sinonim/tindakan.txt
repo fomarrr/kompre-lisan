@@ -1,0 +1,447 @@
+# Sinonim tindakan (stabilisasi, obat, prosedur): id | sinonim; … (minimal 2)
+mon-ekg | monitor EKG; monitor jantung; cardiac monitor; bedside monitor
+mon-spo2 | monitor saturasi; oksimetri kontinu; pulse oximeter; SpO2 monitor
+mon-ttv | observasi tanda vital; pantau TTV; vital signs monitoring; observasi
+mon-urin | produksi urin; urine output; diuresis per jam; balans cairan
+mon-gds | pantau gula darah; cek GDS berkala; glucose monitoring
+mon-tio | ukur ulang TIO; pantau tekanan bola mata; IOP monitoring
+o2-nk | oksigen; nasal kanul; O2 nasal; nasal cannula; kanul hidung
+o2-sm | simple mask; sungkup sederhana; masker oksigen; face mask
+o2-nrm | NRM; non rebreathing mask; masker reservoir; O2 tinggi
+o2-bvm | BVM; ambu bag; bagging; bag valve mask; ventilasi tekanan positif
+jn-manuver | head tilt chin lift; jaw thrust; buka jalan napas; airway maneuver
+jn-suction | suction; isap lendir; suctioning; sedot jalan napas
+jn-opa | OPA; orofaringeal airway; mayo; guedel
+jn-npa | NPA; nasofaringeal airway; nasal airway
+jn-siap | siapkan intubasi; persiapan airway definitif; set intubasi
+jn-intubasi | intubasi; ETT; pasang selang napas; endotracheal intubation
+jn-lma | LMA; laryngeal mask airway; sungkup laring
+jn-krikotiroid | krikotiroidotomi; cricothyroidotomy; surgical airway
+jn-servikal | neck collar; collar brace; imobilisasi leher; c-spine
+iv-perifer | infus; IV line; akses vena; IV cannula; pasang infus
+iv-kedua | IV line kedua; dua jalur infus; second IV
+iv-io | intraoseus; IO; intraosseous access
+iv-cvc | CVC; CVP; kateter vena sentral; central line
+cr-nacl | NaCl; normal saline; NS; salin; cairan kristaloid
+cr-rl | RL; ringer laktat; Ringer lactate; kristaloid
+cr-d5 | D5; dekstrosa 5%; glukosa 5%; dextrose
+cr-d10 | D10; dekstrosa 10%; glukosa 10%; dextrose 10
+cr-d5ns | D5 1/2 NS; D5 1/4 NS; cairan rumatan anak; maintenance fluid
+cr-kaen3b | KaEN 3B; cairan rumatan; KAEN
+cr-kaen1b | KaEN 1B; cairan inisial; KAEN 1B
+cr-koloid | koloid; gelatin; gelofusin; colloid
+cr-prc | PRC; transfusi darah merah; packed red cells; sel darah merah
+cr-tc | trombosit konsentrat; TC; transfusi trombosit; platelet transfusion
+cr-ffp | FFP; plasma segar beku; fresh frozen plasma
+cr-albumin | albumin infus; human albumin; albumin 20%
+cr-parenteral | nutrisi parenteral; PPN; TPN; infus nutrisi
+cr-wb | whole blood; darah lengkap; WB; transfusi darah utuh
+cr-siapdarah | crossmatch; siapkan darah; pesan darah; blood preparation
+ps-semifowler | semi fowler; setengah duduk; posisi duduk 30-45; head up
+ps-recovery | posisi recovery; posisi miring stabil; recovery position
+ps-tungkai | posisi syok; tungkai diangkat; passive leg raise; Trendelenburg
+ps-miringkiri | miring kiri; left lateral; posisi lateral kiri
+ps-logroll | log roll; long spine board; alas keras; spinal precaution
+ps-hangat | hangatkan; selimut; cegah hipotermia; warming
+ps-tegak | dudukkan pasien; posisi tegak; berdiri; upright
+kt-urin | kateter urin; DC; dower catheter; foley
+kt-ngt | NGT; selang lambung; nasogastric tube; sonde
+kt-dekompresi | dekompresi lambung; NGT dekompresi; gastric decompression
+rs-rjp | RJP; CPR; kompresi dada; resusitasi jantung paru
+rs-defib | defibrilasi; DC shock; kejut listrik; defibrillation; unsynchronized
+rs-kardioversi | kardioversi; synchronized cardioversion; kejut sinkron
+rs-pacu | pacu jantung; transcutaneous pacing; TCP; pacemaker eksternal
+rs-needle | needle decompression; dekompresi jarum; needle thoracostomy; tension pneumothorax
+rs-hentiperdarahan | balut tekan; hentikan perdarahan; bebat tekan; hemostasis; tourniquet
+# --- obat ---
+parasetamol | paracetamol; asetaminofen; acetaminophen; PCT; sanmol
+ibuprofen | ibuprofen; proris; NSAID; brufen
+mefenamat | asam mefenamat; ponstan; mefenamic acid
+diklofenak | diklofenak; voltaren; diclofenac; kalium diklofenak
+ketorolak | ketorolak; toradol; ketorolac
+metamizol | metamizol; antalgin; dipiron; metamizole
+meloksikam | meloxicam; meloksikam; mobic
+piroksikam | piroxicam; piroksikam; feldene
+celecoxib | celecoxib; selekoksib; COX-2; celebrex
+tramadol | tramadol; opioid lemah; tramal
+kodein | codeine; kodein; antitusif opioid
+morfin | morfin; morphine; opioid kuat; MO
+petidin | petidin; pethidine; meperidine; demerol
+fentanil | fentanyl; fentanil; opioid
+amoksisilin | amoxicillin; amoksisilin; amox
+amoksiklav | amoxiclav; co-amoxiclav; augmentin; amoksisilin klavulanat
+ampisilin | ampicillin; ampisilin
+ampisulbaktam | ampicillin sulbactam; unasyn; ampisilin sulbaktam
+sefadroksil | cefadroxil; sefadroksil; sefalosporin generasi 1
+sefiksim | cefixime; sefiksim; sefalosporin oral
+seftriakson | ceftriaxone; seftriakson; sefalosporin generasi 3
+sefotaksim | cefotaxime; sefotaksim; claforan
+seftazidim | ceftazidime; seftazidim; fortum
+meropenem | meropenem; karbapenem; merem
+gentamisin | gentamicin; gentamisin; aminoglikosida
+amikasin | amikacin; amikasin; aminoglikosida
+azitromisin | azithromycin; azitromisin; zithromax; makrolida
+eritromisin | erythromycin; eritromisin; makrolida
+klaritromisin | clarithromycin; klaritromisin; makrolida
+siprofloksasin | ciprofloxacin; siprofloksasin; cipro; kuinolon
+levofloksasin | levofloxacin; levofloksasin; kuinolon
+kotrimoksazol | cotrimoxazole; kotrimoksazol; TMP-SMX; bactrim
+metronidazol | metronidazole; metronidazol; flagyl
+doksisiklin | doxycycline; doksisiklin; tetrasiklin
+klindamisin | clindamycin; klindamisin
+pirimetamin | pyrimethamine; pirimetamin; antitoksoplasma
+leukovorin | leucovorin; asam folinat; folinic acid
+kloramfenikol | chloramphenicol; kloramfenikol; antibiotik tifoid
+tiamfenikol | thiamphenicol; tiamfenikol
+bpg | benzathine penicillin; BPG; penisilin benzatin; benzatin
+prokainpen | procaine penicillin; prokain penisilin; PP
+vankomisin | vancomycin; vankomisin; MRSA
+nitrofurantoin | nitrofurantoin; macrobid; antiseptik saluran kemih
+fosfomisin | fosfomycin; fosfomisin; monurol
+oat-kdt | OAT; KDT; 2RHZE/4RH; obat TB kategori 1; FDC
+oat-kat2 | OAT kategori 2; streptomisin; 2RHZES; TB kambuh
+isoniazid | INH; isoniazid; obat TB
+rifampisin | rifampicin; rifampisin; RIF
+pirazinamid | pyrazinamide; pirazinamid; PZA
+etambutol | ethambutol; etambutol; EMB
+inh-profilaksis | INH profilaksis; TPT; terapi pencegahan TB; profilaksis TB
+asiklovir | acyclovir; asiklovir; antivirus herpes; zovirax
+oseltamivir | oseltamivir; tamiflu; antivirus influenza
+arv-tle | ARV; TLE; tenofovir lamivudin efavirenz; antiretroviral
+arv-azt | AZT; zidovudin; ARV lini pertama alternatif; ZLE
+flukonazol | fluconazole; flukonazol; antijamur
+amfoterisin | amphotericin; amfoterisin B; antijamur IV
+nistatin | nystatin; nistatin; kandidiasis oral
+griseofulvin | griseofulvin; antijamur oral; tinea kapitis
+ketokonazol | ketoconazole oral; ketokonazol tablet; antijamur
+itrakonazol | itraconazole; itrakonazol; antijamur
+albendazol | albendazole; albendazol; obat cacing
+pirantel | pyrantel; pirantel pamoat; combantrin; obat cacing
+mebendazol | mebendazole; mebendazol; vermox; obat cacing
+dhp | DHP; dihidroartemisinin piperakuin; ACT; obat malaria
+primakuin | primaquine; primakuin; malaria vivax
+artesunat | artesunate; artesunat; malaria berat
+amlodipin | amlodipine; amlodipin; CCB; norvask
+diltiazem | diltiazem; herbesser; CCB non-DHP
+nifedipin | nifedipine; nifedipin; adalat; CCB
+kaptopril | captopril; kaptopril; ACE inhibitor; ACEi
+lisinopril | lisinopril; ACE inhibitor; ACEi
+ramipril | ramipril; ACE inhibitor; ACEi
+candesartan | candesartan; ARB; blopress
+valsartan | valsartan; ARB; diovan
+losartan | losartan; ARB; cozaar
+bisoprolol | bisoprolol; beta blocker; concor
+propranolol | propranolol; beta blocker non-selektif; inderal
+metoprolol | metoprolol; beta blocker; lopressor
+hct | HCT; hidroklorotiazid; tiazid; hydrochlorothiazide; diuretik
+spironolakton | spironolactone; spironolakton; aldactone; MRA
+furosemid | furosemide; furosemid; lasix; diuretik loop
+klonidin | clonidine; klonidin; catapres
+nikardipin | nicardipine; nikardipin; perdipine; antihipertensi IV
+metildopa | methyldopa; metildopa; dopamet; antihipertensi hamil
+manitol | mannitol; manitol; diuretik osmotik
+aspirin | aspirin; asetosal; ASA; asam asetilsalisilat; aspilet
+clopidogrel | clopidogrel; plavix; CPG; antiplatelet
+ticagrelor | ticagrelor; brilinta; antiplatelet
+isdn | ISDN; isosorbid dinitrat; nitrat; isosorbide dinitrate; cedocard
+ntg | nitrogliserin; NTG; glyceryl trinitrate; nitrat drip
+streptokinase | streptokinase; fibrinolitik; SK; trombolitik
+alteplase | alteplase; rtPA; tPA; trombolitik
+heparin | heparin; UFH; antikoagulan
+enoksaparin | enoxaparin; enoksaparin; LMWH; lovenox
+fondaparinux | fondaparinux; arixtra; antikoagulan
+warfarin | warfarin; simarc; antikoagulan oral
+atorvastatin | atorvastatin; statin; lipitor
+simvastatin | simvastatin; statin; zocor
+fenofibrat | fenofibrate; fenofibrat; fibrat
+gemfibrozil | gemfibrozil; fibrat; lopid
+digoksin | digoxin; digoksin; lanoxin
+amiodaron | amiodarone; amiodaron; cordarone; antiaritmia
+adenosin | adenosine; adenosin; SVT
+atropin | atropine; sulfas atropin; SA; antikolinergik
+epinefrin | epinephrine; adrenalin; epinefrin; adrenaline
+norepinefrin | norepinephrine; noradrenalin; vasopresor; levophed
+dobutamin | dobutamine; dobutamin; inotropik
+dopamin | dopamine; dopamin; vasopresor
+lidokain | lidocaine IV; lidokain; xylocaine; antiaritmia
+bikarbonat | bicarbonate; meylon; natrium bikarbonat; bicnat
+metformin | metformin; glucophage; biguanid
+glibenklamid | glibenclamide; glibenklamid; sulfonilurea; daonil
+glimepiride | glimepiride; glimepirid; amaryl; sulfonilurea
+gliklazid | gliclazide; gliklazid; diamicron; sulfonilurea
+gliquidon | gliquidone; gliquidon; glurenorm; sulfonilurea
+acarbose | acarbose; akarbosa; glucobay
+pioglitazon | pioglitazone; pioglitazon; TZD
+sitagliptin | sitagliptin; DPP-4 inhibitor; januvia
+insulin-rapid | insulin aspart; insulin lispro; novorapid; rapid acting insulin
+insulin-regular | insulin regular; RI; actrapid; short acting insulin
+insulin-basal | insulin glargine; lantus; insulin basal; long acting insulin
+insulin-nph | insulin NPH; insulatard; intermediate insulin
+d40 | D40; dekstrosa 40%; glukosa 40%; bolus dekstrosa
+salbutamol-neb | salbutamol nebu; ventolin nebules; albuterol nebulizer; nebulisasi
+salbutamol-po | salbutamol tablet; salbutamol oral; albuterol oral
+ipra-salbu | combivent; ipratropium salbutamol; berodual; nebulisasi kombinasi
+budesonid-neb | budesonide nebu; pulmicort; budesonid nebulisasi
+budeform | symbicort; budesonide formoterol; ICS LABA; inhaler
+aminofilin | aminophylline; aminofilin; xantin
+teofilin | theophylline; teofilin; xantin oral
+mgso4-asma | MgSO4 asma; magnesium sulfat asma; magnesium IV
+ambroksol | ambroxol; ambroksol; mukolitik
+nac | acetylcysteine; NAC; N-asetilsistein; fluimucil
+dmp | dextromethorphan; DMP; dekstrometorfan; antitusif
+ggs | GG; guaifenesin; gliseril guaiakolat; ekspektoran
+omeprazol | omeprazole; omeprazol; PPI; proton pump inhibitor
+lansoprazol | lansoprazole; lansoprazol; PPI
+pantoprazol | pantoprazole; pantoprazol; PPI
+ranitidin | ranitidine; ranitidin; H2 blocker
+antasida | antasida; antacid; obat maag; magnesium hidroksida
+sukralfat | sucralfate; sukralfat; inpepsa
+metoklopramid | metoclopramide; metoklopramid; primperan; antiemetik
+domperidon | domperidone; domperidon; motilium; antiemetik
+ondansetron | ondansetron; zofran; antiemetik; anti muntah
+oralit | oralit; ORS; cairan rehidrasi oral; oral rehydration
+zinc | zinc; zink; seng; zinc sulfate
+loperamid | loperamide; loperamid; imodium; antidiare
+attapulgit | attapulgite; attapulgit; antidiare adsorben
+probiotik | probiotik; probiotic; lacto-B
+laktulosa | lactulose; laktulosa; pencahar osmotik
+bisakodil | bisacodyl; bisakodil; dulcolax; pencahar
+diosmin | diosmin hesperidin; ardium; daflon; flavonoid
+supp-hemoroid | supositoria hemoroid; ambeven; anti wasir supositoria
+psyllium | psyllium; ispaghula; serat; fiber supplement
+hiosin | hyoscine butylbromide; hiosin; buscopan; antispasmodik
+ursodeoksikolat | UDCA; ursodeoxycholic acid; asam ursodeoksikolat; urdafalk
+oktreotid | octreotide; oktreotid; sandostatin
+ctm | CTM; klorfeniramin; chlorpheniramine; antihistamin
+siproheptadin | cyproheptadine; siproheptadin; perangsang nafsu makan
+cetirizin | cetirizine; cetirizin; antihistamin; zyrtec
+pseudoefedrin | pseudoephedrine; pseudoefedrin; dekongestan oral
+triamsinolon-im | triamcinolone; triamsinolon injeksi; kenacort
+loratadin | loratadine; loratadin; claritin; antihistamin
+montelukast | montelukast; singulair; antileukotrien
+difenhidramin | diphenhydramine; difenhidramin; benadryl; antihistamin
+deksametason | dexamethasone; deksametason; dexa; kortikosteroid
+metilprednisolon | methylprednisolone; metilprednisolon; MP; medrol; kortikosteroid
+hidrokortison | hydrocortisone; hidrokortison; kortikosteroid IV
+prednison | prednisone; prednison; kortikosteroid oral
+diazepam | diazepam; valium; benzodiazepin; stesolid
+midazolam | midazolam; dormicum; benzodiazepin
+fenitoin | phenytoin; fenitoin; dilantin; antikonvulsan
+fenobarbital | phenobarbital; fenobarbital; luminal; antikonvulsan
+valproat | valproic acid; asam valproat; depakene; antiepilepsi
+karbamazepin | carbamazepine; karbamazepin; tegretol
+levetirasetam | levetiracetam; levetirasetam; keppra
+amitriptilin | amitriptyline; amitriptilin; TCA
+gabapentin | gabapentin; neurontin; nyeri neuropatik
+flunarizin | flunarizine; flunarizin; sibelium
+ergotamin | ergotamine; ergotamin kafein; cafergot; migren
+betahistin | betahistine; betahistin; betaserc; vertigo
+piridostigmin | pyridostigmine; piridostigmin; mestinon
+haloperidol | haloperidol; haldol; antipsikotik
+risperidon | risperidone; risperidon; risperdal; antipsikotik
+klorpromazin | chlorpromazine; klorpromazin; CPZ; antipsikotik
+fluoksetin | fluoxetine; fluoksetin; prozac; SSRI
+sertralin | sertraline; sertralin; zoloft; SSRI
+alprazolam | alprazolam; xanax; benzodiazepin
+lorazepam | lorazepam; ativan; benzodiazepin
+oksitosin | oxytocin; oksitosin; pitocin; uterotonika
+misoprostol | misoprostol; cytotec; prostaglandin
+metilergometrin | methylergometrine; metilergometrin; methergin; uterotonika
+progesteron | progesterone; progesteron; duphaston; penguat kandungan
+mgso4 | MgSO4; magnesium sulfat; MgSO4 dosis awal; antikejang eklamsia
+mgso4-rumatan | MgSO4 rumatan; magnesium sulfat maintenance; rumatan preeklamsia
+asamfolat | folic acid; asam folat; folat
+ttd | TTD; tablet tambah darah; tablet Fe; zat besi hamil
+kalsium-hamil | kalsium hamil; suplemen kalsium; calcium supplement
+vita | vitamin A; retinol; kapsul vitamin A
+vitbkomp | vitamin B kompleks; B complex; neurobion
+tiamin | thiamine; tiamin; vitamin B1
+piridoksin | pyridoxine; piridoksin; vitamin B6
+vitb12 | vitamin B12; sianokobalamin; cyanocobalamin; mecobalamin
+vitc | vitamin C; asam askorbat; ascorbic acid
+besi-iv | besi IV; iron sucrose; venofer; besi dekstran
+sf | sulfas ferosus; SF; ferrous sulfate; tablet besi
+vitk | vitamin K; fitomenadion; phytomenadione; vit K
+vitd | vitamin D; kolekalsiferol; cholecalciferol
+kalsium-karbonat | calcium carbonate; kalsium karbonat; CaCO3
+ca-glukonas | kalsium glukonas; calcium gluconate; Ca glukonas
+kcl | KCl; kalium klorida; potassium chloride; ksr
+glukosa-oral | glukosa oral; air gula; glukosa 10%; gula oral
+resomal | ReSoMal; cairan rehidrasi gizi buruk; resomal
+f75 | F75; formula 75; susu F-75; stabilisasi gizi buruk
+f100 | F100; formula 100; susu F-100; rehabilitasi gizi buruk
+mineral-mix | mineral mix; mineral mix gizi buruk; K Mg Zn
+skm | susu kental manis; SKM; susu manis
+teh-botol | teh manis; teh botol; minuman manis
+permetrin | permethrin; permetrin; scabimite; obat skabies
+salep24 | salep 2-4; salep belerang; sulfur salisilat
+mikonazol | miconazole; mikonazol; daktarin; antijamur topikal
+klotrimazol-vag | clotrimazole vaginal; klotrimazol ovula; canesten vaginal
+ketokonazol-top | ketoconazole krim; ketokonazol sampo; nizoral
+hidrokortison-top | hidrokortison krim; hydrocortisone cream; steroid ringan
+betametason | betamethasone; betametason krim; steroid topikal
+klobetasol | clobetasol; klobetasol; dermovate; steroid poten
+mupirosin | mupirocin; mupirosin; bactroban
+asiklovir-top | asiklovir krim; acyclovir cream; zovirax krim
+kalamin | calamine; kalamin; caladine
+capsaicin | capsaicin; kapsaisin; krim cabai
+silversulfadiazin | silver sulfadiazine; SSD; burnazin; dermazin
+podofilin | podophyllin; podofilin; kutil kelamin
+tca | TCA; asam trikloroasetat; trichloroacetic acid
+asamsalisilat | salicylic acid; asam salisilat; salep salisil
+lidokain-top | lidocaine gel; lidokain topikal; xylocaine jelly
+kloramfenikol-mata | kloramfenikol tetes mata; cendo fenicol; chloramphenicol eye drops
+levofloksasin-mata | levofloxacin eye drops; levofloksasin tetes mata; cravit
+gentamisin-mata | gentamicin eye; gentamisin tetes mata; genoint
+timolol | timolol; timol; tetes mata glaukoma; beta blocker topikal
+deksametason-mata | dexamethasone eye drops; deksametason tetes mata; cendo xitrol; steroid mata
+tropikamid | tropicamide; tropikamid; midriatik; mydriatyl
+latanoprost | latanoprost; xalatan; prostaglandin analog
+nafazolin | naphazoline; nafazolin; visine; vasokonstriktor mata
+pilokarpin | pilocarpine; pilokarpin; miotik; cendo carpine
+asetazolamid | acetazolamide; asetazolamid; diamox; CAI
+airmata | air mata buatan; artificial tears; lubrikan mata; cendo lyteers
+ofloksasin-mata | ofloxacin eye drops; ofloksasin tetes mata; floxa
+kloramfenikol-salep | kloramfenikol salep mata; chloramphenicol ointment
+asiklovir-mata | acyclovir eye ointment; asiklovir salep mata
+ofloksasin-telinga | ofloxacin ear drops; ofloksasin tetes telinga; tarivid otic
+karbogliserin | karbogliserin; carbolglycerin; tetes telinga serumen
+h2o2 | H2O2; hidrogen peroksida; perhidrol; tetes telinga
+dekongestan | oksimetazolin; oxymetazoline; afrin; dekongestan semprot
+mometason-nasal | mometasone nasal; nasonex; steroid semprot hidung
+flutikason-nasal | fluticasone furoate; avamys; steroid hidung
+nacl-nasal | cuci hidung; irigasi hidung; nasal saline; NaCl semprot
+nalokson | naloxone; nalokson; antidot opioid; narcan
+flumazenil | flumazenil; anexate; antidot benzodiazepin
+pralidoksim | pralidoxime; pralidoksim; PAM; antidot organofosfat
+nac-iv | NAC IV; asetilsistein IV; antidot parasetamol; acetylcysteine
+karbonaktif | arang aktif; karbon aktif; activated charcoal; norit
+traneksamat | asam traneksamat; tranexamic acid; TXA; kalnex
+tt | TT; Td; tetanus toksoid; vaksin tetanus
+bcg | BCG; vaksin BCG; vaksin TB
+hti | HTIG; ATS; antitetanus serum; imunoglobulin tetanus
+sabu | SABU; antibisa ular; antivenom; serum anti bisa
+var | VAR; vaksin rabies; rabies vaccine
+sar | SAR; serum antirabies; rabies immunoglobulin; RIG
+alopurinol | allopurinol; alopurinol; zyloric
+tamsulosin | tamsulosin; harnal; alfa blocker
+finasterid | finasteride; finasterid; proscar
+glukosamin | glucosamine; glukosamin kondroitin; suplemen sendi
+kolkisin | colchicine; kolkisin; colchicin; gout akut
+# --- prosedur ---
+pr-nebulisasi | nebu; uap; inhalasi; nebulizer
+pr-wsd | WSD; chest tube; selang dada; water sealed drainage; drainase toraks
+pr-torakosentesis | pungsi pleura; thoracentesis; aspirasi cairan pleura
+pr-parasentesis | pungsi asites; paracentesis; tap asites
+pr-perikardiosentesis | pericardiocentesis; pungsi perikard; aspirasi perikard
+pr-jahit | hecting; heacting; jahit; suturing; hekting
+pr-debridemen | debridement; bersihkan jaringan nekrotik; nekrotomi
+pr-insisi | insisi drainase; I&D; incision drainage; buka abses
+pr-ekstraksikuku | cabut kuku; ekstraksi kuku; nail extraction; kuku cantengan
+pr-bendaasing | ambil benda asing; foreign body removal; corpus alienum
+pr-irigasimata | bilas mata; irigasi mata; eye irrigation; cuci mata
+pr-tampon | tampon anterior; tampon hidung; nasal packing
+pr-tampon-post | tampon bellocq; posterior packing; tampon belakang
+pr-epistaksis | tekan hidung; pencet cuping hidung; condong ke depan; mimisan
+pr-biopsi | biopsi; biopsy; ambil jaringan
+pr-rbl | RBL; rubber band ligation; ligasi hemoroid; ligasi pita
+pr-bidai | bidai; spalk; splint; imobilisasi
+pr-reposisi | reposisi; reduksi dislokasi; reduction
+pr-rawatluka | rawat luka; wound care; ganti verban; cuci luka
+pr-kompres | kompres; compress; kompres dingin; kompres hangat
+pr-cuciluka-rabies | cuci luka gigitan; cuci sabun; wound washing; luka gigitan anjing
+pr-dinginkan | dinginkan luka bakar; air mengalir; cooling burn; siram air
+pr-balut-lb | balut luka bakar; tulle; dressing luka bakar; foam dressing
+pr-eskarotomi | escharotomy; eskarotomi; insisi eskar
+pr-persalinan | APN; pertolongan persalinan; partus normal; delivery
+pr-mak3 | MAK III; manajemen aktif kala tiga; AMTSL; kala III
+pr-kbi | KBI; kompresi bimanual; bimanual compression
+pr-manualplasenta | manual plasenta; manual removal placenta; lepas plasenta
+pr-terminasi | induksi persalinan; terminasi kehamilan; induction of labor
+pr-akdr | AKDR; IUD; spiral; pasang KB spiral
+pr-kuret | kuret; AVM; MVA; kuretase
+pr-imunoterapi | imunoterapi; desensitisasi; allergen immunotherapy; SCIT
+pr-injeksi-ia | injeksi intraartikular; suntik sendi; intra-articular injection
+nf-gizi | diet; terapi gizi medis; TGM; medical nutrition therapy
+nf-rendahgaram | diet rendah garam; low salt; DASH; kurangi garam
+nf-tkp | TKTP; tinggi kalori tinggi protein; high calorie high protein
+nf-aktivitas | olahraga; latihan fisik; exercise; aktivitas fisik
+nf-tirah | bed rest; tirah baring; istirahat total
+nf-rokok | berhenti merokok; smoking cessation; stop rokok; konseling rokok
+nf-fisioterapi | fisioterapi dada; chest physiotherapy; clapping; postural drainage
+nf-elevasi | angkat kaki; elevasi kaki; leg elevation; tinggikan tungkai
+nf-hidrasi | banyak minum; hidrasi; minum air; cukup cairan
+nf-postur | postur; ergonomi; jangan angkat berat; posture
+nf-turunbb | turunkan berat badan; diet turun BB; weight loss
+nf-latihan | latihan penguatan; low impact exercise; strengthening; berenang
+nf-alatbantu | tongkat; walker; alat bantu jalan; knee brace
+nf-urut | pijat; urut; massage; tukang urut
+nf-torniket | rotating tourniquet; torniket bergantian; tourniquet
+nf-douching | douching; bilas vagina; sabun sirih; cebok antiseptik
+nf-tengadah | kepala tengadah; mendongak; tilt kepala ke belakang
+nf-kompres-alkohol | kompres alkohol; alcohol sponge; seka alkohol
+nf-balur | balur bawang; minyak bawang; olesi dada
+nf-muntah | rangsang muntah; induksi muntah; korek tenggorokan
+nf-restrain | ikat pasien; restrain; sumpal mulut; fiksasi fisik
+nf-ruang-gelap | ruang gelap; kamar gelap; dark room; kurangi rangsang
+nf-apd | APD; kacamata pelindung; safety goggles; alat pelindung diri
+nf-sirih-mata | daun sirih; air sirih mata; bilas sirih
+nf-kuku | potong kuku; jangan garuk; pelembap; emolien
+nf-kompres-hangat | kompres hangat; warm compress; handuk hangat
+nf-probe | eksplorasi luka tembak; probe luka; colok luka
+nf-kopi | bubuk kopi; kopi di luka; taburi kopi
+nf-es | es batu; kompres es; tempel es; ice
+nf-oles-pasta | pasta gigi; odol; mentega; kecap luka bakar
+nf-pecah-bula | pecahkan bula; kupas lepuh; pecah lepuh; buka bula
+nf-stop-steroid | stop steroid mendadak; hentikan steroid; abrupt steroid withdrawal
+nf-lanjut-steroid | steroid warung; lanjut steroid; jamu steroid
+nf-sendok | sendok di mulut; ganjal mulut; jari di mulut saat kejang
+nf-rendam | sitz bath; rendam duduk; berendam air hangat
+nf-puasa | puasa; NPO; nil per os; persiapan operasi
+nb-teknik | teknik minum; posisi tegak saat menyusu; cara memberi minum; feeding technique
+nb-haberman | dot haberman; dot khusus; special feeder; dot celah bibir
+nb-laktasi | konseling menyusui; perah ASI; laktasi; breastfeeding counseling
+nb-sendawa | sendawakan; burping; tegakkan bayi
+nb-telentang | minum telentang; menyusu berbaring; posisi telentang
+nb-madu | madu; air gula; pengganti ASI; honey
+nb-formula | susu formula; sufor; stop ASI; formula
+nb-dotbiasa | dot biasa; perbesar lubang dot; dot dilubangi
+nb-mpasi | makan sedikit sering; lanjut ASI; small frequent feeding
+nb-oral | rute oral; makan lewat mulut; per oral; optimalkan oral
+nb-asi | ASI on demand; menyusui; ASI eksklusif; breastfeeding
+nb-mpasi-gizi | MPASI; makanan pendamping ASI; protein hewani; complementary feeding
+nb-jadwal | jadwal makan; feeding schedule; atur jadwal makan
+nb-bubur-encer | bubur encer; bubur saring; bubur cair
+nf-alergen | hindari alergen; eliminasi alergen; avoidance; hindari pencetus
+ev-td-ulang | ukur ulang tensi; cek TD ulang; konfirmasi hipertensi; follow up TD
+ev-skor-kv | Framingham; SCORE; risiko kardiovaskular; skor ASCVD
+ev-abpm | ABPM; holter TD; ambulatory blood pressure; tensi 24 jam
+ev-bb | timbang harian; pantau BB; kepatuhan obat; daily weight
+ev-pantau-lab | pantau lab; kontrol berkala; monitoring lab; follow up lab
+ev-vct | VCT; konseling pra tes HIV; informed consent HIV; KTS
+ev-tes-pasangan | tes pasangan; notifikasi pasangan; partner testing
+ev-nyeri | evaluasi nyeri; VAS; skala nyeri; nilai fungsi
+ev-anc | ANC; kontrol kehamilan; antenatal care; jadwal ANC
+ev-syarat-mg | syarat MgSO4; refleks patela; produksi urin; siapkan antidot Ca glukonas
+ev-kontrol | kontrol ulang; follow up; jadwal kontrol; evaluasi respons
+ev-pmo | PMO; pengawas minum obat; kartu TB; TB 01
+ev-skrining-kontak | skrining kontak; investigasi kontak; contact tracing; periksa keluarga
+ev-sumber-tb | sumber penularan; kasus indeks; masker sumber TB
+ev-imunisasi-kejar | imunisasi kejar; catch up immunization; lengkapi imunisasi
+ev-resume | resume medis; surat rujukan; formulir rujukan; referral letter
+ev-rencana-alergi | epipen; auto-injector; rencana aksi anafilaksis; allergy action plan
+ev-k3 | K3; kesehatan kerja; ventilasi tempat kerja; occupational health
+ev-surat-sakit | surat sakit; surat keterangan sakit; sick note; izin sakit
+ev-skm | rekam medis; surat keterangan medis; dokumentasi; SKM
+ev-psikoterapi | psikoterapi; konseling; supportive therapy; terapi bicara
+ev-ppt | PPT; PPA; pusat pelayanan terpadu; pendampingan korban
+ev-visum | visum; VeR; visum et repertum; laporan forensik
+ev-panggil-pelaku | telepon pelaku; panggil suami; hubungi pelaku
+ev-damai | damai; maafkan pelaku; jangan lapor
+ev-lapor-tanpa-izin | lapor polisi; laporkan tanpa izin; lapor pelaku
+ev-bukti | simpan barang bukti; chain of custody; amplop bersegel; proyektil
+ev-buang-bukti | buang pakaian; gunting baju; buang barang bukti
+ev-dahak | evaluasi BTA; dahak akhir fase intensif; follow up sputum; TCM ulang
+ev-timbang | timbang BB; pantau berat badan; growth monitoring
+ev-psikososial | konseling keluarga; dukungan psikososial; psychosocial support
+ev-dehidrasi | nilai ulang dehidrasi; reassessment dehidrasi; evaluasi cairan

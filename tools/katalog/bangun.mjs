@@ -55,12 +55,36 @@ export function tambahDosis(t, file) {
   }
 }
 
+// Merge tools/katalog/sinonim/<modul>.txt ("id | a; b; c") into the catalog items' sinonim (union, original first)
+export function tambahSinonim(kat, dir) {
+  for (const m of Object.keys(kat)) {
+    const file = path.join(dir, `${m}.txt`);
+    if (!fs.existsSync(file)) continue;
+    const x = kat[m];
+    const semua = new Map((Array.isArray(x) ? x : Object.values(x).filter(Array.isArray).flat()).map((y) => [y.id, y]));
+    for (const l of fs.readFileSync(file, "utf8").split("\n")) {
+      const s = l.trim();
+      if (!s || s.startsWith("#")) continue;
+      const [id, daftar = ""] = s.split("|").map((y) => y.trim());
+      const it = semua.get(id);
+      if (!it) throw new Error(`sinonim/${m}: id tak dikenal ${id}`);
+      const ada = it.sinonim || [];
+      const kunci = new Set(ada.map((y) => y.toLowerCase()));
+      for (const w of daftar.split(";").map((y) => y.trim()).filter(Boolean)) {
+        if (!kunci.has(w.toLowerCase())) { ada.push(w); kunci.add(w.toLowerCase()); }
+      }
+      it.sinonim = ada;
+    }
+  }
+}
+
 const MODUL = ["anamnesis", "pf", "penunjang", "tindakan", "konsul", "diagnosis", "disposisi", "edukasi"];
 
 async function main() {
   const kat = {};
   for (const m of MODUL) kat[m] = (await import(`./${m}.mjs`)).default;
   tambahDosis(kat.tindakan, path.join(root, "tools/katalog/dosis-kasus.json"));
+  tambahSinonim(kat, path.join(root, "tools/katalog/sinonim"));
   const dir = path.join(root, "data/katalog");
   fs.mkdirSync(dir, { recursive: true });
   for (const m of MODUL) fs.writeFileSync(path.join(dir, `${m}.json`), JSON.stringify(kat[m], null, 1) + "\n");

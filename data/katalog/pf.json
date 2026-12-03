@@ -8,14 +8,25 @@
    "dewasa": "Tampak sakit ringan.",
    "anak": "Tampak sakit ringan, aktif.",
    "bayi": "Tampak sakit ringan, aktif, menangis kuat."
-  }
+  },
+  "sinonim": [
+   "KU",
+   "keadaan umum",
+   "tampak sakit",
+   "general appearance"
+  ]
  },
  {
   "id": "ku-pat",
   "grup": "KU dan kesadaran",
   "label": "Pediatric Assessment Triangle",
   "aksi": "Nilai appearance, work of breathing, circulation to skin",
-  "temuan": "Appearance baik, napas tanpa usaha tambahan, kulit merah muda."
+  "temuan": "Appearance baik, napas tanpa usaha tambahan, kulit merah muda.",
+  "sinonim": [
+   "PAT",
+   "segitiga asesmen pediatrik",
+   "pediatric assessment"
+  ]
  },
  {
   "id": "ku-gcs",
@@ -26,7 +37,13 @@
    "dewasa": "Kompos mentis, GCS E4M6V5 = 15.",
    "anak": "Kompos mentis, GCS 15.",
    "bayi": "Sadar, aktif, menangis kuat (GCS pediatrik 15)."
-  }
+  },
+  "sinonim": [
+   "GCS",
+   "Glasgow Coma Scale",
+   "kesadaran",
+   "consciousness"
+  ]
  },
  {
   "id": "ku-avpu",
@@ -37,7 +54,12 @@
    "dewasa": "Alert.",
    "anak": "Alert.",
    "bayi": "Alert."
-  }
+  },
+  "sinonim": [
+   "AVPU",
+   "respons alert verbal pain",
+   "tingkat kesadaran cepat"
+  ]
  },
  {
   "id": "ku-airway",
@@ -48,21 +70,39 @@
    "dewasa": "Bebas, bicara lancar, tidak ada stridor atau gurgling.",
    "anak": "Bebas, tidak ada stridor.",
    "bayi": "Bebas, menangis kuat, tidak ada stridor."
-  }
+  },
+  "sinonim": [
+   "jalan napas",
+   "airway",
+   "sumbatan jalan napas",
+   "A"
+  ]
  },
  {
   "id": "ku-breathing",
   "grup": "KU dan kesadaran",
   "label": "Breathing",
   "aksi": "Periksa pernapasan (look, listen, feel)",
-  "temuan": "Napas spontan {napas} x/menit, reguler, gerak dada simetris, tidak ada retraksi."
+  "temuan": "Napas spontan {napas} x/menit, reguler, gerak dada simetris, tidak ada retraksi.",
+  "sinonim": [
+   "pernapasan",
+   "breathing",
+   "look listen feel",
+   "B"
+  ]
  },
  {
   "id": "ku-circulation",
   "grup": "KU dan kesadaran",
   "label": "Circulation",
   "aksi": "Periksa sirkulasi",
-  "temuan": "Nadi {nadi} x/menit reguler, isi cukup; akral hangat, CRT < 2 detik."
+  "temuan": "Nadi {nadi} x/menit reguler, isi cukup; akral hangat, CRT < 2 detik.",
+  "sinonim": [
+   "sirkulasi",
+   "circulation",
+   "perfusi",
+   "C"
+  ]
  },
  {
   "id": "ku-dehidrasi",
@@ -73,42 +113,79 @@
    "dewasa": "Mata tidak cekung, turgor kembali cepat, mukosa lembap.",
    "anak": "Mata tidak cekung, air mata ada, turgor kembali cepat, mukosa lembap.",
    "bayi": "Ubun-ubun datar, mata tidak cekung, air mata ada, turgor kembali cepat."
-  }
+  },
+  "sinonim": [
+   "dehidrasi",
+   "status hidrasi",
+   "tanda dehidrasi",
+   "hydration"
+  ]
  },
  {
   "id": "ttv-td",
   "grup": "Tanda vital",
   "label": "Tekanan darah",
   "aksi": "Ukur tekanan darah",
-  "temuan": "TD {td} mmHg."
+  "temuan": "TD {td} mmHg.",
+  "sinonim": [
+   "TD",
+   "tensi",
+   "tekanan darah",
+   "blood pressure"
+  ]
  },
  {
   "id": "ttv-nadi",
   "grup": "Tanda vital",
   "label": "Nadi",
   "aksi": "Hitung nadi",
-  "temuan": "Nadi {nadi} x/menit, reguler, isi cukup."
+  "temuan": "Nadi {nadi} x/menit, reguler, isi cukup.",
+  "sinonim": [
+   "nadi",
+   "denyut nadi",
+   "HR",
+   "heart rate",
+   "pulse"
+  ]
  },
  {
   "id": "ttv-napas",
   "grup": "Tanda vital",
   "label": "Laju napas",
   "aksi": "Hitung laju napas",
-  "temuan": "Napas {napas} x/menit, reguler."
+  "temuan": "Napas {napas} x/menit, reguler.",
+  "sinonim": [
+   "RR",
+   "frekuensi napas",
+   "respiratory rate",
+   "laju pernapasan"
+  ]
  },
  {
   "id": "ttv-suhu",
   "grup": "Tanda vital",
   "label": "Suhu",
   "aksi": "Ukur suhu",
-  "temuan": "Suhu {suhu} °C."
+  "temuan": "Suhu {suhu} °C.",
+  "sinonim": [
+   "suhu tubuh",
+   "temperatur",
+   "temperature",
+   "demam"
+  ]
  },
  {
   "id": "ttv-spo2",
   "grup": "Tanda vital",
   "label": "Saturasi",
   "aksi": "Ukur saturasi oksigen",
-  "temuan": "SpO2 {spo2}% udara ruang."
+  "temuan": "SpO2 {spo2}% udara ruang.",
+  "sinonim": [
+   "SpO2",
+   "saturasi oksigen",
+   "oksimetri",
+   "pulse oximetry"
+  ]
  },
  {
   "id": "ttv-nyeri",
@@ -119,7 +196,13 @@
    "dewasa": "Tidak nyeri (0/10).",
    "anak": "Tidak nyeri (FLACC 0).",
    "bayi": "Tidak tampak kesakitan (FLACC 0)."
-  }
+  },
+  "sinonim": [
+   "VAS",
+   "NRS",
+   "skala nyeri",
+   "pain score"
+  ]
  },
  {
   "id": "ttv-ortostatik",
@@ -130,7 +213,13 @@
    "dewasa": "Tidak ada penurunan TD ortostatik.",
    "anak": "Tidak ada penurunan TD ortostatik.",
    "bayi": "Tidak dilakukan pada bayi."
-  }
+  },
+  "sinonim": [
+   "hipotensi ortostatik",
+   "TD berdiri",
+   "orthostatic",
+   "tilt test"
+  ]
  },
  {
   "id": "an-bbtb",
@@ -141,7 +230,14 @@
    "dewasa": "BB 60 kg, TB 165 cm, IMT 22,0 kg/m² (normal).",
    "anak": "BB dan TB sesuai usia; BB/TB pada kurva WHO antara −2 dan +2 SD (gizi baik).",
    "bayi": "BB dan PB sesuai usia; BB/PB antara −2 dan +2 SD (gizi baik)."
-  }
+  },
+  "sinonim": [
+   "IMT",
+   "BMI",
+   "berat badan",
+   "tinggi badan",
+   "antropometri"
+  ]
  },
  {
   "id": "an-lp",
@@ -152,7 +248,13 @@
    "dewasa": "Lingkar perut 80 cm.",
    "anak": "Tidak relevan untuk anak.",
    "bayi": "Tidak relevan untuk bayi."
-  }
+  },
+  "sinonim": [
+   "lingkar pinggang",
+   "lingkar perut",
+   "waist circumference",
+   "obesitas sentral"
+  ]
  },
  {
   "id": "an-lk",
@@ -163,7 +265,12 @@
    "dewasa": "Tidak relevan untuk dewasa.",
    "anak": "Lingkar kepala normal pada kurva Nellhaus.",
    "bayi": "Lingkar kepala normal pada kurva WHO."
-  }
+  },
+  "sinonim": [
+   "lingkar kepala",
+   "head circumference",
+   "LK"
+  ]
  },
  {
   "id": "an-lila",
@@ -174,7 +281,12 @@
    "dewasa": "LILA 27 cm.",
    "anak": "LILA normal untuk usia.",
    "bayi": "LILA normal untuk usia."
-  }
+  },
+  "sinonim": [
+   "LILA",
+   "lingkar lengan atas",
+   "MUAC"
+  ]
  },
  {
   "id": "an-zskor",
@@ -185,14 +297,25 @@
    "dewasa": "Z-skor dalam batas normal (−2 sampai +2 SD).",
    "anak": "Z-skor dalam batas normal (−2 sampai +2 SD).",
    "bayi": "Z-skor dalam batas normal (−2 sampai +2 SD)."
-  }
+  },
+  "sinonim": [
+   "z-score",
+   "kurva WHO",
+   "status gizi anak",
+   "growth chart"
+  ]
  },
  {
   "id": "an-waterlow",
   "grup": "Antropometri",
   "label": "Waterlow (% BB ideal)",
   "aksi": "Hitung BB aktual dibagi BB ideal",
-  "temuan": "BB 100% dari BB ideal."
+  "temuan": "BB 100% dari BB ideal.",
+  "sinonim": [
+   "Waterlow",
+   "BB ideal",
+   "persen berat badan ideal"
+  ]
  },
  {
   "id": "kp-bentuk",
@@ -203,42 +326,79 @@
    "dewasa": "Normosefal, rambut tidak mudah dicabut.",
    "anak": "Normosefal, rambut tidak mudah dicabut.",
    "bayi": "Normosefal, ubun-ubun besar datar."
-  }
+  },
+  "sinonim": [
+   "kepala",
+   "bentuk kepala",
+   "rambut",
+   "head"
+  ]
  },
  {
   "id": "kp-wajah",
   "grup": "Kepala",
   "label": "Wajah",
   "aksi": "Periksa wajah dan kesimetrisan",
-  "temuan": "Simetris, tidak ada edema, tidak ada paresis fasialis."
+  "temuan": "Simetris, tidak ada edema, tidak ada paresis fasialis.",
+  "sinonim": [
+   "wajah",
+   "simetris wajah",
+   "face",
+   "moon face"
+  ]
  },
  {
   "id": "kp-mulut",
   "grup": "Kepala",
   "label": "Mulut",
   "aksi": "Periksa bibir, mukosa, lidah, gigi",
-  "temuan": "Bibir tidak sianosis, mukosa lembap, lidah bersih, gigi baik."
+  "temuan": "Bibir tidak sianosis, mukosa lembap, lidah bersih, gigi baik.",
+  "sinonim": [
+   "mulut",
+   "lidah",
+   "gigi",
+   "mukosa mulut",
+   "mouth"
+  ]
  },
  {
   "id": "mt-konj",
   "grup": "Mata",
   "label": "Konjungtiva",
   "aksi": "Periksa konjungtiva",
-  "temuan": "Konjungtiva tidak pucat, tidak hiperemis."
+  "temuan": "Konjungtiva tidak pucat, tidak hiperemis.",
+  "sinonim": [
+   "konjungtiva",
+   "anemis",
+   "konjungtiva pucat",
+   "conjunctiva"
+  ]
  },
  {
   "id": "mt-sklera",
   "grup": "Mata",
   "label": "Sklera",
   "aksi": "Periksa sklera",
-  "temuan": "Sklera tidak ikterik."
+  "temuan": "Sklera tidak ikterik.",
+  "sinonim": [
+   "sklera",
+   "ikterik",
+   "mata kuning",
+   "sclera"
+  ]
  },
  {
   "id": "mt-pupil",
   "grup": "Mata",
   "label": "Pupil",
   "aksi": "Periksa pupil dan refleks cahaya",
-  "temuan": "Pupil bulat isokor 3 mm/3 mm, refleks cahaya langsung dan tidak langsung positif."
+  "temuan": "Pupil bulat isokor 3 mm/3 mm, refleks cahaya langsung dan tidak langsung positif.",
+  "sinonim": [
+   "pupil",
+   "refleks cahaya",
+   "isokor",
+   "pupillary reflex"
+  ]
  },
  {
   "id": "mt-visus",
@@ -249,7 +409,13 @@
    "dewasa": "Visus 6/6 ODS.",
    "anak": "Visus 6/6 ODS.",
    "bayi": "Mengikuti cahaya dan benda."
-  }
+  },
+  "sinonim": [
+   "visus",
+   "tajam penglihatan",
+   "snellen",
+   "visual acuity"
+  ]
  },
  {
   "id": "mt-funduskopi",
@@ -260,70 +426,131 @@
    "dewasa": "Papil batas tegas, CDR 0,3, tidak ada perdarahan atau eksudat.",
    "anak": "Papil batas tegas, retina normal.",
    "bayi": "Refleks merah (red reflex) positif kedua mata."
-  }
+  },
+  "sinonim": [
+   "funduskopi",
+   "oftalmoskopi",
+   "fundus",
+   "papil",
+   "fundoscopy"
+  ]
  },
  {
   "id": "mt-gerak",
   "grup": "Mata",
   "label": "Gerak bola mata",
   "aksi": "Periksa gerak bola mata",
-  "temuan": "Gerak bola mata baik ke segala arah, tidak ada nistagmus."
+  "temuan": "Gerak bola mata baik ke segala arah, tidak ada nistagmus.",
+  "sinonim": [
+   "gerak bola mata",
+   "okulomotor",
+   "eye movement",
+   "EOM"
+  ]
  },
  {
   "id": "mt-lensa",
   "grup": "Mata",
   "label": "Lensa",
   "aksi": "Periksa kejernihan lensa",
-  "temuan": "Lensa jernih."
+  "temuan": "Lensa jernih.",
+  "sinonim": [
+   "lensa",
+   "katarak",
+   "kekeruhan lensa",
+   "lens"
+  ]
  },
  {
   "id": "mt-tio",
   "grup": "Mata",
   "label": "TIO",
   "aksi": "Ukur TIO (palpasi atau tonometri Schiotz)",
-  "temuan": "TIO normal pada palpasi kedua mata."
+  "temuan": "TIO normal pada palpasi kedua mata.",
+  "sinonim": [
+   "TIO",
+   "tekanan intraokular",
+   "tonometri",
+   "IOP"
+  ]
  },
  {
   "id": "mt-lapang",
   "grup": "Mata",
   "label": "Lapang pandang",
   "aksi": "Periksa lapang pandang konfrontasi",
-  "temuan": "Lapang pandang normal kedua mata."
+  "temuan": "Lapang pandang normal kedua mata.",
+  "sinonim": [
+   "lapang pandang",
+   "konfrontasi",
+   "visual field"
+  ]
  },
  {
   "id": "mt-kornea",
   "grup": "Mata",
   "label": "Kornea dan BMD",
   "aksi": "Periksa kornea, bilik mata depan, iris",
-  "temuan": "Kornea jernih, BMD dalam, iris normal."
+  "temuan": "Kornea jernih, BMD dalam, iris normal.",
+  "sinonim": [
+   "kornea",
+   "bilik mata depan",
+   "BMD",
+   "iris",
+   "cornea"
+  ]
  },
  {
   "id": "th-telinga",
   "grup": "THT",
   "label": "Telinga",
   "aksi": "Periksa liang dan membran timpani",
-  "temuan": "Liang telinga lapang, membran timpani intak, refleks cahaya positif."
+  "temuan": "Liang telinga lapang, membran timpani intak, refleks cahaya positif.",
+  "sinonim": [
+   "otoskopi",
+   "membran timpani",
+   "liang telinga",
+   "otoscopy"
+  ]
  },
  {
   "id": "th-hidung",
   "grup": "THT",
   "label": "Hidung",
   "aksi": "Periksa hidung",
-  "temuan": "Tidak ada sekret, konka tidak hiperemis, septum di tengah."
+  "temuan": "Tidak ada sekret, konka tidak hiperemis, septum di tengah.",
+  "sinonim": [
+   "rinoskopi anterior",
+   "hidung",
+   "konka",
+   "nose"
+  ]
  },
  {
   "id": "th-faring",
   "grup": "THT",
   "label": "Faring",
   "aksi": "Periksa faring",
-  "temuan": "Faring tidak hiperemis, tidak ada eksudat."
+  "temuan": "Faring tidak hiperemis, tidak ada eksudat.",
+  "sinonim": [
+   "faring",
+   "tenggorokan",
+   "pharynx",
+   "dinding faring"
+  ]
  },
  {
   "id": "th-tonsil",
   "grup": "THT",
   "label": "Tonsil",
   "aksi": "Periksa tonsil",
-  "temuan": "Tonsil T1–T1, tidak hiperemis, kripta tidak melebar."
+  "temuan": "Tonsil T1–T1, tidak hiperemis, kripta tidak melebar.",
+  "sinonim": [
+   "tonsil",
+   "amandel",
+   "T1 T2",
+   "tonsils"
+  ]
  },
  {
   "id": "th-garpu",
@@ -334,42 +561,78 @@
    "dewasa": "Rinne positif kedua telinga, Weber tidak ada lateralisasi, Schwabach sama dengan pemeriksa.",
    "anak": "Rinne positif, Weber tidak lateralisasi.",
    "bayi": "Tidak dilakukan pada bayi."
-  }
+  },
+  "sinonim": [
+   "garpu tala",
+   "Rinne",
+   "Weber",
+   "Schwabach",
+   "tuning fork"
+  ]
  },
  {
   "id": "th-sinus",
   "grup": "THT",
   "label": "Nyeri tekan sinus",
   "aksi": "Tekan sinus maksila dan frontal",
-  "temuan": "Tidak ada nyeri tekan sinus."
+  "temuan": "Tidak ada nyeri tekan sinus.",
+  "sinonim": [
+   "nyeri tekan sinus",
+   "sinus maksila",
+   "sinus frontal",
+   "sinus tenderness"
+  ]
  },
  {
   "id": "th-rinoposterior",
   "grup": "THT",
   "label": "Rinoskopi posterior",
   "aksi": "Lakukan rinoskopi posterior",
-  "temuan": "Adenoid tidak membesar, dinding faring posterior tenang."
+  "temuan": "Adenoid tidak membesar, dinding faring posterior tenang.",
+  "sinonim": [
+   "rinoskopi posterior",
+   "nasofaring",
+   "posterior rhinoscopy"
+  ]
  },
  {
   "id": "th-tnss",
   "grup": "THT",
   "label": "Skor TNSS dan ESS",
   "aksi": "Hitung skor gejala hidung (TNSS) dan kantuk (ESS)",
-  "temuan": "TNSS 0, ESS dalam batas normal."
+  "temuan": "TNSS 0, ESS dalam batas normal.",
+  "sinonim": [
+   "TNSS",
+   "ESS",
+   "Epworth",
+   "skor kantuk"
+  ]
  },
  {
   "id": "lh-kgb",
   "grup": "Leher",
   "label": "KGB leher",
   "aksi": "Raba kelenjar getah bening",
-  "temuan": "Tidak teraba pembesaran KGB."
+  "temuan": "Tidak teraba pembesaran KGB.",
+  "sinonim": [
+   "KGB",
+   "kelenjar getah bening",
+   "limfadenopati",
+   "lymph nodes"
+  ]
  },
  {
   "id": "lh-tiroid",
   "grup": "Leher",
   "label": "Tiroid",
   "aksi": "Periksa tiroid",
-  "temuan": "Tiroid tidak membesar, tidak ada nodul."
+  "temuan": "Tiroid tidak membesar, tidak ada nodul.",
+  "sinonim": [
+   "tiroid",
+   "gondok",
+   "struma",
+   "thyroid"
+  ]
  },
  {
   "id": "lh-jvp",
@@ -380,28 +643,48 @@
    "dewasa": "JVP 5−2 cmH2O.",
    "anak": "JVP tidak meningkat.",
    "bayi": "JVP sulit dinilai, tidak tampak distensi vena leher."
-  }
+  },
+  "sinonim": [
+   "JVP",
+   "tekanan vena jugularis",
+   "jugular venous pressure"
+  ]
  },
  {
   "id": "lh-trakea",
   "grup": "Leher",
   "label": "Trakea",
   "aksi": "Periksa posisi trakea",
-  "temuan": "Trakea di tengah."
+  "temuan": "Trakea di tengah.",
+  "sinonim": [
+   "trakea",
+   "deviasi trakea",
+   "trachea"
+  ]
  },
  {
   "id": "lh-kaku",
   "grup": "Leher",
   "label": "Kaku kuduk",
   "aksi": "Periksa kaku kuduk",
-  "temuan": "Kaku kuduk negatif."
+  "temuan": "Kaku kuduk negatif.",
+  "sinonim": [
+   "kaku kuduk",
+   "neck stiffness",
+   "meningismus"
+  ]
  },
  {
   "id": "lh-bruit",
   "grup": "Leher",
   "label": "Bruit karotis",
   "aksi": "Auskultasi bruit karotis",
-  "temuan": "Tidak terdengar bruit karotis."
+  "temuan": "Tidak terdengar bruit karotis.",
+  "sinonim": [
+   "bruit karotis",
+   "karotis",
+   "carotid bruit"
+  ]
  },
  {
   "id": "jt-inspeksi",
@@ -412,49 +695,95 @@
    "dewasa": "Iktus kordis tidak tampak, teraba di ICS V linea midklavikularis kiri, tidak ada thrill.",
    "anak": "Iktus kordis teraba di ICS IV–V linea midklavikularis kiri, tidak ada thrill.",
    "bayi": "Iktus kordis teraba di ICS IV–V linea midklavikularis kiri, tidak ada thrill."
-  }
+  },
+  "sinonim": [
+   "iktus kordis",
+   "prekordium",
+   "palpasi jantung",
+   "thrill"
+  ]
  },
  {
   "id": "jt-perkusi",
   "grup": "Jantung",
   "label": "Perkusi",
   "aksi": "Perkusi batas jantung",
-  "temuan": "Batas jantung dalam batas normal."
+  "temuan": "Batas jantung dalam batas normal.",
+  "sinonim": [
+   "batas jantung",
+   "kardiomegali",
+   "perkusi jantung"
+  ]
  },
  {
   "id": "jt-auskultasi",
   "grup": "Jantung",
   "label": "Auskultasi",
   "aksi": "Auskultasi jantung",
-  "temuan": "BJ I–II reguler, tidak ada murmur, tidak ada gallop."
+  "temuan": "BJ I–II reguler, tidak ada murmur, tidak ada gallop.",
+  "sinonim": [
+   "bunyi jantung",
+   "murmur",
+   "gallop",
+   "heart sounds",
+   "BJ"
+  ]
  },
  {
   "id": "pr-inspeksi",
   "grup": "Paru",
   "label": "Inspeksi",
   "aksi": "Inspeksi dada",
-  "temuan": "Simetris statis dan dinamis, tidak ada retraksi."
+  "temuan": "Simetris statis dan dinamis, tidak ada retraksi.",
+  "sinonim": [
+   "inspeksi dada",
+   "bentuk dada",
+   "retraksi",
+   "simetris dada",
+   "chest inspection"
+  ]
  },
  {
   "id": "pr-palpasi",
   "grup": "Paru",
   "label": "Palpasi",
   "aksi": "Palpasi, fremitus taktil",
-  "temuan": "Gerak napas simetris, fremitus taktil kanan sama dengan kiri."
+  "temuan": "Gerak napas simetris, fremitus taktil kanan sama dengan kiri.",
+  "sinonim": [
+   "fremitus",
+   "taktil fremitus",
+   "ekspansi dada",
+   "chest palpation"
+  ]
  },
  {
   "id": "pr-perkusi",
   "grup": "Paru",
   "label": "Perkusi",
   "aksi": "Perkusi paru",
-  "temuan": "Sonor di kedua lapang paru."
+  "temuan": "Sonor di kedua lapang paru.",
+  "sinonim": [
+   "perkusi paru",
+   "sonor",
+   "redup",
+   "hipersonor",
+   "percussion"
+  ]
  },
  {
   "id": "pr-auskultasi",
   "grup": "Paru",
   "label": "Auskultasi",
   "aksi": "Auskultasi paru",
-  "temuan": "Vesikuler kanan dan kiri, tidak ada ronki, tidak ada mengi."
+  "temuan": "Vesikuler kanan dan kiri, tidak ada ronki, tidak ada mengi.",
+  "sinonim": [
+   "suara napas",
+   "ronki",
+   "wheezing",
+   "suara napas tambahan",
+   "vesikuler",
+   "lung sounds"
+  ]
  },
  {
   "id": "ab-inspeksi",
@@ -465,21 +794,39 @@
    "dewasa": "Datar, tidak ada distensi, tidak ada jejas.",
    "anak": "Datar, tidak ada distensi.",
    "bayi": "Supel, tali pusat kering (bila neonatus), tidak ada distensi."
-  }
+  },
+  "sinonim": [
+   "inspeksi abdomen",
+   "perut buncit",
+   "distensi",
+   "caput medusae"
+  ]
  },
  {
   "id": "ab-auskultasi",
   "grup": "Abdomen",
   "label": "Bising usus",
   "aksi": "Auskultasi bising usus",
-  "temuan": "Bising usus normal, 6–10 x/menit."
+  "temuan": "Bising usus normal, 6–10 x/menit.",
+  "sinonim": [
+   "bising usus",
+   "BU",
+   "peristaltik",
+   "bowel sounds"
+  ]
  },
  {
   "id": "ab-palpasi",
   "grup": "Abdomen",
   "label": "Palpasi",
   "aksi": "Palpasi nyeri tekan dan massa",
-  "temuan": "Supel, tidak ada nyeri tekan, tidak teraba massa."
+  "temuan": "Supel, tidak ada nyeri tekan, tidak teraba massa.",
+  "sinonim": [
+   "nyeri tekan abdomen",
+   "massa abdomen",
+   "defans",
+   "abdominal palpation"
+  ]
  },
  {
   "id": "ab-hepar",
@@ -490,35 +837,65 @@
    "dewasa": "Hepar tidak teraba.",
    "anak": "Hepar tidak teraba.",
    "bayi": "Hepar teraba 1 cm di bawah arkus kosta, tepi tajam (normal untuk bayi)."
-  }
+  },
+  "sinonim": [
+   "hepatomegali",
+   "hati",
+   "liver span",
+   "liver"
+  ]
  },
  {
   "id": "ab-lien",
   "grup": "Abdomen",
   "label": "Lien",
   "aksi": "Palpasi lien",
-  "temuan": "Lien tidak teraba."
+  "temuan": "Lien tidak teraba.",
+  "sinonim": [
+   "splenomegali",
+   "limpa",
+   "Schuffner",
+   "spleen"
+  ]
  },
  {
   "id": "ab-perkusi",
   "grup": "Abdomen",
   "label": "Perkusi",
   "aksi": "Perkusi abdomen, shifting dullness",
-  "temuan": "Timpani, shifting dullness negatif."
+  "temuan": "Timpani, shifting dullness negatif.",
+  "sinonim": [
+   "asites",
+   "shifting dullness",
+   "perkusi abdomen",
+   "ascites"
+  ]
  },
  {
   "id": "ab-mcburney",
   "grup": "Abdomen",
   "label": "Tanda apendisitis",
   "aksi": "Periksa McBurney, Rovsing, psoas, obturator",
-  "temuan": "McBurney, Rovsing, psoas, dan obturator negatif."
+  "temuan": "McBurney, Rovsing, psoas, dan obturator negatif.",
+  "sinonim": [
+   "McBurney",
+   "Rovsing",
+   "psoas",
+   "obturator",
+   "apendisitis"
+  ]
  },
  {
   "id": "ab-murphy",
   "grup": "Abdomen",
   "label": "Murphy",
   "aksi": "Periksa tanda Murphy",
-  "temuan": "Murphy negatif."
+  "temuan": "Murphy negatif.",
+  "sinonim": [
+   "Murphy sign",
+   "kandung empedu",
+   "kolesistitis"
+  ]
  },
  {
   "id": "ab-rt",
@@ -529,28 +906,54 @@
    "dewasa": "Tonus sfingter baik, mukosa licin, ampula tidak kolaps, tidak ada darah atau lendir pada sarung tangan.",
    "anak": "Tidak dilakukan rutin pada anak.",
    "bayi": "Tidak dilakukan rutin pada bayi."
-  }
+  },
+  "sinonim": [
+   "RT",
+   "rectal toucher",
+   "colok dubur",
+   "DRE",
+   "prostat"
+  ]
  },
  {
   "id": "ab-anus",
   "grup": "Abdomen",
   "label": "Inspeksi anus",
   "aksi": "Inspeksi regio perianal",
-  "temuan": "Tidak tampak benjolan, fisura, atau skin tag."
+  "temuan": "Tidak tampak benjolan, fisura, atau skin tag.",
+  "sinonim": [
+   "perianal",
+   "hemoroid",
+   "fisura ani",
+   "anus"
+  ]
  },
  {
   "id": "gn-eksterna",
   "grup": "Genitalia",
   "label": "Genitalia eksterna",
   "aksi": "Periksa genitalia eksterna",
-  "temuan": "Tidak ada kelainan, tidak ada duh atau lesi."
+  "temuan": "Tidak ada kelainan, tidak ada duh atau lesi.",
+  "sinonim": [
+   "genitalia eksterna",
+   "kelamin",
+   "vulva",
+   "penis",
+   "genitals"
+  ]
  },
  {
   "id": "gn-inguinal",
   "grup": "Genitalia",
   "label": "Inguinal",
   "aksi": "Periksa inguinal (hernia, KGB)",
-  "temuan": "Tidak ada benjolan, tidak teraba pembesaran KGB."
+  "temuan": "Tidak ada benjolan, tidak teraba pembesaran KGB.",
+  "sinonim": [
+   "hernia inguinal",
+   "lipat paha",
+   "KGB inguinal",
+   "groin"
+  ]
  },
  {
   "id": "gn-testis",
@@ -561,7 +964,13 @@
    "dewasa": "Kedua testis di skrotum, tidak nyeri, tidak membesar.",
    "anak": "Kedua testis di skrotum.",
    "bayi": "Kedua testis sudah turun ke skrotum."
-  }
+  },
+  "sinonim": [
+   "testis",
+   "skrotum",
+   "buah zakar",
+   "scrotum"
+  ]
  },
  {
   "id": "gn-inspekulo",
@@ -572,7 +981,13 @@
    "dewasa": "Porsio licin, ostium tertutup, tidak ada fluksus atau fluor.",
    "anak": "Tidak dilakukan pada anak.",
    "bayi": "Tidak dilakukan pada bayi."
-  }
+  },
+  "sinonim": [
+   "inspekulo",
+   "spekulum",
+   "serviks",
+   "speculum"
+  ]
  },
  {
   "id": "gn-bimanual",
@@ -583,63 +998,117 @@
    "dewasa": "Uterus normal, adneksa tidak teraba massa, tidak ada nyeri goyang porsio.",
    "anak": "Tidak dilakukan pada anak.",
    "bayi": "Tidak dilakukan pada bayi."
-  }
+  },
+  "sinonim": [
+   "bimanual",
+   "vaginal toucher",
+   "uterus adneksa",
+   "pelvic exam"
+  ]
  },
  {
   "id": "pg-cva",
   "grup": "Punggung/CVA",
   "label": "Nyeri ketok CVA",
   "aksi": "Periksa nyeri ketok CVA",
-  "temuan": "Nyeri ketok CVA negatif kanan dan kiri."
+  "temuan": "Nyeri ketok CVA negatif kanan dan kiri.",
+  "sinonim": [
+   "CVA",
+   "nyeri ketok ginjal",
+   "costovertebral angle",
+   "nyeri ketok pinggang"
+  ]
  },
  {
   "id": "pg-vertebra",
   "grup": "Punggung/CVA",
   "label": "Vertebra",
   "aksi": "Periksa tulang belakang",
-  "temuan": "Tidak ada deformitas, gibus, atau nyeri tekan vertebra."
+  "temuan": "Tidak ada deformitas, gibus, atau nyeri tekan vertebra.",
+  "sinonim": [
+   "tulang belakang",
+   "vertebra",
+   "spine",
+   "gibbus"
+  ]
  },
  {
   "id": "pg-sakral",
   "grup": "Punggung/CVA",
   "label": "Sakral",
   "aksi": "Periksa edema sakral dan dekubitus",
-  "temuan": "Tidak ada edema sakral atau luka tekan."
+  "temuan": "Tidak ada edema sakral atau luka tekan.",
+  "sinonim": [
+   "edema sakral",
+   "dekubitus",
+   "luka tekan",
+   "sacral"
+  ]
  },
  {
   "id": "ek-akral",
   "grup": "Ekstremitas",
   "label": "Akral dan CRT",
   "aksi": "Periksa akral dan CRT",
-  "temuan": "Akral hangat, CRT < 2 detik."
+  "temuan": "Akral hangat, CRT < 2 detik.",
+  "sinonim": [
+   "akral",
+   "CRT",
+   "capillary refill",
+   "perfusi perifer",
+   "akral dingin"
+  ]
  },
  {
   "id": "ek-edema",
   "grup": "Ekstremitas",
   "label": "Edema",
   "aksi": "Periksa edema tungkai",
-  "temuan": "Tidak ada edema."
+  "temuan": "Tidak ada edema.",
+  "sinonim": [
+   "edema",
+   "pitting edema",
+   "tungkai bengkak",
+   "kaki bengkak"
+  ]
  },
  {
   "id": "ek-nadi",
   "grup": "Ekstremitas",
   "label": "Pulsasi perifer",
   "aksi": "Raba pulsasi perifer",
-  "temuan": "Pulsasi radialis, dorsalis pedis, tibialis posterior teraba kuat dan simetris."
+  "temuan": "Pulsasi radialis, dorsalis pedis, tibialis posterior teraba kuat dan simetris.",
+  "sinonim": [
+   "pulsasi perifer",
+   "nadi dorsalis pedis",
+   "peripheral pulse"
+  ]
  },
  {
   "id": "ek-sendi",
   "grup": "Ekstremitas",
   "label": "Sendi",
   "aksi": "Periksa sendi",
-  "temuan": "Tidak ada bengkak, kemerahan, atau nyeri gerak sendi."
+  "temuan": "Tidak ada bengkak, kemerahan, atau nyeri gerak sendi.",
+  "sinonim": [
+   "sendi",
+   "artritis",
+   "pemeriksaan sendi",
+   "joint"
+  ]
  },
  {
   "id": "ek-kaki",
   "grup": "Ekstremitas",
   "label": "Pemeriksaan kaki",
   "aksi": "Periksa kaki (kulit, kuku, luka, deformitas)",
-  "temuan": "Kulit utuh, kuku normal, tidak ada luka, kalus, atau deformitas."
+  "temuan": "Kulit utuh, kuku normal, tidak ada luka, kalus, atau deformitas.",
+  "sinonim": [
+   "kaki diabetik",
+   "foot exam",
+   "ulkus kaki",
+   "deformitas kaki"
+  ]
  },
  {
   "id": "ek-monofilamen",
@@ -650,7 +1119,13 @@
    "dewasa": "Sensasi positif di 10 dari 10 titik kedua kaki.",
    "anak": "Tidak dilakukan rutin pada anak.",
    "bayi": "Tidak dilakukan pada bayi."
-  }
+  },
+  "sinonim": [
+   "monofilamen",
+   "neuropati",
+   "sensasi kaki",
+   "monofilament"
+  ]
  },
  {
   "id": "ek-abi",
@@ -661,42 +1136,77 @@
    "dewasa": "ABI 1,0–1,2 kanan dan kiri.",
    "anak": "Tidak dilakukan pada anak.",
    "bayi": "Tidak dilakukan pada bayi."
-  }
+  },
+  "sinonim": [
+   "ABI",
+   "ankle brachial index",
+   "PAD",
+   "ankle-brachial"
+  ]
  },
  {
   "id": "ek-jari",
   "grup": "Ekstremitas",
   "label": "Jari tabuh",
   "aksi": "Periksa jari tabuh dan sianosis",
-  "temuan": "Tidak ada jari tabuh atau sianosis perifer."
+  "temuan": "Tidak ada jari tabuh atau sianosis perifer.",
+  "sinonim": [
+   "clubbing",
+   "jari tabuh",
+   "sianosis",
+   "clubbing finger"
+  ]
  },
  {
   "id": "ek-gait",
   "grup": "Ekstremitas",
   "label": "Gait dan postur",
   "aksi": "Amati cara berjalan dan postur",
-  "temuan": "Gait normal, postur tegak."
+  "temuan": "Gait normal, postur tegak.",
+  "sinonim": [
+   "gait",
+   "cara berjalan",
+   "postur",
+   "berjalan"
+  ]
  },
  {
   "id": "kl-umum",
   "grup": "Kulit",
   "label": "Kulit",
   "aksi": "Inspeksi kulit",
-  "temuan": "Tidak ada ruam, ikterik, atau sianosis."
+  "temuan": "Tidak ada ruam, ikterik, atau sianosis.",
+  "sinonim": [
+   "kulit",
+   "inspeksi kulit",
+   "skin"
+  ]
  },
  {
   "id": "kl-turgor",
   "grup": "Kulit",
   "label": "Turgor",
   "aksi": "Periksa turgor",
-  "temuan": "Turgor kembali cepat."
+  "temuan": "Turgor kembali cepat.",
+  "sinonim": [
+   "turgor kulit",
+   "turgor",
+   "skin turgor",
+   "dehidrasi"
+  ]
  },
  {
   "id": "kl-ptekie",
   "grup": "Kulit",
   "label": "Ptekie",
   "aksi": "Periksa ptekie dan purpura",
-  "temuan": "Tidak ada ptekie atau purpura."
+  "temuan": "Tidak ada ptekie atau purpura.",
+  "sinonim": [
+   "ptekie",
+   "purpura",
+   "bintik merah",
+   "petechiae"
+  ]
  },
  {
   "id": "kl-rumpeleede",
@@ -707,35 +1217,63 @@
    "dewasa": "Uji tourniquet negatif (< 10 ptekie per inci persegi).",
    "anak": "Uji tourniquet negatif.",
    "bayi": "Tidak dilakukan pada bayi."
-  }
+  },
+  "sinonim": [
+   "Rumpel-Leede",
+   "uji tourniquet",
+   "tourniquet test"
+  ]
  },
  {
   "id": "kl-akantosis",
   "grup": "Kulit",
   "label": "Akantosis",
   "aksi": "Periksa lipatan kulit (akantosis nigrikans)",
-  "temuan": "Tidak ada akantosis nigrikans."
+  "temuan": "Tidak ada akantosis nigrikans.",
+  "sinonim": [
+   "akantosis nigrikans",
+   "acanthosis",
+   "kulit leher gelap"
+  ]
  },
  {
   "id": "kl-lesi",
   "grup": "Kulit",
   "label": "Lesi kulit",
   "aksi": "Deskripsikan lesi kulit (efloresensi)",
-  "temuan": "Tidak ada lesi kulit."
+  "temuan": "Tidak ada lesi kulit.",
+  "sinonim": [
+   "efloresensi",
+   "lesi kulit",
+   "ruam",
+   "UKK",
+   "skin lesion"
+  ]
  },
  {
   "id": "kl-bcg",
   "grup": "Kulit",
   "label": "Parut BCG",
   "aksi": "Periksa parut BCG di lengan kanan atas",
-  "temuan": "Parut BCG ada di lengan kanan atas."
+  "temuan": "Parut BCG ada di lengan kanan atas.",
+  "sinonim": [
+   "BCG",
+   "parut BCG",
+   "scar BCG"
+  ]
  },
  {
   "id": "en-cushing",
   "grup": "Kulit",
   "label": "Tanda Cushing",
   "aksi": "Periksa moon face, buffalo hump, striae, kelemahan otot proksimal",
-  "temuan": "Tidak ada tanda Cushing."
+  "temuan": "Tidak ada tanda Cushing.",
+  "sinonim": [
+   "Cushing",
+   "moon face",
+   "buffalo hump",
+   "striae"
+  ]
  },
  {
   "id": "nr-gcs",
@@ -746,21 +1284,39 @@
    "dewasa": "Orientasi orang, tempat, waktu baik.",
    "anak": "Kontak baik, sesuai usia.",
    "bayi": "Kontak baik, menatap, mengikuti benda."
-  }
+  },
+  "sinonim": [
+   "status mental",
+   "orientasi",
+   "mental status",
+   "MMSE"
+  ]
  },
  {
   "id": "nr-rangsang",
   "grup": "Neurologis",
   "label": "Rangsang meningeal",
   "aksi": "Periksa kaku kuduk, Brudzinski, Kernig",
-  "temuan": "Kaku kuduk, Brudzinski I–II, dan Kernig negatif."
+  "temuan": "Kaku kuduk, Brudzinski I–II, dan Kernig negatif.",
+  "sinonim": [
+   "rangsang meningeal",
+   "Brudzinski",
+   "Kernig",
+   "meningeal signs"
+  ]
  },
  {
   "id": "nr-kranial",
   "grup": "Neurologis",
   "label": "Saraf kranial",
   "aksi": "Periksa saraf kranial",
-  "temuan": "Saraf kranial I–XII dalam batas normal."
+  "temuan": "Saraf kranial I–XII dalam batas normal.",
+  "sinonim": [
+   "saraf kranial",
+   "nervus kranialis",
+   "N VII",
+   "cranial nerves"
+  ]
  },
  {
   "id": "nr-motorik",
@@ -771,7 +1327,13 @@
    "dewasa": "Kekuatan 5555 di keempat ekstremitas, tonus normal.",
    "anak": "Kekuatan 5555, tonus normal.",
    "bayi": "Gerak aktif simetris, tonus normal."
-  }
+  },
+  "sinonim": [
+   "kekuatan motorik",
+   "tonus",
+   "kekuatan otot",
+   "motor strength"
+  ]
  },
  {
   "id": "nr-sensorik",
@@ -782,14 +1344,26 @@
    "dewasa": "Sensasi raba, nyeri, dan suhu baik dan simetris.",
    "anak": "Sensorik baik.",
    "bayi": "Bereaksi terhadap rangsang raba simetris."
-  }
+  },
+  "sinonim": [
+   "sensorik",
+   "raba",
+   "sensibilitas",
+   "sensory"
+  ]
  },
  {
   "id": "nr-refleks",
   "grup": "Neurologis",
   "label": "Refleks fisiologis",
   "aksi": "Periksa refleks fisiologis",
-  "temuan": "Refleks biseps, triseps, patela, Achilles ++/++."
+  "temuan": "Refleks biseps, triseps, patela, Achilles ++/++.",
+  "sinonim": [
+   "refleks fisiologis",
+   "refleks tendon",
+   "KPR APR",
+   "reflexes"
+  ]
  },
  {
   "id": "nr-patologis",
@@ -800,7 +1374,13 @@
    "dewasa": "Babinski dan Chaddock negatif.",
    "anak": "Babinski negatif.",
    "bayi": "Babinski positif masih normal untuk usia < 1 tahun."
-  }
+  },
+  "sinonim": [
+   "Babinski",
+   "refleks patologis",
+   "Hoffmann",
+   "pathologic reflex"
+  ]
  },
  {
   "id": "nr-koordinasi",
@@ -811,7 +1391,13 @@
    "dewasa": "Tes jari-hidung dan tumit-lutut baik, Romberg negatif.",
    "anak": "Koordinasi baik, jalan stabil.",
    "bayi": "Tidak dinilai pada bayi."
-  }
+  },
+  "sinonim": [
+   "koordinasi",
+   "Romberg",
+   "tes jari hidung",
+   "cerebellar"
+  ]
  },
  {
   "id": "nr-primitif",
@@ -822,56 +1408,102 @@
    "dewasa": "Tidak relevan untuk dewasa.",
    "anak": "Refleks primitif sudah menghilang sesuai usia.",
    "bayi": "Refleks Moro, isap, dan genggam ada, simetris, sesuai usia."
-  }
+  },
+  "sinonim": [
+   "refleks primitif",
+   "Moro",
+   "refleks hisap",
+   "genggam"
+  ]
  },
  {
   "id": "sl-lokalis",
   "grup": "Status lokalis",
   "label": "Status lokalis",
   "aksi": "Periksa status lokalis keluhan",
-  "temuan": "Tidak tampak kelainan pada regio yang dikeluhkan."
+  "temuan": "Tidak tampak kelainan pada regio yang dikeluhkan.",
+  "sinonim": [
+   "status lokalis",
+   "lokalis",
+   "local status"
+  ]
  },
  {
   "id": "sl-luka",
   "grup": "Status lokalis",
   "label": "Luka",
   "aksi": "Deskripsikan luka",
-  "temuan": "Tidak ada luka."
+  "temuan": "Tidak ada luka.",
+  "sinonim": [
+   "deskripsi luka",
+   "luka",
+   "wound",
+   "vulnus"
+  ]
  },
  {
   "id": "sl-look",
   "grup": "Status lokalis",
   "label": "Look",
   "aksi": "Inspeksi lokal (warna, bengkak, deformitas)",
-  "temuan": "Tidak tampak kemerahan, bengkak, atau deformitas."
+  "temuan": "Tidak tampak kemerahan, bengkak, atau deformitas.",
+  "sinonim": [
+   "look",
+   "inspeksi lokal",
+   "deformitas",
+   "bengkak"
+  ]
  },
  {
   "id": "sl-feel",
   "grup": "Status lokalis",
   "label": "Feel",
   "aksi": "Palpasi lokal (hangat, nyeri tekan, krepitasi)",
-  "temuan": "Tidak hangat, tidak ada nyeri tekan atau krepitasi."
+  "temuan": "Tidak hangat, tidak ada nyeri tekan atau krepitasi.",
+  "sinonim": [
+   "feel",
+   "palpasi lokal",
+   "krepitasi",
+   "nyeri tekan lokal"
+  ]
  },
  {
   "id": "sl-move",
   "grup": "Status lokalis",
   "label": "Move",
   "aksi": "Nilai gerak aktif dan pasif (ROM)",
-  "temuan": "Gerak aktif dan pasif penuh, tidak nyeri."
+  "temuan": "Gerak aktif dan pasif penuh, tidak nyeri.",
+  "sinonim": [
+   "move",
+   "ROM",
+   "range of motion",
+   "gerak sendi"
+  ]
  },
  {
   "id": "lb-derajat",
   "grup": "Status lokalis",
   "label": "Derajat luka bakar",
   "aksi": "Nilai kedalaman luka bakar (warna, bula, nyeri, CRT)",
-  "temuan": "Tidak ada luka bakar."
+  "temuan": "Tidak ada luka bakar.",
+  "sinonim": [
+   "derajat luka bakar",
+   "kedalaman luka bakar",
+   "burn depth"
+  ]
  },
  {
   "id": "lb-luas",
   "grup": "Status lokalis",
   "label": "Luas luka bakar",
   "aksi": "Hitung luas luka bakar (rule of nines/telapak tangan)",
-  "temuan": "Tidak ada luka bakar."
+  "temuan": "Tidak ada luka bakar.",
+  "sinonim": [
+   "luas luka bakar",
+   "rule of nines",
+   "TBSA",
+   "luas permukaan tubuh"
+  ]
  },
  {
   "id": "ob-leopold",
@@ -882,7 +1514,12 @@
    "dewasa": "Pasien tidak sedang hamil.",
    "anak": "Tidak relevan.",
    "bayi": "Tidak relevan."
-  }
+  },
+  "sinonim": [
+   "Leopold",
+   "palpasi abdomen hamil",
+   "letak janin"
+  ]
  },
  {
   "id": "ob-djj",
@@ -893,7 +1530,13 @@
    "dewasa": "Pasien tidak sedang hamil.",
    "anak": "Tidak relevan.",
    "bayi": "Tidak relevan."
-  }
+  },
+  "sinonim": [
+   "DJJ",
+   "denyut jantung janin",
+   "fetal heart rate",
+   "Doppler"
+  ]
  },
  {
   "id": "ob-tfu",
@@ -904,7 +1547,12 @@
    "dewasa": "Pasien tidak sedang hamil.",
    "anak": "Tidak relevan.",
    "bayi": "Tidak relevan."
-  }
+  },
+  "sinonim": [
+   "TFU",
+   "tinggi fundus uteri",
+   "fundal height"
+  ]
  },
  {
   "id": "ob-his",
@@ -915,7 +1563,13 @@
    "dewasa": "Pasien tidak sedang hamil.",
    "anak": "Tidak relevan.",
    "bayi": "Tidak relevan."
-  }
+  },
+  "sinonim": [
+   "his",
+   "kontraksi rahim",
+   "kontraksi",
+   "uterine contractions"
+  ]
  },
  {
   "id": "ob-vt",
@@ -926,6 +1580,12 @@
    "dewasa": "Pasien tidak sedang hamil.",
    "anak": "Tidak relevan.",
    "bayi": "Tidak relevan."
-  }
+  },
+  "sinonim": [
+   "VT",
+   "pemeriksaan dalam",
+   "vaginal toucher",
+   "pembukaan serviks"
+  ]
  }
 ]

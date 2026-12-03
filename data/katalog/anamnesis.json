@@ -4,112 +4,204 @@
   "grup": "Keluhan utama",
   "label": "Identitas",
   "aksi": "Tanyakan nama, usia, alamat, pekerjaan, pembiayaan",
-  "jawab": "Sudah saya sebutkan di pendaftaran, Dok."
+  "jawab": "Sudah saya sebutkan di pendaftaran, Dok.",
+  "sinonim": [
+   "data diri",
+   "nama umur alamat",
+   "identity"
+  ]
  },
  {
   "id": "ku-kronologi",
   "grup": "Keluhan utama",
   "label": "Kronologi kejadian",
   "aksi": "Tanyakan waktu, tempat, pelaku, dan mekanisme kekerasan",
-  "jawab": "Tidak ada kejadian kekerasan, Dok."
+  "jawab": "Tidak ada kejadian kekerasan, Dok.",
+  "sinonim": [
+   "kronologi",
+   "kejadian kekerasan",
+   "mekanisme",
+   "chronology"
+  ]
  },
  {
   "id": "ku-kekerasan",
   "grup": "Keluhan utama",
   "label": "Riwayat kekerasan",
   "aksi": "Tanyakan kekerasan sebelumnya (fisik, seksual, psikis)",
-  "jawab": "Tidak pernah, Dok."
+  "jawab": "Tidak pernah, Dok.",
+  "sinonim": [
+   "kekerasan sebelumnya",
+   "KDRT",
+   "dipukul",
+   "abuse"
+  ]
  },
  {
   "id": "ku-aman",
   "grup": "Keluhan utama",
   "label": "Rasa aman",
   "aksi": "Tanyakan rasa aman dan tempat tinggal yang aman",
-  "jawab": "Aman, Dok."
+  "jawab": "Aman, Dok.",
+  "sinonim": [
+   "keamanan",
+   "tempat aman",
+   "safety"
+  ]
  },
  {
   "id": "ku-onset",
   "grup": "Keluhan utama",
   "label": "Onset",
   "aksi": "Tanyakan sejak kapan keluhan muncul",
-  "jawab": "Seperti yang tadi saya ceritakan, Dok."
+  "jawab": "Seperti yang tadi saya ceritakan, Dok.",
+  "sinonim": [
+   "sejak kapan",
+   "mulai kapan",
+   "kapan mulai",
+   "since when"
+  ]
  },
  {
   "id": "ku-lokasi",
   "grup": "Keluhan utama",
   "label": "Lokasi",
   "aksi": "Tanyakan lokasi keluhan",
-  "jawab": "Seperti yang tadi saya ceritakan, Dok."
+  "jawab": "Seperti yang tadi saya ceritakan, Dok.",
+  "sinonim": [
+   "letak keluhan",
+   "di mana sakitnya",
+   "location"
+  ]
  },
  {
   "id": "ku-kualitas",
   "grup": "Keluhan utama",
   "label": "Kualitas",
   "aksi": "Tanyakan sifat keluhan",
-  "jawab": "Susah dijelaskan, Dok."
+  "jawab": "Susah dijelaskan, Dok.",
+  "sinonim": [
+   "sifat nyeri",
+   "karakter keluhan",
+   "seperti apa rasanya",
+   "quality"
+  ]
  },
  {
   "id": "ku-durasi",
   "grup": "Keluhan utama",
   "label": "Durasi",
   "aksi": "Tanyakan lama dan pola keluhan",
-  "jawab": "Hilang timbul, Dok."
+  "jawab": "Hilang timbul, Dok.",
+  "sinonim": [
+   "lama keluhan",
+   "pola keluhan",
+   "terus menerus atau hilang timbul",
+   "duration"
+  ]
  },
  {
   "id": "ku-skala",
   "grup": "Keluhan utama",
   "label": "Skala",
   "aksi": "Tanyakan seberapa berat (skala 0–10)",
-  "jawab": "Sedang, Dok, sekitar lima."
+  "jawab": "Sedang, Dok, sekitar lima.",
+  "sinonim": [
+   "skala nyeri",
+   "VAS",
+   "NRS",
+   "derajat nyeri",
+   "severity"
+  ]
  },
  {
   "id": "ku-penjalaran",
   "grup": "Keluhan utama",
   "label": "Penjalaran",
   "aksi": "Tanyakan penjalaran keluhan",
-  "jawab": "Tidak menjalar, Dok."
+  "jawab": "Tidak menjalar, Dok.",
+  "sinonim": [
+   "menjalar",
+   "radiasi",
+   "radiation"
+  ]
  },
  {
   "id": "ku-pemberat",
   "grup": "Keluhan utama",
   "label": "Pemberat",
   "aksi": "Tanyakan faktor yang memperberat",
-  "jawab": "Tidak ada yang khusus, Dok."
+  "jawab": "Tidak ada yang khusus, Dok.",
+  "sinonim": [
+   "faktor pemberat",
+   "memperberat",
+   "bertambah berat",
+   "aggravating"
+  ]
  },
  {
   "id": "ku-peringan",
   "grup": "Keluhan utama",
   "label": "Peringan",
   "aksi": "Tanyakan faktor yang memperingan",
-  "jawab": "Belum tahu, Dok."
+  "jawab": "Belum tahu, Dok.",
+  "sinonim": [
+   "faktor peringan",
+   "memperingan",
+   "berkurang dengan",
+   "relieving"
+  ]
  },
  {
   "id": "ku-berulang",
   "grup": "Keluhan utama",
   "label": "Riwayat serupa",
   "aksi": "Tanyakan apakah pernah seperti ini",
-  "jawab": "Baru kali ini, Dok."
+  "jawab": "Baru kali ini, Dok.",
+  "sinonim": [
+   "keluhan serupa sebelumnya",
+   "pernah seperti ini",
+   "kambuh",
+   "recurrent"
+  ]
  },
  {
   "id": "ku-upaya",
   "grup": "Keluhan utama",
   "label": "Upaya berobat",
   "aksi": "Tanyakan sudah berobat ke mana",
-  "jawab": "Belum berobat ke mana-mana, Dok."
+  "jawab": "Belum berobat ke mana-mana, Dok.",
+  "sinonim": [
+   "sudah berobat",
+   "riwayat pengobatan",
+   "berobat ke mana",
+   "treatment history"
+  ]
  },
  {
   "id": "um-demam",
   "grup": "Umum/konstitusi",
   "label": "Demam",
   "aksi": "Tanyakan demam",
-  "jawab": "Tidak demam, Dok."
+  "jawab": "Tidak demam, Dok.",
+  "sinonim": [
+   "panas",
+   "febris",
+   "suhu tinggi",
+   "fever"
+  ]
  },
  {
   "id": "um-menggigil",
   "grup": "Umum/konstitusi",
   "label": "Menggigil",
   "aksi": "Tanyakan menggigil",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "kedinginan",
+   "rigor",
+   "chills"
+  ]
  },
  {
   "id": "um-lemas",
@@ -120,7 +212,14 @@
    "dewasa": "Tidak terlalu, Dok.",
    "anak": "Masih aktif main, Dok.",
    "bayi": "Masih aktif, Dok."
-  }
+  },
+  "sinonim": [
+   "lelah",
+   "letih",
+   "lesu",
+   "fatigue",
+   "malaise"
+  ]
  },
  {
   "id": "um-bb",
@@ -131,7 +230,13 @@
    "dewasa": "Berat badan tetap, Dok.",
    "anak": "Berat badannya naik sesuai umur, Dok.",
    "bayi": "Berat badannya naik sesuai umur, Dok."
-  }
+  },
+  "sinonim": [
+   "berat badan turun",
+   "penurunan berat badan",
+   "BB naik",
+   "weight loss"
+  ]
  },
  {
   "id": "um-nafsu",
@@ -142,28 +247,51 @@
    "dewasa": "Nafsu makan biasa, Dok.",
    "anak": "Makannya biasa, Dok.",
    "bayi": "Menyusu biasa, kuat, Dok."
-  }
+  },
+  "sinonim": [
+   "nafsu makan turun",
+   "anoreksia",
+   "selera makan",
+   "appetite"
+  ]
  },
  {
   "id": "um-keringat",
   "grup": "Umum/konstitusi",
   "label": "Keringat malam",
   "aksi": "Tanyakan keringat malam",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "keringat malam hari",
+   "berkeringat",
+   "night sweats"
+  ]
  },
  {
   "id": "um-tidur",
   "grup": "Umum/konstitusi",
   "label": "Pola tidur",
   "aksi": "Tanyakan gangguan tidur",
-  "jawab": "Tidur nyenyak, Dok."
+  "jawab": "Tidur nyenyak, Dok.",
+  "sinonim": [
+   "gangguan tidur",
+   "insomnia",
+   "pola tidur",
+   "sleep"
+  ]
  },
  {
   "id": "um-adl",
   "grup": "Umum/konstitusi",
   "label": "Aktivitas harian",
   "aksi": "Tanyakan kemampuan aktivitas sehari-hari",
-  "jawab": "Masih bisa beraktivitas seperti biasa, Dok."
+  "jawab": "Masih bisa beraktivitas seperti biasa, Dok.",
+  "sinonim": [
+   "aktivitas sehari-hari",
+   "ADL",
+   "kemandirian",
+   "daily activities"
+  ]
  },
  {
   "id": "mt-buram",
@@ -174,140 +302,256 @@
    "dewasa": "Tidak, Dok, pandangan jelas.",
    "anak": "Tidak ada keluhan melihat, Dok.",
    "bayi": "Tidak ada keluhan melihat, Dok."
-  }
+  },
+  "sinonim": [
+   "penglihatan kabur",
+   "pandangan buram",
+   "visus turun",
+   "blurred vision"
+  ]
  },
  {
   "id": "mt-merah",
   "grup": "Mata",
   "label": "Mata merah",
   "aksi": "Tanyakan mata merah",
-  "jawab": "Tidak merah, Dok."
+  "jawab": "Tidak merah, Dok.",
+  "sinonim": [
+   "mata merah",
+   "red eye",
+   "hiperemis mata"
+  ]
  },
  {
   "id": "mt-nyeri",
   "grup": "Mata",
   "label": "Nyeri mata",
   "aksi": "Tanyakan nyeri mata",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "sakit mata",
+   "nyeri bola mata",
+   "eye pain"
+  ]
  },
  {
   "id": "mt-sekret",
   "grup": "Mata",
   "label": "Kotoran mata",
   "aksi": "Tanyakan kotoran atau berair",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "belekan",
+   "kotoran mata",
+   "mata berair",
+   "discharge"
+  ]
  },
  {
   "id": "mt-ganda",
   "grup": "Mata",
   "label": "Penglihatan ganda",
   "aksi": "Tanyakan penglihatan ganda",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "diplopia",
+   "melihat dobel",
+   "double vision"
+  ]
  },
  {
   "id": "mt-silau",
   "grup": "Mata",
   "label": "Silau",
   "aksi": "Tanyakan silau atau melihat pelangi",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "fotofobia",
+   "halo",
+   "pelangi di sekitar lampu",
+   "photophobia"
+  ]
  },
  {
   "id": "mt-pencetus",
   "grup": "Mata",
   "label": "Pencetus",
   "aksi": "Tanyakan pencetus (ruang gelap, obat tetes baru)",
-  "jawab": "Tidak ada pencetus, Dok."
+  "jawab": "Tidak ada pencetus, Dok.",
+  "sinonim": [
+   "pencetus mata",
+   "ruang gelap",
+   "obat tetes mata baru",
+   "trigger"
+  ]
  },
  {
   "id": "th-pendengaran",
   "grup": "THT",
   "label": "Pendengaran",
   "aksi": "Tanyakan gangguan pendengaran",
-  "jawab": "Pendengaran baik, Dok."
+  "jawab": "Pendengaran baik, Dok.",
+  "sinonim": [
+   "tuli",
+   "kurang dengar",
+   "hearing loss",
+   "pendengaran turun"
+  ]
  },
  {
   "id": "th-telinga",
   "grup": "THT",
   "label": "Nyeri telinga",
   "aksi": "Tanyakan nyeri atau cairan telinga",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "otalgia",
+   "sakit telinga",
+   "cairan telinga",
+   "otore",
+   "ear pain"
+  ]
  },
  {
   "id": "th-pilek",
   "grup": "THT",
   "label": "Pilek",
   "aksi": "Tanyakan pilek atau hidung tersumbat",
-  "jawab": "Tidak pilek, Dok."
+  "jawab": "Tidak pilek, Dok.",
+  "sinonim": [
+   "hidung tersumbat",
+   "rinore",
+   "ingus",
+   "meler",
+   "runny nose"
+  ]
  },
  {
   "id": "th-mimisan",
   "grup": "THT",
   "label": "Mimisan",
   "aksi": "Tanyakan mimisan",
-  "jawab": "Tidak pernah, Dok."
+  "jawab": "Tidak pernah, Dok.",
+  "sinonim": [
+   "epistaksis",
+   "hidung berdarah",
+   "nosebleed"
+  ]
  },
  {
   "id": "th-tenggorok",
   "grup": "THT",
   "label": "Nyeri telan",
   "aksi": "Tanyakan nyeri tenggorok atau nyeri telan",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "sakit tenggorokan",
+   "nyeri menelan",
+   "odinofagia",
+   "sore throat"
+  ]
  },
  {
   "id": "th-suara",
   "grup": "THT",
   "label": "Suara serak",
   "aksi": "Tanyakan suara serak",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "serak",
+   "disfonia",
+   "hoarseness"
+  ]
  },
  {
   "id": "th-sariawan",
   "grup": "THT",
   "label": "Bercak mulut",
   "aksi": "Tanyakan sariawan atau bercak putih di mulut",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "sariawan",
+   "stomatitis",
+   "bercak putih mulut",
+   "oral thrush"
+  ]
  },
  {
   "id": "th-tinitus",
   "grup": "THT",
   "label": "Telinga berdenging",
   "aksi": "Tanyakan telinga berdenging",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "tinnitus",
+   "telinga berdenging",
+   "ringing ears"
+  ]
  },
  {
   "id": "th-vertigo",
   "grup": "THT",
   "label": "Pusing berputar",
   "aksi": "Tanyakan pusing berputar",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "vertigo",
+   "pusing berputar",
+   "dizziness"
+  ]
  },
  {
   "id": "th-sinus",
   "grup": "THT",
   "label": "Nyeri wajah/sinus",
   "aksi": "Tanyakan nyeri wajah, ingus kental, penciuman",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "sinusitis",
+   "nyeri wajah",
+   "ingus kental",
+   "penciuman turun",
+   "anosmia"
+  ]
  },
  {
   "id": "th-skor",
   "grup": "THT",
   "label": "Skor gejala hidung",
   "aksi": "Tanyakan kuesioner gejala hidung (TNSS, NOSE, ESS)",
-  "jawab": "Tidak ada keluhan berarti, Dok."
+  "jawab": "Tidak ada keluhan berarti, Dok.",
+  "sinonim": [
+   "TNSS",
+   "NOSE",
+   "ESS",
+   "skor gejala hidung"
+  ]
  },
  {
   "id": "kv-nyeridada",
   "grup": "Kardiovaskular",
   "label": "Nyeri dada",
   "aksi": "Tanyakan nyeri dada",
-  "jawab": "Tidak ada nyeri dada, Dok."
+  "jawab": "Tidak ada nyeri dada, Dok.",
+  "sinonim": [
+   "sakit dada",
+   "angina",
+   "dada terasa berat",
+   "chest pain"
+  ]
  },
  {
   "id": "kv-berdebar",
   "grup": "Kardiovaskular",
   "label": "Berdebar",
   "aksi": "Tanyakan dada berdebar",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "palpitasi",
+   "jantung berdebar",
+   "deg-degan",
+   "palpitation"
+  ]
  },
  {
   "id": "kv-sesakaktivitas",
@@ -318,112 +562,202 @@
    "dewasa": "Tidak, Dok, naik tangga kuat.",
    "anak": "Tidak, Dok, main lari-lari kuat.",
    "bayi": "Tidak, Dok, menyusu tidak terputus-putus."
-  }
+  },
+  "sinonim": [
+   "DOE",
+   "sesak saat aktivitas",
+   "dyspnea on exertion",
+   "mudah sesak"
+  ]
  },
  {
   "id": "kv-ortopnea",
   "grup": "Kardiovaskular",
   "label": "Ortopnea",
   "aksi": "Tanyakan sesak saat berbaring dan jumlah bantal",
-  "jawab": "Tidur dengan satu bantal, tidak sesak, Dok."
+  "jawab": "Tidur dengan satu bantal, tidak sesak, Dok.",
+  "sinonim": [
+   "orthopnea",
+   "sesak berbaring",
+   "jumlah bantal"
+  ]
  },
  {
   "id": "kv-pnd",
   "grup": "Kardiovaskular",
   "label": "Terbangun sesak",
   "aksi": "Tanyakan terbangun malam karena sesak",
-  "jawab": "Tidak pernah, Dok."
+  "jawab": "Tidak pernah, Dok.",
+  "sinonim": [
+   "PND",
+   "paroxysmal nocturnal dyspnea",
+   "terbangun sesak malam"
+  ]
  },
  {
   "id": "kv-edema",
   "grup": "Kardiovaskular",
   "label": "Bengkak kaki",
   "aksi": "Tanyakan bengkak kaki",
-  "jawab": "Tidak bengkak, Dok."
+  "jawab": "Tidak bengkak, Dok.",
+  "sinonim": [
+   "edema tungkai",
+   "kaki bengkak",
+   "leg swelling"
+  ]
  },
  {
   "id": "kv-klaudikasio",
   "grup": "Kardiovaskular",
   "label": "Nyeri tungkai jalan",
   "aksi": "Tanyakan nyeri betis saat berjalan",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "klaudikasio",
+   "nyeri betis berjalan",
+   "claudication"
+  ]
  },
  {
   "id": "kv-sinkop",
   "grup": "Kardiovaskular",
   "label": "Pingsan",
   "aksi": "Tanyakan pingsan",
-  "jawab": "Tidak pernah, Dok."
+  "jawab": "Tidak pernah, Dok.",
+  "sinonim": [
+   "sinkop",
+   "pingsan",
+   "tidak sadar sebentar",
+   "syncope"
+  ]
  },
  {
   "id": "kv-biru",
   "grup": "Kardiovaskular",
   "label": "Kebiruan",
   "aksi": "Tanyakan bibir atau ujung jari kebiruan",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "sianosis",
+   "kebiruan",
+   "bibir biru",
+   "cyanosis"
+  ]
  },
  {
   "id": "rs-batuk",
   "grup": "Respirasi",
   "label": "Batuk",
   "aksi": "Tanyakan batuk",
-  "jawab": "Tidak batuk, Dok."
+  "jawab": "Tidak batuk, Dok.",
+  "sinonim": [
+   "batuk",
+   "cough",
+   "batuk lama"
+  ]
  },
  {
   "id": "rs-dahak",
   "grup": "Respirasi",
   "label": "Dahak",
   "aksi": "Tanyakan dahak dan warnanya",
-  "jawab": "Tidak berdahak, Dok."
+  "jawab": "Tidak berdahak, Dok.",
+  "sinonim": [
+   "sputum",
+   "dahak",
+   "riak",
+   "warna dahak",
+   "phlegm"
+  ]
  },
  {
   "id": "rs-batukdarah",
   "grup": "Respirasi",
   "label": "Batuk darah",
   "aksi": "Tanyakan batuk darah",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "hemoptisis",
+   "batuk berdarah",
+   "hemoptysis"
+  ]
  },
  {
   "id": "rs-sesak",
   "grup": "Respirasi",
   "label": "Sesak napas",
   "aksi": "Tanyakan sesak napas",
-  "jawab": "Tidak sesak, Dok."
+  "jawab": "Tidak sesak, Dok.",
+  "sinonim": [
+   "dispnea",
+   "sesak napas",
+   "napas pendek",
+   "shortness of breath"
+  ]
  },
  {
   "id": "rs-mengi",
   "grup": "Respirasi",
   "label": "Mengi",
   "aksi": "Tanyakan napas berbunyi ngik-ngik",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "wheezing",
+   "mengi",
+   "napas berbunyi",
+   "ngik-ngik"
+  ]
  },
  {
   "id": "rs-nyeripleura",
   "grup": "Respirasi",
   "label": "Nyeri saat napas",
   "aksi": "Tanyakan nyeri dada saat menarik napas",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "nyeri pleuritik",
+   "nyeri dada saat napas",
+   "pleuritic pain"
+  ]
  },
  {
   "id": "rs-kontaktb",
   "grup": "Respirasi",
   "label": "Kontak TB",
   "aksi": "Tanyakan kontak dengan penderita batuk lama/TB",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "kontak TB",
+   "kontak tuberkulosis",
+   "serumah batuk lama",
+   "TB contact"
+  ]
  },
  {
   "id": "rs-ngorok",
   "grup": "Respirasi",
   "label": "Mendengkur",
   "aksi": "Tanyakan mendengkur atau henti napas saat tidur",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "mendengkur",
+   "ngorok",
+   "henti napas tidur",
+   "OSA",
+   "snoring"
+  ]
  },
  {
   "id": "gi-mual",
   "grup": "Gastrointestinal",
   "label": "Mual",
   "aksi": "Tanyakan mual",
-  "jawab": "Tidak mual, Dok."
+  "jawab": "Tidak mual, Dok.",
+  "sinonim": [
+   "nausea",
+   "eneg",
+   "mual-mual"
+  ]
  },
  {
   "id": "gi-muntah",
@@ -434,21 +768,38 @@
    "dewasa": "Tidak muntah, Dok.",
    "anak": "Tidak muntah, Dok.",
    "bayi": "Tidak muntah, gumoh sedikit sesudah menyusu saja, Dok."
-  }
+  },
+  "sinonim": [
+   "vomitus",
+   "muntah",
+   "isi muntahan",
+   "vomiting"
+  ]
  },
  {
   "id": "gi-nyeriperut",
   "grup": "Gastrointestinal",
   "label": "Nyeri perut",
   "aksi": "Tanyakan nyeri perut",
-  "jawab": "Tidak ada nyeri perut, Dok."
+  "jawab": "Tidak ada nyeri perut, Dok.",
+  "sinonim": [
+   "sakit perut",
+   "nyeri abdomen",
+   "abdominal pain"
+  ]
  },
  {
   "id": "gi-ulu",
   "grup": "Gastrointestinal",
   "label": "Nyeri ulu hati",
   "aksi": "Tanyakan nyeri ulu hati, hubungannya dengan makan",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "nyeri epigastrium",
+   "sakit maag",
+   "dispepsia",
+   "heartburn"
+  ]
  },
  {
   "id": "gi-bab",
@@ -459,56 +810,101 @@
    "dewasa": "BAB sekali sehari, lembek, Dok.",
    "anak": "BAB sekali sehari, Dok.",
    "bayi": "BAB 2–3 kali sehari, kuning, lembek, Dok."
-  }
+  },
+  "sinonim": [
+   "buang air besar",
+   "defekasi",
+   "frekuensi BAB",
+   "bowel habit"
+  ]
  },
  {
   "id": "gi-diare",
   "grup": "Gastrointestinal",
   "label": "Diare",
   "aksi": "Tanyakan BAB cair",
-  "jawab": "Tidak diare, Dok."
+  "jawab": "Tidak diare, Dok.",
+  "sinonim": [
+   "mencret",
+   "BAB cair",
+   "diarrhea"
+  ]
  },
  {
   "id": "gi-darah",
   "grup": "Gastrointestinal",
   "label": "BAB darah",
   "aksi": "Tanyakan BAB berdarah atau hitam",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "melena",
+   "hematokezia",
+   "BAB hitam",
+   "BAB berdarah"
+  ]
  },
  {
   "id": "gi-konstipasi",
   "grup": "Gastrointestinal",
   "label": "Sulit BAB",
   "aksi": "Tanyakan sulit BAB",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "sembelit",
+   "konstipasi",
+   "susah BAB",
+   "constipation"
+  ]
  },
  {
   "id": "gi-kuning",
   "grup": "Gastrointestinal",
   "label": "Kuning",
   "aksi": "Tanyakan mata atau kulit kuning",
-  "jawab": "Tidak kuning, Dok."
+  "jawab": "Tidak kuning, Dok.",
+  "sinonim": [
+   "ikterus",
+   "jaundice",
+   "mata kuning",
+   "kulit kuning"
+  ]
  },
  {
   "id": "gi-disfagia",
   "grup": "Gastrointestinal",
   "label": "Sulit menelan",
   "aksi": "Tanyakan sulit menelan",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "disfagia",
+   "susah menelan",
+   "dysphagia"
+  ]
  },
  {
   "id": "gi-kembung",
   "grup": "Gastrointestinal",
   "label": "Kembung",
   "aksi": "Tanyakan perut kembung atau membesar",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "distensi",
+   "perut membesar",
+   "begah",
+   "bloating"
+  ]
  },
  {
   "id": "gi-flatus",
   "grup": "Gastrointestinal",
   "label": "Kentut",
   "aksi": "Tanyakan masih bisa kentut",
-  "jawab": "Masih bisa kentut, Dok."
+  "jawab": "Masih bisa kentut, Dok.",
+  "sinonim": [
+   "flatus",
+   "buang angin",
+   "kentut"
+  ]
  },
  {
   "id": "gu-frekuensi",
@@ -519,56 +915,101 @@
    "dewasa": "BAK 5–6 kali sehari, malam jarang, Dok.",
    "anak": "BAK biasa, Dok.",
    "bayi": "Popok basah 6–8 kali sehari, Dok."
-  }
+  },
+  "sinonim": [
+   "sering kencing",
+   "nokturia",
+   "frekuensi BAK",
+   "frequency"
+  ]
  },
  {
   "id": "gu-nyeri",
   "grup": "Genitourinaria",
   "label": "Nyeri BAK",
   "aksi": "Tanyakan nyeri atau anyang-anyangan",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "disuria",
+   "anyang-anyangan",
+   "sakit kencing",
+   "dysuria"
+  ]
  },
  {
   "id": "gu-darah",
   "grup": "Genitourinaria",
   "label": "Kencing darah",
   "aksi": "Tanyakan kencing merah atau berdarah",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "hematuria",
+   "kencing berdarah",
+   "urin merah"
+  ]
  },
  {
   "id": "gu-busa",
   "grup": "Genitourinaria",
   "label": "Kencing berbusa",
   "aksi": "Tanyakan kencing berbusa",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "proteinuria",
+   "urin berbusa",
+   "foamy urine"
+  ]
  },
  {
   "id": "gu-pancaran",
   "grup": "Genitourinaria",
   "label": "Pancaran kencing",
   "aksi": "Tanyakan pancaran lemah atau mengedan",
-  "jawab": "Lancar, Dok."
+  "jawab": "Lancar, Dok.",
+  "sinonim": [
+   "pancaran lemah",
+   "mengedan saat kencing",
+   "hesitansi",
+   "LUTS"
+  ]
  },
  {
   "id": "gu-volume",
   "grup": "Genitourinaria",
   "label": "Jumlah kencing",
   "aksi": "Tanyakan jumlah kencing berkurang",
-  "jawab": "Jumlahnya biasa, Dok."
+  "jawab": "Jumlahnya biasa, Dok.",
+  "sinonim": [
+   "oliguria",
+   "kencing sedikit",
+   "produksi urin turun"
+  ]
  },
  {
   "id": "gu-pinggang",
   "grup": "Genitourinaria",
   "label": "Nyeri pinggang",
   "aksi": "Tanyakan nyeri pinggang",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "nyeri ketok CVA",
+   "sakit pinggang",
+   "flank pain",
+   "kolik"
+  ]
  },
  {
   "id": "gu-keputihan",
   "grup": "Genitourinaria",
   "label": "Keputihan/duh",
   "aksi": "Tanyakan keputihan atau duh dari kelamin",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "fluor albus",
+   "duh tubuh",
+   "keluar cairan kelamin",
+   "discharge"
+  ]
  },
  {
   "id": "gu-ereksi",
@@ -579,294 +1020,528 @@
    "dewasa": "Tidak ada masalah, Dok.",
    "anak": "Tidak relevan untuk anak.",
    "bayi": "Tidak relevan untuk bayi."
-  }
+  },
+  "sinonim": [
+   "impotensi",
+   "disfungsi ereksi",
+   "DE",
+   "erectile dysfunction"
+  ]
  },
  {
   "id": "gu-ipss",
   "grup": "Genitourinaria",
   "label": "Skor IPSS",
   "aksi": "Tanyakan kuesioner IPSS dan kualitas hidup",
-  "jawab": "Skor IPSS 3, kualitas hidup baik."
+  "jawab": "Skor IPSS 3, kualitas hidup baik.",
+  "sinonim": [
+   "IPSS",
+   "skor prostat",
+   "kualitas hidup BAK"
+  ]
  },
  {
   "id": "nr-sakitkepala",
   "grup": "Neurologi",
   "label": "Sakit kepala",
   "aksi": "Tanyakan sakit kepala",
-  "jawab": "Tidak sakit kepala, Dok."
+  "jawab": "Tidak sakit kepala, Dok.",
+  "sinonim": [
+   "sefalgia",
+   "pusing",
+   "nyeri kepala",
+   "headache"
+  ]
  },
  {
   "id": "nr-kejang",
   "grup": "Neurologi",
   "label": "Kejang",
   "aksi": "Tanyakan kejang",
-  "jawab": "Tidak pernah kejang, Dok."
+  "jawab": "Tidak pernah kejang, Dok.",
+  "sinonim": [
+   "konvulsi",
+   "seizure",
+   "step",
+   "kejang-kejang"
+  ]
  },
  {
   "id": "nr-lemahsisi",
   "grup": "Neurologi",
   "label": "Lemah sesisi",
   "aksi": "Tanyakan kelemahan satu sisi tubuh",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "hemiparesis",
+   "lumpuh separuh",
+   "lemah sebelah",
+   "weakness"
+  ]
  },
  {
   "id": "nr-pelo",
   "grup": "Neurologi",
   "label": "Bicara pelo",
   "aksi": "Tanyakan bicara pelo atau mulut mencong",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "disartria",
+   "bicara cadel",
+   "mulut mencong",
+   "slurred speech"
+  ]
  },
  {
   "id": "nr-kesemutan",
   "grup": "Neurologi",
   "label": "Kesemutan",
   "aksi": "Tanyakan kesemutan atau baal",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "parestesia",
+   "baal",
+   "kebas",
+   "mati rasa",
+   "numbness"
+  ]
  },
  {
   "id": "nr-kesadaran",
   "grup": "Neurologi",
   "label": "Penurunan kesadaran",
   "aksi": "Tanyakan pernah tidak sadar atau mengantuk terus",
-  "jawab": "Tidak, Dok, sadar terus."
+  "jawab": "Tidak, Dok, sadar terus.",
+  "sinonim": [
+   "penurunan kesadaran",
+   "tidak sadar",
+   "mengantuk",
+   "somnolen"
+  ]
  },
  {
   "id": "nr-penglihatan",
   "grup": "Neurologi",
   "label": "Gangguan lapang pandang",
   "aksi": "Tanyakan pandangan tiba-tiba hilang sebagian",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "lapang pandang",
+   "hemianopia",
+   "pandangan hilang sebagian"
+  ]
  },
  {
   "id": "nr-tremor",
   "grup": "Neurologi",
   "label": "Gemetar",
   "aksi": "Tanyakan tangan gemetar",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "tremor",
+   "gemetar",
+   "tangan bergetar"
+  ]
  },
  {
   "id": "nr-kakukuduk",
   "grup": "Neurologi",
   "label": "Leher kaku",
   "aksi": "Tanyakan leher kaku",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "kaku kuduk",
+   "leher kaku",
+   "neck stiffness"
+  ]
  },
  {
   "id": "nr-trauma",
   "grup": "Neurologi",
   "label": "Trauma kepala",
   "aksi": "Tanyakan riwayat benturan kepala",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "cedera kepala",
+   "benturan kepala",
+   "head injury"
+  ]
  },
  {
   "id": "hm-pucat",
   "grup": "Hematologi",
   "label": "Pucat",
   "aksi": "Tanyakan tampak pucat",
-  "jawab": "Tidak pucat, Dok."
+  "jawab": "Tidak pucat, Dok.",
+  "sinonim": [
+   "anemia",
+   "pucat",
+   "pale"
+  ]
  },
  {
   "id": "hm-perdarahan",
   "grup": "Hematologi",
   "label": "Mudah berdarah",
   "aksi": "Tanyakan gusi berdarah atau sulit berhenti berdarah",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "gusi berdarah",
+   "perdarahan",
+   "sulit berhenti berdarah",
+   "bleeding"
+  ]
  },
  {
   "id": "hm-memar",
   "grup": "Hematologi",
   "label": "Mudah memar",
   "aksi": "Tanyakan lebam tanpa sebab",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "lebam",
+   "memar",
+   "bruising",
+   "ekimosis"
+  ]
  },
  {
   "id": "hm-benjolan",
   "grup": "Hematologi",
   "label": "Benjolan",
   "aksi": "Tanyakan benjolan di leher, ketiak, lipat paha",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "limfadenopati",
+   "pembesaran KGB",
+   "benjolan ketiak",
+   "lump"
+  ]
  },
  {
   "id": "hm-transfusi",
   "grup": "Hematologi",
   "label": "Riwayat transfusi",
   "aksi": "Tanyakan riwayat transfusi",
-  "jawab": "Belum pernah, Dok."
+  "jawab": "Belum pernah, Dok.",
+  "sinonim": [
+   "transfusi darah",
+   "pernah transfusi",
+   "transfusion"
+  ]
  },
  {
   "id": "en-haus",
   "grup": "Endokrin",
   "label": "Sering haus",
   "aksi": "Tanyakan sering haus",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "polidipsia",
+   "sering haus",
+   "thirst"
+  ]
  },
  {
   "id": "en-poliuri",
   "grup": "Endokrin",
   "label": "Sering kencing",
   "aksi": "Tanyakan banyak kencing",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "poliuria",
+   "sering kencing",
+   "banyak kencing"
+  ]
  },
  {
   "id": "en-lapar",
   "grup": "Endokrin",
   "label": "Sering lapar",
   "aksi": "Tanyakan cepat lapar",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "polifagia",
+   "sering lapar",
+   "hunger"
+  ]
  },
  {
   "id": "en-panas",
   "grup": "Endokrin",
   "label": "Tidak tahan panas",
   "aksi": "Tanyakan tidak tahan panas atau dingin",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "intoleransi panas",
+   "tidak tahan dingin",
+   "heat intolerance"
+  ]
  },
  {
   "id": "en-leher",
   "grup": "Endokrin",
   "label": "Benjolan leher",
   "aksi": "Tanyakan benjolan di leher depan",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "gondok",
+   "struma",
+   "benjolan leher depan",
+   "goiter"
+  ]
  },
  {
   "id": "en-luka",
   "grup": "Endokrin",
   "label": "Luka sulit sembuh",
   "aksi": "Tanyakan luka lama sembuh",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "luka lama sembuh",
+   "ulkus",
+   "wound healing"
+  ]
  },
  {
   "id": "en-hipo",
   "grup": "Endokrin",
   "label": "Gejala hipoglikemia",
   "aksi": "Tanyakan keringat dingin, gemetar, lapar mendadak",
-  "jawab": "Tidak pernah, Dok."
+  "jawab": "Tidak pernah, Dok.",
+  "sinonim": [
+   "hipoglikemia",
+   "keringat dingin",
+   "gemetar lapar",
+   "hypoglycemia"
+  ]
  },
  {
   "id": "kl-ruam",
   "grup": "Kulit",
   "label": "Ruam",
   "aksi": "Tanyakan ruam atau bercak",
-  "jawab": "Tidak ada ruam, Dok."
+  "jawab": "Tidak ada ruam, Dok.",
+  "sinonim": [
+   "ruam",
+   "bercak kulit",
+   "rash",
+   "eflorensi"
+  ]
  },
  {
   "id": "kl-gatal",
   "grup": "Kulit",
   "label": "Gatal",
   "aksi": "Tanyakan gatal",
-  "jawab": "Tidak gatal, Dok."
+  "jawab": "Tidak gatal, Dok.",
+  "sinonim": [
+   "pruritus",
+   "gatal",
+   "itch"
+  ]
  },
  {
   "id": "kl-luka",
   "grup": "Kulit",
   "label": "Luka",
   "aksi": "Tanyakan luka di kulit",
-  "jawab": "Tidak ada luka, Dok."
+  "jawab": "Tidak ada luka, Dok.",
+  "sinonim": [
+   "luka kulit",
+   "lesi kulit",
+   "ulkus kulit",
+   "wound"
+  ]
  },
  {
   "id": "kl-rambut",
   "grup": "Kulit",
   "label": "Rambut rontok",
   "aksi": "Tanyakan rambut rontok",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "alopesia",
+   "rambut rontok",
+   "hair loss"
+  ]
  },
  {
   "id": "kl-kuku",
   "grup": "Kulit",
   "label": "Kelainan kuku",
   "aksi": "Tanyakan perubahan kuku",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "kuku",
+   "kelainan kuku",
+   "nail"
+  ]
  },
  {
   "id": "kl-bercak",
   "grup": "Kulit",
   "label": "Bercak mati rasa",
   "aksi": "Tanyakan bercak kulit yang mati rasa",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "bercak mati rasa",
+   "hipoestesi",
+   "kusta",
+   "numb patch"
+  ]
  },
  {
   "id": "ms-sendi",
   "grup": "Muskuloskeletal",
   "label": "Nyeri sendi",
   "aksi": "Tanyakan nyeri sendi dan sendi mana",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "artralgia",
+   "nyeri sendi",
+   "joint pain"
+  ]
  },
  {
   "id": "ms-bengkak",
   "grup": "Muskuloskeletal",
   "label": "Sendi bengkak",
   "aksi": "Tanyakan sendi bengkak atau merah",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "sendi bengkak",
+   "artritis",
+   "sendi merah",
+   "joint swelling"
+  ]
  },
  {
   "id": "ms-kaku",
   "grup": "Muskuloskeletal",
   "label": "Kaku pagi",
   "aksi": "Tanyakan kaku sendi pagi hari dan lamanya",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "kaku pagi",
+   "morning stiffness",
+   "kaku sendi"
+  ]
  },
  {
   "id": "ms-punggung",
   "grup": "Muskuloskeletal",
   "label": "Nyeri punggung",
   "aksi": "Tanyakan nyeri punggung atau pinggang bawah",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "nyeri punggung",
+   "low back pain",
+   "LBP",
+   "sakit pinggang bawah"
+  ]
  },
  {
   "id": "ms-otot",
   "grup": "Muskuloskeletal",
   "label": "Nyeri otot",
   "aksi": "Tanyakan nyeri otot",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "mialgia",
+   "nyeri otot",
+   "pegal",
+   "myalgia"
+  ]
  },
  {
   "id": "ms-trauma",
   "grup": "Muskuloskeletal",
   "label": "Riwayat trauma",
   "aksi": "Tanyakan jatuh atau cedera",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "trauma",
+   "jatuh",
+   "cedera",
+   "injury"
+  ]
  },
  {
   "id": "ms-gerak",
   "grup": "Muskuloskeletal",
   "label": "Keterbatasan gerak",
   "aksi": "Tanyakan sulit menggerakkan anggota gerak",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "keterbatasan gerak",
+   "ROM",
+   "sulit bergerak"
+  ]
  },
  {
   "id": "ai-gatal",
   "grup": "Alergi/imun",
   "label": "Biduran",
   "aksi": "Tanyakan biduran atau bentol gatal",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "urtikaria",
+   "biduran",
+   "kaligata",
+   "hives"
+  ]
  },
  {
   "id": "ai-bengkak",
   "grup": "Alergi/imun",
   "label": "Bengkak bibir/mata",
   "aksi": "Tanyakan bengkak bibir, kelopak mata",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "angioedema",
+   "bibir bengkak",
+   "mata bengkak",
+   "swelling"
+  ]
  },
  {
   "id": "ai-atopi",
   "grup": "Alergi/imun",
   "label": "Atopi",
   "aksi": "Tanyakan asma, eksim, rinitis alergi",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "atopi",
+   "riwayat alergi",
+   "eksim",
+   "rinitis alergi"
+  ]
  },
  {
   "id": "ai-pemicu",
   "grup": "Alergi/imun",
   "label": "Pemicu alergi",
   "aksi": "Tanyakan pemicu (makanan, debu, obat, sengatan)",
-  "jawab": "Tidak tahu ada pemicu, Dok."
+  "jawab": "Tidak tahu ada pemicu, Dok.",
+  "sinonim": [
+   "pemicu alergi",
+   "alergen",
+   "trigger",
+   "sengatan"
+  ]
  },
  {
   "id": "ai-infeksi",
   "grup": "Alergi/imun",
   "label": "Infeksi berulang",
   "aksi": "Tanyakan sering sakit atau infeksi berulang",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "infeksi berulang",
+   "sering sakit",
+   "recurrent infection"
+  ]
  },
  {
   "id": "ai-hiv",
@@ -877,56 +1552,104 @@
    "dewasa": "Tidak ada, Dok.",
    "anak": "Tidak ada, Dok.",
    "bayi": "Ibunya sehat, tidak ada risiko, Dok."
-  }
+  },
+  "sinonim": [
+   "faktor risiko HIV",
+   "jarum suntik",
+   "seks berisiko",
+   "HIV risk"
+  ]
  },
  {
   "id": "ps-mood",
   "grup": "Psikiatri",
   "label": "Suasana hati",
   "aksi": "Tanyakan sedih atau kehilangan minat",
-  "jawab": "Biasa saja, Dok."
+  "jawab": "Biasa saja, Dok.",
+  "sinonim": [
+   "depresi",
+   "sedih",
+   "mood",
+   "kehilangan minat",
+   "anhedonia"
+  ]
  },
  {
   "id": "ps-cemas",
   "grup": "Psikiatri",
   "label": "Cemas",
   "aksi": "Tanyakan cemas atau khawatir berlebihan",
-  "jawab": "Agak khawatir dengan sakitnya saja, Dok."
+  "jawab": "Agak khawatir dengan sakitnya saja, Dok.",
+  "sinonim": [
+   "ansietas",
+   "cemas",
+   "khawatir",
+   "anxiety"
+  ]
  },
  {
   "id": "ps-tidur",
   "grup": "Psikiatri",
   "label": "Sulit tidur",
   "aksi": "Tanyakan sulit tidur atau terbangun dini",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "insomnia",
+   "sulit tidur",
+   "terbangun dini"
+  ]
  },
  {
   "id": "ps-halusinasi",
   "grup": "Psikiatri",
   "label": "Halusinasi",
   "aksi": "Tanyakan mendengar suara atau melihat hal yang orang lain tidak lihat",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "halusinasi",
+   "mendengar bisikan",
+   "melihat bayangan",
+   "hallucination"
+  ]
  },
  {
   "id": "ps-bunuhdiri",
   "grup": "Psikiatri",
   "label": "Ide bunuh diri",
   "aksi": "Tanyakan pikiran menyakiti diri",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "bunuh diri",
+   "menyakiti diri",
+   "suicide",
+   "self harm"
+  ]
  },
  {
   "id": "ps-stres",
   "grup": "Psikiatri",
   "label": "Stresor",
   "aksi": "Tanyakan masalah keluarga, pekerjaan, sekolah",
-  "jawab": "Tidak ada masalah besar, Dok."
+  "jawab": "Tidak ada masalah besar, Dok.",
+  "sinonim": [
+   "stres",
+   "stresor",
+   "masalah keluarga",
+   "masalah pekerjaan"
+  ]
  },
  {
   "id": "ps-harapan",
   "grup": "Psikiatri",
   "label": "Kekhawatiran",
   "aksi": "Tanyakan kekhawatiran dan harapan pasien",
-  "jawab": "Ingin tahu sakit saya apa dan bagaimana mengobatinya, Dok."
+  "jawab": "Ingin tahu sakit saya apa dan bagaimana mengobatinya, Dok.",
+  "sinonim": [
+   "ICE",
+   "kekhawatiran pasien",
+   "harapan pasien",
+   "concern"
+  ]
  },
  {
   "id": "og-haid",
@@ -937,7 +1660,14 @@
    "dewasa": "Haid teratur tiap bulan, Dok.",
    "anak": "Belum relevan.",
    "bayi": "Belum relevan."
-  }
+  },
+  "sinonim": [
+   "menstruasi",
+   "HPHT",
+   "siklus haid",
+   "menarche",
+   "menses"
+  ]
  },
  {
   "id": "og-menopause",
@@ -948,7 +1678,12 @@
    "dewasa": "Belum, Dok.",
    "anak": "Belum relevan.",
    "bayi": "Belum relevan."
-  }
+  },
+  "sinonim": [
+   "menopause",
+   "sudah tidak haid",
+   "mati haid"
+  ]
  },
  {
   "id": "og-hamil",
@@ -959,7 +1694,13 @@
    "dewasa": "Tidak sedang hamil, Dok.",
    "anak": "Belum relevan.",
    "bayi": "Belum relevan."
-  }
+  },
+  "sinonim": [
+   "telat haid",
+   "kemungkinan hamil",
+   "amenore",
+   "pregnancy"
+  ]
  },
  {
   "id": "og-paritas",
@@ -970,7 +1711,13 @@
    "dewasa": "Anak dua, lahir normal, Dok.",
    "anak": "Belum relevan.",
    "bayi": "Belum relevan."
-  }
+  },
+  "sinonim": [
+   "GPA",
+   "gravida para abortus",
+   "jumlah anak",
+   "obstetric history"
+  ]
  },
  {
   "id": "og-bblahir",
@@ -981,7 +1728,12 @@
    "dewasa": "Berat anak-anak saya sekitar 3 kilo, Dok.",
    "anak": "Belum relevan.",
    "bayi": "Belum relevan."
-  }
+  },
+  "sinonim": [
+   "berat lahir bayi sebelumnya",
+   "makrosomia",
+   "birth weight"
+  ]
  },
  {
   "id": "og-kb",
@@ -992,7 +1744,14 @@
    "dewasa": "Pakai KB suntik, Dok.",
    "anak": "Belum relevan.",
    "bayi": "Belum relevan."
-  }
+  },
+  "sinonim": [
+   "KB",
+   "kontrasepsi",
+   "pil KB",
+   "IUD",
+   "contraception"
+  ]
  },
  {
   "id": "og-perdarahan",
@@ -1003,14 +1762,26 @@
    "dewasa": "Tidak, Dok.",
    "anak": "Belum relevan.",
    "bayi": "Belum relevan."
-  }
+  },
+  "sinonim": [
+   "perdarahan pervaginam",
+   "flek",
+   "spotting",
+   "vaginal bleeding"
+  ]
  },
  {
   "id": "og-jaringan",
   "grup": "Obstetri-ginekologi",
   "label": "Keluar jaringan",
   "aksi": "Tanyakan keluar jaringan atau gumpalan dari jalan lahir",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "keluar jaringan",
+   "gumpalan darah",
+   "abortus",
+   "products of conception"
+  ]
  },
  {
   "id": "og-anc",
@@ -1021,7 +1792,13 @@
    "dewasa": "Tidak sedang hamil, Dok.",
    "anak": "Belum relevan.",
    "bayi": "Ibu rutin periksa ke bidan waktu hamil, Dok."
-  }
+  },
+  "sinonim": [
+   "ANC",
+   "antenatal care",
+   "periksa kehamilan",
+   "kontrol hamil"
+  ]
  },
  {
   "id": "og-gerakjanin",
@@ -1032,7 +1809,12 @@
    "dewasa": "Tidak sedang hamil, Dok.",
    "anak": "Belum relevan.",
    "bayi": "Belum relevan."
-  }
+  },
+  "sinonim": [
+   "gerakan janin",
+   "janin bergerak",
+   "fetal movement"
+  ]
  },
  {
   "id": "og-kelahiran",
@@ -1043,7 +1825,13 @@
    "dewasa": "Lahir normal cukup bulan, Dok.",
    "anak": "Lahir normal cukup bulan, berat 3 kilo, langsung menangis, Dok.",
    "bayi": "Lahir normal cukup bulan, berat 3 kilo, langsung menangis, Dok."
-  }
+  },
+  "sinonim": [
+   "riwayat kelahiran",
+   "riwayat persalinan anak",
+   "BBL",
+   "birth history"
+  ]
  },
  {
   "id": "tk-motorik",
@@ -1054,7 +1842,13 @@
    "dewasa": "Tidak relevan untuk dewasa.",
    "anak": "Sesuai teman sebayanya, Dok.",
    "bayi": "Sudah bisa sesuai umurnya, Dok."
-  }
+  },
+  "sinonim": [
+   "tumbuh kembang motorik",
+   "milestone",
+   "duduk berdiri berjalan",
+   "motor development"
+  ]
  },
  {
   "id": "tk-bicara",
@@ -1065,7 +1859,12 @@
    "dewasa": "Tidak relevan untuk dewasa.",
    "anak": "Bicara lancar sesuai umur, Dok.",
    "bayi": "Sudah mengoceh sesuai umurnya, Dok."
-  }
+  },
+  "sinonim": [
+   "perkembangan bahasa",
+   "bicara",
+   "speech delay"
+  ]
  },
  {
   "id": "tk-sosial",
@@ -1076,7 +1875,12 @@
    "dewasa": "Tidak relevan untuk dewasa.",
    "anak": "Main dengan teman biasa, Dok.",
    "bayi": "Sudah senyum dan menatap, Dok."
-  }
+  },
+  "sinonim": [
+   "perkembangan sosial",
+   "interaksi",
+   "social"
+  ]
  },
  {
   "id": "tk-kms",
@@ -1087,7 +1891,13 @@
    "dewasa": "Tidak relevan untuk dewasa.",
    "anak": "Garis di buku KIA naik terus, Dok.",
    "bayi": "Garis di buku KIA naik terus, Dok."
-  }
+  },
+  "sinonim": [
+   "KMS",
+   "buku KIA",
+   "grafik berat badan",
+   "growth chart"
+  ]
  },
  {
   "id": "tk-asi",
@@ -1098,7 +1908,13 @@
    "dewasa": "Tidak relevan untuk dewasa.",
    "anak": "ASI eksklusif 6 bulan, sekarang makan menu keluarga, Dok.",
    "bayi": "ASI saja, kuat menyusu, Dok."
-  }
+  },
+  "sinonim": [
+   "ASI",
+   "ASI eksklusif",
+   "menyusui",
+   "breastfeeding"
+  ]
  },
  {
   "id": "tk-mpasi",
@@ -1109,7 +1925,12 @@
    "dewasa": "Mulai 6 bulan, bubur sesuai usia 3 kali sehari, Dok.",
    "anak": "Mulai 6 bulan, bubur sesuai usia 3 kali sehari, Dok.",
    "bayi": "Mulai 6 bulan, bubur sesuai usia, Dok."
-  }
+  },
+  "sinonim": [
+   "MPASI",
+   "makanan pendamping ASI",
+   "complementary feeding"
+  ]
  },
  {
   "id": "tk-sekolah",
@@ -1120,7 +1941,12 @@
    "dewasa": "Tidak relevan untuk dewasa.",
    "anak": "Di sekolah biasa saja, naik kelas terus, Dok.",
    "bayi": "Belum sekolah."
-  }
+  },
+  "sinonim": [
+   "prestasi sekolah",
+   "nilai sekolah",
+   "school performance"
+  ]
  },
  {
   "id": "rpd-ht",
@@ -1131,7 +1957,13 @@
    "dewasa": "Tidak pernah dibilang darah tinggi, Dok.",
    "anak": "Tidak pernah, Dok.",
    "bayi": "Tidak pernah, Dok."
-  }
+  },
+  "sinonim": [
+   "riwayat hipertensi",
+   "darah tinggi",
+   "tensi tinggi",
+   "hypertension"
+  ]
  },
  {
   "id": "rpd-dm",
@@ -1142,49 +1974,88 @@
    "dewasa": "Tidak pernah, Dok. Gula belum pernah dicek.",
    "anak": "Tidak pernah, Dok.",
    "bayi": "Tidak pernah, Dok."
-  }
+  },
+  "sinonim": [
+   "riwayat diabetes",
+   "kencing manis",
+   "gula darah tinggi",
+   "DM"
+  ]
  },
  {
   "id": "rpd-jantung",
   "grup": "Riwayat penyakit dahulu",
   "label": "Penyakit jantung",
   "aksi": "Tanyakan riwayat sakit jantung",
-  "jawab": "Tidak pernah, Dok."
+  "jawab": "Tidak pernah, Dok.",
+  "sinonim": [
+   "riwayat penyakit jantung",
+   "sakit jantung",
+   "heart disease"
+  ]
  },
  {
   "id": "rpd-stroke",
   "grup": "Riwayat penyakit dahulu",
   "label": "Stroke",
   "aksi": "Tanyakan riwayat stroke",
-  "jawab": "Tidak pernah, Dok."
+  "jawab": "Tidak pernah, Dok.",
+  "sinonim": [
+   "riwayat stroke",
+   "pernah stroke",
+   "CVA"
+  ]
  },
  {
   "id": "rpd-asma",
   "grup": "Riwayat penyakit dahulu",
   "label": "Asma",
   "aksi": "Tanyakan riwayat asma",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "riwayat asma",
+   "asthma",
+   "bengek"
+  ]
  },
  {
   "id": "rpd-tb",
   "grup": "Riwayat penyakit dahulu",
   "label": "TB",
   "aksi": "Tanyakan riwayat TB atau minum obat 6 bulan",
-  "jawab": "Tidak pernah, Dok."
+  "jawab": "Tidak pernah, Dok.",
+  "sinonim": [
+   "riwayat TB",
+   "OAT",
+   "minum obat 6 bulan",
+   "tuberkulosis"
+  ]
  },
  {
   "id": "rpd-ginjal",
   "grup": "Riwayat penyakit dahulu",
   "label": "Penyakit ginjal",
   "aksi": "Tanyakan riwayat sakit ginjal",
-  "jawab": "Tidak pernah, Dok."
+  "jawab": "Tidak pernah, Dok.",
+  "sinonim": [
+   "riwayat penyakit ginjal",
+   "CKD",
+   "sakit ginjal",
+   "kidney disease"
+  ]
  },
  {
   "id": "rpd-hati",
   "grup": "Riwayat penyakit dahulu",
   "label": "Penyakit hati",
   "aksi": "Tanyakan riwayat sakit kuning atau hati",
-  "jawab": "Tidak pernah, Dok."
+  "jawab": "Tidak pernah, Dok.",
+  "sinonim": [
+   "riwayat hepatitis",
+   "sakit kuning",
+   "penyakit hati",
+   "liver disease"
+  ]
  },
  {
   "id": "rpd-kolesterol",
@@ -1195,84 +2066,145 @@
    "dewasa": "Belum pernah dicek, Dok.",
    "anak": "Tidak pernah, Dok.",
    "bayi": "Tidak pernah, Dok."
-  }
+  },
+  "sinonim": [
+   "dislipidemia",
+   "kolesterol tinggi",
+   "lemak darah"
+  ]
  },
  {
   "id": "rpd-operasi",
   "grup": "Riwayat penyakit dahulu",
   "label": "Operasi",
   "aksi": "Tanyakan riwayat operasi",
-  "jawab": "Belum pernah dioperasi, Dok."
+  "jawab": "Belum pernah dioperasi, Dok.",
+  "sinonim": [
+   "riwayat operasi",
+   "pernah dioperasi",
+   "surgery"
+  ]
  },
  {
   "id": "rpd-rawat",
   "grup": "Riwayat penyakit dahulu",
   "label": "Rawat inap",
   "aksi": "Tanyakan riwayat dirawat di RS",
-  "jawab": "Belum pernah dirawat, Dok."
+  "jawab": "Belum pernah dirawat, Dok.",
+  "sinonim": [
+   "riwayat rawat inap",
+   "pernah dirawat",
+   "mondok",
+   "hospitalization"
+  ]
  },
  {
   "id": "rpd-kejang",
   "grup": "Riwayat penyakit dahulu",
   "label": "Kejang demam",
   "aksi": "Tanyakan riwayat kejang, termasuk kejang demam",
-  "jawab": "Tidak pernah, Dok."
+  "jawab": "Tidak pernah, Dok.",
+  "sinonim": [
+   "riwayat kejang",
+   "kejang demam",
+   "epilepsi",
+   "step"
+  ]
  },
  {
   "id": "rpk-dm",
   "grup": "Riwayat penyakit keluarga",
   "label": "Diabetes keluarga",
   "aksi": "Tanyakan keluarga dengan kencing manis",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "riwayat keluarga diabetes",
+   "keluarga kencing manis",
+   "family history DM"
+  ]
  },
  {
   "id": "rpk-ht",
   "grup": "Riwayat penyakit keluarga",
   "label": "Hipertensi keluarga",
   "aksi": "Tanyakan keluarga dengan darah tinggi",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "riwayat keluarga hipertensi",
+   "keluarga darah tinggi"
+  ]
  },
  {
   "id": "rpk-jantung",
   "grup": "Riwayat penyakit keluarga",
   "label": "Jantung keluarga",
   "aksi": "Tanyakan keluarga dengan sakit jantung atau meninggal mendadak",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "riwayat keluarga jantung",
+   "keluarga meninggal mendadak",
+   "sudden death"
+  ]
  },
  {
   "id": "rpk-kanker",
   "grup": "Riwayat penyakit keluarga",
   "label": "Kanker keluarga",
   "aksi": "Tanyakan keluarga dengan kanker",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "riwayat keluarga kanker",
+   "keluarga tumor",
+   "family cancer"
+  ]
  },
  {
   "id": "rpk-atopi",
   "grup": "Riwayat penyakit keluarga",
   "label": "Alergi keluarga",
   "aksi": "Tanyakan keluarga dengan asma atau alergi",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "riwayat keluarga alergi",
+   "keluarga asma",
+   "family atopy"
+  ]
  },
  {
   "id": "rpk-serupa",
   "grup": "Riwayat penyakit keluarga",
   "label": "Keluhan serupa",
   "aksi": "Tanyakan keluarga atau tetangga dengan keluhan serupa",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "keluarga keluhan sama",
+   "tetangga sakit serupa",
+   "wabah"
+  ]
  },
  {
   "id": "rpk-tb",
   "grup": "Riwayat penyakit keluarga",
   "label": "TB keluarga",
   "aksi": "Tanyakan keluarga serumah yang batuk lama",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "keluarga TB",
+   "serumah batuk lama",
+   "kontak serumah"
+  ]
  },
  {
   "id": "rpk-mata",
   "grup": "Riwayat penyakit keluarga",
   "label": "Penyakit mata keluarga",
   "aksi": "Tanyakan keluarga dengan glaukoma atau penyakit mata",
-  "jawab": "Tidak ada, Dok."
+  "jawab": "Tidak ada, Dok.",
+  "sinonim": [
+   "keluarga glaukoma",
+   "penyakit mata keluarga",
+   "family glaucoma"
+  ]
  },
  {
   "id": "so-pekerjaan",
@@ -1283,7 +2215,13 @@
    "dewasa": "Karyawan swasta, Dok.",
    "anak": "Masih sekolah, Dok.",
    "bayi": "Di rumah dengan ibunya, Dok."
-  }
+  },
+  "sinonim": [
+   "pekerjaan",
+   "kerja",
+   "occupation",
+   "profesi"
+  ]
  },
  {
   "id": "so-tinggal",
@@ -1294,21 +2232,38 @@
    "dewasa": "Tinggal dengan keluarga, rumah permanen, Dok.",
    "anak": "Tinggal dengan orang tua, Dok.",
    "bayi": "Tinggal dengan orang tua, Dok."
-  }
+  },
+  "sinonim": [
+   "tinggal bersama",
+   "kondisi rumah",
+   "living situation"
+  ]
  },
  {
   "id": "so-biaya",
   "grup": "Sosial-ekonomi",
   "label": "Pembiayaan",
   "aksi": "Tanyakan pembiayaan (BPJS)",
-  "jawab": "Pakai BPJS, Dok."
+  "jawab": "Pakai BPJS, Dok.",
+  "sinonim": [
+   "BPJS",
+   "asuransi",
+   "pembiayaan",
+   "biaya berobat"
+  ]
  },
  {
   "id": "so-lingkungan",
   "grup": "Sosial-ekonomi",
   "label": "Lingkungan",
   "aksi": "Tanyakan sanitasi, air minum, lingkungan",
-  "jawab": "Air PAM, lingkungan bersih, Dok."
+  "jawab": "Air PAM, lingkungan bersih, Dok.",
+  "sinonim": [
+   "sanitasi",
+   "air bersih",
+   "lingkungan rumah",
+   "jamban"
+  ]
  },
  {
   "id": "so-pendidikan",
@@ -1319,14 +2274,25 @@
    "dewasa": "SMA, Dok.",
    "anak": "Masih sekolah, Dok.",
    "bayi": "Belum sekolah."
-  }
+  },
+  "sinonim": [
+   "pendidikan",
+   "sekolah terakhir",
+   "education"
+  ]
  },
  {
   "id": "so-perjalanan",
   "grup": "Sosial-ekonomi",
   "label": "Perjalanan",
   "aksi": "Tanyakan bepergian ke daerah endemis",
-  "jawab": "Tidak bepergian, Dok."
+  "jawab": "Tidak bepergian, Dok.",
+  "sinonim": [
+   "bepergian",
+   "daerah endemis",
+   "travel history",
+   "mudik"
+  ]
  },
  {
   "id": "kb-rokok",
@@ -1337,7 +2303,14 @@
    "dewasa": "Tidak merokok, Dok.",
    "anak": "Tidak, Dok. Di rumah juga tidak ada yang merokok.",
    "bayi": "Tidak, Dok. Di rumah juga tidak ada yang merokok."
-  }
+  },
+  "sinonim": [
+   "merokok",
+   "rokok",
+   "smoking",
+   "perokok",
+   "indeks Brinkman"
+  ]
  },
  {
   "id": "kb-alkohol",
@@ -1348,7 +2321,13 @@
    "dewasa": "Tidak, Dok.",
    "anak": "Tidak, Dok.",
    "bayi": "Tidak, Dok."
-  }
+  },
+  "sinonim": [
+   "alkohol",
+   "minuman keras",
+   "miras",
+   "alcohol"
+  ]
  },
  {
   "id": "kb-olahraga",
@@ -1359,7 +2338,13 @@
    "dewasa": "Jalan pagi kadang-kadang, Dok.",
    "anak": "Main di luar tiap hari, Dok.",
    "bayi": "Tidak relevan."
-  }
+  },
+  "sinonim": [
+   "olahraga",
+   "aktivitas fisik",
+   "exercise",
+   "jalan kaki"
+  ]
  },
  {
   "id": "kb-makan",
@@ -1370,7 +2355,13 @@
    "dewasa": "Makan tiga kali sehari, biasa, Dok.",
    "anak": "Makan tiga kali sehari, Dok.",
    "bayi": "ASI, Dok."
-  }
+  },
+  "sinonim": [
+   "pola makan",
+   "diet",
+   "kebiasaan makan",
+   "makan berlemak"
+  ]
  },
  {
   "id": "kb-narkoba",
@@ -1381,7 +2372,13 @@
    "dewasa": "Tidak, Dok.",
    "anak": "Tidak, Dok.",
    "bayi": "Tidak relevan."
-  }
+  },
+  "sinonim": [
+   "narkoba",
+   "NAPZA",
+   "obat terlarang",
+   "drugs"
+  ]
  },
  {
   "id": "kb-seks",
@@ -1392,49 +2389,88 @@
    "dewasa": "Tidak ada, Dok.",
    "anak": "Tidak relevan.",
    "bayi": "Tidak relevan."
-  }
+  },
+  "sinonim": [
+   "perilaku seksual",
+   "berganti pasangan",
+   "seks bebas",
+   "sexual history"
+  ]
  },
  {
   "id": "kb-higiene",
   "grup": "Kebiasaan",
   "label": "Kebiasaan higiene",
   "aksi": "Tanyakan cara membersihkan area kelamin dan jenis pakaian",
-  "jawab": "Biasa saja, Dok, mandi dua kali sehari."
+  "jawab": "Biasa saja, Dok, mandi dua kali sehari.",
+  "sinonim": [
+   "kebersihan kelamin",
+   "higiene",
+   "celana ketat",
+   "hygiene"
+  ]
  },
  {
   "id": "ob-rutin",
   "grup": "Obat dan alergi",
   "label": "Obat rutin",
   "aksi": "Tanyakan obat rutin",
-  "jawab": "Tidak minum obat rutin, Dok."
+  "jawab": "Tidak minum obat rutin, Dok.",
+  "sinonim": [
+   "obat rutin",
+   "obat yang diminum",
+   "current medication"
+  ]
  },
  {
   "id": "ob-keluhan",
   "grup": "Obat dan alergi",
   "label": "Obat untuk keluhan ini",
   "aksi": "Tanyakan obat yang sudah diminum untuk keluhan ini",
-  "jawab": "Belum minum obat apa-apa, Dok."
+  "jawab": "Belum minum obat apa-apa, Dok.",
+  "sinonim": [
+   "obat sebelumnya",
+   "sudah minum obat apa",
+   "swamedikasi"
+  ]
  },
  {
   "id": "ob-jamu",
   "grup": "Obat dan alergi",
   "label": "Jamu",
   "aksi": "Tanyakan jamu atau suplemen",
-  "jawab": "Tidak, Dok."
+  "jawab": "Tidak, Dok.",
+  "sinonim": [
+   "jamu",
+   "herbal",
+   "suplemen",
+   "obat tradisional"
+  ]
  },
  {
   "id": "ob-alergi",
   "grup": "Obat dan alergi",
   "label": "Alergi obat",
   "aksi": "Tanyakan alergi obat atau makanan",
-  "jawab": "Tidak ada alergi, Dok."
+  "jawab": "Tidak ada alergi, Dok.",
+  "sinonim": [
+   "alergi obat",
+   "alergi makanan",
+   "drug allergy"
+  ]
  },
  {
   "id": "ob-kepatuhan",
   "grup": "Obat dan alergi",
   "label": "Kepatuhan",
   "aksi": "Tanyakan kepatuhan minum obat",
-  "jawab": "Tidak ada obat rutin, Dok."
+  "jawab": "Tidak ada obat rutin, Dok.",
+  "sinonim": [
+   "kepatuhan",
+   "minum obat teratur",
+   "adherence",
+   "compliance"
+  ]
  },
  {
   "id": "ob-pde5",
@@ -1445,7 +2481,13 @@
    "dewasa": "Tidak, Dok.",
    "anak": "Tidak relevan.",
    "bayi": "Tidak relevan."
-  }
+  },
+  "sinonim": [
+   "obat kuat",
+   "sildenafil",
+   "tadalafil",
+   "viagra"
+  ]
  },
  {
   "id": "im-dasar",
@@ -1456,7 +2498,13 @@
    "dewasa": "Seingat saya lengkap waktu kecil, Dok.",
    "anak": "Lengkap sesuai buku KIA, Dok.",
    "bayi": "Sesuai jadwal di buku KIA, Dok."
-  }
+  },
+  "sinonim": [
+   "imunisasi dasar",
+   "vaksin",
+   "vaksinasi",
+   "immunization"
+  ]
  },
  {
   "id": "im-lanjutan",
@@ -1467,7 +2515,12 @@
    "dewasa": "Belum pernah imunisasi dewasa, Dok.",
    "anak": "Ikut imunisasi di sekolah, Dok.",
    "bayi": "Belum waktunya, Dok."
-  }
+  },
+  "sinonim": [
+   "imunisasi lanjutan",
+   "booster",
+   "vaksin dewasa"
+  ]
  },
  {
   "id": "im-tt",
@@ -1478,6 +2531,11 @@
    "dewasa": "Lupa, Dok.",
    "anak": "Lengkap waktu sekolah, Dok.",
    "bayi": "Belum waktunya, Dok."
-  }
+  },
+  "sinonim": [
+   "imunisasi TT",
+   "vaksin tetanus",
+   "tetanus toxoid"
+  ]
  }
 ]

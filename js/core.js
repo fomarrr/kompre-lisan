@@ -500,20 +500,22 @@
     return out;
   }
 
-  // ---------- patient simulation: shared helpers ----------
-  // A patient file (data/pasien/kXX.json) drives an interactive case on a simulated clock (seconds):
-  // treatments move a status graph, tests have turnaround times, scoring is per area.
+  // ---------- patient simulation ----------
+  // A patient file (data/pasien/kXX.json) drives an interactive case. There is no simulated clock: the UI runs a real
+  // timer (seconds since Mulai, stored on every log entry) and the case unfolds by the ORDER of actions. Every catalog
+  // action (question, exam, test, treatment, consult, education item) counts as one action; status transitions and
+  // order targets are written in actions ("O2 not given within 5 actions → SpO2 falls").
 
   const diberi = (ses, id) => ses.tindakan.some((x) => x.id === id);
 
-  // A transition fires when all its conditions hold: menit (clock ≥ menit), tanpa (none given), dengan (all given).
+  // A transition fires when all its conditions hold: aksi (at least that many actions done), tanpa (none given), dengan (all given)
   function syaratTransisi(ses, tr) {
-    if (tr.menit !== undefined && ses.jam < tr.menit * 60) return false;
+    if (tr.aksi !== undefined && num(ses.aksi) < tr.aksi) return false;
     if ((tr.tanpa || []).some((id) => diberi(ses, id))) return false;
     if ((tr.dengan || []).some((id) => !diberi(ses, id))) return false;
     return true;
   }
-  function evaluasiStatus(ses, p) {
+  function evaluasiStatus(ses, p, t = 0) {
     const graf = p.status || [];
     for (let i = 0; i < 20; i++) {
       const st = graf.find((x) => x.id === ses.status);
@@ -521,7 +523,7 @@
       const tr = (st.transisi || []).find((x) => syaratTransisi(ses, x));
       if (!tr) return ses;
       ses.status = tr.ke;
-      ses.riwayatStatus.push({ id: tr.ke, t: ses.jam });
+      ses.riwayatStatus.push({ id: tr.ke, t, n: num(ses.aksi) });
     }
     return ses;
   }
@@ -530,18 +532,25 @@
     return (st && st.vital) || p.vitalAwal || {};
   }
   const statusPasien = (ses, p) => (p.status || []).find((x) => x.id === ses.status) || null;
+  // Vital signs right after action n (PF findings show the vitals of the moment they were examined)
+  function vitalSetelah(ses, p, n) {
+    const g = p.status || [];
+    let sid = g[0] ? g[0].id : "";
+    for (const r of ses.riwayatStatus || []) if (r.n === undefined || r.n <= n) sid = r.id;
+    const st = g.find((x) => x.id === sid);
+    return (st && st.vital) || p.vitalAwal || {};
+  }
 
   const normDiag = (s) => String(s || "").toLocaleLowerCase("id").normalize("NFKD").replace(/[̀-ͯ]/g, "")
     .replace(/[^a-z0-9]+/g, " ").trim();
 
-  const persenArea = (kena, total) => ({ kena, total, persen: pct(kena, total) });
-  // A correct treatment can carry a timing rule: given only after other treatments (setelah) and/or by a minute (maksMenit)
+  // A correct treatment can carry an order rule: only after other treatments (setelah) and/or within the first N actions (maksAksi)
   function tepatWaktu(ses, x, g) {
     const w = x.waktu;
     if (!w) return true;
     const i = ses.tindakan.indexOf(g);
     if ((w.setelah || []).some((id) => !ses.tindakan.slice(0, i).some((y) => y.id === id))) return false;
-    if (w.maksMenit !== undefined && g.t > w.maksMenit * 60) return false;
+    if (w.maksAksi !== undefined && g.n !== undefined && g.n > w.maksAksi) return false;
     return true;
   }
 
@@ -557,20 +566,95 @@
   }
   const normDosis = (s) => String(s || "").toLowerCase().replace(/[–—]/g, "-").replace(/×/g, "x").replace(/\s+/g, "");
 
+  // ---------- catalog search ----------
+  // The search tabs (history, exam, stabilisation, tests, drugs/procedures, education) show no list: the student names what
+  // they want, like in an oral exam. Results appear from 3 letters, at most 6, tolerant of typos and matching synonyms,
+  // abbreviations, lay and English terms (item.sinonim). Every query word must match a word of the item.
+  const normCari = (s) => String(s || "").toLocaleLowerCase("id").normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  const STOP_CARI = new Set(["dan", "atau", "yang", "di", "ke", "dari", "pada", "untuk", "dengan", "apakah", "ada", "apa", "pasien", "tanya", "tanyakan",
+    "periksa", "pemeriksaan", "beri", "berikan", "lakukan", "jelaskan", "cek", "the", "of", "and", "for"]);
+  // Edit distance with adjacent transpositions, giving up once it exceeds maks
+  function jarakEdit(a, b, maks) {
+    if (Math.abs(a.length - b.length) > maks) return maks + 1;
+    let p2 = null, p1 = Array.from({ length: b.length + 1 }, (_, j) => j);
+    for (let i = 1; i <= a.length; i++) {
+      const cur = [i];
+      let min = i;
+      for (let j = 1; j <= b.length; j++) {
+        let v = Math.min(p1[j] + 1, cur[j - 1] + 1, p1[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (p2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, p2[j - 2] + 1);
+        cur[j] = v;
+        if (v < min) min = v;
+      }
+      if (min > maks) return maks + 1;
+      p2 = p1; p1 = cur;
+    }
+    return p1[b.length];
+  }
+  const batasSalah = (n) => (n >= 8 ? 2 : n >= 4 ? 1 : 0);
+  // One query word against one item word: 3 exact, 2.5 prefix, 2 inside a longer word, 1.5 typo (whole word or its prefix)
+  function cocokKata(q, t) {
+    if (q === t) return 3;
+    if (t.startsWith(q)) return 2.5;
+    if (q.length >= 4 && t.includes(q)) return 2;
+    const m = batasSalah(q.length);
+    if (m && (jarakEdit(q, t, m) <= m || (t.length > q.length && jarakEdit(q, t.slice(0, q.length), m) <= m))) return 1.5;
+    return 0;
+  }
+  const MEDAN = typeof WeakMap === "function" ? new WeakMap() : null;
+  // Searchable fields of an item with weights: name/label 1, synonyms .95, action/teaching text .8
+  function medanCari(it) {
+    if (MEDAN && MEDAN.has(it)) return MEDAN.get(it);
+    const m = [[it.label || it.nama, 1], ...(it.sinonim || []).map((s) => [s, 0.95]), [it.aksi || it.teks, 0.8]]
+      .filter(([s]) => s).map(([s, w]) => { const n = normCari(s); return { n, w, kata: n.split(" ").filter(Boolean) }; });
+    if (MEDAN) MEDAN.set(it, m);
+    return m;
+  }
+  function cariKatalog(items, q, maks = 6) {
+    const nq = normCari(q);
+    if (nq.replace(/ /g, "").length < 3) return [];
+    let kata = nq.split(" ").filter((x) => x.length > 1 || /\d/.test(x));
+    const inti = kata.filter((x) => !STOP_CARI.has(x));
+    if (inti.length) kata = inti;
+    if (!kata.length) return [];
+    const frasa = kata.join(" "), hasil = [];
+    for (const it of items || []) {
+      const medan = medanCari(it);
+      let skor = 0;
+      for (const k of kata) {
+        let best = 0;
+        for (const f of medan) for (const t of f.kata) { const c = cocokKata(k, t) * f.w; if (c > best) best = c; }
+        if (!best) { skor = -1; break; }
+        skor += best;
+      }
+      if (skor < 0) continue;
+      const f = medan.find((x) => x.n.includes(frasa));
+      if (f) skor += 3 * f.w;
+      if (medan.some((x) => x.n === frasa)) skor += 2;
+      hasil.push([skor, it]);
+    }
+    const nama = (x) => String(x.label || x.nama || "").length;
+    return hasil.sort((a, b) => b[0] - a[0] || nama(a[1]) - nama(b[1])).slice(0, maks).map((x) => x[1]);
+  }
+
   // ---------- patient simulation, format 2 (universal catalog) ----------
-  // Every case offers the same global catalog (data/katalog/*.json): history by system, exam, ~100 tests,
-  // stabilisation, drugs with route/dose chips, procedures, consults, ~350 diagnoses, dispositions.
-  // A format-2 patient file only overrides catalog ids (abnormal answers/findings/results, key items,
-  // correct and harmful treatments, required differentials). Everything else resolves to the catalog's
+  // Every case offers the same global catalog (data/katalog/*.json): history by system, exam, ~150 tests,
+  // stabilisation, drugs with route/dose chips, procedures, consults, ~400 diagnoses, dispositions.
+  // A format-2 patient file only overrides catalog ids (abnormal answers/findings/results, key items with their
+  // level, correct and harmful treatments, required differentials). Everything else resolves to the catalog's
   // normal value for the patient's age group and sex.
 
-  const BIAYA_KATALOG = { anamnesis: 15, pf: 30, penunjang: 30, tindakan: 60, konsul: 60, edukasi: 30 };
   const JENIS_EDUKASI = ["mitos", "keliru", "berlebihan"];
   const SETTING_KATALOG = ["puskesmas", "poli", "igd"];
   const KELOMPOK_USIA = ["dewasa", "anak", "bayi"];
   const DISPOSISI_KATALOG = ["pulang", "pulang-kontrol", "rawat-inap", "icu", "rujuk", "operasi"];
-  // Penalties: an unnecessary test/drug/consult costs a quarter point from its area; a wrong one half; a harmful one a full point
-  const PENALTI = { tidakPerlu: 0.25, salah: 0.5, berbahaya: 1 };
+  const TINGKAT = ["kritis", "rekomendasi"];
+  // Debrief categories, in display order; tindakan = drugs and procedures (stabilisation is its own category)
+  const KATEGORI_PASIEN = ["anamnesis", "pf", "stabilisasi", "penunjang", "tindakan", "edukasi", "konsul", "dd"];
+  // Score: per category (2 × critical + recommended) / (2 × all critical + all recommended) × 100, minus 5 per
+  // unnecessary item (at most 20) and 25 per harmful item, floor 0. Overall = mean of the categories with key items,
+  // minus 10 for a wrong final diagnosis and 10 for a wrong disposition.
+  const PENALTI_PASIEN = { tidakPerlu: 5, maksTidakPerlu: 20, berbahaya: 25, diagnosis: 10, disposisi: 10 };
   // Tests whose results must agree on one patient; when the final or comorbid diagnosis is listed, the core tests are overridden together
   // "sama": the tests measure the same analyte, so overriding one requires overriding all of them
   const KONSISTENSI = {
@@ -625,51 +709,48 @@
   const tersediaDi = (p, it) => !it || ((ovr(p, "penunjang", it.id) || {}).tersedia !== false && (!isObj(it.tersedia) || it.tersedia[p.setting] !== false));
   const tersediaPenunjang = (p, kat, id) => tersediaDi(p, indeksKatalog(kat).penunjang.get(id));
 
-  function mulaiPasien2(p, t) {
+  // target: minutes for the optional real-time goal (0 = free); the timer itself lives in the UI (mulai = Date.now() at Mulai)
+  function mulaiPasien2(p, t, target = 0) {
     const st = (p.status || [])[0];
-    return { caseId: p.id, format: 2, jam: 0, tanya: [], pf: [], pp: {}, tindakan: [], konsul: [], edukasi: [], dd: [], final: "", klas: [], disposisi: "",
-      status: st ? st.id : "", riwayatStatus: st ? [{ id: st.id, t: 0 }] : [], log: [], mulai: num(t), selesai: false };
+    return { caseId: p.id, format: 2, aksi: 0, target: num(target), tanya: [], pf: [], pp: {}, tindakan: [], konsul: [], edukasi: [], dd: [], final: "", klas: [], disposisi: "",
+      status: st ? st.id : "", riwayatStatus: st ? [{ id: st.id, t: 0, n: 0 }] : [], log: [], mulai: num(t), selesai: false };
   }
-  // A stored session belongs to this patient only when the case id and the format match (old sessions are dropped)
-  const sesiCocok = (ses, p) => isObj(ses) && ses.caseId === p.id && ses.format === 2 && Array.isArray(ses.log) && Array.isArray(ses.tindakan);
+  // A stored session belongs to this patient only when the case id and the format match (clock-based sessions are dropped)
+  const sesiCocok = (ses, p) => isObj(ses) && ses.caseId === p.id && ses.format === 2 && typeof ses.aksi === "number" && Array.isArray(ses.log) && Array.isArray(ses.tindakan);
 
+  // extra.t: seconds on the real timer when the action was taken (for the log only)
   function aksiKatalog(ses, p, kat, jenis, id, extra = {}) {
-    const ix = indeksKatalog(kat);
-    const catat = (info) => ses.log.push({ t: ses.jam, jenis, id, ...(info ? { info } : {}) });
+    const ix = indeksKatalog(kat), t = Math.max(0, Math.round(num(extra.t)));
+    const hitung = () => (ses.aksi = num(ses.aksi) + 1);
+    const catat = (info, n) => ses.log.push({ t, ...(n ? { n } : {}), jenis, id, ...(info ? { info } : {}) });
     if (jenis === "anamnesis" || jenis === "pf") {
       const daftar = jenis === "anamnesis" ? ses.tanya : ses.pf;
       if (!ix[jenis].has(id) || daftar.includes(id)) return ses;
-      ses.jam += BIAYA_KATALOG[jenis];
       daftar.push(id);
-      catat();
+      catat("", hitung());
     } else if (jenis === "penunjang") {
       const it = ix.penunjang.get(id);
       if (!it || ses.pp[id] !== undefined) return ses;
-      const ada = tersediaDi(p, it);
-      if (ada) ses.jam += BIAYA_KATALOG.penunjang;
-      ses.pp[id] = ses.jam;
-      catat(ada ? "" : "tidak tersedia");
+      ses.pp[id] = hitung();
+      catat(tersediaDi(p, it) ? "" : "tidak tersedia", ses.aksi);
     } else if (jenis === "tindakan") {
       if (!ix.tindakan.has(id) || diberi(ses, id)) return ses;
-      ses.jam += BIAYA_KATALOG.tindakan;
       const sebelum = ses.status;
-      const entri = { id, dosis: String(extra.dosis || ""), rute: String(extra.rute || ""), t: ses.jam };
+      const entri = { id, dosis: String(extra.dosis || ""), rute: String(extra.rute || ""), t, n: hitung() };
       ses.tindakan.push(entri);
-      catat([entri.rute, entri.dosis].filter(Boolean).join(" · "));
-      evaluasiStatus(ses, p);
+      catat([entri.rute, entri.dosis].filter(Boolean).join(" · "), entri.n);
+      evaluasiStatus(ses, p, t);
       if (ses.status !== sebelum) entri.statusKe = ses.status;
       return ses;
     } else if (jenis === "konsul") {
       if (!ix.konsul.has(id) || ses.konsul.some((x) => x.id === id)) return ses;
-      ses.jam += BIAYA_KATALOG.konsul;
-      ses.konsul.push({ id, cito: !!extra.cito, t: ses.jam });
-      catat(extra.cito ? "cito" : "elektif");
+      ses.konsul.push({ id, cito: !!extra.cito, t, n: hitung() });
+      catat(extra.cito ? "cito" : "elektif", ses.aksi);
     } else if (jenis === "edukasi") {
       if (!Array.isArray(ses.edukasi)) ses.edukasi = [];
       if (!ix.edukasi.has(id) || ses.edukasi.includes(id)) return ses;
-      ses.jam += BIAYA_KATALOG.edukasi;
       ses.edukasi.push(id);
-      catat();
+      catat("", hitung());
     } else if (jenis === "dd") {
       if (!ix.diagnosis.has(id)) return ses;
       const i = ses.dd.indexOf(id);
@@ -685,7 +766,7 @@
     } else if (jenis === "klas") {
       const i = Number.isInteger(extra.i) ? extra.i : 0;
       ses.klas[i] = String(extra.teks || "");
-      ses.log.push({ t: ses.jam, jenis, id: String(i), info: ses.klas[i] });
+      ses.log.push({ t, jenis, id: String(i), info: ses.klas[i] });
       return ses;
     } else if (jenis === "disposisi") {
       if (!ix.disposisi.has(id)) return ses;
@@ -693,122 +774,137 @@
       catat();
       return ses;
     } else return ses;
-    evaluasiStatus(ses, p);
+    evaluasiStatus(ses, p, t);
     return ses;
   }
-  // catat: an explicit wait goes into the case log; the running clock does not
-  function majuJam2(ses, p, detik, catat = false) {
-    const d = Math.max(0, num(detik));
-    if (d) { ses.jam += d; if (catat) ses.log.push({ t: ses.jam, jenis: "tunggu", id: "", info: String(Math.round(d)) }); }
-    evaluasiStatus(ses, p);
-    return ses;
-  }
+  // A test's result is given as soon as it is ordered, like an examiner answering on request
   function hasilPenunjang2(ses, p, kat, id) {
     const it = indeksKatalog(kat).penunjang.get(id);
-    if (!it || ses.pp[id] === undefined) return { status: "belum", sisaDetik: 0 };
-    if (!tersediaDi(p, it)) return { status: "tidak-tersedia", sisaDetik: 0 };
-    const sisa = ses.pp[id] + num(it.waktuMenit) * 60 - ses.jam;
-    return sisa > 0 ? { status: "menunggu", sisaDetik: sisa } : { status: "ada", sisaDetik: 0 };
+    if (!it || ses.pp[id] === undefined) return { status: "belum" };
+    return { status: tersediaDi(p, it) ? "ada" : "tidak-tersedia" };
   }
-  function sisaHasil2(ses, p, kat) {
-    const sisa = Object.keys(ses.pp).map((id) => hasilPenunjang2(ses, p, kat, id)).filter((h) => h.status === "menunggu").map((h) => h.sisaDetik);
-    return sisa.length ? Math.min(...sisa) : 0;
+  // Position (1-based) of an id among the tests ordered or the treatments given, by order of action
+  function urutanKe(ses, jenis, id) {
+    const ids = jenis === "penunjang" ? Object.keys(ses.pp).sort((a, b) => ses.pp[a] - ses.pp[b]) : ses.tindakan.map((x) => x.id);
+    const i = ids.indexOf(id);
+    return i < 0 ? null : i + 1;
+  }
+
+  const bulat1 = (x) => Math.round(x * 10) / 10;
+  // Category score from credits: kritis/rekomendasi = [credit earned, item count]; tidakPerlu/berbahaya = counts
+  function rumusSkorKategori(kritis, rekomendasi, tidakPerlu = 0, berbahaya = 0) {
+    const bobot = 2 * kritis[1] + rekomendasi[1];
+    if (!bobot) return null;
+    const pen = Math.min(PENALTI_PASIEN.maksTidakPerlu, PENALTI_PASIEN.tidakPerlu * tidakPerlu) + PENALTI_PASIEN.berbahaya * berbahaya;
+    return Math.max(0, bulat1(((2 * kritis[0] + rekomendasi[0]) / bobot) * 100 - pen));
+  }
+  // Overall: mean of the category scores, minus loose penalties (from categories without key items), a wrong final and disposition
+  function rumusSkorTotal(persen, penaltiLepas, finalOk, disposisiOk) {
+    const xs = persen.filter((x) => typeof x === "number");
+    const rerata = xs.length ? xs.reduce((a, x) => a + x, 0) / xs.length : 0;
+    const v = rerata - penaltiLepas - (finalOk ? 0 : PENALTI_PASIEN.diagnosis) - (disposisiOk ? 0 : PENALTI_PASIEN.disposisi);
+    return Math.min(100, Math.max(0, bulat1(v)));
   }
 
   // konsul urgency from the case override: "cito" / "elektif"; absent = urgency not graded
   const citoKonsul = (o) => (o.urgensi ? o.urgensi === "cito" : undefined);
-  const kurangi = (a, n) => { a.kena = Math.max(0, a.kena - n); a.persen = pct(a.kena, a.total); };
   function skorKatalog(ses, p, kat) {
     const ix = indeksKatalog(kat);
-    const area = {}, terlewat = [], tidakPerlu = [], berbahaya = [], salah = [], dosisSalah = [], waktuSalah = [];
-    const nama = (peta, id) => { const x = ix[peta].get(id); return x ? (peta === "edukasi" ? x.teks : x.label || x.nama) || id : id; };
-    for (const [a, dipakai] of [["anamnesis", (id) => ses.tanya.includes(id)], ["pf", (id) => ses.pf.includes(id)], ["penunjang", (id) => ses.pp[id] !== undefined]]) {
-      const k = Object.entries(p[a] || {}).filter(([, o]) => o.kunci);
-      for (const [id, o] of k) if (!dipakai(id)) terlewat.push({ jenis: a, id, nama: nama(a, id), segmen: o.segmen || [] });
-      area[a] = persenArea(k.filter(([id]) => dipakai(id)).length, k.length);
+    const nama = (peta, id) => { const x = ix[peta].get(id); return x ? (peta === "edukasi" ? x.teks : peta === "anamnesis" || peta === "pf" ? x.aksi || x.label : x.label || x.nama) || id : id; };
+    const kat2 = Object.fromEntries(KATEGORI_PASIEN.map((k) => [k, { items: [], tidakPerlu: [], berbahaya: [] }]));
+    const katTindakan = (id) => ((ix.tindakan.get(id) || {}).tab === "stabilisasi" ? "stabilisasi" : "tindakan");
+    const item = (k, jenis, id, o, kredit, extra = {}) => kat2[k].items.push({ id, jenis, nama: nama(jenis === "dd" ? "diagnosis" : jenis, id),
+      tingkat: o.tingkat === "kritis" ? "kritis" : "rekomendasi", kredit, alasan: o.alasan || "", segmen: o.segmen || [], ...(o.detail ? { detail: o.detail } : {}), ...extra });
+    const lepas = (k, jenis, id, o, bahaya, extra = {}) => kat2[k][bahaya ? "berbahaya" : "tidakPerlu"].push({ id, jenis, nama: nama(jenis === "dd" ? "diagnosis" : jenis, id), alasan: (o && o.alasan) || "", ...extra });
+    // history, exam, tests, education: a key item counts when it was asked/done
+    const dipakai = { anamnesis: (id) => ses.tanya.includes(id), pf: (id) => ses.pf.includes(id), penunjang: (id) => ses.pp[id] !== undefined, edukasi: (id) => (ses.edukasi || []).includes(id) };
+    for (const a of ["anamnesis", "pf", "penunjang", "edukasi"])
+      for (const [id, o] of Object.entries(p[a] || {})) if (o.kunci) item(a, a, id, o, dipakai[a](id) ? 1 : 0);
+    for (const id of Object.keys(ses.pp)) if (!ovr(p, "penunjang", id)) lepas("penunjang", "penunjang", id, null, false);
+    for (const id of ses.edukasi || []) {
+      const o = ovr(p, "edukasi", id), it = ix.edukasi.get(id) || {};
+      if (o && o.kunci) continue;
+      const nilai = o && o.nilai ? o.nilai : it.jenis ? "salah" : "netral";
+      if (nilai !== "netral") lepas("edukasi", "edukasi", id, { alasan: (o && o.alasan) || it.alasan || "" }, nilai === "berbahaya");
     }
-    for (const id of Object.keys(ses.pp)) if (!ovr(p, "penunjang", id)) tidakPerlu.push({ jenis: "penunjang", id, nama: nama("penunjang", id) });
-    kurangi(area.penunjang, PENALTI.tidakPerlu * tidakPerlu.length);
-    // treatments: correct ones score 1, halved for a wrong dose/route or timing; others are unnecessary, wrong or harmful
-    const benar = Object.entries(p.tindakan || {}).filter(([, o]) => o.nilai === "benar");
-    let kena = 0;
-    for (const [id, o] of benar) {
-      const g = ses.tindakan.find((y) => y.id === id);
-      if (!g) { terlewat.push({ jenis: "tindakan", id, nama: nama("tindakan", id), segmen: o.segmen || [] }); continue; }
-      let n = 1;
-      const dosisOk = !o.dosis || [o.dosis, ...(o.dosisDiterima || [])].some((d) => normDosis(d) === normDosis(g.dosis));
-      if (!dosisOk) { n *= 0.5; dosisSalah.push({ id, masalah: "dosis", dipilih: g.dosis, benar: o.dosis }); }
-      else if (o.rute && g.rute !== o.rute) { n *= 0.5; dosisSalah.push({ id, masalah: "rute", dipilih: g.rute, benar: o.rute }); }
-      if (!tepatWaktu(ses, o, g)) { n *= 0.5; waktuSalah.push({ id, alasan: (o.waktu && o.waktu.alasan) || "" }); }
-      kena += n;
+    // treatments: a correct one earns full credit, half for a wrong dose/route or order
+    for (const [id, o] of Object.entries(p.tindakan || {})) {
+      if (o.nilai !== "benar") continue;
+      const g = ses.tindakan.find((y) => y.id === id), masalah = [];
+      let kredit = 0;
+      if (g) {
+        kredit = 1;
+        const dosisOk = !o.dosis || [o.dosis, ...(o.dosisDiterima || [])].some((d) => normDosis(d) === normDosis(g.dosis));
+        if (!dosisOk) masalah.push({ jenis: "dosis", dipilih: g.dosis, benar: o.dosis });
+        else if (o.rute && g.rute !== o.rute) masalah.push({ jenis: "rute", dipilih: g.rute, benar: o.rute });
+        if (!tepatWaktu(ses, o, g)) masalah.push({ jenis: "waktu", alasan: (o.waktu && o.waktu.alasan) || "" });
+        if (masalah.length) kredit = 0.5;
+      }
+      item(katTindakan(id), "tindakan", id, o, kredit, { masalah, ...(g ? { dosis: g.dosis, rute: g.rute } : {}) });
     }
-    area.tindakan = persenArea(kena, benar.length);
-    let pen = 0;
     for (const g of ses.tindakan) {
-      const o = ovr(p, "tindakan", g.id), x = { jenis: "tindakan", id: g.id, nama: nama("tindakan", g.id), alasan: (o && o.alasan) || "" };
-      if (!o) { tidakPerlu.push(x); pen += PENALTI.tidakPerlu; }
-      else if (o.nilai === "berbahaya") { berbahaya.push(x); pen += PENALTI.berbahaya; }
-      else if (o.nilai === "salah") { salah.push(x); pen += PENALTI.salah; }
+      const o = ovr(p, "tindakan", g.id);
+      if (!o || o.nilai === "salah") lepas(katTindakan(g.id), "tindakan", g.id, o, false, { ...(o ? { salah: true } : {}) });
+      else if (o.nilai === "berbahaya") lepas(katTindakan(g.id), "tindakan", g.id, o, true);
     }
-    kurangi(area.tindakan, pen);
-    const kb = Object.entries(p.konsul || {}).filter(([, o]) => o.nilai === "benar");
-    let kk = 0, kp = 0;
-    const konsul = [];
-    for (const [id, o] of kb) {
-      const g = ses.konsul.find((y) => y.id === id);
-      const cito = citoKonsul(o), ok = !!g && (cito === undefined || g.cito === cito);
-      kk += g ? (ok ? 1 : 0.5) : 0;
-      konsul.push({ id, nama: nama("konsul", id), diminta: !!g, ok, cito: !!cito, urgensi: cito === undefined ? "" : cito ? "cito" : "elektif", alasan: o.alasan || "" });
+    // consults: half credit for the wrong urgency
+    for (const [id, o] of Object.entries(p.konsul || {})) {
+      if (o.nilai !== "benar") continue;
+      const g = ses.konsul.find((y) => y.id === id), cito = citoKonsul(o), ok = !!g && (cito === undefined || g.cito === cito);
+      item("konsul", "konsul", id, o, g ? (ok ? 1 : 0.5) : 0, { urgensi: cito === undefined ? "" : cito ? "cito" : "elektif", ...(g ? { diminta: g.cito ? "cito" : "elektif" } : {}),
+        masalah: g && !ok ? [{ jenis: "urgensi", dipilih: g.cito ? "cito" : "elektif", benar: cito ? "cito" : "elektif" }] : [] });
     }
     for (const g of ses.konsul) {
       const o = ovr(p, "konsul", g.id);
-      if (!o) { tidakPerlu.push({ jenis: "konsul", id: g.id, nama: nama("konsul", g.id) }); kp += PENALTI.tidakPerlu; }
-      else if (o.nilai !== "benar") { (o.nilai === "berbahaya" ? berbahaya : salah).push({ jenis: "konsul", id: g.id, nama: nama("konsul", g.id), alasan: o.alasan || "" }); kp += PENALTI[o.nilai] || 0; }
+      if (!o || o.nilai === "salah") lepas("konsul", "konsul", g.id, o, false, { ...(o ? { salah: true } : {}) });
+      else if (o.nilai === "berbahaya") lepas("konsul", "konsul", g.id, o, true);
     }
-    area.konsul = persenArea(kk, kb.length);
-    kurangi(area.konsul, kp);
-    // education: required items; myths/wrong items (catalog default or case override) cost half, harmful a full point, excessive a quarter
-    const edu = Array.isArray(ses.edukasi) ? ses.edukasi : [];
-    const ek = Object.entries(p.edukasi || {}).filter(([, o]) => o.kunci);
-    for (const [id, o] of ek) if (!edu.includes(id)) terlewat.push({ jenis: "edukasi", id, nama: nama("edukasi", id), segmen: o.segmen || [], ...(o.detail ? { detail: o.detail } : {}) });
-    area.edukasi = persenArea(ek.filter(([id]) => edu.includes(id)).length, ek.length);
-    let ep = 0;
-    for (const id of edu) {
-      const o = ovr(p, "edukasi", id), it = ix.edukasi.get(id) || {};
-      if (o && o.kunci) continue;
-      const nilai = o && o.nilai ? o.nilai : it.jenis === "berlebihan" ? "berlebihan" : it.jenis ? "salah" : "netral";
-      const x = { jenis: "edukasi", id, nama: nama("edukasi", id), alasan: (o && o.alasan) || it.alasan || "" };
-      if (nilai === "berbahaya") { berbahaya.push(x); ep += PENALTI.berbahaya; }
-      else if (nilai === "salah") { salah.push(x); ep += PENALTI.salah; }
-      else if (nilai === "berlebihan") { tidakPerlu.push(x); ep += PENALTI.tidakPerlu; }
-    }
-    kurangi(area.edukasi, ep);
-    // diagnosis: final, every required differential (the final counts), comorbidities, classification questions
+    // differential: every required DD and comorbidity; a distractor chosen is unnecessary (its reason tells them apart)
     const d = p.diagnosis || {}, punya = (id) => ses.dd.includes(id) || ses.final === id;
+    for (const o of [...(d.dd || []), ...(d.penyerta || [])]) item("dd", "dd", o.id, o, punya(o.id) ? 1 : 0, (d.penyerta || []).includes(o) ? { penyerta: true } : {});
+    for (const id of ses.dd) if (isObj(d.pengecoh) && d.pengecoh[id]) lepas("dd", "dd", id, { alasan: d.pengecoh[id] }, false, { sebagai: ses.final === id ? "final" : "dd" });
     const finalOk = !!ses.final && ses.final === d.final;
-    const opsiNama = (id) => nama("diagnosis", id);
-    const ddTerlewat = [d.final ? { id: d.final, alasan: "" } : null, ...(d.dd || [])].filter((o) => o && !punya(o.id)).map((o) => ({ id: o.id, nama: opsiNama(o.id), alasan: o.alasan || "" }));
-    const penyertaTerlewat = (d.penyerta || []).filter((o) => !punya(o.id)).map((o) => ({ id: o.id, nama: opsiNama(o.id), alasan: o.alasan || "" }));
-    const pengecoh = ses.dd.filter((id) => isObj(d.pengecoh) && d.pengecoh[id]).map((id) => ({ id, nama: opsiNama(id), alasan: d.pengecoh[id], sebagai: ses.final === id ? "final" : "dd" }));
     const klas = (d.klasifikasi || []).map((q, i) => {
       const pilih = ses.klas[i] || "", o = (q.opsi || []).find((x) => x.teks === pilih);
       return { tanya: q.tanya, pilih, benar: ((q.opsi || []).find((x) => x.benar) || {}).teks || "", ok: !!(o && o.benar), alasan: (o && !o.benar && o.alasan) || "" };
     });
-    const nDd = 1 + (d.dd || []).length + (d.penyerta || []).length;
-    area.diagnosis = persenArea((finalOk ? 1 : 0) + (nDd - 1 - ddTerlewat.filter((x) => x.id !== d.final).length - penyertaTerlewat.length) + klas.filter((x) => x.ok).length, nDd + klas.length);
-    const disp = p.disposisi || {};
-    area.disposisi = persenArea(ses.disposisi === disp.benar ? 1 : 0, 1);
-    const disposisiSalah = ses.disposisi && ses.disposisi !== disp.benar ? { id: ses.disposisi, nama: nama("disposisi", ses.disposisi), alasan: (disp.penjelasan || {})[ses.disposisi] || "" } : null;
-    const target = (p.targetWaktu || []).map((x) => {
-      const t = x.jenis === "penunjang" ? ses.pp[x.ref] : (ses.tindakan.find((y) => y.id === x.ref) || {}).t;
-      return { id: x.id, label: x.label, ok: t !== undefined && t <= x.menit * 60, menit: t === undefined ? null : Math.round(t / 60) };
-    });
-    for (const k of Object.keys(area)) if (!area[k].total && k !== "konsul" && k !== "edukasi") delete area[k];
-    if (!area.konsul.total && !kp) delete area.konsul;
-    if (!area.edukasi.total && !ep) delete area.edukasi;
-    const sum = Object.values(area).reduce((a, x) => [a[0] + x.kena, a[1] + x.total], [0, 0]);
-    return { area, total: persenArea(sum[0], sum[1]), terlewat, tidakPerlu, berbahaya, salah, dosisSalah, waktuSalah, ddTerlewat, penyertaTerlewat,
-      pengecoh, finalOk, final: ses.final, finalBenar: d.final, klas, konsul, disposisiSalah, disposisiBenar: disp.benar, target };
+    const disp = p.disposisi || {}, disposisiOk = !!ses.disposisi && ses.disposisi === disp.benar;
+    // order targets ("ECG within the first 3 tests") are shown on their item
+    const target = (p.targetUrutan || []).map((x) => { const ke = urutanKe(ses, x.jenis, x.ref); return { id: x.id, jenis: x.jenis, ref: x.ref, dalam: x.dalam, ok: ke !== null && ke <= x.dalam, ke }; });
+    let penaltiLepas = 0;
+    const kategori = {};
+    for (const k of KATEGORI_PASIEN) {
+      const c = kat2[k];
+      if (!c.items.length && !c.tidakPerlu.length && !c.berbahaya.length) continue;
+      const krit = c.items.filter((x) => x.tingkat === "kritis"), rek = c.items.filter((x) => x.tingkat !== "kritis");
+      const jumlah = (xs) => xs.reduce((a, x) => a + x.kredit, 0);
+      c.kritis = { kena: jumlah(krit), total: krit.length };
+      c.rekomendasi = { kena: jumlah(rek), total: rek.length };
+      c.persen = rumusSkorKategori([c.kritis.kena, c.kritis.total], [c.rekomendasi.kena, c.rekomendasi.total], c.tidakPerlu.length, c.berbahaya.length);
+      if (c.persen === null) penaltiLepas += Math.min(PENALTI_PASIEN.maksTidakPerlu, PENALTI_PASIEN.tidakPerlu * c.tidakPerlu.length) + PENALTI_PASIEN.berbahaya * c.berbahaya.length;
+      kategori[k] = c;
+    }
+    const persen = rumusSkorTotal(Object.values(kategori).map((c) => c.persen), penaltiLepas, finalOk, disposisiOk);
+    return { kategori, persen, penaltiLepas, finalOk, final: ses.final, finalBenar: d.final, klas,
+      disposisiOk, disposisi: ses.disposisi, disposisiBenar: disp.benar, disposisiAlasan: ses.disposisi && !disposisiOk ? (disp.penjelasan || {})[ses.disposisi] || "" : "", target };
+  }
+
+  // Automatic summary without AI: categories ≥ 80% are "good"; at most 3 priorities to fix, in this order:
+  // harmful actions, missed critical items, missed required differentials, categories < 50%. One sentence each.
+  const NAMA_KATEGORI = { anamnesis: "Anamnesis", pf: "PF", stabilisasi: "Stabilisasi", penunjang: "Penunjang", tindakan: "Tindakan & Obat", edukasi: "Edukasi", konsul: "Konsul", dd: "Differential" };
+  const kalimat = (s) => { const x = String(s || "").trim(); return x && !/[.!?]$/.test(x) ? x + "." : x; };
+  function ringkasPasien(sk) {
+    const ks = KATEGORI_PASIEN.filter((k) => sk.kategori[k]);
+    const baik = ks.filter((k) => sk.kategori[k].persen !== null && sk.kategori[k].persen >= 80);
+    const perbaiki = [], sudah = new Set();
+    const tambah = (x) => { const kunci = x.kategori + ":" + x.id; if (!sudah.has(kunci)) { sudah.add(kunci); perbaiki.push(x); } };
+    for (const k of ks) for (const x of sk.kategori[k].berbahaya) tambah({ jenis: "berbahaya", kategori: k, id: x.id, teks: kalimat(`${x.nama} berbahaya${x.alasan ? ": " + x.alasan : ""}`) });
+    for (const k of ks) for (const x of sk.kategori[k].items) if (x.tingkat === "kritis" && x.kredit === 0)
+      tambah({ jenis: "kritis", kategori: k, id: x.id, teks: kalimat(k === "dd" ? `${x.nama} belum masuk differential: ${x.alasan}` : `${x.nama} terlewat: ${x.alasan}`) });
+    for (const x of (sk.kategori.dd || { items: [] }).items) if (x.kredit === 0)
+      tambah({ jenis: "dd", kategori: "dd", id: x.id, teks: kalimat(`${x.nama} belum masuk differential${x.alasan ? ": " + x.alasan : ""}`) });
+    for (const k of ks) { const c = sk.kategori[k]; if (c.persen !== null && c.persen < 50) tambah({ jenis: "kategori", kategori: k, id: "", teks: `${NAMA_KATEGORI[k]} baru ${String(c.persen).replace(".", ",")}%; buka detailnya untuk melihat yang terlewat.` }); }
+    return { baik, perbaiki: perbaiki.slice(0, 3) };
   }
 
   // Catalog completeness: unique ids, required fields, a normal value for every age group (and sex where split)
@@ -830,7 +926,6 @@
     unik("penunjang", kat.penunjang);
     for (const x of kat.penunjang || []) {
       if (!x.grup || !x.label) e(`penunjang ${x.id}: butuh grup dan label`);
-      if (!(num(x.waktuMenit) > 0)) e(`penunjang ${x.id}: waktuMenit harus > 0`);
       if (!isObj(x.tersedia) || SETTING_KATALOG.some((s) => typeof x.tersedia[s] !== "boolean")) e(`penunjang ${x.id}: tersedia butuh ${SETTING_KATALOG.join("/")}`);
       tiapUsia(x.normal, (k) => e(`${x.id}: hasil normal kosong untuk ${k}`));
       if (/^Lab/.test(x.grup) && !String(x.rujukan || "").trim()) warnings.push(`penunjang ${x.id}: tanpa nilai rujukan`);
@@ -864,6 +959,9 @@
       if (x.jenis && !JENIS_EDUKASI.includes(x.jenis)) e(`edukasi ${x.id}: jenis tak dikenal: ${x.jenis}`);
       if (x.jenis && !String(x.alasan || "").trim()) e(`edukasi ${x.id}: pengecoh tanpa alasan`);
     }
+    // the search tabs need synonyms (abbreviations, lay and English terms) on every item
+    for (const [m, xs] of [["anamnesis", kat.anamnesis], ["pf", kat.pf], ["penunjang", kat.penunjang], ["tindakan", [...(t.stabilisasi || []), ...(t.obat || []), ...(t.prosedur || [])]], ["edukasi", kat.edukasi]])
+      for (const x of xs || []) if (!Array.isArray(x.sinonim) || x.sinonim.filter((y) => String(y).trim()).length < 2) e(`${m} ${x.id}: butuh minimal 2 sinonim`);
     const di = (kat.disposisi || []).map((x) => x.id);
     for (const id of DISPOSISI_KATALOG) if (!di.includes(id)) e(`disposisi: ${id} tidak ada`);
     return { errors, warnings };
@@ -893,10 +991,17 @@
     }
     for (const b of kasus.bagian || []) if (["anamnesis", "pf", "pp"].includes(b.jenis))
       for (const k of b.komponen || []) if (!terpetakan.has(`${b.id}/${k.id}`)) e(`segmen kunci tak terwakili item kunci: ${b.id}/${k.id} (${k.label})`);
-    for (const [id, o] of Object.entries(p.penunjang || {})) {
+    for (const [id, o] of Object.entries(p.penunjang || {}))
       if (o.kunci && !String(o.hasil || "").trim() && o.normal !== true) e(`${id}: penunjang kunci tanpa hasil (isi hasil atau normal: true)`);
-      const it = ix.penunjang.get(id);
-    }
+    // score level: every key item is "kritis" (with a one-sentence reason) or "rekomendasi"; non-key items carry none
+    const cekTingkat = (lbl, o, kunci) => {
+      if (kunci && !TINGKAT.includes(o.tingkat)) e(`${lbl}: item kunci butuh tingkat kritis/rekomendasi`);
+      if (!kunci && o.tingkat !== undefined) e(`${lbl}: tingkat hanya untuk item kunci`);
+      if (o.tingkat === "kritis" && !String(o.alasan || "").trim()) e(`${lbl}: item kritis tanpa alasan`);
+    };
+    for (const a of ["anamnesis", "pf", "penunjang", "edukasi"]) for (const [id, o] of Object.entries(p[a] || {})) cekTingkat(`${a} ${id}`, o, !!o.kunci);
+    for (const a of ["tindakan", "konsul"]) for (const [id, o] of Object.entries(p[a] || {})) cekTingkat(`${a} ${id}`, o, o.nilai === "benar");
+    for (const a of ["anamnesis", "pf", "penunjang"]) if (!Object.values(p[a] || {}).some((o) => o.kunci && o.tingkat === "kritis")) e(`${a}: minimal 1 item kritis`);
     const teksKasus = normDosis((kasus.bagian || []).map((b) => b.isi).join("\n"));
     const anak = usiaPasien(p) !== "dewasa";
     const tid = new Set(Object.keys(p.tindakan || {}));
@@ -922,6 +1027,8 @@
       if (o.waktu) {
         if (o.nilai !== "benar") e(`${id}: aturan waktu hanya untuk tindakan benar`);
         for (const r of o.waktu.setelah || []) if (!tid.has(r) || r === id) e(`${id}: waktu.setelah merujuk tindakan tak dikenal: ${r}`);
+        if (o.waktu.maksMenit !== undefined) e(`${id}: waktu.maksMenit sudah diganti maksAksi (urutan aksi)`);
+        if (o.waktu.maksAksi !== undefined && !(Number.isInteger(o.waktu.maksAksi) && o.waktu.maksAksi > 0)) e(`${id}: waktu.maksAksi harus bilangan bulat > 0`);
         if (!String(o.waktu.alasan || "").trim()) e(`${id}: aturan waktu tanpa alasan`);
       }
     }
@@ -954,7 +1061,9 @@
         for (const tr of st.transisi || []) {
           if (!sid.has(tr.ke)) e(`status ${st.id}: transisi ke status tak dikenal: ${tr.ke}`);
           for (const r of [...(tr.tanpa || []), ...(tr.dengan || [])]) if (!ix.tindakan.has(r)) e(`status ${st.id}: tindakan tak dikenal: ${r}`);
-          if (tr.menit === undefined && !(tr.tanpa || []).length && !(tr.dengan || []).length) e(`status ${st.id}: transisi tanpa syarat`);
+          if (tr.menit !== undefined) e(`status ${st.id}: transisi memakai menit; ganti dengan aksi (urutan aksi)`);
+          if (tr.aksi !== undefined && !(Number.isInteger(tr.aksi) && tr.aksi > 0)) e(`status ${st.id}: aksi harus bilangan bulat > 0`);
+          if (tr.aksi === undefined && !(tr.tanpa || []).length && !(tr.dengan || []).length) e(`status ${st.id}: transisi tanpa syarat`);
         }
       }
       const capai = new Set([graf[0].id]), antre = [graf[0].id];
@@ -970,6 +1079,7 @@
     for (const o of [...(d.dd || []), ...(d.penyerta || [])]) {
       if (!ix.diagnosis.has(o.id)) e(`diagnosis: id tak dikenal: ${o.id}`);
       if (!String(o.alasan || "").trim()) e(`diagnosis ${o.id}: tanpa alasan`);
+      cekTingkat(`diagnosis ${o.id}`, o, true);
     }
     for (const [id, a] of Object.entries(d.pengecoh || {})) {
       if (!ix.diagnosis.has(id)) e(`diagnosis: id tak dikenal: ${id}`);
@@ -986,9 +1096,10 @@
     const disp = p.disposisi || {};
     if (!DISPOSISI_KATALOG.includes(disp.benar)) e(`disposisi benar harus ${DISPOSISI_KATALOG.join("/")}`);
     for (const k of DISPOSISI_KATALOG) if (k !== disp.benar && !String((disp.penjelasan || {})[k] || "").trim()) e(`disposisi: penjelasan "${k}" kosong`);
-    for (const t of p.targetWaktu || []) {
-      const ada = t.jenis === "penunjang" ? ix.penunjang.has(t.ref) : tid.has(t.ref);
-      if (!ada || !(num(t.menit) > 0)) e(`target waktu ${t.id}: rujukan atau menit tidak sah`);
+    if (p.targetWaktu !== undefined) e("targetWaktu sudah diganti targetUrutan (urutan aksi)");
+    for (const t of p.targetUrutan || []) {
+      const ada = t.jenis === "penunjang" ? !!(ovr(p, "penunjang", t.ref) || {}).kunci : t.jenis === "tindakan" && (ovr(p, "tindakan", t.ref) || {}).nilai === "benar";
+      if (!ada || !(Number.isInteger(t.dalam) && t.dalam > 0)) e(`target urutan ${t.id}: rujukan (penunjang kunci/tindakan benar) atau dalam tidak sah`);
     }
     // consistency: resolved results (override or catalog normal) must agree; DM-type diagnoses override the core glucose tests
     const semuaHasil = [...ix.penunjang.keys()].map((id) => teksHasil(p, kat, id)).join("; ");
@@ -1198,7 +1309,8 @@
     emptyState, normState, mergeState, bersihkanProgres, jalankanMigrasi,
     hitungJatuhTempo, vitalPasien, statusPasien, labBertentangan, createStore, dayKey, encodeTransfer, decodeTransfer,
     utcDay, syncTotal, bumpSync, syncPlan, progresBerubah,
-    BIAYA_KATALOG, KONSISTENSI, DISPOSISI_KATALOG, tersediaPenunjang, kelompokUsia, pilihUsia, indeksKatalog, jawabAnamnesis, temuanPF, hasilNormal, teksHasil, mulaiPasien2, sesiCocok, aksiKatalog, majuJam2, hasilPenunjang2, sisaHasil2, skorKatalog, cekKatalog, cekPasien2, normDosis,
+    KONSISTENSI, DISPOSISI_KATALOG, KATEGORI_PASIEN, NAMA_KATEGORI, PENALTI_PASIEN, tersediaPenunjang, kelompokUsia, pilihUsia, indeksKatalog, jawabAnamnesis, temuanPF, hasilNormal, teksHasil,
+    mulaiPasien2, sesiCocok, aksiKatalog, hasilPenunjang2, urutanKe, vitalSetelah, skorKatalog, rumusSkorKategori, rumusSkorTotal, ringkasPasien, cariKatalog, normCari, cekKatalog, cekPasien2, normDosis,
     createDictation,
   };
 });
