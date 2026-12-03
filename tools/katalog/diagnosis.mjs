@@ -56,6 +56,10 @@ pneumotoraks | Pneumotoraks spontan | kolaps paru
 tension-pneumo | Tension pneumotoraks |
 efusi-pleura | Efusi pleura |
 hematotoraks | Hematotoraks |
+hematotoraks-masif | Hematotoraks masif |
+open-pneumo | Open pneumothorax (sucking chest wound) |
+flail-chest | Flail chest |
+empiema | Empiema |
 edema-paru-nonkardio | ARDS | acute respiratory distress syndrome
 ca-paru | Kanker paru | tumor paru; karsinoma bronkogenik
 croup | Croup (laringotrakeobronkitis) | laringotrakeitis
@@ -407,6 +411,7 @@ trauma-abdomen | Trauma abdomen tumpul |
 vulnus-laceratum | Vulnus laseratum | luka robek
 vulnus-punctum | Vulnus punctum | luka tusuk
 kdrt-fisik | Kekerasan fisik dalam rumah tangga (permintaan visum) | KDRT; assault by bodily force; request for expert evidence; kekerasan tumpul
+luka-tembak-dada | Luka tembak dada dengan hematopneumotoraks | vulnus sclopetorum; GSW dada; luka tembak masuk
 fraktur-blowout | Fraktur dasar orbita (blow-out) |
 hifema | Hifema traumatik |
 fraktur-basis-kranii | Fraktur basis kranii | raccoon eyes

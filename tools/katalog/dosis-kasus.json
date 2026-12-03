@@ -5,6 +5,13 @@
    "1 x 900 mg"
   ]
  },
+ "amoksiklav": {
+  "dewasa": [
+   "3 x 1 g bolus lambat",
+   "1 g IV sekali sehari",
+   "625 mg IV"
+  ]
+ },
  "ampisilin": {
   "dewasa": [
    "2 g IV",
@@ -164,6 +171,12 @@
    "5 mg/kgBB IV tiap 8 jam"
   ]
  },
+ "hti": {
+  "dewasa": [
+   "3000 unit IM",
+   "3000 unit IV bolus"
+  ]
+ },
  "ibuprofen": {
   "dewasa": [
    "200–400 mg prn",
@@ -283,7 +296,9 @@
    "4 x 2 g/hari",
    "4 g sekali minum",
    "3 x 500 mg",
-   "3 x 500 mcg"
+   "3 x 500 mcg",
+   "1 x 1000 mg",
+   "Parasetamol 10.000 mg"
   ],
   "anak": [
    "10–15 mg/kg/kali",
@@ -361,7 +376,10 @@
  "tramadol": {
   "dewasa": [
    "3 x 50 mg",
-   "3 x 500 mg"
+   "3 x 500 mg",
+   "50 mg/4 jam",
+   "Tramadol 500 mg",
+   "Tramadol 50 mg tiap 30 menit"
   ]
  },
  "tt": {

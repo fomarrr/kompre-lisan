@@ -117,6 +117,7 @@ sendi | Analisis cairan sendi | 120 | oi | Tidak ada efusi sendi untuk diaspiras
 == Pencitraan / Rontgen
 cxr | Foto toraks PA | 30 | poi | Cor tidak membesar (CTR < 50%); pulmo tidak tampak infiltrat; sinus kostofrenikus tajam; diafragma licin; tulang intak. ;; Cor tidak membesar (CTR < 50%); pulmo tidak tampak infiltrat; sinus tajam. ;; Cor tidak membesar (CTR < 55%, normal untuk bayi); timus tampak; pulmo bersih. | CTR < 50% (bayi < 55–60%)
 cxr-ap | Foto toraks AP (portabel) | 20 | i | Cor tidak membesar; pulmo tidak tampak infiltrat; sinus tajam (proyeksi AP). | –
+foto-humerus | Foto humerus AP-lateral | 30 | poi | Tidak tampak fraktur atau benda asing. | Normal
 bno | BNO polos | 30 | oi | Distribusi udara usus normal, tidak ada dilatasi atau air-fluid level, tidak tampak batu radioopak. | –
 bno3 | BNO 3 posisi | 30 | oi | Tidak tampak air-fluid level, step ladder, atau udara bebas. | –
 ro-ekstremitas | Rontgen ekstremitas | 30 | poi | Tidak tampak fraktur, dislokasi, atau lesi litik. | –

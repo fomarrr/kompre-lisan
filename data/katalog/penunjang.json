@@ -1591,6 +1591,20 @@
   "rujukan": ""
  },
  {
+  "id": "foto-humerus",
+  "grup": "Pencitraan",
+  "sub": "Rontgen",
+  "label": "Foto humerus AP-lateral",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak tampak fraktur atau benda asing.",
+  "rujukan": "Normal"
+ },
+ {
   "id": "bno",
   "grup": "Pencitraan",
   "sub": "Rontgen",

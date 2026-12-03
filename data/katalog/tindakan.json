@@ -389,6 +389,14 @@
    }
   },
   {
+   "id": "cr-siapdarah",
+   "grup": "Cairan dan darah",
+   "nama": "Cross-match dan siapkan darah",
+   "rute": [
+    "IV"
+   ]
+  },
+  {
    "id": "ps-semifowler",
    "grup": "Posisi",
    "nama": "Posisi semi-Fowler"
@@ -504,7 +512,9 @@
      "3–4 x 1 g/hari",
      "4 x 2 g/hari",
      "4 g sekali minum",
-     "3 x 500 mcg"
+     "3 x 500 mcg",
+     "1 x 1000 mg",
+     "Parasetamol 10.000 mg"
     ],
     "anak": [
      "10–15 mg/kg/kali",
@@ -648,7 +658,10 @@
      "50 mg PO",
      "100 mg IV",
      "3 x 50 mg",
-     "3 x 500 mg"
+     "3 x 500 mg",
+     "50 mg/4 jam",
+     "Tramadol 500 mg",
+     "Tramadol 50 mg tiap 30 menit"
     ]
    }
   },
@@ -750,7 +763,10 @@
     "dewasa": [
      "3 x 625 mg",
      "2 x 1 g",
-     "3 x 1,2 g IV"
+     "3 x 1,2 g IV",
+     "3 x 1 g bolus lambat",
+     "1 g IV sekali sehari",
+     "625 mg IV"
     ],
     "anak": [
      "25–45 mg/kg/hari dibagi 2"
@@ -4752,7 +4768,9 @@
    "dosis": {
     "dewasa": [
      "250 IU IM",
-     "500 IU IM"
+     "500 IU IM",
+     "3000 unit IM",
+     "3000 unit IV bolus"
     ],
     "anak": [
      "250 IU IM"
@@ -5160,6 +5178,16 @@
    "nama": "Kompres hangat segera"
   },
   {
+   "id": "nf-probe",
+   "grup": "Nonfarmakologis",
+   "nama": "Eksplorasi luka tembak dengan jari atau klem"
+  },
+  {
+   "id": "nf-kopi",
+   "grup": "Nonfarmakologis",
+   "nama": "Taburkan bubuk kopi pada luka"
+  },
+  {
    "id": "nf-stop-steroid",
    "grup": "Nonfarmakologis",
    "nama": "Hentikan steroid oral mendadak"
@@ -5388,6 +5416,16 @@
    "id": "ev-lapor-tanpa-izin",
    "grup": "Evaluasi dan skrining",
    "nama": "Laporkan pelaku ke polisi tanpa persetujuan pasien"
+  },
+  {
+   "id": "ev-bukti",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Simpan pakaian dan proyektil dalam amplop bersegel"
+  },
+  {
+   "id": "ev-buang-bukti",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Gunting dan buang pakaian berdarah"
   },
   {
    "id": "ev-dahak",

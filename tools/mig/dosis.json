@@ -474,5 +474,33 @@
    ]
   }
  },
- "k31": {}
+ "k31": {},
+ "k32": {
+  "parasetamol": {
+   "dewasa": [
+    "1 x 1000 mg",
+    "Parasetamol 10.000 mg"
+   ]
+  },
+  "tramadol": {
+   "dewasa": [
+    "50 mg/4 jam",
+    "Tramadol 500 mg",
+    "Tramadol 50 mg tiap 30 menit"
+   ]
+  },
+  "hti": {
+   "dewasa": [
+    "3000 unit IM",
+    "3000 unit IV bolus"
+   ]
+  },
+  "amoksiklav": {
+   "dewasa": [
+    "3 x 1 g bolus lambat",
+    "1 g IV sekali sehari",
+    "625 mg IV"
+   ]
+  }
+ }
 }

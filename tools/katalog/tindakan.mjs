@@ -53,6 +53,7 @@ cr-ffp | Transfusi FFP | IV | 2 kantong; 10–15 mL/kg | 10–15 mL/kg
 cr-albumin | Infus albumin | IV | 20% 1 g/kg
 cr-parenteral | Nutrisi parenteral perifer | IV
 cr-wb | Transfusi whole blood | IV | 1 kantong; 2 kantong cepat
+cr-siapdarah | Cross-match dan siapkan darah | IV
 == Posisi
 ps-semifowler | Posisi semi-Fowler
 ps-recovery | Posisi recovery
@@ -429,6 +430,8 @@ nf-apd | Wajibkan APD (kacamata pelindung) saat bekerja
 nf-sirih-mata | Bilas mata dengan air rebusan daun sirih
 nf-kuku | Potong kuku pendek, hindari menggaruk, pakai pelembap
 nf-kompres-hangat | Kompres hangat segera
+nf-probe | Eksplorasi luka tembak dengan jari atau klem
+nf-kopi | Taburkan bubuk kopi pada luka
 nf-stop-steroid | Hentikan steroid oral mendadak
 nf-lanjut-steroid | Lanjutkan steroid warung tanpa tapering
 nf-sendok | Masukkan sendok atau jari ke mulut saat kejang
@@ -477,6 +480,8 @@ ev-visum | Buat visum et repertum atas permintaan pasien
 ev-panggil-pelaku | Telepon pelaku untuk menjemput pasien
 ev-damai | Sarankan memaafkan pelaku dan tidak melapor
 ev-lapor-tanpa-izin | Laporkan pelaku ke polisi tanpa persetujuan pasien
+ev-bukti | Simpan pakaian dan proyektil dalam amplop bersegel
+ev-buang-bukti | Gunting dan buang pakaian berdarah
 ev-dahak | Evaluasi dahak sesuai jadwal pengobatan TB
 ev-timbang | Timbang berat badan berkala
 ev-psikososial | Konseling psikososial pasien dan keluarga

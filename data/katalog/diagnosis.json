@@ -420,6 +420,30 @@
   "sinonim": []
  },
  {
+  "id": "hematotoraks-masif",
+  "grup": "Respirasi",
+  "nama": "Hematotoraks masif",
+  "sinonim": []
+ },
+ {
+  "id": "open-pneumo",
+  "grup": "Respirasi",
+  "nama": "Open pneumothorax (sucking chest wound)",
+  "sinonim": []
+ },
+ {
+  "id": "flail-chest",
+  "grup": "Respirasi",
+  "nama": "Flail chest",
+  "sinonim": []
+ },
+ {
+  "id": "empiema",
+  "grup": "Respirasi",
+  "nama": "Empiema",
+  "sinonim": []
+ },
+ {
   "id": "edema-paru-nonkardio",
   "grup": "Respirasi",
   "nama": "ARDS",
@@ -2731,6 +2755,16 @@
    "assault by bodily force",
    "request for expert evidence",
    "kekerasan tumpul"
+  ]
+ },
+ {
+  "id": "luka-tembak-dada",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Luka tembak dada dengan hematopneumotoraks",
+  "sinonim": [
+   "vulnus sclopetorum",
+   "GSW dada",
+   "luka tembak masuk"
   ]
  },
  {

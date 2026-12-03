@@ -239,5 +239,17 @@
   "penjelasan disposisi umum (otomatis): icu, operasi",
   "Dosis parasetamol (500 mg 3x sehari) tidak ada di teks slide; tidak dinilai.",
   "Rawat inap observasi diwakili disposisi."
+ ],
+ "k32": [
+  "dosis benar parasetamol: \"Parasetamol 1000 mg IV/oral\" → \"1 x 1000 mg\" (mengikuti teks jawaban)",
+  "dosis benar tramadol: \"Tramadol 50 mg tiap 4 jam\" → \"50 mg/4 jam\" (mengikuti teks jawaban)",
+  "dosis benar hti: \"3000 unit IM\" → \"3000 unit IM\" (mengikuti teks jawaban)",
+  "dosis benar amoksiklav: \"1 g IV bolus lambat tiap 8 jam\" → \"3 x 1 g bolus lambat\" (mengikuti teks jawaban)",
+  "diagnosis lama tidak dibawa: pg7 Luka tembak tembus dada | pg8 Luka tembak jarak dekat",
+  "penjelasan disposisi umum (otomatis): icu, operasi",
+  "hb-poct otomatis dari DPL: Hb 11,8",
+  "⚠ Slide: imunoglobulin tetanus 3000 unit IM (dosis ATS); HTIG lazimnya 250–500 IU. Kunci mengikuti slide.",
+  "Rujuk bedah toraks dinilai lewat konsul sp-btkv (cito); opsi \"rujuk tanpa WSD\" dibuang, diwakili target WSD ≤ 30 menit.",
+  "Pengecoh lama tidak dibawa: luka tembak tembus dada, luka tembak jarak dekat (deskripsi luka, bukan diagnosis lain)."
  ]
 }

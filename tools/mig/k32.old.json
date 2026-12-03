@@ -1,0 +1,862 @@
+{
+ "id": "k32",
+ "setting": "IGD",
+ "akut": true,
+ "keterangan": "IGD RS tipe C; rontgen, lab, darah PMI, dan set WSD tersedia; tidak ada bedah toraks (rujuk ke RS tipe A untuk torakotomi).",
+ "identitas": "Tn. D, 23 tahun",
+ "keluhan": "Luka tembak 5 jam lalu",
+ "pembuka": "Dok, saya ditembak waktu naik motor. Dada kiri sama lengan kiri sakit. Tadi dari klinik sudah diinfus.",
+ "anamnesis": [
+  {
+   "id": "a-kronologi",
+   "label": "Kronologis",
+   "aksi": "Tanyakan kronologis kejadian",
+   "grup": "Kejadian",
+   "tanya": "Kapan dan di mana? Pelaku siapa, berapa orang, kenal? Berapa tembakan, dari arah mana, jarak berapa? Senjata apa? Pakaian saat itu? Sudah ditolong di mana?",
+   "jawab": "Lima jam lalu di jalan, ditembak dari samping kiri oleh orang tak dikenal yang membonceng motor. Tidak tahu berapa tembakan. Kena dada kiri dan lengan kiri. Di klinik diberi oksigen, kassa, dan infus NaCl kolf pertama.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-dada",
+   "label": "Keluhan dada",
+   "aksi": "Tanyakan sesak dan nyeri dada",
+   "grup": "Penyulit",
+   "tanya": "Sesak makin berat? Nyeri dada tajam saat tarik napas atau batuk? Batuk darah? Pusing atau mau pingsan?",
+   "jawab": "Sedikit sesak, nyeri dada kiri saat tarik napas. Tidak batuk darah, tidak pingsan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-ample",
+   "label": "AMPLE",
+   "aksi": "Tanyakan alergi, obat, makan terakhir",
+   "grup": "Riwayat",
+   "tanya": "Alergi obat? Obat rutin? Makan terakhir? Imunisasi tetanus?",
+   "jawab": "Tidak ada alergi atau obat rutin. Makan terakhir 6 jam lalu. Tidak ingat imunisasi tetanus.",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Riwayat AMPLE dan status tetanus mendukung keputusan; tidak dinilai di kunci."
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-primary",
+   "label": "Primary survey",
+   "aksi": "Lakukan primary survey ABCDE",
+   "grup": "Primary survey",
+   "nama": "Airway, breathing, circulation, disability, exposure",
+   "temuan": "A clear. B napas 20x, SpO2 97%. C nadi 100x, TD 110/80, akral hangat, CRT < 2 detik. D GCS 15, tanpa lateralisasi. E luka di dada kiri atas dan lengan atas kiri tertutup kassa.",
+   "kunci": true,
+   "segmen": [
+    "primary/c1",
+    "primary/c2",
+    "primary/c3",
+    "primary/c4",
+    "primary/c5"
+   ]
+  },
+  {
+   "id": "f-syok",
+   "label": "Tanda syok",
+   "aksi": "Nilai tanda syok",
+   "grup": "Sirkulasi",
+   "nama": "Tekanan darah, nadi, napas, akral",
+   "temuan": "Belum ada tanda syok: TD 110/80, nadi 100x, akral hangat.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-dada",
+   "label": "Pemeriksaan dada",
+   "aksi": "Periksa dada",
+   "grup": "Toraks",
+   "nama": "Inspeksi, palpasi, perkusi, auskultasi",
+   "temuan": "Gerak dada kiri sedikit tertinggal, tanpa flail. Perkusi kiri atas sonor, kiri bawah redup. Vesikuler kiri menurun.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-tension",
+   "label": "Tanda tension",
+   "aksi": "Cari tanda tension pneumotoraks",
+   "grup": "Toraks",
+   "nama": "JVP, posisi trakea, sianosis",
+   "temuan": "JVP tidak meningkat, trakea di tengah, tidak sianosis.",
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  {
+   "id": "f-dinding",
+   "label": "Dinding dada",
+   "aksi": "Raba krepitasi, cari luka terbuka",
+   "grup": "Toraks",
+   "nama": "Krepitasi, sucking chest wound",
+   "temuan": "Tidak ada krepitasi; luka dada tidak mengisap udara.",
+   "kunci": true,
+   "segmen": [
+    "pf/c4"
+   ]
+  },
+  {
+   "id": "f-lukadada",
+   "label": "Luka dada",
+   "aksi": "Deskripsikan luka dada",
+   "grup": "Lokalis",
+   "nama": "Lokasi (koordinat), ukuran, kelim",
+   "temuan": "Dada kiri: 3 cm dari garis pertengahan depan, 10 cm dari puncak bahu, 15 cm di atas pusar, 130 cm dari tumit; satu luka lubang diameter 0,5 cm dengan kelim lecet, tanpa jelaga atau kelim tato. Tidak ada luka keluar.",
+   "kunci": true,
+   "segmen": [
+    "lokalis/c1"
+   ],
+   "gambar": [
+    {
+     "src": "img/k32/p521.jpg"
+    }
+   ]
+  },
+  {
+   "id": "f-lukalengan",
+   "label": "Luka lengan",
+   "aksi": "Deskripsikan luka lengan",
+   "grup": "Lokalis",
+   "nama": "Lokasi, ukuran, bentuk, luka masuk-keluar",
+   "temuan": "Lengan atas kiri sisi luar: luka terbuka bulat diameter 4 mm dengan kelim lecet (masuk); sisi dalam luka robek tak beraturan lebih besar (keluar).",
+   "kunci": true,
+   "segmen": [
+    "lokalis/c2"
+   ],
+   "gambar": [
+    {
+     "src": "img/k32/p522.jpg"
+    }
+   ]
+  },
+  {
+   "id": "f-jarak",
+   "label": "Jarak, arah",
+   "aksi": "Nilai jarak dan arah tembakan",
+   "grup": "Lokalis",
+   "nama": "Bubuk mesiu dan bentuk luka",
+   "temuan": "Tanpa mesiu: tembakan jarak jauh. Luka bulat: arah relatif tegak lurus.",
+   "kunci": true,
+   "segmen": [
+    "lokalis/c3"
+   ],
+   "gambar": [
+    {
+     "src": "img/k32/p523.jpg"
+    }
+   ]
+  }
+ ],
+ "pp": [
+  {
+   "id": "dpl",
+   "label": "DPL",
+   "aksi": "Periksa darah perifer lengkap",
+   "grup": "Lab",
+   "tes": "Darah perifer lengkap",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Hb 11,8 g/dL, leukosit 13.200, trombosit 240.000.",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "rontgen",
+   "label": "Rontgen",
+   "aksi": "Foto toraks dan lengan",
+   "grup": "Pencitraan",
+   "tes": "Foto toraks dan humerus kiri AP-lateral",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Toraks: proyektil logam di hemitoraks kiri, hematopneumotoraks kiri sedang (garis udara apeks, sudut kostofrenikus tumpul). Humerus: tanpa fraktur.",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  {
+   "id": "agd",
+   "label": "AGD, elektrolit",
+   "aksi": "Periksa AGD dan elektrolit",
+   "grup": "Lab",
+   "tes": "Analisis gas darah dan elektrolit",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "pH 7,38, pO2 82, pCO2 38; Na 139, K 3,9.",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "hemostasis",
+   "label": "PT/APTT",
+   "aksi": "Periksa PT/APTT",
+   "grup": "Lab",
+   "tes": "PT, APTT",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Dalam batas normal.",
+   "kunci": true,
+   "segmen": [
+    "pp/c4"
+   ]
+  },
+  {
+   "id": "ct",
+   "label": "CT toraks",
+   "aksi": "Pesan CT toraks",
+   "grup": "Pencitraan",
+   "tes": "CT scan toraks",
+   "tersedia": false,
+   "waktuMenit": 120,
+   "hasil": "Tidak tersedia di RS ini.",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Tidak menunda WSD dan rujukan; tidak dinilai."
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "o2",
+   "label": "Oksigen",
+   "aksi": "Lanjutkan oksigen",
+   "nama": "Oksigen nasal kanul 3–4 L/menit",
+   "grup": "oksigen",
+   "nilai": "benar",
+   "alasan": "Mempertahankan oksigenasi pada trauma dada.",
+   "dosisOpsi": [],
+   "respons": "SpO2 98%."
+  },
+  {
+   "id": "iv",
+   "label": "Infus NaCl",
+   "aksi": "Lanjutkan infus",
+   "nama": "Infus NaCl 0,9% kolf kedua",
+   "grup": "cairan",
+   "nilai": "benar",
+   "alasan": "Akses IV dan cairan pada trauma tembus.",
+   "dosisOpsi": [],
+   "respons": "Infus lancar."
+  },
+  {
+   "id": "darah",
+   "label": "Siapkan darah",
+   "aksi": "Sediakan darah",
+   "nama": "Cross-match dan sediakan darah",
+   "grup": "cairan",
+   "nilai": "benar",
+   "alasan": "Sediakan darah untuk perdarahan aktif (slide).",
+   "dosisOpsi": [],
+   "respons": "2 kantong PRC disiapkan.",
+   "segmen": [
+    "tatalaksana/c4"
+   ]
+  },
+  {
+   "id": "wsd",
+   "label": "WSD",
+   "aksi": "Pasang WSD kiri",
+   "nama": "Pasang WSD di safety triangle ICS 5 kiri",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Hematopneumotoraks harus di-WSD sebelum rujuk (slide).",
+   "dosisOpsi": [],
+   "respons": "Keluar udara dan darah 300 mL; napas lebih lega.",
+   "segmen": [
+    "rujuk/c3",
+    "rujuk/c4"
+   ]
+  },
+  {
+   "id": "parasetamol",
+   "label": "Parasetamol",
+   "aksi": "Berikan parasetamol",
+   "nama": "Parasetamol",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Analgetik step 1 (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "parasetamol 1 x 1000 mg",
+     "benar": true,
+     "label": "Parasetamol 1000 mg IV/oral"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "Parasetamol 10.000 mg",
+     "alasan": "Dosis gram dikira mg: 10 kali lipat, hepatotoksik.",
+     "jebakan": "dosis"
+    }
+   ],
+   "respons": "Nyeri berkurang sedikit.",
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  },
+  {
+   "id": "tramadol",
+   "label": "Tramadol",
+   "aksi": "Berikan tramadol",
+   "nama": "Tramadol",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Analgetik step 2 (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "tramadol 50 mg/4 jam",
+     "benar": true,
+     "label": "Tramadol 50 mg tiap 4 jam"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "Tramadol 500 mg",
+     "alasan": "Sepuluh kali dosis: kejang dan depresi napas.",
+     "jebakan": "dosis"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "Tramadol 50 mg tiap 30 menit",
+     "alasan": "Tiap 30 menit melampaui dosis maksimum harian.",
+     "jebakan": "frekuensi"
+    }
+   ],
+   "respons": "Nyeri berkurang, pasien lebih tenang.",
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  },
+  {
+   "id": "tt",
+   "label": "Tetanus toksoid",
+   "aksi": "Berikan tetanus toksoid",
+   "nama": "Tetanus toksoid 0,5 mL IM",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Profilaksis tetanus (slide).",
+   "dosisOpsi": [],
+   "respons": "Diberikan.",
+   "segmen": [
+    "tatalaksana/c2"
+   ]
+  },
+  {
+   "id": "htig",
+   "label": "Imunoglobulin tetanus",
+   "aksi": "Berikan imunoglobulin tetanus",
+   "nama": "Human tetanus immunoglobulin",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Luka kotor dengan status imunisasi tak jelas (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "imunoglobulin 3000 unit IM",
+     "benar": true,
+     "label": "3000 unit IM"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "3000 unit IV bolus",
+     "alasan": "Rute IV tidak sesuai sediaan IM.",
+     "jebakan": "rute"
+    }
+   ],
+   "respons": "Diberikan di lengan kanan.",
+   "segmen": [
+    "tatalaksana/c2"
+   ]
+  },
+  {
+   "id": "antibiotik",
+   "label": "Antibiotik",
+   "aksi": "Berikan antibiotik",
+   "nama": "Amoksisilin-klavulanat (uji kulit dahulu)",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Luka tembak terkontaminasi (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "IV 3 x 1 g bolus lambat",
+     "benar": true,
+     "label": "1 g IV bolus lambat tiap 8 jam"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "1 g IV sekali sehari",
+     "alasan": "Sekali sehari tidak mencapai kadar terapi.",
+     "jebakan": "frekuensi"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "625 mg IV",
+     "alasan": "Dosis tablet 625 mg bukan sediaan IV.",
+     "jebakan": "rute"
+    }
+   ],
+   "respons": "Uji kulit negatif, diberikan.",
+   "segmen": [
+    "tatalaksana/c3"
+   ]
+  },
+  {
+   "id": "rawatluka",
+   "label": "Rawat luka",
+   "aksi": "Bersihkan dan tutup luka",
+   "nama": "Irigasi, debridement ringan, tutup kassa steril (tanpa jahit primer)",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Luka tembak terkontaminasi tidak dijahit primer.",
+   "dosisOpsi": [],
+   "respons": "Luka tertutup."
+  },
+  {
+   "id": "bukti",
+   "label": "Simpan pakaian",
+   "aksi": "Simpan pakaian sebagai bukti",
+   "nama": "Simpan pakaian dan proyektil dalam amplop bersegel",
+   "grup": "prosedur",
+   "nilai": "benar",
+   "alasan": "Barang bukti untuk penyidik.",
+   "dosisOpsi": [],
+   "respons": "Pakaian disegel dan diberi label.",
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "monitor",
+   "label": "Monitor",
+   "aksi": "Pasang monitor",
+   "nama": "Monitor TTV, SpO2, produksi WSD tiap 15 menit",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Mendeteksi perdarahan masif atau tension.",
+   "dosisOpsi": [],
+   "respons": "Monitor terpasang."
+  },
+  {
+   "id": "rujuktoraks",
+   "label": "Rujuk torakotomi",
+   "aksi": "Rujuk untuk torakotomi",
+   "nama": "Rujuk ke RS dengan bedah toraks untuk torakotomi cito",
+   "grup": "rujukan",
+   "nilai": "benar",
+   "alasan": "Peluru tertinggal: rujuk torakotomi cito (slide).",
+   "dosisOpsi": [],
+   "waktu": {
+    "setelah": [
+     "wsd"
+    ],
+    "alasan": "WSD dipasang dahulu sebelum merujuk (slide)."
+   },
+   "respons": "RS rujukan menerima; ambulans dengan perawat disiapkan.",
+   "segmen": [
+    "rujuk/c1",
+    "rujuk/c2"
+   ]
+  },
+  {
+   "id": "probe",
+   "label": "Eksplorasi luka",
+   "aksi": "Eksplorasi luka dada",
+   "nama": "Eksplorasi luka dada dengan jari/klem untuk mencabut peluru",
+   "grup": "prosedur",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Memperberat perdarahan dan merusak jaringan; pengambilan peluru di kamar operasi.",
+   "dosisOpsi": [],
+   "respons": "Perdarahan dari luka bertambah, pasien makin sesak."
+  },
+  {
+   "id": "jahit",
+   "label": "Jahit primer",
+   "aksi": "Jahit luka tembak",
+   "nama": "Jahit primer luka tembak",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "kontraindikasi",
+   "alasan": "Luka terkontaminasi: jahit primer meningkatkan infeksi.",
+   "dosisOpsi": [],
+   "respons": "Dua hari kemudian luka bernanah."
+  },
+  {
+   "id": "ketorolak",
+   "label": "Ketorolak",
+   "aksi": "Berikan ketorolak",
+   "nama": "Ketorolak 30 mg IV",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "segolongan",
+   "alasan": "Ada di slide, tetapi NSAID mengganggu fungsi trombosit pada pasien yang mungkin masih berdarah.",
+   "dosisOpsi": [],
+   "respons": "Nyeri berkurang."
+  },
+  {
+   "id": "morfin",
+   "label": "Morfin",
+   "aksi": "Berikan morfin",
+   "nama": "Morfin 10 mg IV bolus cepat",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "berlebihan",
+   "alasan": "Nyeri sedang, napas sudah terganggu: morfin dosis penuh bolus cepat memicu depresi napas; slide meminta titrasi pelan.",
+   "dosisOpsi": [],
+   "respons": "Napas melambat 10x/menit."
+  },
+  {
+   "id": "jarum",
+   "label": "Dekompresi jarum",
+   "aksi": "Lakukan needle decompression",
+   "nama": "Needle decompression ICS 2 midklavikula",
+   "grup": "prosedur",
+   "nilai": "netral",
+   "tipe": "waktu",
+   "alasan": "Hanya bila tension pneumotoraks (JVP naik, trakea terdorong, hipotensi).",
+   "dosisOpsi": [],
+   "respons": "Sedikit udara keluar."
+  },
+  {
+   "id": "rujuklangsung",
+   "label": "Rujuk tanpa WSD",
+   "aksi": "Langsung rujuk",
+   "nama": "Langsung rujuk tanpa WSD",
+   "grup": "rujukan",
+   "nilai": "berbahaya",
+   "tipe": "waktu",
+   "alasan": "Hematopneumotoraks bisa menjadi tension selama transportasi.",
+   "dosisOpsi": [],
+   "respons": "Di ambulans pasien makin sesak, SpO2 turun."
+  },
+  {
+   "id": "buang",
+   "label": "Buang pakaian",
+   "aksi": "Buang pakaian berdarah",
+   "nama": "Gunting dan buang pakaian berdarah",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "kontraindikasi",
+   "alasan": "Menghilangkan barang bukti forensik.",
+   "dosisOpsi": [],
+   "respons": "Pakaian hilang."
+  },
+  {
+   "id": "kopi",
+   "label": "Bubuk kopi",
+   "aksi": "Taburkan kopi pada luka",
+   "nama": "Taburkan bubuk kopi untuk menghentikan darah",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Mitos; mencemari luka.",
+   "dosisOpsi": [],
+   "respons": "Luka kotor."
+  },
+  {
+   "id": "intubasi",
+   "label": "Intubasi",
+   "aksi": "Intubasi",
+   "nama": "Intubasi endotrakeal",
+   "grup": "oksigen",
+   "nilai": "salah",
+   "tipe": "berlebihan",
+   "alasan": "Airway clear, GCS 15, SpO2 97%.",
+   "dosisOpsi": [],
+   "respons": "Pasien gelisah dan melawan."
+  }
+ ],
+ "status": [
+  {
+   "id": "awal",
+   "vital": {
+    "td": "110/80",
+    "nadi": 100,
+    "napas": 20,
+    "suhu": 36.8,
+    "spo2": 97
+   },
+   "deskripsi": "Sadar, sedikit sesak, nyeri dada kiri saat bernapas.",
+   "transisi": [
+    {
+     "ke": "lega",
+     "dengan": [
+      "wsd"
+     ]
+    },
+    {
+     "ke": "tension",
+     "menit": 40,
+     "tanpa": [
+      "wsd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tension",
+   "vital": {
+    "td": "80/50",
+    "nadi": 132,
+    "napas": 34,
+    "suhu": 36.8,
+    "spo2": 86
+   },
+   "deskripsi": "Sesak berat, gelisah, JVP meningkat, trakea terdorong ke kanan, dada kiri hipersonor.",
+   "transisi": [
+    {
+     "ke": "lega",
+     "dengan": [
+      "wsd"
+     ]
+    },
+    {
+     "ke": "dekompresi",
+     "dengan": [
+      "jarum"
+     ]
+    },
+    {
+     "ke": "henti",
+     "menit": 15
+    }
+   ]
+  },
+  {
+   "id": "dekompresi",
+   "vital": {
+    "td": "100/70",
+    "nadi": 112,
+    "napas": 26,
+    "suhu": 36.8,
+    "spo2": 93
+   },
+   "deskripsi": "Setelah dekompresi jarum udara mendesis keluar; sesak berkurang. WSD tetap perlu.",
+   "transisi": [
+    {
+     "ke": "lega",
+     "dengan": [
+      "wsd"
+     ]
+    },
+    {
+     "ke": "tension",
+     "menit": 20,
+     "tanpa": [
+      "wsd"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lega",
+   "akhir": true,
+   "vital": {
+    "td": "115/80",
+    "nadi": 92,
+    "napas": 18,
+    "suhu": 36.8,
+    "spo2": 98
+   },
+   "deskripsi": "WSD berfungsi (undulasi +, produksi darah 300 mL lalu berkurang). Napas lega, siap dirujuk untuk torakotomi.",
+   "transisi": []
+  },
+  {
+   "id": "henti",
+   "akhir": true,
+   "vital": {
+    "td": "—",
+    "nadi": 0,
+    "napas": 0,
+    "suhu": 36.5,
+    "spo2": 0
+   },
+   "deskripsi": "Henti jantung akibat tension pneumotoraks yang tidak didekompresi.",
+   "transisi": []
+  }
+ ],
+ "diagnosis": {
+  "kerja": "Luka tembak masuk dada kiri tidak tembus dengan peluru tertinggal dan hematopneumotoraks kiri; luka tembak tembus lengan atas kiri",
+  "sinonim": [
+   "Luka tembak dada kiri dengan hematopneumotoraks dan proyektil tertinggal; luka tembak tembus lengan kiri",
+   "Trauma tembus toraks kiri akibat luka tembak dengan hematopneumotoraks",
+   "Gunshot wound toraks kiri dengan hematopneumotoraks, gunshot wound tembus lengan atas kiri",
+   "Luka tembak masuk dada kiri dan luka tembak tembus lengan atas kiri"
+  ],
+  "dd": [],
+  "pengecoh": [
+   {
+    "teks": "Tension pneumotoraks",
+    "jenis": "derajat",
+    "alasan": "Trakea di tengah, JVP tidak meningkat, TD normal."
+   },
+   {
+    "teks": "Open pneumothorax (sucking chest wound)",
+    "jenis": "lookalike",
+    "alasan": "Luka dada tidak mengisap udara."
+   },
+   {
+    "teks": "Hematotoraks masif",
+    "jenis": "derajat",
+    "alasan": "Tanpa syok; produksi WSD 300 mL, bukan ≥ 1500 mL."
+   },
+   {
+    "teks": "Tamponade jantung",
+    "jenis": "lookalike",
+    "alasan": "Tanpa trias Beck: TD normal, JVP normal, bunyi jantung jelas."
+   },
+   {
+    "teks": "Flail chest",
+    "jenis": "lookalike",
+    "alasan": "Tidak ada segmen dada paradoksal atau krepitasi."
+   },
+   {
+    "teks": "Fraktur humerus terbuka",
+    "jenis": "komplikasi",
+    "alasan": "Rontgen humerus tanpa fraktur."
+   },
+   {
+    "teks": "Syok hemoragik",
+    "jenis": "komplikasi",
+    "alasan": "TD 110/80, akral hangat, CRT < 2 detik."
+   },
+   {
+    "teks": "Luka tembak tembus dada",
+    "jenis": "derajat",
+    "alasan": "Tidak ada luka keluar di dada; proyektil terlihat di rontgen."
+   },
+   {
+    "teks": "Luka tembak jarak dekat",
+    "jenis": "derajat",
+    "alasan": "Tanpa jelaga, mesiu, atau kelim tato."
+   },
+   {
+    "teks": "Empiema",
+    "jenis": "komplikasi",
+    "alasan": "Belum terjadi pada 5 jam; komplikasi lanjut."
+   }
+  ],
+  "segmen": [
+   "diagnosis/c1",
+   "diagnosis/c2",
+   "diagnosis/c3"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "Jelaskan kondisi, risiko, dan rencana WSD serta rujukan; minta persetujuan tindakan",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Segera lapor bila sesak, nyeri dada memberat, atau demam",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e3",
+   "teks": "Kasus ini dilaporkan ke polisi; visum dibuat atas permintaan penyidik",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "e4",
+   "teks": "Peluru di dada akan keluar sendiri bersama keringat",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Proyektil tertinggal perlu diambil lewat torakotomi."
+  },
+  {
+   "id": "e5",
+   "teks": "Selang dada boleh dicabut sendiri bila sudah tidak sesak",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "WSD dilepas oleh dokter setelah paru mengembang dan produksi minimal."
+  },
+  {
+   "id": "e6",
+   "teks": "Lengan kiri harus diamputasi agar tidak infeksi",
+   "kunci": false,
+   "jenis": "berlebihan",
+   "alasan": "Luka tembus tanpa fraktur cukup dirawat luka dan antibiotik."
+  }
+ ],
+ "disposisi": {
+  "benar": "rujuk",
+  "alasanOpsi": [
+   {
+    "teks": "Stabilisasi, pasang WSD, analgetik, profilaksis tetanus dan antibiotik, lalu rujuk untuk torakotomi cito",
+    "benar": true,
+    "jenis": "tepat"
+   },
+   {
+    "teks": "Rawat di bangsal bedah umum dan observasi",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Peluru tertinggal butuh torakotomi yang tidak tersedia."
+   },
+   {
+    "teks": "Pulang setelah luka ditutup",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Hematopneumotoraks dan proyektil intratoraks."
+   },
+   {
+    "teks": "Rujuk segera tanpa WSD agar cepat sampai",
+    "benar": false,
+    "jenis": "lain",
+    "alasan": "WSD dipasang dulu; risiko tension di perjalanan."
+   },
+   {
+    "teks": "Intubasi dan rawat ICU di RS ini",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Airway dan napas baik setelah WSD; masalahnya butuh bedah toraks."
+   }
+  ],
+  "penjelasan": {
+   "pulang": "Trauma tembus toraks dengan proyektil tertinggal tidak boleh dipulangkan.",
+   "kontrol": "Butuh torakotomi cito, bukan rawat jalan.",
+   "rawat": "RS ini tidak memiliki bedah toraks."
+  }
+ },
+ "targetWaktu": [
+  {
+   "id": "t-wsd",
+   "label": "WSD ≤ 30 menit",
+   "jenis": "tindakan",
+   "ref": "wsd",
+   "menit": 30
+  }
+ ],
+ "catatan": [
+  "Hasil rontgen (proyektil dan hematopneumotoraks) buatan AI agar indikasi WSD dan rujuk di slide bisa dinilai."
+ ]
+}
