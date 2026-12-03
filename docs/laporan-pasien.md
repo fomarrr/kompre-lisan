@@ -123,3 +123,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Usia kehamilan 33 minggu buatan AI (vignette "8 bulan"); terminasi di puskesmas dinilai salah (waktu).
 - ⚠ Klasifikasi derajat (PE tanpa/dengan gejala berat, eklampsia, HELLP) memakai kriteria slide; lab fungsi hati-ginjal normal buatan AI.
 - ⚠ Status "meninggal" bila kejang 20 menit tanpa MgSO4: penyederhanaan AI.
+
+### k12: rinitis alergi dengan hipertrofi adenoid dan otitis media, puskesmas (kronik)
+- ⚠ Disposisi "rujuk" (THT untuk adenoid dan otitis media efusi dengan gangguan dengar); slide tidak menyebut rujukan, keputusan AI.
+- ⚠ Otitis media ditafsirkan sebagai otitis media efusi (tanpa nyeri/demam, tuli konduktif); otoskopi kunci tanpa segmen karena PF slide tidak memuat telinga.
+- ⚠ Pseudoefedrin 3 x 120 mg (dosis dewasa di slide) dinilai berbahaya untuk anak 8 tahun.
+- ⚠ Klasifikasi ARIA persisten sedang-berat dari gangguan tidur dan sekolah (cerita buatan AI); eosinofil 9%, IgE 420 buatan AI.
