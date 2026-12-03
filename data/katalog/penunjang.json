@@ -1,0 +1,1657 @@
+[
+ {
+  "id": "gds",
+  "grup": "Bedside",
+  "sub": "Bedside",
+  "label": "GDS (glukometer)",
+  "waktuMenit": 2,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "GDS 105 mg/dL",
+   "anak": "GDS 95 mg/dL",
+   "bayi": "GDS 85 mg/dL"
+  },
+  "rujukan": "GDS < 200 mg/dL; hipoglikemia < 70 mg/dL",
+  "konsistensi": "glukosa"
+ },
+ {
+  "id": "ekg",
+  "grup": "Bedside",
+  "sub": "Bedside",
+  "label": "EKG 12 sadapan",
+  "waktuMenit": 5,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "Irama sinus 78 x/menit, aksis normal, gelombang P normal, PR 0,16 s, QRS 0,08 s, tidak ada perubahan ST-T, QTc 400 ms.",
+   "anak": "Irama sinus 95 x/menit, aksis normal, tidak ada perubahan ST-T.",
+   "bayi": "Irama sinus 130 x/menit, aksis kanan sesuai usia, tidak ada perubahan ST-T."
+  },
+  "rujukan": "Dewasa: HR 60–100, PR 0,12–0,20 s, QRS < 0,12 s"
+ },
+ {
+  "id": "ekg-kanan",
+  "grup": "Bedside",
+  "sub": "Bedside",
+  "label": "EKG sisi kanan dan posterior",
+  "waktuMenit": 5,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "V3R–V4R dan V7–V9 tidak ada elevasi ST.",
+   "anak": "Tidak ada elevasi ST di sadapan kanan dan posterior.",
+   "bayi": "Tidak ada kelainan."
+  },
+  "rujukan": "Elevasi ST ≥ 0,5 mm (V7–V9) atau ≥ 1 mm (V4R) bermakna"
+ },
+ {
+  "id": "spo2",
+  "grup": "Bedside",
+  "sub": "Bedside",
+  "label": "Pulse oksimetri",
+  "waktuMenit": 1,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "SpO2 98% udara ruang.",
+  "rujukan": "SpO2 ≥ 95%"
+ },
+ {
+  "id": "hcg",
+  "grup": "Bedside",
+  "sub": "Bedside",
+  "label": "Tes kehamilan urin",
+  "waktuMenit": 5,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tes kehamilan (β-hCG urin) negatif.",
+  "rujukan": "Negatif"
+ },
+ {
+  "id": "dipstik",
+  "grup": "Bedside",
+  "sub": "Bedside",
+  "label": "Urin dipstik",
+  "waktuMenit": 3,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Protein −, glukosa −, keton −, darah −, nitrit −, leukosit esterase −.",
+  "rujukan": "Semua negatif"
+ },
+ {
+  "id": "hb-poct",
+  "grup": "Bedside",
+  "sub": "Bedside",
+  "label": "Hb POCT",
+  "waktuMenit": 3,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": {
+    "L": "Hb 14,8 g/dL",
+    "P": "Hb 13,2 g/dL"
+   },
+   "anak": "Hb 12,4 g/dL",
+   "bayi": "Hb 11,4 g/dL"
+  },
+  "rujukan": "L 13–17, P 12–15, anak 11,5–15,5, bayi 10,5–13,5 g/dL"
+ },
+ {
+  "id": "ape",
+  "grup": "Bedside",
+  "sub": "Bedside",
+  "label": "Arus puncak ekspirasi",
+  "waktuMenit": 3,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "APE 95% nilai prediksi.",
+   "anak": "APE 95% nilai prediksi.",
+   "bayi": "Tidak dapat dilakukan pada bayi."
+  },
+  "rujukan": "≥ 80% prediksi"
+ },
+ {
+  "id": "ctg",
+  "grup": "Bedside",
+  "sub": "Bedside",
+  "label": "CTG",
+  "waktuMenit": 20,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "Pasien tidak sedang hamil; CTG tidak diindikasikan.",
+   "anak": "Tidak relevan.",
+   "bayi": "Tidak relevan."
+  },
+  "rujukan": "DJJ 110–160, variabilitas 5–25"
+ },
+ {
+  "id": "dpl",
+  "grup": "Laboratorium",
+  "sub": "Hematologi",
+  "label": "Darah perifer lengkap",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": {
+    "L": "Hb 15,0 g/dL; Ht 45%; eritrosit 5,0 juta/µL; leukosit 7.500/µL; trombosit 250.000/µL; MCV 88 fL; MCH 30 pg; MCHC 33 g/dL",
+    "P": "Hb 13,5 g/dL; Ht 40%; eritrosit 4,6 juta/µL; leukosit 7.200/µL; trombosit 260.000/µL; MCV 87 fL; MCH 29 pg; MCHC 33 g/dL"
+   },
+   "anak": "Hb 12,5 g/dL; Ht 37%; eritrosit 4,6 juta/µL; leukosit 8.500/µL; trombosit 300.000/µL; MCV 82 fL; MCH 27 pg; MCHC 33 g/dL",
+   "bayi": "Hb 11,5 g/dL; Ht 34%; eritrosit 4,3 juta/µL; leukosit 10.000/µL; trombosit 320.000/µL; MCV 78 fL; MCH 26 pg; MCHC 33 g/dL"
+  },
+  "rujukan": "Hb L 13–17, P 12–15 g/dL; leukosit 4.000–10.000 (anak 5.000–14.500, bayi 6.000–17.500); trombosit 150.000–400.000"
+ },
+ {
+  "id": "hitjenis",
+  "grup": "Laboratorium",
+  "sub": "Hematologi",
+  "label": "Hitung jenis leukosit",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "Basofil 0%, eosinofil 2%, batang 3%, segmen 60%, limfosit 30%, monosit 5%.",
+   "anak": "Basofil 0%, eosinofil 2%, batang 2%, segmen 50%, limfosit 40%, monosit 6%.",
+   "bayi": "Basofil 0%, eosinofil 2%, batang 2%, segmen 32%, limfosit 58%, monosit 6%."
+  },
+  "rujukan": "Dewasa: segmen 50–70%, limfosit 20–40%"
+ },
+ {
+  "id": "led",
+  "grup": "Laboratorium",
+  "sub": "Hematologi",
+  "label": "LED",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": {
+    "L": "LED 8 mm/jam",
+    "P": "LED 12 mm/jam"
+   },
+   "anak": "LED 8 mm/jam",
+   "bayi": "LED 8 mm/jam"
+  },
+  "rujukan": "L < 15, P < 20 mm/jam"
+ },
+ {
+  "id": "apusan",
+  "grup": "Laboratorium",
+  "sub": "Hematologi",
+  "label": "Apusan darah tepi",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Eritrosit normokrom normositer, leukosit jumlah dan morfologi normal, trombosit cukup, tidak ada sel muda atau parasit.",
+  "rujukan": "Normal"
+ },
+ {
+  "id": "retikulosit",
+  "grup": "Laboratorium",
+  "sub": "Hematologi",
+  "label": "Retikulosit",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "Retikulosit 1,0%.",
+   "anak": "Retikulosit 1,0%.",
+   "bayi": "Retikulosit 1,2%."
+  },
+  "rujukan": "0,5–2,5%"
+ },
+ {
+  "id": "hemostasis",
+  "grup": "Laboratorium",
+  "sub": "Hematologi",
+  "label": "PT/aPTT/INR",
+  "waktuMenit": 45,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "PT 12,0 detik (kontrol 11,5); aPTT 32 detik (kontrol 31); INR 1,0.",
+  "rujukan": "PT 11–14 s, aPTT 25–35 s, INR 0,8–1,2"
+ },
+ {
+  "id": "ddimer",
+  "grup": "Laboratorium",
+  "sub": "Hematologi",
+  "label": "D-dimer",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "D-dimer 0,3 mg/L.",
+  "rujukan": "< 0,5 mg/L"
+ },
+ {
+  "id": "goldar",
+  "grup": "Laboratorium",
+  "sub": "Hematologi",
+  "label": "Golongan darah dan crossmatch",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Golongan darah O, rhesus positif.",
+  "rujukan": "Kompatibel pada crossmatch mayor dan minor"
+ },
+ {
+  "id": "fibrinogen",
+  "grup": "Laboratorium",
+  "sub": "Hematologi",
+  "label": "Fibrinogen",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Fibrinogen 300 mg/dL.",
+  "rujukan": "200–400 mg/dL"
+ },
+ {
+  "id": "gdp",
+  "grup": "Laboratorium",
+  "sub": "Gula darah",
+  "label": "Gula darah puasa",
+  "waktuMenit": 15,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "GDP 88 mg/dL",
+   "anak": "GDP 85 mg/dL",
+   "bayi": "GD puasa (sebelum menyusu) 80 mg/dL"
+  },
+  "rujukan": "< 100 normal; 100–125 prediabetes; ≥ 126 diabetes",
+  "konsistensi": "glukosa"
+ },
+ {
+  "id": "gd2pp",
+  "grup": "Laboratorium",
+  "sub": "Gula darah",
+  "label": "Gula darah 2 jam PP",
+  "waktuMenit": 15,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "GD 2 jam PP 120 mg/dL",
+   "anak": "GD 2 jam PP 110 mg/dL",
+   "bayi": "GD sesudah menyusu 95 mg/dL"
+  },
+  "rujukan": "< 140 mg/dL",
+  "konsistensi": "glukosa"
+ },
+ {
+  "id": "ttgo",
+  "grup": "Laboratorium",
+  "sub": "Gula darah",
+  "label": "TTGO 75 g",
+  "waktuMenit": 150,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": {
+   "dewasa": "Glukosa puasa 88 mg/dL; 2 jam setelah beban 75 g 120 mg/dL.",
+   "anak": "Glukosa puasa 85 mg/dL; 2 jam 110 mg/dL (beban 1,75 g/kg).",
+   "bayi": "Tidak dilakukan pada bayi; glukosa puasa 80 mg/dL."
+  },
+  "rujukan": "2 jam < 140 normal; 140–199 TGT; ≥ 200 diabetes",
+  "konsistensi": "glukosa"
+ },
+ {
+  "id": "hba1c",
+  "grup": "Laboratorium",
+  "sub": "Gula darah",
+  "label": "HbA1c",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "HbA1c 5,2%.",
+   "anak": "HbA1c 5,0%.",
+   "bayi": "HbA1c 5,0%."
+  },
+  "rujukan": "< 5,7% normal; 5,7–6,4% prediabetes; ≥ 6,5% diabetes",
+  "konsistensi": "glukosa"
+ },
+ {
+  "id": "elektrolit",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Elektrolit (Na, K, Cl)",
+  "waktuMenit": 45,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "Natrium 140 mEq/L; kalium 4,0 mEq/L; klorida 102 mEq/L.",
+   "anak": "Natrium 138 mEq/L; kalium 4,2 mEq/L; klorida 103 mEq/L.",
+   "bayi": "Natrium 138 mEq/L; kalium 4,8 mEq/L; klorida 104 mEq/L."
+  },
+  "rujukan": "Na 135–145; K 3,5–5,0 (bayi 3,5–6,0); Cl 98–107 mEq/L"
+ },
+ {
+  "id": "kalsium",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Kalsium dan magnesium",
+  "waktuMenit": 45,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "Kalsium 9,4 mg/dL; magnesium 2,0 mg/dL.",
+   "anak": "Kalsium 9,8 mg/dL; magnesium 2,0 mg/dL.",
+   "bayi": "Kalsium 10,0 mg/dL; magnesium 2,0 mg/dL."
+  },
+  "rujukan": "Ca 8,5–10,5 mg/dL; Mg 1,7–2,4 mg/dL"
+ },
+ {
+  "id": "ginjal",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Ureum dan kreatinin",
+  "waktuMenit": 45,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": {
+    "L": "Ureum 25 mg/dL; kreatinin 0,9 mg/dL; eGFR 100 mL/menit/1,73 m²",
+    "P": "Ureum 22 mg/dL; kreatinin 0,7 mg/dL; eGFR 100 mL/menit/1,73 m²"
+   },
+   "anak": "Ureum 15 mg/dL; kreatinin 0,4 mg/dL.",
+   "bayi": "Ureum 10 mg/dL; kreatinin 0,3 mg/dL."
+  },
+  "rujukan": "Ureum 10–50 mg/dL; kreatinin L 0,7–1,3, P 0,6–1,1, anak 0,3–0,7 mg/dL"
+ },
+ {
+  "id": "asamurat",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Asam urat",
+  "waktuMenit": 45,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": {
+    "L": "Asam urat 5,5 mg/dL",
+    "P": "Asam urat 4,5 mg/dL"
+   },
+   "anak": "Asam urat 3,5 mg/dL",
+   "bayi": "Asam urat 3,5 mg/dL"
+  },
+  "rujukan": "L 3,4–7,0; P 2,4–5,7 mg/dL"
+ },
+ {
+  "id": "hati",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "SGOT/SGPT",
+  "waktuMenit": 45,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "SGOT 22 U/L; SGPT 20 U/L.",
+   "anak": "SGOT 28 U/L; SGPT 18 U/L.",
+   "bayi": "SGOT 35 U/L; SGPT 25 U/L."
+  },
+  "rujukan": "SGOT < 40, SGPT < 41 U/L (bayi sampai 60)"
+ },
+ {
+  "id": "bilirubin",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Bilirubin total/direk",
+  "waktuMenit": 45,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Bilirubin total 0,7 mg/dL; direk 0,2 mg/dL.",
+  "rujukan": "Total < 1,2; direk < 0,3 mg/dL"
+ },
+ {
+  "id": "albumin",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Albumin dan protein total",
+  "waktuMenit": 45,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "Albumin 4,2 g/dL; protein total 7,0 g/dL.",
+   "anak": "Albumin 4,2 g/dL; protein total 6,8 g/dL.",
+   "bayi": "Albumin 3,8 g/dL; protein total 6,0 g/dL."
+  },
+  "rujukan": "Albumin 3,5–5,0 g/dL"
+ },
+ {
+  "id": "alp",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Alkali fosfatase dan GGT",
+  "waktuMenit": 45,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "ALP 80 U/L; GGT 25 U/L.",
+   "anak": "ALP 250 U/L (normal untuk anak); GGT 15 U/L.",
+   "bayi": "ALP 300 U/L (normal untuk bayi); GGT 30 U/L."
+  },
+  "rujukan": "ALP dewasa 40–130 U/L (anak lebih tinggi); GGT < 60 U/L"
+ },
+ {
+  "id": "lipid",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Profil lipid",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": {
+    "L": "Kolesterol total 170 mg/dL; LDL 100 mg/dL; HDL 48 mg/dL; TG 110 mg/dL",
+    "P": "Kolesterol total 175 mg/dL; LDL 98 mg/dL; HDL 58 mg/dL; TG 100 mg/dL"
+   },
+   "anak": "Kolesterol total 150 mg/dL; LDL 90 mg/dL; HDL 55 mg/dL; TG 75 mg/dL",
+   "bayi": "Kolesterol total 140 mg/dL; LDL 80 mg/dL; HDL 45 mg/dL; TG 90 mg/dL"
+  },
+  "rujukan": "Kolesterol total < 200; LDL < 100; HDL L > 40, P > 50; TG < 150 mg/dL"
+ },
+ {
+  "id": "pankreas",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Amilase dan lipase",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Amilase 60 U/L; lipase 40 U/L.",
+  "rujukan": "Amilase < 100; lipase < 60 U/L"
+ },
+ {
+  "id": "crp",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "CRP",
+  "waktuMenit": 45,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "CRP 3 mg/L.",
+  "rujukan": "< 5 mg/L (kuantitatif)"
+ },
+ {
+  "id": "pct",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Prokalsitonin",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Prokalsitonin 0,05 ng/mL.",
+  "rujukan": "< 0,5 ng/mL"
+ },
+ {
+  "id": "laktat",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Laktat",
+  "waktuMenit": 15,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": false,
+   "igd": true
+  },
+  "normal": "Laktat 1,2 mmol/L.",
+  "rujukan": "< 2 mmol/L"
+ },
+ {
+  "id": "agd",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Analisis gas darah",
+  "waktuMenit": 15,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": false,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "pH 7,40; pCO2 40 mmHg; pO2 95 mmHg; HCO3 24 mEq/L; BE 0; SaO2 98% (udara ruang).",
+   "anak": "pH 7,40; pCO2 38 mmHg; pO2 95 mmHg; HCO3 23 mEq/L; BE −1; SaO2 98%.",
+   "bayi": "pH 7,40; pCO2 38 mmHg; pO2 90 mmHg; HCO3 22 mEq/L; BE −2; SaO2 97%."
+  },
+  "rujukan": "pH 7,35–7,45; pCO2 35–45; HCO3 22–26"
+ },
+ {
+  "id": "keton",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Keton darah",
+  "waktuMenit": 15,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Keton darah (β-hidroksibutirat) 0,2 mmol/L.",
+  "rujukan": "< 0,6 mmol/L"
+ },
+ {
+  "id": "amonia",
+  "grup": "Laboratorium",
+  "sub": "Kimia klinik",
+  "label": "Amonia",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Amonia 30 µmol/L.",
+  "rujukan": "< 50 µmol/L"
+ },
+ {
+  "id": "troponin",
+  "grup": "Laboratorium",
+  "sub": "Enzim jantung",
+  "label": "hs-Troponin T",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "hs-troponin T 8 ng/L.",
+  "rujukan": "< 14 ng/L"
+ },
+ {
+  "id": "ckmb",
+  "grup": "Laboratorium",
+  "sub": "Enzim jantung",
+  "label": "CK-MB",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "CK-MB 12 U/L.",
+  "rujukan": "< 24 U/L"
+ },
+ {
+  "id": "ntprobnp",
+  "grup": "Laboratorium",
+  "sub": "Enzim jantung",
+  "label": "NT-proBNP",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "NT-proBNP 80 pg/mL.",
+   "anak": "NT-proBNP 60 pg/mL.",
+   "bayi": "NT-proBNP 200 pg/mL (normal untuk bayi)."
+  },
+  "rujukan": "< 125 pg/mL (usia < 75 tahun)"
+ },
+ {
+  "id": "urinalisis",
+  "grup": "Laboratorium",
+  "sub": "Urin dan feses",
+  "label": "Urinalisis lengkap",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Kuning jernih; BJ 1,015; pH 6,0; protein −; glukosa −; keton −; darah −; nitrit −; leukosit esterase −; sedimen eritrosit 0–1/LPB, leukosit 0–2/LPB, silinder −, kristal −, bakteri −.",
+  "rujukan": "Protein, glukosa, keton, darah, nitrit negatif; leukosit < 5/LPB"
+ },
+ {
+  "id": "albuminurin",
+  "grup": "Laboratorium",
+  "sub": "Urin dan feses",
+  "label": "Albumin urin (UACR)",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "UACR 12 mg/g.",
+  "rujukan": "< 30 mg/g"
+ },
+ {
+  "id": "feses",
+  "grup": "Laboratorium",
+  "sub": "Urin dan feses",
+  "label": "Feses rutin",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "Lembek, coklat; lendir −; darah −; leukosit 0–1/LPB; eritrosit 0/LPB; telur cacing −; amuba −; lemak −.",
+   "anak": "Lembek, coklat; lendir −; darah −; telur cacing −; amuba −.",
+   "bayi": "Lembek, kuning; lendir −; darah −; leukosit 0–1/LPB."
+  },
+  "rujukan": "Tidak ada darah, lendir, leukosit, parasit"
+ },
+ {
+  "id": "fobt",
+  "grup": "Laboratorium",
+  "sub": "Urin dan feses",
+  "label": "Darah samar feses",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Darah samar feses negatif.",
+  "rujukan": "Negatif"
+ },
+ {
+  "id": "ns1",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "NS1 dengue",
+  "waktuMenit": 15,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "NS1 negatif.",
+  "rujukan": "Negatif"
+ },
+ {
+  "id": "dengueig",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "IgM/IgG anti-dengue",
+  "waktuMenit": 15,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "IgM dan IgG anti-dengue negatif.",
+  "rujukan": "Negatif"
+ },
+ {
+  "id": "widal",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "Widal/Tubex",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tubex skor 2 (negatif); Widal titer O dan H < 1/80.",
+  "rujukan": "Tubex ≤ 3 negatif"
+ },
+ {
+  "id": "malaria",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "Malaria (RDT dan apusan tebal/tipis)",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "RDT malaria negatif; apusan tebal dan tipis tidak ditemukan plasmodium.",
+  "rujukan": "Negatif"
+ },
+ {
+  "id": "hbsag",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "HBsAg",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "HBsAg nonreaktif.",
+  "rujukan": "Nonreaktif"
+ },
+ {
+  "id": "antihcv",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "Anti-HCV",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Anti-HCV nonreaktif.",
+  "rujukan": "Nonreaktif"
+ },
+ {
+  "id": "hiv",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "Tes HIV (rapid)",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Anti-HIV nonreaktif (R1).",
+  "rujukan": "Nonreaktif"
+ },
+ {
+  "id": "sifilis",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "Sifilis (RPR/TPHA)",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "RPR nonreaktif; TPHA nonreaktif.",
+  "rujukan": "Nonreaktif"
+ },
+ {
+  "id": "asto",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "ASTO",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "ASTO 100 IU/mL.",
+   "anak": "ASTO 150 IU/mL.",
+   "bayi": "ASTO < 100 IU/mL."
+  },
+  "rujukan": "Dewasa < 200, anak < 250 IU/mL"
+ },
+ {
+  "id": "leptospira",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "IgM leptospira",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "IgM leptospira negatif.",
+  "rujukan": "Negatif"
+ },
+ {
+  "id": "toxo",
+  "grup": "Lab lain",
+  "sub": "Serologi",
+  "label": "TORCH",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "IgM toksoplasma, rubela, CMV, HSV negatif.",
+  "rujukan": "IgM negatif"
+ },
+ {
+  "id": "bta",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "BTA sputum (SP)",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "BTA negatif pada 2 spesimen (sewaktu, pagi).",
+   "anak": "BTA negatif (sputum induksi/bilas lambung).",
+   "bayi": "BTA negatif (bilas lambung)."
+  },
+  "rujukan": "Negatif"
+ },
+ {
+  "id": "tcm",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "TCM (Xpert MTB/RIF)",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "MTB not detected.",
+  "rujukan": "Not detected"
+ },
+ {
+  "id": "kulturdarah",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "Kultur darah",
+  "waktuMenit": 2880,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Kultur darah 2 botol: tidak ada pertumbuhan kuman setelah 5 hari.",
+  "rujukan": "Steril"
+ },
+ {
+  "id": "kulturuin",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "Kultur urin",
+  "waktuMenit": 2880,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak ada pertumbuhan kuman bermakna (< 10.000 CFU/mL).",
+  "rujukan": "< 100.000 CFU/mL"
+ },
+ {
+  "id": "kultursputum",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "Kultur sputum dan uji kepekaan",
+  "waktuMenit": 2880,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Flora normal saluran napas.",
+  "rujukan": "Flora normal"
+ },
+ {
+  "id": "gram",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "Pewarnaan Gram",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak ditemukan kuman patogen.",
+  "rujukan": "Tidak ada kuman patogen"
+ },
+ {
+  "id": "koh",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "KOH kerokan kulit",
+  "waktuMenit": 15,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "KOH 10%: tidak ditemukan hifa atau spora.",
+  "rujukan": "Negatif"
+ },
+ {
+  "id": "tiroid",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "TSH dan FT4",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": {
+   "dewasa": "TSH 1,5 mIU/L; FT4 1,2 ng/dL.",
+   "anak": "TSH 2,0 mIU/L; FT4 1,3 ng/dL.",
+   "bayi": "TSH 3,0 mIU/L; FT4 1,4 ng/dL."
+  },
+  "rujukan": "TSH 0,4–4,0 mIU/L; FT4 0,8–1,8 ng/dL"
+ },
+ {
+  "id": "besi",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "Profil besi (SI, TIBC, feritin)",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": {
+   "dewasa": {
+    "L": "SI 100 µg/dL; TIBC 300 µg/dL; saturasi transferin 33%; feritin 150 ng/mL",
+    "P": "SI 90 µg/dL; TIBC 310 µg/dL; saturasi transferin 29%; feritin 80 ng/mL"
+   },
+   "anak": "SI 80 µg/dL; TIBC 320 µg/dL; saturasi transferin 25%; feritin 40 ng/mL",
+   "bayi": "SI 70 µg/dL; TIBC 330 µg/dL; saturasi transferin 21%; feritin 50 ng/mL"
+  },
+  "rujukan": "Feritin L 30–400, P 13–150 ng/mL; saturasi transferin 20–50%"
+ },
+ {
+  "id": "ana",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "ANA dan anti-dsDNA",
+  "waktuMenit": 1440,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "ANA negatif; anti-dsDNA negatif.",
+  "rujukan": "Negatif"
+ },
+ {
+  "id": "rf",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "RF dan anti-CCP",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "RF negatif; anti-CCP negatif.",
+  "rujukan": "Negatif"
+ },
+ {
+  "id": "psa",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "PSA",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": {
+   "dewasa": {
+    "L": "PSA 1,0 ng/mL",
+    "P": "Tidak relevan untuk perempuan."
+   },
+   "anak": "Tidak relevan untuk anak.",
+   "bayi": "Tidak relevan untuk anak."
+  },
+  "rujukan": "< 4 ng/mL"
+ },
+ {
+  "id": "kortisol",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "Kortisol pagi",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Kortisol pagi 12 µg/dL.",
+  "rujukan": "5–25 µg/dL"
+ },
+ {
+  "id": "lcs",
+  "grup": "Lab lain",
+  "sub": "Cairan tubuh",
+  "label": "Analisis LCS (pungsi lumbal)",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": false,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "Jernih; tekanan normal; sel 2/µL; protein 30 mg/dL; glukosa 60 mg/dL (rasio LCS/darah 0,6); Gram dan BTA negatif.",
+   "anak": "Jernih; sel 3/µL; protein 25 mg/dL; glukosa 60 mg/dL; Gram negatif.",
+   "bayi": "Jernih; sel 5/µL; protein 40 mg/dL; glukosa 55 mg/dL; Gram negatif."
+  },
+  "rujukan": "Sel < 5/µL; protein 15–45 mg/dL; rasio glukosa > 0,6"
+ },
+ {
+  "id": "pleura",
+  "grup": "Lab lain",
+  "sub": "Cairan tubuh",
+  "label": "Analisis cairan pleura",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak ada efusi untuk diaspirasi.",
+  "rujukan": "Transudat: protein cairan/serum < 0,5, LDH cairan/serum < 0,6 (Light)"
+ },
+ {
+  "id": "asites",
+  "grup": "Lab lain",
+  "sub": "Cairan tubuh",
+  "label": "Analisis cairan asites",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak ada asites untuk diaspirasi.",
+  "rujukan": "SAAG ≥ 1,1 g/dL: hipertensi portal; PMN ≥ 250/µL: PBS"
+ },
+ {
+  "id": "sendi",
+  "grup": "Lab lain",
+  "sub": "Cairan tubuh",
+  "label": "Analisis cairan sendi",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak ada efusi sendi untuk diaspirasi.",
+  "rujukan": "Leukosit < 200/µL, jernih, kristal −"
+ },
+ {
+  "id": "cxr",
+  "grup": "Pencitraan",
+  "sub": "Rontgen",
+  "label": "Foto toraks PA",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "Cor tidak membesar (CTR < 50%); pulmo tidak tampak infiltrat; sinus kostofrenikus tajam; diafragma licin; tulang intak.",
+   "anak": "Cor tidak membesar (CTR < 50%); pulmo tidak tampak infiltrat; sinus tajam.",
+   "bayi": "Cor tidak membesar (CTR < 55%, normal untuk bayi); timus tampak; pulmo bersih."
+  },
+  "rujukan": "CTR < 50% (bayi < 55–60%)"
+ },
+ {
+  "id": "cxr-ap",
+  "grup": "Pencitraan",
+  "sub": "Rontgen",
+  "label": "Foto toraks AP (portabel)",
+  "waktuMenit": 20,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": false,
+   "igd": true
+  },
+  "normal": "Cor tidak membesar; pulmo tidak tampak infiltrat; sinus tajam (proyeksi AP).",
+  "rujukan": ""
+ },
+ {
+  "id": "bno",
+  "grup": "Pencitraan",
+  "sub": "Rontgen",
+  "label": "BNO polos",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Distribusi udara usus normal, tidak ada dilatasi atau air-fluid level, tidak tampak batu radioopak.",
+  "rujukan": ""
+ },
+ {
+  "id": "bno3",
+  "grup": "Pencitraan",
+  "sub": "Rontgen",
+  "label": "BNO 3 posisi",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak tampak air-fluid level, step ladder, atau udara bebas.",
+  "rujukan": ""
+ },
+ {
+  "id": "ro-ekstremitas",
+  "grup": "Pencitraan",
+  "sub": "Rontgen",
+  "label": "Rontgen ekstremitas",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak tampak fraktur, dislokasi, atau lesi litik.",
+  "rujukan": ""
+ },
+ {
+  "id": "ro-vertebra",
+  "grup": "Pencitraan",
+  "sub": "Rontgen",
+  "label": "Rontgen vertebra",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Alignment baik, tidak tampak fraktur, listesis, atau destruksi korpus.",
+  "rujukan": ""
+ },
+ {
+  "id": "ro-kepala",
+  "grup": "Pencitraan",
+  "sub": "Rontgen",
+  "label": "Rontgen kepala/SPN",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak tampak fraktur; sinus paranasal lusen.",
+  "rujukan": ""
+ },
+ {
+  "id": "ro-pelvis",
+  "grup": "Pencitraan",
+  "sub": "Rontgen",
+  "label": "Rontgen pelvis",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak tampak fraktur atau dislokasi.",
+  "rujukan": ""
+ },
+ {
+  "id": "usg-abd",
+  "grup": "Pencitraan",
+  "sub": "USG dan ekokardiografi",
+  "label": "USG abdomen",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Hepar, kandung empedu, pankreas, lien, ginjal, vesika urinaria dalam batas normal; tidak ada cairan bebas.",
+  "rujukan": ""
+ },
+ {
+  "id": "usg-obs",
+  "grup": "Pencitraan",
+  "sub": "USG dan ekokardiografi",
+  "label": "USG obstetri",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "Pasien tidak sedang hamil; uterus dan adneksa normal.",
+   "anak": "Tidak relevan.",
+   "bayi": "Tidak relevan."
+  },
+  "rujukan": ""
+ },
+ {
+  "id": "usg-fast",
+  "grup": "Pencitraan",
+  "sub": "USG dan ekokardiografi",
+  "label": "USG FAST",
+  "waktuMenit": 10,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": false,
+   "igd": true
+  },
+  "normal": "Tidak ada cairan bebas di hepatorenal, splenorenal, pelvis, dan perikardium.",
+  "rujukan": ""
+ },
+ {
+  "id": "usg-doppler",
+  "grup": "Pencitraan",
+  "sub": "USG dan ekokardiografi",
+  "label": "USG Doppler vena tungkai",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Vena kompresibel, tidak ada trombus.",
+  "rujukan": ""
+ },
+ {
+  "id": "usg-tiroid",
+  "grup": "Pencitraan",
+  "sub": "USG dan ekokardiografi",
+  "label": "USG tiroid",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Tiroid ukuran normal, ekoparenkim homogen, tidak ada nodul.",
+  "rujukan": ""
+ },
+ {
+  "id": "usg-mammae",
+  "grup": "Pencitraan",
+  "sub": "USG dan ekokardiografi",
+  "label": "USG mammae",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": {
+   "dewasa": "Tidak tampak massa.",
+   "anak": "Tidak relevan.",
+   "bayi": "Tidak relevan."
+  },
+  "rujukan": ""
+ },
+ {
+  "id": "eko",
+  "grup": "Pencitraan",
+  "sub": "USG dan ekokardiografi",
+  "label": "Ekokardiografi",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "Dimensi ruang jantung normal, fungsi sistolik baik (EF 65%), tidak ada gangguan gerak dinding, katup normal.",
+   "anak": "Struktur dan fungsi jantung normal, tidak ada pirau.",
+   "bayi": "Struktur dan fungsi jantung normal, tidak ada pirau."
+  },
+  "rujukan": "EF ≥ 55%"
+ },
+ {
+  "id": "ct-kepala",
+  "grup": "Pencitraan",
+  "sub": "CT dan MRI",
+  "label": "CT scan kepala tanpa kontras",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak tampak perdarahan, infark, massa, atau pergeseran garis tengah.",
+  "rujukan": ""
+ },
+ {
+  "id": "ct-abd",
+  "grup": "Pencitraan",
+  "sub": "CT dan MRI",
+  "label": "CT scan abdomen",
+  "waktuMenit": 90,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Organ intraabdomen dalam batas normal.",
+  "rujukan": ""
+ },
+ {
+  "id": "ct-toraks",
+  "grup": "Pencitraan",
+  "sub": "CT dan MRI",
+  "label": "CT scan toraks",
+  "waktuMenit": 90,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Parenkim paru dan mediastinum normal.",
+  "rujukan": ""
+ },
+ {
+  "id": "cta",
+  "grup": "Pencitraan",
+  "sub": "CT dan MRI",
+  "label": "CT angiografi toraks/aorta",
+  "waktuMenit": 90,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Aorta normal, tidak ada diseksi; arteri pulmonalis tanpa emboli.",
+  "rujukan": ""
+ },
+ {
+  "id": "mri-kepala",
+  "grup": "Pencitraan",
+  "sub": "CT dan MRI",
+  "label": "MRI kepala",
+  "waktuMenit": 240,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Tidak tampak kelainan parenkim otak.",
+  "rujukan": ""
+ },
+ {
+  "id": "mamografi",
+  "grup": "Pencitraan",
+  "sub": "CT dan MRI",
+  "label": "Mamografi",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": {
+   "dewasa": "BI-RADS 1.",
+   "anak": "Tidak relevan.",
+   "bayi": "Tidak relevan."
+  },
+  "rujukan": ""
+ },
+ {
+  "id": "spirometri",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Spirometri",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": {
+   "dewasa": "FEV1 95% prediksi; FEV1/FVC 82%; tidak ada respons bermakna terhadap bronkodilator.",
+   "anak": "FEV1 95% prediksi; FEV1/FVC 85%.",
+   "bayi": "Tidak dapat dilakukan pada bayi."
+  },
+  "rujukan": "FEV1/FVC ≥ 70% (dewasa)"
+ },
+ {
+  "id": "treadmill",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Uji latih jantung (treadmill)",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": {
+   "dewasa": "Uji latih negatif untuk iskemia.",
+   "anak": "Tidak dilakukan pada anak.",
+   "bayi": "Tidak dilakukan pada bayi."
+  },
+  "rujukan": ""
+ },
+ {
+  "id": "holter",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Holter monitoring",
+  "waktuMenit": 1440,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Irama sinus sepanjang perekaman, tidak ada aritmia bermakna.",
+  "rujukan": ""
+ },
+ {
+  "id": "endoskopi",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Endoskopi saluran cerna atas",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Esofagus, gaster, duodenum dalam batas normal.",
+  "rujukan": ""
+ },
+ {
+  "id": "kolonoskopi",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Kolonoskopi",
+  "waktuMenit": 180,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Mukosa kolon normal.",
+  "rujukan": ""
+ },
+ {
+  "id": "eeg",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "EEG",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Gelombang dasar normal, tidak ada gelombang epileptiform.",
+  "rujukan": ""
+ },
+ {
+  "id": "tonometri",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Tonometri",
+  "waktuMenit": 10,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "TIO 15 mmHg kanan dan kiri.",
+  "rujukan": "10–21 mmHg"
+ },
+ {
+  "id": "funduskopi",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Funduskopi (konsul mata)",
+  "waktuMenit": 60,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Retina dan papil normal, tidak ada retinopati.",
+  "rujukan": ""
+ },
+ {
+  "id": "audiometri",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Audiometri",
+  "waktuMenit": 30,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": {
+   "dewasa": "Ambang dengar normal (< 25 dB) kedua telinga.",
+   "anak": "Ambang dengar normal kedua telinga.",
+   "bayi": "OAE pass kedua telinga."
+  },
+  "rujukan": "< 25 dB"
+ },
+ {
+  "id": "emg",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "ENMG",
+  "waktuMenit": 120,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Konduksi saraf motorik dan sensorik normal.",
+  "rujukan": ""
+ },
+ {
+  "id": "biopsi",
+  "grup": "Pemeriksaan khusus",
+  "sub": "Pemeriksaan khusus",
+  "label": "Biopsi/FNAB",
+  "waktuMenit": 4320,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Tidak ada lesi untuk dibiopsi.",
+  "rujukan": ""
+ }
+]

@@ -1,0 +1,2452 @@
+[
+ {
+  "id": "stemi",
+  "grup": "Kardiovaskular",
+  "nama": "STEMI (infark miokard dengan elevasi ST)",
+  "sinonim": [
+   "infark miokard akut",
+   "IMA-EST",
+   "serangan jantung",
+   "MI"
+  ]
+ },
+ {
+  "id": "nstemi",
+  "grup": "Kardiovaskular",
+  "nama": "NSTEMI (infark miokard tanpa elevasi ST)",
+  "sinonim": [
+   "IMA-NEST",
+   "infark miokard non-ST elevasi"
+  ]
+ },
+ {
+  "id": "uap",
+  "grup": "Kardiovaskular",
+  "nama": "Angina pektoris tidak stabil",
+  "sinonim": [
+   "UAP",
+   "unstable angina"
+  ]
+ },
+ {
+  "id": "sap",
+  "grup": "Kardiovaskular",
+  "nama": "Angina pektoris stabil",
+  "sinonim": [
+   "SAP",
+   "angina stabil",
+   "PJK stabil"
+  ]
+ },
+ {
+  "id": "pjk",
+  "grup": "Kardiovaskular",
+  "nama": "Penyakit jantung koroner kronik",
+  "sinonim": [
+   "CAD",
+   "penyakit jantung iskemik"
+  ]
+ },
+ {
+  "id": "hipertensi",
+  "grup": "Kardiovaskular",
+  "nama": "Hipertensi esensial",
+  "sinonim": [
+   "darah tinggi",
+   "HT"
+  ]
+ },
+ {
+  "id": "ht-urgensi",
+  "grup": "Kardiovaskular",
+  "nama": "Hipertensi urgensi",
+  "sinonim": [
+   "krisis hipertensi tanpa kerusakan organ"
+  ]
+ },
+ {
+  "id": "ht-emergensi",
+  "grup": "Kardiovaskular",
+  "nama": "Hipertensi emergensi",
+  "sinonim": [
+   "krisis hipertensi dengan kerusakan organ target"
+  ]
+ },
+ {
+  "id": "gagal-jantung",
+  "grup": "Kardiovaskular",
+  "nama": "Gagal jantung kronik",
+  "sinonim": [
+   "CHF",
+   "heart failure",
+   "dekompensasi kordis kronik"
+  ]
+ },
+ {
+  "id": "gja",
+  "grup": "Kardiovaskular",
+  "nama": "Gagal jantung akut / edema paru kardiogenik",
+  "sinonim": [
+   "ADHF",
+   "edema paru akut"
+  ]
+ },
+ {
+  "id": "syok-kardiogenik",
+  "grup": "Kardiovaskular",
+  "nama": "Syok kardiogenik",
+  "sinonim": []
+ },
+ {
+  "id": "af",
+  "grup": "Kardiovaskular",
+  "nama": "Fibrilasi atrium",
+  "sinonim": [
+   "atrial fibrillation",
+   "AF"
+  ]
+ },
+ {
+  "id": "svt",
+  "grup": "Kardiovaskular",
+  "nama": "Takikardia supraventrikular",
+  "sinonim": [
+   "SVT",
+   "PSVT"
+  ]
+ },
+ {
+  "id": "vt",
+  "grup": "Kardiovaskular",
+  "nama": "Takikardia ventrikel",
+  "sinonim": [
+   "VT"
+  ]
+ },
+ {
+  "id": "av-blok",
+  "grup": "Kardiovaskular",
+  "nama": "Blok atrioventrikular derajat tinggi",
+  "sinonim": [
+   "AV block total",
+   "total AV block"
+  ]
+ },
+ {
+  "id": "henti-jantung",
+  "grup": "Kardiovaskular",
+  "nama": "Henti jantung",
+  "sinonim": [
+   "cardiac arrest",
+   "VF"
+  ]
+ },
+ {
+  "id": "perikarditis",
+  "grup": "Kardiovaskular",
+  "nama": "Perikarditis akut",
+  "sinonim": []
+ },
+ {
+  "id": "tamponade",
+  "grup": "Kardiovaskular",
+  "nama": "Tamponade jantung",
+  "sinonim": []
+ },
+ {
+  "id": "miokarditis",
+  "grup": "Kardiovaskular",
+  "nama": "Miokarditis",
+  "sinonim": []
+ },
+ {
+  "id": "endokarditis",
+  "grup": "Kardiovaskular",
+  "nama": "Endokarditis infektif",
+  "sinonim": [
+   "IE"
+  ]
+ },
+ {
+  "id": "pjr",
+  "grup": "Kardiovaskular",
+  "nama": "Penyakit jantung reumatik",
+  "sinonim": [
+   "RHD",
+   "stenosis mitral reumatik"
+  ]
+ },
+ {
+  "id": "demam-rematik",
+  "grup": "Kardiovaskular",
+  "nama": "Demam reumatik akut",
+  "sinonim": []
+ },
+ {
+  "id": "diseksi-aorta",
+  "grup": "Kardiovaskular",
+  "nama": "Diseksi aorta",
+  "sinonim": [
+   "aortic dissection"
+  ]
+ },
+ {
+  "id": "aneurisma-aorta",
+  "grup": "Kardiovaskular",
+  "nama": "Aneurisma aorta abdominal",
+  "sinonim": [
+   "AAA"
+  ]
+ },
+ {
+  "id": "dvt",
+  "grup": "Kardiovaskular",
+  "nama": "Trombosis vena dalam",
+  "sinonim": [
+   "DVT"
+  ]
+ },
+ {
+  "id": "pad",
+  "grup": "Kardiovaskular",
+  "nama": "Penyakit arteri perifer",
+  "sinonim": [
+   "PAD",
+   "klaudikasio intermiten"
+  ]
+ },
+ {
+  "id": "varises",
+  "grup": "Kardiovaskular",
+  "nama": "Varises tungkai",
+  "sinonim": [
+   "insufisiensi vena kronik"
+  ]
+ },
+ {
+  "id": "pjb-asianotik",
+  "grup": "Kardiovaskular",
+  "nama": "Penyakit jantung bawaan asianotik (VSD/ASD/PDA)",
+  "sinonim": [
+   "VSD",
+   "ASD",
+   "PDA"
+  ]
+ },
+ {
+  "id": "tof",
+  "grup": "Kardiovaskular",
+  "nama": "Tetralogi Fallot",
+  "sinonim": [
+   "PJB sianotik"
+  ]
+ },
+ {
+  "id": "kawasaki",
+  "grup": "Kardiovaskular",
+  "nama": "Penyakit Kawasaki",
+  "sinonim": []
+ },
+ {
+  "id": "asma",
+  "grup": "Respirasi",
+  "nama": "Asma bronkial",
+  "sinonim": [
+   "asma"
+  ]
+ },
+ {
+  "id": "asma-eksaserbasi",
+  "grup": "Respirasi",
+  "nama": "Asma eksaserbasi akut",
+  "sinonim": [
+   "serangan asma"
+  ]
+ },
+ {
+  "id": "ppok",
+  "grup": "Respirasi",
+  "nama": "PPOK",
+  "sinonim": [
+   "penyakit paru obstruktif kronik",
+   "COPD"
+  ]
+ },
+ {
+  "id": "ppok-eksaserbasi",
+  "grup": "Respirasi",
+  "nama": "PPOK eksaserbasi akut",
+  "sinonim": [
+   "AECOPD"
+  ]
+ },
+ {
+  "id": "pneumonia",
+  "grup": "Respirasi",
+  "nama": "Pneumonia komunitas",
+  "sinonim": [
+   "CAP",
+   "radang paru"
+  ]
+ },
+ {
+  "id": "pneumonia-anak",
+  "grup": "Respirasi",
+  "nama": "Pneumonia pada anak",
+  "sinonim": [
+   "bronkopneumonia"
+  ]
+ },
+ {
+  "id": "pneumonia-aspirasi",
+  "grup": "Respirasi",
+  "nama": "Pneumonia aspirasi",
+  "sinonim": []
+ },
+ {
+  "id": "tb-paru",
+  "grup": "Respirasi",
+  "nama": "Tuberkulosis paru",
+  "sinonim": [
+   "TB paru",
+   "TBC",
+   "koch pulmonum"
+  ]
+ },
+ {
+  "id": "tb-ro",
+  "grup": "Respirasi",
+  "nama": "Tuberkulosis resistan obat",
+  "sinonim": [
+   "TB-RO",
+   "MDR-TB"
+  ]
+ },
+ {
+  "id": "tb-ekstraparu",
+  "grup": "Respirasi",
+  "nama": "Tuberkulosis ekstraparu (limfadenitis/pleura)",
+  "sinonim": [
+   "TB kelenjar",
+   "efusi pleura TB"
+  ]
+ },
+ {
+  "id": "tb-laten",
+  "grup": "Respirasi",
+  "nama": "Infeksi TB laten",
+  "sinonim": [
+   "ILTB"
+  ]
+ },
+ {
+  "id": "bronkitis-akut",
+  "grup": "Respirasi",
+  "nama": "Bronkitis akut",
+  "sinonim": []
+ },
+ {
+  "id": "bronkiolitis",
+  "grup": "Respirasi",
+  "nama": "Bronkiolitis",
+  "sinonim": []
+ },
+ {
+  "id": "bronkiektasis",
+  "grup": "Respirasi",
+  "nama": "Bronkiektasis",
+  "sinonim": []
+ },
+ {
+  "id": "emboli-paru",
+  "grup": "Respirasi",
+  "nama": "Emboli paru",
+  "sinonim": [
+   "PE",
+   "tromboemboli paru"
+  ]
+ },
+ {
+  "id": "pneumotoraks",
+  "grup": "Respirasi",
+  "nama": "Pneumotoraks spontan",
+  "sinonim": [
+   "kolaps paru"
+  ]
+ },
+ {
+  "id": "tension-pneumo",
+  "grup": "Respirasi",
+  "nama": "Tension pneumotoraks",
+  "sinonim": []
+ },
+ {
+  "id": "efusi-pleura",
+  "grup": "Respirasi",
+  "nama": "Efusi pleura",
+  "sinonim": []
+ },
+ {
+  "id": "hematotoraks",
+  "grup": "Respirasi",
+  "nama": "Hematotoraks",
+  "sinonim": []
+ },
+ {
+  "id": "edema-paru-nonkardio",
+  "grup": "Respirasi",
+  "nama": "ARDS",
+  "sinonim": [
+   "acute respiratory distress syndrome"
+  ]
+ },
+ {
+  "id": "ca-paru",
+  "grup": "Respirasi",
+  "nama": "Kanker paru",
+  "sinonim": [
+   "tumor paru",
+   "karsinoma bronkogenik"
+  ]
+ },
+ {
+  "id": "croup",
+  "grup": "Respirasi",
+  "nama": "Croup (laringotrakeobronkitis)",
+  "sinonim": [
+   "laringotrakeitis"
+  ]
+ },
+ {
+  "id": "pertusis",
+  "grup": "Respirasi",
+  "nama": "Pertusis",
+  "sinonim": [
+   "batuk rejan"
+  ]
+ },
+ {
+  "id": "influenza",
+  "grup": "Respirasi",
+  "nama": "Influenza",
+  "sinonim": [
+   "flu"
+  ]
+ },
+ {
+  "id": "covid",
+  "grup": "Respirasi",
+  "nama": "COVID-19",
+  "sinonim": []
+ },
+ {
+  "id": "ispa",
+  "grup": "Respirasi",
+  "nama": "ISPA / common cold",
+  "sinonim": [
+   "rinofaringitis akut",
+   "selesma"
+  ]
+ },
+ {
+  "id": "faringitis",
+  "grup": "THT",
+  "nama": "Faringitis akut",
+  "sinonim": [
+   "radang tenggorokan"
+  ]
+ },
+ {
+  "id": "tonsilitis",
+  "grup": "THT",
+  "nama": "Tonsilitis akut",
+  "sinonim": [
+   "radang amandel"
+  ]
+ },
+ {
+  "id": "tonsilitis-kronik",
+  "grup": "THT",
+  "nama": "Tonsilitis kronik",
+  "sinonim": []
+ },
+ {
+  "id": "abses-peritonsil",
+  "grup": "THT",
+  "nama": "Abses peritonsil",
+  "sinonim": [
+   "quinsy"
+  ]
+ },
+ {
+  "id": "difteri",
+  "grup": "THT",
+  "nama": "Difteri",
+  "sinonim": []
+ },
+ {
+  "id": "laringitis",
+  "grup": "THT",
+  "nama": "Laringitis akut",
+  "sinonim": []
+ },
+ {
+  "id": "otitis-eksterna",
+  "grup": "THT",
+  "nama": "Otitis eksterna",
+  "sinonim": []
+ },
+ {
+  "id": "oma",
+  "grup": "THT",
+  "nama": "Otitis media akut",
+  "sinonim": [
+   "OMA"
+  ]
+ },
+ {
+  "id": "omsk",
+  "grup": "THT",
+  "nama": "Otitis media supuratif kronik",
+  "sinonim": [
+   "OMSK",
+   "congek"
+  ]
+ },
+ {
+  "id": "serumen",
+  "grup": "THT",
+  "nama": "Serumen prop",
+  "sinonim": [
+   "kotoran telinga"
+  ]
+ },
+ {
+  "id": "benda-asing-telinga",
+  "grup": "THT",
+  "nama": "Benda asing di telinga atau hidung",
+  "sinonim": []
+ },
+ {
+  "id": "rinitis-alergi",
+  "grup": "THT",
+  "nama": "Rinitis alergi",
+  "sinonim": []
+ },
+ {
+  "id": "rinosinusitis",
+  "grup": "THT",
+  "nama": "Rinosinusitis akut",
+  "sinonim": [
+   "sinusitis"
+  ]
+ },
+ {
+  "id": "epistaksis",
+  "grup": "THT",
+  "nama": "Epistaksis",
+  "sinonim": [
+   "mimisan"
+  ]
+ },
+ {
+  "id": "npc",
+  "grup": "THT",
+  "nama": "Karsinoma nasofaring",
+  "sinonim": [
+   "KNF",
+   "kanker nasofaring"
+  ]
+ },
+ {
+  "id": "vertigo-bppv",
+  "grup": "THT",
+  "nama": "Vertigo posisional (BPPV)",
+  "sinonim": [
+   "BPPV"
+  ]
+ },
+ {
+  "id": "meniere",
+  "grup": "THT",
+  "nama": "Penyakit Meniere",
+  "sinonim": []
+ },
+ {
+  "id": "tuli-sensorineural",
+  "grup": "THT",
+  "nama": "Tuli sensorineural",
+  "sinonim": []
+ },
+ {
+  "id": "konjungtivitis-bakteri",
+  "grup": "Mata",
+  "nama": "Konjungtivitis bakteri",
+  "sinonim": [
+   "mata merah belekan"
+  ]
+ },
+ {
+  "id": "konjungtivitis-virus",
+  "grup": "Mata",
+  "nama": "Konjungtivitis virus",
+  "sinonim": []
+ },
+ {
+  "id": "konjungtivitis-alergi",
+  "grup": "Mata",
+  "nama": "Konjungtivitis alergi",
+  "sinonim": []
+ },
+ {
+  "id": "hordeolum",
+  "grup": "Mata",
+  "nama": "Hordeolum",
+  "sinonim": [
+   "bintitan"
+  ]
+ },
+ {
+  "id": "kalazion",
+  "grup": "Mata",
+  "nama": "Kalazion",
+  "sinonim": []
+ },
+ {
+  "id": "pterigium",
+  "grup": "Mata",
+  "nama": "Pterigium",
+  "sinonim": []
+ },
+ {
+  "id": "perdarahan-subkonj",
+  "grup": "Mata",
+  "nama": "Perdarahan subkonjungtiva",
+  "sinonim": []
+ },
+ {
+  "id": "keratitis",
+  "grup": "Mata",
+  "nama": "Keratitis / ulkus kornea",
+  "sinonim": []
+ },
+ {
+  "id": "glaukoma-akut",
+  "grup": "Mata",
+  "nama": "Glaukoma akut sudut tertutup",
+  "sinonim": [
+   "glaukoma akut"
+  ]
+ },
+ {
+  "id": "glaukoma-kronik",
+  "grup": "Mata",
+  "nama": "Glaukoma kronik sudut terbuka",
+  "sinonim": []
+ },
+ {
+  "id": "katarak",
+  "grup": "Mata",
+  "nama": "Katarak senilis",
+  "sinonim": []
+ },
+ {
+  "id": "uveitis",
+  "grup": "Mata",
+  "nama": "Uveitis anterior",
+  "sinonim": []
+ },
+ {
+  "id": "retinopati-dm",
+  "grup": "Mata",
+  "nama": "Retinopati diabetik",
+  "sinonim": []
+ },
+ {
+  "id": "retinopati-ht",
+  "grup": "Mata",
+  "nama": "Retinopati hipertensi",
+  "sinonim": []
+ },
+ {
+  "id": "ablasio",
+  "grup": "Mata",
+  "nama": "Ablasio retina",
+  "sinonim": []
+ },
+ {
+  "id": "kelainan-refraksi",
+  "grup": "Mata",
+  "nama": "Kelainan refraksi (miopia/hipermetropia/presbiopia)",
+  "sinonim": [
+   "rabun"
+  ]
+ },
+ {
+  "id": "trauma-kimia-mata",
+  "grup": "Mata",
+  "nama": "Trauma kimia mata",
+  "sinonim": []
+ },
+ {
+  "id": "benda-asing-kornea",
+  "grup": "Mata",
+  "nama": "Benda asing kornea",
+  "sinonim": []
+ },
+ {
+  "id": "gerd",
+  "grup": "Gastrointestinal",
+  "nama": "GERD",
+  "sinonim": [
+   "refluks gastroesofageal"
+  ]
+ },
+ {
+  "id": "dispepsia",
+  "grup": "Gastrointestinal",
+  "nama": "Dispepsia fungsional",
+  "sinonim": [
+   "maag"
+  ]
+ },
+ {
+  "id": "gastritis",
+  "grup": "Gastrointestinal",
+  "nama": "Gastritis",
+  "sinonim": []
+ },
+ {
+  "id": "ulkus-peptik",
+  "grup": "Gastrointestinal",
+  "nama": "Ulkus peptikum",
+  "sinonim": [
+   "tukak lambung"
+  ]
+ },
+ {
+  "id": "perforasi-gaster",
+  "grup": "Gastrointestinal",
+  "nama": "Perforasi ulkus peptikum",
+  "sinonim": []
+ },
+ {
+  "id": "perdarahan-sca",
+  "grup": "Gastrointestinal",
+  "nama": "Perdarahan saluran cerna atas",
+  "sinonim": [
+   "hematemesis melena"
+  ]
+ },
+ {
+  "id": "perdarahan-scb",
+  "grup": "Gastrointestinal",
+  "nama": "Perdarahan saluran cerna bawah",
+  "sinonim": [
+   "hematokezia"
+  ]
+ },
+ {
+  "id": "gea",
+  "grup": "Gastrointestinal",
+  "nama": "Gastroenteritis akut",
+  "sinonim": [
+   "diare akut",
+   "GEA"
+  ]
+ },
+ {
+  "id": "diare-dehidrasi-berat",
+  "grup": "Gastrointestinal",
+  "nama": "Diare akut dengan dehidrasi berat",
+  "sinonim": []
+ },
+ {
+  "id": "disentri",
+  "grup": "Gastrointestinal",
+  "nama": "Disentri basiler",
+  "sinonim": []
+ },
+ {
+  "id": "amebiasis",
+  "grup": "Gastrointestinal",
+  "nama": "Amebiasis",
+  "sinonim": []
+ },
+ {
+  "id": "kolera",
+  "grup": "Gastrointestinal",
+  "nama": "Kolera",
+  "sinonim": []
+ },
+ {
+  "id": "keracunan-makanan",
+  "grup": "Gastrointestinal",
+  "nama": "Keracunan makanan",
+  "sinonim": []
+ },
+ {
+  "id": "demam-tifoid",
+  "grup": "Gastrointestinal",
+  "nama": "Demam tifoid",
+  "sinonim": [
+   "tifus",
+   "typhoid fever"
+  ]
+ },
+ {
+  "id": "apendisitis",
+  "grup": "Gastrointestinal",
+  "nama": "Apendisitis akut",
+  "sinonim": [
+   "usus buntu"
+  ]
+ },
+ {
+  "id": "apendisitis-perforasi",
+  "grup": "Gastrointestinal",
+  "nama": "Apendisitis perforasi / peritonitis",
+  "sinonim": []
+ },
+ {
+  "id": "peritonitis",
+  "grup": "Gastrointestinal",
+  "nama": "Peritonitis generalisata",
+  "sinonim": []
+ },
+ {
+  "id": "kolesistitis",
+  "grup": "Gastrointestinal",
+  "nama": "Kolesistitis akut",
+  "sinonim": []
+ },
+ {
+  "id": "kolelitiasis",
+  "grup": "Gastrointestinal",
+  "nama": "Kolelitiasis",
+  "sinonim": [
+   "batu empedu"
+  ]
+ },
+ {
+  "id": "kolangitis",
+  "grup": "Gastrointestinal",
+  "nama": "Kolangitis akut",
+  "sinonim": []
+ },
+ {
+  "id": "pankreatitis",
+  "grup": "Gastrointestinal",
+  "nama": "Pankreatitis akut",
+  "sinonim": []
+ },
+ {
+  "id": "hepatitis-a",
+  "grup": "Gastrointestinal",
+  "nama": "Hepatitis A",
+  "sinonim": []
+ },
+ {
+  "id": "hepatitis-b",
+  "grup": "Gastrointestinal",
+  "nama": "Hepatitis B",
+  "sinonim": []
+ },
+ {
+  "id": "hepatitis-c",
+  "grup": "Gastrointestinal",
+  "nama": "Hepatitis C",
+  "sinonim": []
+ },
+ {
+  "id": "sirosis",
+  "grup": "Gastrointestinal",
+  "nama": "Sirosis hati",
+  "sinonim": []
+ },
+ {
+  "id": "perlemakan-hati",
+  "grup": "Gastrointestinal",
+  "nama": "Perlemakan hati non-alkoholik",
+  "sinonim": [
+   "NAFLD",
+   "fatty liver"
+  ]
+ },
+ {
+  "id": "abses-hati",
+  "grup": "Gastrointestinal",
+  "nama": "Abses hati amebik",
+  "sinonim": []
+ },
+ {
+  "id": "ileus-obstruktif",
+  "grup": "Gastrointestinal",
+  "nama": "Ileus obstruktif",
+  "sinonim": [
+   "obstruksi usus"
+  ]
+ },
+ {
+  "id": "hernia-inguinalis",
+  "grup": "Gastrointestinal",
+  "nama": "Hernia inguinalis",
+  "sinonim": []
+ },
+ {
+  "id": "hernia-inkarserata",
+  "grup": "Gastrointestinal",
+  "nama": "Hernia inkarserata / strangulata",
+  "sinonim": []
+ },
+ {
+  "id": "hemoroid",
+  "grup": "Gastrointestinal",
+  "nama": "Hemoroid",
+  "sinonim": [
+   "wasir",
+   "ambeien"
+  ]
+ },
+ {
+  "id": "fisura-ani",
+  "grup": "Gastrointestinal",
+  "nama": "Fisura ani",
+  "sinonim": []
+ },
+ {
+  "id": "abses-perianal",
+  "grup": "Gastrointestinal",
+  "nama": "Abses perianal",
+  "sinonim": []
+ },
+ {
+  "id": "konstipasi",
+  "grup": "Gastrointestinal",
+  "nama": "Konstipasi fungsional",
+  "sinonim": []
+ },
+ {
+  "id": "ibs",
+  "grup": "Gastrointestinal",
+  "nama": "Sindrom usus iritabel",
+  "sinonim": [
+   "IBS"
+  ]
+ },
+ {
+  "id": "ca-kolorektal",
+  "grup": "Gastrointestinal",
+  "nama": "Kanker kolorektal",
+  "sinonim": []
+ },
+ {
+  "id": "ca-hati",
+  "grup": "Gastrointestinal",
+  "nama": "Karsinoma hepatoseluler",
+  "sinonim": []
+ },
+ {
+  "id": "askariasis",
+  "grup": "Gastrointestinal",
+  "nama": "Askariasis",
+  "sinonim": [
+   "cacingan"
+  ]
+ },
+ {
+  "id": "ankilostomiasis",
+  "grup": "Gastrointestinal",
+  "nama": "Ankilostomiasis",
+  "sinonim": [
+   "cacing tambang"
+  ]
+ },
+ {
+  "id": "intususepsi",
+  "grup": "Gastrointestinal",
+  "nama": "Intususepsi",
+  "sinonim": [
+   "invaginasi"
+  ]
+ },
+ {
+  "id": "stenosis-pilorus",
+  "grup": "Gastrointestinal",
+  "nama": "Stenosis pilorus hipertrofik",
+  "sinonim": []
+ },
+ {
+  "id": "hirschsprung",
+  "grup": "Gastrointestinal",
+  "nama": "Penyakit Hirschsprung",
+  "sinonim": []
+ },
+ {
+  "id": "atresia-bilier",
+  "grup": "Gastrointestinal",
+  "nama": "Atresia bilier",
+  "sinonim": []
+ },
+ {
+  "id": "isk",
+  "grup": "Ginjal dan urologi",
+  "nama": "Infeksi saluran kemih bawah (sistitis)",
+  "sinonim": [
+   "ISK",
+   "sistitis"
+  ]
+ },
+ {
+  "id": "pielonefritis",
+  "grup": "Ginjal dan urologi",
+  "nama": "Pielonefritis akut",
+  "sinonim": []
+ },
+ {
+  "id": "urolitiasis",
+  "grup": "Ginjal dan urologi",
+  "nama": "Urolitiasis / kolik renal",
+  "sinonim": [
+   "batu ginjal",
+   "batu saluran kemih"
+  ]
+ },
+ {
+  "id": "bph",
+  "grup": "Ginjal dan urologi",
+  "nama": "Pembesaran prostat jinak",
+  "sinonim": [
+   "BPH"
+  ]
+ },
+ {
+  "id": "retensi-urin",
+  "grup": "Ginjal dan urologi",
+  "nama": "Retensi urin akut",
+  "sinonim": []
+ },
+ {
+  "id": "aki",
+  "grup": "Ginjal dan urologi",
+  "nama": "Gangguan ginjal akut",
+  "sinonim": [
+   "AKI",
+   "gagal ginjal akut"
+  ]
+ },
+ {
+  "id": "ckd",
+  "grup": "Ginjal dan urologi",
+  "nama": "Penyakit ginjal kronik",
+  "sinonim": [
+   "PGK",
+   "CKD",
+   "gagal ginjal kronik"
+  ]
+ },
+ {
+  "id": "nefropati-dm",
+  "grup": "Ginjal dan urologi",
+  "nama": "Nefropati diabetik",
+  "sinonim": []
+ },
+ {
+  "id": "sindrom-nefrotik",
+  "grup": "Ginjal dan urologi",
+  "nama": "Sindrom nefrotik",
+  "sinonim": []
+ },
+ {
+  "id": "gnapsi",
+  "grup": "Ginjal dan urologi",
+  "nama": "Glomerulonefritis akut pascastreptokokus",
+  "sinonim": [
+   "GNAPS"
+  ]
+ },
+ {
+  "id": "torsio-testis",
+  "grup": "Ginjal dan urologi",
+  "nama": "Torsio testis",
+  "sinonim": []
+ },
+ {
+  "id": "epididimitis",
+  "grup": "Ginjal dan urologi",
+  "nama": "Epididimitis",
+  "sinonim": []
+ },
+ {
+  "id": "fimosis",
+  "grup": "Ginjal dan urologi",
+  "nama": "Fimosis",
+  "sinonim": []
+ },
+ {
+  "id": "parafimosis",
+  "grup": "Ginjal dan urologi",
+  "nama": "Parafimosis",
+  "sinonim": []
+ },
+ {
+  "id": "hidrokel",
+  "grup": "Ginjal dan urologi",
+  "nama": "Hidrokel",
+  "sinonim": []
+ },
+ {
+  "id": "ca-prostat",
+  "grup": "Ginjal dan urologi",
+  "nama": "Kanker prostat",
+  "sinonim": []
+ },
+ {
+  "id": "dm2",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Diabetes melitus tipe 2",
+  "sinonim": [
+   "DM tipe 2",
+   "kencing manis",
+   "DMT2"
+  ]
+ },
+ {
+  "id": "dm1",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Diabetes melitus tipe 1",
+  "sinonim": [
+   "DM tipe 1"
+  ]
+ },
+ {
+  "id": "prediabetes",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Prediabetes (GDPT/TGT)",
+  "sinonim": [
+   "toleransi glukosa terganggu"
+  ]
+ },
+ {
+  "id": "dm-gestasional",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Diabetes melitus gestasional",
+  "sinonim": [
+   "DMG"
+  ]
+ },
+ {
+  "id": "kad",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Ketoasidosis diabetik",
+  "sinonim": [
+   "KAD",
+   "DKA"
+  ]
+ },
+ {
+  "id": "hhs",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Status hiperglikemik hiperosmolar",
+  "sinonim": [
+   "HHS"
+  ]
+ },
+ {
+  "id": "hipoglikemia",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Hipoglikemia",
+  "sinonim": []
+ },
+ {
+  "id": "neuropati-dm",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Neuropati diabetik perifer",
+  "sinonim": []
+ },
+ {
+  "id": "kaki-diabetik",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Kaki diabetik / ulkus diabetik",
+  "sinonim": []
+ },
+ {
+  "id": "obesitas",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Obesitas",
+  "sinonim": []
+ },
+ {
+  "id": "overweight",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Berat badan lebih",
+  "sinonim": []
+ },
+ {
+  "id": "dislipidemia",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Dislipidemia",
+  "sinonim": [
+   "hiperkolesterolemia",
+   "hipertrigliseridemia"
+  ]
+ },
+ {
+  "id": "sindrom-metabolik",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Sindrom metabolik",
+  "sinonim": []
+ },
+ {
+  "id": "hiperurisemia",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Hiperurisemia",
+  "sinonim": []
+ },
+ {
+  "id": "hipertiroid",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Hipertiroidisme / penyakit Graves",
+  "sinonim": [
+   "Graves",
+   "tirotoksikosis"
+  ]
+ },
+ {
+  "id": "krisis-tiroid",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Krisis tiroid",
+  "sinonim": []
+ },
+ {
+  "id": "hipotiroid",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Hipotiroidisme",
+  "sinonim": []
+ },
+ {
+  "id": "struma",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Struma nodosa nontoksik",
+  "sinonim": [
+   "gondok"
+  ]
+ },
+ {
+  "id": "cushing",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Sindrom Cushing",
+  "sinonim": []
+ },
+ {
+  "id": "insufisiensi-adrenal",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Insufisiensi adrenal / krisis adrenal",
+  "sinonim": []
+ },
+ {
+  "id": "hiponatremia",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Hiponatremia",
+  "sinonim": []
+ },
+ {
+  "id": "hipokalemia",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Hipokalemia",
+  "sinonim": []
+ },
+ {
+  "id": "hiperkalemia",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Hiperkalemia",
+  "sinonim": []
+ },
+ {
+  "id": "osteoporosis",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Osteoporosis",
+  "sinonim": []
+ },
+ {
+  "id": "gizi-buruk",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Gizi buruk (marasmus/kwashiorkor)",
+  "sinonim": [
+   "malnutrisi berat"
+  ]
+ },
+ {
+  "id": "stunting",
+  "grup": "Endokrin dan metabolik",
+  "nama": "Perawakan pendek / stunting",
+  "sinonim": []
+ },
+ {
+  "id": "anemia-defisiensi-besi",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Anemia defisiensi besi",
+  "sinonim": [
+   "ADB"
+  ]
+ },
+ {
+  "id": "anemia-megaloblastik",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Anemia megaloblastik",
+  "sinonim": []
+ },
+ {
+  "id": "anemia-penyakit-kronik",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Anemia penyakit kronik",
+  "sinonim": []
+ },
+ {
+  "id": "anemia-aplastik",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Anemia aplastik",
+  "sinonim": []
+ },
+ {
+  "id": "talasemia",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Talasemia",
+  "sinonim": []
+ },
+ {
+  "id": "anemia-hemolitik",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Anemia hemolitik",
+  "sinonim": []
+ },
+ {
+  "id": "itp",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Imun trombositopenia",
+  "sinonim": [
+   "ITP"
+  ]
+ },
+ {
+  "id": "hemofilia",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Hemofilia",
+  "sinonim": []
+ },
+ {
+  "id": "dic",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Koagulasi intravaskular diseminata",
+  "sinonim": [
+   "DIC"
+  ]
+ },
+ {
+  "id": "leukemia-akut",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Leukemia akut",
+  "sinonim": []
+ },
+ {
+  "id": "leukemia-kronik",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Leukemia kronik",
+  "sinonim": []
+ },
+ {
+  "id": "limfoma",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Limfoma",
+  "sinonim": []
+ },
+ {
+  "id": "limfadenitis",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Limfadenitis",
+  "sinonim": []
+ },
+ {
+  "id": "ca-mammae",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Kanker payudara",
+  "sinonim": [
+   "karsinoma mammae"
+  ]
+ },
+ {
+  "id": "fam",
+  "grup": "Hematologi dan onkologi",
+  "nama": "Fibroadenoma mammae",
+  "sinonim": [
+   "FAM"
+  ]
+ },
+ {
+  "id": "dbd",
+  "grup": "Infeksi dan tropik",
+  "nama": "Demam berdarah dengue",
+  "sinonim": [
+   "DBD",
+   "DHF"
+  ]
+ },
+ {
+  "id": "demam-dengue",
+  "grup": "Infeksi dan tropik",
+  "nama": "Demam dengue",
+  "sinonim": [
+   "DD"
+  ]
+ },
+ {
+  "id": "dss",
+  "grup": "Infeksi dan tropik",
+  "nama": "Sindrom syok dengue",
+  "sinonim": [
+   "DSS"
+  ]
+ },
+ {
+  "id": "malaria-falsiparum",
+  "grup": "Infeksi dan tropik",
+  "nama": "Malaria falsiparum",
+  "sinonim": []
+ },
+ {
+  "id": "malaria-vivaks",
+  "grup": "Infeksi dan tropik",
+  "nama": "Malaria vivaks",
+  "sinonim": []
+ },
+ {
+  "id": "malaria-berat",
+  "grup": "Infeksi dan tropik",
+  "nama": "Malaria berat",
+  "sinonim": []
+ },
+ {
+  "id": "leptospirosis",
+  "grup": "Infeksi dan tropik",
+  "nama": "Leptospirosis",
+  "sinonim": []
+ },
+ {
+  "id": "chikungunya",
+  "grup": "Infeksi dan tropik",
+  "nama": "Chikungunya",
+  "sinonim": []
+ },
+ {
+  "id": "campak",
+  "grup": "Infeksi dan tropik",
+  "nama": "Campak",
+  "sinonim": [
+   "morbili"
+  ]
+ },
+ {
+  "id": "varisela",
+  "grup": "Infeksi dan tropik",
+  "nama": "Varisela",
+  "sinonim": [
+   "cacar air"
+  ]
+ },
+ {
+  "id": "herpes-zoster",
+  "grup": "Infeksi dan tropik",
+  "nama": "Herpes zoster",
+  "sinonim": [
+   "cacar ular",
+   "shingles"
+  ]
+ },
+ {
+  "id": "parotitis",
+  "grup": "Infeksi dan tropik",
+  "nama": "Parotitis epidemika",
+  "sinonim": [
+   "gondongan",
+   "mumps"
+  ]
+ },
+ {
+  "id": "hfmd",
+  "grup": "Infeksi dan tropik",
+  "nama": "Penyakit tangan, kaki, dan mulut",
+  "sinonim": [
+   "HFMD"
+  ]
+ },
+ {
+  "id": "rubela",
+  "grup": "Infeksi dan tropik",
+  "nama": "Rubela",
+  "sinonim": []
+ },
+ {
+  "id": "hiv",
+  "grup": "Infeksi dan tropik",
+  "nama": "Infeksi HIV",
+  "sinonim": []
+ },
+ {
+  "id": "aids",
+  "grup": "Infeksi dan tropik",
+  "nama": "AIDS dengan infeksi oportunistik",
+  "sinonim": []
+ },
+ {
+  "id": "sepsis",
+  "grup": "Infeksi dan tropik",
+  "nama": "Sepsis",
+  "sinonim": []
+ },
+ {
+  "id": "syok-septik",
+  "grup": "Infeksi dan tropik",
+  "nama": "Syok septik",
+  "sinonim": []
+ },
+ {
+  "id": "tetanus",
+  "grup": "Infeksi dan tropik",
+  "nama": "Tetanus",
+  "sinonim": []
+ },
+ {
+  "id": "rabies",
+  "grup": "Infeksi dan tropik",
+  "nama": "Rabies / gigitan hewan penular rabies",
+  "sinonim": [
+   "GHPR"
+  ]
+ },
+ {
+  "id": "filariasis",
+  "grup": "Infeksi dan tropik",
+  "nama": "Filariasis",
+  "sinonim": []
+ },
+ {
+  "id": "kusta",
+  "grup": "Infeksi dan tropik",
+  "nama": "Kusta",
+  "sinonim": [
+   "lepra",
+   "Morbus Hansen"
+  ]
+ },
+ {
+  "id": "toksoplasmosis",
+  "grup": "Infeksi dan tropik",
+  "nama": "Toksoplasmosis",
+  "sinonim": []
+ },
+ {
+  "id": "fuo",
+  "grup": "Infeksi dan tropik",
+  "nama": "Demam tanpa sebab jelas",
+  "sinonim": [
+   "FUO"
+  ]
+ },
+ {
+  "id": "stroke-iskemik",
+  "grup": "Neurologi",
+  "nama": "Stroke iskemik",
+  "sinonim": [
+   "infark serebri",
+   "stroke non-hemoragik"
+  ]
+ },
+ {
+  "id": "stroke-hemoragik",
+  "grup": "Neurologi",
+  "nama": "Stroke hemoragik",
+  "sinonim": [
+   "perdarahan intraserebral"
+  ]
+ },
+ {
+  "id": "sah",
+  "grup": "Neurologi",
+  "nama": "Perdarahan subaraknoid",
+  "sinonim": [
+   "SAH"
+  ]
+ },
+ {
+  "id": "tia",
+  "grup": "Neurologi",
+  "nama": "Serangan iskemik sesaat",
+  "sinonim": [
+   "TIA"
+  ]
+ },
+ {
+  "id": "epilepsi",
+  "grup": "Neurologi",
+  "nama": "Epilepsi",
+  "sinonim": []
+ },
+ {
+  "id": "status-epileptikus",
+  "grup": "Neurologi",
+  "nama": "Status epileptikus",
+  "sinonim": []
+ },
+ {
+  "id": "kejang-demam",
+  "grup": "Neurologi",
+  "nama": "Kejang demam sederhana",
+  "sinonim": []
+ },
+ {
+  "id": "kejang-demam-kompleks",
+  "grup": "Neurologi",
+  "nama": "Kejang demam kompleks",
+  "sinonim": []
+ },
+ {
+  "id": "meningitis",
+  "grup": "Neurologi",
+  "nama": "Meningitis bakterialis",
+  "sinonim": []
+ },
+ {
+  "id": "ensefalitis",
+  "grup": "Neurologi",
+  "nama": "Ensefalitis",
+  "sinonim": []
+ },
+ {
+  "id": "tb-meningitis",
+  "grup": "Neurologi",
+  "nama": "Meningitis tuberkulosis",
+  "sinonim": []
+ },
+ {
+  "id": "migrain",
+  "grup": "Neurologi",
+  "nama": "Migrain",
+  "sinonim": []
+ },
+ {
+  "id": "tth",
+  "grup": "Neurologi",
+  "nama": "Nyeri kepala tipe tegang",
+  "sinonim": [
+   "tension-type headache"
+  ]
+ },
+ {
+  "id": "cluster",
+  "grup": "Neurologi",
+  "nama": "Nyeri kepala klaster",
+  "sinonim": []
+ },
+ {
+  "id": "bell-palsy",
+  "grup": "Neurologi",
+  "nama": "Bell's palsy",
+  "sinonim": [
+   "parese nervus fasialis perifer"
+  ]
+ },
+ {
+  "id": "gbs",
+  "grup": "Neurologi",
+  "nama": "Sindrom Guillain-Barré",
+  "sinonim": [
+   "GBS"
+  ]
+ },
+ {
+  "id": "miastenia",
+  "grup": "Neurologi",
+  "nama": "Miastenia gravis",
+  "sinonim": []
+ },
+ {
+  "id": "parkinson",
+  "grup": "Neurologi",
+  "nama": "Penyakit Parkinson",
+  "sinonim": []
+ },
+ {
+  "id": "demensia",
+  "grup": "Neurologi",
+  "nama": "Demensia",
+  "sinonim": []
+ },
+ {
+  "id": "cts",
+  "grup": "Neurologi",
+  "nama": "Sindrom terowongan karpal",
+  "sinonim": [
+   "CTS"
+  ]
+ },
+ {
+  "id": "hnp",
+  "grup": "Neurologi",
+  "nama": "Hernia nukleus pulposus",
+  "sinonim": [
+   "HNP",
+   "saraf kejepit"
+  ]
+ },
+ {
+  "id": "cedera-kepala-ringan",
+  "grup": "Neurologi",
+  "nama": "Cedera kepala ringan",
+  "sinonim": [
+   "komosio serebri"
+  ]
+ },
+ {
+  "id": "cedera-kepala-berat",
+  "grup": "Neurologi",
+  "nama": "Cedera kepala sedang-berat",
+  "sinonim": []
+ },
+ {
+  "id": "edh",
+  "grup": "Neurologi",
+  "nama": "Perdarahan epidural",
+  "sinonim": [
+   "EDH"
+  ]
+ },
+ {
+  "id": "sdh",
+  "grup": "Neurologi",
+  "nama": "Perdarahan subdural",
+  "sinonim": [
+   "SDH"
+  ]
+ },
+ {
+  "id": "tumor-otak",
+  "grup": "Neurologi",
+  "nama": "Tumor otak",
+  "sinonim": []
+ },
+ {
+  "id": "delirium",
+  "grup": "Neurologi",
+  "nama": "Delirium",
+  "sinonim": []
+ },
+ {
+  "id": "neuropati-perifer",
+  "grup": "Neurologi",
+  "nama": "Neuropati perifer",
+  "sinonim": []
+ },
+ {
+  "id": "oa",
+  "grup": "Muskuloskeletal",
+  "nama": "Osteoartritis",
+  "sinonim": [
+   "OA"
+  ]
+ },
+ {
+  "id": "ra",
+  "grup": "Muskuloskeletal",
+  "nama": "Artritis reumatoid",
+  "sinonim": [
+   "RA"
+  ]
+ },
+ {
+  "id": "gout",
+  "grup": "Muskuloskeletal",
+  "nama": "Artritis gout",
+  "sinonim": [
+   "asam urat"
+  ]
+ },
+ {
+  "id": "artritis-septik",
+  "grup": "Muskuloskeletal",
+  "nama": "Artritis septik",
+  "sinonim": []
+ },
+ {
+  "id": "sle",
+  "grup": "Muskuloskeletal",
+  "nama": "Lupus eritematosus sistemik",
+  "sinonim": [
+   "SLE"
+  ]
+ },
+ {
+  "id": "lbp",
+  "grup": "Muskuloskeletal",
+  "nama": "Nyeri punggung bawah mekanik",
+  "sinonim": [
+   "LBP"
+  ]
+ },
+ {
+  "id": "fraktur-terbuka",
+  "grup": "Muskuloskeletal",
+  "nama": "Fraktur terbuka",
+  "sinonim": []
+ },
+ {
+  "id": "fraktur-tertutup",
+  "grup": "Muskuloskeletal",
+  "nama": "Fraktur tertutup",
+  "sinonim": []
+ },
+ {
+  "id": "fraktur-femur",
+  "grup": "Muskuloskeletal",
+  "nama": "Fraktur leher femur",
+  "sinonim": []
+ },
+ {
+  "id": "dislokasi",
+  "grup": "Muskuloskeletal",
+  "nama": "Dislokasi sendi",
+  "sinonim": []
+ },
+ {
+  "id": "sprain",
+  "grup": "Muskuloskeletal",
+  "nama": "Sprain / strain",
+  "sinonim": []
+ },
+ {
+  "id": "osteomielitis",
+  "grup": "Muskuloskeletal",
+  "nama": "Osteomielitis",
+  "sinonim": []
+ },
+ {
+  "id": "sindrom-kompartemen",
+  "grup": "Muskuloskeletal",
+  "nama": "Sindrom kompartemen",
+  "sinonim": []
+ },
+ {
+  "id": "spondilitis-tb",
+  "grup": "Muskuloskeletal",
+  "nama": "Spondilitis tuberkulosis",
+  "sinonim": [
+   "Pott's disease"
+  ]
+ },
+ {
+  "id": "myalgia",
+  "grup": "Muskuloskeletal",
+  "nama": "Mialgia",
+  "sinonim": []
+ },
+ {
+  "id": "skabies",
+  "grup": "Kulit dan kelamin",
+  "nama": "Skabies",
+  "sinonim": [
+   "kudis"
+  ]
+ },
+ {
+  "id": "tinea-korporis",
+  "grup": "Kulit dan kelamin",
+  "nama": "Tinea korporis",
+  "sinonim": [
+   "kurap"
+  ]
+ },
+ {
+  "id": "tinea-kruris",
+  "grup": "Kulit dan kelamin",
+  "nama": "Tinea kruris",
+  "sinonim": []
+ },
+ {
+  "id": "tinea-kapitis",
+  "grup": "Kulit dan kelamin",
+  "nama": "Tinea kapitis",
+  "sinonim": []
+ },
+ {
+  "id": "tinea-pedis",
+  "grup": "Kulit dan kelamin",
+  "nama": "Tinea pedis",
+  "sinonim": [
+   "kutu air"
+  ]
+ },
+ {
+  "id": "pitiriasis-versikolor",
+  "grup": "Kulit dan kelamin",
+  "nama": "Pitiriasis versikolor",
+  "sinonim": [
+   "panu"
+  ]
+ },
+ {
+  "id": "kandidiasis-kulit",
+  "grup": "Kulit dan kelamin",
+  "nama": "Kandidiasis kutis",
+  "sinonim": []
+ },
+ {
+  "id": "impetigo",
+  "grup": "Kulit dan kelamin",
+  "nama": "Impetigo",
+  "sinonim": []
+ },
+ {
+  "id": "selulitis",
+  "grup": "Kulit dan kelamin",
+  "nama": "Selulitis",
+  "sinonim": []
+ },
+ {
+  "id": "erisipelas",
+  "grup": "Kulit dan kelamin",
+  "nama": "Erisipelas",
+  "sinonim": []
+ },
+ {
+  "id": "abses-kulit",
+  "grup": "Kulit dan kelamin",
+  "nama": "Abses / furunkel / karbunkel",
+  "sinonim": []
+ },
+ {
+  "id": "dermatitis-atopik",
+  "grup": "Kulit dan kelamin",
+  "nama": "Dermatitis atopik",
+  "sinonim": [
+   "eksim"
+  ]
+ },
+ {
+  "id": "dermatitis-kontak",
+  "grup": "Kulit dan kelamin",
+  "nama": "Dermatitis kontak",
+  "sinonim": []
+ },
+ {
+  "id": "dermatitis-seboroik",
+  "grup": "Kulit dan kelamin",
+  "nama": "Dermatitis seboroik",
+  "sinonim": []
+ },
+ {
+  "id": "urtikaria",
+  "grup": "Kulit dan kelamin",
+  "nama": "Urtikaria",
+  "sinonim": [
+   "biduran"
+  ]
+ },
+ {
+  "id": "sjs",
+  "grup": "Kulit dan kelamin",
+  "nama": "Sindrom Stevens-Johnson / NET",
+  "sinonim": [
+   "SJS",
+   "TEN"
+  ]
+ },
+ {
+  "id": "psoriasis",
+  "grup": "Kulit dan kelamin",
+  "nama": "Psoriasis",
+  "sinonim": []
+ },
+ {
+  "id": "akne",
+  "grup": "Kulit dan kelamin",
+  "nama": "Akne vulgaris",
+  "sinonim": [
+   "jerawat"
+  ]
+ },
+ {
+  "id": "veruka",
+  "grup": "Kulit dan kelamin",
+  "nama": "Veruka vulgaris",
+  "sinonim": [
+   "kutil"
+  ]
+ },
+ {
+  "id": "moluskum",
+  "grup": "Kulit dan kelamin",
+  "nama": "Moluskum kontagiosum",
+  "sinonim": []
+ },
+ {
+  "id": "luka-bakar",
+  "grup": "Kulit dan kelamin",
+  "nama": "Luka bakar",
+  "sinonim": []
+ },
+ {
+  "id": "pedikulosis",
+  "grup": "Kulit dan kelamin",
+  "nama": "Pedikulosis kapitis",
+  "sinonim": [
+   "kutu rambut"
+  ]
+ },
+ {
+  "id": "gonore",
+  "grup": "Kulit dan kelamin",
+  "nama": "Gonore",
+  "sinonim": [
+   "kencing nanah"
+  ]
+ },
+ {
+  "id": "uretritis-ng",
+  "grup": "Kulit dan kelamin",
+  "nama": "Uretritis nongonokokus",
+  "sinonim": []
+ },
+ {
+  "id": "sifilis",
+  "grup": "Kulit dan kelamin",
+  "nama": "Sifilis",
+  "sinonim": []
+ },
+ {
+  "id": "kondiloma",
+  "grup": "Kulit dan kelamin",
+  "nama": "Kondiloma akuminata",
+  "sinonim": [
+   "kutil kelamin"
+  ]
+ },
+ {
+  "id": "herpes-genital",
+  "grup": "Kulit dan kelamin",
+  "nama": "Herpes simpleks genital",
+  "sinonim": []
+ },
+ {
+  "id": "vaginosis-bakteri",
+  "grup": "Kulit dan kelamin",
+  "nama": "Vaginosis bakterial",
+  "sinonim": []
+ },
+ {
+  "id": "trikomoniasis",
+  "grup": "Kulit dan kelamin",
+  "nama": "Trikomoniasis",
+  "sinonim": []
+ },
+ {
+  "id": "kandidiasis-vulvovagina",
+  "grup": "Kulit dan kelamin",
+  "nama": "Kandidiasis vulvovaginal",
+  "sinonim": [
+   "keputihan jamur"
+  ]
+ },
+ {
+  "id": "hamil-normal",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Kehamilan normal",
+  "sinonim": []
+ },
+ {
+  "id": "abortus-iminens",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Abortus iminens",
+  "sinonim": []
+ },
+ {
+  "id": "abortus-inkomplit",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Abortus inkomplit",
+  "sinonim": []
+ },
+ {
+  "id": "kehamilan-ektopik",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Kehamilan ektopik terganggu",
+  "sinonim": [
+   "KET"
+  ]
+ },
+ {
+  "id": "mola",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Mola hidatidosa",
+  "sinonim": [
+   "hamil anggur"
+  ]
+ },
+ {
+  "id": "hiperemesis",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Hiperemesis gravidarum",
+  "sinonim": []
+ },
+ {
+  "id": "preeklamsia",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Preeklamsia",
+  "sinonim": []
+ },
+ {
+  "id": "preeklamsia-berat",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Preeklamsia berat",
+  "sinonim": []
+ },
+ {
+  "id": "eklamsia",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Eklamsia",
+  "sinonim": []
+ },
+ {
+  "id": "ht-gestasional",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Hipertensi gestasional",
+  "sinonim": []
+ },
+ {
+  "id": "plasenta-previa",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Plasenta previa",
+  "sinonim": []
+ },
+ {
+  "id": "solusio",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Solusio plasenta",
+  "sinonim": []
+ },
+ {
+  "id": "kpd",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Ketuban pecah dini",
+  "sinonim": [
+   "KPD"
+  ]
+ },
+ {
+  "id": "partus-prematurus",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Persalinan prematur iminens",
+  "sinonim": []
+ },
+ {
+  "id": "hpp",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Perdarahan pascapersalinan",
+  "sinonim": [
+   "HPP",
+   "atonia uteri"
+  ]
+ },
+ {
+  "id": "anemia-hamil",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Anemia dalam kehamilan",
+  "sinonim": []
+ },
+ {
+  "id": "endometritis",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Endometritis pascapersalinan",
+  "sinonim": []
+ },
+ {
+  "id": "mastitis",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Mastitis",
+  "sinonim": []
+ },
+ {
+  "id": "pid",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Penyakit radang panggul",
+  "sinonim": [
+   "PID"
+  ]
+ },
+ {
+  "id": "kista-ovarium",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Kista ovarium",
+  "sinonim": []
+ },
+ {
+  "id": "torsio-ovarium",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Torsio kista ovarium",
+  "sinonim": []
+ },
+ {
+  "id": "mioma",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Mioma uteri",
+  "sinonim": []
+ },
+ {
+  "id": "ca-serviks",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Kanker serviks",
+  "sinonim": []
+ },
+ {
+  "id": "dismenore",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Dismenore primer",
+  "sinonim": []
+ },
+ {
+  "id": "amenore",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Amenore sekunder",
+  "sinonim": []
+ },
+ {
+  "id": "menopause",
+  "grup": "Obstetri dan ginekologi",
+  "nama": "Sindrom menopause",
+  "sinonim": []
+ },
+ {
+  "id": "ikterus-fisiologis",
+  "grup": "Anak dan neonatus",
+  "nama": "Ikterus neonatorum fisiologis",
+  "sinonim": []
+ },
+ {
+  "id": "ikterus-patologis",
+  "grup": "Anak dan neonatus",
+  "nama": "Hiperbilirubinemia patologis",
+  "sinonim": []
+ },
+ {
+  "id": "sepsis-neonatorum",
+  "grup": "Anak dan neonatus",
+  "nama": "Sepsis neonatorum",
+  "sinonim": []
+ },
+ {
+  "id": "asfiksia",
+  "grup": "Anak dan neonatus",
+  "nama": "Asfiksia neonatorum",
+  "sinonim": []
+ },
+ {
+  "id": "bblr",
+  "grup": "Anak dan neonatus",
+  "nama": "Bayi berat lahir rendah",
+  "sinonim": [
+   "BBLR"
+  ]
+ },
+ {
+  "id": "rds",
+  "grup": "Anak dan neonatus",
+  "nama": "Sindrom gawat napas neonatus",
+  "sinonim": [
+   "RDS",
+   "HMD"
+  ]
+ },
+ {
+  "id": "gdd",
+  "grup": "Anak dan neonatus",
+  "nama": "Keterlambatan perkembangan global",
+  "sinonim": []
+ },
+ {
+  "id": "adhd",
+  "grup": "Anak dan neonatus",
+  "nama": "ADHD",
+  "sinonim": []
+ },
+ {
+  "id": "autisme",
+  "grup": "Anak dan neonatus",
+  "nama": "Gangguan spektrum autisme",
+  "sinonim": []
+ },
+ {
+  "id": "depresi",
+  "grup": "Psikiatri",
+  "nama": "Gangguan depresi mayor",
+  "sinonim": []
+ },
+ {
+  "id": "cemas",
+  "grup": "Psikiatri",
+  "nama": "Gangguan cemas menyeluruh",
+  "sinonim": []
+ },
+ {
+  "id": "panik",
+  "grup": "Psikiatri",
+  "nama": "Gangguan panik",
+  "sinonim": [
+   "serangan panik"
+  ]
+ },
+ {
+  "id": "skizofrenia",
+  "grup": "Psikiatri",
+  "nama": "Skizofrenia",
+  "sinonim": []
+ },
+ {
+  "id": "bipolar",
+  "grup": "Psikiatri",
+  "nama": "Gangguan bipolar",
+  "sinonim": []
+ },
+ {
+  "id": "psikotik-akut",
+  "grup": "Psikiatri",
+  "nama": "Gangguan psikotik akut",
+  "sinonim": []
+ },
+ {
+  "id": "insomnia",
+  "grup": "Psikiatri",
+  "nama": "Insomnia",
+  "sinonim": []
+ },
+ {
+  "id": "somatisasi",
+  "grup": "Psikiatri",
+  "nama": "Gangguan somatisasi",
+  "sinonim": []
+ },
+ {
+  "id": "ptsd",
+  "grup": "Psikiatri",
+  "nama": "Gangguan stres pascatrauma",
+  "sinonim": [
+   "PTSD"
+  ]
+ },
+ {
+  "id": "adiksi-alkohol",
+  "grup": "Psikiatri",
+  "nama": "Gangguan penggunaan alkohol",
+  "sinonim": []
+ },
+ {
+  "id": "adiksi-napza",
+  "grup": "Psikiatri",
+  "nama": "Gangguan penggunaan NAPZA",
+  "sinonim": []
+ },
+ {
+  "id": "anafilaksis",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Syok anafilaktik",
+  "sinonim": [
+   "anafilaksis"
+  ]
+ },
+ {
+  "id": "syok-hipovolemik",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Syok hipovolemik / hemoragik",
+  "sinonim": []
+ },
+ {
+  "id": "dehidrasi",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Dehidrasi",
+  "sinonim": []
+ },
+ {
+  "id": "heat-stroke",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Heat stroke",
+  "sinonim": []
+ },
+ {
+  "id": "keracunan-organofosfat",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Keracunan organofosfat",
+  "sinonim": []
+ },
+ {
+  "id": "keracunan-parasetamol",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Intoksikasi parasetamol",
+  "sinonim": []
+ },
+ {
+  "id": "intoksikasi-opioid",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Intoksikasi opioid",
+  "sinonim": []
+ },
+ {
+  "id": "gigitan-ular",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Gigitan ular berbisa",
+  "sinonim": []
+ },
+ {
+  "id": "tenggelam",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Tenggelam",
+  "sinonim": []
+ },
+ {
+  "id": "trauma-multipel",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Trauma multipel",
+  "sinonim": []
+ },
+ {
+  "id": "trauma-toraks",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Trauma toraks tumpul",
+  "sinonim": []
+ },
+ {
+  "id": "trauma-abdomen",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Trauma abdomen tumpul",
+  "sinonim": []
+ },
+ {
+  "id": "vulnus-laceratum",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Vulnus laseratum",
+  "sinonim": [
+   "luka robek"
+  ]
+ },
+ {
+  "id": "vulnus-punctum",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Vulnus punctum",
+  "sinonim": [
+   "luka tusuk"
+  ]
+ },
+ {
+  "id": "kostokondritis",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Kostokondritis / nyeri dinding dada",
+  "sinonim": [
+   "sindrom Tietze"
+  ]
+ }
+]

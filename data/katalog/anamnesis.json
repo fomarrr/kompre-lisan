@@ -1,0 +1,1374 @@
+[
+ {
+  "id": "ku-onset",
+  "grup": "Keluhan utama",
+  "label": "Onset",
+  "aksi": "Tanyakan sejak kapan keluhan muncul",
+  "jawab": "Seperti yang tadi saya ceritakan, Dok."
+ },
+ {
+  "id": "ku-lokasi",
+  "grup": "Keluhan utama",
+  "label": "Lokasi",
+  "aksi": "Tanyakan lokasi keluhan",
+  "jawab": "Seperti yang tadi saya ceritakan, Dok."
+ },
+ {
+  "id": "ku-kualitas",
+  "grup": "Keluhan utama",
+  "label": "Kualitas",
+  "aksi": "Tanyakan sifat keluhan",
+  "jawab": "Susah dijelaskan, Dok."
+ },
+ {
+  "id": "ku-durasi",
+  "grup": "Keluhan utama",
+  "label": "Durasi",
+  "aksi": "Tanyakan lama dan pola keluhan",
+  "jawab": "Hilang timbul, Dok."
+ },
+ {
+  "id": "ku-skala",
+  "grup": "Keluhan utama",
+  "label": "Skala",
+  "aksi": "Tanyakan seberapa berat (skala 0–10)",
+  "jawab": "Sedang, Dok, sekitar lima."
+ },
+ {
+  "id": "ku-penjalaran",
+  "grup": "Keluhan utama",
+  "label": "Penjalaran",
+  "aksi": "Tanyakan penjalaran keluhan",
+  "jawab": "Tidak menjalar, Dok."
+ },
+ {
+  "id": "ku-pemberat",
+  "grup": "Keluhan utama",
+  "label": "Pemberat",
+  "aksi": "Tanyakan faktor yang memperberat",
+  "jawab": "Tidak ada yang khusus, Dok."
+ },
+ {
+  "id": "ku-peringan",
+  "grup": "Keluhan utama",
+  "label": "Peringan",
+  "aksi": "Tanyakan faktor yang memperingan",
+  "jawab": "Belum tahu, Dok."
+ },
+ {
+  "id": "ku-berulang",
+  "grup": "Keluhan utama",
+  "label": "Riwayat serupa",
+  "aksi": "Tanyakan apakah pernah seperti ini",
+  "jawab": "Baru kali ini, Dok."
+ },
+ {
+  "id": "ku-upaya",
+  "grup": "Keluhan utama",
+  "label": "Upaya berobat",
+  "aksi": "Tanyakan sudah berobat ke mana",
+  "jawab": "Belum berobat ke mana-mana, Dok."
+ },
+ {
+  "id": "um-demam",
+  "grup": "Umum/konstitusi",
+  "label": "Demam",
+  "aksi": "Tanyakan demam",
+  "jawab": "Tidak demam, Dok."
+ },
+ {
+  "id": "um-menggigil",
+  "grup": "Umum/konstitusi",
+  "label": "Menggigil",
+  "aksi": "Tanyakan menggigil",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "um-lemas",
+  "grup": "Umum/konstitusi",
+  "label": "Lemas",
+  "aksi": "Tanyakan lemas atau mudah lelah",
+  "jawab": {
+   "dewasa": "Tidak terlalu, Dok.",
+   "anak": "Masih aktif main, Dok.",
+   "bayi": "Masih aktif, Dok."
+  }
+ },
+ {
+  "id": "um-bb",
+  "grup": "Umum/konstitusi",
+  "label": "Perubahan BB",
+  "aksi": "Tanyakan perubahan berat badan",
+  "jawab": {
+   "dewasa": "Berat badan tetap, Dok.",
+   "anak": "Berat badannya naik sesuai umur, Dok.",
+   "bayi": "Berat badannya naik sesuai umur, Dok."
+  }
+ },
+ {
+  "id": "um-nafsu",
+  "grup": "Umum/konstitusi",
+  "label": "Nafsu makan",
+  "aksi": "Tanyakan nafsu makan",
+  "jawab": {
+   "dewasa": "Nafsu makan biasa, Dok.",
+   "anak": "Makannya biasa, Dok.",
+   "bayi": "Menyusu biasa, kuat, Dok."
+  }
+ },
+ {
+  "id": "um-keringat",
+  "grup": "Umum/konstitusi",
+  "label": "Keringat malam",
+  "aksi": "Tanyakan keringat malam",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "um-tidur",
+  "grup": "Umum/konstitusi",
+  "label": "Pola tidur",
+  "aksi": "Tanyakan gangguan tidur",
+  "jawab": "Tidur nyenyak, Dok."
+ },
+ {
+  "id": "mt-buram",
+  "grup": "Mata",
+  "label": "Pandangan kabur",
+  "aksi": "Tanyakan pandangan kabur",
+  "jawab": {
+   "dewasa": "Tidak, Dok, pandangan jelas.",
+   "anak": "Tidak ada keluhan melihat, Dok.",
+   "bayi": "Tidak ada keluhan melihat, Dok."
+  }
+ },
+ {
+  "id": "mt-merah",
+  "grup": "Mata",
+  "label": "Mata merah",
+  "aksi": "Tanyakan mata merah",
+  "jawab": "Tidak merah, Dok."
+ },
+ {
+  "id": "mt-nyeri",
+  "grup": "Mata",
+  "label": "Nyeri mata",
+  "aksi": "Tanyakan nyeri mata",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "mt-sekret",
+  "grup": "Mata",
+  "label": "Kotoran mata",
+  "aksi": "Tanyakan kotoran atau berair",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "mt-ganda",
+  "grup": "Mata",
+  "label": "Penglihatan ganda",
+  "aksi": "Tanyakan penglihatan ganda",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "mt-silau",
+  "grup": "Mata",
+  "label": "Silau",
+  "aksi": "Tanyakan silau atau melihat pelangi",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "th-pendengaran",
+  "grup": "THT",
+  "label": "Pendengaran",
+  "aksi": "Tanyakan gangguan pendengaran",
+  "jawab": "Pendengaran baik, Dok."
+ },
+ {
+  "id": "th-telinga",
+  "grup": "THT",
+  "label": "Nyeri telinga",
+  "aksi": "Tanyakan nyeri atau cairan telinga",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "th-pilek",
+  "grup": "THT",
+  "label": "Pilek",
+  "aksi": "Tanyakan pilek atau hidung tersumbat",
+  "jawab": "Tidak pilek, Dok."
+ },
+ {
+  "id": "th-mimisan",
+  "grup": "THT",
+  "label": "Mimisan",
+  "aksi": "Tanyakan mimisan",
+  "jawab": "Tidak pernah, Dok."
+ },
+ {
+  "id": "th-tenggorok",
+  "grup": "THT",
+  "label": "Nyeri telan",
+  "aksi": "Tanyakan nyeri tenggorok atau nyeri telan",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "th-suara",
+  "grup": "THT",
+  "label": "Suara serak",
+  "aksi": "Tanyakan suara serak",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "th-tinitus",
+  "grup": "THT",
+  "label": "Telinga berdenging",
+  "aksi": "Tanyakan telinga berdenging",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "th-vertigo",
+  "grup": "THT",
+  "label": "Pusing berputar",
+  "aksi": "Tanyakan pusing berputar",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "kv-nyeridada",
+  "grup": "Kardiovaskular",
+  "label": "Nyeri dada",
+  "aksi": "Tanyakan nyeri dada",
+  "jawab": "Tidak ada nyeri dada, Dok."
+ },
+ {
+  "id": "kv-berdebar",
+  "grup": "Kardiovaskular",
+  "label": "Berdebar",
+  "aksi": "Tanyakan dada berdebar",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "kv-sesakaktivitas",
+  "grup": "Kardiovaskular",
+  "label": "Sesak aktivitas",
+  "aksi": "Tanyakan sesak saat aktivitas",
+  "jawab": {
+   "dewasa": "Tidak, Dok, naik tangga kuat.",
+   "anak": "Tidak, Dok, main lari-lari kuat.",
+   "bayi": "Tidak, Dok, menyusu tidak terputus-putus."
+  }
+ },
+ {
+  "id": "kv-ortopnea",
+  "grup": "Kardiovaskular",
+  "label": "Ortopnea",
+  "aksi": "Tanyakan sesak saat berbaring dan jumlah bantal",
+  "jawab": "Tidur dengan satu bantal, tidak sesak, Dok."
+ },
+ {
+  "id": "kv-pnd",
+  "grup": "Kardiovaskular",
+  "label": "Terbangun sesak",
+  "aksi": "Tanyakan terbangun malam karena sesak",
+  "jawab": "Tidak pernah, Dok."
+ },
+ {
+  "id": "kv-edema",
+  "grup": "Kardiovaskular",
+  "label": "Bengkak kaki",
+  "aksi": "Tanyakan bengkak kaki",
+  "jawab": "Tidak bengkak, Dok."
+ },
+ {
+  "id": "kv-klaudikasio",
+  "grup": "Kardiovaskular",
+  "label": "Nyeri tungkai jalan",
+  "aksi": "Tanyakan nyeri betis saat berjalan",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "kv-sinkop",
+  "grup": "Kardiovaskular",
+  "label": "Pingsan",
+  "aksi": "Tanyakan pingsan",
+  "jawab": "Tidak pernah, Dok."
+ },
+ {
+  "id": "kv-biru",
+  "grup": "Kardiovaskular",
+  "label": "Kebiruan",
+  "aksi": "Tanyakan bibir atau ujung jari kebiruan",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "rs-batuk",
+  "grup": "Respirasi",
+  "label": "Batuk",
+  "aksi": "Tanyakan batuk",
+  "jawab": "Tidak batuk, Dok."
+ },
+ {
+  "id": "rs-dahak",
+  "grup": "Respirasi",
+  "label": "Dahak",
+  "aksi": "Tanyakan dahak dan warnanya",
+  "jawab": "Tidak berdahak, Dok."
+ },
+ {
+  "id": "rs-batukdarah",
+  "grup": "Respirasi",
+  "label": "Batuk darah",
+  "aksi": "Tanyakan batuk darah",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "rs-sesak",
+  "grup": "Respirasi",
+  "label": "Sesak napas",
+  "aksi": "Tanyakan sesak napas",
+  "jawab": "Tidak sesak, Dok."
+ },
+ {
+  "id": "rs-mengi",
+  "grup": "Respirasi",
+  "label": "Mengi",
+  "aksi": "Tanyakan napas berbunyi ngik-ngik",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "rs-nyeripleura",
+  "grup": "Respirasi",
+  "label": "Nyeri saat napas",
+  "aksi": "Tanyakan nyeri dada saat menarik napas",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "rs-kontaktb",
+  "grup": "Respirasi",
+  "label": "Kontak TB",
+  "aksi": "Tanyakan kontak dengan penderita batuk lama/TB",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "rs-ngorok",
+  "grup": "Respirasi",
+  "label": "Mendengkur",
+  "aksi": "Tanyakan mendengkur atau henti napas saat tidur",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "gi-mual",
+  "grup": "Gastrointestinal",
+  "label": "Mual",
+  "aksi": "Tanyakan mual",
+  "jawab": "Tidak mual, Dok."
+ },
+ {
+  "id": "gi-muntah",
+  "grup": "Gastrointestinal",
+  "label": "Muntah",
+  "aksi": "Tanyakan muntah dan isinya",
+  "jawab": {
+   "dewasa": "Tidak muntah, Dok.",
+   "anak": "Tidak muntah, Dok.",
+   "bayi": "Tidak muntah, gumoh sedikit sesudah menyusu saja, Dok."
+  }
+ },
+ {
+  "id": "gi-nyeriperut",
+  "grup": "Gastrointestinal",
+  "label": "Nyeri perut",
+  "aksi": "Tanyakan nyeri perut",
+  "jawab": "Tidak ada nyeri perut, Dok."
+ },
+ {
+  "id": "gi-ulu",
+  "grup": "Gastrointestinal",
+  "label": "Nyeri ulu hati",
+  "aksi": "Tanyakan nyeri ulu hati, hubungannya dengan makan",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "gi-bab",
+  "grup": "Gastrointestinal",
+  "label": "Pola BAB",
+  "aksi": "Tanyakan frekuensi dan konsistensi BAB",
+  "jawab": {
+   "dewasa": "BAB sekali sehari, lembek, Dok.",
+   "anak": "BAB sekali sehari, Dok.",
+   "bayi": "BAB 2–3 kali sehari, kuning, lembek, Dok."
+  }
+ },
+ {
+  "id": "gi-diare",
+  "grup": "Gastrointestinal",
+  "label": "Diare",
+  "aksi": "Tanyakan BAB cair",
+  "jawab": "Tidak diare, Dok."
+ },
+ {
+  "id": "gi-darah",
+  "grup": "Gastrointestinal",
+  "label": "BAB darah",
+  "aksi": "Tanyakan BAB berdarah atau hitam",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "gi-konstipasi",
+  "grup": "Gastrointestinal",
+  "label": "Sulit BAB",
+  "aksi": "Tanyakan sulit BAB",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "gi-kuning",
+  "grup": "Gastrointestinal",
+  "label": "Kuning",
+  "aksi": "Tanyakan mata atau kulit kuning",
+  "jawab": "Tidak kuning, Dok."
+ },
+ {
+  "id": "gi-disfagia",
+  "grup": "Gastrointestinal",
+  "label": "Sulit menelan",
+  "aksi": "Tanyakan sulit menelan",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "gi-kembung",
+  "grup": "Gastrointestinal",
+  "label": "Kembung",
+  "aksi": "Tanyakan perut kembung atau membesar",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "gi-flatus",
+  "grup": "Gastrointestinal",
+  "label": "Kentut",
+  "aksi": "Tanyakan masih bisa kentut",
+  "jawab": "Masih bisa kentut, Dok."
+ },
+ {
+  "id": "gu-frekuensi",
+  "grup": "Genitourinaria",
+  "label": "Frekuensi BAK",
+  "aksi": "Tanyakan frekuensi BAK, termasuk malam",
+  "jawab": {
+   "dewasa": "BAK 5–6 kali sehari, malam jarang, Dok.",
+   "anak": "BAK biasa, Dok.",
+   "bayi": "Popok basah 6–8 kali sehari, Dok."
+  }
+ },
+ {
+  "id": "gu-nyeri",
+  "grup": "Genitourinaria",
+  "label": "Nyeri BAK",
+  "aksi": "Tanyakan nyeri atau anyang-anyangan",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "gu-darah",
+  "grup": "Genitourinaria",
+  "label": "Kencing darah",
+  "aksi": "Tanyakan kencing merah atau berdarah",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "gu-busa",
+  "grup": "Genitourinaria",
+  "label": "Kencing berbusa",
+  "aksi": "Tanyakan kencing berbusa",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "gu-pancaran",
+  "grup": "Genitourinaria",
+  "label": "Pancaran kencing",
+  "aksi": "Tanyakan pancaran lemah atau mengedan",
+  "jawab": "Lancar, Dok."
+ },
+ {
+  "id": "gu-volume",
+  "grup": "Genitourinaria",
+  "label": "Jumlah kencing",
+  "aksi": "Tanyakan jumlah kencing berkurang",
+  "jawab": "Jumlahnya biasa, Dok."
+ },
+ {
+  "id": "gu-pinggang",
+  "grup": "Genitourinaria",
+  "label": "Nyeri pinggang",
+  "aksi": "Tanyakan nyeri pinggang",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "gu-keputihan",
+  "grup": "Genitourinaria",
+  "label": "Keputihan/duh",
+  "aksi": "Tanyakan keputihan atau duh dari kelamin",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "gu-ereksi",
+  "grup": "Genitourinaria",
+  "label": "Disfungsi ereksi",
+  "aksi": "Tanyakan gangguan ereksi",
+  "jawab": {
+   "dewasa": "Tidak ada masalah, Dok.",
+   "anak": "Tidak relevan untuk anak.",
+   "bayi": "Tidak relevan untuk bayi."
+  }
+ },
+ {
+  "id": "nr-sakitkepala",
+  "grup": "Neurologi",
+  "label": "Sakit kepala",
+  "aksi": "Tanyakan sakit kepala",
+  "jawab": "Tidak sakit kepala, Dok."
+ },
+ {
+  "id": "nr-kejang",
+  "grup": "Neurologi",
+  "label": "Kejang",
+  "aksi": "Tanyakan kejang",
+  "jawab": "Tidak pernah kejang, Dok."
+ },
+ {
+  "id": "nr-lemahsisi",
+  "grup": "Neurologi",
+  "label": "Lemah sesisi",
+  "aksi": "Tanyakan kelemahan satu sisi tubuh",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "nr-pelo",
+  "grup": "Neurologi",
+  "label": "Bicara pelo",
+  "aksi": "Tanyakan bicara pelo atau mulut mencong",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "nr-kesemutan",
+  "grup": "Neurologi",
+  "label": "Kesemutan",
+  "aksi": "Tanyakan kesemutan atau baal",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "nr-kesadaran",
+  "grup": "Neurologi",
+  "label": "Penurunan kesadaran",
+  "aksi": "Tanyakan pernah tidak sadar atau mengantuk terus",
+  "jawab": "Tidak, Dok, sadar terus."
+ },
+ {
+  "id": "nr-penglihatan",
+  "grup": "Neurologi",
+  "label": "Gangguan lapang pandang",
+  "aksi": "Tanyakan pandangan tiba-tiba hilang sebagian",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "nr-tremor",
+  "grup": "Neurologi",
+  "label": "Gemetar",
+  "aksi": "Tanyakan tangan gemetar",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "nr-kakukuduk",
+  "grup": "Neurologi",
+  "label": "Leher kaku",
+  "aksi": "Tanyakan leher kaku",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "nr-trauma",
+  "grup": "Neurologi",
+  "label": "Trauma kepala",
+  "aksi": "Tanyakan riwayat benturan kepala",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "hm-pucat",
+  "grup": "Hematologi",
+  "label": "Pucat",
+  "aksi": "Tanyakan tampak pucat",
+  "jawab": "Tidak pucat, Dok."
+ },
+ {
+  "id": "hm-perdarahan",
+  "grup": "Hematologi",
+  "label": "Mudah berdarah",
+  "aksi": "Tanyakan gusi berdarah atau sulit berhenti berdarah",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "hm-memar",
+  "grup": "Hematologi",
+  "label": "Mudah memar",
+  "aksi": "Tanyakan lebam tanpa sebab",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "hm-benjolan",
+  "grup": "Hematologi",
+  "label": "Benjolan",
+  "aksi": "Tanyakan benjolan di leher, ketiak, lipat paha",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "hm-transfusi",
+  "grup": "Hematologi",
+  "label": "Riwayat transfusi",
+  "aksi": "Tanyakan riwayat transfusi",
+  "jawab": "Belum pernah, Dok."
+ },
+ {
+  "id": "en-haus",
+  "grup": "Endokrin",
+  "label": "Sering haus",
+  "aksi": "Tanyakan sering haus",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "en-poliuri",
+  "grup": "Endokrin",
+  "label": "Sering kencing",
+  "aksi": "Tanyakan banyak kencing",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "en-lapar",
+  "grup": "Endokrin",
+  "label": "Sering lapar",
+  "aksi": "Tanyakan cepat lapar",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "en-panas",
+  "grup": "Endokrin",
+  "label": "Tidak tahan panas",
+  "aksi": "Tanyakan tidak tahan panas atau dingin",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "en-leher",
+  "grup": "Endokrin",
+  "label": "Benjolan leher",
+  "aksi": "Tanyakan benjolan di leher depan",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "en-luka",
+  "grup": "Endokrin",
+  "label": "Luka sulit sembuh",
+  "aksi": "Tanyakan luka lama sembuh",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "en-hipo",
+  "grup": "Endokrin",
+  "label": "Gejala hipoglikemia",
+  "aksi": "Tanyakan keringat dingin, gemetar, lapar mendadak",
+  "jawab": "Tidak pernah, Dok."
+ },
+ {
+  "id": "kl-ruam",
+  "grup": "Kulit",
+  "label": "Ruam",
+  "aksi": "Tanyakan ruam atau bercak",
+  "jawab": "Tidak ada ruam, Dok."
+ },
+ {
+  "id": "kl-gatal",
+  "grup": "Kulit",
+  "label": "Gatal",
+  "aksi": "Tanyakan gatal",
+  "jawab": "Tidak gatal, Dok."
+ },
+ {
+  "id": "kl-luka",
+  "grup": "Kulit",
+  "label": "Luka",
+  "aksi": "Tanyakan luka di kulit",
+  "jawab": "Tidak ada luka, Dok."
+ },
+ {
+  "id": "kl-rambut",
+  "grup": "Kulit",
+  "label": "Rambut rontok",
+  "aksi": "Tanyakan rambut rontok",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "kl-kuku",
+  "grup": "Kulit",
+  "label": "Kelainan kuku",
+  "aksi": "Tanyakan perubahan kuku",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "kl-bercak",
+  "grup": "Kulit",
+  "label": "Bercak mati rasa",
+  "aksi": "Tanyakan bercak kulit yang mati rasa",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "ms-sendi",
+  "grup": "Muskuloskeletal",
+  "label": "Nyeri sendi",
+  "aksi": "Tanyakan nyeri sendi dan sendi mana",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "ms-bengkak",
+  "grup": "Muskuloskeletal",
+  "label": "Sendi bengkak",
+  "aksi": "Tanyakan sendi bengkak atau merah",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "ms-kaku",
+  "grup": "Muskuloskeletal",
+  "label": "Kaku pagi",
+  "aksi": "Tanyakan kaku sendi pagi hari dan lamanya",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "ms-punggung",
+  "grup": "Muskuloskeletal",
+  "label": "Nyeri punggung",
+  "aksi": "Tanyakan nyeri punggung atau pinggang bawah",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "ms-otot",
+  "grup": "Muskuloskeletal",
+  "label": "Nyeri otot",
+  "aksi": "Tanyakan nyeri otot",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "ms-trauma",
+  "grup": "Muskuloskeletal",
+  "label": "Riwayat trauma",
+  "aksi": "Tanyakan jatuh atau cedera",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "ms-gerak",
+  "grup": "Muskuloskeletal",
+  "label": "Keterbatasan gerak",
+  "aksi": "Tanyakan sulit menggerakkan anggota gerak",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "ai-gatal",
+  "grup": "Alergi/imun",
+  "label": "Biduran",
+  "aksi": "Tanyakan biduran atau bentol gatal",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "ai-bengkak",
+  "grup": "Alergi/imun",
+  "label": "Bengkak bibir/mata",
+  "aksi": "Tanyakan bengkak bibir, kelopak mata",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "ai-atopi",
+  "grup": "Alergi/imun",
+  "label": "Atopi",
+  "aksi": "Tanyakan asma, eksim, rinitis alergi",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "ai-pemicu",
+  "grup": "Alergi/imun",
+  "label": "Pemicu alergi",
+  "aksi": "Tanyakan pemicu (makanan, debu, obat, sengatan)",
+  "jawab": "Tidak tahu ada pemicu, Dok."
+ },
+ {
+  "id": "ai-infeksi",
+  "grup": "Alergi/imun",
+  "label": "Infeksi berulang",
+  "aksi": "Tanyakan sering sakit atau infeksi berulang",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "ai-hiv",
+  "grup": "Alergi/imun",
+  "label": "Faktor risiko HIV",
+  "aksi": "Tanyakan perilaku berisiko, jarum suntik, transfusi",
+  "jawab": {
+   "dewasa": "Tidak ada, Dok.",
+   "anak": "Tidak ada, Dok.",
+   "bayi": "Ibunya sehat, tidak ada risiko, Dok."
+  }
+ },
+ {
+  "id": "ps-mood",
+  "grup": "Psikiatri",
+  "label": "Suasana hati",
+  "aksi": "Tanyakan sedih atau kehilangan minat",
+  "jawab": "Biasa saja, Dok."
+ },
+ {
+  "id": "ps-cemas",
+  "grup": "Psikiatri",
+  "label": "Cemas",
+  "aksi": "Tanyakan cemas atau khawatir berlebihan",
+  "jawab": "Agak khawatir dengan sakitnya saja, Dok."
+ },
+ {
+  "id": "ps-tidur",
+  "grup": "Psikiatri",
+  "label": "Sulit tidur",
+  "aksi": "Tanyakan sulit tidur atau terbangun dini",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "ps-halusinasi",
+  "grup": "Psikiatri",
+  "label": "Halusinasi",
+  "aksi": "Tanyakan mendengar suara atau melihat hal yang orang lain tidak lihat",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "ps-bunuhdiri",
+  "grup": "Psikiatri",
+  "label": "Ide bunuh diri",
+  "aksi": "Tanyakan pikiran menyakiti diri",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "ps-stres",
+  "grup": "Psikiatri",
+  "label": "Stresor",
+  "aksi": "Tanyakan masalah keluarga, pekerjaan, sekolah",
+  "jawab": "Tidak ada masalah besar, Dok."
+ },
+ {
+  "id": "og-haid",
+  "grup": "Obstetri-ginekologi",
+  "label": "Riwayat haid",
+  "aksi": "Tanyakan menarche, siklus, HPHT",
+  "jawab": {
+   "dewasa": "Haid teratur tiap bulan, Dok.",
+   "anak": "Belum relevan.",
+   "bayi": "Belum relevan."
+  }
+ },
+ {
+  "id": "og-menopause",
+  "grup": "Obstetri-ginekologi",
+  "label": "Menopause",
+  "aksi": "Tanyakan sudah menopause",
+  "jawab": {
+   "dewasa": "Belum, Dok.",
+   "anak": "Belum relevan.",
+   "bayi": "Belum relevan."
+  }
+ },
+ {
+  "id": "og-hamil",
+  "grup": "Obstetri-ginekologi",
+  "label": "Kemungkinan hamil",
+  "aksi": "Tanyakan kemungkinan hamil, telat haid",
+  "jawab": {
+   "dewasa": "Tidak sedang hamil, Dok.",
+   "anak": "Belum relevan.",
+   "bayi": "Belum relevan."
+  }
+ },
+ {
+  "id": "og-paritas",
+  "grup": "Obstetri-ginekologi",
+  "label": "Paritas",
+  "aksi": "Tanyakan jumlah kehamilan, persalinan, keguguran",
+  "jawab": {
+   "dewasa": "Anak dua, lahir normal, Dok.",
+   "anak": "Belum relevan.",
+   "bayi": "Belum relevan."
+  }
+ },
+ {
+  "id": "og-bblahir",
+  "grup": "Obstetri-ginekologi",
+  "label": "BB bayi dilahirkan",
+  "aksi": "Tanyakan berat bayi yang pernah dilahirkan",
+  "jawab": {
+   "dewasa": "Berat anak-anak saya sekitar 3 kilo, Dok.",
+   "anak": "Belum relevan.",
+   "bayi": "Belum relevan."
+  }
+ },
+ {
+  "id": "og-kb",
+  "grup": "Obstetri-ginekologi",
+  "label": "Kontrasepsi",
+  "aksi": "Tanyakan kontrasepsi",
+  "jawab": {
+   "dewasa": "Pakai KB suntik, Dok.",
+   "anak": "Belum relevan.",
+   "bayi": "Belum relevan."
+  }
+ },
+ {
+  "id": "og-perdarahan",
+  "grup": "Obstetri-ginekologi",
+  "label": "Perdarahan vagina",
+  "aksi": "Tanyakan perdarahan di luar haid",
+  "jawab": {
+   "dewasa": "Tidak, Dok.",
+   "anak": "Belum relevan.",
+   "bayi": "Belum relevan."
+  }
+ },
+ {
+  "id": "og-anc",
+  "grup": "Obstetri-ginekologi",
+  "label": "Antenatal",
+  "aksi": "Tanyakan pemeriksaan kehamilan (ANC)",
+  "jawab": {
+   "dewasa": "Tidak sedang hamil, Dok.",
+   "anak": "Belum relevan.",
+   "bayi": "Ibu rutin periksa ke bidan waktu hamil, Dok."
+  }
+ },
+ {
+  "id": "og-gerakjanin",
+  "grup": "Obstetri-ginekologi",
+  "label": "Gerak janin",
+  "aksi": "Tanyakan gerak janin",
+  "jawab": {
+   "dewasa": "Tidak sedang hamil, Dok.",
+   "anak": "Belum relevan.",
+   "bayi": "Belum relevan."
+  }
+ },
+ {
+  "id": "og-kelahiran",
+  "grup": "Obstetri-ginekologi",
+  "label": "Riwayat kelahiran",
+  "aksi": "Tanyakan riwayat kelahiran (cukup bulan, cara, BBL)",
+  "jawab": {
+   "dewasa": "Lahir normal cukup bulan, Dok.",
+   "anak": "Lahir normal cukup bulan, berat 3 kilo, langsung menangis, Dok.",
+   "bayi": "Lahir normal cukup bulan, berat 3 kilo, langsung menangis, Dok."
+  }
+ },
+ {
+  "id": "tk-motorik",
+  "grup": "Tumbuh-kembang",
+  "label": "Motorik",
+  "aksi": "Tanyakan perkembangan motorik",
+  "jawab": {
+   "dewasa": "Tidak relevan untuk dewasa.",
+   "anak": "Sesuai teman sebayanya, Dok.",
+   "bayi": "Sudah bisa sesuai umurnya, Dok."
+  }
+ },
+ {
+  "id": "tk-bicara",
+  "grup": "Tumbuh-kembang",
+  "label": "Bicara",
+  "aksi": "Tanyakan perkembangan bicara dan bahasa",
+  "jawab": {
+   "dewasa": "Tidak relevan untuk dewasa.",
+   "anak": "Bicara lancar sesuai umur, Dok.",
+   "bayi": "Sudah mengoceh sesuai umurnya, Dok."
+  }
+ },
+ {
+  "id": "tk-sosial",
+  "grup": "Tumbuh-kembang",
+  "label": "Sosial",
+  "aksi": "Tanyakan interaksi sosial",
+  "jawab": {
+   "dewasa": "Tidak relevan untuk dewasa.",
+   "anak": "Main dengan teman biasa, Dok.",
+   "bayi": "Sudah senyum dan menatap, Dok."
+  }
+ },
+ {
+  "id": "tk-kms",
+  "grup": "Tumbuh-kembang",
+  "label": "Kurva BB (KMS)",
+  "aksi": "Tanyakan grafik BB di buku KIA/KMS",
+  "jawab": {
+   "dewasa": "Tidak relevan untuk dewasa.",
+   "anak": "Garis di buku KIA naik terus, Dok.",
+   "bayi": "Garis di buku KIA naik terus, Dok."
+  }
+ },
+ {
+  "id": "tk-asi",
+  "grup": "Tumbuh-kembang",
+  "label": "ASI/makan",
+  "aksi": "Tanyakan riwayat ASI dan MPASI",
+  "jawab": {
+   "dewasa": "Tidak relevan untuk dewasa.",
+   "anak": "ASI eksklusif 6 bulan, sekarang makan menu keluarga, Dok.",
+   "bayi": "ASI saja, kuat menyusu, Dok."
+  }
+ },
+ {
+  "id": "tk-sekolah",
+  "grup": "Tumbuh-kembang",
+  "label": "Prestasi sekolah",
+  "aksi": "Tanyakan prestasi sekolah",
+  "jawab": {
+   "dewasa": "Tidak relevan untuk dewasa.",
+   "anak": "Di sekolah biasa saja, naik kelas terus, Dok.",
+   "bayi": "Belum sekolah."
+  }
+ },
+ {
+  "id": "rpd-ht",
+  "grup": "Riwayat penyakit dahulu",
+  "label": "Hipertensi",
+  "aksi": "Tanyakan riwayat darah tinggi",
+  "jawab": {
+   "dewasa": "Tidak pernah dibilang darah tinggi, Dok.",
+   "anak": "Tidak pernah, Dok.",
+   "bayi": "Tidak pernah, Dok."
+  }
+ },
+ {
+  "id": "rpd-dm",
+  "grup": "Riwayat penyakit dahulu",
+  "label": "Diabetes",
+  "aksi": "Tanyakan riwayat kencing manis",
+  "jawab": {
+   "dewasa": "Tidak pernah, Dok. Gula belum pernah dicek.",
+   "anak": "Tidak pernah, Dok.",
+   "bayi": "Tidak pernah, Dok."
+  }
+ },
+ {
+  "id": "rpd-jantung",
+  "grup": "Riwayat penyakit dahulu",
+  "label": "Penyakit jantung",
+  "aksi": "Tanyakan riwayat sakit jantung",
+  "jawab": "Tidak pernah, Dok."
+ },
+ {
+  "id": "rpd-stroke",
+  "grup": "Riwayat penyakit dahulu",
+  "label": "Stroke",
+  "aksi": "Tanyakan riwayat stroke",
+  "jawab": "Tidak pernah, Dok."
+ },
+ {
+  "id": "rpd-asma",
+  "grup": "Riwayat penyakit dahulu",
+  "label": "Asma",
+  "aksi": "Tanyakan riwayat asma",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "rpd-tb",
+  "grup": "Riwayat penyakit dahulu",
+  "label": "TB",
+  "aksi": "Tanyakan riwayat TB atau minum obat 6 bulan",
+  "jawab": "Tidak pernah, Dok."
+ },
+ {
+  "id": "rpd-ginjal",
+  "grup": "Riwayat penyakit dahulu",
+  "label": "Penyakit ginjal",
+  "aksi": "Tanyakan riwayat sakit ginjal",
+  "jawab": "Tidak pernah, Dok."
+ },
+ {
+  "id": "rpd-hati",
+  "grup": "Riwayat penyakit dahulu",
+  "label": "Penyakit hati",
+  "aksi": "Tanyakan riwayat sakit kuning atau hati",
+  "jawab": "Tidak pernah, Dok."
+ },
+ {
+  "id": "rpd-kolesterol",
+  "grup": "Riwayat penyakit dahulu",
+  "label": "Kolesterol",
+  "aksi": "Tanyakan riwayat kolesterol tinggi",
+  "jawab": {
+   "dewasa": "Belum pernah dicek, Dok.",
+   "anak": "Tidak pernah, Dok.",
+   "bayi": "Tidak pernah, Dok."
+  }
+ },
+ {
+  "id": "rpd-operasi",
+  "grup": "Riwayat penyakit dahulu",
+  "label": "Operasi",
+  "aksi": "Tanyakan riwayat operasi",
+  "jawab": "Belum pernah dioperasi, Dok."
+ },
+ {
+  "id": "rpd-rawat",
+  "grup": "Riwayat penyakit dahulu",
+  "label": "Rawat inap",
+  "aksi": "Tanyakan riwayat dirawat di RS",
+  "jawab": "Belum pernah dirawat, Dok."
+ },
+ {
+  "id": "rpd-kejang",
+  "grup": "Riwayat penyakit dahulu",
+  "label": "Kejang demam",
+  "aksi": "Tanyakan riwayat kejang, termasuk kejang demam",
+  "jawab": "Tidak pernah, Dok."
+ },
+ {
+  "id": "rpk-dm",
+  "grup": "Riwayat penyakit keluarga",
+  "label": "Diabetes keluarga",
+  "aksi": "Tanyakan keluarga dengan kencing manis",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "rpk-ht",
+  "grup": "Riwayat penyakit keluarga",
+  "label": "Hipertensi keluarga",
+  "aksi": "Tanyakan keluarga dengan darah tinggi",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "rpk-jantung",
+  "grup": "Riwayat penyakit keluarga",
+  "label": "Jantung keluarga",
+  "aksi": "Tanyakan keluarga dengan sakit jantung atau meninggal mendadak",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "rpk-kanker",
+  "grup": "Riwayat penyakit keluarga",
+  "label": "Kanker keluarga",
+  "aksi": "Tanyakan keluarga dengan kanker",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "rpk-atopi",
+  "grup": "Riwayat penyakit keluarga",
+  "label": "Alergi keluarga",
+  "aksi": "Tanyakan keluarga dengan asma atau alergi",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "rpk-serupa",
+  "grup": "Riwayat penyakit keluarga",
+  "label": "Keluhan serupa",
+  "aksi": "Tanyakan keluarga atau tetangga dengan keluhan serupa",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "rpk-tb",
+  "grup": "Riwayat penyakit keluarga",
+  "label": "TB keluarga",
+  "aksi": "Tanyakan keluarga serumah yang batuk lama",
+  "jawab": "Tidak ada, Dok."
+ },
+ {
+  "id": "so-pekerjaan",
+  "grup": "Sosial-ekonomi",
+  "label": "Pekerjaan",
+  "aksi": "Tanyakan pekerjaan",
+  "jawab": {
+   "dewasa": "Karyawan swasta, Dok.",
+   "anak": "Masih sekolah, Dok.",
+   "bayi": "Di rumah dengan ibunya, Dok."
+  }
+ },
+ {
+  "id": "so-tinggal",
+  "grup": "Sosial-ekonomi",
+  "label": "Tinggal dengan",
+  "aksi": "Tanyakan tinggal dengan siapa dan kondisi rumah",
+  "jawab": {
+   "dewasa": "Tinggal dengan keluarga, rumah permanen, Dok.",
+   "anak": "Tinggal dengan orang tua, Dok.",
+   "bayi": "Tinggal dengan orang tua, Dok."
+  }
+ },
+ {
+  "id": "so-biaya",
+  "grup": "Sosial-ekonomi",
+  "label": "Pembiayaan",
+  "aksi": "Tanyakan pembiayaan (BPJS)",
+  "jawab": "Pakai BPJS, Dok."
+ },
+ {
+  "id": "so-lingkungan",
+  "grup": "Sosial-ekonomi",
+  "label": "Lingkungan",
+  "aksi": "Tanyakan sanitasi, air minum, lingkungan",
+  "jawab": "Air PAM, lingkungan bersih, Dok."
+ },
+ {
+  "id": "so-pendidikan",
+  "grup": "Sosial-ekonomi",
+  "label": "Pendidikan",
+  "aksi": "Tanyakan pendidikan terakhir",
+  "jawab": {
+   "dewasa": "SMA, Dok.",
+   "anak": "Masih sekolah, Dok.",
+   "bayi": "Belum sekolah."
+  }
+ },
+ {
+  "id": "so-perjalanan",
+  "grup": "Sosial-ekonomi",
+  "label": "Perjalanan",
+  "aksi": "Tanyakan bepergian ke daerah endemis",
+  "jawab": "Tidak bepergian, Dok."
+ },
+ {
+  "id": "kb-rokok",
+  "grup": "Kebiasaan",
+  "label": "Merokok",
+  "aksi": "Tanyakan merokok (batang/hari, lama)",
+  "jawab": {
+   "dewasa": "Tidak merokok, Dok.",
+   "anak": "Tidak, Dok. Di rumah juga tidak ada yang merokok.",
+   "bayi": "Tidak, Dok. Di rumah juga tidak ada yang merokok."
+  }
+ },
+ {
+  "id": "kb-alkohol",
+  "grup": "Kebiasaan",
+  "label": "Alkohol",
+  "aksi": "Tanyakan minum alkohol",
+  "jawab": {
+   "dewasa": "Tidak, Dok.",
+   "anak": "Tidak, Dok.",
+   "bayi": "Tidak, Dok."
+  }
+ },
+ {
+  "id": "kb-olahraga",
+  "grup": "Kebiasaan",
+  "label": "Olahraga",
+  "aksi": "Tanyakan aktivitas fisik dan olahraga",
+  "jawab": {
+   "dewasa": "Jalan pagi kadang-kadang, Dok.",
+   "anak": "Main di luar tiap hari, Dok.",
+   "bayi": "Tidak relevan."
+  }
+ },
+ {
+  "id": "kb-makan",
+  "grup": "Kebiasaan",
+  "label": "Pola makan",
+  "aksi": "Tanyakan pola makan",
+  "jawab": {
+   "dewasa": "Makan tiga kali sehari, biasa, Dok.",
+   "anak": "Makan tiga kali sehari, Dok.",
+   "bayi": "ASI, Dok."
+  }
+ },
+ {
+  "id": "kb-narkoba",
+  "grup": "Kebiasaan",
+  "label": "NAPZA",
+  "aksi": "Tanyakan penggunaan NAPZA",
+  "jawab": {
+   "dewasa": "Tidak, Dok.",
+   "anak": "Tidak, Dok.",
+   "bayi": "Tidak relevan."
+  }
+ },
+ {
+  "id": "kb-seks",
+  "grup": "Kebiasaan",
+  "label": "Perilaku seksual",
+  "aksi": "Tanyakan perilaku seksual berisiko",
+  "jawab": {
+   "dewasa": "Tidak ada, Dok.",
+   "anak": "Tidak relevan.",
+   "bayi": "Tidak relevan."
+  }
+ },
+ {
+  "id": "ob-rutin",
+  "grup": "Obat dan alergi",
+  "label": "Obat rutin",
+  "aksi": "Tanyakan obat rutin",
+  "jawab": "Tidak minum obat rutin, Dok."
+ },
+ {
+  "id": "ob-keluhan",
+  "grup": "Obat dan alergi",
+  "label": "Obat untuk keluhan ini",
+  "aksi": "Tanyakan obat yang sudah diminum untuk keluhan ini",
+  "jawab": "Belum minum obat apa-apa, Dok."
+ },
+ {
+  "id": "ob-jamu",
+  "grup": "Obat dan alergi",
+  "label": "Jamu",
+  "aksi": "Tanyakan jamu atau suplemen",
+  "jawab": "Tidak, Dok."
+ },
+ {
+  "id": "ob-alergi",
+  "grup": "Obat dan alergi",
+  "label": "Alergi obat",
+  "aksi": "Tanyakan alergi obat atau makanan",
+  "jawab": "Tidak ada alergi, Dok."
+ },
+ {
+  "id": "ob-kepatuhan",
+  "grup": "Obat dan alergi",
+  "label": "Kepatuhan",
+  "aksi": "Tanyakan kepatuhan minum obat",
+  "jawab": "Tidak ada obat rutin, Dok."
+ },
+ {
+  "id": "ob-pde5",
+  "grup": "Obat dan alergi",
+  "label": "Obat kuat",
+  "aksi": "Tanyakan obat kuat (sildenafil/tadalafil)",
+  "jawab": {
+   "dewasa": "Tidak, Dok.",
+   "anak": "Tidak relevan.",
+   "bayi": "Tidak relevan."
+  }
+ },
+ {
+  "id": "im-dasar",
+  "grup": "Imunisasi",
+  "label": "Imunisasi dasar",
+  "aksi": "Tanyakan imunisasi dasar",
+  "jawab": {
+   "dewasa": "Seingat saya lengkap waktu kecil, Dok.",
+   "anak": "Lengkap sesuai buku KIA, Dok.",
+   "bayi": "Sesuai jadwal di buku KIA, Dok."
+  }
+ },
+ {
+  "id": "im-lanjutan",
+  "grup": "Imunisasi",
+  "label": "Imunisasi lanjutan",
+  "aksi": "Tanyakan imunisasi lanjutan dan dewasa",
+  "jawab": {
+   "dewasa": "Belum pernah imunisasi dewasa, Dok.",
+   "anak": "Ikut imunisasi di sekolah, Dok.",
+   "bayi": "Belum waktunya, Dok."
+  }
+ },
+ {
+  "id": "im-tt",
+  "grup": "Imunisasi",
+  "label": "Imunisasi TT",
+  "aksi": "Tanyakan imunisasi tetanus",
+  "jawab": {
+   "dewasa": "Lupa, Dok.",
+   "anak": "Lengkap waktu sekolah, Dok.",
+   "bayi": "Belum waktunya, Dok."
+  }
+ }
+]

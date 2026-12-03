@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sp-pd",
+  "grup": "Penyakit dalam",
+  "nama": "Penyakit dalam (umum)"
+ },
+ {
+  "id": "sp-kardio",
+  "grup": "Penyakit dalam",
+  "nama": "Jantung dan pembuluh darah"
+ },
+ {
+  "id": "sp-paru",
+  "grup": "Penyakit dalam",
+  "nama": "Pulmonologi"
+ },
+ {
+  "id": "sp-gastro",
+  "grup": "Penyakit dalam",
+  "nama": "Gastroenterohepatologi (PD)"
+ },
+ {
+  "id": "sp-endo",
+  "grup": "Penyakit dalam",
+  "nama": "Endokrin-metabolik (PD)"
+ },
+ {
+  "id": "sp-ginjal",
+  "grup": "Penyakit dalam",
+  "nama": "Ginjal-hipertensi (PD)"
+ },
+ {
+  "id": "sp-hemato",
+  "grup": "Penyakit dalam",
+  "nama": "Hematologi-onkologi medik"
+ },
+ {
+  "id": "sp-tropik",
+  "grup": "Penyakit dalam",
+  "nama": "Penyakit tropik-infeksi"
+ },
+ {
+  "id": "sp-rheum",
+  "grup": "Penyakit dalam",
+  "nama": "Reumatologi"
+ },
+ {
+  "id": "sp-bedah",
+  "grup": "Bedah",
+  "nama": "Bedah umum"
+ },
+ {
+  "id": "sp-bdigestif",
+  "grup": "Bedah",
+  "nama": "Bedah digestif"
+ },
+ {
+  "id": "sp-btkv",
+  "grup": "Bedah",
+  "nama": "Bedah toraks-kardiovaskular"
+ },
+ {
+  "id": "sp-bsaraf",
+  "grup": "Bedah",
+  "nama": "Bedah saraf"
+ },
+ {
+  "id": "sp-uro",
+  "grup": "Bedah",
+  "nama": "Urologi"
+ },
+ {
+  "id": "sp-orto",
+  "grup": "Bedah",
+  "nama": "Ortopedi dan traumatologi"
+ },
+ {
+  "id": "sp-bplastik",
+  "grup": "Bedah",
+  "nama": "Bedah plastik"
+ },
+ {
+  "id": "sp-banak",
+  "grup": "Bedah",
+  "nama": "Bedah anak"
+ },
+ {
+  "id": "sp-bonko",
+  "grup": "Bedah",
+  "nama": "Bedah onkologi"
+ },
+ {
+  "id": "sp-anak",
+  "grup": "Lainnya",
+  "nama": "Anak"
+ },
+ {
+  "id": "sp-og",
+  "grup": "Lainnya",
+  "nama": "Obstetri dan ginekologi"
+ },
+ {
+  "id": "sp-saraf",
+  "grup": "Lainnya",
+  "nama": "Neurologi"
+ },
+ {
+  "id": "sp-jiwa",
+  "grup": "Lainnya",
+  "nama": "Psikiatri"
+ },
+ {
+  "id": "sp-mata",
+  "grup": "Lainnya",
+  "nama": "Mata"
+ },
+ {
+  "id": "sp-tht",
+  "grup": "Lainnya",
+  "nama": "THT-KL"
+ },
+ {
+  "id": "sp-kulit",
+  "grup": "Lainnya",
+  "nama": "Dermatologi dan venereologi"
+ },
+ {
+  "id": "sp-anes",
+  "grup": "Lainnya",
+  "nama": "Anestesi dan terapi intensif"
+ },
+ {
+  "id": "sp-rad",
+  "grup": "Lainnya",
+  "nama": "Radiologi"
+ },
+ {
+  "id": "sp-rm",
+  "grup": "Lainnya",
+  "nama": "Rehabilitasi medik"
+ },
+ {
+  "id": "sp-gizi",
+  "grup": "Lainnya",
+  "nama": "Gizi klinik"
+ },
+ {
+  "id": "sp-gigi",
+  "grup": "Lainnya",
+  "nama": "Gigi dan mulut"
+ },
+ {
+  "id": "sp-forensik",
+  "grup": "Lainnya",
+  "nama": "Forensik"
+ }
+]

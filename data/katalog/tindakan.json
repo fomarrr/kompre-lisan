@@ -1,0 +1,4208 @@
+{
+ "stabilisasi": [
+  {
+   "id": "mon-ekg",
+   "grup": "Monitoring",
+   "nama": "Pasang monitor EKG kontinu"
+  },
+  {
+   "id": "mon-spo2",
+   "grup": "Monitoring",
+   "nama": "Pasang pulse oksimetri kontinu"
+  },
+  {
+   "id": "mon-ttv",
+   "grup": "Monitoring",
+   "nama": "Observasi TTV tiap 15 menit"
+  },
+  {
+   "id": "mon-urin",
+   "grup": "Monitoring",
+   "nama": "Pantau produksi urin per jam"
+  },
+  {
+   "id": "mon-gds",
+   "grup": "Monitoring",
+   "nama": "Pantau GDS berkala"
+  },
+  {
+   "id": "o2-nk",
+   "grup": "Oksigen dan jalan napas",
+   "nama": "Oksigen nasal kanul",
+   "rute": [
+    "inhalasi"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 L/menit",
+     "4 L/menit"
+    ],
+    "anak": [
+     "1 L/menit",
+     "2 L/menit"
+    ]
+   }
+  },
+  {
+   "id": "o2-sm",
+   "grup": "Oksigen dan jalan napas",
+   "nama": "Oksigen simple mask",
+   "rute": [
+    "inhalasi"
+   ],
+   "dosis": {
+    "dewasa": [
+     "6 L/menit",
+     "8 L/menit",
+     "10 L/menit"
+    ],
+    "anak": [
+     "6 L/menit"
+    ]
+   }
+  },
+  {
+   "id": "o2-nrm",
+   "grup": "Oksigen dan jalan napas",
+   "nama": "Oksigen NRM",
+   "rute": [
+    "inhalasi"
+   ],
+   "dosis": {
+    "dewasa": [
+     "10 L/menit",
+     "15 L/menit"
+    ],
+    "anak": [
+     "10 L/menit"
+    ]
+   }
+  },
+  {
+   "id": "o2-bvm",
+   "grup": "Oksigen dan jalan napas",
+   "nama": "Ventilasi bag-valve-mask",
+   "rute": [
+    "inhalasi"
+   ],
+   "dosis": {
+    "dewasa": [
+     "10–12 x/menit dengan O2 15 L/menit"
+    ],
+    "anak": [
+     "20–30 x/menit dengan O2 15 L/menit"
+    ]
+   }
+  },
+  {
+   "id": "jn-manuver",
+   "grup": "Oksigen dan jalan napas",
+   "nama": "Head tilt–chin lift / jaw thrust"
+  },
+  {
+   "id": "jn-suction",
+   "grup": "Oksigen dan jalan napas",
+   "nama": "Suction jalan napas"
+  },
+  {
+   "id": "jn-opa",
+   "grup": "Oksigen dan jalan napas",
+   "nama": "Pasang OPA"
+  },
+  {
+   "id": "jn-npa",
+   "grup": "Oksigen dan jalan napas",
+   "nama": "Pasang NPA"
+  },
+  {
+   "id": "jn-siap",
+   "grup": "Oksigen dan jalan napas",
+   "nama": "Siapkan alat intubasi dan antidot"
+  },
+  {
+   "id": "jn-intubasi",
+   "grup": "Oksigen dan jalan napas",
+   "nama": "Intubasi endotrakeal"
+  },
+  {
+   "id": "jn-lma",
+   "grup": "Oksigen dan jalan napas",
+   "nama": "Pasang LMA"
+  },
+  {
+   "id": "jn-krikotiroid",
+   "grup": "Oksigen dan jalan napas",
+   "nama": "Krikotiroidotomi"
+  },
+  {
+   "id": "jn-servikal",
+   "grup": "Oksigen dan jalan napas",
+   "nama": "Imobilisasi servikal (neck collar)"
+  },
+  {
+   "id": "iv-perifer",
+   "grup": "Akses vaskular",
+   "nama": "Pasang IV line perifer (kateter besar)"
+  },
+  {
+   "id": "iv-kedua",
+   "grup": "Akses vaskular",
+   "nama": "Pasang IV line kedua"
+  },
+  {
+   "id": "iv-io",
+   "grup": "Akses vaskular",
+   "nama": "Akses intraoseus"
+  },
+  {
+   "id": "iv-cvc",
+   "grup": "Akses vaskular",
+   "nama": "Pasang kateter vena sentral"
+  },
+  {
+   "id": "cr-nacl",
+   "grup": "Cairan dan darah",
+   "nama": "NaCl 0,9%",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "500 mL bolus",
+     "1.000 mL diguyur",
+     "rumatan 20 tpm",
+     "1.500 mL/24 jam"
+    ],
+    "anak": [
+     "20 mL/kg bolus",
+     "10 mL/kg bolus",
+     "rumatan sesuai Holliday-Segar"
+    ]
+   }
+  },
+  {
+   "id": "cr-rl",
+   "grup": "Cairan dan darah",
+   "nama": "Ringer laktat",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "500 mL bolus",
+     "1.000 mL diguyur",
+     "rumatan 20 tpm"
+    ],
+    "anak": [
+     "20 mL/kg bolus",
+     "30 mL/kg dalam 1 jam lalu 70 mL/kg dalam 5 jam (rencana C)",
+     "rumatan sesuai Holliday-Segar"
+    ]
+   }
+  },
+  {
+   "id": "cr-d5",
+   "grup": "Cairan dan darah",
+   "nama": "Dekstrosa 5%",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "rumatan 20 tpm",
+     "500 mL/8 jam"
+    ],
+    "anak": [
+     "rumatan sesuai Holliday-Segar"
+    ]
+   }
+  },
+  {
+   "id": "cr-d10",
+   "grup": "Cairan dan darah",
+   "nama": "Dekstrosa 10%",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 kolf/6 jam",
+     "500 mL/8 jam"
+    ],
+    "anak": [
+     "2 mL/kg bolus",
+     "rumatan"
+    ]
+   }
+  },
+  {
+   "id": "cr-d5ns",
+   "grup": "Cairan dan darah",
+   "nama": "D5 ½NS / D5 ¼NS",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "rumatan 20 tpm"
+    ],
+    "anak": [
+     "rumatan sesuai Holliday-Segar"
+    ]
+   }
+  },
+  {
+   "id": "cr-koloid",
+   "grup": "Cairan dan darah",
+   "nama": "Koloid (gelatin)",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "500 mL bolus"
+    ],
+    "anak": [
+     "10 mL/kg bolus"
+    ]
+   }
+  },
+  {
+   "id": "cr-prc",
+   "grup": "Cairan dan darah",
+   "nama": "Transfusi PRC",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 kantong",
+     "2 kantong"
+    ],
+    "anak": [
+     "10 mL/kg",
+     "15 mL/kg"
+    ]
+   }
+  },
+  {
+   "id": "cr-tc",
+   "grup": "Cairan dan darah",
+   "nama": "Transfusi trombosit",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4 kantong",
+     "6 kantong"
+    ],
+    "anak": [
+     "10 mL/kg"
+    ]
+   }
+  },
+  {
+   "id": "cr-ffp",
+   "grup": "Cairan dan darah",
+   "nama": "Transfusi FFP",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 kantong",
+     "10–15 mL/kg"
+    ],
+    "anak": [
+     "10–15 mL/kg"
+    ]
+   }
+  },
+  {
+   "id": "ps-semifowler",
+   "grup": "Posisi",
+   "nama": "Posisi semi-Fowler"
+  },
+  {
+   "id": "ps-recovery",
+   "grup": "Posisi",
+   "nama": "Posisi recovery"
+  },
+  {
+   "id": "ps-tungkai",
+   "grup": "Posisi",
+   "nama": "Posisi syok (tungkai diangkat)"
+  },
+  {
+   "id": "ps-miringkiri",
+   "grup": "Posisi",
+   "nama": "Posisi miring kiri"
+  },
+  {
+   "id": "ps-logroll",
+   "grup": "Posisi",
+   "nama": "Log roll dan alas keras"
+  },
+  {
+   "id": "kt-urin",
+   "grup": "Kateter dan selang",
+   "nama": "Pasang kateter urin"
+  },
+  {
+   "id": "kt-ngt",
+   "grup": "Kateter dan selang",
+   "nama": "Pasang NGT"
+  },
+  {
+   "id": "kt-dekompresi",
+   "grup": "Kateter dan selang",
+   "nama": "NGT untuk dekompresi lambung"
+  },
+  {
+   "id": "rs-rjp",
+   "grup": "Resusitasi",
+   "nama": "RJP (kompresi dada)"
+  },
+  {
+   "id": "rs-defib",
+   "grup": "Resusitasi",
+   "nama": "Defibrilasi",
+   "rute": [
+    "| 200 J bifasik; 360 J monofasik"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 J/kg",
+     "4 J/kg"
+    ]
+   }
+  },
+  {
+   "id": "rs-kardioversi",
+   "grup": "Resusitasi",
+   "nama": "Kardioversi tersinkronisasi",
+   "rute": [
+    "| 50–100 J bifasik; 120–200 J bifasik"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,5–1 J/kg"
+    ]
+   }
+  },
+  {
+   "id": "rs-pacu",
+   "grup": "Resusitasi",
+   "nama": "Pacu jantung transkutan"
+  },
+  {
+   "id": "rs-needle",
+   "grup": "Resusitasi",
+   "nama": "Dekompresi jarum (needle thoracocentesis)"
+  },
+  {
+   "id": "rs-hentiperdarahan",
+   "grup": "Resusitasi",
+   "nama": "Balut tekan / hentikan perdarahan"
+  }
+ ],
+ "obat": [
+  {
+   "id": "parasetamol",
+   "golongan": "Analgetik dan antipiretik",
+   "nama": "Parasetamol",
+   "rute": [
+    "PO",
+    "IV",
+    "rektal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 500 mg",
+     "4 x 1.000 mg",
+     "1 g IV drip 15 menit"
+    ],
+    "anak": [
+     "10–15 mg/kg/kali tiap 4–6 jam",
+     "7,5 mg/kg/kali IV"
+    ]
+   }
+  },
+  {
+   "id": "ibuprofen",
+   "golongan": "Analgetik dan antipiretik",
+   "nama": "Ibuprofen",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 400 mg",
+     "3 x 800 mg"
+    ],
+    "anak": [
+     "5–10 mg/kg/kali tiap 6–8 jam"
+    ]
+   }
+  },
+  {
+   "id": "mefenamat",
+   "golongan": "Analgetik dan antipiretik",
+   "nama": "Asam mefenamat",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 500 mg",
+     "500 mg dosis tunggal"
+    ]
+   }
+  },
+  {
+   "id": "diklofenak",
+   "golongan": "Analgetik dan antipiretik",
+   "nama": "Natrium diklofenak",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 50 mg",
+     "3 x 50 mg"
+    ]
+   }
+  },
+  {
+   "id": "ketorolak",
+   "golongan": "Analgetik dan antipiretik",
+   "nama": "Ketorolak",
+   "rute": [
+    "IV",
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "30 mg IV",
+     "3 x 30 mg IV",
+     "10 mg PO"
+    ]
+   }
+  },
+  {
+   "id": "metamizol",
+   "golongan": "Analgetik dan antipiretik",
+   "nama": "Metamizol",
+   "rute": [
+    "IV",
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 g IV",
+     "3 x 500 mg PO"
+    ]
+   }
+  },
+  {
+   "id": "meloksikam",
+   "golongan": "Analgetik dan antipiretik",
+   "nama": "Meloksikam",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 7,5 mg",
+     "1 x 15 mg"
+    ]
+   }
+  },
+  {
+   "id": "celecoxib",
+   "golongan": "Analgetik dan antipiretik",
+   "nama": "Celecoxib",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1–2 x 100 mg",
+     "1 x 200 mg"
+    ]
+   }
+  },
+  {
+   "id": "tramadol",
+   "golongan": "Analgetik dan antipiretik",
+   "nama": "Tramadol",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "50 mg PO",
+     "100 mg IV",
+     "3 x 50 mg"
+    ]
+   }
+  },
+  {
+   "id": "kodein",
+   "golongan": "Analgetik dan antipiretik",
+   "nama": "Kodein",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 10 mg",
+     "3 x 20 mg"
+    ]
+   }
+  },
+  {
+   "id": "morfin",
+   "golongan": "Analgetik dan antipiretik",
+   "nama": "Morfin",
+   "rute": [
+    "IV",
+    "SC"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 mg dalam 10–30 menit",
+     "1–5 mg IV",
+     "10 mg bolus IV cepat"
+    ],
+    "anak": [
+     "0,05–0,1 mg/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "petidin",
+   "golongan": "Analgetik dan antipiretik",
+   "nama": "Petidin",
+   "rute": [
+    "IM",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "50 mg IM",
+     "25 mg IV"
+    ]
+   }
+  },
+  {
+   "id": "fentanil",
+   "golongan": "Analgetik dan antipiretik",
+   "nama": "Fentanil",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 mcg/kg IV",
+     "50–100 mcg IV"
+    ],
+    "anak": [
+     "1 mcg/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "amoksisilin",
+   "golongan": "Antibiotik",
+   "nama": "Amoksisilin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 500 mg",
+     "3 x 1 g",
+     "2 x 875 mg"
+    ],
+    "anak": [
+     "25–50 mg/kg/hari dibagi 3",
+     "80–90 mg/kg/hari dibagi 2"
+    ]
+   }
+  },
+  {
+   "id": "amoksiklav",
+   "golongan": "Antibiotik",
+   "nama": "Amoksisilin-klavulanat",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 625 mg",
+     "2 x 1 g",
+     "3 x 1,2 g IV"
+    ],
+    "anak": [
+     "25–45 mg/kg/hari dibagi 2"
+    ]
+   }
+  },
+  {
+   "id": "ampisilin",
+   "golongan": "Antibiotik",
+   "nama": "Ampisilin",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4 x 1 g IV",
+     "4 x 2 g IV"
+    ],
+    "anak": [
+     "50 mg/kg/kali tiap 6 jam",
+     "100 mg/kg/kali tiap 6 jam (meningitis)"
+    ]
+   }
+  },
+  {
+   "id": "ampisulbaktam",
+   "golongan": "Antibiotik",
+   "nama": "Ampisilin-sulbaktam",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 1,5 g IV",
+     "4 x 3 g IV"
+    ],
+    "anak": [
+     "50 mg/kg/kali tiap 6 jam"
+    ]
+   }
+  },
+  {
+   "id": "sefadroksil",
+   "golongan": "Antibiotik",
+   "nama": "Sefadroksil",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 500 mg",
+     "1 x 1 g"
+    ],
+    "anak": [
+     "30 mg/kg/hari dibagi 2"
+    ]
+   }
+  },
+  {
+   "id": "sefiksim",
+   "golongan": "Antibiotik",
+   "nama": "Sefiksim",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 200 mg",
+     "1 x 400 mg"
+    ],
+    "anak": [
+     "8 mg/kg/hari dibagi 2"
+    ]
+   }
+  },
+  {
+   "id": "seftriakson",
+   "golongan": "Antibiotik",
+   "nama": "Seftriakson",
+   "rute": [
+    "IV",
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 2 g IV",
+     "2 x 1 g IV",
+     "250 mg IM dosis tunggal"
+    ],
+    "anak": [
+     "50–80 mg/kg/hari",
+     "100 mg/kg/hari (meningitis)"
+    ]
+   }
+  },
+  {
+   "id": "sefotaksim",
+   "golongan": "Antibiotik",
+   "nama": "Sefotaksim",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 1 g IV",
+     "3 x 2 g IV"
+    ],
+    "anak": [
+     "50 mg/kg/kali tiap 8 jam"
+    ]
+   }
+  },
+  {
+   "id": "seftazidim",
+   "golongan": "Antibiotik",
+   "nama": "Seftazidim",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 1 g IV",
+     "3 x 2 g IV"
+    ],
+    "anak": [
+     "50 mg/kg/kali tiap 8 jam"
+    ]
+   }
+  },
+  {
+   "id": "meropenem",
+   "golongan": "Antibiotik",
+   "nama": "Meropenem",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 1 g IV",
+     "3 x 2 g IV"
+    ],
+    "anak": [
+     "20 mg/kg/kali tiap 8 jam",
+     "40 mg/kg/kali tiap 8 jam (meningitis)"
+    ]
+   }
+  },
+  {
+   "id": "gentamisin",
+   "golongan": "Antibiotik",
+   "nama": "Gentamisin",
+   "rute": [
+    "IV",
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "5 mg/kg/hari IV",
+     "2 x 80 mg IV"
+    ],
+    "anak": [
+     "7,5 mg/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "amikasin",
+   "golongan": "Antibiotik",
+   "nama": "Amikasin",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "15 mg/kg/hari IV"
+    ],
+    "anak": [
+     "15 mg/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "azitromisin",
+   "golongan": "Antibiotik",
+   "nama": "Azitromisin",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 500 mg 3 hari",
+     "1 g dosis tunggal",
+     "500 mg hari 1 lalu 250 mg"
+    ],
+    "anak": [
+     "10 mg/kg/hari 3 hari"
+    ]
+   }
+  },
+  {
+   "id": "eritromisin",
+   "golongan": "Antibiotik",
+   "nama": "Eritromisin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4 x 500 mg",
+     "4 x 250 mg"
+    ],
+    "anak": [
+     "30–50 mg/kg/hari dibagi 4"
+    ]
+   }
+  },
+  {
+   "id": "klaritromisin",
+   "golongan": "Antibiotik",
+   "nama": "Klaritromisin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 500 mg",
+     "2 x 250 mg"
+    ],
+    "anak": [
+     "15 mg/kg/hari dibagi 2"
+    ]
+   }
+  },
+  {
+   "id": "siprofloksasin",
+   "golongan": "Antibiotik",
+   "nama": "Siprofloksasin",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 500 mg",
+     "2 x 750 mg",
+     "2 x 400 mg IV"
+    ]
+   }
+  },
+  {
+   "id": "levofloksasin",
+   "golongan": "Antibiotik",
+   "nama": "Levofloksasin",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 500 mg",
+     "1 x 750 mg"
+    ]
+   }
+  },
+  {
+   "id": "kotrimoksazol",
+   "golongan": "Antibiotik",
+   "nama": "Kotrimoksazol",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 960 mg",
+     "2 x 480 mg"
+    ],
+    "anak": [
+     "TMP 4–6 mg/kg/kali tiap 12 jam"
+    ]
+   }
+  },
+  {
+   "id": "metronidazol",
+   "golongan": "Antibiotik",
+   "nama": "Metronidazol",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 500 mg",
+     "2 g dosis tunggal",
+     "3 x 500 mg IV"
+    ],
+    "anak": [
+     "7,5 mg/kg/kali tiap 8 jam"
+    ]
+   }
+  },
+  {
+   "id": "doksisiklin",
+   "golongan": "Antibiotik",
+   "nama": "Doksisiklin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 100 mg",
+     "1 x 100 mg"
+    ]
+   }
+  },
+  {
+   "id": "klindamisin",
+   "golongan": "Antibiotik",
+   "nama": "Klindamisin",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 300 mg",
+     "4 x 300 mg",
+     "3 x 600 mg IV"
+    ],
+    "anak": [
+     "10–13 mg/kg/kali tiap 8 jam"
+    ]
+   }
+  },
+  {
+   "id": "kloramfenikol",
+   "golongan": "Antibiotik",
+   "nama": "Kloramfenikol",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4 x 500 mg",
+     "4 x 1 g IV"
+    ],
+    "anak": [
+     "50–100 mg/kg/hari dibagi 4"
+    ]
+   }
+  },
+  {
+   "id": "tiamfenikol",
+   "golongan": "Antibiotik",
+   "nama": "Tiamfenikol",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 500 mg",
+     "4 x 500 mg"
+    ],
+    "anak": [
+     "50 mg/kg/hari dibagi 3"
+    ]
+   }
+  },
+  {
+   "id": "bpg",
+   "golongan": "Antibiotik",
+   "nama": "Benzatin penisilin G",
+   "rute": [
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2,4 juta IU IM dosis tunggal",
+     "1,2 juta IU IM tiap 4 minggu"
+    ],
+    "anak": [
+     "50.000 IU/kg IM",
+     "600.000 IU IM (< 27 kg)"
+    ]
+   }
+  },
+  {
+   "id": "prokainpen",
+   "golongan": "Antibiotik",
+   "nama": "Prokain penisilin",
+   "rute": [
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "600.000 IU IM 1 x sehari",
+     "1,2 juta IU IM"
+    ],
+    "anak": [
+     "50.000 IU/kg/hari IM"
+    ]
+   }
+  },
+  {
+   "id": "vankomisin",
+   "golongan": "Antibiotik",
+   "nama": "Vankomisin",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 1 g IV",
+     "15 mg/kg tiap 12 jam"
+    ],
+    "anak": [
+     "15 mg/kg/kali tiap 6 jam"
+    ]
+   }
+  },
+  {
+   "id": "nitrofurantoin",
+   "golongan": "Antibiotik",
+   "nama": "Nitrofurantoin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 100 mg",
+     "4 x 50 mg"
+    ]
+   }
+  },
+  {
+   "id": "fosfomisin",
+   "golongan": "Antibiotik",
+   "nama": "Fosfomisin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 g dosis tunggal"
+    ]
+   }
+  },
+  {
+   "id": "oat-kdt",
+   "golongan": "Antituberkulosis",
+   "nama": "OAT KDT kategori 1 (2RHZE/4RH)",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 tablet (BB 30–37 kg)",
+     "3 tablet (BB 38–54 kg)",
+     "4 tablet (BB 55–70 kg)",
+     "5 tablet (BB > 70 kg)"
+    ],
+    "anak": [
+     "KDT anak sesuai BB (2RHZ/4RH)"
+    ]
+   }
+  },
+  {
+   "id": "isoniazid",
+   "golongan": "Antituberkulosis",
+   "nama": "Isoniazid",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 300 mg",
+     "5 mg/kg/hari"
+    ],
+    "anak": [
+     "10 mg/kg/hari (7–15)"
+    ]
+   }
+  },
+  {
+   "id": "rifampisin",
+   "golongan": "Antituberkulosis",
+   "nama": "Rifampisin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 450 mg",
+     "1 x 600 mg"
+    ],
+    "anak": [
+     "15 mg/kg/hari (10–20)"
+    ]
+   }
+  },
+  {
+   "id": "pirazinamid",
+   "golongan": "Antituberkulosis",
+   "nama": "Pirazinamid",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "25 mg/kg/hari",
+     "1 x 1.500 mg"
+    ],
+    "anak": [
+     "35 mg/kg/hari (30–40)"
+    ]
+   }
+  },
+  {
+   "id": "etambutol",
+   "golongan": "Antituberkulosis",
+   "nama": "Etambutol",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "15 mg/kg/hari",
+     "1 x 1.000 mg"
+    ],
+    "anak": [
+     "20 mg/kg/hari (15–25)"
+    ]
+   }
+  },
+  {
+   "id": "inh-profilaksis",
+   "golongan": "Antituberkulosis",
+   "nama": "INH profilaksis (TPT)",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 300 mg 6 bulan"
+    ],
+    "anak": [
+     "10 mg/kg/hari 6 bulan"
+    ]
+   }
+  },
+  {
+   "id": "asiklovir",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "Asiklovir",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "5 x 800 mg 7 hari",
+     "5 x 400 mg 5 hari",
+     "3 x 10 mg/kg IV"
+    ],
+    "anak": [
+     "20 mg/kg/kali 4 x sehari"
+    ]
+   }
+  },
+  {
+   "id": "oseltamivir",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "Oseltamivir",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 75 mg 5 hari"
+    ],
+    "anak": [
+     "2 x 30–75 mg sesuai BB"
+    ]
+   }
+  },
+  {
+   "id": "arv-tle",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "ARV (tenofovir-lamivudin-efavirenz)",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 1 tablet malam"
+    ]
+   }
+  },
+  {
+   "id": "flukonazol",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "Flukonazol",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "150 mg dosis tunggal",
+     "1 x 200 mg",
+     "1 x 400 mg IV"
+    ],
+    "anak": [
+     "6 mg/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "nistatin",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "Nistatin oral",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4 x 500.000 IU"
+    ],
+    "anak": [
+     "4 x 1 mL (100.000 IU) dioles di mulut"
+    ]
+   }
+  },
+  {
+   "id": "griseofulvin",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "Griseofulvin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 500 mg",
+     "2 x 500 mg"
+    ],
+    "anak": [
+     "10–20 mg/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "ketokonazol",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "Ketokonazol oral",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 200 mg"
+    ]
+   }
+  },
+  {
+   "id": "albendazol",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "Albendazol",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "400 mg dosis tunggal",
+     "1 x 400 mg 3 hari"
+    ],
+    "anak": [
+     "200 mg dosis tunggal (1–2 tahun)",
+     "400 mg dosis tunggal (> 2 tahun)"
+    ]
+   }
+  },
+  {
+   "id": "pirantel",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "Pirantel pamoat",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "10 mg/kg dosis tunggal"
+    ],
+    "anak": [
+     "10 mg/kg dosis tunggal"
+    ]
+   }
+  },
+  {
+   "id": "mebendazol",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "Mebendazol",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 100 mg 3 hari",
+     "500 mg dosis tunggal"
+    ],
+    "anak": [
+     "2 x 100 mg 3 hari"
+    ]
+   }
+  },
+  {
+   "id": "dhp",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "Dihidroartemisinin-piperakuin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 3 tablet 3 hari (BB 41–59 kg)",
+     "1 x 4 tablet 3 hari (BB 60–79 kg)"
+    ],
+    "anak": [
+     "sesuai BB 1 x sehari 3 hari"
+    ]
+   }
+  },
+  {
+   "id": "primakuin",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "Primakuin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,25 mg/kg/hari 14 hari",
+     "0,75 mg/kg dosis tunggal"
+    ],
+    "anak": [
+     "0,25 mg/kg/hari 14 hari"
+    ]
+   }
+  },
+  {
+   "id": "artesunat",
+   "golongan": "Antivirus, antijamur, antiparasit",
+   "nama": "Artesunat IV",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2,4 mg/kg IV jam 0, 12, 24 lalu tiap 24 jam"
+    ],
+    "anak": [
+     "3 mg/kg IV (BB < 20 kg)"
+    ]
+   }
+  },
+  {
+   "id": "amlodipin",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Amlodipin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 5 mg",
+     "1 x 10 mg"
+    ],
+    "anak": [
+     "0,1 mg/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "nifedipin",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Nifedipin",
+   "rute": [
+    "PO",
+    "SL"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 10 mg",
+     "1 x 30 mg lepas lambat",
+     "10 mg SL",
+     "10 mg PO tiap 15 menit (tokolitik, maks 40 mg)"
+    ]
+   }
+  },
+  {
+   "id": "kaptopril",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Kaptopril",
+   "rute": [
+    "PO",
+    "SL"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 12,5 mg",
+     "3 x 25 mg",
+     "25 mg SL"
+    ],
+    "anak": [
+     "0,1–0,5 mg/kg/kali"
+    ]
+   }
+  },
+  {
+   "id": "lisinopril",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Lisinopril",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 5 mg",
+     "1 x 10 mg"
+    ]
+   }
+  },
+  {
+   "id": "ramipril",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Ramipril",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 2,5 mg",
+     "1 x 5 mg",
+     "1 x 10 mg"
+    ]
+   }
+  },
+  {
+   "id": "candesartan",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Candesartan",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 8 mg",
+     "1 x 16 mg"
+    ]
+   }
+  },
+  {
+   "id": "valsartan",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Valsartan",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 80 mg",
+     "1 x 160 mg"
+    ]
+   }
+  },
+  {
+   "id": "losartan",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Losartan",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 50 mg",
+     "1 x 100 mg"
+    ]
+   }
+  },
+  {
+   "id": "bisoprolol",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Bisoprolol",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 1,25 mg",
+     "1 x 2,5 mg",
+     "1 x 5 mg"
+    ]
+   }
+  },
+  {
+   "id": "propranolol",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Propranolol",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 10 mg",
+     "2 x 40 mg",
+     "1 mg IV"
+    ],
+    "anak": [
+     "0,5–1 mg/kg/hari dibagi 3"
+    ]
+   }
+  },
+  {
+   "id": "metoprolol",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Metoprolol",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 25 mg",
+     "2 x 50 mg",
+     "5 mg IV"
+    ]
+   }
+  },
+  {
+   "id": "hct",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Hidroklorotiazid",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 12,5 mg",
+     "1 x 25 mg"
+    ],
+    "anak": [
+     "1 mg/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "spironolakton",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Spironolakton",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 25 mg",
+     "1 x 100 mg"
+    ],
+    "anak": [
+     "1–3 mg/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "furosemid",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Furosemid",
+   "rute": [
+    "IV",
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "40 mg IV",
+     "2 x 40 mg IV",
+     "1 x 40 mg PO"
+    ],
+    "anak": [
+     "1 mg/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "klonidin",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Klonidin",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 0,15 mg",
+     "0,15 mg IV pelan"
+    ]
+   }
+  },
+  {
+   "id": "nikardipin",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Nikardipin drip",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "5 mg/jam IV, naik 2,5 mg/jam tiap 5–15 menit"
+    ]
+   }
+  },
+  {
+   "id": "metildopa",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Metildopa",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 250 mg",
+     "3 x 500 mg"
+    ]
+   }
+  },
+  {
+   "id": "manitol",
+   "golongan": "Antihipertensi dan diuretik",
+   "nama": "Manitol",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,5–1 g/kg IV dalam 20 menit"
+    ],
+    "anak": [
+     "0,5–1 g/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "aspirin",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Aspirin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "160–325 mg dikunyah",
+     "80 mg ditelan",
+     "1 x 80 mg",
+     "500 mg ditelan"
+    ],
+    "anak": [
+     "80–100 mg/kg/hari dibagi 4 (Kawasaki)",
+     "3–5 mg/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "clopidogrel",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Clopidogrel",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "300 mg",
+     "600 mg",
+     "1 x 75 mg"
+    ]
+   }
+  },
+  {
+   "id": "ticagrelor",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Ticagrelor",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "180 mg loading",
+     "2 x 90 mg"
+    ]
+   }
+  },
+  {
+   "id": "isdn",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Isosorbid dinitrat (ISDN)",
+   "rute": [
+    "SL",
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "5 mg SL",
+     "10 mg SL",
+     "3 x 5 mg PO",
+     "3 x 10 mg PO"
+    ]
+   }
+  },
+  {
+   "id": "ntg",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Nitrogliserin drip",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "10–20 mcg/menit IV, titrasi"
+    ]
+   }
+  },
+  {
+   "id": "streptokinase",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Streptokinase",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1,5 juta unit dalam 100 cc NS/D5 selama 30–60 menit",
+     "250.000 unit bolus IV",
+     "1,5 juta unit bolus IV cepat"
+    ]
+   }
+  },
+  {
+   "id": "alteplase",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Alteplase",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "bolus 15 mg IV lalu 0,75 mg/kg dalam 30 menit lalu 0,5 mg/kg dalam 60 menit",
+     "0,9 mg/kg (stroke iskemik)",
+     "100 mg bolus IV cepat"
+    ]
+   }
+  },
+  {
+   "id": "heparin",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Heparin (UFH)",
+   "rute": [
+    "IV",
+    "SC"
+   ],
+   "dosis": {
+    "dewasa": [
+     "bolus 5.000 IU IV",
+     "60 IU/kg bolus lalu 12 IU/kg/jam",
+     "2 x 5.000 IU SC"
+    ]
+   }
+  },
+  {
+   "id": "enoksaparin",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Enoksaparin",
+   "rute": [
+    "SC",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 1 mg/kg SC",
+     "1 x 40 mg SC",
+     "0,3 cc IV lalu 0,6 cc SC tiap 12 jam"
+    ]
+   }
+  },
+  {
+   "id": "fondaparinux",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Fondaparinux",
+   "rute": [
+    "IV",
+    "SC"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2,5 mg IV bolus",
+     "1 x 2,5 mg SC",
+     "7,5 mg SC"
+    ]
+   }
+  },
+  {
+   "id": "warfarin",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Warfarin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 2 mg",
+     "1 x 5 mg"
+    ]
+   }
+  },
+  {
+   "id": "atorvastatin",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Atorvastatin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 20 mg",
+     "1 x 40 mg",
+     "1 x 80 mg"
+    ]
+   }
+  },
+  {
+   "id": "simvastatin",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Simvastatin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 10 mg",
+     "1 x 20 mg",
+     "1 x 40 mg",
+     "3 x 10 mg"
+    ]
+   }
+  },
+  {
+   "id": "fenofibrat",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Fenofibrat",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 160 mg",
+     "1 x 300 mg"
+    ]
+   }
+  },
+  {
+   "id": "digoksin",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Digoksin",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 0,25 mg",
+     "0,25–0,5 mg IV"
+    ],
+    "anak": [
+     "8–10 mcg/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "amiodaron",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Amiodaron",
+   "rute": [
+    "IV",
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "150 mg IV dalam 10 menit",
+     "300 mg IV bolus (henti jantung)",
+     "3 x 200 mg PO"
+    ],
+    "anak": [
+     "5 mg/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "adenosin",
+   "golongan": "Kardiovaskular dan antitrombotik",
+   "nama": "Adenosin",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "6 mg IV cepat lalu 12 mg"
+    ],
+    "anak": [
+     "0,1 mg/kg IV cepat"
+    ]
+   }
+  },
+  {
+   "id": "atropin",
+   "golongan": "Vasoaktif dan resusitasi",
+   "nama": "Sulfas atropin",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,5 mg IV (ulang tiap 3–5 menit, maks 3 mg)",
+     "1 mg IV",
+     "1–2 mg IV ulang sampai atropinisasi (organofosfat)"
+    ],
+    "anak": [
+     "0,02 mg/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "epinefrin",
+   "golongan": "Vasoaktif dan resusitasi",
+   "nama": "Epinefrin",
+   "rute": [
+    "IV",
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 mg IV tiap 3–5 menit (henti jantung)",
+     "0,3–0,5 mg IM (1:1.000) paha anterolateral",
+     "0,05–0,5 mcg/kg/menit drip"
+    ],
+    "anak": [
+     "0,01 mg/kg IM (maks 0,3 mg)",
+     "0,01 mg/kg IV (henti jantung)"
+    ]
+   }
+  },
+  {
+   "id": "norepinefrin",
+   "golongan": "Vasoaktif dan resusitasi",
+   "nama": "Norepinefrin",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,05–0,5 mcg/kg/menit IV"
+    ],
+    "anak": [
+     "0,05–1 mcg/kg/menit"
+    ]
+   }
+  },
+  {
+   "id": "dobutamin",
+   "golongan": "Vasoaktif dan resusitasi",
+   "nama": "Dobutamin",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2–20 mcg/kg/menit IV"
+    ],
+    "anak": [
+     "2–20 mcg/kg/menit"
+    ]
+   }
+  },
+  {
+   "id": "dopamin",
+   "golongan": "Vasoaktif dan resusitasi",
+   "nama": "Dopamin",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "5–20 mcg/kg/menit IV"
+    ],
+    "anak": [
+     "5–20 mcg/kg/menit"
+    ]
+   }
+  },
+  {
+   "id": "lidokain",
+   "golongan": "Vasoaktif dan resusitasi",
+   "nama": "Lidokain IV",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1–1,5 mg/kg IV",
+     "1 mg/kg IV profilaksis aritmia"
+    ],
+    "anak": [
+     "1 mg/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "bikarbonat",
+   "golongan": "Vasoaktif dan resusitasi",
+   "nama": "Natrium bikarbonat",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 mEq/kg IV",
+     "50 mEq IV"
+    ],
+    "anak": [
+     "1 mEq/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "metformin",
+   "golongan": "Antidiabetik",
+   "nama": "Metformin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 500 mg pc",
+     "2 x 500 mg",
+     "2 x 850 mg",
+     "3 x 1.000 mg ac",
+     "1 x 3.000 mg"
+    ]
+   }
+  },
+  {
+   "id": "glibenklamid",
+   "golongan": "Antidiabetik",
+   "nama": "Glibenklamid",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 2,5 mg",
+     "1 x 5 mg",
+     "2 x 5 mg"
+    ]
+   }
+  },
+  {
+   "id": "glimepiride",
+   "golongan": "Antidiabetik",
+   "nama": "Glimepiride",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 mg",
+     "1 x 2 mg",
+     "1 x 4 mg",
+     "8 mg",
+     "3 x 4 mg"
+    ]
+   }
+  },
+  {
+   "id": "gliklazid",
+   "golongan": "Antidiabetik",
+   "nama": "Gliklazid",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 80 mg",
+     "2 x 80 mg"
+    ]
+   }
+  },
+  {
+   "id": "gliquidon",
+   "golongan": "Antidiabetik",
+   "nama": "Gliquidon",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 30 mg",
+     "3 x 30 mg"
+    ]
+   }
+  },
+  {
+   "id": "acarbose",
+   "golongan": "Antidiabetik",
+   "nama": "Acarbose",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 50 mg",
+     "3 x 100 mg"
+    ]
+   }
+  },
+  {
+   "id": "pioglitazon",
+   "golongan": "Antidiabetik",
+   "nama": "Pioglitazon",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 15 mg",
+     "1 x 30 mg"
+    ]
+   }
+  },
+  {
+   "id": "sitagliptin",
+   "golongan": "Antidiabetik",
+   "nama": "Sitagliptin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 25 mg",
+     "1 x 50 mg",
+     "1 x 100 mg"
+    ]
+   }
+  },
+  {
+   "id": "insulin-rapid",
+   "golongan": "Antidiabetik",
+   "nama": "Insulin kerja cepat (aspart/lispro)",
+   "rute": [
+    "SC"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4–6 unit SC sebelum makan",
+     "sliding scale"
+    ],
+    "anak": [
+     "0,1 unit/kg SC"
+    ]
+   }
+  },
+  {
+   "id": "insulin-regular",
+   "golongan": "Antidiabetik",
+   "nama": "Insulin regular",
+   "rute": [
+    "IV",
+    "SC"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,1 unit/kg/jam IV (drip)",
+     "0,1 unit/kg IV bolus"
+    ],
+    "anak": [
+     "0,05–0,1 unit/kg/jam IV"
+    ]
+   }
+  },
+  {
+   "id": "insulin-basal",
+   "golongan": "Antidiabetik",
+   "nama": "Insulin basal (glargine)",
+   "rute": [
+    "SC"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 10 unit SC malam",
+     "0,1–0,2 unit/kg/hari SC"
+    ],
+    "anak": [
+     "0,2–0,3 unit/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "insulin-nph",
+   "golongan": "Antidiabetik",
+   "nama": "Insulin NPH",
+   "rute": [
+    "SC"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 10 unit SC",
+     "0,2 unit/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "d40",
+   "golongan": "Antidiabetik",
+   "nama": "Dekstrosa 40%",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "D40% 2 flakon (50 mL) bolus IV",
+     "D40% 1 flakon (25 mL) bolus IV"
+    ],
+    "anak": [
+     "D10% 2 mL/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "salbutamol-neb",
+   "golongan": "Respirasi",
+   "nama": "Salbutamol nebulisasi",
+   "rute": [
+    "nebul"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2,5 mg nebul",
+     "5 mg nebul",
+     "2,5 mg nebul tiap 20 menit 3 kali"
+    ],
+    "anak": [
+     "2,5 mg nebul",
+     "0,15 mg/kg nebul"
+    ]
+   }
+  },
+  {
+   "id": "salbutamol-po",
+   "golongan": "Respirasi",
+   "nama": "Salbutamol oral",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 2 mg",
+     "3 x 4 mg"
+    ],
+    "anak": [
+     "0,1 mg/kg/kali 3 x sehari"
+    ]
+   }
+  },
+  {
+   "id": "ipra-salbu",
+   "golongan": "Respirasi",
+   "nama": "Ipratropium-salbutamol nebulisasi",
+   "rute": [
+    "nebul"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 respul nebul",
+     "1 respul tiap 20 menit 3 kali"
+    ],
+    "anak": [
+     "½–1 respul nebul"
+    ]
+   }
+  },
+  {
+   "id": "budesonid-neb",
+   "golongan": "Respirasi",
+   "nama": "Budesonid nebulisasi",
+   "rute": [
+    "nebul"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,5 mg nebul",
+     "1 mg nebul"
+    ],
+    "anak": [
+     "0,25–0,5 mg nebul"
+    ]
+   }
+  },
+  {
+   "id": "budeform",
+   "golongan": "Respirasi",
+   "nama": "Budesonid-formoterol inhaler",
+   "rute": [
+    "inhalasi"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 1 hirup (160/4,5)",
+     "2 x 2 hirup (160/4,5)"
+    ]
+   }
+  },
+  {
+   "id": "aminofilin",
+   "golongan": "Respirasi",
+   "nama": "Aminofilin",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "5 mg/kg IV bolus pelan",
+     "0,5 mg/kg/jam drip"
+    ],
+    "anak": [
+     "5 mg/kg IV bolus pelan"
+    ]
+   }
+  },
+  {
+   "id": "teofilin",
+   "golongan": "Respirasi",
+   "nama": "Teofilin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 150 mg",
+     "2 x 300 mg"
+    ]
+   }
+  },
+  {
+   "id": "mgso4-asma",
+   "golongan": "Respirasi",
+   "nama": "Magnesium sulfat (asma)",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 g IV dalam 20 menit"
+    ],
+    "anak": [
+     "25–50 mg/kg IV dalam 20 menit"
+    ]
+   }
+  },
+  {
+   "id": "ambroksol",
+   "golongan": "Respirasi",
+   "nama": "Ambroksol",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 30 mg"
+    ],
+    "anak": [
+     "0,5 mg/kg/kali 3 x sehari"
+    ]
+   }
+  },
+  {
+   "id": "nac",
+   "golongan": "Respirasi",
+   "nama": "N-asetilsistein",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 200 mg",
+     "1 x 600 mg"
+    ]
+   }
+  },
+  {
+   "id": "dmp",
+   "golongan": "Respirasi",
+   "nama": "Dekstrometorfan",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 15 mg"
+    ]
+   }
+  },
+  {
+   "id": "ggs",
+   "golongan": "Respirasi",
+   "nama": "Gliseril guaiakolat",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 100 mg"
+    ]
+   }
+  },
+  {
+   "id": "omeprazol",
+   "golongan": "Gastrointestinal",
+   "nama": "Omeprazol",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 20 mg",
+     "1 x 40 mg IV",
+     "80 mg IV bolus lalu 8 mg/jam"
+    ],
+    "anak": [
+     "1 mg/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "lansoprazol",
+   "golongan": "Gastrointestinal",
+   "nama": "Lansoprazol",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 30 mg",
+     "2 x 30 mg"
+    ]
+   }
+  },
+  {
+   "id": "pantoprazol",
+   "golongan": "Gastrointestinal",
+   "nama": "Pantoprazol",
+   "rute": [
+    "IV",
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 40 mg IV",
+     "1 x 40 mg PO"
+    ]
+   }
+  },
+  {
+   "id": "ranitidin",
+   "golongan": "Gastrointestinal",
+   "nama": "Ranitidin",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 150 mg",
+     "2 x 50 mg IV"
+    ],
+    "anak": [
+     "2–4 mg/kg/hari dibagi 2"
+    ]
+   }
+  },
+  {
+   "id": "antasida",
+   "golongan": "Gastrointestinal",
+   "nama": "Antasida",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 1 sdm (15 mL)",
+     "3 x 1 tablet kunyah"
+    ],
+    "anak": [
+     "0,5 mL/kg/kali"
+    ]
+   }
+  },
+  {
+   "id": "sukralfat",
+   "golongan": "Gastrointestinal",
+   "nama": "Sukralfat",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4 x 1 g",
+     "3 x 1 g"
+    ]
+   }
+  },
+  {
+   "id": "metoklopramid",
+   "golongan": "Gastrointestinal",
+   "nama": "Metoklopramid",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 10 mg",
+     "10 mg IV"
+    ],
+    "anak": [
+     "0,1 mg/kg/kali"
+    ]
+   }
+  },
+  {
+   "id": "domperidon",
+   "golongan": "Gastrointestinal",
+   "nama": "Domperidon",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 10 mg"
+    ],
+    "anak": [
+     "0,25 mg/kg/kali 3 x sehari"
+    ]
+   }
+  },
+  {
+   "id": "ondansetron",
+   "golongan": "Gastrointestinal",
+   "nama": "Ondansetron",
+   "rute": [
+    "IV",
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4 mg IV",
+     "8 mg IV",
+     "2 x 4 mg PO"
+    ],
+    "anak": [
+     "0,15 mg/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "oralit",
+   "golongan": "Gastrointestinal",
+   "nama": "Oralit",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "200 mL tiap BAB cair",
+     "2 L/hari"
+    ],
+    "anak": [
+     "50–100 mL tiap BAB cair (< 1 tahun)",
+     "100–200 mL tiap BAB cair (1–4 tahun)",
+     "75 mL/kg dalam 3 jam (rencana B)"
+    ]
+   }
+  },
+  {
+   "id": "zinc",
+   "golongan": "Gastrointestinal",
+   "nama": "Zinc",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 20 mg"
+    ],
+    "anak": [
+     "1 x 10 mg 10 hari (< 6 bulan)",
+     "1 x 20 mg 10 hari (≥ 6 bulan)"
+    ]
+   }
+  },
+  {
+   "id": "loperamid",
+   "golongan": "Gastrointestinal",
+   "nama": "Loperamid",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4 mg lalu 2 mg tiap BAB cair (maks 16 mg)"
+    ]
+   }
+  },
+  {
+   "id": "attapulgit",
+   "golongan": "Gastrointestinal",
+   "nama": "Attapulgit",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 tablet tiap BAB cair"
+    ]
+   }
+  },
+  {
+   "id": "laktulosa",
+   "golongan": "Gastrointestinal",
+   "nama": "Laktulosa",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 15 mL",
+     "3 x 30 mL"
+    ],
+    "anak": [
+     "1 mL/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "bisakodil",
+   "golongan": "Gastrointestinal",
+   "nama": "Bisakodil",
+   "rute": [
+    "PO",
+    "rektal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 5–10 mg PO",
+     "10 mg supositoria"
+    ],
+    "anak": [
+     "5 mg supositoria"
+    ]
+   }
+  },
+  {
+   "id": "hiosin",
+   "golongan": "Gastrointestinal",
+   "nama": "Hiosin butilbromida",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 10 mg",
+     "20 mg IV"
+    ],
+    "anak": [
+     "0,3–0,6 mg/kg/kali"
+    ]
+   }
+  },
+  {
+   "id": "ursodeoksikolat",
+   "golongan": "Gastrointestinal",
+   "nama": "Asam ursodeoksikolat",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 250 mg",
+     "3 x 250 mg"
+    ],
+    "anak": [
+     "10–15 mg/kg/hari"
+    ]
+   }
+  },
+  {
+   "id": "oktreotid",
+   "golongan": "Gastrointestinal",
+   "nama": "Oktreotid",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "50 mcg IV bolus lalu 50 mcg/jam"
+    ]
+   }
+  },
+  {
+   "id": "ctm",
+   "golongan": "Alergi dan kortikosteroid",
+   "nama": "Klorfeniramin maleat (CTM)",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 4 mg"
+    ],
+    "anak": [
+     "0,35 mg/kg/hari dibagi 3–4"
+    ]
+   }
+  },
+  {
+   "id": "cetirizin",
+   "golongan": "Alergi dan kortikosteroid",
+   "nama": "Cetirizin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 10 mg"
+    ],
+    "anak": [
+     "2 x 2,5 mg (2–6 tahun)",
+     "1 x 10 mg (≥ 12 tahun)"
+    ]
+   }
+  },
+  {
+   "id": "loratadin",
+   "golongan": "Alergi dan kortikosteroid",
+   "nama": "Loratadin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 10 mg"
+    ],
+    "anak": [
+     "1 x 5 mg (2–12 tahun, < 30 kg)"
+    ]
+   }
+  },
+  {
+   "id": "difenhidramin",
+   "golongan": "Alergi dan kortikosteroid",
+   "nama": "Difenhidramin",
+   "rute": [
+    "IV",
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "10–20 mg IV/IM",
+     "50 mg IV"
+    ],
+    "anak": [
+     "1 mg/kg IV/IM"
+    ]
+   }
+  },
+  {
+   "id": "deksametason",
+   "golongan": "Alergi dan kortikosteroid",
+   "nama": "Deksametason",
+   "rute": [
+    "IV",
+    "IM",
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "5 mg IV",
+     "10 mg IV",
+     "3 x 0,5 mg PO",
+     "2 x 6 mg IM 2 hari (pematangan paru)"
+    ],
+    "anak": [
+     "0,15–0,6 mg/kg IV",
+     "0,6 mg/kg PO dosis tunggal (croup)"
+    ]
+   }
+  },
+  {
+   "id": "metilprednisolon",
+   "golongan": "Alergi dan kortikosteroid",
+   "nama": "Metilprednisolon",
+   "rute": [
+    "IV",
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "125 mg IV",
+     "40 mg IV",
+     "3 x 4 mg PO",
+     "1 g IV 3 hari (pulse)"
+    ],
+    "anak": [
+     "1–2 mg/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "hidrokortison",
+   "golongan": "Alergi dan kortikosteroid",
+   "nama": "Hidrokortison",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "100 mg IV",
+     "200 mg IV"
+    ],
+    "anak": [
+     "4 mg/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "prednison",
+   "golongan": "Alergi dan kortikosteroid",
+   "nama": "Prednison",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 40 mg 5 hari",
+     "1 x 5–10 mg",
+     "1 mg/kg/hari"
+    ],
+    "anak": [
+     "1–2 mg/kg/hari (maks 40 mg)"
+    ]
+   }
+  },
+  {
+   "id": "diazepam",
+   "golongan": "Antikonvulsan dan neurologi",
+   "nama": "Diazepam",
+   "rute": [
+    "IV",
+    "rektal",
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "10 mg IV pelan",
+     "10 mg rektal",
+     "3 x 2 mg PO"
+    ],
+    "anak": [
+     "0,3–0,5 mg/kg IV pelan (maks 10 mg)",
+     "5 mg rektal (BB < 10 kg)",
+     "10 mg rektal (BB ≥ 10 kg)"
+    ]
+   }
+  },
+  {
+   "id": "midazolam",
+   "golongan": "Antikonvulsan dan neurologi",
+   "nama": "Midazolam",
+   "rute": [
+    "IV",
+    "IM",
+    "bukal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "5 mg IV",
+     "10 mg IM",
+     "1–2 mg IV (sedasi)"
+    ],
+    "anak": [
+     "0,2 mg/kg IM/bukal",
+     "0,1–0,2 mg/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "fenitoin",
+   "golongan": "Antikonvulsan dan neurologi",
+   "nama": "Fenitoin",
+   "rute": [
+    "IV",
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "20 mg/kg IV dalam 20 menit",
+     "3 x 100 mg PO"
+    ],
+    "anak": [
+     "20 mg/kg IV dalam 20 menit",
+     "5–8 mg/kg/hari PO"
+    ]
+   }
+  },
+  {
+   "id": "fenobarbital",
+   "golongan": "Antikonvulsan dan neurologi",
+   "nama": "Fenobarbital",
+   "rute": [
+    "IV",
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "20 mg/kg IV",
+     "2 x 30 mg PO"
+    ],
+    "anak": [
+     "20 mg/kg IV",
+     "3–5 mg/kg/hari PO"
+    ]
+   }
+  },
+  {
+   "id": "valproat",
+   "golongan": "Antikonvulsan dan neurologi",
+   "nama": "Asam valproat",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 250 mg",
+     "2 x 500 mg"
+    ],
+    "anak": [
+     "10–15 mg/kg/hari dibagi 2"
+    ]
+   }
+  },
+  {
+   "id": "karbamazepin",
+   "golongan": "Antikonvulsan dan neurologi",
+   "nama": "Karbamazepin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 100 mg",
+     "2 x 200 mg"
+    ],
+    "anak": [
+     "10–20 mg/kg/hari dibagi 2"
+    ]
+   }
+  },
+  {
+   "id": "levetirasetam",
+   "golongan": "Antikonvulsan dan neurologi",
+   "nama": "Levetirasetam",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 500 mg",
+     "2 x 1.000 mg"
+    ],
+    "anak": [
+     "10–20 mg/kg/kali 2 x sehari"
+    ]
+   }
+  },
+  {
+   "id": "amitriptilin",
+   "golongan": "Antikonvulsan dan neurologi",
+   "nama": "Amitriptilin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 12,5 mg malam",
+     "1 x 25 mg malam"
+    ]
+   }
+  },
+  {
+   "id": "gabapentin",
+   "golongan": "Antikonvulsan dan neurologi",
+   "nama": "Gabapentin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 300 mg malam",
+     "3 x 300 mg"
+    ]
+   }
+  },
+  {
+   "id": "flunarizin",
+   "golongan": "Antikonvulsan dan neurologi",
+   "nama": "Flunarizin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 5 mg malam",
+     "1 x 10 mg malam"
+    ]
+   }
+  },
+  {
+   "id": "betahistin",
+   "golongan": "Antikonvulsan dan neurologi",
+   "nama": "Betahistin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 6 mg",
+     "3 x 12 mg"
+    ]
+   }
+  },
+  {
+   "id": "piridostigmin",
+   "golongan": "Antikonvulsan dan neurologi",
+   "nama": "Piridostigmin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 60 mg"
+    ]
+   }
+  },
+  {
+   "id": "haloperidol",
+   "golongan": "Psikiatri",
+   "nama": "Haloperidol",
+   "rute": [
+    "PO",
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 1,5 mg",
+     "2 x 5 mg",
+     "5 mg IM"
+    ]
+   }
+  },
+  {
+   "id": "risperidon",
+   "golongan": "Psikiatri",
+   "nama": "Risperidon",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 1 mg",
+     "2 x 2 mg"
+    ]
+   }
+  },
+  {
+   "id": "klorpromazin",
+   "golongan": "Psikiatri",
+   "nama": "Klorpromazin",
+   "rute": [
+    "PO",
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 25 mg",
+     "25–50 mg IM"
+    ]
+   }
+  },
+  {
+   "id": "fluoksetin",
+   "golongan": "Psikiatri",
+   "nama": "Fluoksetin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 20 mg pagi"
+    ]
+   }
+  },
+  {
+   "id": "sertralin",
+   "golongan": "Psikiatri",
+   "nama": "Sertralin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 50 mg"
+    ]
+   }
+  },
+  {
+   "id": "alprazolam",
+   "golongan": "Psikiatri",
+   "nama": "Alprazolam",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 0,25 mg",
+     "2 x 0,5 mg"
+    ]
+   }
+  },
+  {
+   "id": "lorazepam",
+   "golongan": "Psikiatri",
+   "nama": "Lorazepam",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 1 mg",
+     "2 mg IV"
+    ]
+   }
+  },
+  {
+   "id": "oksitosin",
+   "golongan": "Obstetri",
+   "nama": "Oksitosin",
+   "rute": [
+    "IM",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "10 IU IM (manajemen aktif kala III)",
+     "20 IU dalam 500 mL drip 40 tpm",
+     "10 IU dalam 500 mL drip mulai 8 tpm (induksi)"
+    ]
+   }
+  },
+  {
+   "id": "misoprostol",
+   "golongan": "Obstetri",
+   "nama": "Misoprostol",
+   "rute": [
+    "PO",
+    "SL",
+    "pervaginam"
+   ],
+   "dosis": {
+    "dewasa": [
+     "600 mcg PO",
+     "800 mcg SL",
+     "25 mcg pervaginam tiap 6 jam"
+    ]
+   }
+  },
+  {
+   "id": "metilergometrin",
+   "golongan": "Obstetri",
+   "nama": "Metilergometrin",
+   "rute": [
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,2 mg IM"
+    ]
+   }
+  },
+  {
+   "id": "mgso4",
+   "golongan": "Obstetri",
+   "nama": "Magnesium sulfat (preeklamsia)",
+   "rute": [
+    "IV",
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4 g IV dalam 15–20 menit lalu 1 g/jam",
+     "4 g IV lalu 10 g IM (5 g tiap bokong)",
+     "2 g IV bolus cepat"
+    ]
+   }
+  },
+  {
+   "id": "asamfolat",
+   "golongan": "Obstetri",
+   "nama": "Asam folat",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 400 mcg",
+     "1 x 1 mg",
+     "1 x 5 mg"
+    ]
+   }
+  },
+  {
+   "id": "ttd",
+   "golongan": "Obstetri",
+   "nama": "Tablet tambah darah (Fe + folat)",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 1 tablet",
+     "2 x 1 tablet"
+    ]
+   }
+  },
+  {
+   "id": "kalsium-hamil",
+   "golongan": "Obstetri",
+   "nama": "Kalsium (suplemen hamil)",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 1 g",
+     "1,5–2 g/hari"
+    ]
+   }
+  },
+  {
+   "id": "vita",
+   "golongan": "Vitamin, mineral, elektrolit",
+   "nama": "Vitamin A",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "200.000 IU (nifas)"
+    ],
+    "anak": [
+     "100.000 IU (6–11 bulan)",
+     "200.000 IU (12–59 bulan)"
+    ]
+   }
+  },
+  {
+   "id": "vitbkomp",
+   "golongan": "Vitamin, mineral, elektrolit",
+   "nama": "Vitamin B kompleks",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 1 tablet",
+     "3 x 1 tablet"
+    ]
+   }
+  },
+  {
+   "id": "tiamin",
+   "golongan": "Vitamin, mineral, elektrolit",
+   "nama": "Tiamin (vitamin B1)",
+   "rute": [
+    "IV",
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "100 mg IV",
+     "1 x 100 mg PO"
+    ]
+   }
+  },
+  {
+   "id": "piridoksin",
+   "golongan": "Vitamin, mineral, elektrolit",
+   "nama": "Piridoksin (vitamin B6)",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 10 mg",
+     "1 x 25 mg"
+    ],
+    "anak": [
+     "1 x 10 mg"
+    ]
+   }
+  },
+  {
+   "id": "vitb12",
+   "golongan": "Vitamin, mineral, elektrolit",
+   "nama": "Vitamin B12 (sianokobalamin)",
+   "rute": [
+    "IM",
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1.000 mcg IM",
+     "1 x 50 mcg PO"
+    ]
+   }
+  },
+  {
+   "id": "sf",
+   "golongan": "Vitamin, mineral, elektrolit",
+   "nama": "Sulfas ferosus",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 200 mg",
+     "1 x 200 mg"
+    ],
+    "anak": [
+     "3 mg/kg/hari Fe elemental",
+     "6 mg/kg/hari Fe elemental (anemia)"
+    ]
+   }
+  },
+  {
+   "id": "vitk",
+   "golongan": "Vitamin, mineral, elektrolit",
+   "nama": "Vitamin K (fitomenadion)",
+   "rute": [
+    "IV",
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "10 mg IV pelan",
+     "10 mg IM"
+    ],
+    "anak": [
+     "1 mg IM (bayi baru lahir)",
+     "2–3 mg IV"
+    ]
+   }
+  },
+  {
+   "id": "vitd",
+   "golongan": "Vitamin, mineral, elektrolit",
+   "nama": "Vitamin D",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 1.000 IU",
+     "1 x 5.000 IU"
+    ],
+    "anak": [
+     "400 IU/hari"
+    ]
+   }
+  },
+  {
+   "id": "kalsium-karbonat",
+   "golongan": "Vitamin, mineral, elektrolit",
+   "nama": "Kalsium karbonat",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 500 mg"
+    ]
+   }
+  },
+  {
+   "id": "ca-glukonas",
+   "golongan": "Vitamin, mineral, elektrolit",
+   "nama": "Kalsium glukonas 10%",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "10 mL IV pelan dalam 10 menit",
+     "30 mL IV pelan"
+    ],
+    "anak": [
+     "0,5 mL/kg IV pelan"
+    ]
+   }
+  },
+  {
+   "id": "kcl",
+   "golongan": "Vitamin, mineral, elektrolit",
+   "nama": "Kalium klorida",
+   "rute": [
+    "PO",
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "KSR 3 x 600 mg",
+     "KCl 25 mEq dalam 500 mL NaCl 0,9% drip"
+    ],
+    "anak": [
+     "0,5–1 mEq/kg IV pelan"
+    ]
+   }
+  },
+  {
+   "id": "permetrin",
+   "golongan": "Topikal kulit",
+   "nama": "Permetrin 5% krim",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "oles seluruh tubuh, diamkan 8–12 jam, ulang 1 minggu"
+    ],
+    "anak": [
+     "oles seluruh tubuh (> 2 bulan), diamkan 8 jam"
+    ]
+   }
+  },
+  {
+   "id": "salep24",
+   "golongan": "Topikal kulit",
+   "nama": "Salep 2-4",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x oles 3 hari"
+    ]
+   }
+  },
+  {
+   "id": "mikonazol",
+   "golongan": "Topikal kulit",
+   "nama": "Mikonazol 2% krim",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x oles 2–4 minggu"
+    ]
+   }
+  },
+  {
+   "id": "ketokonazol-top",
+   "golongan": "Topikal kulit",
+   "nama": "Ketokonazol 2% krim/sampo",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x oles",
+     "sampo 2 x seminggu"
+    ]
+   }
+  },
+  {
+   "id": "hidrokortison-top",
+   "golongan": "Topikal kulit",
+   "nama": "Hidrokortison 1–2,5% krim",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x oles tipis"
+    ]
+   }
+  },
+  {
+   "id": "betametason",
+   "golongan": "Topikal kulit",
+   "nama": "Betametason 0,1% krim",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x oles tipis"
+    ]
+   }
+  },
+  {
+   "id": "mupirosin",
+   "golongan": "Topikal kulit",
+   "nama": "Mupirosin 2% salep",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x oles 5–10 hari"
+    ]
+   }
+  },
+  {
+   "id": "asiklovir-top",
+   "golongan": "Topikal kulit",
+   "nama": "Asiklovir 5% krim",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "5 x oles"
+    ]
+   }
+  },
+  {
+   "id": "kalamin",
+   "golongan": "Topikal kulit",
+   "nama": "Kalamin losion",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2–3 x oles"
+    ]
+   }
+  },
+  {
+   "id": "silversulfadiazin",
+   "golongan": "Topikal kulit",
+   "nama": "Silver sulfadiazin 1% krim",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1–2 x oles pada luka bakar"
+    ]
+   }
+  },
+  {
+   "id": "podofilin",
+   "golongan": "Topikal kulit",
+   "nama": "Podofilin 25%",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "oles lesi, cuci 4 jam kemudian, ulang tiap minggu"
+    ]
+   }
+  },
+  {
+   "id": "tca",
+   "golongan": "Topikal kulit",
+   "nama": "Asam trikloroasetat 80–90%",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "oles lesi tiap minggu"
+    ]
+   }
+  },
+  {
+   "id": "asamsalisilat",
+   "golongan": "Topikal kulit",
+   "nama": "Asam salisilat 2% salep",
+   "rute": [
+    "topikal"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x oles"
+    ]
+   }
+  },
+  {
+   "id": "kloramfenikol-mata",
+   "golongan": "Mata dan THT",
+   "nama": "Kloramfenikol tetes mata 0,5%",
+   "rute": [
+    "tetes mata"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4–6 x 1 tetes",
+     "1 tetes tiap 2 jam"
+    ]
+   }
+  },
+  {
+   "id": "levofloksasin-mata",
+   "golongan": "Mata dan THT",
+   "nama": "Levofloksasin tetes mata 0,5%",
+   "rute": [
+    "tetes mata"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4 x 1 tetes",
+     "1 tetes tiap 2 jam"
+    ]
+   }
+  },
+  {
+   "id": "gentamisin-mata",
+   "golongan": "Mata dan THT",
+   "nama": "Gentamisin tetes/salep mata",
+   "rute": [
+    "tetes mata"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4 x 1 tetes",
+     "3 x oles salep"
+    ]
+   }
+  },
+  {
+   "id": "timolol",
+   "golongan": "Mata dan THT",
+   "nama": "Timolol 0,5% tetes mata",
+   "rute": [
+    "tetes mata"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 1 tetes"
+    ]
+   }
+  },
+  {
+   "id": "pilokarpin",
+   "golongan": "Mata dan THT",
+   "nama": "Pilokarpin 2% tetes mata",
+   "rute": [
+    "tetes mata"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 tetes tiap 15 menit 4 kali",
+     "4 x 1 tetes"
+    ]
+   }
+  },
+  {
+   "id": "asetazolamid",
+   "golongan": "Mata dan THT",
+   "nama": "Asetazolamid",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "500 mg lalu 4 x 250 mg",
+     "3 x 250 mg"
+    ]
+   }
+  },
+  {
+   "id": "airmata",
+   "golongan": "Mata dan THT",
+   "nama": "Air mata buatan",
+   "rute": [
+    "tetes mata"
+   ],
+   "dosis": {
+    "dewasa": [
+     "4–6 x 1 tetes"
+    ]
+   }
+  },
+  {
+   "id": "ofloksasin-telinga",
+   "golongan": "Mata dan THT",
+   "nama": "Ofloksasin tetes telinga",
+   "rute": [
+    "tetes telinga"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 5 tetes",
+     "2 x 10 tetes"
+    ]
+   }
+  },
+  {
+   "id": "karbogliserin",
+   "golongan": "Mata dan THT",
+   "nama": "Karbogliserin 10% tetes telinga",
+   "rute": [
+    "tetes telinga"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 3–5 tetes 3 hari"
+    ]
+   }
+  },
+  {
+   "id": "h2o2",
+   "golongan": "Mata dan THT",
+   "nama": "H2O2 3% tetes telinga",
+   "rute": [
+    "tetes telinga"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 5 tetes"
+    ]
+   }
+  },
+  {
+   "id": "dekongestan",
+   "golongan": "Mata dan THT",
+   "nama": "Oksimetazolin semprot hidung",
+   "rute": [
+    "semprot hidung"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 1–2 semprot (maks 3–5 hari)"
+    ]
+   }
+  },
+  {
+   "id": "mometason-nasal",
+   "golongan": "Mata dan THT",
+   "nama": "Mometason semprot hidung",
+   "rute": [
+    "semprot hidung"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 2 semprot tiap lubang"
+    ]
+   }
+  },
+  {
+   "id": "nacl-nasal",
+   "golongan": "Mata dan THT",
+   "nama": "NaCl 0,9% semprot/cuci hidung",
+   "rute": [
+    "semprot hidung"
+   ],
+   "dosis": {
+    "dewasa": [
+     "3 x 2 semprot"
+    ]
+   }
+  },
+  {
+   "id": "nalokson",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Nalokson",
+   "rute": [
+    "IV",
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,4 mg IV",
+     "2 mg IV"
+    ],
+    "anak": [
+     "0,1 mg/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "flumazenil",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Flumazenil",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,2 mg IV"
+    ]
+   }
+  },
+  {
+   "id": "pralidoksim",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Pralidoksim",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1–2 g IV dalam 30 menit"
+    ],
+    "anak": [
+     "25–50 mg/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "nac-iv",
+   "golongan": "Antidot dan lainnya",
+   "nama": "N-asetilsistein IV (antidot parasetamol)",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "150 mg/kg IV dalam 1 jam, lalu 50 mg/kg 4 jam, lalu 100 mg/kg 16 jam"
+    ]
+   }
+  },
+  {
+   "id": "karbonaktif",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Karbon aktif",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 g/kg PO (maks 50 g)"
+    ],
+    "anak": [
+     "1 g/kg PO"
+    ]
+   }
+  },
+  {
+   "id": "traneksamat",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Asam traneksamat",
+   "rute": [
+    "IV",
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 g IV dalam 10 menit",
+     "3 x 500 mg PO"
+    ],
+    "anak": [
+     "15 mg/kg IV"
+    ]
+   }
+  },
+  {
+   "id": "tt",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Tetanus toksoid/Td",
+   "rute": [
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,5 mL IM"
+    ],
+    "anak": [
+     "0,5 mL IM (DT/Td sesuai usia)"
+    ]
+   }
+  },
+  {
+   "id": "hti",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Imunoglobulin antitetanus (HTIG)",
+   "rute": [
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "250 IU IM",
+     "500 IU IM"
+    ],
+    "anak": [
+     "250 IU IM"
+    ]
+   }
+  },
+  {
+   "id": "sabu",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Serum antibisa ular (SABU)",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 vial dalam 100 mL NaCl 0,9% IV"
+    ],
+    "anak": [
+     "2 vial (dosis sama dengan dewasa)"
+    ]
+   }
+  },
+  {
+   "id": "var",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Vaksin antirabies (VAR)",
+   "rute": [
+    "IM"
+   ],
+   "dosis": {
+    "dewasa": [
+     "0,5 mL IM hari 0 (2 dosis), 7, 21"
+    ],
+    "anak": [
+     "0,5 mL IM hari 0 (2 dosis), 7, 21"
+    ]
+   }
+  },
+  {
+   "id": "sar",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Serum antirabies (SAR)",
+   "rute": [
+    "infiltrasi"
+   ],
+   "dosis": {
+    "dewasa": [
+     "40 IU/kg infiltrasi di sekitar luka"
+    ],
+    "anak": [
+     "40 IU/kg infiltrasi"
+    ]
+   }
+  },
+  {
+   "id": "alopurinol",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Alopurinol",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 100 mg",
+     "1 x 300 mg"
+    ]
+   }
+  },
+  {
+   "id": "kolkisin",
+   "golongan": "Antidot dan lainnya",
+   "nama": "Kolkisin",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "2 x 0,5 mg",
+     "1,2 mg lalu 0,6 mg 1 jam kemudian"
+    ]
+   }
+  }
+ ],
+ "prosedur": [
+  {
+   "id": "pr-nebulisasi",
+   "grup": "Prosedur",
+   "nama": "Nebulisasi"
+  },
+  {
+   "id": "pr-wsd",
+   "grup": "Prosedur",
+   "nama": "Pemasangan WSD"
+  },
+  {
+   "id": "pr-torakosentesis",
+   "grup": "Prosedur",
+   "nama": "Torakosentesis"
+  },
+  {
+   "id": "pr-parasentesis",
+   "grup": "Prosedur",
+   "nama": "Parasentesis"
+  },
+  {
+   "id": "pr-perikardiosentesis",
+   "grup": "Prosedur",
+   "nama": "Perikardiosentesis"
+  },
+  {
+   "id": "pr-jahit",
+   "grup": "Prosedur",
+   "nama": "Jahit luka (hecting)"
+  },
+  {
+   "id": "pr-debridemen",
+   "grup": "Prosedur",
+   "nama": "Debridemen luka"
+  },
+  {
+   "id": "pr-insisi",
+   "grup": "Prosedur",
+   "nama": "Insisi dan drainase abses"
+  },
+  {
+   "id": "pr-ekstraksikuku",
+   "grup": "Prosedur",
+   "nama": "Ekstraksi kuku"
+  },
+  {
+   "id": "pr-bendaasing",
+   "grup": "Prosedur",
+   "nama": "Ekstraksi benda asing (mata/telinga/hidung)"
+  },
+  {
+   "id": "pr-irigasimata",
+   "grup": "Prosedur",
+   "nama": "Irigasi mata"
+  },
+  {
+   "id": "pr-tampon",
+   "grup": "Prosedur",
+   "nama": "Tampon hidung anterior"
+  },
+  {
+   "id": "pr-bidai",
+   "grup": "Prosedur",
+   "nama": "Pasang bidai/imobilisasi fraktur"
+  },
+  {
+   "id": "pr-reposisi",
+   "grup": "Prosedur",
+   "nama": "Reposisi dislokasi"
+  },
+  {
+   "id": "pr-rawatluka",
+   "grup": "Prosedur",
+   "nama": "Rawat luka dan cuci luka"
+  },
+  {
+   "id": "pr-kompres",
+   "grup": "Prosedur",
+   "nama": "Kompres (hangat/dingin)"
+  },
+  {
+   "id": "pr-cuciluka-rabies",
+   "grup": "Prosedur",
+   "nama": "Cuci luka dengan sabun di air mengalir 15 menit"
+  },
+  {
+   "id": "pr-persalinan",
+   "grup": "Prosedur",
+   "nama": "Pertolongan persalinan normal (APN)"
+  },
+  {
+   "id": "pr-mak3",
+   "grup": "Prosedur",
+   "nama": "Manajemen aktif kala III"
+  },
+  {
+   "id": "pr-kbi",
+   "grup": "Prosedur",
+   "nama": "Kompresi bimanual interna"
+  },
+  {
+   "id": "pr-manualplasenta",
+   "grup": "Prosedur",
+   "nama": "Manual plasenta"
+  },
+  {
+   "id": "nf-gizi",
+   "grup": "Nonfarmakologis",
+   "nama": "Terapi gizi medis (diet sesuai kebutuhan kalori)"
+  },
+  {
+   "id": "nf-rendahgaram",
+   "grup": "Nonfarmakologis",
+   "nama": "Diet rendah garam"
+  },
+  {
+   "id": "nf-tkp",
+   "grup": "Nonfarmakologis",
+   "nama": "Diet tinggi kalori tinggi protein"
+  },
+  {
+   "id": "nf-aktivitas",
+   "grup": "Nonfarmakologis",
+   "nama": "Program aktivitas fisik terstruktur"
+  },
+  {
+   "id": "nf-tirah",
+   "grup": "Nonfarmakologis",
+   "nama": "Tirah baring"
+  },
+  {
+   "id": "nf-rokok",
+   "grup": "Nonfarmakologis",
+   "nama": "Konseling berhenti merokok"
+  },
+  {
+   "id": "nf-fisioterapi",
+   "grup": "Nonfarmakologis",
+   "nama": "Fisioterapi dada"
+  },
+  {
+   "id": "nf-elevasi",
+   "grup": "Nonfarmakologis",
+   "nama": "Elevasi tungkai"
+  },
+  {
+   "id": "nf-hidrasi",
+   "grup": "Nonfarmakologis",
+   "nama": "Minum air putih cukup"
+  }
+ ]
+}
