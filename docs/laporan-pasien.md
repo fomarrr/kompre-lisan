@@ -92,3 +92,10 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Klasifikasi Kellgren-Lawrence grade 4 dari bacaan rontgen slide; IMT 29,1, ROM 100°, dan nyeri tekan medial buatan AI.
 - ⚠ RF 1:80 (slide) tetap dipakai; alasan DD RA menjelaskan RF positif lemah pada lansia (penjelasan AI).
 - ⚠ Injeksi steroid intraartikular "netral" karena lutut tidak bengkak; tramadol "salah" (risiko jatuh lansia).
+
+### k06: ADHF ec ACS, IGD (akut)
+- ⚠ Setting IGD RS tanpa cath lab dan ekokardiografi agar disposisi "rujuk" sesuai slide (rujuk untuk monitor gagal jantung).
+- ⚠ Nitrogliserin memakai satuan slide "mg/menit" (janggal, lazimnya mcg/menit); dicatat di catatan, label dosis ditulis tanpa satuan tegas.
+- ⚠ Bisoprolol, captopril, spironolakton (terapi lanjutan slide) tidak dinilai di IGD; bisoprolol saat akut = salah (waktu). Captopril tidak dijadikan opsi.
+- ⚠ NYHA III (slide) sebagai klasifikasi berdasarkan riwayat sebulan; SpO2 86%, AGD, troponin, NT-proBNP, lipid buatan AI.
+- ⚠ Seftriakson dinilai netral/berlebihan karena tanpa tanda infeksi (slide: bila infeksi).
