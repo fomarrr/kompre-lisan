@@ -85,6 +85,7 @@ function main([cmd, id]) {
       const rinci = !["anamnesis", "pf", "pp"].includes(b.jenis);
       for (const k of b.komponen || []) console.log(`- ${b.id}/${k.id} ${k.label}: ${rinci ? (k.isi || "").replace(/\n/g, " / ") : pendek(k.isi || "", 160)}${k.temuan ? " || TEMUAN: " + pendek(k.temuan, rinci ? 400 : 220) : ""}`);
       if (b.temuanBagian) console.log(`  TEMUAN BAGIAN: ${pendek(b.temuanBagian, 400)}`);
+      if ((b.gambar || []).length) console.log(`  GAMBAR: ${b.gambar.map((g) => `${g.src} (${pendek(g.ket || "", 60)})`).join("; ")}`);
       if (b.catatan) console.log(`  CATATAN: ${b.catatan}`);
     }
   } else { console.error("pakai: node tools/pasien.mjs cek kNN | daftar | kasus kNN"); process.exit(1); }

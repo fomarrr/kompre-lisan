@@ -66,3 +66,12 @@ Semua kasus memakai aturan pengecoh baru (CLAUDE.md, design.md). Umum:
 - k21: ⚠ oralit rencana B dinilai netral (baku WHO, tetapi kunci slide memakai KaEN 3B IV); klasifikasi = kategori WHO A/B/C; metoklopramid "salah" (bukan berbahaya).
 - k26: ⚠ epinefrin punya batas 5 menit (aturan waktu) selain target waktu; auto-injector benar (slide: bila berisiko berulang), tanpa dosis karena slide tidak menulisnya; tanpa klasifikasi.
 - k28: ⚠ pilokarpin dinilai tepat waktu bila diberikan setelah asetazolamid (slide: setelah TIO < 40); rujuk SpM benar setelah asetazolamid; tanpa klasifikasi.
+
+## Kasus baru (2026-12-03)
+Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang ditulis.
+
+### k02: hipertensi, klinik kantor (kronik)
+- ⚠ Captopril diberi aturan waktu "setelah ukur ulang TD" karena slide menulis hipertensi tegak setelah ≥ 2 kali pemeriksaan dalam 1 bulan; ini bisa terasa ketat di simulasi.
+- ⚠ Lab selain TG 250 dan GDP 125 buatan AI (LDL 148, HDL 38, HbA1c 6,0%, TTGO 132) agar diagnosis tetap GDPT.
+- ⚠ Pasien sebenarnya memenuhi 4 kriteria sindrom metabolik (LP 92, TG 250, TD 150/95, GDP 125); tidak dipakai sebagai pengecoh atau kunci karena slide tidak menyebutnya.
+- ⚠ Tidak ada DD di slide, jadi `dd` kosong; ergotamin dan nifedipin SL sebagai "berbahaya".
