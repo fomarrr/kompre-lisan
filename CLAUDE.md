@@ -47,6 +47,11 @@ Sumber kebenaran: `data/pasien/kNN.json`, semuanya `format: 2` (override id kata
 - Diagnosis: `final`, `dd` dari slide (`{id, alasan}`), `penyerta`, `pengecoh` (id: alasan pembeda, tampil di debrief), `klasifikasi[{tanya, opsi[{teks, benar, alasan}]}]`.
 - Edukasi: kunci dari slide + override pengecoh (mitos/keliru/berbahaya) beralasan. Disposisi: `benar` + `penjelasan` spesifik kasus untuk pilihan salah (ICU/operasi: alasan kasus bila relevan, selain itu teks pendek yang sama; `tools/mig/disposisi.json`).
 - Validator: id katalog dikenal, kunci penunjang punya hasil, dosis benar terverifikasi, konsistensi lab, graf status tercapai.
+- **Pencarian, bukan daftar.** Tab Pasien, PF, Stabilisasi, Penunjang, Tindakan & Obat, Edukasi = satu kotak cari (mulai 3 huruf, maks 6 hasil, fuzzy + sinonim, tanpa label kategori atau tanda kunci; Enter/ketuk memilih dan mengosongkan). Konsul, Differential, Disposisi tetap daftar. Sinonim di `tools/katalog/sinonim/*.txt` (`id | a; b; c`, ≥ 2–3 per item); item katalog baru wajib diberi sinonim lalu `bangun.mjs`.
+- **Rekap** (per tab, terbaru di atas) satu-satunya tempat respons/hasil tampil. Laptop kolom kanan, HP di bawah kotak cari.
+- **Timer nyata** mm:ss dengan target bebas/15/20/30 menit; tidak ada jam simulasi, biaya waktu, atau Tunggu. Transisi status memakai `aksi` (dihitung sejak masuk status saat ini), batas tindakan `maksAksi`, target urutan `targetUrutan` (ditampilkan, tidak dinilai).
+- **Skor**: tiap item kunci punya `tingkat` kritis/rekomendasi, kritis wajib `alasan`, minimal 1 kritis di Anamnesis, PF, Penunjang. Tulis di `tools/skor/kNN.txt` lalu `node tools/skor/skor.mjs terapkan kNN` (`dump kNN` untuk melihat item kunci). Rumus di `docs/design.md`; jangan diubah tanpa mengubah tes.
+- Skrip `tools/mig/` historis: jangan dijalankan ulang (menimpa `tingkat`, `aksi`, `targetUrutan`).
 
 ## Konversi
 

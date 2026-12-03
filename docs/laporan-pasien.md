@@ -4,6 +4,20 @@
 
 Lima kasus contoh. Semua isi pasien buatan AI dari kunci slide; **⚠ = keputusan yang perlu dicek pemilik.**
 
+## Pencarian, Rekap, timer nyata, debrief ringkas (2026-12-03)
+Berlaku sekarang; menggantikan butir lama tentang jam simulasi, biaya aksi, dan skor tindakan di bawah.
+- ⚠ Tingkat kritis/rekomendasi dan alasan item kritis dipilih AI per kasus (`tools/skor/kNN.txt`, 11–20 kritis per kasus); belum ditinjau pemilik.
+- ⚠ Tindakan benar dengan dosis/rute salah, di luar urutan (`maksAksi`), atau konsul dengan urgensi salah dapat setengah kredit (½).
+- ⚠ Penalti item tidak perlu/berbahaya pada kategori tanpa item kunci (mis. Stabilisasi pada kasus kronik) dibebankan ke skor keseluruhan, karena kategori itu tidak ikut rata-rata.
+- ⚠ Pilihan salah, mitos, dan pengecoh edukasi dihitung "tidak perlu" (−5); hanya yang bernilai `berbahaya` dihitung berbahaya (−25).
+- ⚠ Klasifikasi diagnosis ditampilkan BENAR/SALAH di kartu atas tetapi tidak mengubah angka skor.
+- ⚠ `targetUrutan` hanya ditampilkan pada item terkait di detail kategori (tercapai/tidak), tidak dinilai.
+- ⚠ Konversi menit ke aksi untuk transisi status: aksi = min(40, maks(5, bulat(menit/2))), dihitung sejak pasien masuk status saat ini; `maksMenit` → `maksAksi` (streptokinase 15, epinefrin 5).
+- ⚠ Timer hanya berjalan saat halaman terlihat (tab di latar belakang tidak dihitung).
+- ⚠ Pencarian fuzzy menoleransi 1 salah ketik untuk kata 4–7 huruf, 2 untuk ≥ 8 huruf, sehingga kadang memunculkan hasil jauh (mis. "diet" juga menemukan "ditetesi"). Hasil diurutkan menurut kecocokan, bukan kunci.
+- ⚠ Sinonim katalog (±2–5 per item) ditulis AI; kata yang belum ada di katalog (mis. edukasi hipoglikemia) memberi hasil kosong.
+- ⚠ Riwayat format lama (sebelum 2026-12-03-24) dibuka dengan debrief baru; waktunya memakai jam simulasi lama.
+
 ## Umum
 - ⚠ Data pasien dimuat dengan `fetch`, jadi Mode Pasien hanya jalan lewat http(s) (Pages atau server lokal), tidak lewat `file://`.
 - ⚠ Riwayat pasien disimpan di perangkat ini saja (tidak ikut Pindah Device/sync).

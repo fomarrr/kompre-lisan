@@ -274,6 +274,7 @@
     .phdr-id { flex: 1; min-width: 0; text-align: center; line-height: 1.25; }
     .phdr-id b { display: block; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .phdr-id span { font-size: 12px; color: rgb(var(--n-500)); }
+    .phdr-id > span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .mon { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin-top: 8px; padding: 6px; border-radius: 14px; background: #06090d; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .08); }
     .mon-c { display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 2px 0; }
     .mon-l { font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: rgb(255 255 255 / .55); }
@@ -283,12 +284,8 @@
     .mon.kilat { animation: monKilat 1.4s ease; }
     @keyframes monKilat { 0%, 30% { box-shadow: inset 0 0 0 2px #facc15; } 100% { box-shadow: inset 0 0 0 1px rgb(255 255 255 / .08); } }
     .pinfo { padding: 12px 2px 4px; }
-    .pwait { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 8px; }
-    .pwait-l { font-size: 12px; font-weight: 700; color: rgb(var(--n-600)); margin-right: 2px; }
-    .btn-wait { background: #2563eb; color: #fff; box-shadow: none; font-weight: 600; }
-    .btn-wait:hover { background: #1d4ed8; }
-    .pwait #pNext { margin-left: auto; }
-    .pans .btn-wait { margin-left: 6px; vertical-align: middle; }
+    .ptimer { font-weight: 700; color: rgb(var(--n-800)); transition: color .3s; }
+    .ptimer.lewat { color: rgb(var(--r-600)); }
     .pquote { margin: 12px 0 4px; padding: 2px 0 2px 14px; border-left: 3px solid rgb(var(--n-300)); font-size: 16px; line-height: 1.5; color: rgb(var(--n-800)); font-style: italic; }
     .prows { border-top: 1px solid var(--hairline); }
     .prow { display: grid; grid-template-columns: minmax(96px, 190px) 1fr; gap: 12px; align-items: start; padding: 10px 0; border-bottom: 1px solid var(--hairline); }
@@ -314,12 +311,60 @@
     @media (prefers-reduced-motion: reduce) { .pr.masuk { animation: none; } .mon.kilat { animation: none; } }
     /* Pasien format 2: universal catalog */
     .p2grid { display: grid; gap: 12px; }
-    @media (min-width: 1000px) { .p2grid { grid-template-columns: minmax(0, 1fr) 340px; align-items: start; }
+    @media (min-width: 1000px) { .p2grid { grid-template-columns: minmax(0, 1fr) 380px; align-items: start; }
       .p2side { position: sticky; top: calc(var(--phdr-h, 112px) + 60px); max-height: calc(100vh - var(--phdr-h, 112px) - 76px); overflow: auto; border-radius: var(--r-card); } }
-    /* A result shows once: in the Hasil panel on laptops (the row only says done), in the row itself on phones (no panel) */
-    @media (max-width: 999px) { .p2side { display: none; } .pselesai-lg { display: none; } }
-    @media (min-width: 1000px) { .phasil-hp { display: none; } }
-    .pselesai-lg { color: rgb(var(--g-700)); font-weight: 600; }
+    /* Search box: the only way to act in the search tabs */
+    .pcari-besar { width: 100%; min-height: 52px; padding: 12px 16px; border-radius: 14px; border: 1px solid var(--hairline); background: rgb(var(--n-50)); color: rgb(var(--n-900)); font: inherit; font-size: 17px; }
+    .pcari-besar:focus { outline: none; border-color: rgb(var(--a-500)); box-shadow: 0 0 0 3px rgb(var(--a-500) / .25); background: var(--surface-raised); }
+    .pcari-bantu { margin: 8px 2px 0; }
+    .pres-ul { list-style: none; margin: 10px 0 0; padding: 0; border-top: 1px solid var(--hairline); }
+    .pres { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 46px; padding: 10px 6px; border: 0; border-bottom: 1px solid var(--hairline); background: none; font: inherit; font-size: 15px; color: rgb(var(--n-900)); text-align: left; cursor: pointer; }
+    .pres:hover, .pres:focus-visible { background: rgb(var(--n-50)); outline: none; }
+    .pres:focus-visible { box-shadow: inset 3px 0 0 rgb(var(--a-500)); }
+    .pres[aria-disabled="true"] { color: rgb(var(--n-500)); cursor: default; }
+    .pres-s { font-size: 12px; color: rgb(var(--n-500)); }
+    .pbox { margin-top: 12px; padding: 12px; border-radius: 14px; background: rgb(var(--n-50)); box-shadow: inset 0 0 0 1px var(--hairline); }
+    /* Rekap: what was done and the patient's response, grouped by tab */
+    .prekap > .label { margin-bottom: 4px; }
+    .rkl { list-style: none; margin: 0; padding: 0 0 6px; }
+    .rk { padding: 8px 2px; border-top: 1px solid var(--hairline); font-size: 14px; line-height: 1.45; }
+    .rk:first-child { border-top: 0; }
+    .rk-h { display: flex; gap: 8px; align-items: baseline; }
+    .rk-h b { flex: 1; min-width: 0; font-weight: 600; font-size: 13px; color: rgb(var(--n-600)); }
+    .rk-t { font-size: 11px; color: rgb(var(--n-500)); flex: none; }
+    .rk-sub { font-size: 12px; color: rgb(var(--n-500)); }
+    .rk-r { margin-top: 2px; color: rgb(var(--n-900)); }
+    .rk-r p + p { margin-top: 2px; }
+    .rk.baru { animation: rkBaru 1.6s ease; border-radius: 8px; }
+    @keyframes rkBaru { 0%, 35% { background: rgb(var(--a-500) / .14); } 100% { background: transparent; } }
+    @media (prefers-reduced-motion: reduce) { .rk.baru { animation: none; } }
+    /* Debrief */
+    .dskor { display: flex; align-items: baseline; gap: 10px; margin-top: 10px; }
+    .dskor b { font-size: 44px; line-height: 1; letter-spacing: -0.03em; }
+    .pita-g { color: rgb(var(--g-600)); } .pita-y { color: rgb(var(--y-700)); } .pita-r { color: rgb(var(--r-600)); } .pita-n { color: rgb(var(--n-500)); }
+    .dsum { margin: 14px 0 0; display: grid; gap: 8px; }
+    .dsum > div { display: grid; grid-template-columns: minmax(110px, 170px) 1fr; gap: 10px; align-items: baseline; padding-top: 8px; border-top: 1px solid var(--hairline); }
+    .dsum dt { font-size: 13px; font-weight: 600; color: rgb(var(--n-600)); }
+    .dsum dd { margin: 0; }
+    .dfix { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+    .dfix li { display: flex; gap: 8px; align-items: baseline; }
+    .dfix .chip { flex: none; }
+    .dkat { list-style: none; margin: 0; padding: 0; }
+    .dkat a { display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 6px 2px; border-top: 1px solid var(--hairline); color: rgb(var(--n-900)); text-decoration: none; font-size: 15px; }
+    .dkat a:hover { background: rgb(var(--n-50)); }
+    .dkat b { font-size: 15px; }
+    .dchev { width: 14px; color: rgb(var(--n-400)); display: inline-flex; }
+    .dakhir { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; }
+    .dpersen { font-size: 26px; }
+    .dhitung { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 6px; color: rgb(var(--n-600)); }
+    .dhitung b { color: rgb(var(--n-900)); }
+    .dsec { margin-top: 14px; }
+    .dli { list-style: none; margin: 4px 0 0; padding: 0; }
+    .dli li { display: grid; grid-template-columns: 20px 1fr; gap: 8px; padding: 6px 0; border-top: 1px solid var(--hairline); font-size: 14px; line-height: 1.4; }
+    .dli p { margin-top: 1px; font-size: 13px; color: rgb(var(--n-600)); }
+    .dik { font-weight: 700; text-align: center; }
+    .dik.ok { color: rgb(var(--g-600)); } .dik.no { color: rgb(var(--r-600)); } .dik.setengah { color: rgb(var(--y-700)); } .dik.netral { color: rgb(var(--n-500)); }
+    @media (max-width: 480px) { .dsum > div { grid-template-columns: 1fr; gap: 2px; } }
     .pcari { margin-bottom: 10px; }
     .pkat { border-top: 1px solid var(--hairline); }
     .pkat:last-child { border-bottom: 1px solid var(--hairline); }
@@ -534,11 +579,11 @@
   <footer>Disusun dari catatan kasus angkatan sebelumnya<br /><span class="mono" id="verLabel"></span></footer>
 
   <noscript><p style="padding:16px">Aplikasi ini memerlukan JavaScript.</p></noscript>
-  <script>const APP_VERSION = '2026-12-03-23';</script>
-  <script src="data/pasien/index.js?v=2026-12-03-23"></script>
-  <script src="data/cases/index.js?v=2026-12-03-23"></script>
-  <script src="js/core.js?v=2026-12-03-23"></script>
-  <script src="js/qr.js?v=2026-12-03-23"></script>
-  <script src="js/app.js?v=2026-12-03-23"></script>
+  <script>const APP_VERSION = '2026-12-03-24';</script>
+  <script src="data/pasien/index.js?v=2026-12-03-24"></script>
+  <script src="data/cases/index.js?v=2026-12-03-24"></script>
+  <script src="js/core.js?v=2026-12-03-24"></script>
+  <script src="js/qr.js?v=2026-12-03-24"></script>
+  <script src="js/app.js?v=2026-12-03-24"></script>
 </body>
 </html>
