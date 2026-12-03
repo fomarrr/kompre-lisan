@@ -102,6 +102,7 @@ kl-ptekie | Ptekie | Periksa ptekie dan purpura | Tidak ada ptekie atau purpura.
 kl-rumpeleede | Rumpel-Leede | Lakukan uji tourniquet | Uji tourniquet negatif (< 10 ptekie per inci persegi). ;; Uji tourniquet negatif. ;; Tidak dilakukan pada bayi.
 kl-akantosis | Akantosis | Periksa lipatan kulit (akantosis nigrikans) | Tidak ada akantosis nigrikans.
 kl-lesi | Lesi kulit | Deskripsikan lesi kulit (efloresensi) | Tidak ada lesi kulit.
+kl-bcg | Parut BCG | Periksa parut BCG di lengan kanan atas | Parut BCG ada di lengan kanan atas.
 == Neurologis
 nr-gcs | Status mental | Nilai orientasi dan status mental | Orientasi orang, tempat, waktu baik. ;; Kontak baik, sesuai usia. ;; Kontak baik, menatap, mengikuti benda.
 nr-rangsang | Rangsang meningeal | Periksa kaku kuduk, Brudzinski, Kernig | Kaku kuduk, Brudzinski I–II, dan Kernig negatif.

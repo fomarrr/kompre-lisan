@@ -74,6 +74,8 @@ toxo | TORCH | 120 | o | IgM toksoplasma, rubela, CMV, HSV negatif. | IgM negati
 == Lab lain / Mikrobiologi
 bta | BTA sputum (SP) | 120 | poi | BTA negatif pada 2 spesimen (sewaktu, pagi). ;; BTA negatif (sputum induksi/bilas lambung). ;; BTA negatif (bilas lambung). | Negatif
 tcm | TCM (Xpert MTB/RIF) | 120 | poi | MTB not detected. | Not detected
+mantoux | Uji tuberkulin (Mantoux) | 4320 | poi | Indurasi 0 mm (negatif). | < 5 mm negatif; ≥ 10 mm positif (≥ 5 mm pada gizi buruk/HIV)
+skor-tb | Sistem skoring TB anak | 10 | poi | Tidak relevan untuk dewasa. ;; Skor total 2 (< 6). ;; Skor total 2 (< 6). | ≥ 6 sugestif TB anak
 kulturdarah | Kultur darah | 2880 | oi | Kultur darah 2 botol: tidak ada pertumbuhan kuman setelah 5 hari. | Steril
 swab-pcr | Swab PCR SARS-CoV-2 | 1440 | oi | Negatif | Negatif
 kulturuin | Kultur urin | 2880 | oi | Tidak ada pertumbuhan kuman bermakna (< 10.000 CFU/mL). | < 100.000 CFU/mL

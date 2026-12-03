@@ -703,6 +703,13 @@
   "temuan": "Tidak ada lesi kulit."
  },
  {
+  "id": "kl-bcg",
+  "grup": "Kulit",
+  "label": "Parut BCG",
+  "aksi": "Periksa parut BCG di lengan kanan atas",
+  "temuan": "Parut BCG ada di lengan kanan atas."
+ },
+ {
   "id": "nr-gcs",
   "grup": "Neurologis",
   "label": "Status mental",

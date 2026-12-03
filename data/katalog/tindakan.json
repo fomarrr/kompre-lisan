@@ -4920,6 +4920,11 @@
    "nama": "Kompres alkohol seluruh badan"
   },
   {
+   "id": "nf-balur",
+   "grup": "Nonfarmakologis",
+   "nama": "Balur bawang merah dan minyak di dada"
+  },
+  {
    "id": "nf-sendok",
    "grup": "Nonfarmakologis",
    "nama": "Masukkan sendok atau jari ke mulut saat kejang"
@@ -5073,6 +5078,21 @@
    "id": "ev-skrining-kontak",
    "grup": "Evaluasi dan skrining",
    "nama": "Skrining kontak serumah"
+  },
+  {
+   "id": "ev-sumber-tb",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Pastikan sumber penularan berobat teratur dan bermasker"
+  },
+  {
+   "id": "ev-imunisasi-kejar",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Rencanakan imunisasi kejar"
+  },
+  {
+   "id": "ev-resume",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Isi resume klinis dan formulir rujukan"
   },
   {
    "id": "ev-dahak",

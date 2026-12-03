@@ -45,6 +45,7 @@ pneumonia-anak | Pneumonia pada anak | bronkopneumonia
 pneumonia-aspirasi | Pneumonia aspirasi |
 tb-paru | Tuberkulosis paru | TB paru; TBC; koch pulmonum
 tb-ro | Tuberkulosis resistan obat | TB-RO; MDR-TB
+tb-milier | Tuberkulosis milier | TB milier; TB diseminata
 tb-ekstraparu | Tuberkulosis ekstraparu (limfadenitis/pleura) | TB kelenjar; efusi pleura TB
 tb-laten | Infeksi TB laten | ILTB
 bronkitis-akut | Bronkitis akut |

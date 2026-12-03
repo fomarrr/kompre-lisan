@@ -341,6 +341,15 @@
   ]
  },
  {
+  "id": "tb-milier",
+  "grup": "Respirasi",
+  "nama": "Tuberkulosis milier",
+  "sinonim": [
+   "TB milier",
+   "TB diseminata"
+  ]
+ },
+ {
   "id": "tb-ekstraparu",
   "grup": "Respirasi",
   "nama": "Tuberkulosis ekstraparu (limfadenitis/pleura)",

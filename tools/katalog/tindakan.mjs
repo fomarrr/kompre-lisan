@@ -408,6 +408,7 @@ nf-torniket | Rotating tourniquet di keempat tungkai
 nf-douching | Bilas vagina dengan antiseptik atau sabun sirih
 nf-tengadah | Kepala ditengadahkan dan berbaring telentang
 nf-kompres-alkohol | Kompres alkohol seluruh badan
+nf-balur | Balur bawang merah dan minyak di dada
 nf-sendok | Masukkan sendok atau jari ke mulut saat kejang
 nf-rendam | Rendam duduk air hangat
 nf-puasa | Puasa (persiapan operasi)
@@ -441,6 +442,9 @@ ev-syarat-mg | Cek syarat MgSO4 (refleks patela, urin, siapkan Ca glukonas)
 ev-kontrol | Jadwalkan kontrol untuk evaluasi respons terapi
 ev-pmo | Tunjuk PMO dan isi kartu pengobatan TB
 ev-skrining-kontak | Skrining kontak serumah
+ev-sumber-tb | Pastikan sumber penularan berobat teratur dan bermasker
+ev-imunisasi-kejar | Rencanakan imunisasi kejar
+ev-resume | Isi resume klinis dan formulir rujukan
 ev-dahak | Evaluasi dahak sesuai jadwal pengobatan TB
 ev-timbang | Timbang berat badan berkala
 ev-psikososial | Konseling psikososial pasien dan keluarga

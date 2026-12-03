@@ -1001,6 +1001,38 @@
   "rujukan": "Not detected"
  },
  {
+  "id": "mantoux",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "Uji tuberkulin (Mantoux)",
+  "waktuMenit": 4320,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Indurasi 0 mm (negatif).",
+  "rujukan": "< 5 mm negatif; ≥ 10 mm positif (≥ 5 mm pada gizi buruk/HIV)"
+ },
+ {
+  "id": "skor-tb",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "Sistem skoring TB anak",
+  "waktuMenit": 10,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": {
+   "dewasa": "Tidak relevan untuk dewasa.",
+   "anak": "Skor total 2 (< 6).",
+   "bayi": "Skor total 2 (< 6)."
+  },
+  "rujukan": "≥ 6 sugestif TB anak"
+ },
+ {
   "id": "kulturdarah",
   "grup": "Lab lain",
   "sub": "Mikrobiologi",
