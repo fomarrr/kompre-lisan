@@ -174,9 +174,11 @@
      "1.500 mL/24 jam"
     ],
     "anak": [
-     "20 mL/kg bolus",
+     "20 mL/kg dalam 1 jam",
      "10 mL/kg bolus",
-     "rumatan sesuai Holliday-Segar"
+     "rumatan sesuai Holliday-Segar",
+     "250 mL (10 mL/kg) dalam 8 jam",
+     "1.500 mL diguyur dalam 5 menit"
     ]
    }
   },
@@ -410,6 +412,11 @@
    "id": "ps-hangat",
    "grup": "Posisi",
    "nama": "Baringkan dan hangatkan pasien"
+  },
+  {
+   "id": "ps-tegak",
+   "grup": "Posisi",
+   "nama": "Dudukkan atau berdirikan pasien"
   },
   {
    "id": "kt-urin",
@@ -2199,8 +2206,12 @@
      "0,05–0,5 mcg/kg/menit drip"
     ],
     "anak": [
-     "0,01 mg/kg IM (maks 0,3 mg)",
-     "0,01 mg/kg IV (henti jantung)"
+     "0,01 mg/kg",
+     "0,01 mg/kg IV (henti jantung)",
+     "0,25 mg IV bolus cepat",
+     "1 mg IM",
+     "0,25 mg SC lengan atas",
+     "0,25 mcg IM"
     ]
    }
   },
@@ -3158,7 +3169,9 @@
      "50 mg IV"
     ],
     "anak": [
-     "1 mg/kg IV/IM"
+     "1–2 mg/kg",
+     "5 mg IM",
+     "100 mg IV"
     ]
    }
   },
@@ -3200,7 +3213,9 @@
      "1 g IV 3 hari (pulse)"
     ],
     "anak": [
-     "1–2 mg/kg IV"
+     "1–2 mg/kg",
+     "500 mg IV",
+     "5 mg oral"
     ]
    }
   },
@@ -4925,6 +4940,11 @@
    "nama": "Balur bawang merah dan minyak di dada"
   },
   {
+   "id": "nf-muntah",
+   "grup": "Nonfarmakologis",
+   "nama": "Rangsang muntah dengan jari"
+  },
+  {
    "id": "nf-sendok",
    "grup": "Nonfarmakologis",
    "nama": "Masukkan sendok atau jari ke mulut saat kejang"
@@ -5093,6 +5113,11 @@
    "id": "ev-resume",
    "grup": "Evaluasi dan skrining",
    "nama": "Isi resume klinis dan formulir rujukan"
+  },
+  {
+   "id": "ev-rencana-alergi",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Resepkan epinefrin auto-injector dan rencana aksi alergi"
   },
   {
    "id": "ev-dahak",

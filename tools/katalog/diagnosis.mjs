@@ -373,6 +373,9 @@ adiksi-alkohol | Gangguan penggunaan alkohol |
 adiksi-napza | Gangguan penggunaan NAPZA |
 == Kegawatdaruratan dan lainnya
 anafilaksis | Syok anafilaktik | anafilaksis
+anafilaksis-ringan | Anafilaksis tanpa syok | reaksi anafilaksis
+angioedema-herediter | Angioedema herediter |
+sinkop-vasovagal | Sinkop vasovagal | pingsan vasovagal
 syok-hipovolemik | Syok hipovolemik / hemoragik |
 dehidrasi | Dehidrasi |
 heat-stroke | Heat stroke |

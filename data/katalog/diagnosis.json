@@ -2495,6 +2495,28 @@
   ]
  },
  {
+  "id": "anafilaksis-ringan",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Anafilaksis tanpa syok",
+  "sinonim": [
+   "reaksi anafilaksis"
+  ]
+ },
+ {
+  "id": "angioedema-herediter",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Angioedema herediter",
+  "sinonim": []
+ },
+ {
+  "id": "sinkop-vasovagal",
+  "grup": "Kegawatdaruratan dan lainnya",
+  "nama": "Sinkop vasovagal",
+  "sinonim": [
+   "pingsan vasovagal"
+  ]
+ },
+ {
   "id": "syok-hipovolemik",
   "grup": "Kegawatdaruratan dan lainnya",
   "nama": "Syok hipovolemik / hemoragik",

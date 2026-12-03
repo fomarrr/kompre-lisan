@@ -65,6 +65,13 @@
    "1.840 mL dalam 1 jam"
   ]
  },
+ "cr-nacl": {
+  "anak": [
+   "20 mL/kg dalam 1 jam",
+   "250 mL (10 mL/kg) dalam 8 jam",
+   "1.500 mL diguyur dalam 5 menit"
+  ]
+ },
  "cr-rl": {
   "dewasa": [
    "RL 500 cc/8 jam",
@@ -85,11 +92,27 @@
    "5 mg rektal tiap 8 jam rutin"
   ]
  },
+ "difenhidramin": {
+  "anak": [
+   "1–2 mg/kg",
+   "5 mg IM",
+   "100 mg IV"
+  ]
+ },
  "diosmin": {
   "dewasa": [
    "500 mg 2x/hari",
    "2 g 2x/hari",
    "500 mg 2x/hari, 3 hari"
+  ]
+ },
+ "epinefrin": {
+  "anak": [
+   "0,01 mg/kg",
+   "0,25 mg IV bolus cepat",
+   "1 mg IM",
+   "0,25 mg SC lengan atas",
+   "0,25 mcg IM"
   ]
  },
  "f75": {
@@ -164,6 +187,13 @@
    "1 x 10 mg tablet",
    "Dewasa 1 x 10 mg",
    "3 x 2,5 mg"
+  ]
+ },
+ "metilprednisolon": {
+  "anak": [
+   "1–2 mg/kg",
+   "500 mg IV",
+   "5 mg oral"
   ]
  },
  "metronidazol": {

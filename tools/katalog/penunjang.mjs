@@ -92,6 +92,7 @@ kultur-jamur | Kultur jamur | 4320 | o | Tidak tumbuh jamur. | –
 == Lab lain / Hormon dan imunologi
 tiroid | TSH dan FT4 | 120 | o | TSH 1,5 mIU/L; FT4 1,2 ng/dL. ;; TSH 2,0 mIU/L; FT4 1,3 ng/dL. ;; TSH 3,0 mIU/L; FT4 1,4 ng/dL. | TSH 0,4–4,0 mIU/L; FT4 0,8–1,8 ng/dL
 ige | IgE total serum | 1440 | o | IgE total 60 IU/mL | < 100 IU/mL (dewasa)
+triptase | Triptase serum | 1440 | o | Triptase 4 ng/mL. | < 11,4 ng/mL
 ebv | IgA VCA dan EA EBV | 4320 | o | Nonreaktif | Nonreaktif
 skin-prick | Skin prick test | 30 | o | Negatif terhadap alergen yang diuji. | –
 pnif | Peak nasal inspiratory flow | 10 | o | PNIF 120 L/menit | Anak > 80 L/menit; dewasa > 100 L/menit

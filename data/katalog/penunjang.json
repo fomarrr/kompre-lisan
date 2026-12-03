@@ -1247,6 +1247,20 @@
   "rujukan": "< 100 IU/mL (dewasa)"
  },
  {
+  "id": "triptase",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "Triptase serum",
+  "waktuMenit": 1440,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Triptase 4 ng/mL.",
+  "rujukan": "< 11,4 ng/mL"
+ },
+ {
   "id": "ebv",
   "grup": "Lab lain",
   "sub": "Hormon dan imunologi",

@@ -38,7 +38,7 @@ iv-kedua | Pasang IV line kedua
 iv-io | Akses intraoseus
 iv-cvc | Pasang kateter vena sentral
 == Cairan dan darah
-cr-nacl | NaCl 0,9% | IV | 500 mL bolus; 1.000 mL diguyur; rumatan 20 tpm; 1.500 mL/24 jam | 20 mL/kg bolus; 10 mL/kg bolus; rumatan sesuai Holliday-Segar
+cr-nacl | NaCl 0,9% | IV | 500 mL bolus; 1.000 mL diguyur; rumatan 20 tpm; 1.500 mL/24 jam | 20 mL/kg dalam 1 jam; 10 mL/kg bolus; rumatan sesuai Holliday-Segar
 cr-rl | Ringer laktat | IV | 500 mL bolus; 1.000 mL diguyur; rumatan 20 tpm | 20 mL/kg bolus; 30 mL/kg dalam 1 jam lalu 70 mL/kg dalam 5 jam (rencana C); rumatan sesuai Holliday-Segar
 cr-d5 | Dekstrosa 5% | IV | rumatan 20 tpm; 500 mL/8 jam | rumatan sesuai Holliday-Segar
 cr-d10 | Dekstrosa 10% | IV | 1 kolf/6 jam; 500 mL/8 jam | 2 mL/kg bolus; rumatan
@@ -59,6 +59,7 @@ ps-tungkai | Posisi syok (tungkai diangkat)
 ps-miringkiri | Posisi miring kiri
 ps-logroll | Log roll dan alas keras
 ps-hangat | Baringkan dan hangatkan pasien
+ps-tegak | Dudukkan atau berdirikan pasien
 == Kateter dan selang
 kt-urin | Pasang kateter urin
 kt-ngt | Pasang NGT
@@ -182,7 +183,7 @@ amiodaron | Amiodaron | IV, PO | 150 mg IV dalam 10 menit; 300 mg IV bolus (hent
 adenosin | Adenosin | IV | 6 mg IV cepat lalu 12 mg | 0,1 mg/kg IV cepat
 == Vasoaktif dan resusitasi
 atropin | Sulfas atropin | IV | 0,5 mg IV (ulang tiap 3–5 menit, maks 3 mg); 1 mg IV; 1–2 mg IV ulang sampai atropinisasi (organofosfat) | 0,02 mg/kg IV
-epinefrin | Epinefrin | IV, IM | 1 mg IV tiap 3–5 menit (henti jantung); 0,3–0,5 mg IM (1:1.000) paha anterolateral; 0,05–0,5 mcg/kg/menit drip | 0,01 mg/kg IM (maks 0,3 mg); 0,01 mg/kg IV (henti jantung)
+epinefrin | Epinefrin | IV, IM | 1 mg IV tiap 3–5 menit (henti jantung); 0,3–0,5 mg IM (1:1.000) paha anterolateral; 0,05–0,5 mcg/kg/menit drip | 0,01 mg/kg; 0,01 mg/kg IV (henti jantung)
 norepinefrin | Norepinefrin | IV | 0,05–0,5 mcg/kg/menit IV | 0,05–1 mcg/kg/menit
 dobutamin | Dobutamin | IV | 2–20 mcg/kg/menit IV | 2–20 mcg/kg/menit
 dopamin | Dopamin | IV | 5–20 mcg/kg/menit IV | 5–20 mcg/kg/menit
@@ -246,9 +247,9 @@ pseudoefedrin | Pseudoefedrin | PO | 3 x 60 mg; 3 x 120 mg
 triamsinolon-im | Triamsinolon injeksi IM | IM | 40 mg IM tiap bulan
 loratadin | Loratadin | PO | 1 x 10 mg | 1 x 5 mg (2–12 tahun, < 30 kg)
 montelukast | Montelukast | PO | 1 x 10 mg; 1 x 4 mg kunyah
-difenhidramin | Difenhidramin | IV, IM | 10–20 mg IV/IM; 50 mg IV | 1 mg/kg IV/IM
+difenhidramin | Difenhidramin | IV, IM | 10–20 mg IV/IM; 50 mg IV | 1–2 mg/kg
 deksametason | Deksametason | IV, IM, PO | 5 mg IV; 10 mg IV; 3 x 0,5 mg PO; 2 x 6 mg IM 2 hari (pematangan paru) | 0,15–0,6 mg/kg IV; 0,6 mg/kg PO dosis tunggal (croup)
-metilprednisolon | Metilprednisolon | IV, PO | 125 mg IV; 40 mg IV; 3 x 4 mg PO; 1 g IV 3 hari (pulse) | 1–2 mg/kg IV
+metilprednisolon | Metilprednisolon | IV, PO | 125 mg IV; 40 mg IV; 3 x 4 mg PO; 1 g IV 3 hari (pulse) | 1–2 mg/kg
 hidrokortison | Hidrokortison | IV | 100 mg IV; 200 mg IV | 4 mg/kg IV
 prednison | Prednison | PO | 1 x 40 mg 5 hari; 1 x 5–10 mg; 1 mg/kg/hari | 1–2 mg/kg/hari (maks 40 mg)
 == Antikonvulsan dan neurologi
@@ -409,6 +410,7 @@ nf-douching | Bilas vagina dengan antiseptik atau sabun sirih
 nf-tengadah | Kepala ditengadahkan dan berbaring telentang
 nf-kompres-alkohol | Kompres alkohol seluruh badan
 nf-balur | Balur bawang merah dan minyak di dada
+nf-muntah | Rangsang muntah dengan jari
 nf-sendok | Masukkan sendok atau jari ke mulut saat kejang
 nf-rendam | Rendam duduk air hangat
 nf-puasa | Puasa (persiapan operasi)
@@ -445,6 +447,7 @@ ev-skrining-kontak | Skrining kontak serumah
 ev-sumber-tb | Pastikan sumber penularan berobat teratur dan bermasker
 ev-imunisasi-kejar | Rencanakan imunisasi kejar
 ev-resume | Isi resume klinis dan formulir rujukan
+ev-rencana-alergi | Resepkan epinefrin auto-injector dan rencana aksi alergi
 ev-dahak | Evaluasi dahak sesuai jadwal pengobatan TB
 ev-timbang | Timbang berat badan berkala
 ev-psikososial | Konseling psikososial pasien dan keluarga
