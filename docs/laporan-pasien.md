@@ -167,3 +167,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ NSAID supositoria (kunci konservatif slide) dinilai **berbahaya** karena kreatinin 1,8; parasetamol dipakai sebagai analgetik benar (bukan dari slide).
 - ⚠ Batu pelvis renal kanan 4 mm radiolusen (asam urat) buatan AI agar terapi konservatif slide (air, tamsulosin, Na bikarbonat) dan allopurinol berlaku; disposisi "rujuk" urologi karena hidronefrosis dan fungsi ginjal turun (keputusan AI).
 - ⚠ IPSS 12 (sedang) sebagai klasifikasi; kreatinin, asam urat, USG buatan AI.
+
+### k20: celah bibir dan langit-langit pada bayi 2 hari, puskesmas (kronik)
+- ⚠ Tidak ada obat di kunci slide: tidak ada jebakan dosis (peringatan validator dibiarkan); tindakan benar berupa teknik menyusui, dot Haberman, timbang BB, dan rujukan.
+- ⚠ Unilateral kiri komplet buatan AI (slide tidak menyebut sisi/luas pasien); dipakai sebagai klasifikasi.
+- ⚠ DD kosong karena slide tidak memuat DD; madu dan minum telentang sebagai berbahaya. TD bayi tidak diukur ("—").
+- ⚠ BB 2.850 g, GDS 58, DPL neonatus buatan AI.
