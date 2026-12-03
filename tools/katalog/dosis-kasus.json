@@ -6,6 +6,12 @@
    "AZT + 3TC + nevirapin 2 x 200 mg"
   ]
  },
+ "asamfolat": {
+  "anak": [
+   "250 mcg",
+   "250 mg/hari"
+  ]
+ },
  "bisoprolol": {
   "dewasa": [
    "1 x 5 mg",
@@ -86,6 +92,13 @@
    "4 g sekali minum"
   ]
  },
+ "sf": {
+  "anak": [
+   "180 mg/hari (3 tablet)",
+   "180 mg 3 x sehari",
+   "60 mg/hari"
+  ]
+ },
  "simvastatin": {
   "dewasa": [
    "1 x 20 mg",
@@ -97,6 +110,12 @@
   "dewasa": [
    "2 x 25 mg",
    "2 x 250 mg"
+  ]
+ },
+ "vitc": {
+  "anak": [
+   "60 mg",
+   "2 g/hari"
   ]
  }
 }

@@ -322,6 +322,20 @@
    }
   },
   {
+   "id": "cr-wb",
+   "grup": "Cairan dan darah",
+   "nama": "Transfusi whole blood",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 kantong",
+     "2 kantong cepat"
+    ]
+   }
+  },
+  {
    "id": "ps-semifowler",
    "grup": "Posisi",
    "nama": "Posisi semi-Fowler"
@@ -3408,6 +3422,10 @@
      "1 x 400 mcg",
      "1 x 1 mg",
      "1 x 5 mg"
+    ],
+    "anak": [
+     "250 mcg",
+     "250 mg/hari"
     ]
    }
   },
@@ -3518,6 +3536,39 @@
    }
   },
   {
+   "id": "vitc",
+   "golongan": "Vitamin, mineral, elektrolit",
+   "nama": "Vitamin C",
+   "rute": [
+    "PO"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 x 60 mg",
+     "1 x 100 mg",
+     "2 x 500 mg"
+    ],
+    "anak": [
+     "60 mg",
+     "2 g/hari"
+    ]
+   }
+  },
+  {
+   "id": "besi-iv",
+   "golongan": "Vitamin, mineral, elektrolit",
+   "nama": "Besi intravena (besi dekstran/sukrosa)",
+   "rute": [
+    "IV"
+   ],
+   "dosis": {
+    "dewasa": [
+     "100 mg IV",
+     "200 mg IV"
+    ]
+   }
+  },
+  {
    "id": "sf",
    "golongan": "Vitamin, mineral, elektrolit",
    "nama": "Sulfas ferosus",
@@ -3531,7 +3582,10 @@
     ],
     "anak": [
      "3 mg/kg/hari Fe elemental",
-     "6 mg/kg/hari Fe elemental (anemia)"
+     "6 mg/kg/hari Fe elemental (anemia)",
+     "180 mg/hari (3 tablet)",
+     "180 mg 3 x sehari",
+     "60 mg/hari"
     ]
    }
   },
@@ -4304,6 +4358,16 @@
    "id": "pr-manualplasenta",
    "grup": "Prosedur",
    "nama": "Manual plasenta"
+  },
+  {
+   "id": "pr-terminasi",
+   "grup": "Prosedur",
+   "nama": "Terminasi kehamilan (induksi)"
+  },
+  {
+   "id": "pr-akdr",
+   "grup": "Prosedur",
+   "nama": "Pemasangan AKDR"
   },
   {
    "id": "pr-injeksi-ia",

@@ -47,6 +47,7 @@ cr-koloid | Koloid (gelatin) | IV | 500 mL bolus | 10 mL/kg bolus
 cr-prc | Transfusi PRC | IV | 1 kantong; 2 kantong | 10 mL/kg; 15 mL/kg
 cr-tc | Transfusi trombosit | IV | 4 kantong; 6 kantong | 10 mL/kg
 cr-ffp | Transfusi FFP | IV | 2 kantong; 10–15 mL/kg | 10–15 mL/kg
+cr-wb | Transfusi whole blood | IV | 1 kantong; 2 kantong cepat
 == Posisi
 ps-semifowler | Posisi semi-Fowler
 ps-recovery | Posisi recovery
@@ -272,6 +273,8 @@ vitbkomp | Vitamin B kompleks | PO | 1 x 1 tablet; 3 x 1 tablet
 tiamin | Tiamin (vitamin B1) | IV, PO | 100 mg IV; 1 x 100 mg PO
 piridoksin | Piridoksin (vitamin B6) | PO | 1 x 10 mg; 1 x 25 mg | 1 x 10 mg
 vitb12 | Vitamin B12 (sianokobalamin) | IM, PO | 1.000 mcg IM; 1 x 50 mcg PO
+vitc | Vitamin C | PO | 1 x 60 mg; 1 x 100 mg; 2 x 500 mg
+besi-iv | Besi intravena (besi dekstran/sukrosa) | IV | 100 mg IV; 200 mg IV
 sf | Sulfas ferosus | PO | 3 x 200 mg; 1 x 200 mg | 3 mg/kg/hari Fe elemental; 6 mg/kg/hari Fe elemental (anemia)
 vitk | Vitamin K (fitomenadion) | IV, IM | 10 mg IV pelan; 10 mg IM | 1 mg IM (bayi baru lahir); 2–3 mg IV
 vitd | Vitamin D | PO | 1 x 1.000 IU; 1 x 5.000 IU | 400 IU/hari
@@ -347,6 +350,8 @@ pr-persalinan | Pertolongan persalinan normal (APN)
 pr-mak3 | Manajemen aktif kala III
 pr-kbi | Kompresi bimanual interna
 pr-manualplasenta | Manual plasenta
+pr-terminasi | Terminasi kehamilan (induksi)
+pr-akdr | Pemasangan AKDR
 pr-injeksi-ia | Injeksi kortikosteroid intraartikular
 == Nonfarmakologis
 nf-gizi | Terapi gizi medis (diet sesuai kebutuhan kalori)

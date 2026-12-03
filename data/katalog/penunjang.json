@@ -1001,6 +1001,20 @@
   "rujukan": "Steril"
  },
  {
+  "id": "swab-pcr",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "Swab PCR SARS-CoV-2",
+  "waktuMenit": 1440,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Negatif",
+  "rujukan": "Negatif"
+ },
+ {
   "id": "kulturuin",
   "grup": "Lab lain",
   "sub": "Mikrobiologi",
@@ -1094,6 +1108,20 @@
    "bayi": "SI 70 µg/dL; TIBC 330 µg/dL; saturasi transferin 21%; feritin 50 ng/mL"
   },
   "rujukan": "Feritin L 30–400, P 13–150 ng/mL; saturasi transferin 20–50%"
+ },
+ {
+  "id": "elektroforesis-hb",
+  "grup": "Lab lain",
+  "sub": "Hormon dan imunologi",
+  "label": "Elektroforesis hemoglobin",
+  "waktuMenit": 4320,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "HbA 97%; HbA2 2,5%; HbF 0,5%",
+  "rujukan": "HbA2 < 3,5%; HbF < 1%"
  },
  {
   "id": "ana",
