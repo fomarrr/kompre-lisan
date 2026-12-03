@@ -290,6 +290,17 @@ test("cekPasien2: GDP vs HbA1c default bertentangan; DM wajib override grup gluk
   assert.match(e, /grup glukosa: hba1c wajib di-override/);
 });
 
+test("cekPasien2: analit sama (Hb di DPL dan Hb POCT) wajib di-override bersama", () => {
+  const k = KAT();
+  k.penunjang.push({ id: "hb-poct", grup: "Bedside", sub: "Bedside", label: "Hb POCT", waktuMenit: 3, tersedia: ADA, normal: "Hb 14,8 g/dL", rujukan: "13–17", konsistensi: "hb" });
+  k.penunjang.find((x) => x.id === "dpl").konsistensi = "hb";
+  const p = PAS();
+  p.penunjang.dpl = { hasil: "Hb 9,0 g/dL; Ht 27%" };
+  assert.match(cekPasien2(p, k, KASUS()).errors.join("\n"), /grup hb: hb-poct wajib di-override bersama dpl/);
+  p.penunjang["hb-poct"] = { hasil: "Hb 9,1 g/dL" };
+  assert.deepEqual(cekPasien2(p, k, KASUS()).errors, []);
+});
+
 test("cekPasien2: status tak tercapai dan transisi ke tindakan tak dikenal", () => {
   const p = PAS();
   p.status.push({ id: "yatim", akhir: true, vital: V(90), deskripsi: "x" });

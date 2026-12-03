@@ -1,5 +1,5 @@
 // Mode Pasien data helpers. data/pasien/kNN.json is the source of truth; this file only makes writing one easier.
-//   node tools/pasien.mjs cek kNN        check one patient file against its case (same checks as the validator)
+//   node tools/pasien.mjs cek kNN        check one patient file against its case (same checks as the validator; format 1 and 2)
 //   node tools/pasien.mjs daftar         list the patient files and their option counts
 //   node tools/pasien.mjs kasus kNN      compact view of the case (segment ids, full treatment/diagnosis answers)
 // In a new script (e.g. in a scratch folder):
@@ -12,9 +12,10 @@ import path from "node:path";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 import { muatKasus } from "./kasus.mjs";
+import { muatKatalog, cekSatuPasien } from "./validate.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const { cekPasien, cekJumlahPasien, opsiDiagnosis } = createRequire(import.meta.url)("../js/core.js");
+const { opsiDiagnosis } = createRequire(import.meta.url)("../js/core.js");
 const tanpaKosong = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined));
 
 // Rows: label (1–3 words, must not give the answer away) and aksi (the action text shown on the row)
@@ -47,8 +48,7 @@ const fileIndex = path.join(root, "data/pasien/index.js");
 const bacaIndex = () => JSON.parse(fs.readFileSync(fileIndex, "utf8").match(/PASIEN_FILES\s*=\s*(\[[^\]]*\])/)[1]);
 
 export function cek(p) {
-  const r = cekPasien(p, kasusDari(p.id)), j = cekJumlahPasien(p);
-  r.errors.push(...j.errors); r.warnings.push(...j.warnings);
+  const r = cekSatuPasien(p, kasusDari(p.id), muatKatalog(root));
   for (const w of r.warnings) console.log("peringatan: " + w);
   for (const e of r.errors) console.log("ERROR: " + e);
   return r;
@@ -73,6 +73,11 @@ function main([cmd, id]) {
   } else if (cmd === "daftar") {
     for (const i of bacaIndex()) {
       const p = JSON.parse(fs.readFileSync(path.join(root, "data/pasien", `${i}.json`), "utf8"));
+      if (p.format === 2) {
+        const t = Object.values(p.tindakan || {}), n = (v) => t.filter((x) => x.nilai === v).length, k = (a) => Object.values(p[a] || {}).filter((x) => x.kunci).length;
+        console.log(`${i}\t${p.setting}\t${p.akut ? "akut" : "kronik"}\tformat 2: kunci anamnesis ${k("anamnesis")}, pf ${k("pf")}, penunjang ${k("penunjang")}; tindakan benar ${n("benar")}, netral ${n("netral")}, salah ${n("salah")}, berbahaya ${n("berbahaya")}; dd ${(p.diagnosis.dd || []).length}, penyerta ${(p.diagnosis.penyerta || []).length}, klasifikasi ${(p.diagnosis.klasifikasi || []).length}, status ${(p.status || []).length}`);
+        continue;
+      }
       const n = (v) => p.tindakan.filter((x) => x.nilai === v).length;
       console.log(`${i}\t${p.setting}\t${p.akut ? "akut" : "kronik"}\tanamnesis ${p.anamnesis.length}, pf ${p.pf.length}, pp ${p.pp.length}, tindakan ${p.tindakan.length} (benar ${n("benar")}, netral ${n("netral")}, salah ${n("salah")}, berbahaya ${n("berbahaya")}), diagnosis ${opsiDiagnosis(p).length}${p.diagnosis.klasifikasi ? " + klasifikasi" : ""}, edukasi ${p.edukasi.length}, status ${(p.status || []).length}`);
     }

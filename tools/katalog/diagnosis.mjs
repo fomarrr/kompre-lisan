@@ -177,6 +177,7 @@ hiperurisemia | Hiperurisemia |
 hipertiroid | Hipertiroidisme / penyakit Graves | Graves; tirotoksikosis
 krisis-tiroid | Krisis tiroid |
 hipotiroid | Hipotiroidisme |
+diabetes-insipidus | Diabetes insipidus |
 struma | Struma nodosa nontoksik | gondok
 cushing | Sindrom Cushing |
 insufisiensi-adrenal | Insufisiensi adrenal / krisis adrenal |

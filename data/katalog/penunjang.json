@@ -115,7 +115,8 @@
    "anak": "Hb 12,4 g/dL",
    "bayi": "Hb 11,4 g/dL"
   },
-  "rujukan": "L 13–17, P 12–15, anak 11,5–15,5, bayi 10,5–13,5 g/dL"
+  "rujukan": "L 13–17, P 12–15, anak 11,5–15,5, bayi 10,5–13,5 g/dL",
+  "konsistensi": "hb"
  },
  {
   "id": "ape",
@@ -172,7 +173,8 @@
    "anak": "Hb 12,5 g/dL; Ht 37%; eritrosit 4,6 juta/µL; leukosit 8.500/µL; trombosit 300.000/µL; MCV 82 fL; MCH 27 pg; MCHC 33 g/dL",
    "bayi": "Hb 11,5 g/dL; Ht 34%; eritrosit 4,3 juta/µL; leukosit 10.000/µL; trombosit 320.000/µL; MCV 78 fL; MCH 26 pg; MCHC 33 g/dL"
   },
-  "rujukan": "Hb L 13–17, P 12–15 g/dL; leukosit 4.000–10.000 (anak 5.000–14.500, bayi 6.000–17.500); trombosit 150.000–400.000"
+  "rujukan": "Hb L 13–17, P 12–15 g/dL; leukosit 4.000–10.000 (anak 5.000–14.500, bayi 6.000–17.500); trombosit 150.000–400.000",
+  "konsistensi": "hb"
  },
  {
   "id": "hitjenis",

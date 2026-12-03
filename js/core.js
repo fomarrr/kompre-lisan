@@ -855,7 +855,11 @@
   // Penalties: an unnecessary test/drug/consult costs a quarter point from its area; a wrong one half; a harmful one a full point
   const PENALTI = { tidakPerlu: 0.25, salah: 0.5, berbahaya: 1 };
   // Tests whose results must agree on one patient; when the final or comorbid diagnosis is listed, the core tests are overridden together
-  const KONSISTENSI = { glukosa: { inti: ["gds", "gdp", "hba1c"], diagnosis: ["dm2", "dm1", "prediabetes", "dm-gestasional", "kad", "hhs"] } };
+  // "sama": the tests measure the same analyte, so overriding one requires overriding all of them
+  const KONSISTENSI = {
+    glukosa: { inti: ["gds", "gdp", "hba1c"], diagnosis: ["dm2", "dm1", "prediabetes", "dm-gestasional", "kad", "hhs"] },
+    hb: { inti: ["dpl", "hb-poct"], sama: true, diagnosis: [] },
+  };
 
   const kelompokUsia = (tahun) => (num(tahun) < 1 ? "bayi" : num(tahun) < 18 ? "anak" : "dewasa");
   function pilihUsia(v, kelompok, jk, fallback = false) {
@@ -1087,7 +1091,8 @@
       if (x.konsistensi && !KONSISTENSI[x.konsistensi]) e(`penunjang ${x.id}: grup konsistensi tak dikenal: ${x.konsistensi}`);
       for (const k of KELOMPOK_USIA) for (const jk of ["L", "P"]) for (const m of labBertentangan(pilihUsia(x.normal, k, jk))) e(`penunjang ${x.id} (${k} ${jk}): ${m}`);
     }
-    for (const g of Object.values(KONSISTENSI)) for (const id of g.inti) if (!(kat.penunjang || []).some((x) => x.id === id)) e(`konsistensi: ${id} tidak ada di katalog penunjang`);
+    for (const [n, g] of Object.entries(KONSISTENSI)) if ((kat.penunjang || []).some((x) => x.konsistensi === n))
+      for (const id of g.inti) if (!(kat.penunjang || []).some((x) => x.id === id && x.konsistensi === n)) e(`konsistensi ${n}: ${id} tidak ada di katalog penunjang atau tanpa tanda grup`);
     const t = kat.tindakan || {};
     unik("tindakan", [...(t.stabilisasi || []), ...(t.obat || []), ...(t.prosedur || [])]);
     for (const x of [...(t.stabilisasi || []), ...(t.obat || []), ...(t.prosedur || [])]) {
@@ -1219,6 +1224,8 @@
     const dxPasien = [d.final, ...(d.penyerta || []).map((o) => o.id)];
     for (const [g, r] of Object.entries(KONSISTENSI)) if (r.diagnosis.some((x) => dxPasien.includes(x)))
       for (const id of r.inti) if (!(ovr(p, "penunjang", id) || {}).hasil) e(`grup ${g}: ${id} wajib di-override (hasil)`);
+    for (const [g, r] of Object.entries(KONSISTENSI)) if (r.sama && r.inti.some((id) => (ovr(p, "penunjang", id) || {}).hasil))
+      for (const id of r.inti) if (!(ovr(p, "penunjang", id) || {}).hasil) e(`grup ${g}: ${id} wajib di-override bersama ${r.inti.filter((x) => x !== id).join(", ")}`);
     return { errors, warnings };
   }
 
