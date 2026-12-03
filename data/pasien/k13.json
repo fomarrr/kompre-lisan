@@ -1,0 +1,741 @@
+{
+ "id": "k13",
+ "setting": "puskesmas",
+ "akut": false,
+ "keterangan": "Poli umum puskesmas; otoskop, garpu tala, dan DPL tersedia; miringotomi, uji alergi, dan foto sinus di RS.",
+ "identitas": "An. B, 6 tahun (diantar ibu)",
+ "keluhan": "Demam tinggi dan nyeri kedua telinga sejak 2 hari",
+ "pembuka": "(Ibu) Dok, anak saya demam tinggi 2 hari, katanya dua telinganya sakit, semalam rewel tidak bisa tidur.",
+ "vitalAwal": {
+  "td": "100/60",
+  "nadi": 104,
+  "napas": 22,
+  "suhu": 37.5,
+  "spo2": 99
+ },
+ "anamnesis": [
+  {
+   "id": "a-demam",
+   "label": "Demam",
+   "aksi": "Tanyakan demam",
+   "grup": "Demam",
+   "tanya": "Demamnya sejak kapan? Diukur berapa? Terus-menerus? Sudah diberi obat?",
+   "jawab": "Sejak 2 hari, diukur 39 °C, turun sebentar dengan parasetamol lalu naik lagi.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-telinga",
+   "label": "Nyeri telinga",
+   "aksi": "Tanyakan karakteristik nyeri telinga",
+   "grup": "Telinga",
+   "tanya": "Telinga mana yang sakit? Seberapa sakit? Ada keluar cairan, rasa penuh, berdenging, atau kurang dengar?",
+   "jawab": "Katanya dua-duanya sakit, kanan lebih, skalanya 7. Belum keluar cairan. Terasa penuh. Kalau dipanggil masih dengar.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-ispa",
+   "label": "Batuk pilek",
+   "aksi": "Tanyakan batuk pilek dan tenggorok",
+   "grup": "Faktor risiko",
+   "tanya": "Ada batuk, pilek, nyeri menelan, sakit gigi? Suka mengorek telinga?",
+   "jawab": "Batuk kering kadang, pilek, nyeri menelan 2 hari. Gigi tidak sakit. Tidak suka mengorek telinga.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-alergi",
+   "label": "Bersin",
+   "aksi": "Tanyakan bersin dan alergi",
+   "grup": "Faktor risiko",
+   "tanya": "Sering bersin-bersin? Kapan? Mengganggu?",
+   "jawab": "Sejak umur 4 tahun bersin pagi dan meler kalau kena AC atau debu, 2 kali seminggu, tidak mengganggu sekolah atau tidur. Suka gosok hidung.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-tidur",
+   "label": "Tidur",
+   "aksi": "Tanyakan mengorok dan kantuk",
+   "grup": "Tidur",
+   "tanya": "Tidurnya mengorok? Terbangun tersedak? Mengantuk siang?",
+   "jawab": "Mengorok, sejak sakit susah tidur. Pagi kelihatan mengantuk. Tidak pernah tersedak.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  {
+   "id": "a-riwayat",
+   "label": "Riwayat",
+   "aksi": "Tanyakan riwayat dan keluarga",
+   "grup": "Riwayat",
+   "tanya": "Pernah sakit telinga sebelumnya? Saudara ada yang sakit? Imunisasi?",
+   "jawab": "Baru pertama kali. Anak ketiga dari empat; dua kakaknya batuk pilek seminggu lalu. Imunisasi lengkap.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1",
+    "anamnesis/c3"
+   ]
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-umum",
+   "label": "KU, TTV, antropometri",
+   "aksi": "Nilai KU, TTV, BB, TB",
+   "grup": "Umum",
+   "nama": "Keadaan umum, tanda vital, antropometri",
+   "temuan": "Tampak sakit sedang. Nadi 104, napas 22, suhu 37,5 °C (setelah parasetamol). BB 22 kg, TB 123 cm.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-wajah",
+   "label": "Wajah",
+   "aksi": "Inspeksi wajah",
+   "grup": "Wajah",
+   "nama": "Wajah",
+   "temuan": "Allergic shiner +, allergic salute +, nasal crease +; tidak ada facies adenoid.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-kgb",
+   "label": "KGB",
+   "aksi": "Palpasi KGB sekitar telinga",
+   "grup": "Telinga",
+   "nama": "KGB pre- dan retroaurikuler",
+   "temuan": "Tidak membesar.",
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  {
+   "id": "f-otoskopi",
+   "label": "Otoskopi",
+   "aksi": "Lakukan otoskopi",
+   "grup": "Telinga",
+   "nama": "Otoskopi kedua telinga",
+   "temuan": "Kanan: tanpa furunkel atau nyeri mastoid, liang hiperemis, membran timpani intak, bulging dengan eksudat purulen di belakangnya, refleks cahaya jam 5, belum perforasi. Kiri: dalam batas normal.",
+   "kunci": true,
+   "segmen": [
+    "pf/c4"
+   ],
+   "gambar": [
+    {
+     "src": "img/k13/p202.jpg"
+    }
+   ]
+  },
+  {
+   "id": "f-penala",
+   "label": "Tes penala",
+   "aksi": "Tes Rinne, Weber, Schwabach",
+   "grup": "Telinga",
+   "nama": "Tes penala",
+   "temuan": "Rinne positif, Weber tidak ada lateralisasi, Schwabach sama dengan pemeriksa.",
+   "kunci": true,
+   "segmen": [
+    "pf/c5"
+   ]
+  },
+  {
+   "id": "f-hidung",
+   "label": "Hidung",
+   "aksi": "Rinoskopi anterior",
+   "grup": "Hidung",
+   "nama": "Rinoskopi anterior",
+   "temuan": "Edema konka inferior, sekret encer bening, sedikit livid; tidak ada sekret di meatus medius.",
+   "kunci": true,
+   "segmen": [
+    "pf/c6"
+   ]
+  },
+  {
+   "id": "f-tenggorok",
+   "label": "Tenggorok",
+   "aksi": "Periksa tenggorok",
+   "grup": "Tenggorok",
+   "nama": "Tenggorok",
+   "temuan": "Friedman II, geographic tongue, tidak ada cobblestone, tonsil T1–T1.",
+   "kunci": true,
+   "segmen": [
+    "pf/c7",
+    "pf/c10"
+   ]
+  },
+  {
+   "id": "f-rinoposterior",
+   "label": "Rinoskopi posterior",
+   "aksi": "Lakukan rinoskopi posterior",
+   "grup": "Tenggorok",
+   "nama": "Rinoskopi posterior",
+   "temuan": "Hipertrofi adenoid, dinding faring posterior hiperemis.",
+   "kunci": true,
+   "segmen": [
+    "pf/c8"
+   ]
+  },
+  {
+   "id": "f-skor",
+   "label": "Skor TNSS, ESS",
+   "aksi": "Hitung TNSS dan ESS",
+   "grup": "Skor",
+   "nama": "TNSS dan Epworth Sleepiness Scale",
+   "temuan": "TNSS total 5 (gatal 1, bersin 3, tersumbat 1). ESS 3.",
+   "kunci": true,
+   "segmen": [
+    "pf/c9"
+   ]
+  }
+ ],
+ "pp": [
+  {
+   "id": "dpl",
+   "label": "DPL",
+   "aksi": "Pesan darah perifer lengkap",
+   "grup": "Lab",
+   "tes": "Darah perifer lengkap",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Hb 12,4; leukosit 15.800 (neutrofil 78%, eosinofil 5%); trombosit 320.000",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "ige",
+   "label": "Uji alergi",
+   "aksi": "Pesan skin prick test dan IgE",
+   "grup": "Lab",
+   "tes": "Skin prick test, IgE total",
+   "tersedia": false,
+   "waktuMenit": 1440,
+   "hasil": "Positif tungau debu rumah; IgE total 260 IU/mL",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  {
+   "id": "sinus",
+   "label": "Foto sinus",
+   "aksi": "Pesan rontgen sinus paranasal",
+   "grup": "Pencitraan",
+   "tes": "Rontgen sinus paranasal",
+   "tersedia": false,
+   "waktuMenit": 1440,
+   "hasil": "Sinus paranasal tidak tampak perselubungan. Bayangan adenoid membesar.",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "kultur",
+   "label": "Kultur sekret",
+   "aksi": "Pesan kultur sekret telinga",
+   "grup": "Lab",
+   "tes": "Kultur sekret telinga",
+   "tersedia": true,
+   "waktuMenit": 4320,
+   "hasil": "Belum ada sekret untuk dikultur.",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Membran timpani belum perforasi; terapi empiris."
+  },
+  {
+   "id": "ct",
+   "label": "CT temporal",
+   "aksi": "Pesan CT mastoid",
+   "grup": "Pencitraan",
+   "tes": "CT scan tulang temporal",
+   "tersedia": false,
+   "waktuMenit": 1440,
+   "hasil": "Tidak tersedia.",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Tanpa tanda mastoiditis atau komplikasi intrakranial."
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "amoks",
+   "label": "Antibiotik",
+   "aksi": "Berikan antibiotik",
+   "nama": "Penisilin/ampisilin oral 7 hari",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "OMA stadium supurasi: antibiotik golongan penisilin 50–100 mg/kgBB/hari dibagi 4 dosis selama 7 hari (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "penisilin 4 x 50–100 mg/kgBB",
+     "benar": true,
+     "label": "50–100 mg/kgBB/hari dibagi 4 dosis, 7 hari"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "50–100 mg/kgBB tiap dosis, 4 x sehari",
+     "alasan": "50–100 mg/kgBB setiap dosis = empat kali dosis harian.",
+     "jebakan": "harian-perkali"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "Hanya 3 hari",
+     "alasan": "Lama terapi kurang dari 7 hari memicu kekambuhan.",
+     "jebakan": "frekuensi"
+    }
+   ],
+   "respons": "Resep sirup diberikan sesuai BB 22 kg.",
+   "segmen": [
+    "tatalaksana/c1",
+    "stadium/c2"
+   ]
+  },
+  {
+   "id": "para",
+   "label": "Parasetamol",
+   "aksi": "Berikan parasetamol",
+   "nama": "Parasetamol oral bila demam atau nyeri",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Analgetik-antipiretik pada OMA (slide stadium: analgetik).",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "lora",
+   "label": "Loratadin",
+   "aksi": "Berikan loratadin",
+   "nama": "Loratadin sirup",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Rinitis alergi intermiten ringan: antihistamin H1 (slide: anak 1 x 2,5 mg sirup).",
+   "dosisOpsi": [
+    {
+     "teks": "anak 1 x 2,5 mg sirup",
+     "benar": true,
+     "label": "Anak 1 x 2,5 mg sirup (1 mg/mL)"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "1 x 10 mg tablet",
+     "alasan": "Dosis dewasa.",
+     "jebakan": "dewasa-anak"
+    }
+   ],
+   "respons": "Diberikan.",
+   "segmen": [
+    "tatalaksana/c2"
+   ]
+  },
+  {
+   "id": "oksi",
+   "label": "Dekongestan",
+   "aksi": "Berikan oksimetazolin",
+   "nama": "Oksimetazolin semprot hidung",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Membuka tuba dan hidung: oksimetazolin anak 2 x 1 puff, maksimal beberapa hari (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "anak 2 x 1 puff",
+     "benar": true,
+     "label": "Anak 2 x 1 puff"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "Dewasa 2 x 2 puff",
+     "alasan": "Dosis dewasa.",
+     "jebakan": "dewasa-anak"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "1 puff tiap 2 jam",
+     "alasan": "Terlalu sering; risiko rinitis medikamentosa dan efek sistemik.",
+     "jebakan": "frekuensi"
+    }
+   ],
+   "respons": "Diajari cara semprot.",
+   "segmen": [
+    "tatalaksana/c3"
+   ]
+  },
+  {
+   "id": "rujuk",
+   "label": "Rujuk THT",
+   "aksi": "Rujuk ke THT",
+   "nama": "Rujuk THT untuk miringotomi dan evaluasi adenoid",
+   "grup": "rujukan",
+   "nilai": "benar",
+   "alasan": "Stadium supurasi dengan MT utuh: miringotomi; hipertrofi adenoid dan suspek OSA: nilai indikasi operasi (slide).",
+   "dosisOpsi": [],
+   "respons": "Surat rujukan dibuat.",
+   "segmen": [
+    "tatalaksana/c1",
+    "tatalaksana/c4"
+   ]
+  },
+  {
+   "id": "kontrol",
+   "label": "Kontrol",
+   "aksi": "Jadwalkan kontrol",
+   "nama": "Kontrol 3–5 hari atau bila keluar cairan",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Pantau respons antibiotik dan tanda perforasi atau mastoiditis.",
+   "dosisOpsi": [],
+   "respons": "Jadwal dicatat."
+  },
+  {
+   "id": "kodein",
+   "label": "Kodein",
+   "aksi": "Berikan kodein",
+   "nama": "Sirup kodein untuk nyeri dan batuk",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Kodein pada anak dengan mengorok dan suspek OSA berisiko depresi napas berat.",
+   "dosisOpsi": [],
+   "respons": "Anak tidur sangat dalam, napas lambat."
+  },
+  {
+   "id": "aspirin",
+   "label": "Aspirin",
+   "aksi": "Berikan aspirin",
+   "nama": "Aspirin untuk demam",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Aspirin pada anak dengan infeksi virus berisiko sindrom Reye.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "pseudodewasa",
+   "label": "Pseudoefedrin",
+   "aksi": "Berikan pseudoefedrin 2 x 120 mg",
+   "nama": "Pseudoefedrin 2 x 120 mg",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "kontraindikasi",
+   "alasan": "Dosis dewasa; anak 6–12 tahun 3 x 30 mg (slide).",
+   "dosisOpsi": [],
+   "respons": "Anak berdebar dan gelisah."
+  },
+  {
+   "id": "eritro",
+   "label": "Eritromisin",
+   "aksi": "Berikan eritromisin",
+   "nama": "Eritromisin oral",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Pilihan bila alergi penisilin (slide); pasien tidak alergi.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "ofloks",
+   "label": "Tetes telinga",
+   "aksi": "Berikan tetes telinga antibiotik",
+   "nama": "Ofloksasin tetes telinga",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Membran timpani masih utuh; tetes telinga tidak mencapai telinga tengah.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "h2o2",
+   "label": "Cuci H2O2",
+   "aksi": "Cuci telinga H2O2 3%",
+   "nama": "Cuci telinga H2O2 3% 3–5 hari",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "Untuk stadium perforasi dengan sekret (slide); MT pasien masih utuh.",
+   "dosisOpsi": [],
+   "respons": "Tidak bermanfaat."
+  },
+  {
+   "id": "adeno",
+   "label": "Adenoidektomi",
+   "aksi": "Langsung adenoidektomi",
+   "nama": "Adenotonsilektomi segera",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "Atasi infeksi akut dulu; indikasi operasi dinilai THT setelah tenang.",
+   "dosisOpsi": [],
+   "respons": "Ditunda."
+  },
+  {
+   "id": "minyak",
+   "label": "Tetes minyak",
+   "aksi": "Tetesi minyak hangat",
+   "nama": "Tetes minyak kelapa hangat ke telinga",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Praktik tradisional; tidak mengobati OMA dan berisiko infeksi liang telinga.",
+   "dosisOpsi": [],
+   "respons": "Telinga makin nyeri."
+  },
+  {
+   "id": "korek",
+   "label": "Bersihkan telinga",
+   "aksi": "Korek telinga dengan cotton bud",
+   "nama": "Bersihkan telinga dalam dengan cotton bud",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Tidak ada serumen; mengorek merusak liang dan bisa mendorong infeksi.",
+   "dosisOpsi": [],
+   "respons": "Liang telinga lecet."
+  },
+  {
+   "id": "steroid",
+   "label": "Steroid semprot",
+   "aksi": "Berikan steroid intranasal",
+   "nama": "Mometason semprot hidung",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Intermiten ringan cukup antihistamin ± dekongestan; steroid intranasal mulai intermiten sedang-berat (slide ARIA).",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "o2",
+   "label": "Oksigen",
+   "aksi": "Berikan oksigen",
+   "nama": "Oksigen nasal kanul",
+   "grup": "oksigen",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "SpO2 99%, tidak sesak.",
+   "dosisOpsi": [],
+   "respons": "Dipasang."
+  }
+ ],
+ "diagnosis": {
+  "kerja": "OMA aurikula dekstra stadium supurasi",
+  "sinonim": [
+   "OMA aurikula dekstra",
+   "Otitis media akut dekstra stadium supurasi",
+   "OMA AD stadium supurasi dengan rinitis alergi intermiten ringan dan hipertrofi adenoid",
+   "Otitis media akut",
+   "OMA stadium supurasi"
+  ],
+  "dd": [
+   {
+    "teks": "Otitis eksterna difus",
+    "alasan": "Tidak ada nyeri tekan tragus atau liang sempit; kelainan di membran timpani yang bulging."
+   },
+   {
+    "teks": "Furunkel liang telinga",
+    "alasan": "Tidak ada furunkel dan nyeri saat membuka mulut."
+   },
+   {
+    "teks": "Miringitis bulosa",
+    "alasan": "Tidak ada bula di membran timpani; ada eksudat purulen di telinga tengah."
+   },
+   {
+    "teks": "Otitis media efusi",
+    "alasan": "Ada demam, nyeri hebat, dan membran bulging dengan pus: akut supuratif."
+   },
+   {
+    "teks": "Tonsilitis dengan nyeri alih",
+    "alasan": "Tonsil T1–T1 tanpa eksudat; membran timpani kanan jelas abnormal."
+   }
+  ],
+  "pengecoh": [
+   {
+    "teks": "OMA bilateral",
+    "jenis": "derajat",
+    "alasan": "Telinga kiri normal pada otoskopi."
+   },
+   {
+    "teks": "OMA stadium perforasi",
+    "jenis": "derajat",
+    "alasan": "Membran timpani masih intak, belum ada sekret berdenyut."
+   },
+   {
+    "teks": "Mastoiditis akut",
+    "jenis": "komplikasi",
+    "alasan": "Tidak ada nyeri tekan mastoid atau bengkak retroaurikuler."
+   },
+   {
+    "teks": "Otitis media supuratif kronik",
+    "jenis": "komplikasi",
+    "alasan": "Pertama kali, membran utuh, keluhan 2 hari."
+   },
+   {
+    "teks": "Herpes zoster otikus",
+    "jenis": "lookalike",
+    "alasan": "Tidak ada vesikel atau paresis wajah."
+   },
+   {
+    "teks": "Impaksi serumen",
+    "jenis": "lookalike",
+    "alasan": "Liang telinga bersih, membran terlihat."
+   }
+  ],
+  "klasifikasi": {
+   "tanya": "Stadium OMA telinga kanan?",
+   "opsi": [
+    {
+     "teks": "Oklusi tuba",
+     "benar": false,
+     "alasan": "Membran bukan hanya retraksi; sudah bulging dengan pus."
+    },
+    {
+     "teks": "Hiperemis",
+     "benar": false,
+     "alasan": "Sudah ada eksudat purulen dan bulging."
+    },
+    {
+     "teks": "Supurasi",
+     "benar": true
+    },
+    {
+     "teks": "Perforasi",
+     "benar": false,
+     "alasan": "Membran masih intak tanpa sekret."
+    },
+    {
+     "teks": "Resolusi",
+     "benar": false,
+     "alasan": "Masih demam dan nyeri hebat."
+    }
+   ]
+  },
+  "segmen": [
+   "diagnosis/c1",
+   "diagnosis/c2",
+   "diagnosis/c3",
+   "diagnosis/c4"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "Habiskan antibiotik, kontrol; jangan memasukkan air atau benda ke telinga",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Hindari alergen (debu, AC kotor) dan cara pakai obat hidung",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e3",
+   "teks": "Etika batuk dan jaga jarak dari saudara yang sakit",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "e4",
+   "teks": "Tanda bahaya: cairan keluar, bengkak belakang telinga, demam menetap, sesak saat tidur",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ]
+  },
+  {
+   "id": "e5",
+   "teks": "Hentikan antibiotik begitu demam turun",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Antibiotik OMA diberikan 7 hari agar tidak kambuh."
+  },
+  {
+   "id": "e6",
+   "teks": "Telinga sakit karena masuk angin, cukup dikerok",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "OMA disebabkan infeksi telinga tengah setelah ISPA."
+  },
+  {
+   "id": "e7",
+   "teks": "Anak tidak boleh mandi sampai sembuh",
+   "kunci": false,
+   "jenis": "berlebihan",
+   "alasan": "Boleh mandi; cukup jaga air tidak masuk telinga."
+  }
+ ],
+ "disposisi": {
+  "benar": "rujuk",
+  "alasanOpsi": [
+   {
+    "teks": "Mulai antibiotik dan obat hidung, rujuk THT untuk miringotomi dan evaluasi adenoid",
+    "benar": true,
+    "jenis": "tepat"
+   },
+   {
+    "teks": "Pulang dengan parasetamol saja",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Stadium supurasi butuh antibiotik dan miringotomi."
+   },
+   {
+    "teks": "Antibiotik dan kontrol tanpa evaluasi THT",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "MT bulging utuh perlu miringotomi; adenoid dan suspek OSA perlu dinilai."
+   },
+   {
+    "teks": "Rawat inap untuk antibiotik IV",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Tanpa komplikasi; antibiotik oral cukup."
+   },
+   {
+    "teks": "Operasi adenoid dan tonsil segera",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Indikasi operasi dinilai setelah infeksi tenang."
+   }
+  ],
+  "penjelasan": {
+   "pulang": "OMA supurasi tanpa antibiotik dan drainase berisiko perforasi dan mastoiditis.",
+   "kontrol": "Antibiotik bisa dimulai di puskesmas, tetapi miringotomi dan evaluasi adenoid dilakukan THT.",
+   "rawat": "Anak stabil tanpa komplikasi; rawat inap berlebihan."
+  }
+ },
+ "catatan": [
+  "Slide menulis penisilin '4 x 50–100 mg/kgBB', tabel stadium menulis 50–100 mg/kgBB per hari dibagi 4 dosis.",
+  "Keluhan nyeri kedua telinga, tetapi otoskopi hanya kanan yang abnormal (slide)."
+ ]
+}

@@ -129,3 +129,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Otitis media ditafsirkan sebagai otitis media efusi (tanpa nyeri/demam, tuli konduktif); otoskopi kunci tanpa segmen karena PF slide tidak memuat telinga.
 - ⚠ Pseudoefedrin 3 x 120 mg (dosis dewasa di slide) dinilai berbahaya untuk anak 8 tahun.
 - ⚠ Klasifikasi ARIA persisten sedang-berat dari gangguan tidur dan sekolah (cerita buatan AI); eosinofil 9%, IgE 420 buatan AI.
+
+### k13: OMA stadium supurasi dengan rinitis alergi dan hipertrofi adenoid, puskesmas (kronik)
+- ⚠ Setting puskesmas: antibiotik dimulai, miringotomi dan evaluasi adenoid/OSA lewat rujukan THT (disposisi "rujuk"); slide tidak menyebut tempat miringotomi.
+- ⚠ Dosis penisilin mengikuti tabel stadium (50–100 mg/kgBB/hari dibagi 4); teks slide "4 x 50–100 mg/kgBB" ambigu.
+- ⚠ Loratadin anak 1 x 2,5 mg sirup mengikuti slide (lazimnya 5 mg untuk 6 tahun).
+- ⚠ Kodein (suspek OSA) dan aspirin (Reye) sebagai berbahaya; tidak dari slide. Leukosit 15.800 dan hasil uji alergi buatan AI.
