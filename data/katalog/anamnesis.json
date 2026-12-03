@@ -138,6 +138,13 @@
   "jawab": "Tidur nyenyak, Dok."
  },
  {
+  "id": "um-adl",
+  "grup": "Umum/konstitusi",
+  "label": "Aktivitas harian",
+  "aksi": "Tanyakan kemampuan aktivitas sehari-hari",
+  "jawab": "Masih bisa beraktivitas seperti biasa, Dok."
+ },
+ {
   "id": "mt-buram",
   "grup": "Mata",
   "label": "Pandangan kabur",

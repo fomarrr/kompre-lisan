@@ -20,6 +20,12 @@
    "Kapsul capsaicin per oral"
   ]
  },
+ "cr-rl": {
+  "dewasa": [
+   "RL 500 cc/8 jam",
+   "RL 500 cc/jam"
+  ]
+ },
  "flukonazol": {
   "dewasa": [
    "1 x 50 mg/hari",
@@ -31,7 +37,10 @@
   "dewasa": [
    "1 x 40 mg",
    "40 mg IV tiap 6 jam",
-   "1 x 400 mg"
+   "1 x 400 mg",
+   "2 x 40 mg IV",
+   "2 x 40 mg oral",
+   "400 mg IV bolus"
   ]
  },
  "ibuprofen": {
@@ -56,6 +65,18 @@
    "960 mg/hari dosis tunggal",
    "480 mg/hari",
    "2 x 960 mg/hari"
+  ]
+ },
+ "morfin": {
+  "dewasa": [
+   "2–4 mg",
+   "10 mg IV bolus"
+  ]
+ },
+ "ntg": {
+  "dewasa": [
+   "10–20 mg/menit",
+   "Bolus 200 IV sekaligus"
   ]
  },
  "parasetamol": {

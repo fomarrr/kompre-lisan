@@ -363,6 +363,7 @@ nf-turunbb | Program penurunan berat badan
 nf-latihan | Latihan low-impact dan penguatan otot
 nf-alatbantu | Alat bantu jalan dan pelindung sendi
 nf-urut | Pijat/urut keras di area nyeri
+nf-torniket | Rotating tourniquet di keempat tungkai
 == Evaluasi dan skrining
 ev-td-ulang | Ukur ulang TD pada kunjungan berikutnya
 ev-skor-kv | Hitung skor risiko kardiovaskular (Framingham/SCORE)

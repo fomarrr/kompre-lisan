@@ -23,6 +23,7 @@ um-bb | Perubahan BB | Tanyakan perubahan berat badan | Berat badan tetap, Dok. 
 um-nafsu | Nafsu makan | Tanyakan nafsu makan | Nafsu makan biasa, Dok. ;; Makannya biasa, Dok. ;; Menyusu biasa, kuat, Dok.
 um-keringat | Keringat malam | Tanyakan keringat malam | Tidak, Dok.
 um-tidur | Pola tidur | Tanyakan gangguan tidur | Tidur nyenyak, Dok.
+um-adl | Aktivitas harian | Tanyakan kemampuan aktivitas sehari-hari | Masih bisa beraktivitas seperti biasa, Dok.
 == Mata
 mt-buram | Pandangan kabur | Tanyakan pandangan kabur | Tidak, Dok, pandangan jelas. ;; Tidak ada keluhan melihat, Dok.
 mt-merah | Mata merah | Tanyakan mata merah | Tidak merah, Dok.

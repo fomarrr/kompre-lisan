@@ -191,7 +191,9 @@
     "dewasa": [
      "500 mL bolus",
      "1.000 mL diguyur",
-     "rumatan 20 tpm"
+     "rumatan 20 tpm",
+     "RL 500 cc/8 jam",
+     "RL 500 cc/jam"
     ],
     "anak": [
      "20 mL/kg bolus",
@@ -595,7 +597,9 @@
     "dewasa": [
      "2 mg dalam 10–30 menit",
      "1–5 mg IV",
-     "10 mg bolus IV cepat"
+     "10 mg bolus IV cepat",
+     "2–4 mg",
+     "10 mg IV bolus"
     ],
     "anak": [
      "0,05–0,1 mg/kg IV"
@@ -1713,7 +1717,9 @@
      "1 x 40 mg PO",
      "1 x 40 mg",
      "40 mg IV tiap 6 jam",
-     "1 x 400 mg"
+     "1 x 400 mg",
+     "2 x 40 mg oral",
+     "400 mg IV bolus"
     ],
     "anak": [
      "1 mg/kg IV"
@@ -1853,7 +1859,9 @@
    ],
    "dosis": {
     "dewasa": [
-     "10–20 mcg/menit IV, titrasi"
+     "10–20 mcg/menit IV, titrasi",
+     "10–20 mg/menit",
+     "Bolus 200 IV sekaligus"
     ]
    }
   },
@@ -4371,6 +4379,11 @@
    "id": "nf-urut",
    "grup": "Nonfarmakologis",
    "nama": "Pijat/urut keras di area nyeri"
+  },
+  {
+   "id": "nf-torniket",
+   "grup": "Nonfarmakologis",
+   "nama": "Rotating tourniquet di keempat tungkai"
   },
   {
    "id": "ev-td-ulang",

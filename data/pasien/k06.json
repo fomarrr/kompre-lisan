@@ -1,42 +1,36 @@
 {
  "id": "k06",
- "setting": "IGD",
+ "format": 2,
+ "setting": "igd",
  "akut": true,
  "keterangan": "IGD RS tipe C tanpa cath lab dan tanpa ekokardiografi; laboratorium, AGD, EKG, dan rontgen tersedia.",
- "identitas": "Tn. T, 75 tahun (diantar anaknya)",
+ "laporanAwal": {
+  "sumber": "Triase IGD",
+  "teks": "Tn. Tanah, 75 tahun, keluhan utama sesak napas mendadak sejak sekitar 2 hari yang lalu."
+ },
+ "identitas": {
+  "nama": "Tn. T",
+  "umur": 75,
+  "jk": "L"
+ },
  "keluhan": "Sesak napas mendadak sejak 2 hari",
  "pembuka": "(Anak pasien) Dok, bapak saya sesak sekali sejak 2 hari, sekarang jadi ngantuk terus, dipanggil susah nyambung.",
- "anamnesis": [
-  {
-   "id": "a-onset",
-   "label": "Onset",
-   "aksi": "Tanyakan onset sesak",
-   "grup": "Keluhan utama",
-   "tanya": "Sesaknya mulai kapan, mendadak atau pelan-pelan? Makin berat?",
+ "anamnesis": {
+  "ku-onset": {
    "jawab": "Mendadak 2 hari lalu, Dok, makin lama makin berat. Sejak tadi pagi jadi ngantuk.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-sifat",
-   "label": "Sifat sesak",
-   "aksi": "Tanyakan sifat sesak",
-   "grup": "Keluhan utama",
-   "tanya": "Sesaknya seperti apa? Ada bunyi ngik-ngik?",
+  "rs-sesak": {
    "jawab": "Napasnya cepat, seperti kehabisan napas. Tidak ada bunyi ngik-ngik.",
    "kunci": true,
    "segmen": [
     "anamnesis/c1"
    ]
   },
-  {
-   "id": "a-dada",
-   "label": "Nyeri dada",
-   "aksi": "Tanyakan nyeri dada",
-   "grup": "Penyerta dan penyingkir",
-   "tanya": "Bapak sempat mengeluh nyeri dada?",
+  "kv-nyeridada": {
    "jawab": "Iya, 2 hari lalu bilang dadanya berat kayak ditindih, keringat dingin, setengah jam. Setelah itu mulai sesak.",
    "kunci": true,
    "segmen": [
@@ -44,12 +38,7 @@
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-demam",
-   "label": "Demam, batuk",
-   "aksi": "Tanyakan demam dan batuk",
-   "grup": "Penyerta dan penyingkir",
-   "tanya": "Ada demam atau batuk berdahak?",
+  "um-demam": {
    "jawab": "Tidak demam. Batuk kering kalau malam.",
    "kunci": true,
    "segmen": [
@@ -57,24 +46,22 @@
     "anamnesis/c3"
    ]
   },
-  {
-   "id": "a-edema",
-   "label": "Kaki bengkak",
-   "aksi": "Tanyakan bengkak kaki",
-   "grup": "Penyerta dan penyingkir",
-   "tanya": "Kakinya bengkak?",
+  "rs-batuk": {
+   "jawab": "Tidak demam. Batuk kering kalau malam.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2",
+    "anamnesis/c3"
+   ]
+  },
+  "kv-edema": {
    "jawab": "Iya, dua-duanya bengkak seminggu ini.",
    "kunci": true,
    "segmen": [
     "anamnesis/c2"
    ]
   },
-  {
-   "id": "a-obat",
-   "label": "Kepatuhan obat",
-   "aksi": "Tanyakan obat dan kepatuhan",
-   "grup": "Pencetus",
-   "tanya": "Bapak minum obat rutin? Ada yang berhenti?",
+  "ob-rutin": {
    "jawab": "Obat darah tinggi dari puskesmas, katanya diminum teratur. Tidak ada yang berhenti.",
    "kunci": true,
    "segmen": [
@@ -82,24 +69,29 @@
     "anamnesis/c6"
    ]
   },
-  {
-   "id": "a-ortopnea",
-   "label": "Ortopnea, PND",
-   "aksi": "Tanyakan sesak berbaring dan malam",
-   "grup": "Pemberat dan peringan",
-   "tanya": "Sesak bertambah kalau berbaring? Terbangun malam karena sesak?",
+  "ob-kepatuhan": {
+   "jawab": "Obat darah tinggi dari puskesmas, katanya diminum teratur. Tidak ada yang berhenti.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3",
+    "anamnesis/c6"
+   ]
+  },
+  "kv-ortopnea": {
    "jawab": "Iya, tidak bisa tidur telentang, harus duduk. Malam terbangun sesak.",
    "kunci": true,
    "segmen": [
     "anamnesis/c4"
    ]
   },
-  {
-   "id": "a-doe",
-   "label": "Sesak aktivitas",
-   "aksi": "Tanyakan sesak saat aktivitas",
-   "grup": "Pemberat dan peringan",
-   "tanya": "Sebelum 2 hari ini, sesak kalau aktivitas?",
+  "kv-pnd": {
+   "jawab": "Iya, tidak bisa tidur telentang, harus duduk. Malam terbangun sesak.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  "kv-sesakaktivitas": {
    "jawab": "Sudah sebulan ini jalan ke kamar mandi saja ngos-ngosan, Dok. Kalau duduk masih enak.",
    "kunci": true,
    "segmen": [
@@ -107,214 +99,176 @@
     "anamnesis/c5"
    ]
   },
-  {
-   "id": "a-fungsi",
-   "label": "Aktivitas harian",
-   "aksi": "Tanyakan keterbatasan aktivitas",
-   "grup": "Kelas fungsional",
-   "tanya": "Sebulan ini masih bisa beraktivitas apa saja?",
+  "um-adl": {
    "jawab": "Hanya di rumah, jalan sedikit sudah capek. Mandi masih sendiri pelan-pelan.",
    "kunci": true,
    "segmen": [
     "anamnesis/c5"
    ]
   },
-  {
-   "id": "a-rpd",
-   "label": "RPD",
-   "aksi": "Tanyakan riwayat penyakit",
-   "grup": "Riwayat",
-   "tanya": "Pernah sakit jantung, pasang ring, DM, ginjal, asma, atau liver?",
+  "rpd-ht": {
    "jawab": "Darah tinggi sudah 15 tahun. Belum pernah pasang ring atau operasi. Gula, ginjal, asma, liver tidak ada.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
    ]
   },
-  {
-   "id": "a-rpk",
-   "label": "RPK",
-   "aksi": "Tanyakan penyakit keluarga",
-   "grup": "Riwayat",
-   "tanya": "Ada keluarga sakit jantung atau darah tinggi?",
+  "rpd-jantung": {
+   "jawab": "Darah tinggi sudah 15 tahun. Belum pernah pasang ring atau operasi. Gula, ginjal, asma, liver tidak ada.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c6"
+   ]
+  },
+  "rpk-jantung": {
    "jawab": "Kakaknya meninggal karena jantung.",
    "kunci": true,
    "segmen": [
     "anamnesis/c6"
    ]
   },
-  {
-   "id": "a-sosial",
-   "label": "Sosial",
-   "aksi": "Tanyakan sosial dan perawatan",
-   "grup": "Sosial",
-   "tanya": "Bapak kerja apa? Merokok? Siapa yang merawat? Pakai BPJS?",
+  "so-pekerjaan": {
    "jawab": "Pensiunan guru. Dulu perokok berat, berhenti 10 tahun lalu. Tinggal dengan saya. Pakai BPJS.",
    "kunci": true,
    "segmen": [
     "anamnesis/c7"
    ]
   },
-  {
-   "id": "a-trauma",
-   "label": "Imobilisasi",
-   "aksi": "Tanyakan imobilisasi lama",
-   "grup": "Penyerta dan penyingkir",
-   "tanya": "Ada operasi, lama berbaring, atau perjalanan jauh baru-baru ini?",
-   "jawab": "Tidak ada.",
-   "kunci": false,
-   "alasan": "Menyingkirkan emboli paru."
+  "kb-rokok": {
+   "jawab": "Pensiunan guru. Dulu perokok berat, berhenti 10 tahun lalu. Tinggal dengan saya. Pakai BPJS.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c7"
+   ]
   },
-  {
-   "id": "a-bak",
-   "label": "BAK",
-   "aksi": "Tanyakan kencing",
-   "grup": "Penyerta dan penyingkir",
-   "tanya": "Kencingnya berkurang?",
-   "jawab": "Agak sedikit 2 hari ini.",
-   "kunci": false
+  "ms-gerak": {
+   "jawab": "Tidak ada."
+  },
+  "gu-volume": {
+   "jawab": "Agak sedikit 2 hari ini."
   }
- ],
- "pf": [
-  {
-   "id": "f-ku",
-   "label": "KU, kesadaran",
-   "aksi": "Nilai KU dan kesadaran",
-   "grup": "Umum",
-   "nama": "Keadaan umum dan kesadaran",
+ },
+ "pf": {
+  "ku-umum": {
    "temuan": "Tampak sakit berat, kesadaran somnolen (GCS E3M6V4).",
    "kunci": true,
    "segmen": [
     "pf/c1"
    ]
   },
-  {
-   "id": "f-antro",
-   "label": "Antropometri",
-   "aksi": "Ukur BB, TB",
-   "grup": "Umum",
-   "nama": "Antropometri",
+  "ku-gcs": {
+   "temuan": "Tampak sakit berat, kesadaran somnolen (GCS E3M6V4).",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  "an-bbtb": {
    "temuan": "BB 104 kg, TB 150 cm.",
    "kunci": true,
    "segmen": [
     "pf/c2"
    ]
   },
-  {
-   "id": "f-ttv",
-   "label": "Tanda vital",
-   "aksi": "Ukur tanda vital",
-   "grup": "Umum",
-   "nama": "Tanda vital",
-   "temuan": "TD 158/112 mmHg, nadi 118 x/menit, napas 26 x/menit, suhu 36,7 °C, SpO2 86% udara ruang.",
+  "ttv-td": {
    "kunci": true,
    "segmen": [
     "pf/c3"
    ]
   },
-  {
-   "id": "f-mata",
-   "label": "Mata, mulut",
-   "aksi": "Periksa mata dan mulut",
-   "grup": "Kepala-leher",
-   "nama": "Mata dan mulut",
+  "ttv-nadi": {
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  "ttv-napas": {
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  "ttv-suhu": {
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  "ttv-spo2": {
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  "mt-konj": {
    "temuan": "Konjungtiva tidak pucat. Bibir sianosis ringan, higiene mulut cukup.",
    "kunci": true,
    "segmen": [
     "pf/c4"
    ]
   },
-  {
-   "id": "f-jvp",
-   "label": "JVP",
-   "aksi": "Ukur JVP",
-   "grup": "Kepala-leher",
-   "nama": "Leher",
+  "kp-mulut": {
+   "temuan": "Konjungtiva tidak pucat. Bibir sianosis ringan, higiene mulut cukup.",
+   "kunci": true,
+   "segmen": [
+    "pf/c4"
+   ]
+  },
+  "lh-jvp": {
    "temuan": "JVP meningkat 5 + 5 cmH2O.",
    "kunci": true,
    "segmen": [
     "pf/c5"
    ]
   },
-  {
-   "id": "f-dada",
-   "label": "Inspeksi dada",
-   "aksi": "Inspeksi dada",
-   "grup": "Toraks",
-   "nama": "Inspeksi dada",
+  "pr-inspeksi": {
    "temuan": "Retraksi sela iga dan napas cuping hidung.",
    "kunci": true,
    "segmen": [
     "pf/c6"
    ]
   },
-  {
-   "id": "f-paru",
-   "label": "Paru",
-   "aksi": "Auskultasi dan perkusi paru",
-   "grup": "Toraks",
-   "nama": "Pemeriksaan paru",
+  "pr-auskultasi": {
    "temuan": "Ronki basah halus bilateral hingga setengah lapang paru, redup di basal bilateral.",
    "kunci": true,
    "segmen": [
     "pf/c7"
    ]
   },
-  {
-   "id": "f-jantung",
-   "label": "Jantung",
-   "aksi": "Periksa jantung",
-   "grup": "Toraks",
-   "nama": "Pemeriksaan jantung",
+  "jt-auskultasi": {
    "temuan": "Batas jantung kiri melebar ke linea aksilaris anterior. S3 gallop, tidak ada murmur.",
    "kunci": true,
    "segmen": [
     "pf/c8"
    ]
   },
-  {
-   "id": "f-abd",
-   "label": "Abdomen",
-   "aksi": "Periksa abdomen",
-   "grup": "Abdomen",
-   "nama": "Pemeriksaan abdomen",
+  "ab-hepar": {
    "temuan": "Hepatomegali 2 jari bawah arkus kosta, asites minimal.",
    "kunci": true,
    "segmen": [
     "pf/c9"
    ]
   },
-  {
-   "id": "f-eks",
-   "label": "Ekstremitas",
-   "aksi": "Periksa ekstremitas",
-   "grup": "Ekstremitas",
-   "nama": "Ekstremitas",
+  "ek-edema": {
    "temuan": "Edema pitting kedua tungkai. Akral dingin, CRT 3 detik.",
    "kunci": true,
    "segmen": [
     "pf/c10"
    ]
   },
-  {
-   "id": "f-neuro",
-   "label": "Neurologis",
-   "aksi": "Periksa neurologis",
-   "grup": "Neurologis",
-   "nama": "Status neurologis",
-   "temuan": "Somnolen, pupil isokor, tidak ada lateralisasi.",
-   "kunci": false
+  "ek-akral": {
+   "temuan": "Edema pitting kedua tungkai. Akral dingin, CRT 3 detik.",
+   "kunci": true,
+   "segmen": [
+    "pf/c10"
+   ]
+  },
+  "nr-gcs": {
+   "temuan": "Somnolen, pupil isokor, tidak ada lateralisasi."
   }
- ],
- "pp": [
-  {
-   "id": "ekg",
-   "label": "EKG",
-   "aksi": "Pesan EKG 12 sadapan",
-   "grup": "EKG",
-   "tes": "EKG 12 sadapan",
-   "tersedia": true,
-   "waktuMenit": 5,
+ },
+ "penunjang": {
+  "ekg": {
    "hasil": "ST elevasi di II, III, aVF dengan depresi resiprokal di I dan aVL; gelombang Q di III (lihat gambar).",
    "kunci": true,
    "segmen": [
@@ -327,126 +281,84 @@
     }
    ]
   },
-  {
-   "id": "dpl",
-   "label": "DPL",
-   "aksi": "Pesan darah perifer lengkap",
-   "grup": "Lab",
-   "tes": "Darah perifer lengkap",
-   "tersedia": true,
-   "waktuMenit": 30,
+  "dpl": {
    "hasil": "Hb 13,8; Ht 41; leukosit 9.600; trombosit 245.000",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "elektrolit",
-   "label": "Elektrolit",
-   "aksi": "Pesan elektrolit",
-   "grup": "Lab",
-   "tes": "Elektrolit",
-   "tersedia": true,
-   "waktuMenit": 45,
+  "elektrolit": {
    "hasil": "Na 134; K 4,6; Cl 99",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "agd",
-   "label": "AGD",
-   "aksi": "Pesan analisis gas darah",
-   "grup": "Lab",
-   "tes": "Analisis gas darah",
-   "tersedia": true,
-   "waktuMenit": 15,
+  "agd": {
    "hasil": "pH 7,31; pCO2 48; pO2 52; HCO3 23; SaO2 85%",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "gds",
-   "label": "GDS",
-   "aksi": "Pesan gula darah sewaktu",
-   "grup": "Lab",
-   "tes": "Gula darah sewaktu",
-   "tersedia": true,
-   "waktuMenit": 10,
+  "gds": {
    "hasil": "GDS 146 mg/dL",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "faal",
-   "label": "Ginjal, hati",
-   "aksi": "Pesan Ur/Cr, SGOT/SGPT, albumin",
-   "grup": "Lab",
-   "tes": "Ureum, kreatinin, SGOT, SGPT, albumin",
-   "tersedia": true,
-   "waktuMenit": 60,
+  "ginjal": {
    "hasil": "Ureum 58; kreatinin 1,4; SGOT 64; SGPT 48; albumin 3,4",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "bnp",
-   "label": "NT-proBNP",
-   "aksi": "Pesan NT-proBNP",
-   "grup": "Lab",
-   "tes": "NT-proBNP",
-   "tersedia": true,
-   "waktuMenit": 60,
+  "hati": {
+   "hasil": "Ureum 58; kreatinin 1,4; SGOT 64; SGPT 48; albumin 3,4",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  "albumin": {
+   "hasil": "Ureum 58; kreatinin 1,4; SGOT 64; SGPT 48; albumin 3,4",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  "ntprobnp": {
    "hasil": "NT-proBNP 6.800 pg/mL",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "trop",
-   "label": "Troponin, CKMB",
-   "aksi": "Pesan troponin dan CKMB",
-   "grup": "Lab",
-   "tes": "Troponin I dan CKMB",
-   "tersedia": true,
-   "waktuMenit": 60,
+  "troponin": {
    "hasil": "Troponin I 2,8 ng/mL (meningkat); CKMB 42 U/L",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "lipid",
-   "label": "Profil lipid",
-   "aksi": "Pesan profil lipid",
-   "grup": "Lab",
-   "tes": "Profil lipid",
-   "tersedia": true,
-   "waktuMenit": 120,
+  "ckmb": {
+   "hasil": "Troponin I 2,8 ng/mL (meningkat); CKMB 42 U/L",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  "lipid": {
    "hasil": "Kolesterol total 210; LDL 138; HDL 36; TG 180",
    "kunci": true,
    "segmen": [
     "pp/c2"
    ]
   },
-  {
-   "id": "cxr",
-   "label": "Foto toraks",
-   "aksi": "Pesan foto toraks",
-   "grup": "Pencitraan",
-   "tes": "Foto toraks",
-   "tersedia": true,
-   "waktuMenit": 30,
+  "cxr": {
    "hasil": "Kardiomegali, sefalisasi, garis Kerley B, efusi pleura bilateral minimal (lihat gambar).",
    "kunci": true,
    "segmen": [
@@ -461,370 +373,199 @@
     }
    ]
   },
-  {
-   "id": "eko",
-   "label": "Ekokardiografi",
-   "aksi": "Pesan ekokardiografi",
-   "grup": "Pencitraan",
-   "tes": "Ekokardiografi",
-   "tersedia": false,
-   "waktuMenit": 60,
+  "eko": {
    "hasil": "Hipokinetik inferior, LVEF 35%.",
    "kunci": true,
    "segmen": [
     "pp/c4"
-   ]
+   ],
+   "tersedia": false
   },
-  {
-   "id": "ddimer",
-   "label": "D-dimer",
-   "aksi": "Pesan D-dimer",
-   "grup": "Lab",
-   "tes": "D-dimer",
-   "tersedia": true,
-   "waktuMenit": 60,
-   "hasil": "D-dimer 0,6 mg/L",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tanpa imobilisasi; gambaran klinis dan EKG mengarah ke ADHF ec ACS."
+  "ddimer": {
+   "hasil": "D-dimer 0,6 mg/L"
   },
-  {
-   "id": "pct",
-   "label": "Prokalsitonin",
-   "aksi": "Pesan prokalsitonin",
-   "grup": "Lab",
-   "tes": "Prokalsitonin",
-   "tersedia": true,
-   "waktuMenit": 120,
-   "hasil": "0,08 ng/mL (normal)",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Tidak demam, leukosit normal; tidak ada tanda infeksi."
+  "pct": {
+   "hasil": "0,08 ng/mL (normal)"
   },
-  {
-   "id": "ctkepala",
-   "label": "CT kepala",
-   "aksi": "Pesan CT kepala",
-   "grup": "Pencitraan",
-   "tes": "CT scan kepala",
-   "tersedia": true,
-   "waktuMenit": 60,
-   "hasil": "Tidak tampak perdarahan atau infark akut.",
-   "kunci": false,
-   "segmen": [],
-   "alasan": "Somnolen dijelaskan hipoksia-hiperkapnia; tanpa lateralisasi."
+  "ct-kepala": {
+   "hasil": "Tidak tampak perdarahan atau infark akut."
+  },
+  "hb-poct": {
+   "hasil": "Hb 13,8 g/dL"
   }
- ],
- "tindakan": [
-  {
-   "id": "o2",
-   "label": "Oksigen",
-   "aksi": "Berikan oksigen",
-   "nama": "Oksigen",
-   "grup": "oksigen",
+ },
+ "tindakan": {
+  "o2-nrm": {
    "nilai": "benar",
    "alasan": "Sesak dengan SpO2 86%: oksigen (slide).",
-   "dosisOpsi": [],
    "segmen": [
     "tata-akut/c1"
    ]
   },
-  {
-   "id": "posisi",
-   "label": "Posisi duduk",
-   "aksi": "Posisikan setengah duduk",
-   "nama": "Posisi setengah duduk",
-   "grup": "oksigen",
+  "ps-semifowler": {
    "nilai": "benar",
    "alasan": "Posisi setengah duduk mengurangi aliran balik vena dan sesak pada edema paru.",
-   "dosisOpsi": [],
    "respons": "Pasien tampak sedikit lebih lega."
   },
-  {
-   "id": "ivline",
-   "label": "IV line",
-   "aksi": "Pasang IV line",
-   "nama": "IV line maintenance RL",
-   "grup": "cairan",
+  "cr-rl": {
    "nilai": "benar",
    "alasan": "IV line maintenance (slide), bukan resusitasi cairan.",
-   "dosisOpsi": [
-    {
-     "teks": "RL 500 cc/8 jam",
-     "benar": true,
-     "label": "RL 500 cc/8 jam"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "RL 500 cc/jam",
-     "alasan": "Kecepatan resusitasi; pada kongesti memperberat edema paru.",
-     "jebakan": "dosis"
-    }
-   ],
+   "dosis": "RL 500 cc/8 jam",
    "respons": "IV line terpasang.",
    "segmen": [
     "tata-akut/c1"
    ]
   },
-  {
-   "id": "kateter",
-   "label": "Kateter urin",
-   "aksi": "Pasang kateter urin",
-   "nama": "Kateter urin untuk pantau produksi urin",
-   "grup": "monitoring",
+  "kt-urin": {
    "nilai": "benar",
    "alasan": "Pantau urine output dengan kateterisasi (slide).",
-   "dosisOpsi": [],
    "respons": "Kateter terpasang; urin 30 mL pekat.",
    "segmen": [
     "tata-akut/c2"
    ]
   },
-  {
-   "id": "furo",
-   "label": "Furosemid",
-   "aksi": "Berikan furosemid",
-   "nama": "Furosemid IV",
-   "grup": "obat",
+  "furosemid": {
    "nilai": "benar",
    "alasan": "Gejala kongesti: furosemid IV (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "furosemide 2 x 40 mg IV",
-     "benar": true,
-     "label": "2 x 40 mg IV"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "2 x 40 mg oral",
-     "alasan": "Pada edema paru akut diuretik diberikan IV; absorpsi oral buruk saat usus kongesti.",
-     "jebakan": "rute"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "400 mg IV bolus",
-     "alasan": "Sepuluh kali dosis; risiko hipovolemia, hipokalemia, ototoksik.",
-     "jebakan": "dosis"
-    }
-   ],
+   "dosis": "2 x 40 mg IV",
    "respons": "Diberikan; urin mulai keluar.",
    "segmen": [
     "tata-akut/c3",
     "tata-akut/c6"
    ]
   },
-  {
-   "id": "ntg",
-   "label": "Nitrogliserin",
-   "aksi": "Berikan nitrogliserin",
-   "nama": "Nitrogliserin drip",
-   "grup": "obat",
+  "ntg": {
    "nilai": "benar",
    "alasan": "Vasodilator hanya bila TD > 110 mmHg; TD pasien 158/112 (slide).",
-   "dosisOpsi": [
-    {
-     "teks": "nitrogliserin 10–20 mg/menit",
-     "benar": true,
-     "label": "10–20 /menit (dititrasi, slide: mg)"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "Bolus 200 IV sekaligus",
-     "alasan": "Bolus dosis maksimal sekaligus memicu hipotensi berat; nitrogliserin dititrasi.",
-     "jebakan": "dosis"
-    }
-   ],
+   "dosis": "10–20 mg/menit",
    "respons": "TD turun bertahap.",
    "segmen": [
     "tata-akut/c4"
    ]
   },
-  {
-   "id": "morfin",
-   "label": "Morfin",
-   "aksi": "Berikan morfin",
-   "nama": "Morfin IV",
-   "grup": "obat",
+  "morfin": {
    "nilai": "benar",
    "alasan": "Lini 1 algoritma edema paru: morfin IV 2–4 mg (slide); pantau depresi napas.",
-   "dosisOpsi": [
-    {
-     "teks": "morfin IV 2–4 mg",
-     "benar": true,
-     "label": "2–4 mg IV"
-    },
-    {
-     "teks": "x",
-     "benar": false,
-     "label": "10 mg IV bolus",
-     "alasan": "Bolus besar pada pasien somnolen berisiko henti napas.",
-     "jebakan": "dosis"
-    }
-   ],
+   "dosis": "2–4 mg",
    "respons": "Pasien lebih tenang; napas dipantau.",
    "segmen": [
     "tata-akut/c6"
    ]
   },
-  {
-   "id": "rujuk",
-   "label": "Rujuk",
-   "aksi": "Rujuk ke RS jantung",
-   "nama": "Rujuk untuk monitor gagal jantung dan angiografi",
-   "grup": "rujukan",
-   "nilai": "benar",
-   "alasan": "Rujuk untuk monitor gagal jantung (slide); RS ini tanpa cath lab.",
-   "dosisOpsi": [],
-   "waktu": {
-    "setelah": [
-     "o2",
-     "furo",
-     "ntg"
-    ],
-    "alasan": "Stabilkan dulu (oksigen, diuretik, vasodilator) sebelum transportasi; pasien somnolen dengan SpO2 86%."
-   },
-   "respons": "RS rujukan menerima.",
-   "segmen": [
-    "tata-lanjut/c2"
-   ]
-  },
-  {
-   "id": "guyur",
-   "label": "Cairan guyur",
-   "aksi": "Guyur NaCl 0,9%",
-   "nama": "NaCl 0,9% 1.000 mL diguyur",
-   "grup": "cairan",
+  "cr-nacl": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Edema paru, JVP naik, S3: cairan bolus memperberat kongesti dan hipoksia.",
-   "dosisOpsi": [],
    "respons": "Sesak makin berat, ronki meluas."
   },
-  {
-   "id": "diltiazem",
-   "label": "Diltiazem",
-   "aksi": "Berikan diltiazem IV",
-   "nama": "Diltiazem IV untuk takikardia",
-   "grup": "obat",
+  "diltiazem": {
    "nilai": "berbahaya",
-   "tipe": "kontraindikasi",
    "alasan": "Takikardia sinus adalah kompensasi; CCB non-dihidropiridin inotropik negatif memperburuk gagal jantung akut.",
-   "dosisOpsi": [],
    "respons": "TD turun, pasien makin lemah."
   },
-  {
-   "id": "bisoprolol",
-   "label": "Bisoprolol",
-   "aksi": "Berikan bisoprolol sekarang",
-   "nama": "Bisoprolol 1 x 10 mg di IGD",
-   "grup": "obat",
+  "bisoprolol": {
    "nilai": "salah",
-   "tipe": "waktu",
    "alasan": "Beta blocker dimulai setelah stabil (slide: terapi lanjutan); saat dekompensasi akut memperburuk curah jantung.",
-   "dosisOpsi": [],
    "respons": "Nadi turun, akral makin dingin."
   },
-  {
-   "id": "spiro",
-   "label": "Spironolakton",
-   "aksi": "Berikan spironolakton",
-   "nama": "Spironolakton sebagai diuretik utama",
-   "grup": "obat",
+  "spironolakton": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Diuretik lemah dan lambat; diuretik akut adalah furosemid IV. Spironolakton untuk obat pulang (slide).",
-   "dosisOpsi": [],
    "respons": "Tidak ada perubahan."
   },
-  {
-   "id": "hct",
-   "label": "HCT",
-   "aksi": "Berikan HCT",
-   "nama": "Hidroklorotiazid 25 mg oral",
-   "grup": "obat",
+  "hct": {
    "nilai": "salah",
-   "tipe": "segolongan",
    "alasan": "Tiazid oral tidak cukup cepat untuk edema paru akut.",
-   "dosisOpsi": [],
    "respons": "Tidak ada perubahan."
   },
-  {
-   "id": "aminofilin",
-   "label": "Aminofilin",
-   "aksi": "Berikan aminofilin",
-   "nama": "Aminofilin IV untuk sesak",
-   "grup": "obat",
+  "aminofilin": {
    "nilai": "salah",
-   "tipe": "usang",
    "alasan": "Sesak karena edema paru, bukan bronkospasme; aminofilin memicu takiaritmia.",
-   "dosisOpsi": [],
    "respons": "Nadi naik ke 130 x/menit."
   },
-  {
-   "id": "torniket",
-   "label": "Torniket",
-   "aksi": "Pasang torniket bergilir",
-   "nama": "Rotating tourniquet di keempat tungkai",
-   "grup": "prosedur",
+  "nf-torniket": {
    "nilai": "salah",
-   "tipe": "usang",
    "alasan": "Praktik lama untuk edema paru; sudah digantikan diuretik dan vasodilator.",
-   "dosisOpsi": [],
    "respons": "Tungkai kebiruan, sesak tetap."
   },
-  {
-   "id": "ceftri",
-   "label": "Antibiotik",
-   "aksi": "Berikan seftriakson",
-   "nama": "Seftriakson 2 g IV",
-   "grup": "obat",
+  "seftriakson": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Slide: antibiotik bila ada infeksi; pasien afebris, leukosit normal.",
-   "dosisOpsi": [],
    "respons": "Diberikan."
   },
-  {
-   "id": "cvc",
-   "label": "Kateter sentral",
-   "aksi": "Pasang CVC",
-   "nama": "Pasang kateter vena sentral dan arteri pulmonal",
-   "grup": "monitoring",
+  "iv-cvc": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Termasuk langkah lanjutan bila tidak respons (slide), bukan langkah awal.",
-   "dosisOpsi": [],
    "respons": "Pemasangan memakan waktu."
   },
-  {
-   "id": "intubasi",
-   "label": "Intubasi",
-   "aksi": "Intubasi sekarang",
-   "nama": "Intubasi dan ventilasi mekanik",
-   "grup": "oksigen",
+  "jn-intubasi": {
    "nilai": "netral",
-   "tipe": "berlebihan",
    "alasan": "Dipertimbangkan bila oksigen dan terapi awal gagal; lakukan dulu oksigen, diuretik, vasodilator.",
-   "dosisOpsi": [],
    "respons": "Persiapan intubasi dimulai."
   },
-  {
-   "id": "rujukdini",
-   "label": "Rujuk segera",
-   "aksi": "Rujuk sekarang",
-   "nama": "Rujuk segera sebelum stabilisasi",
-   "grup": "rujukan",
-   "nilai": "salah",
-   "tipe": "waktu",
-   "alasan": "Pasien somnolen, SpO2 86%: transportasi tanpa stabilisasi berisiko henti napas di jalan.",
-   "dosisOpsi": [],
-   "respons": "Ambulans dipanggil; pasien makin sesak."
+  "iv-perifer": {
+   "nilai": "benar",
+   "alasan": "Pasang IV line (slide)."
+  },
+  "o2-sm": {
+   "nilai": "netral",
+   "alasan": "Slide hanya menulis oksigen; dengan SpO2 86% dan distres napas NRM lebih tepat."
   }
- ],
+ },
+ "konsul": {
+  "sp-kardio": {
+   "nilai": "benar",
+   "cito": true,
+   "alasan": "Rujuk untuk monitor gagal jantung (slide); RS ini tanpa cath lab."
+  }
+ },
+ "edukasi": {
+  "gh-diet-gizi": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ],
+   "detail": "Gaya hidup sehat dan nutrisi"
+  },
+  "bahaya-stroke": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ],
+   "detail": "Edukasi tanda stroke"
+  },
+  "cegah-kambuh": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ],
+   "detail": "Hindari pencetus: berhenti obat, infeksi, ACS"
+  },
+  "obat-jangan-henti": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  "cegah-konferensi": {
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ],
+   "detail": "Konferensi keluarga: faktor pendukung dan penghambat serta peran keluarga"
+  },
+  "m-diuretik-henti": {
+   "nilai": "salah",
+   "alasan": "Putus obat adalah pencetus dekompensasi (slide)."
+  },
+  "m-minum-banyak": {
+   "nilai": "salah",
+   "alasan": "Asupan cairan dibatasi pada gagal jantung."
+  },
+  "m-makan-asin": {
+   "nilai": "salah",
+   "alasan": "Garam menahan cairan dan memperberat sesak."
+  }
+ },
  "status": [
   {
    "id": "awal",
@@ -840,8 +581,8 @@
     {
      "ke": "membaik",
      "dengan": [
-      "o2",
-      "furo",
+      "o2-nrm",
+      "furosemid",
       "ntg"
      ]
     },
@@ -849,26 +590,26 @@
      "ke": "gagalnapas",
      "menit": 30,
      "tanpa": [
-      "furo"
+      "furosemid"
      ]
     },
     {
      "ke": "overload",
      "dengan": [
-      "guyur"
+      "cr-nacl"
      ]
     },
     {
      "ke": "oksigen",
      "dengan": [
-      "o2"
+      "o2-nrm"
      ]
     },
     {
      "ke": "hipoksia",
      "menit": 5,
      "tanpa": [
-      "o2"
+      "o2-nrm"
      ]
     }
    ]
@@ -887,8 +628,8 @@
     {
      "ke": "membaik",
      "dengan": [
-      "o2",
-      "furo",
+      "o2-nrm",
+      "furosemid",
       "ntg"
      ]
     },
@@ -896,19 +637,19 @@
      "ke": "gagalnapas",
      "menit": 30,
      "tanpa": [
-      "furo"
+      "furosemid"
      ]
     },
     {
      "ke": "overload",
      "dengan": [
-      "guyur"
+      "cr-nacl"
      ]
     },
     {
      "ke": "oksigen",
      "dengan": [
-      "o2"
+      "o2-nrm"
      ]
     }
    ]
@@ -927,8 +668,8 @@
     {
      "ke": "membaik",
      "dengan": [
-      "o2",
-      "furo",
+      "o2-nrm",
+      "furosemid",
       "ntg"
      ]
     },
@@ -936,19 +677,19 @@
      "ke": "gagalnapas",
      "menit": 30,
      "tanpa": [
-      "furo"
+      "furosemid"
      ]
     },
     {
      "ke": "overload",
      "dengan": [
-      "guyur"
+      "cr-nacl"
      ]
     },
     {
      "ke": "diuresis",
      "dengan": [
-      "furo"
+      "furosemid"
      ]
     }
    ]
@@ -967,14 +708,14 @@
     {
      "ke": "membaik",
      "dengan": [
-      "o2",
+      "o2-nrm",
       "ntg"
      ]
     },
     {
      "ke": "overload",
      "dengan": [
-      "guyur"
+      "cr-nacl"
      ]
     }
    ]
@@ -993,8 +734,8 @@
     {
      "ke": "membaik",
      "dengan": [
-      "o2",
-      "furo",
+      "o2-nrm",
+      "furosemid",
       "ntg"
      ]
     },
@@ -1002,7 +743,7 @@
      "ke": "gagalnapas",
      "menit": 30,
      "tanpa": [
-      "furo"
+      "furosemid"
      ]
     }
    ]
@@ -1035,201 +776,84 @@
   }
  ],
  "diagnosis": {
-  "kerja": "ADHF ec ACS",
-  "sinonim": [
-   "ADHF ec ACS NYHA III",
-   "Gagal jantung akut dekompensasi ec sindrom koroner akut",
-   "Acute decompensated heart failure ec ACS",
-   "Gagal jantung akut ec ACS",
-   "ADHF"
-  ],
+  "final": "gja",
   "dd": [
    {
-    "teks": "Eksaserbasi PPOK",
+    "id": "ppok-eksaserbasi",
     "alasan": "Tanpa mengi, ronki basah halus bilateral dengan S3, JVP naik, kardiomegali dan Kerley B: kongesti jantung."
    },
    {
-    "teks": "Asma eksaserbasi",
+    "id": "asma-eksaserbasi",
     "alasan": "Tidak ada riwayat asma dan tanpa mengi."
    },
    {
-    "teks": "Pneumonia",
+    "id": "pneumonia",
     "alasan": "Afebris, leukosit normal, prokalsitonin normal; foto toraks gambaran kongesti bukan konsolidasi."
    },
    {
-    "teks": "AKI",
+    "id": "aki",
     "alasan": "Kreatinin 1,4 dan urin berkurang lebih cocok akibat hipoperfusi gagal jantung; sesak dan kongesti adalah masalah utama."
    },
    {
-    "teks": "Emboli paru",
+    "id": "emboli-paru",
     "alasan": "Tanpa imobilisasi; ada kongesti paru, S3, dan EKG infark inferior."
    }
   ],
-  "pengecoh": [
+  "penyerta": [
    {
-    "teks": "CHF kronik stabil",
-    "jenis": "derajat",
-    "alasan": "Perburukan mendadak 2 hari dengan somnolen dan edema paru: dekompensasi akut."
-   },
-   {
-    "teks": "Syok kardiogenik",
-    "jenis": "derajat",
-    "alasan": "TD 158/112, belum hipotensi."
-   },
-   {
-    "teks": "Edema paru akut ec krisis hipertensi tanpa ACS",
-    "jenis": "lookalike",
-    "alasan": "Ada nyeri dada berat 2 hari lalu, ST elevasi inferior, troponin naik: penyebabnya ACS."
-   },
-   {
-    "teks": "ADHF ec infeksi",
-    "jenis": "lookalike",
-    "alasan": "Afebris, leukosit dan prokalsitonin normal."
-   },
-   {
-    "teks": "Tamponade jantung",
-    "jenis": "lookalike",
-    "alasan": "Ada S3 dan ronki basah luas; tamponade dengan paru bersih, hipotensi, bunyi jantung menjauh."
-   },
-   {
-    "teks": "Sindrom obesitas hipoventilasi",
-    "jenis": "lookalike",
-    "alasan": "Obesitas berat, tetapi sesak akut dengan ronki, S3, dan kardiomegali menunjukkan kongesti."
-   },
-   {
-    "teks": "Stroke",
-    "jenis": "komplikasi",
-    "alasan": "Somnolen tanpa lateralisasi; membaik dengan koreksi oksigenasi."
+    "id": "stemi",
+    "alasan": "Etiologi (ADHF ec ACS): nyeri dada seperti ditindih 2 hari lalu, ST elevasi II, III, aVF, troponin I 2,8."
    }
   ],
-  "klasifikasi": {
-   "tanya": "Kelas fungsional NYHA (sebulan terakhir)?",
-   "opsi": [
-    {
-     "teks": "NYHA I",
-     "benar": false,
-     "alasan": "Sudah bergejala pada aktivitas ringan."
-    },
-    {
-     "teks": "NYHA II",
-     "benar": false,
-     "alasan": "Sesak muncul saat jalan ke kamar mandi, lebih ringan dari aktivitas biasa."
-    },
-    {
-     "teks": "NYHA III",
-     "benar": true
-    },
-    {
-     "teks": "NYHA IV",
-     "benar": false,
-     "alasan": "Sebulan terakhir masih nyaman saat duduk istirahat."
-    }
-   ]
+  "pengecoh": {
+   "gagal-jantung": "Perburukan mendadak 2 hari dengan somnolen dan edema paru: dekompensasi akut.",
+   "syok-kardiogenik": "TD 158/112, belum hipotensi.",
+   "ht-emergensi": "Ada nyeri dada berat 2 hari lalu, ST elevasi inferior, troponin naik: penyebabnya ACS.",
+   "tamponade": "Ada S3 dan ronki basah luas; tamponade dengan paru bersih, hipotensi, bunyi jantung menjauh.",
+   "stroke-iskemik": "Somnolen tanpa lateralisasi; membaik dengan koreksi oksigenasi."
   },
-  "segmen": [
-   "diagnosis/c1",
-   "diagnosis/c2"
+  "klasifikasi": [
+   {
+    "tanya": "Kelas fungsional NYHA (sebulan terakhir)?",
+    "opsi": [
+     {
+      "teks": "NYHA I",
+      "benar": false,
+      "alasan": "Sudah bergejala pada aktivitas ringan."
+     },
+     {
+      "teks": "NYHA II",
+      "benar": false,
+      "alasan": "Sesak muncul saat jalan ke kamar mandi, lebih ringan dari aktivitas biasa."
+     },
+     {
+      "teks": "NYHA III",
+      "benar": true
+     },
+     {
+      "teks": "NYHA IV",
+      "benar": false,
+      "alasan": "Sebulan terakhir masih nyaman saat duduk istirahat."
+     }
+    ]
+   }
   ]
  },
- "edukasi": [
-  {
-   "id": "e1",
-   "teks": "Gaya hidup sehat dan nutrisi",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c1"
-   ]
-  },
-  {
-   "id": "e2",
-   "teks": "Edukasi tanda stroke",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c2"
-   ]
-  },
-  {
-   "id": "e3",
-   "teks": "Hindari pencetus: berhenti obat, infeksi, ACS",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c3"
-   ]
-  },
-  {
-   "id": "e4",
-   "teks": "Konferensi keluarga: faktor pendukung dan penghambat serta peran keluarga",
-   "kunci": true,
-   "segmen": [
-    "edukasi/c4"
-   ]
-  },
-  {
-   "id": "e5",
-   "teks": "Bila bengkak hilang, obat jantung dan diuretik boleh dihentikan",
-   "kunci": false,
-   "jenis": "keliru",
-   "alasan": "Putus obat adalah pencetus dekompensasi (slide)."
-  },
-  {
-   "id": "e6",
-   "teks": "Minum air minimal 3 liter sehari agar ginjal sehat",
-   "kunci": false,
-   "jenis": "keliru",
-   "alasan": "Asupan cairan dibatasi pada gagal jantung."
-  },
-  {
-   "id": "e7",
-   "teks": "Sesak berarti kurang tenaga, perbanyak makan asin agar kuat",
-   "kunci": false,
-   "jenis": "mitos",
-   "alasan": "Garam menahan cairan dan memperberat sesak."
-  }
- ],
  "disposisi": {
   "benar": "rujuk",
-  "alasanOpsi": [
-   {
-    "teks": "Setelah stabil, rujuk ke RS dengan ICCU dan angiografi untuk monitor gagal jantung",
-    "benar": true,
-    "jenis": "tepat"
-   },
-   {
-    "teks": "Pulang dengan obat oral bila sesak berkurang",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "ADHF ec ACS butuh rawat dan monitoring ketat."
-   },
-   {
-    "teks": "Rawat di bangsal biasa tanpa monitor",
-    "benar": false,
-    "jenis": "ringan",
-    "alasan": "Risiko aritmia dan gagal napas; butuh monitor."
-   },
-   {
-    "teks": "Rujuk langsung sekarang tanpa terapi awal",
-    "benar": false,
-    "jenis": "lain",
-    "alasan": "Stabilkan dulu: oksigen, furosemid, nitrogliserin."
-   },
-   {
-    "teks": "Langsung intubasi dan rawat dengan ventilator walau sudah membaik",
-    "benar": false,
-    "jenis": "berlebihan",
-    "alasan": "Bila membaik dengan terapi awal, intubasi tidak perlu."
-   }
-  ],
   "penjelasan": {
    "pulang": "Gagal jantung akut dengan ACS tidak boleh pulang.",
-   "kontrol": "Rawat jalan terlalu ringan untuk pasien somnolen dengan edema paru.",
-   "rawat": "RS ini tanpa cath lab dan ekokardiografi; setelah stabil perlu dirujuk untuk monitor gagal jantung dan angiografi (slide)."
+   "pulang-kontrol": "Rawat jalan terlalu ringan untuk pasien somnolen dengan edema paru.",
+   "rawat-inap": "RS ini tanpa cath lab dan ekokardiografi; setelah stabil perlu dirujuk untuk monitor gagal jantung dan angiografi (slide).",
+   "icu": "Tidak ada indikasi perawatan intensif.",
+   "operasi": "Tidak ada indikasi tindakan bedah."
   }
  },
  "targetWaktu": [
   {
    "id": "t-ekg",
    "label": "EKG ≤ 10 menit",
-   "jenis": "pp",
+   "jenis": "penunjang",
    "ref": "ekg",
    "menit": 10
   },
@@ -1237,7 +861,7 @@
    "id": "t-furo",
    "label": "Furosemid IV ≤ 30 menit",
    "jenis": "tindakan",
-   "ref": "furo",
+   "ref": "furosemid",
    "menit": 30
   }
  ],
