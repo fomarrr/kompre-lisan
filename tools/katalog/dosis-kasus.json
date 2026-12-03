@@ -78,6 +78,12 @@
    "3 x 50 mg"
   ]
  },
+ "klotrimazol-vag": {
+  "dewasa": [
+   "1 g per vaginam",
+   "1 g oral"
+  ]
+ },
  "kotrimoksazol": {
   "dewasa": [
    "960 mg/hari dosis tunggal",
@@ -128,6 +134,20 @@
   "dewasa": [
    "2 x 25 mg",
    "2 x 250 mg"
+  ]
+ },
+ "tt": {
+  "dewasa": [
+   "0,5 mL IM lengan atas",
+   "5 mL IM",
+   "0,5 mL IV"
+  ]
+ },
+ "ttd": {
+  "dewasa": [
+   "60 mg elemental",
+   "Besi 60 mg + folat 400 mg, 1x/hari",
+   "Besi 180 mg/hari"
   ]
  },
  "vitc": {

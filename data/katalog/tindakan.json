@@ -3464,7 +3464,10 @@
    "dosis": {
     "dewasa": [
      "1 x 1 tablet",
-     "2 x 1 tablet"
+     "2 x 1 tablet",
+     "60 mg elemental",
+     "Besi 60 mg + folat 400 mg, 1x/hari",
+     "Besi 180 mg/hari"
     ]
    }
   },
@@ -3737,6 +3740,21 @@
    "dosis": {
     "dewasa": [
      "2 x oles 2–4 minggu"
+    ]
+   }
+  },
+  {
+   "id": "klotrimazol-vag",
+   "golongan": "Topikal kulit",
+   "nama": "Klotrimazol vaginal",
+   "rute": [
+    "per vaginam"
+   ],
+   "dosis": {
+    "dewasa": [
+     "1 g per vaginam",
+     "100 mg per vaginam 6 hari",
+     "1 g oral"
     ]
    }
   },
@@ -4164,7 +4182,10 @@
    ],
    "dosis": {
     "dewasa": [
-     "0,5 mL IM"
+     "0,5 mL IM",
+     "0,5 mL IM lengan atas",
+     "5 mL IM",
+     "0,5 mL IV"
     ],
     "anak": [
      "0,5 mL IM (DT/Td sesuai usia)"
@@ -4480,6 +4501,11 @@
    "nama": "Rotating tourniquet di keempat tungkai"
   },
   {
+   "id": "nf-douching",
+   "grup": "Nonfarmakologis",
+   "nama": "Bilas vagina dengan antiseptik atau sabun sirih"
+  },
+  {
    "id": "ev-td-ulang",
    "grup": "Evaluasi dan skrining",
    "nama": "Ukur ulang TD pada kunjungan berikutnya"
@@ -4518,6 +4544,11 @@
    "id": "ev-nyeri",
    "grup": "Evaluasi dan skrining",
    "nama": "Evaluasi nyeri dan fungsi saat kontrol"
+  },
+  {
+   "id": "ev-anc",
+   "grup": "Evaluasi dan skrining",
+   "nama": "Jadwalkan kontrol ANC sesuai usia kehamilan"
   }
  ]
 }

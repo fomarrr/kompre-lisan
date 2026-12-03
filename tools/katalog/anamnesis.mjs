@@ -192,6 +192,7 @@ kb-olahraga | Olahraga | Tanyakan aktivitas fisik dan olahraga | Jalan pagi kada
 kb-makan | Pola makan | Tanyakan pola makan | Makan tiga kali sehari, biasa, Dok. ;; Makan tiga kali sehari, Dok. ;; ASI, Dok.
 kb-narkoba | NAPZA | Tanyakan penggunaan NAPZA | Tidak, Dok. ;; Tidak, Dok. ;; Tidak relevan.
 kb-seks | Perilaku seksual | Tanyakan perilaku seksual berisiko | Tidak ada, Dok. ;; Tidak relevan. ;; Tidak relevan.
+kb-higiene | Kebiasaan higiene | Tanyakan cara membersihkan area kelamin dan jenis pakaian | Biasa saja, Dok, mandi dua kali sehari.
 == Obat dan alergi
 ob-rutin | Obat rutin | Tanyakan obat rutin | Tidak minum obat rutin, Dok.
 ob-keluhan | Obat untuk keluhan ini | Tanyakan obat yang sudah diminum untuk keluhan ini | Belum minum obat apa-apa, Dok.

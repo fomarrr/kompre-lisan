@@ -1328,6 +1328,13 @@
   }
  },
  {
+  "id": "kb-higiene",
+  "grup": "Kebiasaan",
+  "label": "Kebiasaan higiene",
+  "aksi": "Tanyakan cara membersihkan area kelamin dan jenis pakaian",
+  "jawab": "Biasa saja, Dok, mandi dua kali sehari."
+ },
+ {
   "id": "ob-rutin",
   "grup": "Obat dan alergi",
   "label": "Obat rutin",

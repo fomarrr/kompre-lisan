@@ -1071,6 +1071,62 @@
   "rujukan": "Negatif"
  },
  {
+  "id": "sediaan-basah",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "Sediaan basah dan KOH duh vagina",
+  "waktuMenit": 15,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Tidak tampak pseudohifa, ragi, flagel, atau clue cell.",
+  "rujukan": ""
+ },
+ {
+  "id": "ph-vagina",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "pH vagina",
+  "waktuMenit": 5,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "pH 4,0",
+  "rujukan": "3,8–4,5"
+ },
+ {
+  "id": "whiff",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "Whiff test",
+  "waktuMenit": 5,
+  "tersedia": {
+   "puskesmas": true,
+   "poli": true,
+   "igd": true
+  },
+  "normal": "Negatif, tidak amis.",
+  "rujukan": "Negatif"
+ },
+ {
+  "id": "kultur-jamur",
+  "grup": "Lab lain",
+  "sub": "Mikrobiologi",
+  "label": "Kultur jamur",
+  "waktuMenit": 4320,
+  "tersedia": {
+   "puskesmas": false,
+   "poli": true,
+   "igd": false
+  },
+  "normal": "Tidak tumbuh jamur.",
+  "rujukan": ""
+ },
+ {
   "id": "tiroid",
   "grup": "Lab lain",
   "sub": "Hormon dan imunologi",

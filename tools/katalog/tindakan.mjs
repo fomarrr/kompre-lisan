@@ -287,6 +287,7 @@ kcl | Kalium klorida | PO, IV | KSR 3 x 600 mg; KCl 25 mEq dalam 500 mL NaCl 0,9
 permetrin | Permetrin 5% krim | topikal | oles seluruh tubuh, diamkan 8–12 jam, ulang 1 minggu | oles seluruh tubuh (> 2 bulan), diamkan 8 jam
 salep24 | Salep 2-4 | topikal | 2 x oles 3 hari
 mikonazol | Mikonazol 2% krim | topikal | 2 x oles 2–4 minggu
+klotrimazol-vag | Klotrimazol vaginal | per vaginam | 1 g per vaginam; 100 mg per vaginam 6 hari
 ketokonazol-top | Ketokonazol 2% krim/sampo | topikal | 2 x oles; sampo 2 x seminggu
 hidrokortison-top | Hidrokortison 1–2,5% krim | topikal | 2 x oles tipis
 betametason | Betametason 0,1% krim | topikal | 2 x oles tipis
@@ -372,6 +373,7 @@ nf-latihan | Latihan low-impact dan penguatan otot
 nf-alatbantu | Alat bantu jalan dan pelindung sendi
 nf-urut | Pijat/urut keras di area nyeri
 nf-torniket | Rotating tourniquet di keempat tungkai
+nf-douching | Bilas vagina dengan antiseptik atau sabun sirih
 == Evaluasi dan skrining
 ev-td-ulang | Ukur ulang TD pada kunjungan berikutnya
 ev-skor-kv | Hitung skor risiko kardiovaskular (Framingham/SCORE)
@@ -381,6 +383,7 @@ ev-pantau-lab | Jadwalkan pemantauan lab dan kontrol berkala
 ev-vct | Konseling pra-tes dan persetujuan tes HIV
 ev-tes-pasangan | Tawarkan konseling dan tes untuk pasangan
 ev-nyeri | Evaluasi nyeri dan fungsi saat kontrol
+ev-anc | Jadwalkan kontrol ANC sesuai usia kehamilan
 `;
 
 export default { stabilisasi: bangun(STABIL, "grup"), obat: bangun(OBAT, "golongan"), prosedur: bangun(PROSEDUR, "grup") };

@@ -79,6 +79,10 @@ kulturuin | Kultur urin | 2880 | oi | Tidak ada pertumbuhan kuman bermakna (< 10
 kultursputum | Kultur sputum dan uji kepekaan | 2880 | oi | Flora normal saluran napas. | Flora normal
 gram | Pewarnaan Gram | 60 | oi | Tidak ditemukan kuman patogen. | Tidak ada kuman patogen
 koh | KOH kerokan kulit | 15 | poi | KOH 10%: tidak ditemukan hifa atau spora. | Negatif
+sediaan-basah | Sediaan basah dan KOH duh vagina | 15 | poi | Tidak tampak pseudohifa, ragi, flagel, atau clue cell. | –
+ph-vagina | pH vagina | 5 | poi | pH 4,0 | 3,8–4,5
+whiff | Whiff test | 5 | poi | Negatif, tidak amis. | Negatif
+kultur-jamur | Kultur jamur | 4320 | o | Tidak tumbuh jamur. | –
 == Lab lain / Hormon dan imunologi
 tiroid | TSH dan FT4 | 120 | o | TSH 1,5 mIU/L; FT4 1,2 ng/dL. ;; TSH 2,0 mIU/L; FT4 1,3 ng/dL. ;; TSH 3,0 mIU/L; FT4 1,4 ng/dL. | TSH 0,4–4,0 mIU/L; FT4 0,8–1,8 ng/dL
 besi | Profil besi (SI, TIBC, feritin) | 120 | o | L: SI 100 µg/dL; TIBC 300 µg/dL; saturasi transferin 33%; feritin 150 ng/mL // P: SI 90 µg/dL; TIBC 310 µg/dL; saturasi transferin 29%; feritin 80 ng/mL ;; SI 80 µg/dL; TIBC 320 µg/dL; saturasi transferin 25%; feritin 40 ng/mL ;; SI 70 µg/dL; TIBC 330 µg/dL; saturasi transferin 21%; feritin 50 ng/mL | Feritin L 30–400, P 13–150 ng/mL; saturasi transferin 20–50%
