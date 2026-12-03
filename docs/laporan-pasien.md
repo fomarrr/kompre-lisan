@@ -75,3 +75,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Lab selain TG 250 dan GDP 125 buatan AI (LDL 148, HDL 38, HbA1c 6,0%, TTGO 132) agar diagnosis tetap GDPT.
 - ⚠ Pasien sebenarnya memenuhi 4 kriteria sindrom metabolik (LP 92, TG 250, TD 150/95, GDP 125); tidak dipakai sebagai pengecoh atau kunci karena slide tidak menyebutnya.
 - ⚠ Tidak ada DD di slide, jadi `dd` kosong; ergotamin dan nifedipin SL sebagai "berbahaya".
+
+### k03: gagal jantung kronik, poli (kronik)
+- ⚠ Na diklofenak 2 x 25 mg ada di kunci slide tetapi dinilai **berbahaya** (NSAID pada gagal jantung) mengikuti aturan pemilik; dicatat di catatan debrief.
+- ⚠ Ramipril (resep slide) dinilai salah bila diberikan bersama captopril (dua ACEi); captopril dipakai sebagai ACEi benar.
+- ⚠ NYHA III (slide) dibuat klasifikasi; sesak jalan 50 m dan LVEF 35% di ekokardiografi buatan AI.
+- ⚠ Alasan hipertensi tidak terkontrol (kepatuhan buruk) dimasukkan ke jawaban anamnesis obat.
