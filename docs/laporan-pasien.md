@@ -197,3 +197,9 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ BCG sekarang (TB aktif, HIV belum diketahui), steroid tanpa OAT, dan kodein sebagai berbahaya.
 - ⚠ Hasil skoring 12, Hb 8,9, ferritin 9, foto toraks milier (gambar slide) sebagian buatan AI; TCM negatif dan tuberkulin > 10 mm dari slide.
 - ⚠ DD kosong (slide tanpa DD).
+
+### k27: ensefalitis toksoplasma pada HIV dengan TB paru, IGD RS tipe B (akut)
+- ⚠ Setting RS tipe B agar terapi akut slide (pirimetamin, klindamisin, leukovorin) bisa dinilai; disposisi "rawat" walau SKDI 2 (slide: rujuk).
+- ⚠ BB 60 kg (dosis pirimetamin 3 x 25 mg), CD4 45, CT lesi multipel, GeneXpert positif, IgG toksoplasma positif buatan AI; CSS normal dari slide.
+- ⚠ Kotrimoksazol profilaksis dinilai netral (waktu) saat fase akut; ARV hari ini salah (waktu, risiko IRIS) — keduanya keputusan AI.
+- ⚠ Deksametason benar karena CT menunjukkan edema vasogenik (slide: steroid bila edema).
