@@ -99,3 +99,10 @@ Semua isi di luar temuan slide buatan AI. Hanya ⚠ yang khas per kasus yang dit
 - ⚠ Bisoprolol, captopril, spironolakton (terapi lanjutan slide) tidak dinilai di IGD; bisoprolol saat akut = salah (waktu). Captopril tidak dijadikan opsi.
 - ⚠ NYHA III (slide) sebagai klasifikasi berdasarkan riwayat sebulan; SpO2 86%, AGD, troponin, NT-proBNP, lipid buatan AI.
 - ⚠ Seftriakson dinilai netral/berlebihan karena tanpa tanda infeksi (slide: bila infeksi).
+
+### k08: anemia defisiensi besi pada kehamilan remaja, puskesmas (kronik)
+- ⚠ Setting dibuat puskesmas tanpa bank darah: Hb 6,8 bergejala → rujuk untuk transfusi PRC (slide "lalu rujuk"); transfusi di puskesmas dinilai berbahaya.
+- ⚠ Vitamin C 60 mg dipakai sebagai dosis benar (slide ragu 60/180 mg).
+- ⚠ Tanpa klasifikasi terpisah (slide tidak memberi derajat); "ADB ringan" sebagai pengecoh derajat.
+- ⚠ Ferritin 8, SI, TIBC, MCV 68, BB pra-hamil 42 kg buatan AI; Hb 6,8, Ht 20%, Leopold dari slide.
+- ⚠ Swab PCR dibuat item "Persiapan persalinan" (slide menulis "menjelang kehamilan").

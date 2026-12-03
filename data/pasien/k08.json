@@ -1,0 +1,875 @@
+{
+ "id": "k08",
+ "setting": "puskesmas",
+ "akut": false,
+ "keterangan": "Poli KIA puskesmas; Hb, DPL, urin dipstick, dan GDS tersedia; profil besi dan transfusi harus di RS.",
+ "identitas": "Nn. A, 16 tahun, hamil",
+ "keluhan": "Lemas dan pusing berkunang-kunang",
+ "pembuka": "Bu dokter, saya lemas terus, sering pusing, mata berkunang-kunang. Saya hamil, kira-kira 7–8 bulan.",
+ "vitalAwal": {
+  "td": "110/70",
+  "nadi": 92,
+  "napas": 18,
+  "suhu": 36.6,
+  "spo2": 98
+ },
+ "anamnesis": [
+  {
+   "id": "a-anc",
+   "label": "ANC",
+   "aksi": "Tanyakan usia hamil dan ANC",
+   "grup": "Kehamilan",
+   "tanya": "Hamil berapa bulan? HPHT kapan? Sudah periksa ke bidan atau puskesmas? USG?",
+   "jawab": "HPHT saya lupa, Dok, kira-kira 7–8 bulan. Baru sekali periksa ke bidan, belum pernah USG.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c1"
+   ]
+  },
+  {
+   "id": "a-ttd",
+   "label": "Suplemen",
+   "aksi": "Tanyakan tablet tambah darah",
+   "grup": "Kehamilan",
+   "tanya": "Dapat tablet tambah darah dan asam folat? Diminum rutin?",
+   "jawab": "Dapat obat merah dari bidan, tapi jarang diminum karena mual dan susah BAB.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c2"
+   ]
+  },
+  {
+   "id": "a-bb",
+   "label": "Kenaikan BB",
+   "aksi": "Tanyakan kenaikan berat badan",
+   "grup": "Kehamilan",
+   "tanya": "Sebelum hamil berat berapa? Sekarang naik berapa?",
+   "jawab": "Dulu 42 kg, sekarang 48 kg.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c3"
+   ]
+  },
+  {
+   "id": "a-makan",
+   "label": "Pola makan",
+   "aksi": "Tanyakan pola makan dan minum",
+   "grup": "Asupan",
+   "tanya": "Makan sehari-hari apa? Daging, sayur hijau? Minum teh atau kopi?",
+   "jawab": "Nasi sama tempe, daging jarang sekali, sayur juga jarang. Tiap habis makan minum teh manis.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c4"
+   ]
+  },
+  {
+   "id": "a-gejala",
+   "label": "Gejala penyerta",
+   "aksi": "Tanyakan gejala penyerta",
+   "grup": "Keluhan",
+   "tanya": "Sejak kapan lemas? Sebelum hamil pernah? Ada berdebar, sesak? Makan terakhir kapan?",
+   "jawab": "Sebulan ini makin lemas. Sebelum hamil tidak. Kadang berdebar kalau jalan cepat. Tadi pagi sudah makan.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c5"
+   ]
+  },
+  {
+   "id": "a-infeksi",
+   "label": "Tanda infeksi",
+   "aksi": "Tanyakan tanda infeksi",
+   "grup": "Penyingkir",
+   "tanya": "Ada demam, keputihan, nyeri pinggang, atau anyang-anyangan?",
+   "jawab": "Tidak ada, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c6"
+   ]
+  },
+  {
+   "id": "a-pe",
+   "label": "Tanda bahaya",
+   "aksi": "Tanyakan tanda preeklamsia",
+   "grup": "Penyingkir",
+   "tanya": "Pandangan kabur, sakit kepala hebat, nyeri ulu hati, mual muntah? Pernah tensinya tinggi?",
+   "jawab": "Tidak ada. Tensi waktu ke bidan katanya normal.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c7"
+   ]
+  },
+  {
+   "id": "a-hiperemesis",
+   "label": "Muntah awal",
+   "aksi": "Tanyakan muntah awal hamil",
+   "grup": "Penyingkir",
+   "tanya": "Waktu awal hamil muntah-muntah berat sampai dirawat?",
+   "jawab": "Mual biasa saja, tidak sampai dirawat.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c8"
+   ]
+  },
+  {
+   "id": "a-darah",
+   "label": "Perdarahan",
+   "aksi": "Tanyakan perdarahan",
+   "grup": "Penyingkir",
+   "tanya": "Ada keluar darah dari jalan lahir? Pernah keguguran atau aborsi?",
+   "jawab": "Tidak pernah, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c9"
+   ]
+  },
+  {
+   "id": "a-rpd",
+   "label": "RPD, RPK",
+   "aksi": "Tanyakan riwayat penyakit",
+   "grup": "Riwayat",
+   "tanya": "Ada penyakit gula, darah tinggi, ginjal, lupus? Keluarga ada kurang darah atau talasemia?",
+   "jawab": "Tidak ada yang tahu, Dok.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c10"
+   ]
+  },
+  {
+   "id": "a-haid",
+   "label": "Haid, obstetri",
+   "aksi": "Tanyakan haid dan obstetri",
+   "grup": "Riwayat",
+   "tanya": "Sebelum hamil haidnya banyak? Berapa lama? Ini kehamilan keberapa?",
+   "jawab": "Haid biasa, 5 hari, teratur. Ini hamil pertama.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c11"
+   ]
+  },
+  {
+   "id": "a-kb",
+   "label": "Kontrasepsi",
+   "aksi": "Tanyakan kontrasepsi",
+   "grup": "Riwayat",
+   "tanya": "Sebelumnya pakai KB?",
+   "jawab": "Belum pernah.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c12"
+   ]
+  },
+  {
+   "id": "a-sosial",
+   "label": "Sosial",
+   "aksi": "Tanyakan sosial ekonomi",
+   "grup": "Sosial",
+   "tanya": "Sudah menikah? Suami kerja apa? Merokok atau minum alkohol? Pembiayaan?",
+   "jawab": "Menikah tahun lalu, suami buruh harian. Makan seadanya. Tidak merokok. Belum punya BPJS.",
+   "kunci": true,
+   "segmen": [
+    "anamnesis/c13"
+   ]
+  },
+  {
+   "id": "a-cacing",
+   "label": "Kebiasaan",
+   "aksi": "Tanyakan alas kaki",
+   "grup": "Penyingkir",
+   "tanya": "Sering jalan tanpa alas kaki?",
+   "jawab": "Pakai sandal, Dok.",
+   "kunci": false,
+   "alasan": "Cacingan bukan arah utama; boleh ditanya tetapi tidak dinilai."
+  }
+ ],
+ "pf": [
+  {
+   "id": "f-ttv",
+   "label": "KU, TTV",
+   "aksi": "Nilai KU dan tanda vital",
+   "grup": "Umum",
+   "nama": "Keadaan umum dan tanda vital",
+   "temuan": "Tampak sakit sedang, compos mentis. TD 110/70, nadi 92, napas 18, suhu 36,6 °C.",
+   "kunci": true,
+   "segmen": [
+    "pf/c1"
+   ]
+  },
+  {
+   "id": "f-antro",
+   "label": "Antropometri",
+   "aksi": "Ukur BB, TB, hitung IMT",
+   "grup": "Umum",
+   "nama": "Antropometri",
+   "temuan": "BB 48 kg (sebelum hamil 42 kg), TB 150 cm, IMT pra-hamil 18,7.",
+   "kunci": true,
+   "segmen": [
+    "pf/c2"
+   ]
+  },
+  {
+   "id": "f-mata",
+   "label": "Mata",
+   "aksi": "Periksa mata",
+   "grup": "Kepala",
+   "nama": "Mata",
+   "temuan": "Konjungtiva pucat, sklera anikterik.",
+   "kunci": true,
+   "segmen": [
+    "pf/c3"
+   ]
+  },
+  {
+   "id": "f-hellp",
+   "label": "Hati, edema",
+   "aksi": "Periksa hati dan edema",
+   "grup": "Abdomen-ekstremitas",
+   "nama": "Tanda HELLP",
+   "temuan": "Tidak ada hepatomegali, tidak ada edema ekstremitas.",
+   "kunci": true,
+   "segmen": [
+    "pf/c4"
+   ]
+  },
+  {
+   "id": "f-tfu",
+   "label": "TFU, DJJ",
+   "aksi": "Ukur TFU dan DJJ",
+   "grup": "Obstetri",
+   "nama": "Tinggi fundus dan DJJ",
+   "temuan": "TFU 32 cm, DJJ 148 x/menit teratur.",
+   "kunci": true,
+   "segmen": [
+    "pf/c5"
+   ]
+  },
+  {
+   "id": "f-leopold",
+   "label": "Leopold",
+   "aksi": "Lakukan Leopold",
+   "grup": "Obstetri",
+   "nama": "Leopold I–IV",
+   "temuan": "Leopold I 4 jari di atas umbilikus (± 32 cm); II punggung kanan; III presentasi kepala; IV 5/5.",
+   "kunci": true,
+   "segmen": [
+    "pf/c6"
+   ],
+   "gambar": [
+    {
+     "src": "img/k08/p129.jpg"
+    }
+   ]
+  },
+  {
+   "id": "f-inspekulo",
+   "label": "Jalan lahir",
+   "aksi": "Periksa jalan lahir",
+   "grup": "Obstetri",
+   "nama": "Pemeriksaan jalan lahir",
+   "temuan": "Tidak tampak darah atau jaringan keluar.",
+   "kunci": true,
+   "segmen": [
+    "pf/c7"
+   ]
+  },
+  {
+   "id": "f-kuku",
+   "label": "Kuku, lidah",
+   "aksi": "Periksa kuku dan lidah",
+   "grup": "Umum",
+   "nama": "Kuku dan lidah",
+   "temuan": "Kuku pucat, tidak koilonikia. Lidah tidak atrofi.",
+   "kunci": false
+  },
+  {
+   "id": "f-jantung",
+   "label": "Jantung",
+   "aksi": "Auskultasi jantung",
+   "grup": "Toraks",
+   "nama": "Jantung",
+   "temuan": "Bunyi jantung reguler, murmur sistolik halus fungsional, tidak ada gallop.",
+   "kunci": false
+  }
+ ],
+ "pp": [
+  {
+   "id": "dpl",
+   "label": "DPL",
+   "aksi": "Pesan darah perifer lengkap",
+   "grup": "Lab",
+   "tes": "Darah perifer lengkap",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Hb 6,8 g/dL; Ht 20%; leukosit 8.600; trombosit 150.000; MCV 68; MCH 21",
+   "kunci": true,
+   "segmen": [
+    "pp/c1"
+   ]
+  },
+  {
+   "id": "adt",
+   "label": "Apusan darah",
+   "aksi": "Pesan apusan darah tepi",
+   "grup": "Lab",
+   "tes": "Apusan darah tepi",
+   "tersedia": true,
+   "waktuMenit": 60,
+   "hasil": "Anemia mikrositik hipokrom, sel pensil, tidak ada sel target.",
+   "kunci": true,
+   "segmen": [
+    "pp/c2"
+   ]
+  },
+  {
+   "id": "fe",
+   "label": "Profil besi",
+   "aksi": "Pesan profil besi",
+   "grup": "Lab",
+   "tes": "Ferritin, SI, TIBC",
+   "tersedia": false,
+   "waktuMenit": 120,
+   "hasil": "Ferritin 8 ng/mL; SI 25; TIBC 480",
+   "kunci": true,
+   "segmen": [
+    "pp/c3"
+   ]
+  },
+  {
+   "id": "urin",
+   "label": "Urinalisis",
+   "aksi": "Pesan urinalisis",
+   "grup": "Lab",
+   "tes": "Urinalisis dipstick",
+   "tersedia": true,
+   "waktuMenit": 15,
+   "hasil": "Protein negatif, leukosit negatif, nitrit negatif.",
+   "kunci": true,
+   "segmen": [
+    "pp/c4"
+   ]
+  },
+  {
+   "id": "gds",
+   "label": "GDS",
+   "aksi": "Pesan gula darah sewaktu",
+   "grup": "Lab",
+   "tes": "Gula darah sewaktu",
+   "tersedia": true,
+   "waktuMenit": 10,
+   "hasil": "GDS 92 mg/dL",
+   "kunci": true,
+   "segmen": [
+    "pp/c5"
+   ]
+  },
+  {
+   "id": "hemostasis",
+   "label": "PT/APTT, SGOT",
+   "aksi": "Pesan hemostasis dan SGOT/SGPT",
+   "grup": "Lab",
+   "tes": "PT/APTT, SGOT/SGPT",
+   "tersedia": false,
+   "waktuMenit": 120,
+   "hasil": "PT/APTT normal; SGOT 18, SGPT 15",
+   "kunci": true,
+   "segmen": [
+    "pp/c6"
+   ]
+  },
+  {
+   "id": "swab",
+   "label": "Swab PCR",
+   "aksi": "Rencanakan swab PCR",
+   "grup": "Persiapan persalinan",
+   "tes": "Swab PCR menjelang persalinan",
+   "tersedia": false,
+   "waktuMenit": 1440,
+   "hasil": "Dijadwalkan menjelang persalinan.",
+   "kunci": true,
+   "segmen": [
+    "pp/c7"
+   ]
+  },
+  {
+   "id": "abo",
+   "label": "Golongan darah",
+   "aksi": "Pesan golongan darah dan rhesus",
+   "grup": "Lab",
+   "tes": "Golongan darah ABO dan rhesus",
+   "tersedia": true,
+   "waktuMenit": 20,
+   "hasil": "Golongan darah O, rhesus positif",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Lab kunjungan pertama ANC dan persiapan transfusi; tidak dinilai pada kunci."
+  },
+  {
+   "id": "hiv",
+   "label": "HIV, sifilis",
+   "aksi": "Pesan tes HIV dan sifilis",
+   "grup": "Lab",
+   "tes": "Tes HIV, sifilis, HBsAg",
+   "tersedia": true,
+   "waktuMenit": 30,
+   "hasil": "Non-reaktif semua",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Skrining ANC rutin; tidak dinilai pada kunci."
+  },
+  {
+   "id": "hbelek",
+   "label": "Elektroforesis Hb",
+   "aksi": "Pesan elektroforesis Hb",
+   "grup": "Lab",
+   "tes": "Elektroforesis hemoglobin",
+   "tersedia": false,
+   "waktuMenit": 1440,
+   "hasil": "HbA2 2,6%, HbF 0,5% (normal)",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Ferritin rendah sudah menjelaskan; talasemia dipikirkan bila ferritin normal."
+  },
+  {
+   "id": "usg",
+   "label": "USG",
+   "aksi": "Pesan USG obstetri",
+   "grup": "Pencitraan",
+   "tes": "USG obstetri",
+   "tersedia": false,
+   "waktuMenit": 30,
+   "hasil": "Janin tunggal hidup, presentasi kepala, biometri sesuai 30 minggu, air ketuban cukup.",
+   "kunci": false,
+   "segmen": [],
+   "alasan": "Perlu untuk ANC tetapi bukan kunci slide."
+  }
+ ],
+ "tindakan": [
+  {
+   "id": "besi",
+   "label": "Tablet besi",
+   "aksi": "Berikan tablet besi",
+   "nama": "Besi elemental oral",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Ferritin < 15: besi elemental 180 mg/hari (3 tablet) selama 90 hari (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "besi elemental 180 mg/hari",
+     "benar": true,
+     "label": "180 mg/hari (3 tablet)"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "180 mg 3 x sehari",
+     "alasan": "Tiga kali lipat dosis harian; mual dan sembelit memperburuk kepatuhan.",
+     "jebakan": "harian-perkali"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "60 mg/hari",
+     "alasan": "Dosis pencegahan, tidak cukup untuk terapi anemia.",
+     "jebakan": "dosis"
+    }
+   ],
+   "respons": "Resep diberikan.",
+   "segmen": [
+    "tatalaksana/c2"
+   ]
+  },
+  {
+   "id": "folat",
+   "label": "Asam folat",
+   "aksi": "Berikan asam folat",
+   "nama": "Asam folat oral",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Asam folat 250 mcg bersama besi (slide).",
+   "dosisOpsi": [
+    {
+     "teks": "asam folat 250 mcg",
+     "benar": true,
+     "label": "250 mcg/hari"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "250 mg/hari",
+     "alasan": "Seribu kali lipat: mg tertukar dengan mcg.",
+     "jebakan": "mg-mcg"
+    }
+   ],
+   "respons": "Resep diberikan.",
+   "segmen": [
+    "tatalaksana/c2"
+   ]
+  },
+  {
+   "id": "vitc",
+   "label": "Vitamin C",
+   "aksi": "Berikan vitamin C",
+   "nama": "Vitamin C oral",
+   "grup": "obat",
+   "nilai": "benar",
+   "alasan": "Vitamin C membantu absorpsi besi; slide memakai 60 mg.",
+   "dosisOpsi": [
+    {
+     "teks": "Vitamin C 60 mg",
+     "benar": true,
+     "label": "60 mg bersama besi"
+    },
+    {
+     "teks": "x",
+     "benar": false,
+     "label": "2 g/hari",
+     "alasan": "Dosis gram tidak perlu dan memicu gangguan lambung.",
+     "jebakan": "dosis"
+    }
+   ],
+   "respons": "Resep diberikan.",
+   "segmen": [
+    "tatalaksana/c3"
+   ]
+  },
+  {
+   "id": "rujuk",
+   "label": "Rujuk",
+   "aksi": "Rujuk ke RS",
+   "nama": "Rujuk ke RS untuk transfusi PRC",
+   "grup": "rujukan",
+   "nilai": "benar",
+   "alasan": "Hb < 7: indikasi transfusi PRC (4 x ΔHb x BB), lalu rujuk (slide).",
+   "dosisOpsi": [],
+   "respons": "Surat rujukan dibuat; RS menyiapkan PRC.",
+   "segmen": [
+    "tatalaksana/c1"
+   ]
+  },
+  {
+   "id": "ivline",
+   "label": "IV line",
+   "aksi": "Pasang IV line",
+   "nama": "IV line NaCl 0,9% sebelum rujuk",
+   "grup": "cairan",
+   "nilai": "benar",
+   "alasan": "Akses vena untuk persiapan transfusi selama rujukan.",
+   "dosisOpsi": [],
+   "respons": "IV line terpasang."
+  },
+  {
+   "id": "djj",
+   "label": "Pantau DJJ",
+   "aksi": "Pantau DJJ",
+   "nama": "Pantau DJJ dan TTV",
+   "grup": "monitoring",
+   "nilai": "benar",
+   "alasan": "Anemia berat berisiko gawat janin; pantau sebelum rujuk.",
+   "dosisOpsi": [],
+   "respons": "DJJ 148 x/menit."
+  },
+  {
+   "id": "transpusk",
+   "label": "Transfusi cepat",
+   "aksi": "Transfusi di puskesmas",
+   "nama": "Transfusi whole blood 2 kantong cepat di puskesmas",
+   "grup": "cairan",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Anemia kronik berat: transfusi cepat volume besar memicu gagal jantung (overload); puskesmas tanpa bank darah, rujuk.",
+   "dosisOpsi": [],
+   "respons": "Pasien sesak, ronki basal."
+  },
+  {
+   "id": "besiiv",
+   "label": "Besi IV",
+   "aksi": "Berikan besi dekstran IV",
+   "nama": "Besi dekstran IV di puskesmas",
+   "grup": "obat",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Risiko anafilaksis tanpa fasilitas resusitasi; bukan lini pertama (slide: oral, tidak membaik rujuk).",
+   "dosisOpsi": [],
+   "respons": "Pasien gatal dan sesak setelah suntikan."
+  },
+  {
+   "id": "sf",
+   "label": "Sulfas ferosus",
+   "aksi": "Berikan SF 1 x 1",
+   "nama": "Sulfas ferosus 1 tablet/hari",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "segolongan",
+   "alasan": "Dosis pencegahan; ferritin < 15 perlu 3 tablet/hari (slide).",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "b12",
+   "label": "Vitamin B12",
+   "aksi": "Berikan vitamin B12",
+   "nama": "Injeksi vitamin B12",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "segolongan",
+   "alasan": "Anemia mikrositik hipokrom, bukan megaloblastik.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  },
+  {
+   "id": "teh",
+   "label": "Minum dengan teh",
+   "aksi": "Minum besi dengan teh",
+   "nama": "Tablet besi diminum bersama teh manis",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Teh menghambat absorpsi besi; minum dengan air putih atau jus jeruk.",
+   "dosisOpsi": [],
+   "respons": "Hb tidak naik."
+  },
+  {
+   "id": "hati",
+   "label": "Jamu",
+   "aksi": "Sarankan jamu penambah darah",
+   "nama": "Jamu penambah darah sebagai pengganti tablet besi",
+   "grup": "obat",
+   "nilai": "salah",
+   "tipe": "usang",
+   "alasan": "Tidak terbukti; mengganti tablet besi menunda terapi.",
+   "dosisOpsi": [],
+   "respons": "Pasien berhenti minum tablet besi."
+  },
+  {
+   "id": "o2",
+   "label": "Oksigen",
+   "aksi": "Berikan oksigen",
+   "nama": "Oksigen nasal kanul",
+   "grup": "oksigen",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "SpO2 98% tanpa sesak; oksigen tidak memperbaiki anemia.",
+   "dosisOpsi": [],
+   "respons": "Dipasang."
+  },
+  {
+   "id": "induksi",
+   "label": "Terminasi",
+   "aksi": "Rencanakan terminasi",
+   "nama": "Terminasi kehamilan karena anemia",
+   "grup": "prosedur",
+   "nilai": "berbahaya",
+   "tipe": "kontraindikasi",
+   "alasan": "Janin 30 minggu baik; anemia dikoreksi, bukan alasan terminasi.",
+   "dosisOpsi": [],
+   "respons": "Rencana dibatalkan kepala puskesmas."
+  },
+  {
+   "id": "besidulu",
+   "label": "Besi saja",
+   "aksi": "Beri besi, kontrol 1 bulan",
+   "nama": "Tablet besi lalu kontrol 1 bulan tanpa rujuk",
+   "grup": "rujukan",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "Hb 6,8 bergejala: indikasi transfusi sekarang; menunggu respons oral 1 bulan terlambat.",
+   "dosisOpsi": [],
+   "respons": "Pasien pulang."
+  },
+  {
+   "id": "kb",
+   "label": "Pasang AKDR",
+   "aksi": "Pasang AKDR sekarang",
+   "nama": "Konseling dan pasang AKDR sekarang",
+   "grup": "prosedur",
+   "nilai": "salah",
+   "tipe": "waktu",
+   "alasan": "Kontrasepsi direncanakan pascasalin, bukan saat hamil.",
+   "dosisOpsi": [],
+   "respons": "Tidak dilakukan."
+  },
+  {
+   "id": "antibiotik",
+   "label": "Antibiotik",
+   "aksi": "Berikan amoksisilin",
+   "nama": "Amoksisilin 3 x 500 mg",
+   "grup": "obat",
+   "nilai": "netral",
+   "tipe": "berlebihan",
+   "alasan": "Tidak ada tanda infeksi.",
+   "dosisOpsi": [],
+   "respons": "Diberikan."
+  }
+ ],
+ "diagnosis": {
+  "kerja": "G1P0A0 hamil 30 minggu JPKTH dengan anemia defisiensi besi",
+  "sinonim": [
+   "Anemia defisiensi besi pada kehamilan",
+   "ADB pada kehamilan",
+   "Anemia defisiensi besi ec asupan besi rendah",
+   "Anemia defisiensi besi",
+   "G1P0A0 hamil 30 minggu dengan anemia defisiensi besi berat"
+  ],
+  "dd": [
+   {
+    "teks": "Preeklamsia with severe feature",
+    "alasan": "TD 110/70, proteinuria negatif, tanpa nyeri kepala atau nyeri ulu hati."
+   },
+   {
+    "teks": "Hipoglikemia",
+    "alasan": "GDS 92 dan sudah makan; konjungtiva pucat dan Hb 6,8 menjelaskan keluhan."
+   },
+   {
+    "teks": "Infeksi menular seksual",
+    "alasan": "Tanpa keputihan atau demam; skrining non-reaktif."
+   },
+   {
+    "teks": "Anemia penyakit kronis",
+    "alasan": "Ferritin rendah dan TIBC naik; pada penyakit kronis ferritin normal-tinggi dan TIBC turun."
+   },
+   {
+    "teks": "Talasemia",
+    "alasan": "Ferritin rendah, tidak ada sel target; talasemia dengan ferritin normal."
+   },
+   {
+    "teks": "Keganasan hematologi",
+    "alasan": "Leukosit dan trombosit normal, apusan tanpa sel blas."
+   }
+  ],
+  "pengecoh": [
+   {
+    "teks": "Anemia defisiensi folat",
+    "jenis": "lookalike",
+    "alasan": "MCV 68 (mikrositik); defisiensi folat makrositik."
+   },
+   {
+    "teks": "Anemia fisiologis kehamilan",
+    "jenis": "derajat",
+    "alasan": "Hemodilusi tidak menurunkan Hb sampai 6,8; batas anemia trimester 3 Hb < 11."
+   },
+   {
+    "teks": "Anemia defisiensi besi ringan",
+    "jenis": "derajat",
+    "alasan": "Hb 6,8: anemia berat, indikasi transfusi."
+   },
+   {
+    "teks": "Gagal jantung ec anemia",
+    "jenis": "komplikasi",
+    "alasan": "Tanpa sesak, ronki, edema, atau gallop."
+   },
+   {
+    "teks": "Hiperemesis gravidarum",
+    "jenis": "lain",
+    "alasan": "Hanya mual biasa di awal kehamilan."
+   }
+  ],
+  "segmen": [
+   "diagnosis/c1",
+   "diagnosis/c2"
+  ]
+ },
+ "edukasi": [
+  {
+   "id": "e1",
+   "teks": "Minum tablet tambah darah rutin; efek samping mual, muntah, sulit BAB bisa diatasi",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c1"
+   ]
+  },
+  {
+   "id": "e2",
+   "teks": "Makan daging merah, hati, sayur hijau, buah, vitamin C; hindari kopi dan teh",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c2"
+   ]
+  },
+  {
+   "id": "e3",
+   "teks": "Ikut kelas ibu hamil",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c3"
+   ]
+  },
+  {
+   "id": "e4",
+   "teks": "Kontrasepsi pascasalin dan rencanakan kehamilan berikutnya",
+   "kunci": true,
+   "segmen": [
+    "edukasi/c4"
+   ]
+  },
+  {
+   "id": "e5",
+   "teks": "Tablet besi membuat bayi besar dan sulit lahir, cukup minum saat pusing",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Besi tidak membesarkan janin; harus rutin untuk koreksi anemia."
+  },
+  {
+   "id": "e6",
+   "teks": "BAB hitam saat minum besi berarti perdarahan, hentikan obat",
+   "kunci": false,
+   "jenis": "keliru",
+   "alasan": "Feses hitam efek wajar besi oral."
+  },
+  {
+   "id": "e7",
+   "teks": "Ibu hamil dilarang makan ikan dan telur",
+   "kunci": false,
+   "jenis": "mitos",
+   "alasan": "Protein hewani justru sumber besi dan dibutuhkan."
+  },
+  {
+   "id": "e8",
+   "teks": "Istirahat total di tempat tidur sampai melahirkan",
+   "kunci": false,
+   "jenis": "berlebihan",
+   "alasan": "Tidak perlu tirah baring; aktivitas ringan disesuaikan."
+  }
+ ],
+ "disposisi": {
+  "benar": "rujuk",
+  "alasanOpsi": [
+   {
+    "teks": "Hb 6,8 bergejala: rujuk ke RS untuk transfusi PRC, lanjut besi dan asam folat",
+    "benar": true,
+    "jenis": "tepat"
+   },
+   {
+    "teks": "Pulang dengan tablet besi, kontrol 1 bulan",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Hb < 7 bergejala adalah indikasi transfusi (slide)."
+   },
+   {
+    "teks": "Pulang, cukup perbaiki pola makan",
+    "benar": false,
+    "jenis": "ringan",
+    "alasan": "Anemia berat tidak terkoreksi dengan diet saja."
+   },
+   {
+    "teks": "Rujuk untuk terminasi kehamilan",
+    "benar": false,
+    "jenis": "berlebihan",
+    "alasan": "Anemia bukan indikasi terminasi; janin baik."
+   },
+   {
+    "teks": "Rawat di puskesmas untuk transfusi",
+    "benar": false,
+    "jenis": "lain",
+    "alasan": "Puskesmas tanpa bank darah; transfusi di RS."
+   }
+  ],
+  "penjelasan": {
+   "pulang": "Hb 6,8 dengan gejala adalah indikasi transfusi; pulang menunda koreksi dan membahayakan ibu dan janin.",
+   "kontrol": "Kontrol rawat jalan dengan besi oral terlalu lambat untuk Hb < 7 bergejala.",
+   "rawat": "Transfusi tidak tersedia di puskesmas; perlu dirujuk ke RS."
+  }
+ },
+ "catatan": [
+  "Syarat transfusi di slide ditulis 'jika Ht > 20%' (arah tanda janggal).",
+  "Dosis vitamin C ditandai ragu oleh penulis sumber (60 mg atau 180 mg)."
+ ]
+}
