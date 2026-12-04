@@ -156,7 +156,7 @@ Simulasi pasien interaktif ala Full Code, di tab **Pasien** (`#/pasien` daftar, 
 
 ## Tampilan
 
-Gaya mengikuti pt-study (Inter, kartu, slate) dan prinsip apple-design, tetapi CSS sendiri tanpa Tailwind CDN **[Claude]**. Light/dark (ikut sistem, bisa diganti). Satu kolom di HP; di laptop lebar konten maksimal 1640px dengan tepi 20–40px, daftar kasus di samping isi, daftar pasien berupa grid, debrief dan detail kategori dua kolom. Gambar bisa diketuk untuk diperbesar.
+Gaya visual sama dengan Recall UKMPPD (permukaan bergaya Apple yang dikelompokkan, font sistem, header kaca, tombol pil 44 px, tombol utama hitam) dengan prinsip apple-design; CSS sendiri tanpa Tailwind CDN. Semua warna, bentuk, dan tipografi lewat CSS variables yang dicatat di `docs/desain-token.md` (pemilik, 2026-12-04). Light/dark (ikut sistem, bisa diganti). Satu kolom di HP; di laptop lebar konten maksimal 1640px dengan tepi 20–40px, daftar kasus di samping isi, daftar pasien berupa grid, debrief dan detail kategori dua kolom. Gambar bisa diketuk untuk diperbesar.
 
 Footer (di akhir halaman, tidak menempel): *"Disusun dari catatan kasus angkatan sebelumnya"*.
 

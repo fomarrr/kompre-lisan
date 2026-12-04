@@ -1630,7 +1630,7 @@
     const dark = document.documentElement.classList.toggle("dark");
     lsSet("kompre_theme", dark ? "dark" : "light");
     const meta = $("#themeColorMeta");
-    if (meta) meta.setAttribute("content", dark ? "#07080a" : "#f5f5f6");
+    if (meta) meta.setAttribute("content", dark ? "#000000" : "#f2f2f7");
   }
 
   // ----- Pindah Device (short code via Worker /s, link #p= + QR as fallback) -----

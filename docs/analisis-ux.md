@@ -2,6 +2,8 @@
 
 Tanggal: 2026-12-04 · versi yang diuji: `2026-12-04-2` · tidak ada kode aplikasi yang diubah.
 
+> **Keputusan pemilik (2026-12-04):** tanpa perubahan fitur, struktur, atau tab. Yang diterapkan hanya tampilan: disamakan dengan Recall UKMPPD (versi `2026-12-04-3`, token di `docs/desain-token.md`). Opsi A–C di bawah tetap sebagai catatan.
+
 **Metode.** Situs dijelajahi di server lokal pada 390 × 844 dan 1440 × 900, terang dan gelap, dengan penyimpanan kosong (origin `localhost`, jadi seperti pengguna baru) dan dengan jam digeser (`?now=+2d`). Kode `js/app.js`, `index.html`, dan `js/core.js` dibaca. Recall UKMPPD (`~/Developer/nottest`) dibaca saja sebagai pembanding. Skill yang dipakai: superpowers:brainstorming (menyusun opsi), apple-design (wayfinding, feedback, konsistensi, kesederhanaan), dan ui-ux-pro-max (prioritas: sentuhan, navigasi, state, tata letak). Skill frontend-design tidak terpasang.
 
 Jumlah ketukan dihitung tanpa mengetik. "Layar" = tinggi viewport HP 844 px.
