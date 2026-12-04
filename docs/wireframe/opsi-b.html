@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opsi B · Kasus sebagai pusat · Wireframe</title>
+<link rel="stylesheet" href="wf.css">
+</head>
+<body>
+<header class="top">
+  <h1>Opsi B · Kasus sebagai pusat</h1>
+  <p>Tiap kasus menjadi rumah bagi semua mode. Simulasi lisan tetap acak dari Beranda supaya judul dan diagnosis tidak bocor. Pasien yang dimulai dari halaman kasus pasti sudah "tahu" diagnosisnya: ini kekurangan utama opsi ini.</p>
+</header>
+<nav class="opsi">
+  <a href="index.html">Ringkasan</a>
+  <a href="opsi-a.html">Opsi A · Hari ini</a>
+  <a class="on" href="opsi-b.html">Opsi B · Kasus sebagai pusat</a>
+  <a href="opsi-c.html">Opsi C · Belajar + Latihan</a>
+</nav>
+<div class="sect">
+  <div class="row">
+    <div>
+      <h2>Beranda</h2>
+      <div class="phone">
+        <div class="bar"><span class="brand">Kompre Lisan</span><span class="sp"></span><span class="ic">⚙</span></div>
+        <div class="tabs"><span class="on">Beranda</span><span>Kasus</span><span>Riwayat</span></div>
+        <div class="note">Disclaimer ringkas · <u>Selengkapnya</u></div>
+        <div class="card hero"><h3>Uji acak</h3><div class="sub">Simulasi lisan atau Pasien, kasus tidak diketahui</div><div class="grid2"><span class="btn pri">Ujian lisan</span><span class="btn">Pasien</span></div></div>
+        <div class="sub" style="margin:4px 0">Kasus dengan kartu jatuh tempo</div>
+        <div class="card"><div class="kv"><span>Perempuan 55 th, sering haus</span><b>6</b></div><div class="kv"><span>Laki-laki 60 th, sesak</span><b>11</b></div><div class="kv"><span>Anak 4 th, demam</span><b>3</b></div></div>
+        <div class="sub" style="margin:4px 0">Per stase</div>
+        <div class="grid2"><div class="card"><h3 style="font-size:13px">Penyakit Dalam</h3><div class="prog"><i style="width:40%"></i></div></div><div class="card"><h3 style="font-size:13px">Anak</h3><div class="prog"><i style="width:20%"></i></div></div></div>
+      </div>
+      <p class="cap">Tidak ada satu tombol "ulang semua"; kartu tetap per kasus.</p>
+    </div>
+    <div>
+      <h2>Halaman kasus</h2>
+      <div class="phone">
+        <div class="bar"><span class="ic">‹</span><span style="font-size:12px">Kasus</span><span class="sp"></span><span class="ic">⋯</span></div>
+        <div class="card"><h3>Perempuan 55 tahun, sering haus</h3><div class="sub">Ilmu Penyakit Dalam · dipelajari 60%</div></div>
+        <div class="tabs"><span class="on">Pelajari</span><span>Kartu · 6</span><span>Pasien</span><span>Riwayat</span></div>
+        <div class="chips"><span class="chip on">Anamnesis</span><span class="chip">PF</span><span class="chip">Penunjang</span><span class="chip">Diagnosis</span></div>
+        <div class="seg"><b>Keluhan utama</b><span>✓</span></div>
+        <div class="seg"><b>Gejala klasik</b><span>ketuk</span></div>
+        <div class="seg"><b>Riwayat keluarga</b><span>ketuk</span></div>
+        <div class="seg"><b>Faktor risiko</b><span>ketuk</span></div>
+        <div class="card" style="margin-top:10px"><span class="ann">⚠ bocor</span><div class="sub">Tab Pasien di sini sudah membuka judul kasus; hasilnya latihan, bukan uji.</div></div>
+      </div>
+    </div>
+    <div>
+      <h2>Pasien (dari kasus)</h2>
+      <div class="phone">
+        <div class="bar"><span class="ic">‹</span><span style="font-size:12px">Kasus</span><span class="sp"></span><b>04:10</b><span class="sp"></span><span class="btn sm">Selesai</span></div>
+        <div class="note">TTV satu baris ▾</div>
+        <div class="tabs"><span class="on">Periksa</span><span>Tangani</span><span>Putuskan</span></div>
+        <div class="input">Tanya pasien…</div>
+        <div class="resp"><b>Pasien:</b> respons terakhir</div>
+        <div class="kv"><span>Rekap</span><span class="sub">…</span></div>
+      </div>
+      <p class="cap">Sesinya sama dengan Opsi A; yang berbeda hanya pintu masuknya.</p>
+    </div>
+    <div>
+      <h2>Debrief → Riwayat kasus</h2>
+      <div class="phone">
+        <div class="bar"><span class="ic">‹</span><span style="font-size:12px">Kasus</span><span class="sp"></span></div>
+        <div class="card hero" style="text-align:center"><div class="ring">72%</div><div class="sub">Pasien · 14:05</div></div>
+        <div class="card"><h3>Riwayat kasus ini</h3><div class="kv"><span>Ujian lisan · 2 Des</span><span>64%</span></div><div class="kv"><span>Pasien · 3 Des</span><span>72%</span></div><div class="kv"><span>Kartu dikuasai</span><span>14/20</span></div></div>
+        <span class="btn pri">Kembali ke kasus</span>
+      </div>
+      <p class="cap">Kelebihan: semua hasil satu kasus terkumpul. Kekurangan: perombakan rute besar.</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

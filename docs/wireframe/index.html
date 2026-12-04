@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireframe revamp · Kompre Lisan</title>
+<link rel="stylesheet" href="wf.css">
+</head>
+<body>
+<header class="top">
+  <h1>Wireframe revamp</h1>
+  <p>Wireframe abu-abu berkualitas rendah untuk tiga arah perombakan. Analisis lengkapnya ada di <code>docs/analisis-ux.md</code>. Isinya hanya struktur dan urutan; warna, ikon, dan teks final belum ditentukan. Tidak ada bar yang menempel di bawah.</p>
+</header>
+<nav class="opsi">
+  <a class="on" href="index.html">Ringkasan</a>
+  <a href="opsi-a.html">Opsi A · Hari ini</a>
+  <a href="opsi-b.html">Opsi B · Kasus sebagai pusat</a>
+  <a href="opsi-c.html">Opsi C · Belajar + Latihan</a>
+</nav>
+<div class="sect">
+  <h2>Perbandingan</h2>
+  <table class="cmp">
+    <tr><th></th><th>A · Hari ini (disarankan)</th><th>B · Kasus sebagai pusat</th><th>C · Belajar + Latihan</th></tr>
+    <tr><th>Tab</th><td>Hari ini · Belajar · Simulasi · Pasien</td><td>Beranda · Kasus · Riwayat</td><td>Hari ini · Belajar · Latihan</td></tr>
+    <tr><th>Kartu jatuh tempo</th><td>Satu tombol di Beranda (semua kasus) + per kasus</td><td>Per kasus + ringkasan di Beranda</td><td>Satu tombol di Beranda</td></tr>
+    <tr><th>Simulasi</th><td>Tetap tab sendiri, acak</td><td>Hanya dari Beranda (acak), agar tidak bocor</td><td>Format "Ujian lisan" di Latihan</td></tr>
+    <tr><th>Pasien</th><td>Tetap tab sendiri</td><td>Tab di halaman kasus (berisiko bocor)</td><td>Format "Pasien" di Latihan</td></tr>
+    <tr><th>Debrief</th><td>Komponen bersama</td><td>Komponen bersama</td><td>Satu debrief + riwayat gabungan</td></tr>
+    <tr><th>Besar kerja</th><td>Kecil–sedang</td><td>Besar (rute)</td><td>Besar (dua mesin sesi)</td></tr>
+    <tr><th>Risiko</th><td>Rendah; id/rute tetap</td><td>Bertentangan dengan aturan anti-bocor</td><td>Skala skor berbeda harus disatukan</td></tr>
+  </table>
+</div>
+</body>
+</html>

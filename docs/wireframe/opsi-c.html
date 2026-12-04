@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opsi C · Belajar + Latihan · Wireframe</title>
+<link rel="stylesheet" href="wf.css">
+</head>
+<body>
+<header class="top">
+  <h1>Opsi C · Dua ruang: Belajar dan Latihan</h1>
+  <p>Simulasi lisan dan Pasien menjadi dua format di satu tab Latihan, dengan satu layar mulai, satu riwayat, dan satu debrief. Beranda "Hari ini" sama dengan Opsi A.</p>
+</header>
+<nav class="opsi">
+  <a href="index.html">Ringkasan</a>
+  <a href="opsi-a.html">Opsi A · Hari ini</a>
+  <a href="opsi-b.html">Opsi B · Kasus sebagai pusat</a>
+  <a class="on" href="opsi-c.html">Opsi C · Belajar + Latihan</a>
+</nav>
+<div class="sect">
+  <div class="row">
+    <div>
+      <h2>Beranda</h2>
+      <div class="phone">
+        <div class="bar"><span class="brand">Kompre Lisan</span><span class="sp"></span><span class="ic">⚙</span></div>
+        <div class="tabs"><span class="on">Hari ini</span><span>Belajar</span><span>Latihan</span></div>
+        <div class="note">Disclaimer ringkas · <u>Selengkapnya</u></div>
+        <div class="card hero"><div class="sub">Lanjutkan</div><h3>Latihan · Pasien, sesi berjalan</h3><span class="btn pri">Lanjutkan</span></div>
+        <div class="card"><h3>Ulang kartu · 34</h3><div class="sub">5 kasus</div><span class="btn">Mulai</span></div>
+        <div class="card"><h3>Latihan cepat</h3><div class="sub">Kasus acak, format pilihanmu</div><span class="btn">Mulai latihan</span></div>
+      </div>
+      <p class="cap">Tiga tab saja; paling lega di HP.</p>
+    </div>
+    <div>
+      <h2>Halaman kasus</h2>
+      <div class="phone">
+        <div class="bar"><span class="ic">‹</span><span style="font-size:12px">Belajar</span><span class="sp"></span><span class="ic">⋯</span></div>
+        <div class="card"><h3>Perempuan 55 tahun, sering haus</h3><div class="sub">12 bagian · 6 kartu jatuh tempo</div><span class="btn pri">Flashcard · 6</span></div>
+        <div class="chips"><span class="chip on">Anamnesis 4/12</span><span class="chip">PF</span><span class="chip">Penunjang</span><span class="chip">Diagnosis</span></div>
+        <div class="seg"><b>Keluhan utama</b><span>✓</span></div>
+        <div class="seg"><b>Gejala klasik</b><span>ketuk</span></div>
+        <div class="seg"><b>Riwayat keluarga</b><span>ketuk</span></div>
+        <p class="cap" style="text-align:center">⋮</p>
+        <div class="card hero"><h3>Selesai membaca?</h3><span class="btn pri">Ulang kartu kasus ini</span><span class="btn">Latihan acak</span></div>
+      </div>
+      <p class="cap">Sama dengan Opsi A.</p>
+    </div>
+    <div>
+      <h2>Latihan: mulai</h2>
+      <div class="phone">
+        <div class="bar"><span class="brand">Kompre Lisan</span><span class="sp"></span><span class="ic">⚙</span></div>
+        <div class="tabs"><span>Hari ini</span><span>Belajar</span><span class="on">Latihan</span></div>
+        <div class="card hero">
+          <h3>Format</h3>
+          <div class="grid2"><div class="card" style="margin:0;border-color:#222"><b>Ujian lisan</b><div class="sub">Penguji bertanya per bagian</div></div><div class="card" style="margin:0"><b>Pasien</b><div class="sub">Periksa, tangani, putuskan</div></div></div>
+          <h3 style="margin-top:10px">Stase</h3><div class="chips wrap"><span class="chip on">Semua</span><span class="chip">Dalam</span><span class="chip">Anak</span><span class="chip">Bedah</span><span class="chip">Obgin</span></div>
+          <h3>Target waktu</h3><div class="chips wrap"><span class="chip">Bebas</span><span class="chip">15</span><span class="chip on">20</span><span class="chip">30 mnt</span></div>
+          <span class="btn pri">Mulai kasus acak</span>
+        </div>
+        <div class="sub">Riwayat latihan</div>
+        <div class="kv"><span>Ujian lisan · 2 Des</span><span>64%</span></div>
+        <div class="kv"><span>Pasien · 3 Des</span><span>72%</span></div>
+      </div>
+      <p class="cap">Satu layar mulai dan satu riwayat untuk dua format.</p>
+    </div>
+    <div>
+      <h2>Debrief tunggal</h2>
+      <div class="phone">
+        <div class="bar"><span class="ic">‹</span><span style="font-size:12px">Latihan</span><span class="sp"></span></div>
+        <div class="card hero" style="text-align:center"><div class="ring">72%</div><h3 style="margin-top:8px">STEMI inferior</h3><div class="sub">Pasien · 14:05</div></div>
+        <div class="grid2"><div class="card"><h3 style="font-size:13px">Sudah baik</h3><div class="sub">…</div></div><div class="card"><h3 style="font-size:13px">Perlu diperbaiki</h3><div class="sub">…</div></div></div>
+        <div class="card"><div class="kv"><span>Bagian / kategori</span><span>›</span></div><div class="kv"><span>…</span><span>›</span></div></div>
+        <span class="btn pri">Masukkan yang lemah ke flashcard</span>
+        <span class="btn">Latihan lagi</span>
+      </div>
+      <p class="cap">Perlu satu skala skor untuk segmen (lisan) dan kritis/rekomendasi (Pasien). Ini bagian tersulit opsi ini.</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>
