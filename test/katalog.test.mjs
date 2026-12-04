@@ -38,6 +38,9 @@ const KAT = () => isiSinonim({
     stabilisasi: [
       { id: "o2-nk", grup: "Oksigen", nama: "Oksigen nasal kanul", rute: ["inhalasi"], dosis: { dewasa: ["2 L/menit", "4 L/menit"], anak: ["1 L/menit"] } },
       { id: "mon-ekg", grup: "Monitoring", nama: "Monitor EKG" },
+      { id: "iv-perifer", grup: "Akses vaskular", nama: "Pasang IV line perifer" },
+      { id: "iv-kedua", grup: "Akses vaskular", nama: "Pasang IV line kedua" },
+      { id: "cr-rl", grup: "Cairan", nama: "Ringer laktat", rute: ["IV"], dosis: { dewasa: ["500 mL guyur"] } },
     ],
     obat: [
       { id: "aspirin", golongan: "Kardio", nama: "Aspirin", rute: ["PO"], dosis: { dewasa: ["160–325 mg dikunyah", "80 mg ditelan"] }, sinonim: ["asam asetilsalisilat", "ASA", "asetosal"] },
@@ -293,6 +296,7 @@ test("skor: tidak perlu −5, berbahaya −25, urutan (maksAksi) dan target urut
   aksiKatalog(ses, p, kat, "penunjang", "dpl");
   main(ses, p, kat);
   aksiKatalog(ses, p, kat, "penunjang", "gds");
+  aksiKatalog(ses, p, kat, "tindakan", "iv-perifer");
   aksiKatalog(ses, p, kat, "tindakan", "ketorolak", { dosis: "30 mg IV", rute: "IV" });
   aksiKatalog(ses, p, kat, "tindakan", "pr-jahit");
   aksiKatalog(ses, p, kat, "konsul", "sp-bedah", { cito: false });
@@ -337,6 +341,7 @@ test("skor: DD wajib, penyerta, pengecoh, final dan klasifikasi; konsul elektif 
 
 test("ringkasan: sudah baik ≥ 80%; perlu diperbaiki maks 3, urut berbahaya → kritis terlewat → DD → kategori < 50%", () => {
   const { p, kat, ses } = run();
+  aksiKatalog(ses, p, kat, "tindakan", "iv-perifer");
   aksiKatalog(ses, p, kat, "tindakan", "ketorolak", { dosis: "30 mg IV", rute: "IV" });
   for (const id of ["peny-diagnosis", "gh-rokok"]) aksiKatalog(ses, p, kat, "edukasi", id);
   const r = ringkasPasien(skorKatalog(ses, p, kat));
@@ -607,4 +612,42 @@ test("transisi aksi: dihitung sejak pasien masuk status saat ini", () => {
   assert.equal(ses.status, "mid");
   aksiKatalog(ses, p, kat, "pf", "jt-ausk");
   assert.equal(ses.status, "syok");
+});
+
+test("prasyarat: obat/cairan IV ditolak sebelum IV line terpasang, tercatat di log tanpa menghitung aksi", () => {
+  const p = PAS(), kat = KAT(), ses = mulaiPasien2(p, 0);
+  assert.match(KL.prasyaratTindakan(ses, kat, "ketorolak", "IV"), /IV line belum terpasang/);
+  assert.equal(KL.prasyaratTindakan(ses, kat, "isdn", "SL"), "");
+  aksiKatalog(ses, p, kat, "tindakan", "ketorolak", { dosis: "30 mg IV", rute: "IV", t: 12 });
+  aksiKatalog(ses, p, kat, "tindakan", "cr-rl", { dosis: "500 mL guyur" });
+  aksiKatalog(ses, p, kat, "tindakan", "iv-kedua");
+  assert.equal(ses.aksi, 0);
+  assert.deepEqual(ses.tindakan, []);
+  assert.deepEqual(ses.log.map((l) => [l.jenis, l.id]), [["tolak", "ketorolak"], ["tolak", "cr-rl"], ["tolak", "iv-kedua"]]);
+  assert.equal(ses.log[0].t, 12);
+  assert.match(ses.log[0].info, /IV line belum terpasang/);
+  aksiKatalog(ses, p, kat, "tindakan", "iv-perifer");
+  aksiKatalog(ses, p, kat, "tindakan", "ketorolak", { dosis: "30 mg IV", rute: "IV" });
+  assert.deepEqual(ses.tindakan.map((x) => x.id), ["iv-perifer", "ketorolak"]);
+  assert.equal(ses.aksi, 2);
+});
+
+test("prasyarat: IV line yang dipakai untuk obat IV tidak dihitung tidak perlu", () => {
+  const p = PAS(), kat = KAT();
+  const a = mulaiPasien2(p, 0);
+  aksiKatalog(a, p, kat, "tindakan", "iv-perifer");
+  assert.deepEqual(skorKatalog(a, p, kat).kategori.stabilisasi.tidakPerlu.map((x) => x.id), ["iv-perifer"]);
+  aksiKatalog(a, p, kat, "tindakan", "cr-rl", { dosis: "500 mL guyur", rute: "IV" });
+  assert.deepEqual(skorKatalog(a, p, kat).kategori.stabilisasi.tidakPerlu.map((x) => x.id), ["cr-rl"]);
+});
+
+test("wajib isi sebelum selesai: diagnosis final, tiap klasifikasi, disposisi", () => {
+  const p = PAS(), kat = KAT(), ses = mulaiPasien2(p, 0);
+  assert.deepEqual(KL.kurangSelesai(ses, p), ["Diagnosis final", "Kelas Killip?", "Disposisi"]);
+  aksiKatalog(ses, p, kat, "dd", "stemi");
+  aksiKatalog(ses, p, kat, "final", "stemi");
+  aksiKatalog(ses, p, kat, "disposisi", "rujuk");
+  assert.deepEqual(KL.kurangSelesai(ses, p), ["Kelas Killip?"]);
+  aksiKatalog(ses, p, kat, "klas", "", { i: 0, teks: "Killip I" });
+  assert.deepEqual(KL.kurangSelesai(ses, p), []);
 });

@@ -720,6 +720,27 @@
   // A stored session belongs to this patient only when the case id and the format match (clock-based sessions are dropped)
   const sesiCocok = (ses, p) => isObj(ses) && ses.caseId === p.id && ses.format === 2 && typeof ses.aksi === "number" && Array.isArray(ses.log) && Array.isArray(ses.tindakan);
 
+  // Prerequisites: an IV drug or fluid needs venous/intraosseous access first, an NGT drug needs an NGT,
+  // a second line needs a first. Returns the nurse's reply ("" = allowed).
+  const AKSES_IV = ["iv-perifer", "iv-kedua", "iv-io", "iv-cvc"];
+  const ruteEfektif = (it, rute) => String(rute || (it && (it.rute || []).length === 1 ? it.rute[0] : ""));
+  function prasyaratTindakan(ses, kat, id, rute) {
+    const it = indeksKatalog(kat).tindakan.get(id), r = ruteEfektif(it, rute);
+    const ada = (ids) => ses.tindakan.some((x) => ids.includes(x.id));
+    if (id === "iv-kedua" && !ada(["iv-perifer", "iv-cvc"])) return "IV line pertama belum terpasang, Dok.";
+    if (r === "IV" && !ada(AKSES_IV)) return "IV line belum terpasang, Dok. Pasang akses IV atau intraoseus dulu.";
+    if (r === "NGT" && !ada(["kt-ngt"])) return "NGT belum terpasang, Dok.";
+    return "";
+  }
+  // Required before finishing: final diagnosis, every classification question, disposition
+  function kurangSelesai(ses, p) {
+    const d = p.diagnosis || {}, kurang = [];
+    if (!ses.final) kurang.push("Diagnosis final");
+    (d.klasifikasi || []).forEach((q, i) => { if (!(ses.klas || [])[i]) kurang.push(q.tanya); });
+    if (!ses.disposisi) kurang.push("Disposisi");
+    return kurang;
+  }
+
   // extra.t: seconds on the real timer when the action was taken (for the log only)
   function aksiKatalog(ses, p, kat, jenis, id, extra = {}) {
     const ix = indeksKatalog(kat), t = Math.max(0, Math.round(num(extra.t)));
@@ -737,6 +758,11 @@
       catat(tersediaDi(p, it) ? "" : "tidak tersedia", ses.aksi);
     } else if (jenis === "tindakan") {
       if (!ix.tindakan.has(id) || diberi(ses, id)) return ses;
+      const tolak = prasyaratTindakan(ses, kat, id, extra.rute);
+      if (tolak) {
+        ses.log.push({ t, jenis: "tolak", id, info: tolak, ...(extra.rute ? { rute: String(extra.rute) } : {}) });
+        return ses;
+      }
       const sebelum = ses.status;
       const entri = { id, dosis: String(extra.dosis || ""), rute: String(extra.rute || ""), t, n: hitung() };
       ses.tindakan.push(entri);
@@ -844,8 +870,12 @@
       }
       item(katTindakan(id), "tindakan", id, o, kredit, { masalah, ...(g ? { dosis: g.dosis, rute: g.rute } : {}) });
     }
+    // access placed for a later IV drug or fluid was needed, so it is never unnecessary
+    const pakaiIV = ses.tindakan.some((g) => ruteEfektif(indeksKatalog(kat).tindakan.get(g.id), g.rute) === "IV");
+    const pakaiNGT = ses.tindakan.some((g) => ruteEfektif(indeksKatalog(kat).tindakan.get(g.id), g.rute) === "NGT");
     for (const g of ses.tindakan) {
       const o = ovr(p, "tindakan", g.id);
+      if (!o && ((pakaiIV && AKSES_IV.includes(g.id)) || (pakaiNGT && g.id === "kt-ngt"))) continue;
       if (!o || o.nilai === "salah") lepas(katTindakan(g.id), "tindakan", g.id, o, false, { ...(o ? { salah: true } : {}) });
       else if (o.nilai === "berbahaya") lepas(katTindakan(g.id), "tindakan", g.id, o, true);
     }
@@ -1312,7 +1342,7 @@
     hitungJatuhTempo, vitalPasien, statusPasien, labBertentangan, createStore, dayKey, encodeTransfer, decodeTransfer,
     utcDay, syncTotal, bumpSync, syncPlan, progresBerubah,
     KONSISTENSI, DISPOSISI_KATALOG, KATEGORI_PASIEN, NAMA_KATEGORI, PENALTI_PASIEN, tersediaPenunjang, kelompokUsia, pilihUsia, indeksKatalog, jawabAnamnesis, temuanPF, hasilNormal, teksHasil,
-    mulaiPasien2, sesiCocok, aksiKatalog, hasilPenunjang2, urutanKe, vitalSetelah, skorKatalog, rumusSkorKategori, rumusSkorTotal, ringkasPasien, cariKatalog, normCari, cekKatalog, cekPasien2, normDosis,
+    mulaiPasien2, sesiCocok, aksiKatalog, prasyaratTindakan, kurangSelesai, hasilPenunjang2, urutanKe, vitalSetelah, skorKatalog, rumusSkorKategori, rumusSkorTotal, ringkasPasien, cariKatalog, normCari, cekKatalog, cekPasien2, normDosis,
     createDictation,
   };
 });

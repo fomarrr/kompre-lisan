@@ -51,6 +51,7 @@ Sumber kebenaran: `data/pasien/kNN.json`, semuanya `format: 2` (override id kata
 - **Rekap** (per tab, terbaru di atas) satu-satunya tempat respons/hasil tampil. Laptop kolom kanan, HP di bawah kotak cari.
 - **Timer nyata** mm:ss dengan target bebas/15/20/30 menit; tidak ada jam simulasi, biaya waktu, atau Tunggu. Transisi status memakai `aksi` (dihitung sejak masuk status saat ini), batas tindakan `maksAksi`, target urutan `targetUrutan` (ditampilkan, tidak dinilai).
 - **Skor**: tiap item kunci punya `tingkat` kritis/rekomendasi, kritis wajib `alasan`, minimal 1 kritis di Anamnesis, PF, Penunjang. Tulis di `tools/skor/kNN.txt` lalu `node tools/skor/skor.mjs terapkan kNN` (`dump kNN` untuk melihat item kunci). Rumus di `docs/design.md`; jangan diubah tanpa mengubah tes.
+- **Prasyarat**: obat/cairan IV butuh akses IV, rute NGT butuh NGT (`prasyaratTindakan`); penolakan tampil sebagai jawaban perawat di Rekap/log, tanpa menghitung aksi. **Wajib isi** sebelum Selesai: diagnosis final, tiap klasifikasi, disposisi (`kurangSelesai`).
 - Skrip `tools/mig/` historis: jangan dijalankan ulang (menimpa `tingkat`, `aksi`, `targetUrutan`).
 
 ## Konversi

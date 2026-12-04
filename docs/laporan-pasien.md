@@ -16,6 +16,8 @@ Berlaku sekarang; menggantikan butir lama tentang jam simulasi, biaya aksi, dan 
 - ⚠ Timer hanya berjalan saat halaman terlihat (tab di latar belakang tidak dihitung).
 - ⚠ Pencarian fuzzy menoleransi 1 salah ketik untuk kata 4–7 huruf, 2 untuk ≥ 8 huruf, sehingga kadang memunculkan hasil jauh (mis. "diet" juga menemukan "ditetesi"). Hasil diurutkan menurut kecocokan, bukan kunci.
 - ⚠ Sinonim katalog (±2–5 per item) ditulis AI; kata yang belum ada di katalog (mis. edukasi hipoglikemia) memberi hasil kosong.
+- ⚠ Prasyarat hanya untuk IV (termasuk IO/CVC sebagai akses), NGT, dan IV line kedua. Penolakan tidak mengurangi skor dan tidak menghitung aksi; IV line yang tidak ada di kunci tetapi dipakai untuk obat IV tidak dihitung tidak perlu.
+- ⚠ Obat dengan beberapa rute (mis. morfin IV/SC) hanya ditolak bila rute IV yang dipilih.
 - ⚠ Riwayat format lama (sebelum 2026-12-03-24) dibuka dengan debrief baru; waktunya memakai jam simulasi lama.
 
 ## Umum
