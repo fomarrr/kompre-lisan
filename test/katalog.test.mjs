@@ -693,3 +693,14 @@ test("anti-spoiler: teks sebelum diagnosis tidak menyebut diagnosis atau petunju
   assert.match(x[0], /keterangan/);
   assert.match(x[1], /a\/c1/);
 });
+
+test("skor proses: naik sejak anamnesis; differential, diagnosis, dan disposisi tidak mengubahnya", () => {
+  const p = PAS(), kat = KAT(), ses = mulaiPasien2(p, 0);
+  assert.equal(KL.skorProses(ses, p, kat), 0);
+  const kunci = Object.entries(p.anamnesis).find(([, o]) => o.kunci)[0];
+  aksiKatalog(ses, p, kat, "anamnesis", kunci);
+  const sesudah = KL.skorProses(ses, p, kat);
+  assert.ok(sesudah > 0, String(sesudah));
+  for (const [j, id] of [["dd", "stemi"], ["dd", "nstemi"], ["final", "nstemi"], ["disposisi", "pulang"]]) aksiKatalog(ses, p, kat, j, id);
+  assert.equal(KL.skorProses(ses, p, kat), sesudah);
+});

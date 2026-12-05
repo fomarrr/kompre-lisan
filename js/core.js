@@ -864,6 +864,14 @@
     return Math.min(100, Math.max(0, bulat1(v)));
   }
 
+  // Running score shown during the session: how complete the work-up is, rising with every useful
+  // question, exam, test and action. The differential, final diagnosis and disposition are left out
+  // (and not penalised while open), otherwise the number would confirm a guess.
+  function skorProses(ses, p, kat) {
+    const s = skorKatalog(ses, p, kat);
+    return rumusSkorTotal(Object.entries(s.kategori).filter(([k]) => k !== "dd").map(([, c]) => c.persen), s.penaltiLepas, true, true);
+  }
+
   // konsul urgency from the case override: "cito" / "elektif"; absent = urgency not graded
   const citoKonsul = (o) => (o.urgensi ? o.urgensi === "cito" : undefined);
   function skorKatalog(ses, p, kat) {
@@ -1403,7 +1411,7 @@
     emptyState, normState, mergeState, bersihkanProgres, jalankanMigrasi,
     hitungJatuhTempo, vitalPasien, statusPasien, labBertentangan, createStore, dayKey, encodeTransfer, decodeTransfer,
     utcDay, syncTotal, bumpSync, syncPlan, progresBerubah,
-    KONSISTENSI, DISPOSISI_KATALOG, KATEGORI_PASIEN, diagnosisTerkunci, cekBocor, NAMA_KATEGORI, PENALTI_PASIEN, tersediaPenunjang, kelompokUsia, pilihUsia, indeksKatalog, jawabAnamnesis, temuanPF, hasilNormal, teksHasil,
+    KONSISTENSI, DISPOSISI_KATALOG, KATEGORI_PASIEN, skorProses, diagnosisTerkunci, cekBocor, NAMA_KATEGORI, PENALTI_PASIEN, tersediaPenunjang, kelompokUsia, pilihUsia, indeksKatalog, jawabAnamnesis, temuanPF, hasilNormal, teksHasil,
     mulaiPasien2, sesiCocok, aksiKatalog, prasyaratTindakan, kurangSelesai, hasilPenunjang2, urutanKe, vitalSetelah, skorKatalog, rumusSkorKategori, rumusSkorTotal, ringkasPasien, cariKatalog, normCari, cekKatalog, cekPasien2, normDosis,
     createDictation,
   };

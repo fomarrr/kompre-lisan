@@ -937,7 +937,7 @@
   }
   const identitasTeks = (p) => `${p.identitas.nama}, ${p.identitas.umur} tahun`;
   const SKOR_KEY = "kompre_pasien_skor";
-  const skorTampil = () => lsGet(SKOR_KEY) === "1";
+  const skorTampil = () => lsGet(SKOR_KEY) !== "0";
   const TABS2 = [["pasien", "Pasien"], ["pf", "PF"], ["stabilisasi", "Stabilisasi"], ["penunjang", "Penunjang"], ["obat", "Tindakan & Obat"], ["edukasi", "Edukasi"], ["konsul", "Konsul"], ["dd", "Differential"], ["disposisi", "Disposisi"]];
   // Search tabs: no list, only a search box (like an oral exam, the student names what they want)
   const CARI_TAB = {
@@ -1020,15 +1020,17 @@
       <div class="phdr"><div class="phdr-in">
         <div class="phdr-top">
           <button type="button" class="btn btn-soft btn-sm" id="pKeluar">Keluar</button>
-          <div class="phdr-id"><b>${esc(identitasTeks(p))}</b><span><span class="num ptimer" id="pJam" role="timer" aria-label="Waktu berjalan">00:00</span>${pas.target ? `<span class="num"> / ${fmtWaktu(pas.target * 60)}</span>` : ""} · ${esc(settingLabel(p))}<span id="pSkor"></span></span></div>
+          <div class="phdr-id"><b>${esc(identitasTeks(p))}</b><span><span class="num ptimer" id="pJam" role="timer" aria-label="Waktu berjalan">00:00</span>${pas.target ? `<span class="num"> / ${fmtWaktu(pas.target * 60)}</span>` : ""} · ${esc(settingLabel(p))}</span></div>
           <button type="button" class="btn btn-primary btn-sm" id="pSelesai">Selesai</button>
         </div>
         <div class="mon" id="pMon" aria-label="Monitor tanda vital"></div>
+        <div class="pskor" id="pSkor"><span class="pskor-l">Skor proses</span><b class="num" id="pSkorN"></b><span class="pskor-bar" aria-hidden="true"><i id="pSkorI"></i></span></div>
       </div></div>
       <div class="pinfo">
         <div class="g-1h row"><span class="chip">${esc(c.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span>${p.akut ? '<span class="chip chip-red">Akut</span>' : ""}<span class="tiny muted ai-label">Kasus simulasi AI</span></div>
         <div class="g-3 mt-2 row"><button type="button" class="btn btn-soft btn-sm" id="pLogT" aria-expanded="${pasLog}">Log kasus</button>
           <label class="switch tiny"><input type="checkbox" id="pSkorT"${on ? " checked" : ""}> Tampilkan skor</label></div>
+        <p class="mt-1 tiny muted" id="pSkorKet">Skor proses naik dari anamnesis, pemeriksaan, tindakan, dan edukasi. Differential, diagnosis, dan disposisi dinilai saat selesai.</p>
         <p class="mt-2 small" id="pStatus" aria-live="polite"></p>
       </div>
       <div id="pLogBox" class="cards"></div>
@@ -1047,8 +1049,16 @@
     $("#pSkorT", el).addEventListener("change", (ev) => { lsSet(SKOR_KEY, ev.target.checked ? "1" : "0"); drawSkor(el); });
   }
   function drawSkor(el) {
-    const sk = $("#pSkor", el);
-    if (sk) sk.textContent = skorTampil() ? ` · Skor ${Math.round(KL.skorKatalog(pas, pasData, KAT).persen)}%` : "";
+    const box = $("#pSkor", el);
+    if (!box) return;
+    const on = skorTampil(), ket = $("#pSkorKet", el);
+    box.hidden = !on;
+    if (ket) ket.hidden = !on;
+    if (!on) return;
+    const v = KL.skorProses(pas, pasData, KAT);
+    box.className = `pskor pita-${pita(v)}`;
+    $("#pSkorN", el).textContent = `${angka(v)}%`;
+    $("#pSkorI", el).style.width = `${v}%`;
   }
   async function konfirmSelesai2() {
     const kurang = KL.kurangSelesai(pas, pasData);
