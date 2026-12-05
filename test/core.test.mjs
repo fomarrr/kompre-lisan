@@ -237,3 +237,14 @@ test("hitungJatuhTempo: due cards per case, hidden AI additions left out", () =>
   assert.deepEqual(KL.hitungJatuhTempo(cards, srs, 10, true), { k1: 1, k2: 2 });
 });
 
+
+test("patient completion tracker counts finished sessions and keeps the best score", () => {
+  let m = KL.selesaiDariRiwayat([{ caseId: "k01", t: 5, skor: { persen: 60 } }, { caseId: "k01", t: 9, skor: { total: { persen: 80 } } }, { caseId: "k02", t: 3 }, {}]);
+  assert.deepEqual(m, { k01: { n: 2, terbaik: 80, t: 9 }, k02: { n: 1, terbaik: 0, t: 3 } });
+  m = KL.catatSelesaiPasien(m, "k01", 70, 12);
+  assert.deepEqual(m.k01, { n: 3, terbaik: 80, t: 12 });
+  m = KL.catatSelesaiPasien(m, "k03", 55, 20);
+  assert.deepEqual(m.k03, { n: 1, terbaik: 55, t: 20 });
+  assert.deepEqual(KL.normSelesaiPasien({ a: { n: 0 }, b: "x", c: { n: 2, terbaik: "x" } }), { c: { n: 2, terbaik: 0, t: 0 } });
+  assert.deepEqual(KL.normSelesaiPasien(null), {});
+});

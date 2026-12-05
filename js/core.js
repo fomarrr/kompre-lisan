@@ -1401,7 +1401,36 @@
     };
   }
 
+  // ---------- patient completion tracker ----------
+  // Map caseId -> { n: finished sessions, terbaik: best score %, t: last finish }. Only "Selesai" counts, never a
+  // session that was started and abandoned. Stored apart from the 50-entry history so the count is not capped.
+  function normSelesaiPasien(m) {
+    const out = {};
+    if (!m || typeof m !== "object") return out;
+    for (const [id, v] of Object.entries(m)) {
+      const n = Math.floor(Number(v && v.n));
+      if (n > 0) out[id] = { n, terbaik: Math.max(0, Number(v.terbaik) || 0), t: Number(v.t) || 0 };
+    }
+    return out;
+  }
+  function catatSelesaiPasien(m, caseId, persen, t) {
+    const out = normSelesaiPasien(m), cur = out[caseId] || { n: 0, terbaik: 0, t: 0 };
+    out[caseId] = { n: cur.n + 1, terbaik: Math.max(cur.terbaik, Number(persen) || 0), t: Math.max(cur.t, Number(t) || 0) };
+    return out;
+  }
+  // First run: rebuild the map from the saved history (every entry there was a finished session)
+  function selesaiDariRiwayat(riwayat) {
+    let m = {};
+    for (const e of Array.isArray(riwayat) ? riwayat : []) {
+      if (!e || !e.caseId) continue;
+      const p = e.skor && typeof e.skor.persen === "number" ? e.skor.persen : e.skor && e.skor.total ? e.skor.total.persen : 0;
+      m = catatSelesaiPasien(m, e.caseId, p, e.t);
+    }
+    return m;
+  }
+
   return {
+    normSelesaiPasien, catatSelesaiPasien, selesaiDariRiwayat,
     BAKU, DAY, usableCases, isTambahanBaru, bagianTampil, searchCases,
     punyaKomponen, cekKomponen, gemaLabel, darahTerpecah, namaTesDarah, labelTerlarang, sisaCatatan, dedent, isiTampil, barisSkeleton, kompCardId,
     cardIdFor, cardsFromCases, review, queue, jatuhTempo,

@@ -294,14 +294,14 @@
       ${ses ? `<div class="mb-3 info row"><span class="grow">Ada simulasi ujian yang belum selesai.</span><a class="btn btn-primary btn-sm" href="#/ujian">Lanjutkan ujian</a></div>` : ""}
       <div class="tiles">
         <a class="card tile" href="#/belajar"><span class="ic" style="background:rgb(var(--a-100));color:rgb(var(--a-700))">${ICON.book}</span><h2>Belajar</h2><p class="mt-1 small muted">Baca kasus, buka kunci per bagian, lalu ulang dengan flashcard kasus itu.</p></a>
-        <a class="card tile" href="#/simulasi"><span class="ic" style="background:rgb(var(--g-100));color:rgb(var(--g-700))">${ICON.chat}</span><h2>Simulasi Ujian</h2><p class="mt-1 small muted">Kasus acak seperti penguji: pilih segmen, jawab, cek kunci, lalu nilai ingatanmu.</p></a>
-        <a class="card tile" href="#/pasien"><span class="ic" style="background:rgb(var(--y-100));color:rgb(var(--y-700))">${ICON.chat}</span><h2>Pasien</h2><p class="mt-1 small muted">Pasien simulasi AI: tanyakan, periksa, beri tindakan, dan lihat responsnya.</p></a>
+        <a class="card tile" href="#/simulasi"><span class="ic" style="background:rgb(var(--g-100));color:rgb(var(--g-700))">${ICON.chat}</span><h2>Ujian</h2><p class="mt-1 small muted">Kasus acak seperti penguji: pilih segmen, jawab, cek kunci, lalu nilai ingatanmu.</p></a>
+        <a class="card tile" href="#/pasien"><span class="ic" style="background:rgb(var(--y-100));color:rgb(var(--y-700))">${ICON.chat}</span><h2>Simulasi</h2><p class="mt-1 small muted">Pasien simulasi AI: tanyakan, periksa, beri tindakan, dan lihat responsnya.</p></a>
       </div>
       <div class="mt-3 card">
         <div class="label judul">Progres</div>
         <div class="stats">
           <div class="stat"><div class="v num">${p.dipelajari}<span class="muted" style="font-size:.9rem">/${CASES.length}</span></div><div class="small muted">kasus dipelajari</div></div>
-          <div class="stat"><div class="v num">${p.ujian}</div><div class="small muted">simulasi${p.ujian ? ` · rata-rata ${p.rata}%` : ""}</div></div>
+          <div class="stat"><div class="v num">${p.ujian}</div><div class="small muted">ujian${p.ujian ? ` · rata-rata ${p.rata}%` : ""}</div></div>
           <div class="stat"><div class="v num">${p.due}</div><div class="small muted">kartu jatuh tempo</div></div>
           <div class="stat"><div class="v num">${p.dihafal}<span class="muted" style="font-size:.9rem">/${p.totalKartu}</span></div><div class="small muted">kartu pernah diulang</div></div>
         </div>
@@ -466,7 +466,7 @@
     const pending = loadSesi();
     const riw = S.riwayat.slice(0, 30);
     el.insertAdjacentHTML("beforeend", `
-      <div class="page-head"><h1>Simulasi Ujian</h1><p class="mt-1 muted">Penguji memberi kasus, lalu tiap bagian dikerjakan per segmen. Selama ujian hanya vignette dan stase yang tampil.</p>${siap.length < CASES.length ? `<p class="mt-1 tiny muted">Baru ${siap.length} dari ${CASES.length} kasus siap disimulasikan; sisanya tetap bisa dipelajari di Belajar.</p>` : ""}</div>
+      <div class="page-head"><h1>Ujian</h1><p class="mt-1 muted">Penguji memberi kasus, lalu tiap bagian dikerjakan per segmen. Selama ujian hanya vignette dan stase yang tampil.</p>${siap.length < CASES.length ? `<p class="mt-1 tiny muted">Baru ${siap.length} dari ${CASES.length} kasus siap disimulasikan; sisanya tetap bisa dipelajari di Belajar.</p>` : ""}</div>
 
       ${pending ? `<div class="mb-3 info row"><span class="grow">Ada ujian yang belum selesai (${esc(pending.idx)}/${pending.bagianIds.length} bagian).</span><a class="btn btn-primary btn-sm" href="#/ujian">Lanjutkan</a><button type="button" class="btn btn-soft btn-sm" id="buang">Buang</button></div>` : ""}
       <div class="card">
@@ -741,7 +741,7 @@
   // ----- Simulasi: result -----
   function vHasil(el, id) {
     const e = S.riwayat.find((x) => x.id === id), kasus = e && BYID.get(e.caseId);
-    if (!e || !kasus) { el.insertAdjacentHTML("beforeend", '<div class="err" role="alert">Hasil tidak ditemukan. <a href="#/simulasi">Kembali ke Simulasi</a></div>'); return; }
+    if (!e || !kasus) { el.insertAdjacentHTML("beforeend", '<div class="err" role="alert">Hasil tidak ditemukan. <a href="#/simulasi">Kembali ke Ujian</a></div>'); return; }
     const sk = e.skor || KL.scoreSesi(kasus, e.centang || {}, e.bagianIds, e.nilai);
     const fmt = (x) => Number(x).toLocaleString("id-ID");
     const lemahKomp = (sk.lemah || []).map((x) => {
@@ -759,7 +759,7 @@
     const byB = {};
     sk.terlewat.forEach((x) => { const [b, q] = x.split("/"); (byB[b] = byB[b] || []).push(q); });
     el.insertAdjacentHTML("beforeend", `
-      <div class="row backbar"><a class="btn btn-ghost btn-sm" href="#/simulasi">${ICON.left}<span>Simulasi</span></a></div>
+      <div class="row backbar"><a class="btn btn-ghost btn-sm" href="#/simulasi">${ICON.left}<span>Ujian</span></a></div>
       <div class="card">
         <div class="g-4 row" style="align-items:center">
           <div class="ring" style="--p:${p};--c:${scoreColor(p)}" role="img" aria-label="Skor ${p} persen"><div><b class="num">${p}%</b><span class="tiny muted" style="text-align:center;line-height:1.35">${fmt(sk.sumber.kena)}/${sk.sumber.total}${sk.sumber.unit ? "<br>" : " "}${satuan(sk.sumber.unit)}</span></div></div>
@@ -821,7 +821,7 @@
   }
 
   // ----- Pasien: AI-made interactive patient (data/pasien/kXX.json), rows that reveal in place -----
-  const PAS_KEY = "kompre_pasien", PAS_RIW = "kompre_pasien_riwayat";
+  const PAS_KEY = "kompre_pasien", PAS_RIW = "kompre_pasien_riwayat", PAS_SEL = "kompre_pasien_selesai";
   const PASIEN = new Map();
   const pasienIds = () => (Array.isArray(window.PASIEN_FILES) ? window.PASIEN_FILES : []).filter((id) => BYID.has(id));
   async function ambilPasien(id) {
@@ -835,6 +835,12 @@
     } catch (e) { return null; }
   }
   const pasRiwayat = () => { try { const x = JSON.parse(lsGet(PAS_RIW) || "[]"); return Array.isArray(x) ? x : []; } catch (e) { return []; } };
+  // Finished-session count per case; seeded once from the history so earlier finishes count too
+  function pasSelesai() {
+    const raw = lsGet(PAS_SEL);
+    if (raw === null || raw === undefined) { const m = KL.selesaiDariRiwayat(pasRiwayat()); lsSet(PAS_SEL, JSON.stringify(m)); return m; }
+    try { return KL.normSelesaiPasien(JSON.parse(raw)); } catch (e) { return {}; }
+  }
   function loadPas() {
     try { const x = JSON.parse(lsGet(PAS_KEY) || "null"); return x && x.caseId && pasienIds().includes(x.caseId) ? x : null; } catch (e) { return null; }
   }
@@ -858,9 +864,9 @@
   }
 
   async function vPasienDaftar(el) {
-    const ids = pasienIds(), pending = loadPas(), riw = pasRiwayat().slice(0, 20);
+    const ids = pasienIds(), pending = loadPas(), riw = pasRiwayat().slice(0, 20), sel = pasSelesai();
     el.insertAdjacentHTML("beforeend", `
-      <div class="phero"><div class="grow"><div class="phero-k">Ruang periksa</div><h1>Pasien</h1><p>Pasien datang dengan keluhan. Seperti ujian lisan, sebutkan sendiri apa yang ingin ditanyakan, diperiksa, dipesan, dan diberikan, lalu tegakkan diagnosis dan putuskan disposisi. Timer berjalan sungguhan; pada kasus akut, kondisi pasien mengikuti urutan tindakan Anda.</p></div>${EKG_GARIS}</div>
+      <div class="phero"><div class="grow"><div class="phero-k">Ruang periksa</div><h1>Simulasi</h1><p>Pasien datang dengan keluhan. Seperti ujian lisan, sebutkan sendiri apa yang ingin ditanyakan, diperiksa, dipesan, dan diberikan, lalu tegakkan diagnosis dan putuskan disposisi. Timer berjalan sungguhan; pada kasus akut, kondisi pasien mengikuti urutan tindakan Anda.</p></div>${EKG_GARIS}</div>
       <div class="mb-3 warn">${ICON.warn}<div><b>Kasus simulasi AI.</b> Jawaban pasien, temuan di luar slide, pengecoh, dan perjalanan penyakit dibuat AI dan belum diverifikasi. Kunci diagnosis, tata laksana, dan dosis mengikuti slide.</div></div>
       ${pending ? `<div class="mb-3 info row"><span class="grow">Ada pasien yang belum selesai.</span><a class="btn btn-primary btn-sm" href="#/pasien-sesi">Lanjutkan</a><button type="button" class="btn btn-soft btn-sm" id="pBuang">Buang</button></div>` : ""}
       <div class="card"><div class="label judul">Pilih pasien</div><div class="list pdaftar" id="pList" style="margin:0">${ids.length ? '<p class="small muted" role="status">Memuat…</p>' : '<p class="small muted">Belum ada kasus pasien.</p>'}</div></div>
@@ -873,7 +879,7 @@
     const ada = ids.map((id, i) => [BYID.get(id), data[i]]).filter(([, p]) => p);
     if (ids.length && !ada.length) { list.innerHTML = '<p class="small muted" role="alert">Data pasien tidak dapat dimuat. Periksa koneksi lalu muat ulang halaman.</p>'; return; }
     list.innerHTML = ada.map(([c, p]) => `<button type="button" class="item row pmulai" data-id="${esc(c.id)}" style="display:flex;flex-wrap:nowrap;text-align:left;width:100%">
-      <span class="grow"><span class="g-1h mb-1 row"><span class="chip">${esc(c.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span>${p.akut ? '<span class="chip chip-red">Akut</span>' : ""}</span><span class="t" style="display:block">${esc(identitasTeks(p))}: ${esc(p.keluhan)}</span></span>
+      <span class="grow"><span class="g-1h mb-1 row"><span class="chip">${esc(c.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span>${p.akut ? '<span class="chip chip-red">Akut</span>' : ""}${sel[c.id] ? `<span class="chip chip-green" title="Terbaik ${angka(sel[c.id].terbaik)}%">${ICON.check}Selesai ${sel[c.id].n}×</span>` : ""}</span><span class="t" style="display:block">${esc(identitasTeks(p))}: ${esc(p.keluhan)}</span></span>
       <span style="width:16px;color:rgb(var(--n-400))">${ICON.right}</span></button>`).join("");
     $$(".pmulai", list).forEach((b) => b.addEventListener("click", async () => {
       if (loadPas() && !(await confirmBox("Mulai pasien baru?", "Pasien yang belum selesai akan dibuang.", "Mulai baru", true))) return;
@@ -901,7 +907,7 @@
     pas = pas || loadPas();
     if (!pas) { go("#/pasien"); return; }
     pasData = await ambilPasien(pas.caseId);
-    if (!pasData) { el.insertAdjacentHTML("beforeend", '<div class="err" role="alert">Data pasien tidak dapat dimuat. Periksa koneksi lalu muat ulang halaman. <a href="#/pasien">Kembali ke Pasien</a></div>'); return; }
+    if (!pasData) { el.insertAdjacentHTML("beforeend", '<div class="err" role="alert">Data pasien tidak dapat dimuat. Periksa koneksi lalu muat ulang halaman. <a href="#/pasien">Kembali ke Simulasi</a></div>'); return; }
     if (!el.isConnected) return;
     if (!KL.sesiCocok(pas, pasData)) { pas = null; savePas(); toast("Sesi lama tidak cocok dengan data pasien, jadi dibuang."); go("#/pasien"); return; }
     if (!TABS2.some(([t]) => t === pasTab)) pasTab = "pasien";
@@ -917,10 +923,10 @@
   }
   async function vPasienHasil(el, id) {
     const e = pasRiwayat().find((x) => x.id === id), kasus = e && BYID.get(e.caseId);
-    if (!e || !kasus) { el.insertAdjacentHTML("beforeend", '<div class="err" role="alert">Hasil tidak ditemukan. <a href="#/pasien">Kembali ke Pasien</a></div>'); return; }
+    if (!e || !kasus) { el.insertAdjacentHTML("beforeend", '<div class="err" role="alert">Hasil tidak ditemukan. <a href="#/pasien">Kembali ke Simulasi</a></div>'); return; }
     if (e.format === 2 || e.format === 3) { await vPasienHasil2(el, e, kasus); return; }
     // results saved before the catalog format only keep their score
-    el.insertAdjacentHTML("beforeend", `<div class="row backbar"><a class="btn btn-ghost btn-sm" href="#/pasien">${ICON.left}<span>Pasien</span></a></div>
+    el.insertAdjacentHTML("beforeend", `<div class="row backbar"><a class="btn btn-ghost btn-sm" href="#/pasien">${ICON.left}<span>Simulasi</span></a></div>
       <div class="card"><div class="mb-1h label">Hasil versi lama</div><p class="small">${esc(kasus.judul)}: skor ${angka(skorRiwayat(e))}%. Rincian hasil versi lama tidak lagi ditampilkan karena pasien ini sudah memakai katalog baru. Mainkan ulang untuk debrief lengkap.</p></div>`);
   }
 
@@ -965,7 +971,7 @@
     if (!KL.sesiCocok(pas, pasData)) { pas = null; savePas(); toast("Sesi lama tidak cocok dengan format pasien baru, jadi dibuang."); go("#/pasien"); return; }
     const kat = await ambilKatalog();
     if (!el.isConnected) return;
-    if (!kat) { el.insertAdjacentHTML("beforeend", '<div class="err" role="alert">Katalog pasien tidak dapat dimuat. Periksa koneksi lalu muat ulang halaman. <a href="#/pasien">Kembali ke Pasien</a></div>'); return; }
+    if (!kat) { el.insertAdjacentHTML("beforeend", '<div class="err" role="alert">Katalog pasien tidak dapat dimuat. Periksa koneksi lalu muat ulang halaman. <a href="#/pasien">Kembali ke Simulasi</a></div>'); return; }
     if (!pas.dimulai) { drawMulai(el); return; }
     drawPasien2(el);
     // real timer: counts only while the session page is visible
@@ -990,7 +996,7 @@
   function drawMulai(el) {
     const p = pasData, c = BYID.get(pas.caseId), lap = p.laporanAwal || {};
     el.innerHTML = `
-      <div class="row backbar"><a class="btn btn-ghost btn-sm" href="#/pasien">${ICON.left}<span>Pasien</span></a></div>
+      <div class="row backbar"><a class="btn btn-ghost btn-sm" href="#/pasien">${ICON.left}<span>Simulasi</span></a></div>
       <div class="card">
         <div class="g-1h row"><span class="chip">${esc(c.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span>${p.akut ? '<span class="chip chip-red">Akut</span>' : ""}<span class="grow"></span><span class="tiny muted ai-label">Kasus simulasi AI</span></div>
         <div class="mt-4 label">Laporan awal · ${esc(lap.sumber || settingLabel(p))}</div>
@@ -1371,7 +1377,9 @@
     const { id, caseId, aksi, target, tanya, pf, pp, tindakan, konsul, dd, final, klas, disposisi, riwayatStatus, log } = pas, edukasi = pas.edukasi || [];
     const e = { id, t: now(), caseId, format: 3, detik: Math.floor(Number(pas.detik) || 0), target: target || 0, skor: { persen: skor.persen },
       ses: { aksi, tanya, pf, pp, tindakan, konsul, edukasi, dd, final, klas, disposisi, riwayatStatus, log } };
+    const selLama = pasSelesai(); // seed from the history before this session is added to it
     lsSet(PAS_RIW, JSON.stringify([e, ...pasRiwayat().filter((x) => x.id !== e.id)].slice(0, 50)));
+    lsSet(PAS_SEL, JSON.stringify(KL.catatSelesaiPasien(selLama, caseId, skor.persen, e.t)));
     pas = null; savePas();
     go("#/pasien-hasil/" + e.id);
   }
@@ -1380,7 +1388,7 @@
   async function vPasienHasil2(el, e, kasus) {
     const [p, kat] = await Promise.all([ambilPasien(e.caseId), ambilKatalog()]);
     if (!el.isConnected) return;
-    if (!p || !kat) { el.insertAdjacentHTML("beforeend", '<div class="err" role="alert">Data pasien tidak dapat dimuat. Periksa koneksi lalu muat ulang halaman. <a href="#/pasien">Kembali ke Pasien</a></div>'); return; }
+    if (!p || !kat) { el.insertAdjacentHTML("beforeend", '<div class="err" role="alert">Data pasien tidak dapat dimuat. Periksa koneksi lalu muat ulang halaman. <a href="#/pasien">Kembali ke Simulasi</a></div>'); return; }
     const ses = { tanya: [], pf: [], pp: {}, tindakan: [], konsul: [], edukasi: [], dd: [], final: "", klas: [], disposisi: "", riwayatStatus: [], log: [], ...e.ses };
     const simpanPd = pasData;
     pasData = p;
@@ -1403,7 +1411,7 @@
     const CHIP_PERBAIKI = { berbahaya: ["Berbahaya", "chip-red"], kritis: ["Kritis", "chip-amber"], dd: ["Differential", "chip-amber"], kategori: ["Kategori", ""] };
     const pen = [sk.finalOk ? "" : `diagnosis final −${KL.PENALTI_PASIEN.diagnosis}`, sk.disposisiOk ? "" : `disposisi −${KL.PENALTI_PASIEN.disposisi}`, sk.penaltiLepas ? `aksi tidak perlu/berbahaya di luar kategori −${angka(sk.penaltiLepas)}` : ""].filter(Boolean);
     el.insertAdjacentHTML("beforeend", `
-      <div class="row backbar"><a class="btn btn-ghost btn-sm" href="#/pasien">${ICON.left}<span>Pasien</span></a></div>
+      <div class="row backbar"><a class="btn btn-ghost btn-sm" href="#/pasien">${ICON.left}<span>Simulasi</span></a></div>
       <div class="dgrid"><div class="dcol">
       <div class="card dtop">
         <div class="g-1h mb-2 row"><span class="chip">${esc(kasus.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span><span class="tiny muted ai-label">Kasus simulasi AI</span></div>
@@ -1623,7 +1631,7 @@
     const m = openModal(`${modalHead("Pengaturan")}
       <div class="stack">
         <div class="row"><span class="grow small"><b>Tema</b></span><button type="button" class="btn btn-soft btn-sm" id="setTheme">${document.documentElement.classList.contains("dark") ? "Gelap" : "Terang"}</button></div>
-        <label class="switch"><input type="checkbox" id="setTamb" ${tambahanOn() ? "checked" : ""}/> <span>Tampilkan bagian tambahan AI <span class="tiny muted">(belum diverifikasi; di Belajar, Simulasi, dan Hafalan)</span></span></label>
+        <label class="switch"><input type="checkbox" id="setTamb" ${tambahanOn() ? "checked" : ""}/> <span>Tampilkan bagian tambahan AI <span class="tiny muted">(belum diverifikasi; di Belajar, Ujian, dan flashcard)</span></span></label>
         <label class="row small"><span class="grow"><b>Kartu baru per hari</b></span><input type="number" id="setBaru" min="0" max="500" value="${S.set.baruPerHari}" style="width:96px" /></label>
         <div class="soft small"><b>Penyimpanan:</b> ${store.ok ? "browser ini" : "diblokir, progres tidak tersimpan"}${psyncCfg ? `<br><b>Sync pribadi:</b> ${esc(psyncStatus.text)}` : ""}<br><span class="tiny muted mono">Versi ${APP_VERSION}</span></div>
         <div id="resetBox"><button type="button" class="btn btn-ghost btn-sm" id="reset1" style="color:rgb(var(--r-600))">Reset progres…</button></div>
