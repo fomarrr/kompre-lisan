@@ -17,7 +17,7 @@ Manuver provokasi nyeri | 4 | p3,p4,p5,p6
 Perkusi dan auskultasi | 5 | p8
 % TTV (suhu 38,4) dan status generalis normal → temuan.
 #pp
-Darah dan LED | 0-1 | p1,p2
+Pemeriksaan darah | 0-1 | p1,p2
 Tes kehamilan | 2 | p3
 Pencitraan | 3 | p4
 #diagnosis

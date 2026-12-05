@@ -544,7 +544,7 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Darah",
+     "label": "Pemeriksaan darah",
      "isi": `- DPL, elektrolit, AGD, laktat`,
      "poin": [
       "p1",
@@ -983,18 +983,12 @@
     },
     {
      "id": "c2",
-     "label": "Perawatan balutan dan tanda infeksi",
-     "isi": `- Jaga balutan, kenali tanda infeksi, kontrol`,
+     "label": "Perawatan lanjutan di rumah",
+     "isi": `- Jaga balutan, kenali tanda infeksi, kontrol
+- Asupan nutrisi dan latihan gerak`,
      "poin": [
       "p2",
-      "p3"
-     ]
-    },
-    {
-     "id": "c3",
-     "label": "Nutrisi dan latihan gerak",
-     "isi": `- Asupan nutrisi dan latihan gerak`,
-     "poin": [
+      "p3",
       "p4"
      ]
     }

@@ -598,26 +598,20 @@ Pro: Tn. X, umur 56 tahun`,
     },
     {
      "id": "c3",
-     "label": "Laboratorium dan pencitraan tambahan",
-     "isi": `**Tambahan**: DPL, PT/aPTT, Ur/Cr, profil lipid, rontgen, ekokardiografi`,
-     "poin": [
-      "p8",
-      "p9"
-     ],
-     "temuan": "**Laboratorium**: Hb 15,7; Ht 48,1; eritrosit 5,01; MCV 96; MCH 31,3; MCHC 32,6; WBC 13.550; trombosit 351.000; hs-troponin T 143; ureum 14,9; kreatinin 0,75; GDS 123"
-    },
-    {
-     "id": "c4",
-     "label": "Penanda jantung",
-     "isi": `| Marker | Onset naik | Durasi | Normal |
+     "label": "Laboratorium dan pencitraan lanjutan",
+     "isi": `**Tambahan**: DPL, PT/aPTT, Ur/Cr, profil lipid, rontgen, ekokardiografi
+| Marker | Onset naik | Durasi | Normal |
 | Troponin | 3–4 jam | 2–3 hari, sampai 2 minggu bila nekrosis luas | TnT < 0,1; TnI < 0,04 ng/mL |
 | CK-MB | 4–6 jam | puncak 12 jam, hilang 2 hari | < 10 U/L |
 | hs-cTn | 1–2 jam | puncak 16 jam, sampai 10 hari | hsTnT < 0,014; hsTnI < 0,10 ng/mL |`,
      "poin": [
       "p5",
       "p6",
-      "p7"
-     ]
+      "p7",
+      "p8",
+      "p9"
+     ],
+     "temuan": "**Laboratorium**: Hb 15,7; Ht 48,1; eritrosit 5,01; MCV 96; MCH 31,3; MCHC 32,6; WBC 13.550; trombosit 351.000; hs-troponin T 143; ureum 14,9; kreatinin 0,75; GDS 123"
     },
     {
      "id": "c5",

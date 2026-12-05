@@ -240,7 +240,7 @@
    "hasil": "pH 7,38, pO2 82, pCO2 38; Na 139, K 3,9.",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -248,7 +248,7 @@
    "hasil": "pH 7,38, pO2 82, pCO2 38; Na 139, K 3,9.",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -256,7 +256,7 @@
    "hasil": "Dalam batas normal.",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },

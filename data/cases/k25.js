@@ -80,8 +80,9 @@
     },
     {
      "id": "c2",
-     "label": "Riwayat batuk dan pengobatan",
-     "isi": `- RPD: batuk sebelumnya, efek samping pengobatan`,
+     "label": "Riwayat dahulu dan obat",
+     "isi": `- RPD: batuk sebelumnya, efek samping pengobatan
+- Alergi obat`,
      "poin": [
       "p4"
      ]
@@ -93,12 +94,6 @@
      "poin": [
       "p1"
      ]
-    },
-    {
-     "id": "c4",
-     "label": "Alergi obat",
-     "isi": `- Alergi obat`,
-     "poin": []
     },
     {
      "id": "c5",
@@ -356,7 +351,7 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Hematologi dan status besi",
+     "label": "Pemeriksaan darah",
      "isi": `- DPL dengan MCV, MCH, MCHC; status besi`,
      "poin": [
       "p1"
@@ -381,18 +376,12 @@
      "temuan": "- Uji tuberkulin: > 10 mm"
     },
     {
-     "id": "c4",
-     "label": "Foto toraks",
-     "isi": `- Foto toraks`,
-     "poin": [
-      "p3"
-     ]
-    },
-    {
      "id": "c5",
-     "label": "Pemeriksaan dahak",
-     "isi": `- Dahak: BTA 2x, induksi sputum NaCl + salbutamol 15 menit; kultur Lowenstein-Jensen; GeneXpert`,
+     "label": "Pemeriksaan toraks dan dahak",
+     "isi": `- Foto toraks
+- Dahak: BTA 2x, induksi sputum NaCl + salbutamol 15 menit; kultur Lowenstein-Jensen; GeneXpert`,
      "poin": [
+      "p3",
       "p4",
       "p5"
      ]

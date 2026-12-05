@@ -1,21 +1,22 @@
 @k01
+% Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 % Dibagi ulang. Sumber k01 tidak memuat hasil pemeriksaan pasien, jadi tidak ada temuan. Label lama "Tabel klasifikasi", "Alur dengan gejala", "Penyerta dan kelengkapan", "Fungsi organ dan profil lain", "Komplikasi lain", "Kebiasaan" diganti label spesifik; "Onset keluhan" digabung ke gejala klasik; komplikasi kronik dipisah jadi makro- dan mikrovaskular.
 % ⚠ Id komponen k01 berubah arti; kartu Hafalan komponen k01 yang sudah pernah dinilai mulai dari jadwal yang tidak sesuai isi baru.
 #anamnesis
-Onset dan gejala klasik | 0-1 | p1,p2
-Gejala tambahan | 2 | p3
-Komplikasi akut hiperglikemia | 3-4 | p4
+Onset dan gejala klasik | 0-1 | p1,p2 |  | c1
+Gejala tambahan | 2 | p3 |  | c2
+Komplikasi akut hiperglikemia | 3-4 | p4 |  | c3
 ! Sumber menulis 'penkes' pada komplikasi akut; kemungkinan maksudnya penurunan kesadaran.
-Komplikasi makrovaskular | 5 | p5
-Komplikasi mikrovaskular | 6 | p6
-Gejala hipoglikemia | 7+17 | p7
+Komplikasi makrovaskular | 5 | p5 |  | c4
+Komplikasi mikrovaskular | 6 | p6 |  | c5
+Gejala hipoglikemia | 7+17 | p7 |  | c6
 ! Coretan tangan (glukosa < 50, membaik dengan gula, gejala) tampak seperti trias Whipple.
-Pola makan dan aktivitas | 8 | p8
-Riwayat penyakit dahulu | 9-12 | p9
-Riwayat obstetri | 13 | p10
-Riwayat keluarga | 14 | p11
-Sosial ekonomi | 15 | p12
-Riwayat pengobatan | 16 | p13
+Riwayat penyakit dahulu | 9-12 | p9 |  | c8
+Riwayat obstetri | 13 | p10 |  | c9
+Riwayat keluarga | 14 | p11 |  | c10
+Gaya hidup dan sosial ekonomi | 8+15 | p8,p12 |  | c11
+Riwayat pengobatan | 16 | p13 |  | c12
 #pf
 Keadaan umum dan tanda vital | 0 | p1,p2
 Mata | 1-2 | p3
@@ -24,14 +25,11 @@ Paru dan jantung | 4-5 | p5
 Abdomen | 6 | p6
 Ekstremitas | 7 | p7,p8
 #pp
-Hematologi | 0-1 | p1
-Profil gula darah | 2 | p2
-Fungsi ginjal dan hati | 3 | p3
-Profil lipid | 4 | p4
-Urin | 5 | p5
-Pemeriksaan mata | 6 | p6
-Jantung dan radiologi | 7-8 | p7
-Vaskular dan saraf tepi | 9-10 | p8
+Pemeriksaan darah | 0-1+2+3+4 | p1,p2,p3,p4 |  | c1
+Urin | 5 | p5 |  | c5
+Pemeriksaan mata | 6 | p6 |  | c6
+Jantung dan radiologi | 7-8 | p7 |  | c7
+Vaskular dan saraf tepi | 9-10 | p8 |  | c8
 #diagnosis
 Alur dengan gejala klasik | 0-3 | p7
 ! Alur 'normal → ulang 2x normal → OGTT' pada teks ketik tidak persis sama dengan gambar algoritma.
@@ -74,13 +72,11 @@ Pasien tidak sadar: langkah awal | 7-8 | p3,p4
 Bolus ulang menurut GDS | 9-13 | p5,p6
 Pemantauan lanjutan dan penghentian | 14-15 | p7
 #edukasi
-Perjalanan penyakit | 0 | p1
-Edukasi komplikasi | 1 | p2
-Efek samping obat | 2 | p3
-Pola hidup sehat | 3 | p4,p5
-Kepatuhan minum obat dan kontrol | 4 | p6
-Perawatan kaki | 5 | p7
-Cara minum obat | 6-9 | p8
+Perjalanan penyakit | 0 | p1 |  | c1
+Edukasi komplikasi | 1 | p2 |  | c2
+Efek samping obat | 2 | p3 |  | c3
+Pola hidup, kontrol, dan perawatan diri | 3+4+5 | p4,p5,p6,p7 |  | c4
+Cara minum obat | 6-9 | p8 |  | c7
 #holistik
 Aspek personal | 0-1 | p1
 Aspek klinis | 2 | p2

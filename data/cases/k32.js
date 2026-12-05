@@ -397,10 +397,14 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Darah",
-     "isi": `- DPL`,
+     "label": "Pemeriksaan darah",
+     "isi": `- DPL
+- AGD, elektrolit
+- PT/APTT`,
      "poin": [
-      "p1"
+      "p1",
+      "p4",
+      "p5"
      ]
     },
     {
@@ -410,22 +414,6 @@
      "poin": [
       "p2",
       "p3"
-     ]
-    },
-    {
-     "id": "c3",
-     "label": "Gas darah dan elektrolit",
-     "isi": `- AGD, elektrolit`,
-     "poin": [
-      "p4"
-     ]
-    },
-    {
-     "id": "c4",
-     "label": "Hemostasis",
-     "isi": `- PT/APTT`,
-     "poin": [
-      "p5"
      ]
     }
    ]

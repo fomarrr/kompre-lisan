@@ -1,4 +1,6 @@
 @k16
+% Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 #anamnesis
 Gejala respiratorik dan konstitusional | 1 | p1,p2 | 0
 Faktor risiko lingkungan dan kontak | 2 | p3,p4,p5
@@ -19,14 +21,12 @@ Keadaan umum dan tanda vital | 0 | p1
 Paru | 1 | p2,p3,p4
 Kelenjar getah bening leher | 2 | p5
 #pp
-Hematologi dan LED | 0 | p1
-Fungsi organ sebelum terapi | 1 | p2
-Skrining HIV | 2 | p3
-Pemeriksaan dahak | 3 | p4,p5
-Radiologi dada | 4 | p6
-Cairan pleura | 5 | p8
-Kultur | 6 | p7
-Ekstraparu | 7 | p8
+Pemeriksaan darah | 0+1+2 | p1,p2,p3 |  | c1
+Pemeriksaan dahak | 3 | p4,p5 |  | c4
+Radiologi dada | 4 | p6 |  | c5
+Cairan pleura | 5 | p8 |  | c6
+Kultur | 6 | p7 |  | c7
+Ekstraparu | 7 | p8 |  | c8
 #diagnosis
 Diagnosis lengkap | 0 | p1
 Diagnosis banding | 1 | p2

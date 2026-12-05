@@ -207,7 +207,7 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Darah dan imunologi",
+     "label": "Pemeriksaan darah",
      "isi": `- Eosinofil, IgE`,
      "poin": [
       "p1",

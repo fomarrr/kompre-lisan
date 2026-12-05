@@ -92,6 +92,24 @@
     return Object.values(NAMA_BAGIAN).some((xs) => xs.includes(l)) || (NAMA_BAGIAN[jenis] || []).includes(l);
   }
 
+  // A segment whose key text only repeats its label teaches nothing ("Pola makan" -> "Pola makan")
+  const SINGKAT = { ku: "keadaan umum", ttv: "tanda vital", rpd: "riwayat penyakit dahulu", rpk: "riwayat penyakit keluarga" };
+  const kataInti = (s) => String(s || "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").split(" ").filter((w) => w && !/^(dan|atau)$/.test(w)).flatMap((w) => (SINGKAT[w] || w).split(" "));
+  function gemaLabel(k) {
+    const isi = kataInti(k.isi), label = new Set(kataInti(k.label));
+    return isi.length > 0 && isi.every((w) => label.has(w));
+  }
+
+  // Blood tests are one segment in the work-up section, and its label must not name a test ("Profil lipid")
+  const TES_DARAH = /darah perifer|hematologi|lipid|gula|fungsi (ginjal|hati)|serologi|hemostasis|elektrolit|\bbesi\b|\bLED\b/i;
+  const LABEL_DARAH = new RegExp("darah|" + TES_DARAH.source, "i");
+  const namaTesDarah = (b) => (b.jenis === "pp" ? (b.komponen || []).map((k) => k.label).filter((l) => TES_DARAH.test(l || "") && !/^alasan/i.test(l)) : []);
+
+  function darahTerpecah(b) {
+    const xs = b.jenis === "pp" ? (b.komponen || []).filter((k) => LABEL_DARAH.test(k.label || "")) : [];
+    return xs.length > 1 ? xs.map((k) => k.label) : [];
+  }
+
   function cekKomponen(b) {
     const errors = [], warnings = [];
     const ids = new Set(), poin = new Set((b.poin || []).map((p) => p.id)), terkait = new Set();
@@ -104,6 +122,7 @@
       if (k.temuan !== undefined && !(typeof k.temuan === "string" && rapi(k.temuan))) errors.push(`${k.id}: temuan harus teks`);
       // A segment may have no key text when the source only records the result: its label is the key
       if (!rapi(k.isi) && !rapi(k.temuan)) errors.push(`${k.id}: isi komponen kosong`);
+      if (!k.temuan && gemaLabel(k)) errors.push(`${k.id}: isi hanya mengulang label, gabungkan dengan segmen terkait: ${k.label}`);
       if (!Array.isArray(k.poin)) errors.push(`${k.id}: poin komponen harus daftar`);
       if (k.waktuMenit !== undefined && !(num(k.waktuMenit) > 0)) errors.push(`${k.id}: waktuMenit harus angka lebih dari 0`);
       for (const p of k.poin || []) {
@@ -291,7 +310,7 @@
         else rest.push(p);
       }
       if (rest.length) out.push({ ...base, id: `${c.id}/${b.id}/_`, poinIds: rest.map((p) => p.id), front: b.tanya || "Sebutkan poinnya.", back: rest.map((p) => p.t), jenis: "" });
-      for (const k of (b.komponen || []).filter((k) => rapi(k.isi))) out.push({ ...base, tipe: "komponen", id: kompCardId(c.id, b.id, k.id), kompId: k.id, poinIds: k.poin || [], front: k.label, back: [k.isi], jenis: "" });
+      for (const k of (b.komponen || []).filter((k) => rapi(k.isi) && !gemaLabel(k))) out.push({ ...base, tipe: "komponen", id: kompCardId(c.id, b.id, k.id), kompId: k.id, poinIds: k.poin || [], front: k.label, back: [k.isi], jenis: "" });
     }
     return out;
   }
@@ -1333,7 +1352,7 @@
 
   return {
     BAKU, DAY, usableCases, isTambahanBaru, bagianTampil, searchCases,
-    punyaKomponen, cekKomponen, labelTerlarang, sisaCatatan, dedent, isiTampil, barisSkeleton, kompCardId,
+    punyaKomponen, cekKomponen, gemaLabel, darahTerpecah, namaTesDarah, labelTerlarang, sisaCatatan, dedent, isiTampil, barisSkeleton, kompCardId,
     cardIdFor, cardsFromCases, review, queue, jatuhTempo,
     pickCase, scoreSesi, pickLanjutan, restoreSesi,
     siapSimulasi, bagianUjian, antreanStase, ambilAntrean, lanjutanBagian, biayaSegmen, fmtJam, fmtBiaya, isiSegmen, tambahWaktu, jamBagian, jamTotal,

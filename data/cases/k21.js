@@ -153,27 +153,15 @@
    "catatan": "",
    "komponen": [
     {
-     "id": "c1",
-     "label": "Keadaan umum, tanda vital, antropometri",
-     "isi": `- KU dan kesadaran; tanda vital dan antropometri`,
+     "id": "c2",
+     "label": "Status umum, mata, dan mulut",
+     "isi": `- KU dan kesadaran; tanda vital dan antropometri
+- Mata: air mata, mata cekung
+- Mulut: mukosa`,
      "poin": [
       "p1",
-      "p2"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Mata",
-     "isi": `- Mata: air mata, mata cekung`,
-     "poin": [
-      "p3"
-     ]
-    },
-    {
-     "id": "c3",
-     "label": "Mulut",
-     "isi": `- Mulut: mukosa`,
-     "poin": [
+      "p2",
+      "p3",
       "p4"
      ]
     },
@@ -237,34 +225,16 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Darah dan hitung jenis",
+     "label": "Pemeriksaan laboratorium",
      "isi": `- DPL: leukositosis bila bakteri
-- Hitung jenis: shift to the left pada bakteri`,
+- Hitung jenis: shift to the left pada bakteri
+- Urinalisis: ISK dan status rehidrasi
+- Feses lengkap
+- Elektrolit`,
      "poin": [
-      "p1"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Urin",
-     "isi": `- Urinalisis: ISK dan status rehidrasi`,
-     "poin": [
-      "p2"
-     ]
-    },
-    {
-     "id": "c3",
-     "label": "Feses",
-     "isi": `- Feses lengkap`,
-     "poin": [
-      "p3"
-     ]
-    },
-    {
-     "id": "c4",
-     "label": "Elektrolit",
-     "isi": `- Elektrolit`,
-     "poin": [
+      "p1",
+      "p2",
+      "p3",
       "p4"
      ]
     }
@@ -589,18 +559,12 @@
      ]
     },
     {
-     "id": "c3",
-     "label": "Imunisasi",
-     "isi": `- Kejar imunisasi`,
-     "poin": [
-      "p5"
-     ]
-    },
-    {
      "id": "c4",
-     "label": "Higiene",
-     "isi": `- BAB di toilet; air minum bersih dan dimasak; PHBS`,
+     "label": "Pencegahan di rumah",
+     "isi": `- Kejar imunisasi
+- BAB di toilet; air minum bersih dan dimasak; PHBS`,
      "poin": [
+      "p5",
       "p6"
      ]
     }

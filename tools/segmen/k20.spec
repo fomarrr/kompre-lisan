@@ -1,4 +1,5 @@
 @k20
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 #anamnesis
 Identitas bayi dan orang tua | 0 | p1
 Pengantar dan kondisi psikososial | 1 | p2
@@ -31,9 +32,8 @@ Bila tersedak atau susu keluar hidung | 3 | p5
 Lama dan frekuensi minum | 4 | p6
 Waktu terapi | 5 | p7
 #pp
-Darah pra-operasi | 0 | p1
-Skrining pendengaran | 1 | p2
-Kelainan penyerta | 2 | p3
+Darah pra-operasi | 0 | p1 |  | c1
+Skrining penyerta | 1+2 | p2,p3 |  | c3
 #pencegahan
 Health promotion | 0 | p1
 Specific protection | 1 | p2

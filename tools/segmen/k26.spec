@@ -1,4 +1,6 @@
 @k26
+% Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 #awal
 Tindakan pertama | 0 | p1,p2,p3
 Tiga komponen penilaian awal | 1-3 | p2
@@ -30,13 +32,11 @@ Gejala | 0 | p1,p2,p3
 Pencetus | 1 | p4,p5
 Faktor risiko | 2 | p6
 #edukasi
-Penjelasan penyakit | 0 | p1
-Hindari alergen | 1 | p2
-Pendampingan aktivitas | 2 | p3
-Kenali tanda dan pertolongan awal | 3 | p4
+Penjelasan penyakit | 0 | p1 |  | c1
+Pencegahan serangan sehari-hari | 1+2 | p2,p3 |  | c3
+Kenali tanda dan pertolongan awal | 3 | p4 |  | c4
 #pp
-Rujukan dan uji kulit | 0 | p1,p2
-Serologi | 1 | p3
+Rujukan dan uji alergi | 0+1 | p1,p2,p3 |  | c1
 #anamnesis
 Paparan dan urutan gejala | 0 | p1
 Gejala organ | 1 | p2

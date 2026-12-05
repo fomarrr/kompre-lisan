@@ -420,25 +420,13 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Hematologi dan LED",
-     "isi": `- DPL/hitung jenis: limfositosis, monositosis; LED naik`,
+     "label": "Pemeriksaan darah",
+     "isi": `- DPL/hitung jenis: limfositosis, monositosis; LED naik
+- Hb, eritrosit; ureum/kreatinin (HES), OT/PT (R), asam urat (Z)
+- HIV`,
      "poin": [
-      "p1"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Fungsi organ sebelum terapi",
-     "isi": `- Hb, eritrosit; ureum/kreatinin (HES), OT/PT (R), asam urat (Z)`,
-     "poin": [
-      "p2"
-     ]
-    },
-    {
-     "id": "c3",
-     "label": "Skrining HIV",
-     "isi": `- HIV`,
-     "poin": [
+      "p1",
+      "p2",
       "p3"
      ]
     },

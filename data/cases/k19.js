@@ -434,17 +434,11 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Darah",
-     "isi": `- DPL: Hb (CKD), hitung jenis (ISK)`,
+     "label": "Pemeriksaan darah",
+     "isi": `- DPL: Hb (CKD), hitung jenis (ISK)
+- Ureum, kreatinin; asam urat`,
      "poin": [
-      "p1"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Fungsi ginjal dan asam urat",
-     "isi": `- Ureum, kreatinin; asam urat`,
-     "poin": [
+      "p1",
       "p2"
      ]
     },

@@ -1,4 +1,5 @@
 @k19
+% Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
 #anamnesis
 Karakteristik keluhan utama | 0 | p1 | 7
 ! Vignette menyebut nyeri pinggang kanan 1 minggu, satu slide menyebut keluhan utama sulit berkemih 1 bulan.
@@ -24,11 +25,10 @@ Genitalia eksterna | 3 | p4
 Colok dubur | 4-5 | p5,p6,p7
 ! Slide memberi tanda tanya pada RT ('tidak usah?').
 #pp
-Darah | 0 | p1
-Fungsi ginjal dan asam urat | 1 | p2
-Urin | 2 | p3
-Radiologi konvensional | 3 | p4
-Pencitraan potong lintang dan USG | 4-5 | p5,p6
+Pemeriksaan darah | 0+1 | p1,p2 |  | c1
+Urin | 2 | p3 |  | c3
+Radiologi konvensional | 3 | p4 |  | c4
+Pencitraan potong lintang dan USG | 4-5 | p5,p6 |  | c5
 #diagnosis
 Keluhan berkemih dan penyebabnya | 0 | p1
 Fungsi ginjal | 1 | p2

@@ -303,7 +303,7 @@
    "hasil": "Kolesterol total 196; LDL 118; HDL 46; TG 140",
    "kunci": true,
    "segmen": [
-    "pp/c2"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -311,7 +311,7 @@
    "hasil": "Ureum 32; kreatinin 1,0; eGFR 64",
    "kunci": true,
    "segmen": [
-    "pp/c3",
+    "pp/c1",
     "pp/c9"
    ],
    "tingkat": "rekomendasi"
@@ -320,7 +320,7 @@
    "hasil": "Na 138; K 4,0; Cl 101",
    "kunci": true,
    "segmen": [
-    "pp/c3",
+    "pp/c1",
     "pp/c9"
    ],
    "tingkat": "rekomendasi"
@@ -329,8 +329,8 @@
    "hasil": "GDS 118 mg/dL",
    "kunci": true,
    "segmen": [
-    "pp/c4",
-    "pp/c10"
+    "pp/c1",
+    "pp/c9"
    ],
    "tingkat": "rekomendasi"
   },
@@ -338,7 +338,7 @@
    "hasil": "HbA1c 5,6%",
    "kunci": true,
    "segmen": [
-    "pp/c10"
+    "pp/c9"
    ],
    "tingkat": "rekomendasi"
   },
@@ -373,7 +373,7 @@
    "hasil": "NT-proBNP 1.250 pg/mL (batas 125)",
    "kunci": true,
    "segmen": [
-    "pp/c8"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },

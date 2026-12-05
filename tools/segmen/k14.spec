@@ -1,4 +1,5 @@
 @k14
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 #anamnesis
 Keluhan hidung | 1 | p1
 Keluhan telinga | 2 | p2
@@ -41,8 +42,7 @@ Komplikasi pada adenoid | 1-3 | p4,p5,p6
 ! Indikasi adenoid bercampur dengan indikasi tonsil.
 Komplikasi pada telinga tengah | 4 | p7
 #edukasi
-Cuci hidung | 0 | p1,p2,p3,p4,p5
-Hindari alergen | 1 | p6
+Perawatan hidung dan lingkungan | 0+1 | p1,p2,p3,p4,p5,p6 |  | c1
 ! Slide 'Hindari Allergen' tidak memiliki isi.
 #pencegahan
 Health promotion | 0 | p1

@@ -725,21 +725,15 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Cuci hidung",
-     "isi": `**Cuci hidung** (1–2x/hari): NaCl 0,9% dalam spuit 10 cc; ujung spuit ke satu lubang; kepala menunduk dan miring; bernapas lewat mulut, tekan spuit hingga cairan keluar lubang lain; lalu buang sisa dengan napas lewat hidung`,
+     "label": "Perawatan hidung dan lingkungan",
+     "isi": `**Cuci hidung** (1–2x/hari): NaCl 0,9% dalam spuit 10 cc; ujung spuit ke satu lubang; kepala menunduk dan miring; bernapas lewat mulut, tekan spuit hingga cairan keluar lubang lain; lalu buang sisa dengan napas lewat hidung
+**Hindari alergen**`,
      "poin": [
       "p1",
       "p2",
       "p3",
       "p4",
-      "p5"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Hindari alergen",
-     "isi": `**Hindari alergen**`,
-     "poin": [
+      "p5",
       "p6"
      ],
      "catatan": "Slide 'Hindari Allergen' tidak memiliki isi."

@@ -174,7 +174,6 @@
    "jawab": "Nasi saya banyak, Dok, teh manis tiga kali sehari.",
    "kunci": true,
    "segmen": [
-    "anamnesis/c7",
     "anamnesis/c11"
    ],
    "tingkat": "rekomendasi"
@@ -183,7 +182,6 @@
    "jawab": "Olahraga hampir tidak pernah.",
    "kunci": true,
    "segmen": [
-    "anamnesis/c7",
     "anamnesis/c11"
    ],
    "tingkat": "rekomendasi"
@@ -454,7 +452,7 @@
    "hasil": "GDS 262 mg/dL",
    "kunci": true,
    "segmen": [
-    "pp/c2"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -462,7 +460,7 @@
    "hasil": "GDP 186 mg/dL",
    "kunci": true,
    "segmen": [
-    "pp/c2"
+    "pp/c1"
    ],
    "tingkat": "kritis",
    "alasan": "Gula darah puasa adalah kriteria diagnosis."
@@ -471,7 +469,7 @@
    "hasil": "HbA1c 8,2%",
    "kunci": true,
    "segmen": [
-    "pp/c2"
+    "pp/c1"
    ],
    "tingkat": "kritis",
    "alasan": "HbA1c menegakkan diagnosis dan menjadi target kontrol."
@@ -480,7 +478,7 @@
    "hasil": "Glukosa puasa 186 mg/dL; 2 jam setelah beban 75 g 310 mg/dL.",
    "kunci": true,
    "segmen": [
-    "pp/c2"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -491,7 +489,7 @@
    "hasil": "Ureum 28 mg/dL; kreatinin 0,8 mg/dL; eGFR 82 mL/menit/1,73 m²",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -499,7 +497,7 @@
    "hasil": "SGOT 24 U/L; SGPT 30 U/L",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -507,7 +505,7 @@
    "hasil": "Kolesterol total 232 mg/dL; LDL 154 mg/dL; HDL 38 mg/dL; TG 220 mg/dL",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c1"
    ],
    "tingkat": "kritis",
    "alasan": "Profil lipid menilai dislipidemia penyerta."
@@ -746,21 +744,21 @@
   "obat-rutin": {
    "kunci": true,
    "segmen": [
-    "edukasi/c5"
+    "edukasi/c4"
    ],
    "tingkat": "rekomendasi"
   },
   "kontrol-rutin": {
    "kunci": true,
    "segmen": [
-    "edukasi/c5"
+    "edukasi/c4"
    ],
    "tingkat": "rekomendasi"
   },
   "rawat-kaki": {
    "kunci": true,
    "segmen": [
-    "edukasi/c6"
+    "edukasi/c4"
    ],
    "tingkat": "rekomendasi"
   },

@@ -347,10 +347,12 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Penanda inflamasi",
+     "label": "Pemeriksaan darah",
      "isi": `- DPL: marker inflamasi, infeksi; LED meningkat → inflamasi
+2. Rheumatoid factor (eksklusi DD RA)
 3. LED (bedakan inflamasi dan non-inflamasi)`,
      "poin": [
+      "p2",
       "p3"
      ]
     },
@@ -364,14 +366,6 @@
       "p4"
      ],
      "temuan": "- Bacaan: severe loss of joint space kedua kompartemen (medial > lateral) dengan osteofit, sklerosis subkondral, deformitas varus; sugestif osteoarthritis grade 4"
-    },
-    {
-     "id": "c3",
-     "label": "Serologi reumatologi",
-     "isi": `2. Rheumatoid factor (eksklusi DD RA)`,
-     "poin": [
-      "p2"
-     ]
     },
     {
      "id": "c4",

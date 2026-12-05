@@ -236,17 +236,11 @@
     },
     {
      "id": "c8",
-     "label": "Inspeksi jalan lahir",
-     "isi": `- Inspeksi jalan lahir: perdarahan, bau; serviks terbuka (terbuka); jaringan konsepsi (ada)`,
+     "label": "Pemeriksaan jalan lahir",
+     "isi": `- Inspeksi jalan lahir: perdarahan, bau; serviks terbuka (terbuka); jaringan konsepsi (ada)
+- Inspekulo dan VT`,
      "poin": [
-      "p6"
-     ]
-    },
-    {
-     "id": "c9",
-     "label": "Inspekulo dan VT",
-     "isi": `- Inspekulo dan VT`,
-     "poin": [
+      "p6",
       "p7"
      ]
     }
@@ -747,10 +741,12 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Darah dan golongan darah",
-     "isi": `- DPL (Hb, leukosit, trombosit), golongan darah ABO dan rhesus`,
+     "label": "Pemeriksaan laboratorium",
+     "isi": `- DPL (Hb, leukosit, trombosit), golongan darah ABO dan rhesus
+- Bila demam: kultur sesuai fasilitas; faal hemostasis bila perdarahan banyak`,
      "poin": [
-      "p1"
+      "p1",
+      "p4"
      ]
     },
     {
@@ -767,14 +763,6 @@
      "isi": `- USG: sisa jaringan konsepsi, singkirkan KET dan mola`,
      "poin": [
       "p3"
-     ]
-    },
-    {
-     "id": "c4",
-     "label": "Infeksi dan hemostasis",
-     "isi": `- Bila demam: kultur sesuai fasilitas; faal hemostasis bila perdarahan banyak`,
-     "poin": [
-      "p4"
      ]
     }
    ]

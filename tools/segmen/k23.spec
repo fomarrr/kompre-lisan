@@ -1,4 +1,5 @@
 @k23
+% Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
 % Tidak ada hasil pemeriksaan dari penguji selain di vignette; tidak ada temuan.
 #anp
 Langkah 1–2 | 0-1 | p1,p2
@@ -24,10 +25,7 @@ Kurva menurut usia | 1-2 | p4
 Batas z-skor | 3 | p5
 Klasifikasi Waterlow | 4 | p6
 #pp
-Indikasi laboratorium | 0 | p1
-Edema | 1 | p2
-Infeksi | 2 | p3
-Anemia | 3 | p4
+Indikasi dan jenis pemeriksaan | 0+1+2+3 | p1,p2,p3,p4 |  | c1
 #diagnosis
 Berat menurut umur | 0 | p1
 Tinggi menurut umur | 1 | p2

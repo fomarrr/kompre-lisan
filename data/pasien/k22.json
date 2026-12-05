@@ -54,7 +54,7 @@
    "jawab": "ASI sampai 4 bulan karena saya kerja. Lalu susu kental manis encer dan bubur nasi kecap 2 kali sehari. Jarang lauk.",
    "kunci": true,
    "segmen": [
-    "anamnesis/c2"
+    "anamnesis/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -62,7 +62,7 @@
    "jawab": "ASI sampai 4 bulan karena saya kerja. Lalu susu kental manis encer dan bubur nasi kecap 2 kali sehari. Jarang lauk.",
    "kunci": true,
    "segmen": [
-    "anamnesis/c2"
+    "anamnesis/c1"
    ],
    "tingkat": "kritis",
    "alasan": "Asupan makan menjelaskan penyebab gizi buruk."
@@ -150,7 +150,7 @@
    "hasil": "Na 132; K 2,9; Cl 100; pH 7,32; HCO3 17",
    "kunci": true,
    "segmen": [
-    "pp/c2"
+    "pp/c1"
    ],
    "tingkat": "kritis",
    "alasan": "Hipokalemia sering terjadi dan harus dikoreksi lewat mineral mix."
@@ -159,7 +159,7 @@
    "hasil": "Na 132; K 2,9; Cl 100; pH 7,32; HCO3 17",
    "kunci": true,
    "segmen": [
-    "pp/c2"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -167,7 +167,7 @@
    "hasil": "Hb 9,8; leukosit 14.200; trombosit 310.000; CRP 18",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -175,7 +175,7 @@
    "hasil": "Hb 9,8; leukosit 14.200; trombosit 310.000; CRP 18",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -265,7 +265,7 @@
    "respons": "Diberikan.",
    "segmen": [
     "tatalaksana/c2",
-    "pp/c3"
+    "pp/c1"
    ],
    "tingkat": "kritis"
   },

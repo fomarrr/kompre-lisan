@@ -95,7 +95,7 @@
    "jawab": "Tidak ada.",
    "kunci": true,
    "segmen": [
-    "anamnesis/c4"
+    "anamnesis/c2"
    ],
    "tingkat": "rekomendasi"
   },
@@ -274,7 +274,7 @@
    "hasil": "Gambaran milier di kedua lapang paru, pembesaran hilus.",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c5"
    ],
    "gambar": [
     {

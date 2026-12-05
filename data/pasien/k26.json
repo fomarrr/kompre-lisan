@@ -189,7 +189,7 @@
    "hasil": "IgE spesifik udang meningkat.",
    "kunci": true,
    "segmen": [
-    "pp/c2"
+    "pp/c1"
    ],
    "tersedia": false,
    "tingkat": "rekomendasi"
@@ -371,7 +371,7 @@
   "gh-pencetus": {
    "kunci": true,
    "segmen": [
-    "edukasi/c2"
+    "edukasi/c3"
    ],
    "detail": "Hindari udang dan makanan laut pencetus",
    "tingkat": "kritis",

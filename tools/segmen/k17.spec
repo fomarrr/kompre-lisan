@@ -22,7 +22,7 @@ Penyebab anorektal | 5 |
 Kolitis dan inflamasi usus | 6-8 | p4,p5,p6
 Asal saluran cerna atas | 9 | p8
 #pp
-Laboratorium darah | 0 | p1,p2
+Pemeriksaan darah | 0 | p1,p2
 Pemeriksaan kanal anus | 1 | p3
 Pemeriksaan kolon | 2 | p4
 #diagnosis

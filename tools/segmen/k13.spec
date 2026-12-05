@@ -25,7 +25,7 @@ Klasifikasi Friedman | 10 | p9
 % Semua hasil PF pasien (baris 0–7 dan skor TNSS/ESS) dipindah ke temuan; kuncinya label (daerah yang diperiksa).
 % ⚠ Pertanyaan sumber berbunyi "Apa temuannya?", tetapi mengikuti aturan, hasil PF tetap temuan, bukan kunci.
 #pp
-Darah perifer lengkap | 0 | p1
+Pemeriksaan darah | 0 | p1
 Uji alergi | 1-2 | p2,p3
 Radiologi sinus | 3 | p4
 #diagnosis

@@ -1,4 +1,5 @@
 @k28
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 % Tidak ada hasil pasien di luar vignette; PF ditanyakan sebagai "temuan yang diharapkan", jadi tetap kunci.
 #anamnesis
 Onset dan lateralitas | 0 | p1
@@ -22,12 +23,11 @@ Kornea, BMD, iris, pupil | 5 | p4,p5
 Funduskopi | 6 | p7
 Pembeda diagnosis banding | 7 | p8
 #pp
-Funduskopi | 0 | p1
-Slit lamp | 1 | p2
-Penilaian sudut bilik mata depan | 2 | p3
-Bila keratitis | 3 | p4
-Bila uveitis | 4 | p5
-Bila endoftalmitis | 5 |
+Pemeriksaan mata dengan alat | 0+1 | p1,p2 |  | c1
+Penilaian sudut bilik mata depan | 2 | p3 |  | c3
+Bila keratitis | 3 | p4 |  | c4
+Bila uveitis | 4 | p5 |  | c5
+Bila endoftalmitis | 5 |  |  | c6
 #diagnosis
 Diagnosis utama | 0 | p1
 Kriteria diagnosis | 1 | p2

@@ -441,33 +441,15 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Indikasi laboratorium",
-     "isi": `- Tidak rutin, kecuali gizi buruk dengan tanda:`,
+     "label": "Indikasi dan jenis pemeriksaan",
+     "isi": `- Tidak rutin, kecuali gizi buruk dengan tanda:
+- Edema: albumin
+- Infeksi: DPL, LED/CRP, kultur feses
+- Anemia: DPL, indeks eritrosit`,
      "poin": [
-      "p1"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Edema",
-     "isi": `- Edema: albumin`,
-     "poin": [
-      "p2"
-     ]
-    },
-    {
-     "id": "c3",
-     "label": "Infeksi",
-     "isi": `- Infeksi: DPL, LED/CRP, kultur feses`,
-     "poin": [
-      "p3"
-     ]
-    },
-    {
-     "id": "c4",
-     "label": "Anemia",
-     "isi": `- Anemia: DPL, indeks eritrosit`,
-     "poin": [
+      "p1",
+      "p2",
+      "p3",
       "p4"
      ]
     }

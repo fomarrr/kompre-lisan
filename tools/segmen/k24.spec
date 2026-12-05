@@ -1,4 +1,5 @@
 @k24
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 #pat
 Tiga komponen penilaian | 0-2 | p1,p2,p3
 Interpretasi pola | 3 | p4,p5,p6
@@ -15,11 +16,10 @@ Menit 30 | 3 | p6
 Refrakter (≥ 60 menit) | 4 | p7
 Rumatan setelah berhenti | 5 |
 #anamnesis
-Identitas dan SAMPLE | 0 |
-Karakteristik kejang | 1 | p1,p2,p3,p4,p8
-Gejala penyerta | 2 |
-Fokus infeksi | 3 | p5
-Riwayat perinatal, tumbuh kembang, keluarga, sosial | 4 | p6,p7
+Karakteristik kejang | 1 | p1,p2,p3,p4,p8 |  | c2
+Gejala penyerta | 2 |  |  | c3
+Fokus infeksi | 3 | p5 |  | c4
+Identitas dan riwayat pasien | 0+4 | p6,p7 |  | c5
 >> 6
 % Baris "Hasil" anamnesis (jawaban orang tua) → temuanBagian karena mencakup banyak segmen.
 #pf

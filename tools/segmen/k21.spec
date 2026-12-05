@@ -1,21 +1,18 @@
 @k21
+% Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 #anamnesis
 Karakteristik diare | 1 | p1,p2,p5,p6 | 0
 Keluhan penyerta dan hidrasi | 2 | p3,p4
 Riwayat keluarga, sosial, kehamilan, tumbuh kembang | 3 | p7,p8
 % "Cerita kasus" (muntah tiap diberi susu, BAB cair 5x, BAK 3 jam lalu, diberi teh-garam, 2x sakit serupa) = jawaban ibu → temuan Karakteristik diare.
 #pf
-Keadaan umum, tanda vital, antropometri | 0 | p1,p2
-Mata | 1 | p3
-Mulut | 2 | p4
-Dada | 3 | p5
-Abdomen | 4 | p6
-Bokong | 5 | p7
+Status umum, mata, dan mulut | 0+1+2 | p1,p2,p3,p4 |  | c2
+Dada | 3 | p5 |  | c4
+Abdomen | 4 | p6 |  | c5
+Bokong | 5 | p7 |  | c6
 #pp
-Darah dan hitung jenis | 0-1 | p1
-Urin | 2 | p2
-Feses | 3 | p3
-Elektrolit | 4 | p4
+Pemeriksaan laboratorium | 0-1+2+3+4 | p1,p2,p3,p4 |  | c1
 #diagnosis
 Diagnosis utama | 0 | p1
 Patogenesis | 2 | p4
@@ -32,10 +29,9 @@ Kolera | 1 | p2
 Disentri | 2 | p3
 Amebiasis dan giardiasis | 3-4 | p4
 #edukasi
-Pola makan | 0+2 | p1,p4
-Oralit di rumah | 1 | p2,p3
-Imunisasi | 3 | p5
-Higiene | 4 | p6
+Pola makan | 0+2 | p1,p4 |  | c1
+Oralit di rumah | 1 | p2,p3 |  | c2
+Pencegahan di rumah | 3+4 | p5,p6 |  | c4
 #imunisasi
 Pasif dan aktif | 0 | p1
 Efektivitas vaksin | 1 | p6

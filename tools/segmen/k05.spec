@@ -1,4 +1,5 @@
 @k05
+% Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
 #anamnesis
 Pembukaan dan identitas | 0-1 | p1
 Karakteristik nyeri | 2-9 | p2
@@ -15,10 +16,9 @@ Look | 4 | p4,p5
 Feel | 5 | p6
 Move | 6 | p7
 #pp
-Penanda inflamasi | 0+3 | p3
-Radiologi lutut | 1+4 | p1,p4 | 5
-Serologi reumatologi | 2 | p2
-Klasifikasi derajat radiologis | 7 | p5
+Pemeriksaan darah | 0+2+3 | p2,p3 |  | c1
+Radiologi lutut | 1+4 | p1,p4 | 5 | c2
+Klasifikasi derajat radiologis | 7 | p5 |  | c4
 ! Label gambar menulis Grade 1–4 di bawah lima kolom klasifikasi.
 % Bacaan rontgen pasien ("severe loss of joint space … sugestif osteoarthritis grade 4") dipindah ke temuan Radiologi lutut.
 #diagnosis

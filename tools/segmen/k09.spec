@@ -1,4 +1,6 @@
 @k09
+% Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 #anamnesis
 Prioritas sebelum anamnesis | 0 | p1
 Karakteristik perdarahan | 1 | p2,p3,p4
@@ -6,15 +8,14 @@ Keluhan penyerta | 2 | p5
 Riwayat kehamilan | 3 | p6,p7
 Faktor risiko | 4 | p8
 #pf
-Survei primer |  |  | 0
-Tanda vital |  | p1 | 1
-Mata |  | p2 | 2
-Pemeriksaan kepala sampai kaki |  |  | 3
-Tanda syok | 4 | p3
-Tinggi fundus | 7 | p4
-Leopold dan DJJ | 8-9 | p5
-Inspeksi jalan lahir | 10 | p6
-Inspekulo dan VT | 11 | p7
+Survei primer |  |  | 0 | c1
+Tanda vital |  | p1 | 1 | c2
+Mata |  | p2 | 2 | c3
+Pemeriksaan kepala sampai kaki |  |  | 3 | c4
+Tanda syok | 4 | p3 |  | c5
+Tinggi fundus | 7 | p4 |  | c6
+Leopold dan DJJ | 8-9 | p5 |  | c7
+Pemeriksaan jalan lahir | 10+11 | p6,p7 |  | c8
 % ABCDE, TTV (suhu 38,4), konjungtiva pucat, dan head to toe pasien dipindah ke temuan (segmen tanpa teks kunci).
 % ⚠ "serviks terbuka (terbuka); jaringan konsepsi (ada)" memuat hasil di dalam baris kunci; tetap kunci.
 #diagnosis
@@ -47,10 +48,9 @@ Jenis mengancam | 0 | p1
 Jenis inkomplit | 1 | p2
 Jenis komplit | 2 | p3
 #pp
-Darah dan golongan darah | 0 | p1
-Tes kehamilan | 1 | p2
-Pencitraan | 2 | p3
-Infeksi dan hemostasis | 3 | p4
+Pemeriksaan laboratorium | 0+3 | p1,p4 |  | c1
+Tes kehamilan | 1 | p2 |  | c2
+Pencitraan | 2 | p3 |  | c3
 #edukasi
 Diagnosis dan rujukan | 0 | p1
 Tanda bahaya | 1 | p2

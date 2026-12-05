@@ -396,7 +396,7 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Darah perifer lengkap",
+     "label": "Pemeriksaan darah",
      "isi": `- DPL (leukositosis)`,
      "poin": [
       "p1"

@@ -250,7 +250,7 @@
    "temuan": "Ostium serviks terbuka, tampak jaringan konsepsi sebagian keluar. Nyeri goyang porsio tidak ada, adneksa tidak teraba massa.",
    "kunci": true,
    "segmen": [
-    "pf/c9"
+    "pf/c8"
    ],
    "tingkat": "kritis",
    "alasan": "Inspekulo menunjukkan ostium terbuka dengan jaringan."
@@ -259,7 +259,7 @@
    "temuan": "Ostium serviks terbuka, tampak jaringan konsepsi sebagian keluar. Nyeri goyang porsio tidak ada, adneksa tidak teraba massa.",
    "kunci": true,
    "segmen": [
-    "pf/c9"
+    "pf/c8"
    ],
    "tingkat": "kritis",
    "alasan": "Pemeriksaan dalam menilai pembukaan serviks dan sisa jaringan."
@@ -307,7 +307,7 @@
    "hasil": "Kultur menunggu; PT/APTT normal",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c1"
    ],
    "tersedia": false,
    "tingkat": "rekomendasi"
@@ -316,7 +316,7 @@
    "hasil": "Kultur menunggu; PT/APTT normal",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c1"
    ],
    "tersedia": false,
    "tingkat": "rekomendasi"

@@ -355,7 +355,7 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Laboratorium darah",
+     "label": "Pemeriksaan darah",
      "isi": `- DPL, apusan darah tepi, elektrolit, koagulasi, golongan darah, LED`,
      "poin": [
       "p1",

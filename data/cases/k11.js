@@ -237,26 +237,14 @@
     },
     {
      "id": "c2",
-     "label": "Hematologi",
-     "isi": `- Hematologi lengkap, apusan darah tepi`,
+     "label": "Laboratorium dan radiologi",
+     "isi": `- Hematologi lengkap, apusan darah tepi
+- Fungsi ginjal (ureum, kreatinin), fungsi hati (OT, PT, bilirubin), LDH
+- Foto toraks, GDS`,
      "poin": [
-      "p2"
-     ]
-    },
-    {
-     "id": "c3",
-     "label": "Fungsi ginjal dan hati",
-     "isi": `- Fungsi ginjal (ureum, kreatinin), fungsi hati (OT, PT, bilirubin), LDH`,
-     "poin": [
+      "p2",
       "p3",
-      "p4"
-     ]
-    },
-    {
-     "id": "c4",
-     "label": "Radiologi dada dan gula darah",
-     "isi": `- Foto toraks, GDS`,
-     "poin": [
+      "p4",
       "p5"
      ]
     },

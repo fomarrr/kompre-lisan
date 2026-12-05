@@ -261,23 +261,16 @@
    "catatan": "'LP' juga tercantum di daftar penyebab dislipidemia sekunder; maksudnya tidak jelas.",
    "komponen": [
     {
-     "id": "c1",
-     "label": "Keadaan umum dan tanda vital",
-     "isi": `- KU, TTV`,
-     "poin": [
-      "p1"
-     ],
-     "temuan": "- TD 150/95 mmHg"
-    },
-    {
      "id": "c2",
-     "label": "Antropometri",
-     "isi": `- LP (Asia Selatan): pria > 90 cm, wanita > 80 cm`,
+     "label": "Keadaan umum, tanda vital, antropometri",
+     "isi": `- KU, TTV
+- LP (Asia Selatan): pria > 90 cm, wanita > 80 cm`,
      "poin": [
+      "p1",
       "p2",
       "p3"
      ],
-     "temuan": "- BB/TB 70/168\n- IMT 24,8 kg/m²\n- LP 92 cm"
+     "temuan": "- TD 150/95 mmHg\n- BB/TB 70/168\n- IMT 24,8 kg/m²\n- LP 92 cm"
     },
     {
      "id": "c3",
@@ -387,47 +380,24 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Hematologi",
-     "isi": `- Pemeriksaan hematologi (ngomongnya ini ya pas minta DPL)`,
-     "poin": [
-      "p1"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Profil lipid",
-     "isi": `- Profil lipid: kolesterol total (N < 200), LDL (N < 100), HDL (N > 40), TG (N < 150 puasa)`,
-     "poin": [
-      "p2"
-     ],
-     "temuan": "- TG 250"
-    },
-    {
-     "id": "c3",
-     "label": "Gula darah",
-     "isi": `- Gula darah: GDS, GDP, GD2PP, HbA1c`,
-     "poin": [
-      "p3"
-     ],
-     "temuan": "- GDP 125"
-    },
-    {
-     "id": "c4",
-     "label": "Hemostasis",
-     "isi": `- Hemostasis`,
-     "poin": [
-      "p5"
-     ]
-    },
-    {
-     "id": "c5",
-     "label": "Fungsi ginjal, urin, elektrolit",
-     "isi": `- Fungsi ginjal
+     "label": "Pemeriksaan laboratorium",
+     "isi": `- Pemeriksaan hematologi (ngomongnya ini ya pas minta DPL)
+- Profil lipid: kolesterol total (N < 200), LDL (N < 100), HDL (N > 40), TG (N < 150 puasa)
+- Gula darah: GDS, GDP, GD2PP, HbA1c
+- Hemostasis
+- Fungsi ginjal
 - Urinalisis
-- Elektrolit`,
+- Elektrolit
+- Seromarker: lipoprotein A (RPK penyakit KV usia dini), Apo B (kombinasi DM, CKD, hiperlipidemia, sindrom metabolik)`,
      "poin": [
-      "p4"
-     ]
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p8"
+     ],
+     "temuan": "- TG 250\n- GDP 125"
     },
     {
      "id": "c6",
@@ -444,14 +414,6 @@
 - USG karotis`,
      "poin": [
       "p7"
-     ]
-    },
-    {
-     "id": "c8",
-     "label": "Penanda risiko kardiovaskular",
-     "isi": `- Seromarker: lipoprotein A (RPK penyakit KV usia dini), Apo B (kombinasi DM, CKD, hiperlipidemia, sindrom metabolik)`,
-     "poin": [
-      "p8"
      ]
     }
    ]
@@ -1134,14 +1096,6 @@
    ],
    "komponen": [
     {
-     "id": "c1",
-     "label": "Edukasi keluarga",
-     "isi": `- Edukasi keluarga`,
-     "poin": [
-      "p1"
-     ]
-    },
-    {
      "id": "c2",
      "label": "Diet dan berat badan",
      "isi": `- Diet hipertensi dan dislipidemia, turunkan BB`,
@@ -1151,26 +1105,22 @@
      ]
     },
     {
-     "id": "c3",
-     "label": "Kebiasaan merokok",
-     "isi": `- Berhenti merokok`,
-     "poin": [
-      "p4"
-     ]
-    },
-    {
      "id": "c4",
-     "label": "Aktivitas fisik",
-     "isi": `- Aktivitas fisik 6 x 30 menit/minggu`,
+     "label": "Merokok dan aktivitas fisik",
+     "isi": `- Berhenti merokok
+- Aktivitas fisik 6 x 30 menit/minggu`,
      "poin": [
+      "p4",
       "p5"
      ]
     },
     {
      "id": "c5",
-     "label": "Edukasi komplikasi",
-     "isi": `- Edukasi komplikasi hipertensi dan dislipidemia: penyakit jantung, ginjal, hepar, stroke, gangguan metabolik, penyakit vaskular`,
+     "label": "Edukasi komplikasi dan keluarga",
+     "isi": `- Edukasi keluarga
+- Edukasi komplikasi hipertensi dan dislipidemia: penyakit jantung, ginjal, hepar, stroke, gangguan metabolik, penyakit vaskular`,
      "poin": [
+      "p1",
       "p6"
      ]
     }

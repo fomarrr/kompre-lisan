@@ -1,4 +1,5 @@
 @k06
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 #anamnesis
 Pembukaan dan karakteristik sesak | 0-2+4 | p1
 Gejala penyerta dan penyingkir DD | 3 | p5
@@ -46,10 +47,9 @@ Gaya hidup dan rujukan | 3-4 | p5,p6
 Obat pulang | 7-10 | p1,p2,p3,p4
 ! Furosemide oral pulang ditulis 2 x 40 mg.
 #edukasi
-Gaya hidup sehat | 0 | p1
-Edukasi stroke | 1 | p3
-Hindari pencetus | 2 | p2
-Konferensi keluarga | 3 | p4
+Edukasi penyakit dan gaya hidup | 0+1 | p1,p3 |  | c2
+Hindari pencetus | 2 | p2 |  | c3
+Konferensi keluarga | 3 | p4 |  | c4
 #pencegahan
 Early diagnosis and prompt treatment | 0 | p3
 Disability limitation | 1 | p4

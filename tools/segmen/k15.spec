@@ -24,7 +24,7 @@ Tes penala dan interpretasinya | 10-13 | p7,p8 | 8
 ! Pada tuli konduktif < 30 dB, Rinne bisa masih positif (catatan slide).
 % Semua hasil PF pasien (KU, TTV, wajah, KGB, rinoskopi, otoskopi, hasil penala) → temuan; kuncinya label dan tabel interpretasi penala.
 #pp
-Laboratorium darah | 0 | p1,p2
+Pemeriksaan darah | 0 | p1,p2
 Pencitraan | 1 | p3,p4
 Patologi anatomi | 2 | p5
 Audiometri | 3 | p6

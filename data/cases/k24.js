@@ -343,12 +343,6 @@
    "catatan": "",
    "komponen": [
     {
-     "id": "c1",
-     "label": "Identitas dan SAMPLE",
-     "isi": `- Identitas; SAMPLE`,
-     "poin": []
-    },
-    {
      "id": "c2",
      "label": "Karakteristik kejang",
      "isi": `- Kejang: demam/pemicu sebelum kejang, pertama atau tidak, lama, bentuk, umum/fokal, lateralisasi mata, kesadaran, pascaiktal; tonik/klonik`,
@@ -376,8 +370,9 @@
     },
     {
      "id": "c5",
-     "label": "Riwayat perinatal, tumbuh kembang, keluarga, sosial",
-     "isi": `- Kehamilan, kelahiran, imunisasi, tumbuh kembang, ASI/makanan, RPD, RPK, sosial ekonomi`,
+     "label": "Identitas dan riwayat pasien",
+     "isi": `- Identitas; SAMPLE
+- Kehamilan, kelahiran, imunisasi, tumbuh kembang, ASI/makanan, RPD, RPK, sosial ekonomi`,
      "poin": [
       "p6",
       "p7"

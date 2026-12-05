@@ -553,18 +553,12 @@
      ]
     },
     {
-     "id": "c2",
-     "label": "Hindari alergen",
-     "isi": `- Hindari alergen`,
-     "poin": [
-      "p2"
-     ]
-    },
-    {
      "id": "c3",
-     "label": "Pendampingan aktivitas",
-     "isi": `- Dampingi saat olahraga`,
+     "label": "Pencegahan serangan sehari-hari",
+     "isi": `- Hindari alergen
+- Dampingi saat olahraga`,
      "poin": [
+      "p2",
       "p3"
      ]
     },
@@ -606,18 +600,12 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Rujukan dan uji kulit",
-     "isi": `- Rujuk Sp. kulit: skin prick test, uji eliminasi dan provokasi`,
+     "label": "Rujukan dan uji alergi",
+     "isi": `- Rujuk Sp. kulit: skin prick test, uji eliminasi dan provokasi
+- IgE spesifik (mahal)`,
      "poin": [
       "p1",
-      "p2"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Serologi",
-     "isi": `- IgE spesifik (mahal)`,
-     "poin": [
+      "p2",
       "p3"
      ]
     }

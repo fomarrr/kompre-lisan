@@ -472,7 +472,7 @@
    "hasil": "A1 reaktif, A2 reaktif, A3 reaktif: hasil reaktif (positif).",
    "kunci": true,
    "segmen": [
-    "pp/c2",
+    "pp/c1",
     "pp/c7",
     "pp/c8"
    ],
@@ -483,7 +483,7 @@
    "hasil": "CD4 64 sel/mm³",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tingkat": "kritis",
    "alasan": "CD4 menentukan stadium dan kebutuhan profilaksis."
@@ -492,7 +492,7 @@
    "hasil": "HIV RNA 250.000 kopi/mL",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tersedia": false,
    "tingkat": "rekomendasi"
@@ -501,7 +501,7 @@
    "hasil": "BJ 1,028; protein negatif; sedimen normal",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -509,7 +509,7 @@
    "hasil": "Cair, darah negatif, leukosit 2–3/LPB, kista dan telur cacing negatif",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -517,7 +517,7 @@
    "hasil": "Ureum 38; kreatinin 1,0; SGOT 32; SGPT 28",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -525,7 +525,7 @@
    "hasil": "Ureum 38; kreatinin 1,0; SGOT 32; SGPT 28",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -533,7 +533,7 @@
    "hasil": "HBsAg non-reaktif",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -555,7 +555,7 @@
    "hasil": "Anti-HCV non-reaktif; VDRL non-reaktif; TPHA negatif",
    "kunci": true,
    "segmen": [
-    "pp/c6"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -563,7 +563,7 @@
    "hasil": "Anti-HCV non-reaktif; VDRL non-reaktif; TPHA negatif",
    "kunci": true,
    "segmen": [
-    "pp/c6"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },

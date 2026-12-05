@@ -1,4 +1,6 @@
 @k02
+% Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 % Dibagi ulang. Label lama "Hasil: keluhan utama", "Hasil: kebiasaan", "Hasil: RPK", "Hasil: sosial dan lain-lain", "Hasil pemeriksaan", "Hasil", "Diagnosis 1–5", "Temuan lain 1–3" dihapus; isinya jadi temuan atau segmen berlabel spesifik.
 % ⚠ Id komponen k02 berubah arti; kartu Hafalan komponen k02 yang sudah pernah dinilai mulai dari jadwal yang tidak sesuai isi baru.
 #anamnesis
@@ -16,27 +18,21 @@ Riwayat sosial dan pembiayaan | 9 | p5 | 10
 % Hasil anamnesis (baris 1–8, 10) dipindah ke temuan: keluhan nyeri kepala → Gejala hipertensi; makan/olahraga → Gaya hidup; merokok/alkohol → Faktor risiko aterosklerotik; RPK ayah → Riwayat keluarga; kebiasaan menyetir, keluarga, kegiatan sosial → Riwayat sosial.
 % ⚠ Baris "RPSos: pekerjaan, stressor di pekerjaan? BPJS" ada di blok hasil tetapi berbentuk pertanyaan; dijadikan kunci segmen Riwayat sosial dan pembiayaan. "Merokok? Iya, berapa banyak, sejak kapan" dan "Usia berapa? Ada jantung juga kah?" campuran hasil dan pertanyaan; dijadikan temuan.
 #pf
-Keadaan umum dan tanda vital | 8 | p1 | 1
-Antropometri | 17 | p2,p3 | 2-4
-Jantung dan tiroid | 9-11 | p4
-Neurologis | 12 | p5
-Ekstremitas | 13 | p6
-Pembuluh darah leher | 16 | p7
-Tanda penyebab sekunder | 18 | p8
+Keadaan umum, tanda vital, antropometri | 8+17 | p1,p2,p3 | 1+2-4 | c2
+Jantung dan tiroid | 9-11 | p4 |  | c3
+Neurologis | 12 | p5 |  | c4
+Ekstremitas | 13 | p6 |  | c5
+Pembuluh darah leher | 16 | p7 |  | c6
+Tanda penyebab sekunder | 18 | p8 |  | c7
 ! 'LP' juga tercantum di daftar penyebab dislipidemia sekunder; maksudnya tidak jelas.
 >> 5
 % TD, BB/TB, IMT, LP dipindah ke temuan (Tanda vital, Antropometri); "Lain-lain DBN" jadi temuanBagian.
 % ⚠ Sumber tidak punya kunci "ukur BB/TB/IMT"; BB/TB dan IMT pasien ditempel ke segmen Antropometri (kuncinya lingkar perut).
 #pp
-Hematologi | 5 | p1
-Profil lipid | 6 | p2 | 1
-Gula darah | 7 | p3 | 2
-Hemostasis | 8 | p5
-Fungsi ginjal, urin, elektrolit | 9-11 | p4
-Pemeriksaan jantung | 12 | p6
-Pencitraan | 13-14 | p7
-Penanda risiko kardiovaskular | 15 | p8
+Pemeriksaan laboratorium | 5+6+7+8+9-11+15 | p1,p2,p3,p4,p5,p8 | 1+2 | c1
 % Segmen "Hasil" dihapus: TG 250 → temuan Profil lipid, GDP 125 → temuan Gula darah.
+Pemeriksaan jantung | 12 | p6 |  | c6
+Pencitraan | 13-14 | p7 |  | c7
 #holistik
 Aspek personal | 0-3 | p1,p2,p3
 Aspek klinis | 4 | p4
@@ -80,11 +76,9 @@ Langkah lanjut hipertensi | 7-8 | p10,p11
 Indikasi beta bloker | 9 | p12
 Intensitas statin | 13-16 | p13,p14
 #edukasi
-Edukasi keluarga | 0 | p1
-Diet dan berat badan | 1 | p2,p3
-Kebiasaan merokok | 2 | p4
-Aktivitas fisik | 3 | p5
-Edukasi komplikasi | 4 | p6
+Diet dan berat badan | 1 | p2,p3 |  | c2
+Merokok dan aktivitas fisik | 2+3 | p4,p5 |  | c4
+Edukasi komplikasi dan keluarga | 0+4 | p1,p6 |  | c5
 #skdi
 Tekanan darah | 0 | p1
 Lipid | 1 | p2

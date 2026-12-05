@@ -95,7 +95,7 @@
       t = document.createElement("div");
       t.id = "toast";
       t.setAttribute("role", "status");
-      t.style.cssText = "position:fixed;left:50%;top:calc(64px + env(safe-area-inset-top));transform:translateX(-50%);z-index:80;background:rgb(var(--p-600));color:var(--surface);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 8px 24px -8px rgb(0 0 0 / .35);transition:opacity .2s;max-width:calc(100vw - 32px)";
+      t.style.cssText = "position:fixed;left:50%;top:calc(64px + env(safe-area-inset-top));transform:translateX(-50%);z-index:80;background:rgb(var(--p-600));color:var(--surface);padding:8px 16px;border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 8px 24px -8px rgb(0 0 0 / .35);transition:opacity .2s;max-width:calc(100vw - 32px)";
       document.body.appendChild(t);
     }
     t.textContent = msg;
@@ -158,7 +158,7 @@
   // ----- Answer components: tap-to-reveal cards. A closed card holds placeholder bars only, never the text. -----
   const NILAI_LABEL = { ingat: "Ingat", sebagian: "Sebagian", lupa: "Lupa" };
   const NILAI_CHIP = { ingat: "chip-green", sebagian: "chip-amber", lupa: "chip-red" };
-  const isiKomp = (k) => (String(k.isi || "").trim() ? renderIsi(KL.isiTampil(k)) : `<p class="small muted">Sumber hanya mencatat hasilnya; kuncinya adalah meminta <b>${esc(k.label)}</b>.</p>`);
+  const isiKomp = (k) => (String(k.isi || "").trim() && !KL.gemaLabel(k) ? renderIsi(KL.isiTampil(k)) : `<p class="small muted">Sumber hanya mencatat hasilnya; kuncinya adalah meminta <b>${esc(k.label)}</b>.</p>`);
   const catatanKomp = (k) => (k.catatan ? renderCatatan({ catatan: k.catatan }) : "");
   // Patient data the examiner gives once asked: never a scored segment
   const temuanHtml = (md, judul) => (md ? `<div class="temuan"><div class="label">${esc(judul)}</div><div class="isi">${renderIsi(KL.dedent(md))}</div></div>` : "");
@@ -206,7 +206,7 @@
       $("[data-tutup]", host).disabled = terbuka.size === 0;
       const tail = $(".komp-tail", host), sisa = KL.sisaCatatan(b);
       if (terbuka.size === n && !tail.firstChild) {
-        tail.innerHTML = `<div class="stack" style="margin-top:10px">${temuanHtml(b.temuanBagian, "Temuan pada pasien")}${renderFigs(b)}${renderSumberHal(b)}${sisa ? renderCatatan({ catatan: sisa }) : ""}</div>`;
+        tail.innerHTML = `<div class="mt-3 stack">${temuanHtml(b.temuanBagian, "Temuan pada pasien")}${renderFigs(b)}${renderSumberHal(b)}${sisa ? renderCatatan({ catatan: sisa }) : ""}</div>`;
         bindFigs(tail, b);
       } else if (terbuka.size < n) tail.innerHTML = "";
     };
@@ -265,9 +265,9 @@
   function miniDisclaimer() {
     const ditutup = lsGet("kompre_disc") === "1";
     const full = !ditutup && route.view === "home";
-    return `<div id="storeWarn" class="err" role="alert" style="margin-bottom:10px" ${store.ok ? "hidden" : ""}>Penyimpanan browser diblokir atau penuh. Progres hanya bertahan selama tab ini terbuka.</div>` +
+    return `<div id="storeWarn" class="mb-3 err" role="alert" ${store.ok ? "hidden" : ""}>Penyimpanan browser diblokir atau penuh. Progres hanya bertahan selama tab ini terbuka.</div>` +
       (full
-        ? `<div class="card disc" style="margin-bottom:14px"><span style="color:rgb(var(--y-500));width:18px;flex:none;margin-top:2px">${ICON.warn}</span><div class="grow small">${esc(DISC)}${tambahanOn() ? esc(DISC_AI) : ""}</div><button type="button" class="btn btn-ghost btn-icon btn-sm" data-disc="tutup" aria-label="Tutup disclaimer">${ICON.x}</button></div>`
+        ? `<div class="mb-3 card disc"><span style="color:rgb(var(--y-500));width:18px;flex:none;margin-top:2px">${ICON.warn}</span><div class="grow small">${esc(DISC)}${tambahanOn() ? esc(DISC_AI) : ""}</div><button type="button" class="btn btn-ghost btn-icon btn-sm" data-disc="tutup" aria-label="Tutup disclaimer">${ICON.x}</button></div>`
         : `<div class="disc-mini"><span style="width:13px;display:inline-flex;color:rgb(var(--y-500))">${ICON.warn}</span><span>Kunci dari catatan angkatan sebelumnya, bisa berbeda dengan penguji atau guideline terbaru.</span>${ditutup && route.view === "home" ? '<button type="button" data-disc="buka">Baca</button>' : ""}</div>`);
   }
   function bindDisclaimer(wrap) {
@@ -289,22 +289,22 @@
     const p = progres();
     const ses = loadSesi();
     el.insertAdjacentHTML("beforeend", `
-      <div style="margin:6px 0 16px"><h1>Kompre Lisan</h1><p class="muted" style="margin-top:4px">Latihan ujian komprehensif lisan berbasis ${CASES.length} kasus.</p></div>
-      ${ses ? `<div class="info row" style="margin-bottom:12px"><span class="grow">Ada simulasi ujian yang belum selesai.</span><a class="btn btn-primary btn-sm" href="#/ujian">Lanjutkan ujian</a></div>` : ""}
+      <div class="page-head"><h1>Kompre Lisan</h1><p class="mt-1 muted">Latihan ujian komprehensif lisan berbasis ${CASES.length} kasus.</p></div>
+      ${ses ? `<div class="mb-3 info row"><span class="grow">Ada simulasi ujian yang belum selesai.</span><a class="btn btn-primary btn-sm" href="#/ujian">Lanjutkan ujian</a></div>` : ""}
       <div class="tiles">
-        <a class="card tile" href="#/belajar"><span class="ic" style="background:rgb(var(--a-100));color:rgb(var(--a-700))">${ICON.book}</span><h2>Belajar</h2><p class="small muted" style="margin-top:4px">Baca kasus, buka kunci per bagian, lalu ulang dengan flashcard kasus itu.</p></a>
-        <a class="card tile" href="#/simulasi"><span class="ic" style="background:rgb(var(--g-100));color:rgb(var(--g-700))">${ICON.chat}</span><h2>Simulasi Ujian</h2><p class="small muted" style="margin-top:4px">Kasus acak seperti penguji: pilih segmen, jawab, cek kunci, lalu nilai ingatanmu.</p></a>
-        <a class="card tile" href="#/pasien"><span class="ic" style="background:rgb(var(--y-100));color:rgb(var(--y-700))">${ICON.chat}</span><h2>Pasien</h2><p class="small muted" style="margin-top:4px">Pasien simulasi AI: tanyakan, periksa, beri tindakan, dan lihat responsnya.</p></a>
+        <a class="card tile" href="#/belajar"><span class="ic" style="background:rgb(var(--a-100));color:rgb(var(--a-700))">${ICON.book}</span><h2>Belajar</h2><p class="mt-1 small muted">Baca kasus, buka kunci per bagian, lalu ulang dengan flashcard kasus itu.</p></a>
+        <a class="card tile" href="#/simulasi"><span class="ic" style="background:rgb(var(--g-100));color:rgb(var(--g-700))">${ICON.chat}</span><h2>Simulasi Ujian</h2><p class="mt-1 small muted">Kasus acak seperti penguji: pilih segmen, jawab, cek kunci, lalu nilai ingatanmu.</p></a>
+        <a class="card tile" href="#/pasien"><span class="ic" style="background:rgb(var(--y-100));color:rgb(var(--y-700))">${ICON.chat}</span><h2>Pasien</h2><p class="mt-1 small muted">Pasien simulasi AI: tanyakan, periksa, beri tindakan, dan lihat responsnya.</p></a>
       </div>
-      <div class="card" style="margin-top:14px">
-        <div class="label" style="margin-bottom:10px">Progres</div>
+      <div class="mt-3 card">
+        <div class="label judul">Progres</div>
         <div class="stats">
           <div class="stat"><div class="v num">${p.dipelajari}<span class="muted" style="font-size:.9rem">/${CASES.length}</span></div><div class="small muted">kasus dipelajari</div></div>
           <div class="stat"><div class="v num">${p.ujian}</div><div class="small muted">simulasi${p.ujian ? ` · rata-rata ${p.rata}%` : ""}</div></div>
           <div class="stat"><div class="v num">${p.due}</div><div class="small muted">kartu jatuh tempo</div></div>
           <div class="stat"><div class="v num">${p.dihafal}<span class="muted" style="font-size:.9rem">/${p.totalKartu}</span></div><div class="small muted">kartu pernah diulang</div></div>
         </div>
-        <div class="bar" style="margin-top:12px"><i style="width:${CASES.length ? (p.dipelajari / CASES.length) * 100 : 0}%"></i></div>
+        <div class="mt-3 bar"><i style="width:${CASES.length ? (p.dipelajari / CASES.length) * 100 : 0}%"></i></div>
       </div>`);
   }
 
@@ -320,7 +320,7 @@
             <input type="search" id="q" placeholder="Cari kasus, keluhan, atau isi…" value="${esc(belajarQ)}" autocomplete="off" aria-label="Cari" />
             <select id="stase" aria-label="Filter stase"><option value="">Semua stase</option>${staseList().map((s) => `<option ${s === belajarStase ? "selected" : ""}>${esc(s)}</option>`).join("")}</select>
           </div>
-          <div class="tiny muted" id="count" style="margin-top:8px"></div>
+          <div class="mt-2 tiny muted" id="count"></div>
           <div class="list" id="list"></div>
         </aside>
         <section class="detail" id="detail">${kasus ? "" : '<div class="card muted small">Pilih kasus dari daftar.</div>'}</section>
@@ -368,14 +368,14 @@
     const bag = KL.bagianTampil(kasus, tambahanOn());
     const st = belajarOf(kasus.id);
     el.innerHTML = `
-      <div class="row" style="margin-bottom:10px"><a class="btn btn-ghost btn-sm" href="#/belajar">${ICON.left}<span>Daftar kasus</span></a></div>
+      <div class="row backbar"><a class="btn btn-ghost btn-sm" href="#/belajar">${ICON.left}<span>Daftar kasus</span></a></div>
       <div class="card">
-        <div class="row" style="margin-bottom:6px"><span class="chip">${esc(kasus.stase)}</span>${(kasus.topik || []).map((t) => `<span class="chip">${esc(t)}</span>`).join("")}${kasus.noSumber ? `<span class="tiny muted">No. sumber ${esc(kasus.noSumber)}</span>` : ""}</div>
+        <div class="mb-1h row"><span class="chip">${esc(kasus.stase)}</span>${(kasus.topik || []).map((t) => `<span class="chip">${esc(t)}</span>`).join("")}${kasus.noSumber ? `<span class="tiny muted">No. sumber ${esc(kasus.noSumber)}</span>` : ""}</div>
         <h2 style="font-size:1.3rem">${esc(kasus.judul)}</h2>
-        <p class="vignette" style="margin-top:10px">${esc(kasus.vignette)}</p>
-        ${kasus.catatan ? `<div style="margin-top:10px">${renderCatatan(kasus)}</div>` : ""}
-        ${kasus.pertanyaanSumber && kasus.pertanyaanSumber.length ? `<div class="soft small" style="margin-top:12px"><div class="label" style="margin-bottom:4px">Pertanyaan di sumber</div>${kasus.pertanyaanSumber.map((q) => esc(q)).join(" · ")}</div>` : ""}
-        <div class="row" style="margin-top:14px">
+        <p class="mt-3 vignette">${esc(kasus.vignette)}</p>
+        ${kasus.catatan ? `<div class="mt-3">${renderCatatan(kasus)}</div>` : ""}
+        ${kasus.pertanyaanSumber && kasus.pertanyaanSumber.length ? `<div class="mt-3 soft small"><div class="mb-1 label">Pertanyaan di sumber</div>${kasus.pertanyaanSumber.map((q) => esc(q)).join(" · ")}</div>` : ""}
+        <div class="mt-3 row">
           ${tombolKartu(kasus)}
           <button type="button" class="btn ${st.selesai ? "btn-green" : "btn-soft"} btn-sm" id="selesaiBtn">${st.selesai ? ICON.check + "<span>Sudah dipelajari</span>" : "<span>Tandai sudah dipelajari</span>"}</button>
           <button type="button" class="btn btn-soft btn-sm" id="bukaSemua">Buka semua</button>
@@ -383,7 +383,7 @@
           ${SLIDES ? `<button type="button" class="btn btn-soft btn-sm" id="slideBtn">${ICON.slides}<span>Lihat slide asli</span></button>` : ""}
         </div>
       </div>
-      <div id="secs"></div>`;
+      <div id="secs" class="cards"></div>`;
     const secs = $("#secs", el);
     bag.forEach((b) => {
       const card = document.createElement("div");
@@ -426,14 +426,14 @@
     card.innerHTML = `
       <div class="sec-h"><span class="label">${esc(JENIS[b.jenis] || b.jenis)}</span>${badgeTambahan(b)}</div>
       <p class="sec-tanya">${esc(b.tanya)}</p>
-      ${open ? `<div class="reveal ${animate ? "in" : ""} stack" style="margin-top:12px">
+      ${open ? `<div class="mt-3 reveal ${animate ? "in" : ""} stack">
           ${b.isi ? `<div class="isi">${renderIsi(b.isi)}</div>` : ""}
           ${renderFigs(b)}
           ${renderSumberHal(b)}
           ${renderCatatan(b)}
           <div><button type="button" class="btn btn-ghost btn-sm" data-act="tutup">Tutup jawaban</button></div>
         </div>`
-        : `<div class="row" style="margin-top:10px"><span class="small muted grow">Coba jawab dulu, lalu buka jawaban.</span><button type="button" class="btn btn-primary btn-sm" data-act="buka">Buka jawaban</button></div>`}`;
+        : `<div class="mt-3 row"><span class="small muted grow">Coba jawab dulu, lalu buka jawaban.</span><button type="button" class="btn btn-primary btn-sm" data-act="buka">Buka jawaban</button></div>`}`;
     const act = $("[data-act]", card);
     act.addEventListener("click", () => {
       const o = act.dataset.act === "buka";
@@ -465,15 +465,15 @@
     const pending = loadSesi();
     const riw = S.riwayat.slice(0, 30);
     el.insertAdjacentHTML("beforeend", `
-      <div style="margin:6px 0 14px"><h1>Simulasi Ujian</h1><p class="muted" style="margin-top:4px">Penguji memberi kasus, lalu tiap bagian dikerjakan per segmen. Selama ujian hanya vignette dan stase yang tampil.</p>${siap.length < CASES.length ? `<p class="tiny muted" style="margin-top:4px">Baru ${siap.length} dari ${CASES.length} kasus siap disimulasikan; sisanya tetap bisa dipelajari di Belajar.</p>` : ""}</div>
+      <div class="page-head"><h1>Simulasi Ujian</h1><p class="mt-1 muted">Penguji memberi kasus, lalu tiap bagian dikerjakan per segmen. Selama ujian hanya vignette dan stase yang tampil.</p>${siap.length < CASES.length ? `<p class="mt-1 tiny muted">Baru ${siap.length} dari ${CASES.length} kasus siap disimulasikan; sisanya tetap bisa dipelajari di Belajar.</p>` : ""}</div>
 
-      ${pending ? `<div class="info row" style="margin-bottom:12px"><span class="grow">Ada ujian yang belum selesai (${esc(pending.idx)}/${pending.bagianIds.length} bagian).</span><a class="btn btn-primary btn-sm" href="#/ujian">Lanjutkan</a><button type="button" class="btn btn-soft btn-sm" id="buang">Buang</button></div>` : ""}
+      ${pending ? `<div class="mb-3 info row"><span class="grow">Ada ujian yang belum selesai (${esc(pending.idx)}/${pending.bagianIds.length} bagian).</span><a class="btn btn-primary btn-sm" href="#/ujian">Lanjutkan</a><button type="button" class="btn btn-soft btn-sm" id="buang">Buang</button></div>` : ""}
       <div class="card">
         <button type="button" class="btn btn-primary btn-lg btn-block" id="mulai">Mulai ujian</button>
-        <p class="tiny muted" style="margin-top:8px;text-align:center" id="mulaiInfo"></p>
-        <details style="margin-top:12px" ${simOpt.stase || simOpt.caseId || S.set.simJenis || S.set.simAcak ? "open" : ""}>
+        <p class="mt-2 tiny muted" style="text-align:center" id="mulaiInfo"></p>
+        <details class="mt-3" ${simOpt.stase || simOpt.caseId || S.set.simJenis || S.set.simAcak ? "open" : ""}>
           <summary class="small" style="cursor:pointer;font-weight:600">Atur ujian (opsional)</summary>
-          <div class="stack" style="margin-top:12px">
+          <div class="mt-3 stack">
             <div class="filters" style="grid-template-columns:1fr 1fr">
               <label class="small">Stase<select id="sStase"><option value="">Semua stase</option>${staseSim.map((s) => `<option ${s === simOpt.stase ? "selected" : ""}>${esc(s)}</option>`).join("")}</select></label>
               <label class="small">Timer per bagian<select id="sTimer">${[[0, "Mati"], [60, "60 detik"], [120, "120 detik"], [180, "180 detik"]].map(([v, l]) => `<option value="${v}" ${v === simOpt.timer ? "selected" : ""}>${l}</option>`).join("")}</select></label>
@@ -485,7 +485,7 @@
           </div>
         </details>
       </div>
-      <div class="card"><div class="label" style="margin-bottom:8px">Riwayat ujian</div>
+      <div class="card"><div class="label judul">Riwayat ujian</div>
         ${riw.length ? `<div class="list" style="margin:0">${riw.map((e) => {
           const c = BYID.get(e.caseId), p = (e.skor && e.skor.sumber && e.skor.sumber.persen) || 0;
           return `<a class="item row" style="display:flex;flex-wrap:nowrap" href="#/hasil/${esc(e.id)}"><span class="num" style="font-weight:700;width:46px;color:${scoreColor(p)}">${p}%</span><span class="grow"><span class="t" style="display:block">${esc(c ? c.judul : e.caseId)}</span><span class="m">${esc(fmtTgl(e.t))}${c ? " · " + esc(c.stase) : ""}</span></span></a>`;
@@ -494,7 +494,7 @@
     const pool = () => siap.filter((c) => (!simOpt.stase || c.stase === simOpt.stase) && KL.bagianUjian(c, tambahanOn(), pilihJenis()).length);
     const drawPick = () => {
       $("#pick", el).innerHTML = `<label><input type="radio" name="pk" value="" ${!simOpt.caseId ? "checked" : ""}/><span><b>Acak</b> <span class="muted">${S.set.simAcak ? "(antrean acak per stase)" : "(belum pernah dulu, lalu yang paling lama)"}</span></span></label>` +
-        pool().map((c) => `<label><input type="radio" name="pk" value="${c.id}" ${simOpt.caseId === c.id ? "checked" : ""}/><span><span class="chip" style="margin-bottom:3px">${esc(c.stase)}</span><br>${esc(short(c.vignetteSimulasi || c.vignette, 150))}</span></label>`).join("");
+        pool().map((c) => `<label><input type="radio" name="pk" value="${c.id}" ${simOpt.caseId === c.id ? "checked" : ""}/><span><span class="mb-1 chip">${esc(c.stase)}</span><br>${esc(short(c.vignetteSimulasi || c.vignette, 150))}</span></label>`).join("");
       $$('input[name="pk"]', el).forEach((r) => r.addEventListener("change", () => { simOpt.caseId = r.value; info(); }));
       info();
     };
@@ -594,14 +594,14 @@
         <div class="mid"><b>${esc(nama)}</b>${lanjut ? "" : `${ses.idx + 1}/${n} · `}<span class="num" id="jam" title="Jam simulasi">00:00</span>${ses.opsi.timer && !lanjut ? ` · <span class="timer num" id="timer"></span>` : ""}</div>
         <button type="button" class="btn btn-primary btn-sm act" id="aksi">${lanjut ? "Selesai" : "Selesai bagian"}</button>
       </div></div>
-      <div class="uji" style="max-width:780px;margin:14px auto 0">
+      <div class="uji" style="max-width:780px;margin:12px auto 0">
         <div class="steps">${ses.bagianIds.map((_, i) => `<i class="${i < ses.idx || lanjut ? "done" : i === ses.idx ? "cur" : ""}"></i>`).join("")}</div>
-        <div id="vig"></div>
+        <div id="vig" class="cards"></div>
         <div class="card">
           <div class="sec-h"><span class="label">Penguji</span>${lanjut ? '<span class="tiny muted">tidak masuk skor</span>' : badgeTambahan(b)}</div>
           <p class="sec-tanya" style="font-size:16px">${esc(lanjut ? "Beberapa pertanyaan lagi. Satu pertanyaan satu segmen." : b.tanyaSimulasi || b.tanya)}</p>
           ${lanjut ? "" : renderFigs(b, { stimulus: true, tanpaKet: true })}
-          <p class="small muted" style="margin-top:6px" data-hit></p>
+          <p class="mt-1h small muted" data-hit></p>
           <div class="segs" id="segs"></div>
           <div id="ekor"></div>
         </div>
@@ -609,7 +609,7 @@
     const gambarVig = () => {
       $("#vig", el).innerHTML = ses.lipat
         ? `<button type="button" class="card vig-mini" id="vigBtn" aria-expanded="false"><span class="grow">${esc(KL.ringkasVignette(teks))}</span><span class="vig-a">lihat kasus</span></button>`
-        : `<div class="card"><div class="row" style="margin-bottom:6px"><span class="grow"><span class="chip">${esc(sesKasus.stase)}</span></span><button type="button" class="btn btn-ghost btn-sm" id="vigBtn" aria-expanded="true">Lipat kasus</button></div><p class="vignette">${esc(teks)}</p></div>`;
+        : `<div class="card"><div class="mb-1h row"><span class="grow"><span class="chip">${esc(sesKasus.stase)}</span></span><button type="button" class="btn btn-ghost btn-sm" id="vigBtn" aria-expanded="true">Lipat kasus</button></div><p class="vignette">${esc(teks)}</p></div>`;
       $("#vigBtn", el).addEventListener("click", () => { ses.lipat = !ses.lipat; saveSesi(); gambarVig(); $("#vigBtn", el).focus({ preventScroll: true }); });
     };
     gambarVig();
@@ -646,7 +646,7 @@
     const sisa = KL.belumDikerjakan(ses, b).length;
     $("[data-hit]", el).textContent = `${b.komponen.length - sisa}/${b.komponen.length} segmen dinilai. Urutannya bebas.`;
     const semuaCek = b.komponen.every((k) => KL.sudahCek(ses, b.id, k.id));
-    $("#ekor", el).innerHTML = semuaCek && !lanjut ? `<div class="stack" style="margin-top:10px">${renderFigs(b)}${renderSumberHal(b)}${KL.sisaCatatan(b) ? renderCatatan({ catatan: KL.sisaCatatan(b) }) : ""}</div>` : "";
+    $("#ekor", el).innerHTML = semuaCek && !lanjut ? `<div class="mt-3 stack">${renderFigs(b)}${renderSumberHal(b)}${KL.sisaCatatan(b) ? renderCatatan({ catatan: KL.sisaCatatan(b) }) : ""}</div>` : "";
     if (semuaCek && !lanjut) bindFigs($("#ekor", el), b);
 
     b.komponen.forEach((k) => {
@@ -758,45 +758,45 @@
     const byB = {};
     sk.terlewat.forEach((x) => { const [b, q] = x.split("/"); (byB[b] = byB[b] || []).push(q); });
     el.insertAdjacentHTML("beforeend", `
-      <div class="row" style="margin-bottom:10px"><a class="btn btn-ghost btn-sm" href="#/simulasi">${ICON.left}<span>Simulasi</span></a></div>
+      <div class="row backbar"><a class="btn btn-ghost btn-sm" href="#/simulasi">${ICON.left}<span>Simulasi</span></a></div>
       <div class="card">
-        <div class="row" style="gap:18px;align-items:center">
+        <div class="g-4 row" style="align-items:center">
           <div class="ring" style="--p:${p};--c:${scoreColor(p)}" role="img" aria-label="Skor ${p} persen"><div><b class="num">${p}%</b><span class="tiny muted" style="text-align:center;line-height:1.35">${fmt(sk.sumber.kena)}/${sk.sumber.total}${sk.sumber.unit ? "<br>" : " "}${satuan(sk.sumber.unit)}</span></div></div>
           <div class="grow">
-            <div class="row" style="margin-bottom:6px"><span class="chip">${esc(kasus.stase)}</span>${(kasus.topik || []).map((t) => `<span class="chip">${esc(t)}</span>`).join("")}${kasus.noSumber ? `<span class="tiny muted">No. sumber ${esc(kasus.noSumber)}</span>` : ""}</div>
+            <div class="mb-1h row"><span class="chip">${esc(kasus.stase)}</span>${(kasus.topik || []).map((t) => `<span class="chip">${esc(t)}</span>`).join("")}${kasus.noSumber ? `<span class="tiny muted">No. sumber ${esc(kasus.noSumber)}</span>` : ""}</div>
             <h2>${esc(kasus.judul)}</h2>
-            <p class="small muted" style="margin-top:4px">${esc(fmtTgl(e.t))} · ${e.jam === undefined ? esc(fmtDur(e.durasi || 0)) : `waktu simulasi ${KL.fmtJam(e.jam)}`}</p>
-            ${sk.tambahan.total ? `<p class="small" style="margin-top:6px"><span class="chip chip-amber">Tambahan</span> ${fmt(sk.tambahan.kena)}/${sk.tambahan.total} ${satuan(sk.tambahan.unit)} (${sk.tambahan.persen}%), tidak masuk skor utama</p>` : ""}
+            <p class="mt-1 small muted">${esc(fmtTgl(e.t))} · ${e.jam === undefined ? esc(fmtDur(e.durasi || 0)) : `waktu simulasi ${KL.fmtJam(e.jam)}`}</p>
+            ${sk.tambahan.total ? `<p class="mt-1h small"><span class="chip chip-amber">Tambahan</span> ${fmt(sk.tambahan.kena)}/${sk.tambahan.total} ${satuan(sk.tambahan.unit)} (${sk.tambahan.persen}%), tidak masuk skor utama</p>` : ""}
           </div>
         </div>
-        <div class="row" style="margin-top:14px">
+        <div class="mt-3 row">
           ${lemahCards.size ? `<button type="button" class="btn btn-primary btn-sm" id="hafalTerlewat">${ICON.cards}<span>Hafalkan ${lemahCards.size} kartu terlewat</span></button>` : ""}
           ${SLIDES ? `<button type="button" class="btn btn-soft btn-sm" id="slideBtn">${ICON.slides}<span>Lihat slide asli</span></button>` : ""}
           <a class="btn btn-soft btn-sm" href="#/belajar/${kasus.id}">Buka di Belajar</a>
           <a class="btn btn-soft btn-sm" href="#/simulasi">Ujian lagi</a>
         </div>
       </div>
-      <div class="card"><div class="label" style="margin-bottom:10px">Skor per bagian</div>
+      <div class="card"><div class="label judul">Skor per bagian</div>
         <div class="stack">${sk.perBagian.map((x) => {
           const pp = x.total ? Math.round((x.kena / x.total) * 100) : 0;
           const bb = kasus.bagian.find((q) => q.id === x.id);
-          return `<div><div class="row small"><span class="grow">${esc(JENIS[x.jenis] || x.jenis)} ${bb && dupJenis(kasus, bb) ? `<span class="muted">· ${esc(short(bb.tanya))}</span>` : ""} ${x.tambahan ? '<span class="chip chip-amber" style="font-size:11px">Tambahan</span>' : ""}</span><span class="num muted" style="white-space:nowrap">${jam(x.id)}${fmt(x.kena)}/${x.total}</span></div><div class="bar" style="margin-top:4px"><i style="width:${pp}%;background:${scoreColor(pp)}"></i></div></div>`;
+          return `<div><div class="row small"><span class="grow">${esc(JENIS[x.jenis] || x.jenis)} ${bb && dupJenis(kasus, bb) ? `<span class="muted">· ${esc(short(bb.tanya))}</span>` : ""} ${x.tambahan ? '<span class="chip chip-amber" style="font-size:11px">Tambahan</span>' : ""}</span><span class="num muted" style="white-space:nowrap">${jam(x.id)}${fmt(x.kena)}/${x.total}</span></div><div class="mt-1 bar"><i style="width:${pp}%;background:${scoreColor(pp)}"></i></div></div>`;
         }).join("")}</div>
       </div>
-      ${masukan.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Segmen Lupa dan Sebagian</div>
-        <div class="stack">${[...new Set(lemahKomp.map((x) => x.b))].map((b) => `<div><div class="small" style="font-weight:600;margin-bottom:4px">${esc(JENIS[b.jenis] || b.jenis)} ${dupJenis(kasus, b) ? `<span class="muted">· ${esc(short(b.tanya))}</span>` : ""}${b.tambahan ? ' <span class="chip chip-amber" style="font-size:11px">Tambahan</span>' : ""}</div>
+      ${masukan.length ? `<div class="card"><div class="label judul">Segmen Lupa dan Sebagian</div>
+        <div class="stack">${[...new Set(lemahKomp.map((x) => x.b))].map((b) => `<div><div class="mb-1 small" style="font-weight:600">${esc(JENIS[b.jenis] || b.jenis)} ${dupJenis(kasus, b) ? `<span class="muted">· ${esc(short(b.tanya))}</span>` : ""}${b.tambahan ? ' <span class="chip chip-amber" style="font-size:11px">Tambahan</span>' : ""}</div>
           <div data-lemah="${esc(b.id)}"></div></div>`).join("")}</div>
-        ${lanjutLemah.length ? `<p class="small muted" style="margin-top:10px">Termasuk ${lanjutLemah.length} pertanyaan lanjutan (lihat di bawah).</p>` : ""}
-        <div class="row" style="margin-top:12px">${sudahMasuk
+        ${lanjutLemah.length ? `<p class="mt-3 small muted">Termasuk ${lanjutLemah.length} pertanyaan lanjutan (lihat di bawah).</p>` : ""}
+        <div class="mt-3 row">${sudahMasuk
           ? '<span class="chip chip-green">Sudah masuk Hafalan</span><button type="button" class="btn btn-soft btn-sm" id="latihKomp">Latih sekarang</button>'
           : `<button type="button" class="btn btn-primary btn-sm" id="masukHaf">${ICON.cards}<span>Masukkan ${masukan.length} kartu ke Hafalan</span></button>`}</div>
       </div>` : ""}
-      ${sk.terlewat.length ? `<div class="card"><div class="label" style="margin-bottom:8px">Poin terlewat</div><div class="stack">${Object.keys(byB).map((bid) => {
+      ${sk.terlewat.length ? `<div class="card"><div class="label judul">Poin terlewat</div><div class="stack">${Object.keys(byB).map((bid) => {
         const b = kasus.bagian.find((x) => x.id === bid);
         if (!b) return "";
         return `<div><div class="small" style="font-weight:600">${esc(JENIS[b.jenis] || b.jenis)}</div><ul class="poin">${byB[bid].map((pid) => { const pt = (b.poin || []).find((q) => q.id === pid); return pt ? `<li><span class="bullet" style="background:rgb(var(--r-500))"></span><span>${esc(pt.t)}</span></li>` : ""; }).join("")}</ul></div>`;
       }).join("")}</div></div>` : ""}
-      ${(e.lanjutan || []).length ? `<div class="card"><div class="row" style="margin-bottom:8px"><span class="label grow">Pertanyaan lanjutan</span>${e.waktu ? `<span class="tiny muted num">⏱ ${KL.fmtJam(e.waktu.lanjutan || 0)}</span>` : ""}</div><ul class="poin">${e.lanjutan.map((l) => {
+      ${(e.lanjutan || []).length ? `<div class="card"><div class="mb-2 row"><span class="label grow">Pertanyaan lanjutan</span>${e.waktu ? `<span class="tiny muted num">⏱ ${KL.fmtJam(e.waktu.lanjutan || 0)}</span>` : ""}</div><ul class="poin">${e.lanjutan.map((l) => {
         const b = kasus.bagian.find((x) => x.id === l.bagianId), pt = b && (b.poin || []).find((q) => q.id === l.poinId);
         const [teks, warna] = { tahu: ["Tahu", "chip-green"], belum: ["Belum", "chip-amber"] }[l.hasil] || STATUS[l.hasil] || STATUS.lupa;
         return pt ? `<li><span class="chip ${warna}">${teks}</span><span><b>${esc(pt.q)}</b><span class="q">${esc(pt.t)}</span></span></li>` : "";
@@ -860,10 +860,10 @@
     const ids = pasienIds(), pending = loadPas(), riw = pasRiwayat().slice(0, 20);
     el.insertAdjacentHTML("beforeend", `
       <div class="phero"><div class="grow"><div class="phero-k">Ruang periksa</div><h1>Pasien</h1><p>Pasien datang dengan keluhan. Seperti ujian lisan, sebutkan sendiri apa yang ingin ditanyakan, diperiksa, dipesan, dan diberikan, lalu tegakkan diagnosis dan putuskan disposisi. Timer berjalan sungguhan; pada kasus akut, kondisi pasien mengikuti urutan tindakan Anda.</p></div>${EKG_GARIS}</div>
-      <div class="warn" style="margin-bottom:12px">${ICON.warn}<div><b>Kasus simulasi AI.</b> Jawaban pasien, temuan di luar slide, pengecoh, dan perjalanan penyakit dibuat AI dan belum diverifikasi. Kunci diagnosis, tata laksana, dan dosis mengikuti slide.</div></div>
-      ${pending ? `<div class="info row" style="margin-bottom:12px"><span class="grow">Ada pasien yang belum selesai.</span><a class="btn btn-primary btn-sm" href="#/pasien-sesi">Lanjutkan</a><button type="button" class="btn btn-soft btn-sm" id="pBuang">Buang</button></div>` : ""}
-      <div class="card"><div class="label" style="margin-bottom:8px">Pilih pasien</div><div class="list pdaftar" id="pList" style="margin:0">${ids.length ? '<p class="small muted" role="status">Memuat…</p>' : '<p class="small muted">Belum ada kasus pasien.</p>'}</div></div>
-      <div class="card"><div class="label" style="margin-bottom:8px">Riwayat pasien</div>
+      <div class="mb-3 warn">${ICON.warn}<div><b>Kasus simulasi AI.</b> Jawaban pasien, temuan di luar slide, pengecoh, dan perjalanan penyakit dibuat AI dan belum diverifikasi. Kunci diagnosis, tata laksana, dan dosis mengikuti slide.</div></div>
+      ${pending ? `<div class="mb-3 info row"><span class="grow">Ada pasien yang belum selesai.</span><a class="btn btn-primary btn-sm" href="#/pasien-sesi">Lanjutkan</a><button type="button" class="btn btn-soft btn-sm" id="pBuang">Buang</button></div>` : ""}
+      <div class="card"><div class="label judul">Pilih pasien</div><div class="list pdaftar" id="pList" style="margin:0">${ids.length ? '<p class="small muted" role="status">Memuat…</p>' : '<p class="small muted">Belum ada kasus pasien.</p>'}</div></div>
+      <div class="card"><div class="label judul">Riwayat pasien</div>
         ${riw.length ? `<div class="list" style="margin:0">${riw.map((e) => { const c = BYID.get(e.caseId), p = skorRiwayat(e); return `<a class="item row" style="display:flex;flex-wrap:nowrap" href="#/pasien-hasil/${esc(e.id)}"><span class="num" style="font-weight:700;width:50px;color:${scoreColor(p)}">${angka(p)}%</span><span class="grow"><span class="t" style="display:block">${esc(c ? c.judul : e.caseId)}</span><span class="m">${esc(fmtTgl(e.t))}${waktuRiwayat(e) ? " · " + esc(waktuRiwayat(e)) : ""}</span></span></a>`; }).join("")}</div>` : '<p class="small muted">Belum ada.</p>'}</div>`);
     if (pending) $("#pBuang", el).addEventListener("click", async () => { if (await confirmBox("Buang pasien yang belum selesai?", "Semua yang sudah dikerjakan di sesi itu hilang.", "Buang", true)) { pas = null; savePas(); render(); } });
     const list = $("#pList", el);
@@ -872,7 +872,7 @@
     const ada = ids.map((id, i) => [BYID.get(id), data[i]]).filter(([, p]) => p);
     if (ids.length && !ada.length) { list.innerHTML = '<p class="small muted" role="alert">Data pasien tidak dapat dimuat. Periksa koneksi lalu muat ulang halaman.</p>'; return; }
     list.innerHTML = ada.map(([c, p]) => `<button type="button" class="item row pmulai" data-id="${esc(c.id)}" style="display:flex;flex-wrap:nowrap;text-align:left;width:100%">
-      <span class="grow"><span class="row" style="gap:6px;margin-bottom:3px"><span class="chip">${esc(c.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span>${p.akut ? '<span class="chip chip-red">Akut</span>' : ""}</span><span class="t" style="display:block">${esc(identitasTeks(p))}: ${esc(p.keluhan)}</span></span>
+      <span class="grow"><span class="g-1h mb-1 row"><span class="chip">${esc(c.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span>${p.akut ? '<span class="chip chip-red">Akut</span>' : ""}</span><span class="t" style="display:block">${esc(identitasTeks(p))}: ${esc(p.keluhan)}</span></span>
       <span style="width:16px;color:rgb(var(--n-400))">${ICON.right}</span></button>`).join("");
     $$(".pmulai", list).forEach((b) => b.addEventListener("click", async () => {
       if (loadPas() && !(await confirmBox("Mulai pasien baru?", "Pasien yang belum selesai akan dibuang.", "Mulai baru", true))) return;
@@ -919,8 +919,8 @@
     if (!e || !kasus) { el.insertAdjacentHTML("beforeend", '<div class="err" role="alert">Hasil tidak ditemukan. <a href="#/pasien">Kembali ke Pasien</a></div>'); return; }
     if (e.format === 2 || e.format === 3) { await vPasienHasil2(el, e, kasus); return; }
     // results saved before the catalog format only keep their score
-    el.insertAdjacentHTML("beforeend", `<div class="row" style="margin-bottom:10px"><a class="btn btn-ghost btn-sm" href="#/pasien">${ICON.left}<span>Pasien</span></a></div>
-      <div class="card"><div class="label" style="margin-bottom:6px">Hasil versi lama</div><p class="small">${esc(kasus.judul)}: skor ${angka(skorRiwayat(e))}%. Rincian hasil versi lama tidak lagi ditampilkan karena pasien ini sudah memakai katalog baru. Mainkan ulang untuk debrief lengkap.</p></div>`);
+    el.insertAdjacentHTML("beforeend", `<div class="row backbar"><a class="btn btn-ghost btn-sm" href="#/pasien">${ICON.left}<span>Pasien</span></a></div>
+      <div class="card"><div class="mb-1h label">Hasil versi lama</div><p class="small">${esc(kasus.judul)}: skor ${angka(skorRiwayat(e))}%. Rincian hasil versi lama tidak lagi ditampilkan karena pasien ini sudah memakai katalog baru. Mainkan ulang untuk debrief lengkap.</p></div>`);
   }
 
   // ----- Pasien: one universal catalog for every case (data/katalog/*.json) -----
@@ -987,17 +987,17 @@
   function drawMulai(el) {
     const p = pasData, c = BYID.get(pas.caseId), lap = p.laporanAwal || {};
     el.innerHTML = `
-      <div class="row" style="margin-bottom:10px"><a class="btn btn-ghost btn-sm" href="#/pasien">${ICON.left}<span>Pasien</span></a></div>
+      <div class="row backbar"><a class="btn btn-ghost btn-sm" href="#/pasien">${ICON.left}<span>Pasien</span></a></div>
       <div class="card">
-        <div class="row" style="gap:6px"><span class="chip">${esc(c.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span>${p.akut ? '<span class="chip chip-red">Akut</span>' : ""}<span class="grow"></span><span class="tiny muted ai-label">Kasus simulasi AI</span></div>
-        <div class="label" style="margin-top:16px">Laporan awal · ${esc(lap.sumber || settingLabel(p))}</div>
-        <p class="vignette" style="margin-top:6px">${esc(lap.teks || "")}</p>
-        ${p.keterangan ? `<p class="tiny muted" style="margin-top:6px">${esc(p.keterangan)}</p>` : ""}
-        <div class="soft small" style="margin-top:14px">Tidak ada daftar pilihan: ketik sendiri apa yang ingin ditanyakan, diperiksa, dipesan, diberikan, atau disampaikan. Jawaban dan hasil muncul di Rekap.${p.akut ? " Pada kasus akut, kondisi pasien berubah mengikuti urutan tindakan Anda." : ""}</div>
+        <div class="g-1h row"><span class="chip">${esc(c.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span>${p.akut ? '<span class="chip chip-red">Akut</span>' : ""}<span class="grow"></span><span class="tiny muted ai-label">Kasus simulasi AI</span></div>
+        <div class="mt-4 label">Laporan awal · ${esc(lap.sumber || settingLabel(p))}</div>
+        <p class="mt-1h vignette">${esc(lap.teks || "")}</p>
+        ${p.keterangan ? `<p class="mt-1h tiny muted">${esc(p.keterangan)}</p>` : ""}
+        <div class="mt-3 soft small">Tidak ada daftar pilihan: ketik sendiri apa yang ingin ditanyakan, diperiksa, dipesan, diberikan, atau disampaikan. Jawaban dan hasil muncul di Rekap.${p.akut ? " Pada kasus akut, kondisi pasien berubah mengikuti urutan tindakan Anda." : ""}</div>
         <div class="label" style="margin:16px 0 8px">Target waktu</div>
         <div class="pchips" role="group" aria-label="Target waktu">${TARGET_MENIT.map((m) => `<button type="button" class="pchip" data-target="${m}" aria-pressed="${(pas.target || 0) === m}">${m ? `${m} menit` : "Bebas"}</button>`).join("")}</div>
-        <p class="tiny muted" style="margin-top:6px">Saat target tercapai, warna timer berubah; simulasi tetap berjalan.</p>
-        <div class="row" style="margin-top:16px"><button type="button" class="btn btn-primary" id="pMulai">Mulai</button></div>
+        <p class="mt-1h tiny muted">Saat target tercapai, warna timer berubah; simulasi tetap berjalan.</p>
+        <div class="mt-4 row"><button type="button" class="btn btn-primary" id="pMulai">Mulai</button></div>
       </div>`;
     $$("[data-target]", el).forEach((b) => b.addEventListener("click", () => { pas.target = Number(b.dataset.target); savePas(); $$("[data-target]", el).forEach((x) => x.setAttribute("aria-pressed", x === b)); }));
     $("#pMulai", el).addEventListener("click", () => { pas.dimulai = true; pas.detik = 0; savePas(); render(); });
@@ -1023,12 +1023,12 @@
         <div class="mon" id="pMon" aria-label="Monitor tanda vital"></div>
       </div></div>
       <div class="pinfo">
-        <div class="row" style="gap:6px"><span class="chip">${esc(c.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span>${p.akut ? '<span class="chip chip-red">Akut</span>' : ""}<span class="tiny muted ai-label">Kasus simulasi AI</span></div>
-        <div class="row" style="gap:12px;margin-top:8px"><button type="button" class="btn btn-soft btn-sm" id="pLogT" aria-expanded="${pasLog}">Log kasus</button>
+        <div class="g-1h row"><span class="chip">${esc(c.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span>${p.akut ? '<span class="chip chip-red">Akut</span>' : ""}<span class="tiny muted ai-label">Kasus simulasi AI</span></div>
+        <div class="g-3 mt-2 row"><button type="button" class="btn btn-soft btn-sm" id="pLogT" aria-expanded="${pasLog}">Log kasus</button>
           <label class="switch tiny"><input type="checkbox" id="pSkorT"${on ? " checked" : ""}> Tampilkan skor</label></div>
-        <p class="small" id="pStatus" style="margin-top:8px" aria-live="polite"></p>
+        <p class="mt-2 small" id="pStatus" aria-live="polite"></p>
       </div>
-      <div id="pLogBox"></div>
+      <div id="pLogBox" class="cards"></div>
       <div class="ptabs"><div class="ptabs-in" role="tablist">${TABS2.map(([id, l]) => `<button type="button" role="tab" data-tab="${id}" aria-selected="${pasTab === id}">${l}</button>`).join("")}</div></div>
       <div class="p2grid" id="pGrid"><div id="pPanel"></div><aside class="p2side" id="pRekap" aria-label="Rekap"></aside></div>`;
     drawTimer(el);
@@ -1119,12 +1119,12 @@
     const idn = p.identitas || {};
     const kartu = pasTab !== "pasien" ? "" : `<div class="card pkartu">
       <div class="pkartu-g"><div><span class="label">Nama</span><b>${esc(idn.nama)}</b></div><div><span class="label">Umur</span><b>${esc(idn.umur)} tahun</b></div><div><span class="label">Jenis kelamin</span><b>${idn.jk === "P" ? "Perempuan" : "Laki-laki"}</b></div>${idn.pekerjaan ? `<div><span class="label">Pekerjaan</span><b>${esc(idn.pekerjaan)}</b></div>` : ""}</div>
-      <p class="small" style="margin-top:12px"><span class="muted">Keluhan utama:</span> ${esc(p.keluhan)}</p>
-      ${p.rps ? `<p class="small" style="margin-top:4px"><span class="muted">RPS singkat:</span> ${esc(p.rps)}</p>` : ""}
+      <p class="mt-3 small"><span class="muted">Keluhan utama:</span> ${esc(p.keluhan)}</p>
+      ${p.rps ? `<p class="mt-1 small"><span class="muted">RPS singkat:</span> ${esc(p.rps)}</p>` : ""}
       <blockquote class="pquote">“${esc(p.pembuka)}”</blockquote></div>`;
     const cfg = CARI_TAB[pasTab];
     if (cfg) {
-      host.innerHTML = `${kartu}<div class="card"${kartu ? ' style="margin-top:12px"' : ""}>
+      host.innerHTML = `${kartu}<div class="mt-3 card"${kartu ? '' : ""}>
         <input type="search" class="pcari-besar" id="pCari" placeholder="${esc(cfg.ph)}" aria-label="${esc(cfg.ph)}" aria-describedby="pCariBantu" aria-controls="pHasilCari" value="${esc(pasCari[pasTab] || "")}" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go">
         <p class="tiny muted pcari-bantu" id="pCariBantu">Daftar sengaja disembunyikan. Seperti ujian lisan, sebutkan sendiri apa yang ingin Anda ${cfg.kerja}.</p>
         <div id="pHasilCari" class="pres-l"></div><div id="pPilihObat"></div></div>`;
@@ -1202,7 +1202,7 @@
       <b>${esc(x.nama)}</b>
       ${rute.length > 1 ? `<div class="ppilih-l">Rute</div><div class="pchips">${rute.map((r) => `<button type="button" class="pchip" data-rute="${esc(r)}" aria-pressed="${pasPilih.rute === r}">${esc(r)}</button>`).join("")}</div>` : rute.length ? `<div class="tiny muted">Rute: ${esc(rute[0])}</div>` : ""}
       ${ds.length ? `<div class="ppilih-l">Dosis</div><div class="pchips">${ds.map((d) => `<button type="button" class="pchip" data-dosis="${esc(d)}" aria-pressed="${pasPilih.dosis === d}">${esc(d)}</button>`).join("")}</div>` : ""}
-      <div class="row" style="gap:6px"><button type="button" class="btn btn-primary btn-sm" id="pBeri"${siap ? "" : " disabled"}>${x.tab === "obat" ? "Berikan" : "Lakukan"}</button><button type="button" class="btn btn-ghost btn-sm" id="pBatal">Batal</button></div></div>`;
+      <div class="g-1h row"><button type="button" class="btn btn-primary btn-sm" id="pBeri"${siap ? "" : " disabled"}>${x.tab === "obat" ? "Berikan" : "Lakukan"}</button><button type="button" class="btn btn-ghost btn-sm" id="pBatal">Batal</button></div></div>`;
     $$("[data-rute]", host).forEach((b) => b.addEventListener("click", () => { pasPilih.rute = b.dataset.rute; drawPilihObat(el, host); }));
     $$("[data-dosis]", host).forEach((b) => b.addEventListener("click", () => { pasPilih.dosis = b.dataset.dosis; drawPilihObat(el, host); }));
     $("#pBeri", host).addEventListener("click", () => { const { id, rute: r, dosis } = pasPilih; lakukan2(el, "tindakan", id, { rute: r, dosis }); drawCari(el); });
@@ -1246,9 +1246,9 @@
   function drawDdKu(el) {
     const box = $("#pDdKu", el);
     if (!box) return;
-    box.innerHTML = `<div class="label" style="margin-bottom:8px">Differential Anda (${pas.dd.length})</div>${pas.dd.length
-      ? `<div class="pchips" style="margin-bottom:12px">${pas.dd.map((id) => `<button type="button" class="pchip" data-ddku="${esc(id)}" aria-pressed="true" aria-label="Hapus ${esc(namaKat("dd", id))}">${esc(namaKat("dd", id))} ×</button>`).join("")}</div>`
-      : '<p class="small muted" style="margin-bottom:12px">Belum ada. Pilih semua diagnosis yang mungkin dari daftar di bawah.</p>'}`;
+    box.innerHTML = `<div class="label judul">Differential Anda (${pas.dd.length})</div>${pas.dd.length
+      ? `<div class="mb-3 pchips">${pas.dd.map((id) => `<button type="button" class="pchip" data-ddku="${esc(id)}" aria-pressed="true" aria-label="Hapus ${esc(namaKat("dd", id))}">${esc(namaKat("dd", id))} ×</button>`).join("")}</div>`
+      : '<p class="mb-3 small muted">Belum ada. Pilih semua diagnosis yang mungkin dari daftar di bawah.</p>'}`;
     $$("[data-ddku]", box).forEach((b) => b.addEventListener("click", () => lakukan2(el, "dd", b.dataset.ddku)));
   }
   function drawDisposisi(el, host) {
@@ -1262,7 +1262,7 @@
         : '<div class="soft small">Differential masih kosong. Pilih dulu semua diagnosis yang mungkin di tab Differential. <button type="button" class="btn btn-soft btn-sm" id="pKeDd" style="margin-left:6px">Buka Differential</button></div>', !!pas.final, "Diagnosis final", "(pilih dari differential)")}
       ${klas}
       ${wajib(`<div class="pchips">${KAT.disposisi.map((x) => `<button type="button" class="pchip" data-disp="${esc(x.id)}" aria-pressed="${pas.disposisi === x.id}">${esc(x.nama)}</button>`).join("")}</div>`, !!pas.disposisi, "Disposisi")}
-      <div class="row" style="margin-top:18px;gap:10px"><button type="button" class="btn btn-primary btn-sm" id="pSelesai2">Selesai dan lihat debrief</button><span class="tiny muted">${kurang.length ? `Belum diisi: ${esc(kurang.join(", "))}.` : "Semua isian wajib lengkap."} Konsul dipilih di tab Konsul.</span></div></div>`;
+      <div class="mt-4 g-2 row"><button type="button" class="btn btn-primary btn-sm" id="pSelesai2">Selesai dan lihat debrief</button><span class="tiny muted">${kurang.length ? `Belum diisi: ${esc(kurang.join(", "))}.` : "Semua isian wajib lengkap."} Konsul dipilih di tab Konsul.</span></div></div>`;
     $$("[data-final]", host).forEach((b) => b.addEventListener("click", () => lakukan2(el, "final", b.dataset.final)));
     $$("[data-klas]", host).forEach((b) => b.addEventListener("click", () => lakukan2(el, "klas", "", { i: Number(b.dataset.klas), teks: b.dataset.teks })));
     $$("[data-disp]", host).forEach((b) => b.addEventListener("click", () => lakukan2(el, "disposisi", b.dataset.disp)));
@@ -1316,7 +1316,7 @@
     box.innerHTML = `<div class="card prekap"><div class="label">Rekap</div>${ada.length ? ada.map(([k, nama]) => {
       const buka = pasRekapBuka.has(k) ? pasRekapBuka.get(k) : lebar || k === pasTab;
       return `<details class="pkat rkg" data-rk="${k}"${buka ? " open" : ""}><summary><span>${nama}</span><span class="pkat-n">${g[k].length}</span></summary><ol class="rkl">${g[k].map(entri).join("")}</ol></details>`;
-    }).join("") : '<p class="small muted" style="margin-top:6px">Belum ada. Jawaban pasien, temuan, hasil pemeriksaan, dan respons terhadap tindakan muncul di sini.</p>'}</div>`;
+    }).join("") : '<p class="mt-1h small muted">Belum ada. Jawaban pasien, temuan, hasil pemeriksaan, dan respons terhadap tindakan muncul di sini.</p>'}</div>`;
     $$("details.rkg", box).forEach((d) => d.addEventListener("toggle", () => pasRekapBuka.set(d.dataset.rk, d.open)));
     pasangThumb(box);
     const baru = $(".rk.baru", box);
@@ -1345,7 +1345,7 @@
   function drawLog(el) {
     const box = $("#pLogBox", el);
     if (!box) return;
-    box.innerHTML = pasLog ? `<div class="card" style="margin-bottom:12px"><div class="label" style="margin-bottom:6px">Log kasus</div>${logHtml(logBaris(pas, pasData))}</div>` : "";
+    box.innerHTML = pasLog ? `<div class="mb-3 card"><div class="mb-1h label">Log kasus</div>${logHtml(logBaris(pas, pasData))}</div>` : "";
   }
   function selesaiPasien2() {
     const skor = KL.skorKatalog(pas, pasData, KAT);
@@ -1384,10 +1384,10 @@
     const CHIP_PERBAIKI = { berbahaya: ["Berbahaya", "chip-red"], kritis: ["Kritis", "chip-amber"], dd: ["Differential", "chip-amber"], kategori: ["Kategori", ""] };
     const pen = [sk.finalOk ? "" : `diagnosis final −${KL.PENALTI_PASIEN.diagnosis}`, sk.disposisiOk ? "" : `disposisi −${KL.PENALTI_PASIEN.disposisi}`, sk.penaltiLepas ? `aksi tidak perlu/berbahaya di luar kategori −${angka(sk.penaltiLepas)}` : ""].filter(Boolean);
     el.insertAdjacentHTML("beforeend", `
-      <div class="row" style="margin-bottom:10px"><a class="btn btn-ghost btn-sm" href="#/pasien">${ICON.left}<span>Pasien</span></a></div>
+      <div class="row backbar"><a class="btn btn-ghost btn-sm" href="#/pasien">${ICON.left}<span>Pasien</span></a></div>
       <div class="dgrid"><div class="dcol">
       <div class="card dtop">
-        <div class="row" style="gap:6px;margin-bottom:8px"><span class="chip">${esc(kasus.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span><span class="tiny muted ai-label">Kasus simulasi AI</span></div>
+        <div class="g-1h mb-2 row"><span class="chip">${esc(kasus.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span><span class="tiny muted ai-label">Kasus simulasi AI</span></div>
         <h2>${esc(kasus.judul)}</h2>
         <div class="dskor"><b class="num pita-${pita(sk.persen)}">${angka(sk.persen)}%</b><span class="small muted">Skor keseluruhan</span></div>
         <dl class="dsum">
@@ -1396,19 +1396,19 @@
           <div><dt>Disposisi</dt><dd>${nilaiChip(sk.disposisiOk, !sk.disposisi)} <span class="small">${esc(sk.disposisi ? namaKat("disposisi", sk.disposisi) : "(kosong)")}${sk.disposisiOk ? "" : ` <span class="muted">· kunci: ${esc(namaKat("disposisi", sk.disposisiBenar))}</span>`}</span>${sk.disposisiAlasan ? `<p class="tiny muted">${esc(sk.disposisiAlasan)}</p>` : ""}</dd></div>
           <div><dt>Waktu total</dt><dd><span class="num small">${detik !== null ? fmtWaktu(detik) : e.jam !== undefined ? `${KL.fmtJam(e.jam)} (jam simulasi)` : "–"}</span>${tgt && detik !== null ? ` <span class="tiny ${detik <= tgt ? "muted" : "pita-r"}">target ${fmtWaktu(tgt)}${detik <= tgt ? "" : ", terlampaui"}</span>` : ""}</dd></div>
         </dl>
-        ${pen.length ? `<p class="tiny muted" style="margin-top:8px">Rata-rata kategori dikurangi: ${esc(pen.join("; "))}.</p>` : ""}
+        ${pen.length ? `<p class="mt-2 tiny muted">Rata-rata kategori dikurangi: ${esc(pen.join("; "))}.</p>` : ""}
       </div>
       <div class="card">
         <div class="label">Sudah baik</div>
-        <p class="small" style="margin-top:6px">${rk.baik.length ? rk.baik.map((k) => esc(KL.NAMA_KATEGORI[k])).join(", ") : '<span class="muted">Belum ada kategori dengan skor 80% atau lebih.</span>'}</p>
-        <div class="label" style="margin-top:14px">Perlu diperbaiki</div>
-        ${rk.perbaiki.length ? `<ol class="dfix">${rk.perbaiki.map((x) => { const [l, c] = CHIP_PERBAIKI[x.jenis] || ["", ""]; return `<li><span class="chip ${c}">${l}</span><span class="small">${esc(x.teks)}</span></li>`; }).join("")}</ol>` : '<p class="small muted" style="margin-top:6px">Tidak ada yang mendesak.</p>'}
+        <p class="mt-1h small">${rk.baik.length ? rk.baik.map((k) => esc(KL.NAMA_KATEGORI[k])).join(", ") : '<span class="muted">Belum ada kategori dengan skor 80% atau lebih.</span>'}</p>
+        <div class="mt-3 label">Perlu diperbaiki</div>
+        ${rk.perbaiki.length ? `<ol class="dfix">${rk.perbaiki.map((x) => { const [l, c] = CHIP_PERBAIKI[x.jenis] || ["", ""]; return `<li><span class="chip ${c}">${l}</span><span class="small">${esc(x.teks)}</span></li>`; }).join("")}</ol>` : '<p class="mt-1h small muted">Tidak ada yang mendesak.</p>'}
       </div>
       </div><div class="dcol">
-      <div class="card dkat-card"><div class="label" style="margin-bottom:4px">Per kategori</div>
+      <div class="card dkat-card"><div class="mb-1 label">Per kategori</div>
         <ul class="dkat">${ks.map((k) => { const c = sk.kategori[k]; return `<li><a href="#/pasien-hasil/${esc(e.id)}/${k}"><span class="grow">${esc(KL.NAMA_KATEGORI[k])}</span><b class="num pita-${pita(c.persen)}">${c.persen === null ? "–" : angka(c.persen) + "%"}</b><span class="dchev" aria-hidden="true">${ICON.right}</span></a></li>`; }).join("")}</ul></div>
-      <div class="card"><details><summary class="label">Log kasus</summary><div style="margin-top:8px">${logHtml(logBaris(ses, p))}</div></details></div>
-      ${(p.catatan || []).length ? `<div class="card"><div class="label" style="margin-bottom:8px">Catatan slide</div>${p.catatan.map((t) => renderCatatan({ catatan: t })).join("")}</div>` : ""}
+      <div class="card"><details><summary class="label">Log kasus</summary><div class="mt-2">${logHtml(logBaris(ses, p))}</div></details></div>
+      ${(p.catatan || []).length ? `<div class="card"><div class="label judul">Catatan slide</div>${p.catatan.map((t) => renderCatatan({ catatan: t })).join("")}</div>` : ""}
       </div></div>
       <div class="dakhir">
         <button type="button" class="btn btn-soft" id="dUlang">Ulangi kasus</button>
@@ -1439,7 +1439,7 @@
     const lepas = (x, bahaya) => `<li><span class="dik ${bahaya ? "no" : "netral"}" aria-hidden="true">${bahaya ? "!" : "–"}</span><div><b>${esc(x.nama)}</b>${x.sebagai === "final" ? ' <span class="tiny muted">dipilih sebagai diagnosis final</span>' : ""}${x.alasan ? `<p>${esc(x.alasan)}</p>` : ""}</div></li>`;
     const bagian = (judul, xs, fn) => (xs.length ? `<div class="dsec"><div class="label">${judul}</div><ul class="dli">${xs.map(fn).join("")}</ul></div>` : "");
     el.insertAdjacentHTML("beforeend", `
-      <div class="row" style="margin-bottom:10px"><a class="btn btn-ghost btn-sm" href="#/pasien-hasil/${esc(e.id)}">${ICON.left}<span>Kembali</span></a></div>
+      <div class="row backbar"><a class="btn btn-ghost btn-sm" href="#/pasien-hasil/${esc(e.id)}">${ICON.left}<span>Kembali</span></a></div>
       <div class="card">
         <div class="row" style="align-items:baseline"><h2 class="grow">${esc(KL.NAMA_KATEGORI[k])}</h2><b class="num dpersen pita-${pita(c.persen)}">${c.persen === null ? "–" : angka(c.persen) + "%"}</b></div>
         <div class="dhitung small">
@@ -1454,9 +1454,9 @@
         ${bagian("Tidak perlu", c.tidakPerlu, (x) => lepas(x, false))}
         ${bagian("Berbahaya", c.berbahaya, (x) => lepas(x, true))}
         </div>
-        ${c.persen === null ? '<p class="small muted" style="margin-top:10px">Kategori ini tidak punya item kunci; pengurangannya masuk langsung ke skor keseluruhan.</p>' : ""}
+        ${c.persen === null ? '<p class="mt-3 small muted">Kategori ini tidak punya item kunci; pengurangannya masuk langsung ke skor keseluruhan.</p>' : ""}
       </div>
-      <div class="row" style="margin-top:4px"><a class="btn btn-soft" href="#/pasien-hasil/${esc(e.id)}">${ICON.left}<span>Kembali</span></a></div>`);
+      <div class="row backbar bawah"><a class="btn btn-soft" href="#/pasien-hasil/${esc(e.id)}">${ICON.left}<span>Kembali</span></a></div>`);
   }
 
   // ----- Hafalan -----
@@ -1472,17 +1472,17 @@
     const nDue = q.filter((c) => S.srs[c.id]).length, nBaru = q.length - nDue;
     const filtered = KL.queue(CARDS, {}, now(), { ...hafOpt, tambahan: tambahanOn(), baruPerHari: 1e9 }).length;
     el.insertAdjacentHTML("beforeend", `
-      <div style="margin:6px 0 14px"><h1>Hafalan</h1><p class="muted" style="margin-top:4px">Kartu poin, plus kartu per komponen jawaban (label di depan, isi di belakang). Nilai: Lagi, Sulit, Bisa.</p></div>
+      <div class="page-head"><h1>Hafalan</h1><p class="mt-1 muted">Kartu poin, plus kartu per komponen jawaban (label di depan, isi di belakang). Nilai: Lagi, Sulit, Bisa.</p></div>
       <div class="card">
-        <div class="stats" style="margin-bottom:14px">
+        <div class="mb-3 stats">
           <div class="stat"><div class="v num">${nDue}</div><div class="small muted">jatuh tempo</div></div>
           <div class="stat"><div class="v num">${nBaru}</div><div class="small muted">kartu baru hari ini</div></div>
           <div class="stat"><div class="v num">${filtered}</div><div class="small muted">kartu sesuai filter</div></div>
         </div>
         <button type="button" class="btn btn-primary btn-lg btn-block" id="mulaiH" ${q.length ? "" : "disabled"}>${q.length ? `Mulai hafalan (${q.length} kartu)` : "Tidak ada kartu jatuh tempo"}</button>
-        <details style="margin-top:12px" ${hafOpt.caseId || hafOpt.stase || hafOpt.jenis || hafOpt.tipe ? "open" : ""}>
+        <details class="mt-3" ${hafOpt.caseId || hafOpt.stase || hafOpt.jenis || hafOpt.tipe ? "open" : ""}>
           <summary class="small" style="cursor:pointer;font-weight:600">Filter</summary>
-          <div class="stack" style="margin-top:12px">
+          <div class="mt-3 stack">
             <label class="small">Kasus<select id="hKasus"><option value="">Semua kasus</option>${CASES.map((c) => `<option value="${c.id}" ${c.id === hafOpt.caseId ? "selected" : ""}>${esc(c.judul)}</option>`).join("")}</select></label>
             <div class="filters" style="grid-template-columns:1fr 1fr">
               <label class="small">Stase<select id="hStase"><option value="">Semua stase</option>${staseList().map((s) => `<option ${s === hafOpt.stase ? "selected" : ""}>${esc(s)}</option>`).join("")}</select></label>
@@ -1508,28 +1508,28 @@
     }
     const card = hq[0];
     if (!card) {
-      el.insertAdjacentHTML("beforeend", `<div class="card" style="max-width:640px;margin:20px auto;text-align:center"><h2>${hDone ? "Selesai" : "Tidak ada kartu"}</h2><p class="muted small" style="margin-top:6px">${hDone ? `${hDone} kartu diulang di sesi ini.` : "Tidak ada kartu jatuh tempo untuk kasus ini."}</p><div class="row" style="justify-content:center;margin-top:14px"><a class="btn btn-primary" href="${esc(hafBalik)}">Kembali</a></div></div>`);
+      el.insertAdjacentHTML("beforeend", `<div class="card" style="max-width:640px;margin:20px auto;text-align:center"><h2>${hDone ? "Selesai" : "Tidak ada kartu"}</h2><p class="mt-1h muted small">${hDone ? `${hDone} kartu diulang di sesi ini.` : "Tidak ada kartu jatuh tempo untuk kasus ini."}</p><div class="mt-3 row" style="justify-content:center"><a class="btn btn-primary" href="${esc(hafBalik)}">Kembali</a></div></div>`);
       return;
     }
     const kasus = BYID.get(card.caseId), b = kasus && kasus.bagian.find((x) => x.id === card.bagianId);
     const komp = card.tipe === "komponen" && b ? b.komponen.find((x) => x.id === card.kompId) : null;
     const belakang = komp
-      ? `<div class="isi">${isiKomp(komp)}</div>${komp.catatan ? `<div style="margin-top:10px">${catatanKomp(komp)}</div>` : ""}`
-      : `<ul class="poin">${card.back.map((t) => `<li><span class="bullet"></span><span>${esc(t)}</span></li>`).join("")}</ul>${b && b.catatan ? `<div style="margin-top:10px">${renderCatatan(b)}</div>` : ""}`;
+      ? `<div class="isi">${isiKomp(komp)}</div>${komp.catatan ? `<div class="mt-3">${catatanKomp(komp)}</div>` : ""}`
+      : `<ul class="poin">${card.back.map((t) => `<li><span class="bullet"></span><span>${esc(t)}</span></li>`).join("")}</ul>${b && b.catatan ? `<div class="mt-3">${renderCatatan(b)}</div>` : ""}`;
     el.insertAdjacentHTML("beforeend", `
       <div style="max-width:680px;margin:0 auto">
-        <div class="row" style="margin-bottom:10px"><a class="btn btn-ghost btn-sm" href="${esc(hafBalik)}">${ICON.left}<span>Kembali</span></a><span class="grow"></span><span class="tiny muted num">${hq.length} tersisa · ${hDone} selesai</span></div>
+        <div class="row backbar"><a class="btn btn-ghost btn-sm" href="${esc(hafBalik)}">${ICON.left}<span>Kembali</span></a><span class="grow"></span><span class="tiny muted num">${hq.length} tersisa · ${hDone} selesai</span></div>
         <div class="card">
-          <div class="row" style="margin-bottom:8px"><span class="chip">${esc(card.stase)}</span>${b ? `<span class="chip">${esc(JENIS[b.jenis] || b.jenis)}</span>` : ""}${card.jenis ? `<span class="chip chip-blue">${JENIS_POIN[card.jenis] || card.jenis}</span>` : ""}${komp ? '<span class="chip chip-blue">Komponen</span>' : ""}${b ? badgeTambahan(b) : ""}</div>
-          ${kasus ? `<details><summary class="small muted" style="cursor:pointer">${esc(kasus.judul)}</summary><p class="small" style="margin-top:6px">${esc(kasus.vignette)}</p></details>` : ""}
-          ${komp && dupJenis(kasus, b) ? `<p class="small muted" style="margin-top:12px">${esc(b.tanya)}</p>` : ""}
-          <p class="fc-front" style="margin-top:12px">${esc(card.front)}</p>
-          <div id="back" style="margin-top:14px">${hShow ? `<div class="reveal in">${belakang}</div>` : ""}</div>
+          <div class="mb-2 row"><span class="chip">${esc(card.stase)}</span>${b ? `<span class="chip">${esc(JENIS[b.jenis] || b.jenis)}</span>` : ""}${card.jenis ? `<span class="chip chip-blue">${JENIS_POIN[card.jenis] || card.jenis}</span>` : ""}${komp ? '<span class="chip chip-blue">Komponen</span>' : ""}${b ? badgeTambahan(b) : ""}</div>
+          ${kasus ? `<details><summary class="small muted" style="cursor:pointer">${esc(kasus.judul)}</summary><p class="mt-1h small">${esc(kasus.vignette)}</p></details>` : ""}
+          ${komp && dupJenis(kasus, b) ? `<p class="mt-3 small muted">${esc(b.tanya)}</p>` : ""}
+          <p class="mt-3 fc-front">${esc(card.front)}</p>
+          <div class="mt-3" id="back">${hShow ? `<div class="reveal in">${belakang}</div>` : ""}</div>
         </div>
         <div class="card">
           ${hShow ? `<div class="fc-grade"><button type="button" class="btn btn-red" data-g="lagi">Lagi<small>10 menit</small></button><button type="button" class="btn btn-soft" data-g="sulit">Sulit<small>${ivlLabel(card, "sulit")}</small></button><button type="button" class="btn btn-green" data-g="bisa">Bisa<small>${ivlLabel(card, "bisa")}</small></button></div>`
             : `<button type="button" class="btn btn-primary btn-block" style="min-height:52px" id="tampil">Tampilkan jawaban</button>`}
-          <p class="tiny muted" style="margin-top:8px;text-align:center">Keyboard: <kbd>Spasi</kbd> buka · <kbd>1</kbd> Lagi · <kbd>2</kbd> Sulit · <kbd>3</kbd> Bisa</p>
+          <p class="mt-2 tiny muted" style="text-align:center">Keyboard: <kbd>Spasi</kbd> buka · <kbd>1</kbd> Lagi · <kbd>2</kbd> Sulit · <kbd>3</kbd> Bisa</p>
         </div>
       </div>`);
     const tampil = () => { hShow = true; render(); };
@@ -1587,14 +1587,14 @@
   const modalHead = (title, sub) => `<div class="modal-h"><div><h2>${esc(title)}</h2>${sub ? `<p class="small muted" style="margin-top:2px">${esc(sub)}</p>` : ""}</div><button type="button" class="btn btn-ghost btn-icon btn-sm" data-close aria-label="Tutup">${ICON.x}</button></div>`;
   function infoBox(title, html, ok) {
     return new Promise((res) => {
-      const m = openModal(`${modalHead(title)}${html}<div class="row" style="justify-content:flex-end;margin-top:16px"><button type="button" class="btn btn-primary" id="okBtn">${esc(ok)}</button></div>`, { onClose: () => res(true) });
+      const m = openModal(`${modalHead(title)}${html}<div class="mt-4 row" style="justify-content:flex-end"><button type="button" class="btn btn-primary" id="okBtn">${esc(ok)}</button></div>`, { onClose: () => res(true) });
       $("#okBtn", m.el).addEventListener("click", () => m.close());
     });
   }
   function confirmBox(title, body, ok, danger, batal = "Batal") {
     return new Promise((res) => {
       let v = false;
-      const m = openModal(`${modalHead(title)}<p class="small">${esc(body)}</p><div class="row" style="justify-content:flex-end;margin-top:16px"><button type="button" class="btn btn-soft" data-close>${esc(batal)}</button><button type="button" class="btn ${danger ? "btn-red" : "btn-primary"}" id="okBtn">${esc(ok)}</button></div>`, { onClose: () => res(v) });
+      const m = openModal(`${modalHead(title)}<p class="small">${esc(body)}</p><div class="mt-4 row" style="justify-content:flex-end"><button type="button" class="btn btn-soft" data-close>${esc(batal)}</button><button type="button" class="btn ${danger ? "btn-red" : "btn-primary"}" id="okBtn">${esc(ok)}</button></div>`, { onClose: () => res(v) });
       $("#okBtn", m.el).addEventListener("click", () => { v = true; m.close(); });
     });
   }
@@ -1614,7 +1614,7 @@
     $("#setTamb", el).addEventListener("change", (e) => { S.set.tambahan = e.target.checked; S.setT = now(); save(); render(); });
     $("#setBaru", el).addEventListener("change", (e) => { const v = Math.max(0, Math.min(500, Math.round(Number(e.target.value) || 0))); e.target.value = v; S.set.baruPerHari = v; S.setT = now(); save(); render(); });
     $("#reset1", el).addEventListener("click", () => {
-      $("#resetBox", el).innerHTML = `<div class="err"><p><b>Hapus semua progres?</b> Kasus dipelajari, kartu hafalan, dan riwayat ujian di perangkat ini dihapus. Perangkat lain yang tersinkron juga ikut tereset.</p><div class="row" style="margin-top:10px"><button type="button" class="btn btn-soft btn-sm" id="reset0">Batal</button><button type="button" class="btn btn-red btn-sm" id="reset2">Ya, hapus semua progres</button></div></div>`;
+      $("#resetBox", el).innerHTML = `<div class="err"><p><b>Hapus semua progres?</b> Kasus dipelajari, kartu hafalan, dan riwayat ujian di perangkat ini dihapus. Perangkat lain yang tersinkron juga ikut tereset.</p><div class="mt-3 row"><button type="button" class="btn btn-soft btn-sm" id="reset0">Batal</button><button type="button" class="btn btn-red btn-sm" id="reset2">Ya, hapus semua progres</button></div></div>`;
       $("#reset0", el).addEventListener("click", () => { m.close(); });
       $("#reset2", el).addEventListener("click", () => {
         const set = S.set, setT = S.setT;
@@ -1680,10 +1680,10 @@
   }
   function openPindah() {
     const m = openModal(`${modalHead("Pindah Device", "Pindahkan progres ke perangkat lain tanpa login akun")}
-      <div class="soft" style="margin-bottom:12px">
-        <div class="label" style="margin-bottom:4px">1. Buat kode dari perangkat ini</div>
-        <p class="tiny muted" style="margin-bottom:10px">Scan QR dengan kamera HP, atau ketik kodenya di perangkat lain.</p>
-        <div class="row" style="align-items:flex-start;gap:14px">
+      <div class="mb-3 soft">
+        <div class="mb-1 label">1. Buat kode dari perangkat ini</div>
+        <p class="mb-3 tiny muted">Scan QR dengan kamera HP, atau ketik kodenya di perangkat lain.</p>
+        <div class="g-3 row" style="align-items:flex-start">
           <div id="qrBox">Membuat kode…</div>
           <div class="grow stack" style="min-width:180px">
             <div><div class="code" id="shortCode">…</div><p class="tiny muted" id="shortInfo"></p></div>
@@ -1692,12 +1692,12 @@
           </div>
         </div>
       </div>
-      <div class="warn" style="margin-bottom:12px">${ICON.warn}<div>Kode berisi progres <b>saat dibuat</b> dan berlaku 7 hari. Di perangkat tujuan, progres <b>digabung</b> (yang terbaru menang), tidak ditimpa.</div></div>
+      <div class="mb-3 warn">${ICON.warn}<div>Kode berisi progres <b>saat dibuat</b> dan berlaku 7 hari. Di perangkat tujuan, progres <b>digabung</b> (yang terbaru menang), tidak ditimpa.</div></div>
       <div class="soft">
         <label class="label" for="impIn">2. Punya kode atau link?</label>
         <p class="tiny muted" style="margin:4px 0 8px">Ketik kode 8 karakter (misalnya K7P2-QX9M) atau tempel link Pindah Device.</p>
         <div class="row" style="flex-wrap:nowrap"><input type="text" id="impIn" class="mono" placeholder="Kode atau link…" autocomplete="off" autocapitalize="characters" spellcheck="false" /><button type="button" class="btn btn-green" id="impBtn">Gabungkan</button></div>
-        <p class="tiny" id="impMsg" style="margin-top:6px"></p>
+        <p class="mt-1h tiny" id="impMsg"></p>
       </div>`);
     const el = m.el;
     let link = "";
@@ -1847,15 +1847,15 @@
   function openPsync() {
     const m = openModal(`${modalHead("Sync Pribadi")}
       <div class="soft">
-        <div class="row" style="margin-bottom:6px"><span class="label grow">Sync pribadi (opsional)</span><span class="tiny" id="psyncStatus" style="font-weight:600">${esc(psyncStatus.text)}</span></div>
+        <div class="mb-1h row"><span class="label grow">Sync pribadi (opsional)</span><span class="tiny" id="psyncStatus" style="font-weight:600">${esc(psyncStatus.text)}</span></div>
         <div id="psOff" ${psyncCfg ? "hidden" : ""}>
-          <p class="tiny muted" style="margin-bottom:10px">Khusus pemilik Worker. Setelah aktif, progres tersinkron otomatis antar perangkat (path ${PSYNC_PATH}).</p>
+          <p class="mb-3 tiny muted">Khusus pemilik Worker. Setelah aktif, progres tersinkron otomatis antar perangkat (path ${PSYNC_PATH}).</p>
           <div class="stack"><input type="text" id="psUrl" class="mono" value="${esc(PSYNC_DEFAULT)}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Alamat Worker" />
           <input type="password" id="psTok" class="mono" placeholder="Token" autocomplete="off" spellcheck="false" aria-label="Token" />
           <button type="button" class="btn btn-green btn-block" id="psOn">Aktifkan</button></div>
         </div>
         <div id="psOnBox" ${psyncCfg ? "" : "hidden"}>
-          <p class="tiny muted" style="margin-bottom:10px">Sinkron saat aplikasi dibuka, sekitar 20 detik setelah ada perubahan, dan saat tab disembunyikan. Ditunda selama ujian berjalan. Agar kuota Cloudflare aman, penulisan dibatasi di bawah 100 per hari untuk semua perangkat; makin banyak penulisan hari itu, makin panjang jedanya.</p>
+          <p class="mb-3 tiny muted">Sinkron saat aplikasi dibuka, sekitar 20 detik setelah ada perubahan, dan saat tab disembunyikan. Ditunda selama ujian berjalan. Agar kuota Cloudflare aman, penulisan dibatasi di bawah 100 per hari untuk semua perangkat; makin banyak penulisan hari itu, makin panjang jedanya.</p>
           <div class="row"><button type="button" class="btn btn-soft btn-sm" id="psNow">Sinkronkan sekarang</button><button type="button" class="btn btn-ghost btn-sm" id="psOffBtn" style="color:rgb(var(--r-600))">Matikan di perangkat ini</button></div>
         </div>
       </div>`);

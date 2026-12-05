@@ -405,7 +405,7 @@
   "gh-diet-gizi": {
    "kunci": true,
    "segmen": [
-    "edukasi/c3"
+    "edukasi/c2"
    ],
    "detail": "Cukupi makan tinggi kalori-protein dan latih gerak lengan agar tidak kaku",
    "tingkat": "rekomendasi"
@@ -413,7 +413,7 @@
   "gh-latih-gerak": {
    "kunci": true,
    "segmen": [
-    "edukasi/c3"
+    "edukasi/c2"
    ],
    "tingkat": "rekomendasi"
   },

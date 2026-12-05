@@ -105,10 +105,12 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Usia kehamilan dan ANC",
-     "isi": `- Kontrol ke bidan/puskesmas? berapa kali? hasil pemeriksaan, USG?`,
+     "label": "Usia kehamilan, ANC, dan berat badan",
+     "isi": `- Kontrol ke bidan/puskesmas? berapa kali? hasil pemeriksaan, USG?
+- Kenaikan berat badan`,
      "poin": [
-      "p1"
+      "p1",
+      "p4"
      ],
      "temuan": "- HPHT lupa, kira-kira hamil 7–8 bulan"
     },
@@ -118,14 +120,6 @@
      "isi": `- Rutin tablet besi (obat merah)? asam folat (obat kuning)?`,
      "poin": [
       "p2"
-     ]
-    },
-    {
-     "id": "c3",
-     "label": "Kenaikan berat badan",
-     "isi": `- Kenaikan berat badan`,
-     "poin": [
-      "p4"
      ]
     },
     {
@@ -388,30 +382,19 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Darah perifer lengkap",
-     "isi": ``,
+     "label": "Pemeriksaan darah",
+     "isi": `- Profil besi: ferritin < 15 ng/mL → terapi (buku pink); bila normal periksa SI dan TIBC. ADB: SI dan ferritin turun, TIBC naik
+- Gula darah sewaktu
+- PT/APTT, SGOT/SGPT`,
      "poin": [
-      "p1"
-     ],
-     "temuan": "- DPL: Hb 6,8; Ht 20%; leukosit 8.600; trombosit 150.000"
-    },
-    {
-     "id": "c2",
-     "label": "Apusan darah tepi",
-     "isi": ``,
-     "poin": [
-      "p2"
-     ],
-     "temuan": "- Apusan darah tepi: anemia mikrositik hipokrom"
-    },
-    {
-     "id": "c3",
-     "label": "Profil besi",
-     "isi": `- Profil besi: ferritin < 15 ng/mL → terapi (buku pink); bila normal periksa SI dan TIBC. ADB: SI dan ferritin turun, TIBC naik`,
-     "poin": [
+      "p1",
+      "p2",
       "p3",
-      "p4"
-     ]
+      "p4",
+      "p6",
+      "p7"
+     ],
+     "temuan": "- DPL: Hb 6,8; Ht 20%; leukosit 8.600; trombosit 150.000\n- Apusan darah tepi: anemia mikrositik hipokrom"
     },
     {
      "id": "c4",
@@ -419,22 +402,6 @@
      "isi": `- Urin 24 jam/urinalisis: proteinuria? dipstick negatif (positif bila +1, +2)`,
      "poin": [
       "p5"
-     ]
-    },
-    {
-     "id": "c5",
-     "label": "Gula darah",
-     "isi": `- Gula darah sewaktu`,
-     "poin": [
-      "p6"
-     ]
-    },
-    {
-     "id": "c6",
-     "label": "Hemostasis dan fungsi hati",
-     "isi": `- PT/APTT, SGOT/SGPT`,
-     "poin": [
-      "p7"
      ]
     },
     {
@@ -788,18 +755,12 @@
      ]
     },
     {
-     "id": "c3",
-     "label": "Kelas ibu hamil",
-     "isi": `- Ikut kelas ibu hamil`,
-     "poin": [
-      "p5"
-     ]
-    },
-    {
      "id": "c4",
-     "label": "Kontrasepsi dan rencana kehamilan",
-     "isi": `- Kontrasepsi pascasalin dan perencanaan kehamilan berikutnya`,
+     "label": "Pendampingan dan rencana kehamilan berikutnya",
+     "isi": `- Ikut kelas ibu hamil
+- Kontrasepsi pascasalin dan perencanaan kehamilan berikutnya`,
      "poin": [
+      "p5",
       "p6"
      ]
     }

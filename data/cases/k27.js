@@ -367,18 +367,14 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Laboratorium dasar",
-     "isi": `- DPL (leukositosis, LED naik), GDS, elektrolit`,
+     "label": "Pemeriksaan darah",
+     "isi": `- DPL (leukositosis, LED naik), GDS, elektrolit
+- Rapid test HIV, CD4
+- Serologi anti-toxo: IgG negatif menyingkirkan diagnosis`,
      "poin": [
-      "p1"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Serologi virus dan CD4",
-     "isi": `- Rapid test HIV, CD4`,
-     "poin": [
-      "p2"
+      "p1",
+      "p2",
+      "p6"
      ]
     },
     {
@@ -403,14 +399,6 @@
      "isi": `- CT/MRI kepala: lesi ring enhancement dengan edema vasogenik → toksoplasma`,
      "poin": [
       "p5"
-     ]
-    },
-    {
-     "id": "c6",
-     "label": "Serologi lanjutan",
-     "isi": `- Serologi anti-toxo: IgG negatif menyingkirkan diagnosis`,
-     "poin": [
-      "p6"
      ]
     }
    ]

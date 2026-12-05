@@ -4,6 +4,7 @@
 //        #<bagianId>               section
 //        Label | 0-3+7 | p1,p2 | 9  lines of `isi` (0-based, inclusive; + joins ranges), related point ids,
 //                                  and optionally the lines that are patient findings for this segment (temuan)
+//        a 5th column keeps an explicit component id (ids never shift after a merge; progress is keyed on them)
 //        >> 10-12                  patient findings that belong to no single segment (temuanBagian)
 //        ! kalimat                 part of the section `catatan` that belongs to the component above
 import fs from "node:fs";
@@ -43,8 +44,8 @@ export function susunKomponen(bagian, spec) {
       const t = potong(b, baris.slice(2).trim());
       b.temuanBagian = b.temuanBagian ? b.temuanBagian + "\n" + t : t;
     } else {
-      const [label, rentang, poin = "", temuan = ""] = baris.split("|").map((s) => s.trim());
-      const k = { id: "c" + (b.komponen.length + 1), label, isi: potong(b, rentang), poin: poin.split(",").map((s) => s.trim()).filter(Boolean) };
+      const [label, rentang, poin = "", temuan = "", id = ""] = baris.split("|").map((s) => s.trim());
+      const k = { id: id || "c" + (b.komponen.length + 1), label, isi: potong(b, rentang), poin: poin.split(",").map((s) => s.trim()).filter(Boolean) };
       if (temuan) k.temuan = potong(b, temuan);
       b.komponen.push(k);
     }

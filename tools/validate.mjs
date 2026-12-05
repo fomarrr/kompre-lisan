@@ -13,7 +13,7 @@ function ganda(ids) {
   return ids.filter((id, i) => ids.indexOf(id) !== i);
 }
 
-const { cekKomponen, punyaKomponen } = createRequire(import.meta.url)("../js/core.js");
+const { cekKomponen, punyaKomponen, darahTerpecah, namaTesDarah } = createRequire(import.meta.url)("../js/core.js");
 
 export function validateCases(cases, { root, files, namaTerlarang }) {
   const errors = [], warnings = [];
@@ -49,6 +49,8 @@ export function validateCases(cases, { root, files, namaTerlarang }) {
       if (punyaKomponen(b)) {
         const k = cekKomponen(b);
         k.errors.forEach(e);
+        if (namaTesDarah(b).length) e(`label membocorkan jenis tes darah, pakai "Pemeriksaan darah": ${namaTesDarah(b).join(" · ")}`);
+        if (darahTerpecah(b).length) e(`pemeriksaan darah terpecah, gabungkan jadi satu segmen: ${darahTerpecah(b).join(" · ")}`);
         for (const w of k.warnings) warnings.push(`${c.id}: ${b.id}: ${w}`);
       } else if (pakaiKomponen && String(b.isi || "").trim()) e("bagian berisi jawaban belum punya komponen");
       if (b.sumberHal !== undefined && !(Array.isArray(b.sumberHal) && b.sumberHal.length && b.sumberHal.every((h) => Number.isInteger(h) && h > 0))) e("sumberHal harus daftar nomor halaman");

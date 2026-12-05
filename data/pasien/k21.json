@@ -188,35 +188,35 @@
   "ttv-td": {
    "kunci": true,
    "segmen": [
-    "pf/c1"
+    "pf/c2"
    ],
    "tingkat": "rekomendasi"
   },
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
-    "pf/c1"
+    "pf/c2"
    ],
    "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
-    "pf/c1"
+    "pf/c2"
    ],
    "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
-    "pf/c1"
+    "pf/c2"
    ],
    "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
-    "pf/c1"
+    "pf/c2"
    ],
    "tingkat": "rekomendasi"
   },
@@ -224,7 +224,7 @@
    "temuan": "Gelisah, rewel. Nadi 130 x/menit, napas 32 x/menit, suhu 38,0 °C. BB 10,5 kg, PB 80 cm.",
    "kunci": true,
    "segmen": [
-    "pf/c1"
+    "pf/c2"
    ],
    "tingkat": "rekomendasi"
   },
@@ -232,7 +232,7 @@
    "temuan": "Gelisah, rewel. Nadi 130 x/menit, napas 32 x/menit, suhu 38,0 °C. BB 10,5 kg, PB 80 cm.",
    "kunci": true,
    "segmen": [
-    "pf/c1"
+    "pf/c2"
    ],
    "tingkat": "kritis",
    "alasan": "Berat badan menentukan jumlah cairan."
@@ -253,7 +253,7 @@
    "temuan": "Mukosa bibir dan lidah kering.",
    "kunci": true,
    "segmen": [
-    "pf/c3"
+    "pf/c2"
    ],
    "tingkat": "rekomendasi"
   },
@@ -326,7 +326,7 @@
    "hasil": "BJ 1,030; leukosit 0–1/LPB; nitrit negatif; keton +1",
    "kunci": true,
    "segmen": [
-    "pp/c2"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -334,7 +334,7 @@
    "hasil": "Cair, lendir negatif, darah negatif, leukosit 0–2/LPB, eritrosit negatif, telur cacing negatif, pH 5",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tingkat": "kritis",
    "alasan": "Feses rutin mencari penyebab infeksi."
@@ -343,7 +343,7 @@
    "hasil": "Na 134; K 3,6; Cl 100",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c1"
    ],
    "tersedia": false,
    "tingkat": "kritis",
@@ -488,7 +488,7 @@
   "rawat-imunisasi": {
    "kunci": true,
    "segmen": [
-    "edukasi/c3"
+    "edukasi/c4"
    ],
    "detail": "Kejar imunisasi yang tertinggal",
    "tingkat": "rekomendasi"

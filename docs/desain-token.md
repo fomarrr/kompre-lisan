@@ -43,6 +43,18 @@ Aturan pasangan: latar `-50`/`-100` dengan teks `-600`/`-700` dari skala yang sa
 | Segmen | wadah radius 10 px, segmen 8 px |
 | Target sentuh | ≥ 44 px di `@media (pointer: coarse)` |
 
+## Jarak
+
+| Token | Nilai | Dipakai |
+|---|---|---|
+| `--sp-0`, `--sp-1`, `--sp-1h` | 2 / 4 / 6 px | rapat **di dalam** satu kelompok: label ke nilai, deretan tag |
+| `--sp-2` | 8 px | jarak minimum antar kotak (daftar, segmen, chip yang bisa diketuk) |
+| `--sp-3`, `--sp-4`, `--sp-5` | 12 / 16 / 20 px | antar kartu/blok; padding callout |
+| `--sp-6`, `--sp-8`, `--sp-10` | 24 / 32 / 40 px | antar kolom dan bagian besar |
+| `--pad-card` | 18 px | padding kartu |
+
+Margin, gap, dan padding wadah harus memakai skala ini. Padding bagian dalam kontrol (tombol, chip, input, item daftar, segmen) tetap nilai optiknya karena terikat tinggi tetap. Di markup pakai kelas `mt-*`, `mb-*`, `g-*`, `.backbar`, `.page-head`, `.cards` (wadah daftar kartu), bukan inline style. Cek: `node tools/audit-layout.mjs` (lihat `docs/audit-layout.md`).
+
 ## Tipografi
 
 Font sistem (`system-ui, -apple-system, 'SF Pro Text', …`), `font-optical-sizing: auto`. Tracking mengikuti ukuran: makin besar makin rapat.

@@ -41,17 +41,11 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Penyakit dasar",
-     "isi": `- Elaborasi penyakit medis yang mendasari`,
+     "label": "Penyakit dasar dan asupan",
+     "isi": `- Elaborasi penyakit medis yang mendasari
+- Riwayat diet`,
      "poin": [
-      "p1"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Riwayat diet",
-     "isi": `- Riwayat diet`,
-     "poin": [
+      "p1",
       "p2"
      ]
     }
@@ -170,25 +164,13 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Indikasi laboratorium",
-     "isi": `- Laboratorium bila ada indikasi`,
+     "label": "Laboratorium menurut indikasi",
+     "isi": `- Laboratorium bila ada indikasi
+- Dehidrasi berat: elektrolit dan analisis gas darah
+- Penanda infeksi (bila ada, berikan antibiotik)`,
      "poin": [
-      "p1"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Dehidrasi berat",
-     "isi": `- Dehidrasi berat: elektrolit dan analisis gas darah`,
-     "poin": [
-      "p2"
-     ]
-    },
-    {
-     "id": "c3",
-     "label": "Infeksi",
-     "isi": `- Penanda infeksi (bila ada, berikan antibiotik)`,
-     "poin": [
+      "p1",
+      "p2",
       "p3"
      ]
     }

@@ -312,7 +312,7 @@
    "hasil": "HIV reaktif (3 metode); CD4 45 sel/µL",
    "kunci": true,
    "segmen": [
-    "pp/c2"
+    "pp/c1"
    ],
    "tingkat": "kritis",
    "alasan": "Tes HIV menemukan penyebab imunodefisiensi."
@@ -321,7 +321,7 @@
    "hasil": "HIV reaktif (3 metode); CD4 45 sel/µL",
    "kunci": true,
    "segmen": [
-    "pp/c2"
+    "pp/c1"
    ],
    "tingkat": "kritis",
    "alasan": "CD4 rendah mendukung infeksi oportunistik SSP."
@@ -368,7 +368,7 @@
    "hasil": "IgG positif tinggi",
    "kunci": true,
    "segmen": [
-    "pp/c6"
+    "pp/c1"
    ],
    "tingkat": "kritis",
    "alasan": "IgG toksoplasma positif mendukung ensefalitis toksoplasma."

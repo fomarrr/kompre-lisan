@@ -160,3 +160,21 @@ test("normState: keeps the chosen section kinds and the per-stase shuffle", () =
   assert.equal(s.set.simAcak, true);
   assert.equal(KL.normState({ v: 1 }).set.simJenis, null);
 });
+
+test("segmen yang isinya hanya mengulang label ditolak, kecuali punya temuan", () => {
+  const KL = createRequire(import.meta.url)("../js/core.js");
+  const b = (k) => ({ id: "anamnesis", jenis: "anamnesis", isi: [k.isi, k.temuan].filter(Boolean).join("\n"), poin: [], komponen: [{ id: "c1", poin: [], ...k }] });
+  assert.match(KL.cekKomponen(b({ label: "Pola makan dan aktivitas", isi: "- Pola makan dan aktivitas" })).errors.join(), /mengulang label/);
+  assert.deepEqual(KL.cekKomponen(b({ label: "Keadaan umum dan tanda vital", isi: "- KU, TTV", temuan: "- TD 120/80" })).errors, []);
+  assert.deepEqual(KL.cekKomponen(b({ label: "Derajat fungsional", isi: "- Derajat fungsional: 1" })).errors, []);
+});
+
+test("pemeriksaan darah satu segmen dengan label netral", () => {
+  const KL = createRequire(import.meta.url)("../js/core.js");
+  const k = (id, label, isi) => ({ id, label, isi, poin: [] });
+  const b = { id: "pp", jenis: "pp", isi: "- DPL\n- Kolesterol total", poin: [], komponen: [k("c1", "Hematologi", "- DPL"), k("c2", "Profil lipid", "- Kolesterol total")] };
+  assert.deepEqual(KL.darahTerpecah(b), ["Hematologi", "Profil lipid"]);
+  assert.deepEqual(KL.darahTerpecah({ ...b, komponen: [b.komponen[0]] }), []);
+  assert.deepEqual(KL.namaTesDarah(b), ["Hematologi", "Profil lipid"]);
+  assert.deepEqual(KL.namaTesDarah({ ...b, komponen: [k("c1", "Pemeriksaan darah", "- DPL")] }), []);
+});

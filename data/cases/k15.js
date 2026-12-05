@@ -370,7 +370,7 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Laboratorium darah",
+     "label": "Pemeriksaan darah",
      "isi": `- Lab: DPL, LED, PT/aPTT`,
      "poin": [
       "p1",

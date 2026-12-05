@@ -1,10 +1,10 @@
 @k25
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 #anamnesis
-Faktor risiko kontak dan lingkungan | 0 | p1,p2,p3,p5
-Riwayat batuk dan pengobatan | 1 | p4
-Riwayat keluarga | 2 | p1
-Alergi obat | 3 |
-Riwayat kehamilan, imunisasi, tumbuh kembang | 4 | p6
+Faktor risiko kontak dan lingkungan | 0 | p1,p2,p3,p5 |  | c1
+Riwayat dahulu dan obat | 1+3 | p4 |  | c2
+Riwayat keluarga | 2 | p1 |  | c3
+Riwayat kehamilan, imunisasi, tumbuh kembang | 4 | p6 |  | c5
 % ⚠ Baris RPK memuat jawaban keluarga "(ayah TB +, ibu dan kakak tidak diketahui)"; tetap kunci.
 #skoring
 Kontak dan uji tuberkulin | 0-2 | p3
@@ -17,12 +17,11 @@ Konjungtiva, KGB leher, paru |  | p3,p4,p5 | 1
 Plot kurva pertumbuhan | 2 | p2
 % Hasil PF pasien (KU, BB 6,5 kg, TB 70 cm, TTV, konjungtiva anemis, KGB leher, ronki) → temuan.
 #pp
-Hematologi dan status besi | 0 | p1
-Tes cepat molekuler |  | p2 | 1
-Uji tuberkulin |  | p2 | 2
-Foto toraks | 3 | p3
-Pemeriksaan dahak | 4 | p4,p5
-Alur diagnosis | 5 | p6
+Pemeriksaan darah | 0 | p1 |  | c1
+Tes cepat molekuler |  | p2 | 1 | c2
+Uji tuberkulin |  | p2 | 2 | c3
+Pemeriksaan toraks dan dahak | 3+4 | p3,p4,p5 |  | c5
+Alur diagnosis | 5 | p6 |  | c6
 % Hasil TCM (negatif) dan tuberkulin (> 10 mm) → temuan.
 #diagnosis
 Diagnosis utama | 0 | p1

@@ -1,4 +1,5 @@
 @k04
+% Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
 #anamnesis
 Karakteristik nyeri menelan | 1-3 | p1
 Keluhan penyerta dan riwayat maag | 4-5 | p2
@@ -31,15 +32,11 @@ Stadium klinis awal (1–2) | 13-14 | p11
 Stadium klinis lanjut (3–4) | 15-16 | p9,p10
 % ⚠ "Paru: normal di kasus" dan "nyeri tekan/lepas … (di kasus tidak)" memuat hasil pasien di dalam baris kunci; tidak bisa dipisah tanpa mengubah teks, jadi tetap kunci.
 #pp
-Darah perifer lengkap | 0 | p1
-Tes serologi utama | 1 | p2,p8
-Pemantauan imunologis | 2 | p3
-Fungsi organ dan skrining infeksi | 3 | p4,p5
-Radiologi dada | 4+23 | p11
-Skrining tambahan | 5 | p4
-Strategi tes tiga reagen | 8-10 | p6,p8
-Interpretasi hasil tes | 13-16 | p7
-Pemeriksaan dahak | 18-21 | p9,p10
+Pemeriksaan laboratorium | 0+1+2+3+5 | p1,p2,p3,p4,p5,p8 |  | c1
+Radiologi dada | 4+23 | p11 |  | c5
+Strategi tes tiga reagen | 8-10 | p6,p8 |  | c7
+Interpretasi hasil tes | 13-16 | p7 |  | c8
+Pemeriksaan dahak | 18-21 | p9,p10 |  | c9
 #diagnosis
 Masalah utama | 0 | p1
 ! Daftar masalah menyebut stadium 4, sedangkan slide terapi ARV menulis stadium klinis 3.

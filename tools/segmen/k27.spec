@@ -1,4 +1,5 @@
 @k27
+% Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
 #anamnesis
 Onset dan gejala neurologis | 0 | p1,p2,p3
 Gejala infeksi kronik | 1 | p4
@@ -20,13 +21,11 @@ Status psikiatri | 4 | p4
 Pemeriksaan neurologis |  | p5,p6,p7 | 5
 % Hasil PF pasien (GCS 8, suhu 39,5, kaku kuduk, Babinski +, hemiparesis kiri) → temuan; daftar status psikiatri tetap kunci.
 #pp
-Laboratorium dasar | 0 | p1
-Serologi virus dan CD4 | 1 | p2
-Skrining infeksi paru | 2 | p3
-Pungsi lumbal | 3 | p4
-Pencitraan kepala | 4 | p5
-Serologi lanjutan | 5 | p6
+Pemeriksaan darah | 0+1+5 | p1,p2,p6 |  | c1
 % ⚠ Baris pungsi lumbal memuat hasil "(hasil normal)"; tetap kunci.
+Skrining infeksi paru | 2 | p3 |  | c3
+Pungsi lumbal | 3 | p4 |  | c4
+Pencitraan kepala | 4 | p5 |  | c5
 #css
 Tekanan, warna, sel | 0-4 | p1,p2,p3
 Protein, glukosa, Gram | 5-7 |

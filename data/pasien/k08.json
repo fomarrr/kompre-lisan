@@ -52,7 +52,7 @@
    "jawab": "Dulu 42 kg, sekarang 48 kg.",
    "kunci": true,
    "segmen": [
-    "anamnesis/c3"
+    "anamnesis/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -328,7 +328,7 @@
    "hasil": "Anemia mikrositik hipokrom, sel pensil, tidak ada sel target.",
    "kunci": true,
    "segmen": [
-    "pp/c2"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -336,7 +336,7 @@
    "hasil": "Ferritin 8 ng/mL; SI 25; TIBC 480",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tersedia": false,
    "tingkat": "kritis",
@@ -354,7 +354,7 @@
    "hasil": "GDS 92 mg/dL",
    "kunci": true,
    "segmen": [
-    "pp/c5"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -362,7 +362,7 @@
    "hasil": "PT/APTT normal; SGOT 18, SGPT 15",
    "kunci": true,
    "segmen": [
-    "pp/c6"
+    "pp/c1"
    ],
    "tersedia": false,
    "tingkat": "rekomendasi"
@@ -371,7 +371,7 @@
    "hasil": "PT/APTT normal; SGOT 18, SGPT 15",
    "kunci": true,
    "segmen": [
-    "pp/c6"
+    "pp/c1"
    ],
    "tersedia": false,
    "tingkat": "rekomendasi"
@@ -535,7 +535,7 @@
   "rawat-anc": {
    "kunci": true,
    "segmen": [
-    "edukasi/c3"
+    "edukasi/c4"
    ],
    "detail": "Ikut kelas ibu hamil",
    "tingkat": "rekomendasi"

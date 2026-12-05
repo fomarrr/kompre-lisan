@@ -1,18 +1,19 @@
 @k08
+% Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 #anamnesis
-Usia kehamilan dan ANC | 2 | p1 | 1
-Suplemen kehamilan | 3 | p2
-Kenaikan berat badan | 4 | p4
-Pola makan dan minum | 5 | p3
-Riwayat lemas dan gejala penyerta | 6-7 | p5
-Tanda infeksi | 8 | p6
-Tekanan darah dan tanda bahaya | 9 | p7
-Mual muntah awal kehamilan | 10 | p8
-Perdarahan dan abortus | 11 | p9
-Riwayat penyakit dahulu dan keluarga | 13-14 | p10
-Menstruasi dan obstetri | 15-16 | p11
-Kontrasepsi | 17 | p12
-Sosial ekonomi | 18 | p13
+Usia kehamilan, ANC, dan berat badan | 2+4 | p1,p4 | 1 | c1
+Suplemen kehamilan | 3 | p2 |  | c2
+Pola makan dan minum | 5 | p3 |  | c4
+Riwayat lemas dan gejala penyerta | 6-7 | p5 |  | c5
+Tanda infeksi | 8 | p6 |  | c6
+Tekanan darah dan tanda bahaya | 9 | p7 |  | c7
+Mual muntah awal kehamilan | 10 | p8 |  | c8
+Perdarahan dan abortus | 11 | p9 |  | c9
+Riwayat penyakit dahulu dan keluarga | 13-14 | p10 |  | c10
+Menstruasi dan obstetri | 15-16 | p11 |  | c11
+Kontrasepsi | 17 | p12 |  | c12
+Sosial ekonomi | 18 | p13 |  | c13
 % "HPHT lupa, kira-kira hamil 7–8 bulan" = jawaban pasien → temuan Usia kehamilan dan ANC.
 % ⚠ "(jarang)", "(sering)", dan "(1, buruh)" adalah jawaban pasien di dalam baris kunci; tidak bisa dipisah tanpa mengubah teks, jadi tetap kunci.
 #pf
@@ -26,13 +27,9 @@ Pemeriksaan jalan lahir | 10 | p8
 % KU/TTV, konjungtiva pucat, dan hasil Leopold dipindah ke temuan (segmen tanpa teks kunci).
 % ⚠ "Cek HELLP syndrome: hepatomegali tidak ada, edema tidak ada" mencampur kunci dan hasil; tetap kunci.
 #pp
-Darah perifer lengkap |  | p1 | 0
-Apusan darah tepi |  | p2 | 1
-Profil besi | 2 | p3,p4
-Urin | 3 | p5
-Gula darah | 4 | p6
-Hemostasis dan fungsi hati | 5 | p7
-Persiapan persalinan | 6 |
+Pemeriksaan darah | 2+4+5 | p1,p2,p3,p4,p6,p7 | 0+1 | c1
+Urin | 3 | p5 |  | c4
+Persiapan persalinan | 6 |  |  | c7
 ! 'Rencana swab PCR menjelang kehamilan' kemungkinan maksudnya menjelang persalinan.
 % Hasil DPL (Hb 6,8 dst.) dan apusan (mikrositik hipokrom) dipindah ke temuan.
 % ⚠ "dipstick negatif" pada baris urin tetap kunci (satu baris dengan nama pemeriksaan).
@@ -55,10 +52,9 @@ Early diagnosis | 2+6 | p4,p5
 Prompt treatment | 3 | p6
 Rehabilitasi | 4 | p7
 #edukasi
-Suplemen dan efek sampingnya | 0 | p1,p2
-Pola makan | 1 | p3,p4
-Kelas ibu hamil | 2 | p5
-Kontrasepsi dan rencana kehamilan | 3 | p6
+Suplemen dan efek sampingnya | 0 | p1,p2 |  | c1
+Pola makan | 1 | p3,p4 |  | c2
+Pendampingan dan rencana kehamilan berikutnya | 2+3 | p5,p6 |  | c4
 #skdi
 Masalah utama | 0 | p1
 #holistik

@@ -8,7 +8,7 @@ Tanda infeksi bakteri | 4 | p8
 Hidung, wajah, dan rongga mulut | 0 | p1,p2,p3,p4,p5
 Tanda radang sinus | 1 | p6,p7
 #pp
-Darah dan imunologi | 0 | p1,p2
+Pemeriksaan darah | 0 | p1,p2
 Pencitraan sinus | 1 | p3,p4
 #diagnosis
 Masalah hidung | 0 | p1

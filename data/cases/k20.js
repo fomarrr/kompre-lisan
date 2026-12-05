@@ -587,18 +587,12 @@
      ]
     },
     {
-     "id": "c2",
-     "label": "Skrining pendengaran",
-     "isi": `- Skrining pendengaran`,
-     "poin": [
-      "p2"
-     ]
-    },
-    {
      "id": "c3",
-     "label": "Kelainan penyerta",
-     "isi": `- Skrining kelainan penyerta (misal ekokardiografi bila ada indikasi)`,
+     "label": "Skrining penyerta",
+     "isi": `- Skrining pendengaran
+- Skrining kelainan penyerta (misal ekokardiografi bila ada indikasi)`,
      "poin": [
+      "p2",
       "p3"
      ]
     }

@@ -382,37 +382,21 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
    "komponen": [
     {
      "id": "c1",
-     "label": "Darah perifer lengkap",
-     "isi": ``,
-     "poin": [
-      "p1"
-     ],
-     "temuan": "- DPL → normal"
-    },
-    {
-     "id": "c2",
-     "label": "Profil lipid",
-     "isi": `- Profil lipid`,
-     "poin": [
-      "p2"
-     ]
-    },
-    {
-     "id": "c3",
-     "label": "Fungsi ginjal dan elektrolit",
-     "isi": `- Ur/Cr
+     "label": "Pemeriksaan darah",
+     "isi": `- Profil lipid
+- Ur/Cr
+- GDS
+- Peptida natriuretik: BNP 35 pg/mL atau NT-proBNP 125 pg/mL
 - Elektrolit`,
      "poin": [
-      "p3"
-     ]
-    },
-    {
-     "id": "c4",
-     "label": "Gula darah",
-     "isi": `- GDS`,
-     "poin": [
-      "p4"
-     ]
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p7"
+     ],
+     "temuan": "- DPL → normal",
+     "catatan": "Slide menulis 'Peptine natriuretik'."
     },
     {
      "id": "c5",
@@ -439,32 +423,17 @@ Semuanya ada, tapi tidak ada komplikasi; ada keluhan **nyeri pinggang bawah**.
      ]
     },
     {
-     "id": "c8",
-     "label": "Penanda biokimia jantung",
-     "isi": `- Peptida natriuretik: BNP 35 pg/mL atau NT-proBNP 125 pg/mL`,
-     "poin": [
-      "p7"
-     ],
-     "catatan": "Slide menulis 'Peptine natriuretik'."
-    },
-    {
      "id": "c9",
-     "label": "Alasan periksa fungsi ginjal",
+     "label": "Alasan pemeriksaan laboratorium",
      "isi": `- DM bisa menjadi nefropati diabetik
 - Terjadi gangguan elektrolit
 - Melibatkan kerja angiotensin II jadi vasokonstriksi pembuluh darah seluruh tubuh
-- Hipertensi`,
-     "poin": [
-      "p9"
-     ]
-    },
-    {
-     "id": "c10",
-     "label": "Alasan periksa gula darah",
-     "isi": `- Curiga DM
+- Hipertensi
+- Curiga DM
 - GDP > 126 mg/dL atau GDS > 200 mg/dL; kalau normal cek ulang, kalau normal periksa TTGO; selain GDS cek HbA1c
 - Kalau Hb rendah, boleh cek HbA1c? Tidak boleh, karena Hb glikasi bergantung pada Hb; tunggu stabil`,
      "poin": [
+      "p9",
       "p10"
      ],
      "catatan": "Alasan HbA1c ditulis 'seberapa mampu Hb ikat oksigen'."

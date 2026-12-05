@@ -232,8 +232,7 @@
    "hasil": "Tidak diperiksa: tanpa edema dan bukan gizi buruk.",
    "kunci": true,
    "segmen": [
-    "pp/c1",
-    "pp/c2"
+    "pp/c1"
    ],
    "tersedia": false,
    "tingkat": "kritis",
@@ -246,7 +245,7 @@
    "hasil": "Tidak diperiksa: tidak ada tanda infeksi.",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tersedia": false,
    "tingkat": "rekomendasi"
@@ -255,7 +254,7 @@
    "hasil": "Tidak diperiksa: tidak ada tanda infeksi.",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tersedia": false,
    "tingkat": "rekomendasi"
@@ -264,7 +263,7 @@
    "hasil": "Tidak pucat: pemeriksaan anemia tidak diindikasikan.",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },

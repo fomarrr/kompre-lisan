@@ -1,4 +1,5 @@
 @k33
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 % Sumber tidak memuat data pasien tertentu, jadi tidak ada temuan.
 #primary
 Airway dan servikal | 0 | p1,p2
@@ -28,7 +29,7 @@ Luas pada dewasa | 5 | p5
 Luas pada anak | 6 | p6
 Kategori berat | 7 | p7,p8
 #pp
-Darah | 0 | p1,p2,p3
+Pemeriksaan darah | 0 | p1,p2,p3
 Monitor jantung dan oksigen | 1 | p4
 Radiologi | 2 | p5
 #diagnosis
@@ -55,9 +56,8 @@ Kondisi penyerta | 4 | p5,p6,p7
 Derajat 1–2 | 0 | p1
 Derajat 3–4 | 1 | p2
 #edukasi
-Pertolongan pertama | 0 | p1
-Perawatan balutan dan tanda infeksi | 1 | p2,p3
-Nutrisi dan latihan gerak | 2 | p4
+Pertolongan pertama | 0 | p1 |  | c1
+Perawatan lanjutan di rumah | 1+2 | p2,p3,p4 |  | c2
 #pencegahan
 Health promotion | 0 | p1
 Specific protection | 1 | p2

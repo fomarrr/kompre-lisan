@@ -235,7 +235,7 @@
    "hasil": "Ureum 28; kreatinin 0,9; SGOT 30; SGPT 26; bilirubin total 0,6; LDH 380",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c2"
    ],
    "tersedia": false,
    "tingkat": "rekomendasi"
@@ -244,7 +244,7 @@
    "hasil": "Ureum 28; kreatinin 0,9; SGOT 30; SGPT 26; bilirubin total 0,6; LDH 380",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c2"
    ],
    "tersedia": false,
    "tingkat": "kritis",
@@ -254,7 +254,7 @@
    "hasil": "Ureum 28; kreatinin 0,9; SGOT 30; SGPT 26; bilirubin total 0,6; LDH 380",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c2"
    ],
    "tersedia": false,
    "tingkat": "rekomendasi"
@@ -263,7 +263,7 @@
    "hasil": "Kesan edema paru ringan, tidak ada kardiomegali.",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c2"
    ],
    "tersedia": false,
    "tingkat": "rekomendasi"
@@ -272,7 +272,7 @@
    "hasil": "GDS 102 mg/dL",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c2"
    ],
    "tingkat": "rekomendasi"
   },

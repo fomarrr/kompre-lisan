@@ -275,7 +275,7 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Darah dan LED",
+     "label": "Pemeriksaan darah",
      "isi": `- DPL: leukositosis, shift to the left
 - LED`,
      "poin": [

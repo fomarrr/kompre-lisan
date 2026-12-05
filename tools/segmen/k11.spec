@@ -1,4 +1,5 @@
 @k11
+% Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
 #anamnesis
 Karakteristik nyeri kepala |  | p1 | 0
 Keluhan penyerta | 1 | p2,p3,p4,p5,p6
@@ -13,11 +14,9 @@ Ekstremitas |  | p3 | 4
 Status obstetri | 5 | p6
 % KU, TTV (TD 160/90), ronki, dan edema dipindah ke temuan.
 #pp
-Urinalisis |  | p1 | 0
-Hematologi | 1 | p2
-Fungsi ginjal dan hati | 2 | p3,p4
-Radiologi dada dan gula darah | 3 | p5
-Kesejahteraan janin | 4 | p6
+Urinalisis |  | p1 | 0 | c1
+Laboratorium dan radiologi | 1+2+3 | p2,p3,p4,p5 |  | c2
+Kesejahteraan janin | 4 | p6 |  | c5
 % "Sudah ada: urinalisis protein +3" → temuan segmen Urinalisis.
 #diagnosis
 Diagnosis utama | 0 | p1

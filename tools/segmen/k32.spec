@@ -1,4 +1,5 @@
 @k32
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 #primary
 Airway |  | p1 | 0
 Breathing |  | p2 | 1
@@ -22,10 +23,8 @@ Luka di lengan | 1 | p1,p2,p3,p7
 Menilai jarak dan arah tembakan | 2 | p5,p6
 % ⚠ Deskripsi luka pasien tetap kunci karena pertanyaannya meminta mendeskripsikan luka secara forensik.
 #pp
-Darah | 0 | p1
-Radiologi | 1 | p2,p3
-Gas darah dan elektrolit | 2 | p4
-Hemostasis | 3 | p5
+Pemeriksaan darah | 0+2+3 | p1,p4,p5 |  | c1
+Radiologi | 1 | p2,p3 |  | c2
 #tatalaksana
 Analgetik | 0 | p1,p2,p3
 Profilaksis tetanus | 1 | p4

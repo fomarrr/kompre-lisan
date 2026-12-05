@@ -151,14 +151,6 @@
      "catatan": "Coretan tangan (glukosa < 50, membaik dengan gula, gejala) tampak seperti trias Whipple."
     },
     {
-     "id": "c7",
-     "label": "Pola makan dan aktivitas",
-     "isi": `- Pola makan dan aktivitas`,
-     "poin": [
-      "p8"
-     ]
-    },
-    {
      "id": "c8",
      "label": "Riwayat penyakit dahulu",
      "isi": `- RPD:
@@ -187,9 +179,11 @@
     },
     {
      "id": "c11",
-     "label": "Sosial ekonomi",
-     "isi": `- RSosEk: pola makan, olahraga, merokok, alkohol, tinggal dengan siapa, PMO`,
+     "label": "Gaya hidup dan sosial ekonomi",
+     "isi": `- Pola makan dan aktivitas
+- RSosEk: pola makan, olahraga, merokok, alkohol, tinggal dengan siapa, PMO`,
      "poin": [
+      "p8",
       "p12"
      ]
     },
@@ -366,34 +360,16 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Hematologi",
+     "label": "Pemeriksaan darah",
      "isi": `1. Laboratorium
-  - DPL`,
+  - DPL
+  - Profil gula darah: GDS, GDP, TTGO, HbA1c
+  - Fungsi ginjal dan hati
+  - Profil lipid`,
      "poin": [
-      "p1"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Profil gula darah",
-     "isi": `  - Profil gula darah: GDS, GDP, TTGO, HbA1c`,
-     "poin": [
-      "p2"
-     ]
-    },
-    {
-     "id": "c3",
-     "label": "Fungsi ginjal dan hati",
-     "isi": `  - Fungsi ginjal dan hati`,
-     "poin": [
-      "p3"
-     ]
-    },
-    {
-     "id": "c4",
-     "label": "Profil lipid",
-     "isi": `  - Profil lipid`,
-     "poin": [
+      "p1",
+      "p2",
+      "p3",
       "p4"
      ]
     },
@@ -1294,26 +1270,14 @@
     },
     {
      "id": "c4",
-     "label": "Pola hidup sehat",
-     "isi": `- Pola hidup sehat: diet, olahraga, jangan merokok. Makan tinggi serat (banyak sayur dan buah), hindari karbohidrat sederhana (kue, biskuit, snack), hindari lemak jenuh, lemak trans, kolesterol (gorengan)`,
+     "label": "Pola hidup, kontrol, dan perawatan diri",
+     "isi": `- Pola hidup sehat: diet, olahraga, jangan merokok. Makan tinggi serat (banyak sayur dan buah), hindari karbohidrat sederhana (kue, biskuit, snack), hindari lemak jenuh, lemak trans, kolesterol (gorengan)
+- Rutin minum obat dan kontrol
+- Perawatan kaki`,
      "poin": [
       "p4",
-      "p5"
-     ]
-    },
-    {
-     "id": "c5",
-     "label": "Kepatuhan minum obat dan kontrol",
-     "isi": `- Rutin minum obat dan kontrol`,
-     "poin": [
-      "p6"
-     ]
-    },
-    {
-     "id": "c6",
-     "label": "Perawatan kaki",
-     "isi": `- Perawatan kaki`,
-     "poin": [
+      "p5",
+      "p6",
       "p7"
      ]
     },

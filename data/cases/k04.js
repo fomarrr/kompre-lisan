@@ -545,36 +545,19 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Darah perifer lengkap",
-     "isi": `- DPL → leukopenia/bisitopenia/pansitopenia; hitung jenis → limfopenia`,
+     "label": "Pemeriksaan laboratorium",
+     "isi": `- DPL → leukopenia/bisitopenia/pansitopenia; hitung jenis → limfopenia
+- ELISA HIV 3x (window period 2 minggu – 3 bulan)
+- CD4 count, viral load
+- Urinalisis, feses lengkap, Ur/Cr, SGPT/SGOT, HBsAg
+- Ekstra: anti-HCV, VDRL/TPHA; perempuan: tes hamil, IVA/pap smear`,
      "poin": [
-      "p1"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Tes serologi utama",
-     "isi": `- ELISA HIV 3x (window period 2 minggu – 3 bulan)`,
-     "poin": [
+      "p1",
       "p2",
-      "p8"
-     ]
-    },
-    {
-     "id": "c3",
-     "label": "Pemantauan imunologis",
-     "isi": `- CD4 count, viral load`,
-     "poin": [
-      "p3"
-     ]
-    },
-    {
-     "id": "c4",
-     "label": "Fungsi organ dan skrining infeksi",
-     "isi": `- Urinalisis, feses lengkap, Ur/Cr, SGPT/SGOT, HBsAg`,
-     "poin": [
+      "p3",
       "p4",
-      "p5"
+      "p5",
+      "p8"
      ]
     },
     {
@@ -584,14 +567,6 @@
 **Foto toraks**: infiltrat apeks (PO2 tinggi), kavitas (nekrosis perkijuan mencair keluar lewat bronkus), nodul retikuler (penyebaran endobronkial)`,
      "poin": [
       "p11"
-     ]
-    },
-    {
-     "id": "c6",
-     "label": "Skrining tambahan",
-     "isi": `- Ekstra: anti-HCV, VDRL/TPHA; perempuan: tes hamil, IVA/pap smear`,
-     "poin": [
-      "p4"
      ]
     },
     {

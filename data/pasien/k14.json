@@ -271,7 +271,7 @@
    "alasan": "Hindari alergen (slide); tes kulit tungau debu +4.",
    "respons": "Ibu setuju mengganti kasur kapuk dan menjemur boneka.",
    "segmen": [
-    "edukasi/c2"
+    "edukasi/c1"
    ],
    "tingkat": "kritis"
   },
@@ -377,7 +377,7 @@
   "gh-lingkungan": {
    "kunci": true,
    "segmen": [
-    "edukasi/c2"
+    "edukasi/c1"
    ],
    "detail": "Hindari alergen: tungau debu rumah",
    "tingkat": "kritis",
@@ -386,7 +386,7 @@
   "gh-pencetus": {
    "kunci": true,
    "segmen": [
-    "edukasi/c2"
+    "edukasi/c1"
    ],
    "tingkat": "rekomendasi"
   },

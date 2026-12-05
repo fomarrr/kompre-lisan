@@ -411,17 +411,11 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Funduskopi",
-     "isi": `- Funduskopi: cupping, CDR membesar`,
+     "label": "Pemeriksaan mata dengan alat",
+     "isi": `- Funduskopi: cupping, CDR membesar
+- Slit lamp`,
      "poin": [
-      "p1"
-     ]
-    },
-    {
-     "id": "c2",
-     "label": "Slit lamp",
-     "isi": `- Slit lamp`,
-     "poin": [
+      "p1",
       "p2"
      ]
     },

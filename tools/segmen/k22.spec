@@ -1,16 +1,15 @@
 @k22
+% Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
+% Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 #anamnesis
-Penyakit dasar | 0 | p1
-Riwayat diet | 1 | p2
+Penyakit dasar dan asupan | 0+1 | p1,p2 |  | c1
 #pf
 Tanda klinis | 0 | p1
 Pengukuran antropometri | 1 |
 Interpretasi z-skor | 2-4 | p2,p3,p4
 % ⚠ Interpretasi z-skor dengan angka pasien tetap kunci karena pertanyaannya meminta temuan antropometri (mahasiswa yang menghitung, bukan penguji yang memberi).
 #pp
-Indikasi laboratorium | 0 | p1
-Dehidrasi berat | 1 | p2
-Infeksi | 2 | p3
+Laboratorium menurut indikasi | 0+1+2 | p1,p2,p3 |  | c1
 #diagnosis
 Status gizi | 0 | p1,p2
 Keluhan penyerta | 1 | p3

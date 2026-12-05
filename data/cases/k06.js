@@ -720,18 +720,12 @@
    "catatan": "",
    "komponen": [
     {
-     "id": "c1",
-     "label": "Gaya hidup sehat",
-     "isi": `- Gaya hidup sehat, nutrisi`,
-     "poin": [
-      "p1"
-     ]
-    },
-    {
      "id": "c2",
-     "label": "Edukasi stroke",
-     "isi": `- Edukasi stroke`,
+     "label": "Edukasi penyakit dan gaya hidup",
+     "isi": `- Gaya hidup sehat, nutrisi
+- Edukasi stroke`,
      "poin": [
+      "p1",
       "p3"
      ]
     },

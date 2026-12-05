@@ -213,7 +213,7 @@
   "ttv-td": {
    "kunci": true,
    "segmen": [
-    "pf/c1"
+    "pf/c2"
    ],
    "tingkat": "kritis",
    "alasan": "Pengukuran TD adalah dasar diagnosis hipertensi."
@@ -221,28 +221,28 @@
   "ttv-nadi": {
    "kunci": true,
    "segmen": [
-    "pf/c1"
+    "pf/c2"
    ],
    "tingkat": "rekomendasi"
   },
   "ttv-napas": {
    "kunci": true,
    "segmen": [
-    "pf/c1"
+    "pf/c2"
    ],
    "tingkat": "rekomendasi"
   },
   "ttv-suhu": {
    "kunci": true,
    "segmen": [
-    "pf/c1"
+    "pf/c2"
    ],
    "tingkat": "rekomendasi"
   },
   "ttv-spo2": {
    "kunci": true,
    "segmen": [
-    "pf/c1"
+    "pf/c2"
    ],
    "tingkat": "rekomendasi"
   },
@@ -343,7 +343,7 @@
    "hasil": "TG 250; kolesterol total 228; LDL 148; HDL 38",
    "kunci": true,
    "segmen": [
-    "pp/c2"
+    "pp/c1"
    ],
    "tingkat": "kritis",
    "alasan": "Profil lipid menemukan dislipidemia penyerta."
@@ -352,7 +352,7 @@
    "hasil": "GDP 125",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -360,7 +360,7 @@
    "hasil": "Glukosa 2 jam setelah beban 75 g: 132 mg/dL",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -368,7 +368,7 @@
    "hasil": "HbA1c 6,0%",
    "kunci": true,
    "segmen": [
-    "pp/c3"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -376,7 +376,7 @@
    "hasil": "PT 11,8 detik (kontrol 11,5); aPTT 31 detik (kontrol 30)",
    "kunci": true,
    "segmen": [
-    "pp/c4"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -384,7 +384,7 @@
    "hasil": "Ureum 26; kreatinin 0,9; eGFR 98",
    "kunci": true,
    "segmen": [
-    "pp/c5"
+    "pp/c1"
    ],
    "tingkat": "kritis",
    "alasan": "Fungsi ginjal menilai kerusakan organ target."
@@ -393,7 +393,7 @@
    "hasil": "Protein negatif, glukosa negatif, sedimen normal",
    "kunci": true,
    "segmen": [
-    "pp/c5"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -401,7 +401,7 @@
    "hasil": "Na 140; K 4,2; Cl 102",
    "kunci": true,
    "segmen": [
-    "pp/c5"
+    "pp/c1"
    ],
    "tingkat": "rekomendasi"
   },
@@ -436,7 +436,7 @@
    "hasil": "Lp(a) 28 mg/dL; Apo B 118 mg/dL",
    "kunci": true,
    "segmen": [
-    "pp/c8"
+    "pp/c1"
    ],
    "tersedia": false,
    "tingkat": "rekomendasi"
@@ -600,7 +600,7 @@
   "cegah-skrining": {
    "kunci": true,
    "segmen": [
-    "edukasi/c1"
+    "edukasi/c5"
    ],
    "detail": "Edukasi keluarga dan skrining faktor risiko keluarga",
    "tingkat": "rekomendasi"
@@ -608,7 +608,7 @@
   "cegah-keluarga": {
    "kunci": true,
    "segmen": [
-    "edukasi/c1"
+    "edukasi/c5"
    ],
    "tingkat": "rekomendasi"
   },
@@ -638,7 +638,7 @@
   "gh-rokok": {
    "kunci": true,
    "segmen": [
-    "edukasi/c3"
+    "edukasi/c4"
    ],
    "detail": "Berhenti merokok",
    "tingkat": "rekomendasi"
