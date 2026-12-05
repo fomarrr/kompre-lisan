@@ -253,7 +253,8 @@
     const v = { home: vHome, belajar: vBelajar, simulasi: vSimulasi, ujian: vUjian, hasil: vHasil, hafalan: vHafalan, pasien: vPasienDaftar, "pasien-sesi": vPasien, "pasien-hasil": vPasienHasil }[route.view] || vHome;
     app.innerHTML = "";
     const wrap = document.createElement("div");
-    wrap.className = "view";
+    wrap.className = "view baru";
+    setTimeout(() => wrap.classList.remove("baru"), 1200); // entrance motion runs once per navigation
     app.appendChild(wrap);
     if (!exam) wrap.insertAdjacentHTML("beforeend", miniDisclaimer());
     v(wrap, route.arg);
@@ -1037,7 +1038,7 @@
     drawRekap(el);
     drawLog(el);
     drawSkor(el);
-    pasangTabs(el, (tab) => { pasTab = tab; pasPilih = null; drawPanel2(el); drawRekap(el); const i = $("#pCari", el); if (i && matchMedia("(min-width: 1000px)").matches) i.focus(); });
+    pasangTabs(el, (tab) => { pasTab = tab; pasPilih = null; drawPanel2(el); drawRekap(el); const pp = $("#pPanel", el); pp.classList.remove("ganti"); void pp.offsetWidth; pp.classList.add("ganti"); const i = $("#pCari", el); if (i && matchMedia("(min-width: 1000px)").matches) i.focus(); });
     $("#pKeluar", el).addEventListener("click", () => go("#/pasien"));
     $("#pSelesai", el).addEventListener("click", konfirmSelesai2);
     $("#pLogT", el).addEventListener("click", (ev) => { pasLog = !pasLog; ev.currentTarget.setAttribute("aria-expanded", pasLog); drawLog(el); });

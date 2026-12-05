@@ -3,7 +3,7 @@
 // and reports spacing, edge padding, off-scale values, overlap/clipping, touch targets and
 // inconsistencies. Playwright lives outside the repo (the app itself has no dependencies):
 //   mkdir -p ~/.cache/kompre-audit && cd ~/.cache/kompre-audit && npm i playwright && npx playwright install chromium
-// Usage: node tools/audit-layout.mjs [--grup 1|2|3] [--out file.json] [--shot dir] [--only nama,nama]
+// Usage: node tools/audit-layout.mjs [--gerak] [--grup 1|2|3] [--out file.json] [--shot dir] [--only nama,nama]
 import { createRequire } from "node:module";
 import { createServer } from "node:http";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
@@ -288,6 +288,7 @@ function ukur({ mobile }) {
 const only = arg("only").split(",").filter(Boolean);
 const grup = arg("grup") ? [arg("grup")] : Object.keys(GRUP);
 const states = grup.flatMap((g) => Object.entries(GRUP[g])).filter(([n]) => !only.length || only.includes(n));
+const GERAK = process.argv.includes("--gerak"); // motion on: check nothing is left running or transformed
 const VIEW = [
   { nama: "390", opt: { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 1 }, mobile: true },
   { nama: "1440", opt: { viewport: { width: 1440, height: 900 } }, mobile: false },
@@ -299,7 +300,7 @@ const shotDir = arg("shot");
 if (shotDir) await mkdir(shotDir, { recursive: true });
 for (const v of VIEW) for (const tema of ["light", "dark"]) {
   for (const [nama, jalan] of states) {
-    const ctx = await browser.newContext({ ...v.opt, colorScheme: tema, reducedMotion: "reduce", serviceWorkers: "block" });
+    const ctx = await browser.newContext({ ...v.opt, colorScheme: tema, reducedMotion: GERAK ? "no-preference" : "reduce", serviceWorkers: "block" });
     // Never touch the network outside the local server (Pindah Device talks to a Worker)
     await ctx.route("**/*", (r) => (r.request().url().startsWith(BASE) ? r.continue() : r.abort()));
     const page = await ctx.newPage();
@@ -309,7 +310,15 @@ for (const v of VIEW) for (const tema of ["light", "dark"]) {
       await page.goto(BASE);
       await page.waitForSelector("#app .view");
       await jalan(page);
-      await tunggu(page, 300);
+      await tunggu(page, GERAK ? 2200 : 300);
+      if (GERAK) {
+        const sisa = await page.evaluate(() => {
+          const jalan = document.getAnimations().filter((a) => a.playState === "running" && a.effect.getTiming().iterations !== Infinity).length;
+          const kunci = [...document.querySelectorAll(".hdr, .exambar, .phdr, .ptabs, .p2side, .split .side")].flatMap((e) => { const xs = []; for (let q = e.parentElement; q; q = q.parentElement) if (getComputedStyle(q).transform !== "none") xs.push(q.className); return xs; });
+          return jalan || kunci.length ? `animasi tersisa ${jalan}, transform di induk sticky: ${kunci.join(",")}` : "";
+        });
+        if (sisa) galat.push(`${id}: ${sisa}`);
+      }
       const r = await page.evaluate(ukur, { mobile: v.mobile });
       skala = r.skala;
       halaman[id] = r.out.length;

@@ -78,6 +78,8 @@ Font sistem (`system-ui, -apple-system, 'SF Pro Text', …`), `font-optical-sizi
 | `--ease-out` | `cubic-bezier(.2, .8, .2, 1)` | tekan tombol (`scale(.97)`), tile, item |
 | `--spring`, `--spring-soft` | kurva `linear()` | modal muncul, isi segmen terbuka |
 
+Gerak masuk (`muncul`, `--spring-soft`, jeda 45 ms per item, maksimal 7 langkah) hanya berjalan selama `.view.baru` (1,2 detik setelah pindah halaman), jadi ketukan yang menggambar ulang tidak memutarnya lagi. Debrief: cincin skor terisi (`isiRing`) dan angka skor membal (`angka`, `--spring`). Mode Pasien: panel mengikuti tab, entri Rekap baru masuk dari bawah. Semua memakai `animation-fill-mode: backwards`.
+
 `prefers-reduced-motion: reduce` mengganti semua gerak dengan fade singkat. `.view` memakai `animation-fill-mode: backwards`: transform yang tertinggal setelah animasi akan mematikan blur header yang menempel.
 
 ## Aksesibilitas
