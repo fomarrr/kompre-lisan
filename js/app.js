@@ -978,8 +978,10 @@
       savePas();
       drawTimer(el);
     }, 1000);
-    const ro = window.ResizeObserver ? new ResizeObserver(() => { const h = $(".phdr", el); if (h) el.style.setProperty("--phdr-h", h.offsetHeight + "px"); }) : null;
-    if (ro && $(".phdr", el)) ro.observe($(".phdr", el));
+    const ro = window.ResizeObserver ? new ResizeObserver(() => {
+      for (const [sel, nama] of [[".phdr", "--phdr-h"], [".ptabs", "--ptabs-h"]]) { const h = $(sel, el); if (h) el.style.setProperty(nama, h.offsetHeight + "px"); }
+    }) : null;
+    if (ro) for (const h of [$(".phdr", el), $(".ptabs", el)]) if (h) ro.observe(h);
     onLeave(() => { clearInterval(tick); if (ro) ro.disconnect(); });
   }
 
@@ -1038,7 +1040,7 @@
     drawRekap(el);
     drawLog(el);
     drawSkor(el);
-    pasangTabs(el, (tab) => { pasTab = tab; pasPilih = null; drawPanel2(el); drawRekap(el); const pp = $("#pPanel", el); pp.classList.remove("ganti"); void pp.offsetWidth; pp.classList.add("ganti"); const i = $("#pCari", el); if (i && matchMedia("(min-width: 1000px)").matches) i.focus(); });
+    pasangTabs(el, (tab) => { pasTab = tab; pasPilih = null; drawPanel2(el); drawRekap(el); const pp = $("#pPanel", el); pp.scrollTop = 0; pp.classList.remove("ganti"); void pp.offsetWidth; pp.classList.add("ganti"); const i = $("#pCari", el); if (i && matchMedia("(min-width: 1000px)").matches) i.focus(); });
     $("#pKeluar", el).addEventListener("click", () => go("#/pasien"));
     $("#pSelesai", el).addEventListener("click", konfirmSelesai2);
     $("#pLogT", el).addEventListener("click", (ev) => { pasLog = !pasLog; ev.currentTarget.setAttribute("aria-expanded", pasLog); drawLog(el); });
@@ -1412,7 +1414,7 @@
         ${rk.perbaiki.length ? `<ol class="dfix">${rk.perbaiki.map((x) => { const [l, c] = CHIP_PERBAIKI[x.jenis] || ["", ""]; return `<li><span class="chip ${c}">${l}</span><span class="small">${esc(x.teks)}</span></li>`; }).join("")}</ol>` : '<p class="mt-1h small muted">Tidak ada yang mendesak.</p>'}
       </div>
       </div><div class="dcol">
-      <div class="card dkat-card"><div class="mb-1 label">Per kategori</div>
+      <div class="card dkat-card"><div class="mb-1 label">Per kategori</div><p class="mb-2 tiny muted">Ketuk kategori untuk melihat ulasannya.</p>
         <ul class="dkat">${ks.map((k) => { const c = sk.kategori[k]; return `<li><a href="#/pasien-hasil/${esc(e.id)}/${k}"><span class="grow">${esc(KL.NAMA_KATEGORI[k])}</span><b class="num pita-${pita(c.persen)}">${c.persen === null ? "–" : angka(c.persen) + "%"}</b><span class="dchev" aria-hidden="true">${ICON.right}</span></a></li>`; }).join("")}</ul></div>
       <div class="card"><details><summary class="label">Log kasus</summary><div class="mt-2">${logHtml(logBaris(ses, p))}</div></details></div>
       ${(p.catatan || []).length ? `<div class="card"><div class="label judul">Catatan slide</div>${p.catatan.map((t) => renderCatatan({ catatan: t })).join("")}</div>` : ""}
