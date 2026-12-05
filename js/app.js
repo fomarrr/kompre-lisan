@@ -322,19 +322,17 @@
             <select id="stase" aria-label="Filter stase"><option value="">Semua stase</option>${staseList().map((s) => `<option ${s === belajarStase ? "selected" : ""}>${esc(s)}</option>`).join("")}</select>
           </div>
           <div class="mt-2 tiny muted" id="count"></div>
-          <div class="list" id="list"></div>
+          <div class="gwrap" id="list"></div>
         </aside>
-        <section class="detail" id="detail">${kasus ? "" : '<div class="card muted small">Pilih kasus dari daftar.</div>'}</section>
+        <section class="detail" id="detail">${kasus ? "" : '<div class="card kosong"><p class="muted small">Pilih kasus dari daftar untuk mulai membaca.</p></div>'}</section>
       </div>`);
     const listEl = $("#list", el);
     const drawList = () => {
       const res = KL.searchCases(CASES, belajarQ, { stase: belajarStase });
       const due = KL.hitungJatuhTempo(CARDS, S.srs, now(), tambahanOn());
       $("#count", el).textContent = `${res.length} dari ${CASES.length} kasus`;
-      listEl.innerHTML = res.map((c) => {
-        const done = S.belajar[c.id] && S.belajar[c.id].selesai;
-        return `<a class="item" href="#/belajar/${c.id}" aria-current="${c.id === id}"><div class="t">${esc(c.judul)}</div><div class="m">${done ? '<span class="done-dot" title="Sudah dipelajari"></span>' : ""}<span>${esc(c.stase)}</span>${due[c.id] ? `<span class="due-badge" title="Kartu jatuh tempo">${due[c.id]}</span>` : ""}</div></a>`;
-      }).join("") || '<p class="small muted" role="status" style="padding:8px">Tidak ada kasus yang cocok. Coba kata lain atau pilih "Semua stase".</p>';
+      listEl.innerHTML = kelompokStase(res, (c) => c.stase).map(([st, cs]) => grupHtml(st, cs.length, cs.map((c) =>
+        `<a class="gitem" href="#/belajar/${c.id}" aria-current="${c.id === id}"><span class="gbody"><span class="t">${esc(c.judul)}</span></span><span class="m">${tandaBelajar(c.id)}${due[c.id] ? `<span class="due-badge" title="${due[c.id]} kartu jatuh tempo"><span class="sr-only">Kartu jatuh tempo: </span>${due[c.id]}</span>` : ""}</span></a>`).join(""))).join("") || '<p class="small muted" role="status" style="padding:8px">Tidak ada kasus yang cocok. Coba kata lain atau pilih "Semua stase".</p>';
     };
     drawList();
     $("#q", el).addEventListener("input", (e) => {
@@ -347,6 +345,13 @@
     else if (id) $("#detail", el).innerHTML = '<div class="err" role="alert">Kasus tidak ditemukan. <a href="#/belajar">Kembali ke daftar kasus</a></div>';
   }
 
+  // Groups items by stase, keeping the order in which each stase first appears
+  function kelompokStase(items, staseOf) {
+    const m = new Map();
+    for (const x of items) { const k = staseOf(x) || "Lain"; if (!m.has(k)) m.set(k, []); m.get(k).push(x); }
+    return [...m];
+  }
+  const grupHtml = (nama, n, isi) => `<section class="gsec"><h2 class="ghead">${esc(nama)} <span class="num">${n}</span></h2><div class="glist">${isi}</div></section>`;
   function belajarOf(id) { return { buka: {}, lihat: {}, selesai: false, t: 0, ...S.belajar[id] }; }
   function setBelajar(id, f) { const cur = belajarOf(id), b = { ...cur, buka: { ...cur.buka }, lihat: { ...cur.lihat } }; f(b); b.t = now(); S.belajar[id] = b; save(); }
   const bukaBagian = (s, b) => {
@@ -400,13 +405,12 @@
     if (SLIDES) $("#slideBtn", el).addEventListener("click", () => openSlides(kasus));
     if (awal && window.innerWidth < 1000) window.scrollTo(0, 0); // only when the case is first opened
   }
+  const tandaBelajar = (id) => (S.belajar[id] && S.belajar[id].selesai ? `<span class="tanda" title="Sudah dipelajari">${ICON.check}<span class="sr-only">Sudah dipelajari</span></span>` : "");
   function refreshListDots() {
-    $$("#list .item").forEach((a) => {
-      const id = a.getAttribute("href").split("/").pop();
-      const m = $(".m", a);
-      const has = !!$(".done-dot", m), done = !!(S.belajar[id] && S.belajar[id].selesai);
-      if (done && !has) m.insertAdjacentHTML("afterbegin", '<span class="done-dot" title="Sudah dipelajari"></span>');
-      if (!done && has) $(".done-dot", m).remove();
+    $$("#list .gitem").forEach((a) => {
+      const id = a.getAttribute("href").split("/").pop(), m = $(".m", a), t = $(".tanda", m);
+      if (t) t.remove();
+      m.insertAdjacentHTML("afterbegin", tandaBelajar(id));
     });
   }
   function drawSec(card, kasus, b, open, animate) {
@@ -869,7 +873,7 @@
       <div class="phero"><div class="grow"><div class="phero-k">Ruang periksa</div><h1>Simulasi</h1><p>Pasien datang dengan keluhan. Seperti ujian lisan, sebutkan sendiri apa yang ingin ditanyakan, diperiksa, dipesan, dan diberikan, lalu tegakkan diagnosis dan putuskan disposisi. Timer berjalan sungguhan; pada kasus akut, kondisi pasien mengikuti urutan tindakan Anda.</p></div>${EKG_GARIS}</div>
       <div class="mb-3 warn">${ICON.warn}<div><b>Kasus simulasi AI.</b> Jawaban pasien, temuan di luar slide, pengecoh, dan perjalanan penyakit dibuat AI dan belum diverifikasi. Kunci diagnosis, tata laksana, dan dosis mengikuti slide.</div></div>
       ${pending ? `<div class="mb-3 info row"><span class="grow">Ada pasien yang belum selesai.</span><a class="btn btn-primary btn-sm" href="#/pasien-sesi">Lanjutkan</a><button type="button" class="btn btn-soft btn-sm" id="pBuang">Buang</button></div>` : ""}
-      <div class="card"><div class="label judul">Pilih pasien</div><div class="list pdaftar" id="pList" style="margin:0">${ids.length ? '<p class="small muted" role="status">Memuat…</p>' : '<p class="small muted">Belum ada kasus pasien.</p>'}</div></div>
+      <div class="gwrap kolom" id="pList">${ids.length ? '<p class="small muted" role="status">Memuat…</p>' : '<p class="small muted">Belum ada kasus pasien.</p>'}</div>
       <div class="card"><div class="label judul">Riwayat pasien</div>
         ${riw.length ? `<div class="list" style="margin:0">${riw.map((e) => { const c = BYID.get(e.caseId), p = skorRiwayat(e); return `<a class="item row" style="display:flex;flex-wrap:nowrap" href="#/pasien-hasil/${esc(e.id)}"><span class="num" style="font-weight:700;width:50px;color:${scoreColor(p)}">${angka(p)}%</span><span class="grow"><span class="t" style="display:block">${esc(c ? c.judul : e.caseId)}</span><span class="m">${esc(fmtTgl(e.t))}${waktuRiwayat(e) ? " · " + esc(waktuRiwayat(e)) : ""}</span></span></a>`; }).join("")}</div>` : '<p class="small muted">Belum ada.</p>'}</div>`);
     if (pending) $("#pBuang", el).addEventListener("click", async () => { if (await confirmBox("Buang pasien yang belum selesai?", "Semua yang sudah dikerjakan di sesi itu hilang.", "Buang", true)) { pas = null; savePas(); render(); } });
@@ -878,9 +882,11 @@
     if (!list.isConnected) return;
     const ada = ids.map((id, i) => [BYID.get(id), data[i]]).filter(([, p]) => p);
     if (ids.length && !ada.length) { list.innerHTML = '<p class="small muted" role="alert">Data pasien tidak dapat dimuat. Periksa koneksi lalu muat ulang halaman.</p>'; return; }
-    list.innerHTML = ada.map(([c, p]) => `<button type="button" class="item row pmulai" data-id="${esc(c.id)}" style="display:flex;flex-wrap:nowrap;text-align:left;width:100%">
-      <span class="grow"><span class="g-1h mb-1 row"><span class="chip">${esc(c.stase)}</span><span class="chip chip-blue">${esc(settingLabel(p))}</span>${p.akut ? '<span class="chip chip-red">Akut</span>' : ""}${sel[c.id] ? `<span class="chip chip-green" title="Terbaik ${angka(sel[c.id].terbaik)}%">${ICON.check}Selesai ${sel[c.id].n}×</span>` : ""}</span><span class="t" style="display:block">${esc(identitasTeks(p))}: ${esc(p.keluhan)}</span></span>
-      <span style="width:16px;color:rgb(var(--n-400))">${ICON.right}</span></button>`).join("");
+    list.innerHTML = kelompokStase(ada, ([c]) => c.stase).map(([st, xs]) => grupHtml(st, xs.length, xs.map(([c, p]) => {
+      const sl = sel[c.id];
+      return `<button type="button" class="gitem pmulai" data-id="${esc(c.id)}"><span class="gbody"><span class="t">${esc(identitasTeks(p))}</span><span class="s">${esc(p.keluhan)}</span></span>
+        <span class="m">${sl ? `<span class="tanda" title="Selesai ${sl.n}×, skor terbaik ${angka(sl.terbaik)}%">${ICON.check}<span class="sr-only">Selesai </span>${sl.n}×</span>` : ""}<span class="meta">${p.akut ? '<span class="akut">Akut</span> · ' : ""}${esc(settingLabel(p))}</span><span class="chev" aria-hidden="true">${ICON.right}</span></span></button>`;
+    }).join(""))).join("");
     $$(".pmulai", list).forEach((b) => b.addEventListener("click", async () => {
       if (loadPas() && !(await confirmBox("Mulai pasien baru?", "Pasien yang belum selesai akan dibuang.", "Mulai baru", true))) return;
       sesiBaru(PASIEN.get(b.dataset.id));
