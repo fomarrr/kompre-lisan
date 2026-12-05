@@ -261,7 +261,7 @@
     if (!exam) bindDisclaimer(wrap);
   }
 
-  const DISC = "Kunci jawaban berasal dari catatan kasus angkatan sebelumnya. Isinya bisa berbeda dengan penguji atau guideline terbaru.";
+  const DISC = "Kunci jawaban hanya disusun dari file BaniFidi (catatan kasus angkatan sebelumnya). Isinya bisa berbeda dengan penguji atau guideline terbaru.";
   const DISC_AI = " Bagian berlabel “Tambahan AI” dibuat AI dan belum diverifikasi; bisa disembunyikan di Pengaturan.";
   function miniDisclaimer() {
     const ditutup = lsGet("kompre_disc") === "1";
@@ -269,7 +269,7 @@
     return `<div id="storeWarn" class="mb-3 err" role="alert" ${store.ok ? "hidden" : ""}>Penyimpanan browser diblokir atau penuh. Progres hanya bertahan selama tab ini terbuka.</div>` +
       (full
         ? `<div class="mb-3 card disc"><span style="color:rgb(var(--y-500));width:18px;flex:none;margin-top:2px">${ICON.warn}</span><div class="grow small">${esc(DISC)}${tambahanOn() ? esc(DISC_AI) : ""}</div><button type="button" class="btn btn-ghost btn-icon btn-sm" data-disc="tutup" aria-label="Tutup disclaimer">${ICON.x}</button></div>`
-        : `<div class="disc-mini"><span style="width:13px;display:inline-flex;color:rgb(var(--y-500))">${ICON.warn}</span><span>Kunci dari catatan angkatan sebelumnya, bisa berbeda dengan penguji atau guideline terbaru.</span>${ditutup && route.view === "home" ? '<button type="button" data-disc="buka">Baca</button>' : ""}</div>`);
+        : `<div class="disc-mini"><span style="width:13px;display:inline-flex;color:rgb(var(--y-500))">${ICON.warn}</span><span>Kunci hanya disusun dari file BaniFidi (catatan angkatan sebelumnya), bisa berbeda dengan penguji atau guideline terbaru.</span>${ditutup && route.view === "home" ? '<button type="button" data-disc="buka">Baca</button>' : ""}</div>`);
   }
   function bindDisclaimer(wrap) {
     $$("[data-disc]", wrap).forEach((b) => b.addEventListener("click", () => { lsSet("kompre_disc", b.dataset.disc === "tutup" ? "1" : null); render(); }));
