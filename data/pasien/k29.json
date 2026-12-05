@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "poli",
  "akut": false,
- "keterangan": "Klinik perusahaan; kartu Snellen, tonometer Schiotz, lampu senter dengan lup, fluorescein, kertas Schirmer, dan fenilefrin 10% tersedia; swab dikirim ke lab rujukan.",
+ "keterangan": "Klinik perusahaan.",
  "laporanAwal": {
   "sumber": "Pendaftaran poli",
   "teks": "Laki-laki 29 tahun datang ke klinik perusahaan karena mata merah sejak 2 bulan yang lalu."

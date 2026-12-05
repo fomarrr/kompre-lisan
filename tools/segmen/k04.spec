@@ -28,13 +28,13 @@ Dada, paru, jantung | 4-6 | p5
 Abdomen | 7 | p6
 Ekstremitas | 8 | p7
 Anogenital dan colok dubur | 9-10 | p8
-Stadium klinis awal (1–2) | 13-14 | p11
-Stadium klinis lanjut (3–4) | 15-16 | p9,p10
+Penanda klinis derajat awal | 13-14 | p11
+Penanda klinis derajat lanjut | 15-16 | p9,p10
 % ⚠ "Paru: normal di kasus" dan "nyeri tekan/lepas … (di kasus tidak)" memuat hasil pasien di dalam baris kunci; tidak bisa dipisah tanpa mengubah teks, jadi tetap kunci.
 #pp
 Pemeriksaan laboratorium | 0+1+2+3+5 | p1,p2,p3,p4,p5,p8 |  | c1
 Radiologi dada | 4+23 | p11 |  | c5
-Strategi tes tiga reagen | 8-10 | p6,p8 |  | c7
+Strategi tiga tahap | 8-10 | p6,p8 |  | c7
 Interpretasi hasil tes | 13-16 | p7 |  | c8
 Pemeriksaan dahak | 18-21 | p9,p10 |  | c9
 #diagnosis

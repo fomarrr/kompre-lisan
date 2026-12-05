@@ -615,7 +615,7 @@ Pro: Tn. X, umur 56 tahun`,
     },
     {
      "id": "c5",
-     "label": "Kriteria elevasi ST",
+     "label": "Kriteria perubahan segmen ST",
      "isi": `**Kriteria elevasi ST (gambar)**: pria < 40 th V2–V3 > 2,5 mm; pria ≥ 40 th V2–V3 > 2 mm; perempuan V2–V3 > 1,5 mm; lead lain > 1 mm`,
      "poin": [
       "p3"
@@ -623,7 +623,7 @@ Pro: Tn. X, umur 56 tahun`,
     },
     {
      "id": "c6",
-     "label": "Lokasi infark menurut lead",
+     "label": "Lokasi kelainan menurut lead",
      "isi": `**Lokasi**: V1–V2 septal (proximal LAD); V3–V4 anterior (LAD); V5–V6 lateral (LCX); I, aVL, V5, V6 high lateral; V1–V4 anteroseptal; V1–V6 anterior ekstensif; II, III, aVF inferior (RCA)`,
      "poin": [
       "p4"

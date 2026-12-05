@@ -357,7 +357,7 @@
     },
     {
      "id": "c10",
-     "label": "Klasifikasi Friedman",
+     "label": "Klasifikasi tampakan orofaring",
      "isi": `**Friedman**: I uvula, palatum mole, tonsil terlihat; II uvula terlihat, tonsil tidak; III hanya palatum mole; IV hanya palatum durum`,
      "poin": [
       "p9"
@@ -404,7 +404,7 @@
     },
     {
      "id": "c2",
-     "label": "Uji alergi",
+     "label": "Uji etiologi keluhan hidung",
      "isi": `- Skin prick test
 - IgE total (darah atau sekret hidung)`,
      "poin": [

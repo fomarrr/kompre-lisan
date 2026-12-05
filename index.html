@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
   <title>Kompre Lisan</title>
-  <link rel="icon" href="favicon.ico?v=2026-12-05-2" sizes="32x32" />
-  <link rel="icon" href="favicon.svg?v=2026-12-05-2" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2026-12-05-2" />
-  <link rel="manifest" href="site.webmanifest?v=2026-12-05-2" />
+  <link rel="icon" href="favicon.ico?v=2026-12-05-3" sizes="32x32" />
+  <link rel="icon" href="favicon.svg?v=2026-12-05-3" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2026-12-05-3" />
+  <link rel="manifest" href="site.webmanifest?v=2026-12-05-3" />
   <meta name="theme-color" id="themeColorMeta" content="#f2f2f7" />
   <meta name="color-scheme" content="light dark" />
   <meta name="robots" content="noindex" />
@@ -339,6 +339,8 @@
     .pdosis, .pchips { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
     .pchip { border: 0; background: rgb(var(--n-100)); color: rgb(var(--n-900)); border-radius: 999px; min-height: 34px; padding: 7px 13px; font: inherit; font-size: 14px; font-weight: 600; text-align: left; cursor: pointer; transition: transform .1s, background-color .15s; }
     .pchip:active { transform: scale(.97); }
+    .pchip:disabled { cursor: default; transform: none; }
+    .pchip:disabled[aria-pressed="false"] { opacity: .45; }
     .pchip[aria-pressed="true"] { background: rgb(var(--p-600)); color: var(--on-ink); }
     .pchip.ghost { background: none; color: rgb(var(--n-500)); }
     @media (max-width: 480px) { .mon-c b { font-size: 16px; } .mon-l, .mon-u { font-size: 9px; } .prow { grid-template-columns: 92px 1fr; } .phero { padding: var(--pad-card); } }
@@ -686,11 +688,11 @@
   <footer>Disusun dari catatan kasus angkatan sebelumnya<br /><span class="mono" id="verLabel"></span></footer>
 
   <noscript><p style="padding:16px">Aplikasi ini memerlukan JavaScript.</p></noscript>
-  <script>const APP_VERSION = '2026-12-05-2';</script>
-  <script src="data/pasien/index.js?v=2026-12-05-2"></script>
-  <script src="data/cases/index.js?v=2026-12-05-2"></script>
-  <script src="js/core.js?v=2026-12-05-2"></script>
-  <script src="js/qr.js?v=2026-12-05-2"></script>
-  <script src="js/app.js?v=2026-12-05-2"></script>
+  <script>const APP_VERSION = '2026-12-05-3';</script>
+  <script src="data/pasien/index.js?v=2026-12-05-3"></script>
+  <script src="data/cases/index.js?v=2026-12-05-3"></script>
+  <script src="js/core.js?v=2026-12-05-3"></script>
+  <script src="js/qr.js?v=2026-12-05-3"></script>
+  <script src="js/app.js?v=2026-12-05-3"></script>
 </body>
 </html>

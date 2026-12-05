@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Poli umum puskesmas; lampu kepala, spekulum hidung, kaca nasofaring, tampon, otoskop, garpu tala, dan DPL tersedia; CT, biopsi, audiometri di RS.",
+ "keterangan": "Poli umum puskesmas.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Laki-laki 42 tahun, mimisan hidung kanan sejak 2 jam."

@@ -948,7 +948,7 @@
     obat: { jenis: "tindakan", ph: "Ketik obat atau tindakan… (mis. parasetamol, jahit luka, diet)", kerja: "berikan" },
     edukasi: { jenis: "edukasi", ph: "Ketik yang ingin disampaikan… (mis. minum obat teratur, tanda bahaya, kontrol)", kerja: "sampaikan" },
   };
-  const NAMA_JENIS = { anamnesis: "Anamnesis", pf: "PF", penunjang: "Penunjang", tindakan: "Tindakan", konsul: "Konsul", edukasi: "Edukasi", dd: "Differential", final: "Diagnosis final", klas: "Klasifikasi", disposisi: "Disposisi", tolak: "Ditolak" };
+  const NAMA_JENIS = { anamnesis: "Anamnesis", pf: "PF", penunjang: "Penunjang", tindakan: "Tindakan", konsul: "Konsul", edukasi: "Edukasi", dd: "Differential", final: "Diagnosis final", kunci: "Diagnosis dikunci", klas: "Klasifikasi", disposisi: "Disposisi", tolak: "Ditolak" };
   let pasCari = {}, pasBuka = new Map(), pasPilih = null, pasLog = false, pasRekapBuka = new Map(), pasBaru = "", pasKurang = false;
   const ovr2 = (area, id) => (pasData && pasData[area] && pasData[area][id]) || null;
   const normCari = (s) => String(s || "").toLocaleLowerCase("id").normalize("NFKD").replace(/[̀-ͯ]/g, "");
@@ -1103,7 +1103,7 @@
       pasBaru = `${jenis}:${id}`;
       pasRekapBuka.set(g, true);
     }
-    if (["konsul", "dd", "final", "klas", "disposisi"].includes(jenis)) drawPanel2(el);
+    if (["konsul", "dd", "final", "kunci", "klas", "disposisi"].includes(jenis)) drawPanel2(el);
     drawRekap(el);
     drawLog(el);
     drawSkor(el);
@@ -1142,7 +1142,7 @@
     host.innerHTML = `<div class="card">
       ${pasTab === "dd" ? '<div id="pDdKu"></div>' : ""}
       <input type="search" class="pcari" id="pCari" placeholder="Saring daftar…" aria-label="Saring daftar" value="${esc(pasCari[pasTab] || "")}" autocomplete="off">
-      <p class="tiny muted" style="margin:-2px 0 8px">${pasTab === "dd" ? "Pilih semua diagnosis yang mungkin. Diagnosis final dipilih di tab Disposisi." : "Pilih cito atau elektif."}</p>
+      <p class="tiny muted" style="margin:-2px 0 8px">${pasTab === "dd" ? KL.diagnosisTerkunci(pas) ? "Diagnosis sudah dikunci; differential tidak bisa diubah." : "Pilih semua diagnosis yang mungkin. Diagnosis final dipilih di tab Disposisi." : "Pilih cito atau elektif."}</p>
       <div id="pList"></div></div>`;
     $("#pCari", host).addEventListener("input", (ev) => { pasCari[pasTab] = ev.target.value; drawList2(el); });
     drawList2(el);
@@ -1229,7 +1229,7 @@
       const k = `${tab}|${g}`, buka = q ? true : pasBuka.has(k) ? pasBuka.get(k) : false;
       const n = xs.filter((x) => sudahTab(tab, x)).length;
       const isi = tab === "dd"
-        ? `<div class="pchips">${xs.map((x) => `<button type="button" class="pchip" data-dd="${esc(x.id)}" aria-pressed="${pas.dd.includes(x.id)}">${esc(x.nama)}</button>`).join("")}</div>`
+        ? `<div class="pchips">${xs.map((x) => `<button type="button" class="pchip" data-dd="${esc(x.id)}" aria-pressed="${pas.dd.includes(x.id)}"${KL.diagnosisTerkunci(pas) ? " disabled" : ""}>${esc(x.nama)}</button>`).join("")}</div>`
         : `<div class="prows">${xs.map((x) => barisKonsul(x)).join("")}</div>`;
       return `<details class="pkat" data-g="${esc(k)}"${buka ? " open" : ""}><summary><span>${esc(g)}</span><span class="pkat-n">${n ? `${n}/` : ""}${xs.length}</span></summary>${isi}</details>`;
     }).join("");
@@ -1248,19 +1248,21 @@
     const box = $("#pDdKu", el);
     if (!box) return;
     box.innerHTML = `<div class="label judul">Differential Anda (${pas.dd.length})</div>${pas.dd.length
-      ? `<div class="mb-3 pchips">${pas.dd.map((id) => `<button type="button" class="pchip" data-ddku="${esc(id)}" aria-pressed="true" aria-label="Hapus ${esc(namaKat("dd", id))}">${esc(namaKat("dd", id))} ×</button>`).join("")}</div>`
+      ? `<div class="mb-3 pchips">${pas.dd.map((id) => `<button type="button" class="pchip" data-ddku="${esc(id)}" aria-pressed="true"${KL.diagnosisTerkunci(pas) ? " disabled" : ` aria-label="Hapus ${esc(namaKat("dd", id))}"`}>${esc(namaKat("dd", id))}${KL.diagnosisTerkunci(pas) ? "" : " ×"}</button>`).join("")}</div>`
       : '<p class="mb-3 small muted">Belum ada. Pilih semua diagnosis yang mungkin dari daftar di bawah.</p>'}`;
     $$("[data-ddku]", box).forEach((b) => b.addEventListener("click", () => lakukan2(el, "dd", b.dataset.ddku)));
   }
   function drawDisposisi(el, host) {
-    const d = pasData.diagnosis || {};
+    const d = pasData.diagnosis || {}, kunci = KL.diagnosisTerkunci(pas), adaKlas = (d.klasifikasi || []).length > 0;
     // Required sections: once a finish attempt failed, empty ones are outlined until filled
     const wajib = (isi, ada, judul, ket) => `<div class="pwajib${pasKurang && !ada ? " kurang" : ""}"><div class="label pwajib-l">${judul} <span class="pw-tag">wajib</span>${ket ? ` <span class="tiny muted">${ket}</span>` : ""}</div>${pasKurang && !ada ? '<p class="pw-msg">Belum diisi.</p>' : ""}${isi}</div>`;
-    const klas = (d.klasifikasi || []).map((q, i) => wajib(`<div class="pchips">${acakTetap(q.opsi, pas.id + pasData.id + "k" + i).map((o) => `<button type="button" class="pchip" data-klas="${i}" data-teks="${esc(o.teks)}" aria-pressed="${pas.klas[i] === o.teks}">${esc(o.teks)}</button>`).join("")}</div>`, !!pas.klas[i], esc(q.tanya), "(pilih satu)")).join("");
+    // Classification questions would give the diagnosis away: they exist only after the lock
+    const klas = adaKlas && !kunci ? wajib(`<p class="mb-3 small muted">Pertanyaan klasifikasi muncul setelah diagnosis dikunci. Differential dan diagnosis final tidak bisa diubah sesudahnya.</p><button type="button" class="btn btn-soft btn-sm" id="pKunci"${pas.final ? "" : " disabled"}>Kunci diagnosis</button>`, false, "Klasifikasi")
+      : (d.klasifikasi || []).map((q, i) => wajib(`<div class="pchips">${acakTetap(q.opsi, pas.id + pasData.id + "k" + i).map((o) => `<button type="button" class="pchip" data-klas="${i}" data-teks="${esc(o.teks)}" aria-pressed="${pas.klas[i] === o.teks}">${esc(o.teks)}</button>`).join("")}</div>`, !!pas.klas[i], esc(q.tanya), "(pilih satu)")).join("");
     const kurang = KL.kurangSelesai(pas, pasData);
     host.innerHTML = `<div class="card">
-      ${wajib(pas.dd.length ? `<div class="pchips">${pas.dd.map((id) => `<button type="button" class="pchip" data-final="${esc(id)}" aria-pressed="${pas.final === id}">${esc(namaKat("dd", id))}</button>`).join("")}</div>`
-        : '<div class="soft small">Differential masih kosong. Pilih dulu semua diagnosis yang mungkin di tab Differential. <button type="button" class="btn btn-soft btn-sm" id="pKeDd" style="margin-left:6px">Buka Differential</button></div>', !!pas.final, "Diagnosis final", "(pilih dari differential)")}
+      ${wajib(pas.dd.length ? `<div class="pchips">${pas.dd.map((id) => `<button type="button" class="pchip" data-final="${esc(id)}" aria-pressed="${pas.final === id}"${kunci ? " disabled" : ""}>${esc(namaKat("dd", id))}</button>`).join("")}</div>`
+        : '<div class="soft small">Differential masih kosong. Pilih dulu semua diagnosis yang mungkin di tab Differential. <button type="button" class="btn btn-soft btn-sm" id="pKeDd" style="margin-left:6px">Buka Differential</button></div>', !!pas.final, "Diagnosis final", kunci ? "(dikunci)" : "(pilih dari differential)")}
       ${klas}
       ${wajib(`<div class="pchips">${KAT.disposisi.map((x) => `<button type="button" class="pchip" data-disp="${esc(x.id)}" aria-pressed="${pas.disposisi === x.id}">${esc(x.nama)}</button>`).join("")}</div>`, !!pas.disposisi, "Disposisi")}
       <div class="mt-4 g-2 row"><button type="button" class="btn btn-primary btn-sm" id="pSelesai2">Selesai dan lihat debrief</button><span class="tiny muted">${kurang.length ? `Belum diisi: ${esc(kurang.join(", "))}.` : "Semua isian wajib lengkap."} Konsul dipilih di tab Konsul.</span></div></div>`;
@@ -1268,6 +1270,10 @@
     $$("[data-klas]", host).forEach((b) => b.addEventListener("click", () => lakukan2(el, "klas", "", { i: Number(b.dataset.klas), teks: b.dataset.teks })));
     $$("[data-disp]", host).forEach((b) => b.addEventListener("click", () => lakukan2(el, "disposisi", b.dataset.disp)));
     $("#pSelesai2", host).addEventListener("click", konfirmSelesai2);
+    const kb = $("#pKunci", host);
+    if (kb) kb.addEventListener("click", async () => {
+      if (await confirmBox("Kunci diagnosis?", `Diagnosis final: ${namaKat("dd", pas.final)}. Differential dan diagnosis final tidak bisa diubah lagi.`, "Kunci", false, "Kembali")) lakukan2(el, "kunci", "");
+    });
     const ke = $("#pKeDd", host);
     if (ke) ke.addEventListener("click", () => { const b = $('[data-tab="dd"]', el); if (b) b.click(); });
   }
@@ -1335,7 +1341,7 @@
     const st = (sid) => (p.status || []).find((x) => x.id === sid);
     const xs = (ses.log || []).filter((l) => NAMA_JENIS[l.jenis]).map((l) => {
       if (l.jenis === "tolak") return { t: Number(l.t) || 0, teks: `Ditolak: ${namaKat("tindakan", l.id)}${l.rute ? ` (${l.rute})` : ""}. Perawat: ${l.info}` };
-      const nama = l.jenis === "klas" ? l.info : namaKat(l.jenis, l.id);
+      const nama = l.jenis === "klas" ? l.info : namaKat(l.jenis === "kunci" ? "dd" : l.jenis, l.id);
       const info = l.jenis === "klas" ? "" : l.info || "";
       return { t: Number(l.t) || 0, teks: `${NAMA_JENIS[l.jenis]}: ${nama}${info ? ` (${info})` : ""}` };
     });

@@ -116,7 +116,7 @@
     },
     {
      "id": "c3",
-     "label": "Komplikasi akut hiperglikemia",
+     "label": "Tanda komplikasi akut",
      "isi": `- Komplikasi hiperglikemi
   - Akut: riwayat perawatan di rumah sakit, penkes, sesak`,
      "poin": [
@@ -142,7 +142,7 @@
     },
     {
      "id": "c6",
-     "label": "Gejala hipoglikemia",
+     "label": "Keluhan autonomik dan neurologis",
      "isi": `- Komplikasi hipoglikemi: autonomik (lapar, diaforesis, gelisah, paresthesia, palpitasi, tremulousness, pucat) dan neuroglikopenik (lemah, lesu, pusing, dizziness, pandangan kabur)
 - Coretan di slide: serum glucose < 50 mg/dL, membaik dengan gula, gejala hipoglikemik`,
      "poin": [

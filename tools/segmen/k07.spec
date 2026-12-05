@@ -31,8 +31,8 @@ Resep opioid, alat, dan identitas pasien | 3-6 | p4
 Pembacaan EKG pasien | 0-2 | p1,p2 |  | c1
 Kesimpulan EKG | 3 | p2 |  | c2
 Laboratorium dan pencitraan lanjutan | 6+8-11 | p5,p6,p7,p8,p9 | 5 | c3
-Kriteria elevasi ST | 13 | p3 |  | c5
-Lokasi infark menurut lead | 14 | p4 |  | c6
+Kriteria perubahan segmen ST | 13 | p3 |  | c5
+Lokasi kelainan menurut lead | 14 | p4 |  | c6
 % Hasil lab pasien (Hb, leukosit, hs-troponin T 143, ureum, kreatinin, GDS) dipindah ke temuan segmen lab.
 % ⚠ Pembacaan EKG pasien (irama, ST elevasi, kesimpulan) tetap kunci karena pertanyaannya "laporkan interpretasinya"; gambar EKG-nya adalah temuan dari penguji.
 #diagnosis

@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Puskesmas kecamatan dengan TCM, mikroskop BTA, DPL, tes HIV, dan rontgen; kultur dan uji kepekaan dikirim ke laboratorium rujukan.",
+ "keterangan": "Puskesmas kecamatan.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Perempuan 25 tahun, ibu rumah tangga, tinggal di Cakung, dengan batuk selama 1 bulan."

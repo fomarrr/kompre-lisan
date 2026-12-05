@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "poli",
  "akut": false,
- "keterangan": "Poli umum RS tipe D; lab, urinalisis, rontgen, dan USG tersedia; CT urografi, ESWL, URS, dan dokter urologi harus dirujuk.",
+ "keterangan": "Poli umum RS tipe D.",
  "laporanAwal": {
   "sumber": "Pendaftaran poli",
   "teks": "Pasien laki-laki 57 tahun dengan keluhan utama nyeri pinggang kanan semakin memberat 1 minggu SMRS."

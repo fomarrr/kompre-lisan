@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Puskesmas kecamatan; uji tuberkulin, TCM, DPL, tes HIV, dan rontgen tersedia; tata laksana TB milier dan gizi buruk di RS.",
+ "keterangan": "Puskesmas kecamatan.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Anak laki-laki 8 bulan, batuk."

@@ -21,12 +21,12 @@ Tenggorok |  | p7 | 6
 ! Satu slide menulis geographic tongue (+), tabel mulut menulis tidak ada; slide mulut juga menulis jumlah gigi 32 pada anak 6 tahun.
 Rinoskopi posterior |  | p7 | 7
 Skor gejala hidung dan kantuk |  | p8 | 9
-Klasifikasi Friedman | 10 | p9
+Klasifikasi tampakan orofaring | 10 | p9
 % Semua hasil PF pasien (baris 0–7 dan skor TNSS/ESS) dipindah ke temuan; kuncinya label (daerah yang diperiksa).
 % ⚠ Pertanyaan sumber berbunyi "Apa temuannya?", tetapi mengikuti aturan, hasil PF tetap temuan, bukan kunci.
 #pp
 Pemeriksaan darah | 0 | p1
-Uji alergi | 1-2 | p2,p3
+Uji etiologi keluhan hidung | 1-2 | p2,p3
 Radiologi sinus | 3 | p4
 #diagnosis
 Masalah telinga | 0 | p1

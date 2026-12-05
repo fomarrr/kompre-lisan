@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Poli umum puskesmas; DPL dengan hitung jenis tersedia; IgE, foto sinus, nasoendoskopi, dan audiometri harus dirujuk.",
+ "keterangan": "Poli umum puskesmas.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Seorang anak berusia 8 tahun mengeluh bersin-bersin dan hidung mampet sejak 1 tahun yang lalu."

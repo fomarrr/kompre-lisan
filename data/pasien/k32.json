@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "igd",
  "akut": true,
- "keterangan": "IGD RS tipe C; rontgen, lab, darah PMI, dan set WSD tersedia; tidak ada bedah toraks (rujuk ke RS tipe A untuk torakotomi).",
+ "keterangan": "IGD RS tipe C tanpa bedah toraks (rujukan: RS tipe A).",
  "laporanAwal": {
   "sumber": "Triase IGD",
   "teks": "Laki-laki, 23 tahun, datang ke IGD RS karena luka tembak 5 jam lalu."

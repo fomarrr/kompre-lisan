@@ -196,7 +196,7 @@
     296
    ],
    "tanya": "Apa diagnosis bandingnya? Jelaskan jenis batu.",
-   "tanyaSimulasi": "Apa diagnosis bandingnya? Jelaskan jenis-jenis penyebab utamanya.",
+   "tanyaSimulasi": "Apa diagnosis bandingnya? Kelompokkan penyebabnya.",
    "isi": `**Menurut lokasi**
 - Nefrolitiasis: tersering di vesikoureter, pelvikoureter, bifurkasio a. iliaka; kolik, gangguan kemih, nyeri ketok kostovertebra, ginjal teraba
 - Ureterolitiasis: kolik hilang timbul, mual, nyeri alih
@@ -282,7 +282,7 @@
     },
     {
      "id": "c3",
-     "label": "Jenis batu dan penyebabnya",
+     "label": "Jenis penyebab utama dan faktornya",
      "isi": `- Kalsium oksalat (plak Randall): daging, susu, sayur hijau, soda
 - Asam urat: kacang, jeroan, DM, Lesch-Nyhan, limfoma/leukemia (kemoterapi)
 - Struvit (staghorn): urease Klebsiella/Enterobacter, urin basa

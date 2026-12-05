@@ -15,7 +15,7 @@ Tanda sistemik yang dicari | 3 | p2,p3,p6
 #pp
 Skrining | 0 | p1,p2,p3,p4
 Mencari penyebab | 1 | p5,p7
-Alur menurut kadar ACTH | 2 | p6
+Alur lanjutan menurut hasil hormon | 2 | p6
 #diagnosis
 Diagnosis utama | 0 | p1,p2
 Diagnosis banding | 1 | p3,p4

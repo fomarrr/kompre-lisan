@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Poli umum puskesmas; DPL dan eosinofil sekret hidung (Giemsa) tersedia; tes cukit kulit, IgE, dan PNIF di spesialis.",
+ "keterangan": "Poli umum puskesmas.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Anak laki-laki usia 8 tahun datang dengan keluhan hidung tersumbat setiap pagi selama 1 tahun terakhir."

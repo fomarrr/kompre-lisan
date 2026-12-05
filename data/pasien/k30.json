@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Puskesmas; lab dasar (gula darah, darah perifer) tersedia; pemeriksaan kortisol dan pencitraan hanya di RS rujukan.",
+ "keterangan": "Puskesmas.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Pasien An. X, 8 tahun, datang dengan keluhan gatal-gatal sejak 2 tahun SMRS."

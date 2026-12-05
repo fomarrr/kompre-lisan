@@ -6,11 +6,11 @@
 #anamnesis
 Onset dan gejala klasik | 0-1 | p1,p2 |  | c1
 Gejala tambahan | 2 | p3 |  | c2
-Komplikasi akut hiperglikemia | 3-4 | p4 |  | c3
+Tanda komplikasi akut | 3-4 | p4 |  | c3
 ! Sumber menulis 'penkes' pada komplikasi akut; kemungkinan maksudnya penurunan kesadaran.
 Komplikasi makrovaskular | 5 | p5 |  | c4
 Komplikasi mikrovaskular | 6 | p6 |  | c5
-Gejala hipoglikemia | 7+17 | p7 |  | c6
+Keluhan autonomik dan neurologis | 7+17 | p7 |  | c6
 ! Coretan tangan (glukosa < 50, membaik dengan gula, gejala) tampak seperti trias Whipple.
 Riwayat penyakit dahulu | 9-12 | p9 |  | c8
 Riwayat obstetri | 13 | p10 |  | c9

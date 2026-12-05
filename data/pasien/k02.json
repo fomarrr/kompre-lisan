@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "poli",
  "akut": false,
- "keterangan": "Klinik kantor dengan laboratorium dasar dan EKG; USG Doppler, USG karotis, dan seromarker harus dirujuk.",
+ "keterangan": "Klinik kantor dengan laboratorium dasar dan EKG.",
  "laporanAwal": {
   "sumber": "Pendaftaran poli",
   "teks": "Laki-laki 47 tahun, pegawai swasta, saat sedang melakukan kesehatan rutin di klinik kantor didapat tekanan darah tinggi. Pasien kemudian dianjurkan untuk melakukan pemeriksaan lebih lanjut mengenai kondisinya."

@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Poli umum puskesmas; anoskop dan DPL tersedia; kolonoskopi di RS.",
+ "keterangan": "Poli umum puskesmas.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Wanita, 42 tahun, keluhan BAB perih."

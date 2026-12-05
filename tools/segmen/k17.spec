@@ -11,8 +11,8 @@ Faktor risiko | 7 | p7,p8
 #pf
 Keadaan umum, tanda vital, antropometri |  | p1 | 0
 Mata dan abdomen |  | p2,p3 | 1
-Inspeksi anus menurut derajat | 3 | p4
-Palpasi anus menurut derajat | 4 | p5
+Inspeksi anus | 3 | p4
+Palpasi anus | 4 | p5
 ! Slide PF terpotong setelah derajat 2.
 % KU, TTV, BB/TB, konjungtiva, dan abdomen pasien → temuan.
 #dd

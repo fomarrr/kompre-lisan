@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "poli",
  "akut": false,
- "keterangan": "Poli penyakit dalam RS tipe C; laboratorium, EKG, dan foto toraks tersedia; EMG dan ekokardiografi harus dirujuk.",
+ "keterangan": "Poli penyakit dalam RS tipe C.",
  "laporanAwal": {
   "sumber": "Pendaftaran poli",
   "teks": "Ny. P, 54 tahun, datang dengan keluhan utama mudah lelah dan susah tidur. Ada riwayat hipertensi terkontrol sejak 5 tahun, tapi 2 tahun terakhir tidak terkontrol walaupun sudah diberikan 3 obat. Pasien malas beraktivitas dan obesitas. Lakukan anamnesis tambahan, minta PF, dan minta PP!"

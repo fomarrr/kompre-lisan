@@ -751,11 +751,16 @@
     if (r === "NGT" && !ada(["kt-ngt"])) return "NGT belum terpasang, Dok.";
     return "";
   }
+  // The classification questions name the disease, so they stay hidden until the player locks the
+  // diagnosis; locking freezes the differential and the final diagnosis. Sessions stored before the
+  // lock existed count as locked once a classification was answered.
+  const diagnosisTerkunci = (ses) => ses.finalKunci === true || (!!ses.final && (ses.klas || []).some(Boolean));
   // Required before finishing: final diagnosis, every classification question, disposition
   function kurangSelesai(ses, p) {
-    const d = p.diagnosis || {}, kurang = [];
+    const d = p.diagnosis || {}, kurang = [], klas = d.klasifikasi || [];
     if (!ses.final) kurang.push("Diagnosis final");
-    (d.klasifikasi || []).forEach((q, i) => { if (!(ses.klas || [])[i]) kurang.push(q.tanya); });
+    if (klas.length && !diagnosisTerkunci(ses)) kurang.push("Klasifikasi (setelah diagnosis dikunci)");
+    else klas.forEach((q, i) => { if (!(ses.klas || [])[i]) kurang.push(q.tanya); });
     if (!ses.disposisi) kurang.push("Disposisi");
     return kurang;
   }
@@ -799,18 +804,24 @@
       ses.edukasi.push(id);
       catat("", hitung());
     } else if (jenis === "dd") {
-      if (!ix.diagnosis.has(id)) return ses;
+      if (!ix.diagnosis.has(id) || diagnosisTerkunci(ses)) return ses;
       const i = ses.dd.indexOf(id);
       if (i < 0) ses.dd.push(id);
       else { ses.dd.splice(i, 1); if (ses.final === id) ses.final = ""; }
       catat(i < 0 ? "tambah" : "hapus");
       return ses;
     } else if (jenis === "final") {
-      if (!ses.dd.includes(id)) return ses;
+      if (!ses.dd.includes(id) || diagnosisTerkunci(ses)) return ses;
       ses.final = id;
       catat();
       return ses;
+    } else if (jenis === "kunci") {
+      if (!ses.final || diagnosisTerkunci(ses) || !((p.diagnosis || {}).klasifikasi || []).length) return ses;
+      ses.finalKunci = true;
+      ses.log.push({ t, jenis, id: ses.final });
+      return ses;
     } else if (jenis === "klas") {
+      if (!diagnosisTerkunci(ses)) return ses;
       const i = Number.isInteger(extra.i) ? extra.i : 0;
       ses.klas[i] = String(extra.teks || "");
       ses.log.push({ t, jenis, id: String(i), info: ses.klas[i] });
@@ -956,6 +967,38 @@
       tambah({ jenis: "dd", kategori: "dd", id: x.id, teks: kalimat(`${x.nama} belum masuk differential${x.alasan ? ": " + x.alasan : ""}`) });
     for (const k of ks) { const c = sk.kategori[k]; if (c.persen !== null && c.persen < 50) tambah({ jenis: "kategori", kategori: k, id: "", teks: `${NAMA_KATEGORI[k]} baru ${String(c.persen).replace(".", ",")}%; buka detailnya untuk melihat yang terlewat.` }); }
     return { baik, perbaiki: perbaiki.slice(0, 3) };
+  }
+
+  // Anti-spoiler: nothing shown before the diagnosis is answered may name it. Terms are the catalog
+  // names and synonyms of the case's final diagnosis and comorbidities (whole words) plus hint words
+  // picked per case (tools/bocor.json; word prefixes, short ones whole). Words the vignette itself
+  // gives are allowed. Classification questions are not checked: the diagnosis lock hides them.
+  const rata = (t) => ` ${String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()} `;
+  function cekBocor(kasus, p, kat, petunjuk = []) {
+    const d = p.diagnosis || {}, ix = indeksKatalog(kat).diagnosis, istilah = new Map();
+    for (const id of [d.final, ...(d.penyerta || []).map((x) => x.id)]) {
+      const it = ix.get(id);
+      if (!it) continue;
+      const nama = String(it.nama || "");
+      for (const t of [nama.replace(/\([^)]*\)/g, " "), ...(nama.match(/\(([^)]*)\)/g) || []), ...(it.sinonim || [])].flatMap((x) => x.split("/"))) {
+        const n = rata(t);
+        if (n.trim().length >= 3) istilah.set(n.trim(), n);
+      }
+    }
+    for (const t of petunjuk) { const n = rata(t); istilah.set(n.trim(), n.trim().length <= 3 ? n : n.slice(0, -1)); }
+    const vignette = rata(kasus.vignetteSimulasi || kasus.vignette);
+    const teks = [["keterangan", p.keterangan], ["laporanAwal", (p.laporanAwal || {}).teks], ["keluhan", p.keluhan], ["rps", p.rps], ["pembuka", p.pembuka]];
+    for (const b of kasus.bagian || []) {
+      if (b.jenis === "diagnosis") break;
+      teks.push([`Simulasi ${b.id}: pertanyaan`, b.tanyaSimulasi || b.tanya]);
+      for (const k of b.komponen || []) teks.push([`Simulasi ${b.id}/${k.id}`, k.label]);
+    }
+    const bocor = [];
+    for (const [di, isi] of teks) {
+      const t = rata(isi);
+      for (const [kata, pola] of istilah) if (t.includes(pola) && !vignette.includes(pola)) bocor.push(`${di} membocorkan "${kata}": ${isi}`);
+    }
+    return bocor;
   }
 
   // Catalog completeness: unique ids, required fields, a normal value for every age group (and sex where split)
@@ -1360,7 +1403,7 @@
     emptyState, normState, mergeState, bersihkanProgres, jalankanMigrasi,
     hitungJatuhTempo, vitalPasien, statusPasien, labBertentangan, createStore, dayKey, encodeTransfer, decodeTransfer,
     utcDay, syncTotal, bumpSync, syncPlan, progresBerubah,
-    KONSISTENSI, DISPOSISI_KATALOG, KATEGORI_PASIEN, NAMA_KATEGORI, PENALTI_PASIEN, tersediaPenunjang, kelompokUsia, pilihUsia, indeksKatalog, jawabAnamnesis, temuanPF, hasilNormal, teksHasil,
+    KONSISTENSI, DISPOSISI_KATALOG, KATEGORI_PASIEN, diagnosisTerkunci, cekBocor, NAMA_KATEGORI, PENALTI_PASIEN, tersediaPenunjang, kelompokUsia, pilihUsia, indeksKatalog, jawabAnamnesis, temuanPF, hasilNormal, teksHasil,
     mulaiPasien2, sesiCocok, aksiKatalog, prasyaratTindakan, kurangSelesai, hasilPenunjang2, urutanKe, vitalSetelah, skorKatalog, rumusSkorKategori, rumusSkorTotal, ringkasPasien, cariKatalog, normCari, cekKatalog, cekPasien2, normDosis,
     createDictation,
   };

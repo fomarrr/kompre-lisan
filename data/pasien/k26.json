@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": true,
- "keterangan": "UGD puskesmas 24 jam; tersedia epinefrin, cairan infus, oksigen. Pemeriksaan alergi harus dirujuk.",
+ "keterangan": "UGD puskesmas 24 jam.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Anak perempuan, 8 tahun, datang bengkak seluruh tubuh serta kelopak mata dan bibir, 30 menit setelah makan udang."

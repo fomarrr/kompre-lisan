@@ -292,7 +292,7 @@
     },
     {
      "id": "c3",
-     "label": "Alur menurut kadar ACTH",
+     "label": "Alur lanjutan menurut hasil hormon",
      "isi": `**Alur ACTH**: < 5 pg/mL → ACTH-independen → CT adrenal; > 20 → ACTH-dependen → MRI pituitari, CRH, 8 mg dex; 5–20 → tes lanjutan; inkonklusif → IPSS`,
      "poin": [
       "p6"

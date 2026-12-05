@@ -103,7 +103,7 @@ Aturan tambahan yang diputuskan saat menyusun:
 - Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 - Dibagi ulang. Sumber k01 tidak memuat hasil pemeriksaan pasien, jadi tidak ada temuan. Label lama "Tabel klasifikasi", "Alur dengan gejala", "Penyerta dan kelengkapan", "Fungsi organ dan profil lain", "Komplikasi lain", "Kebiasaan" diganti label spesifik; "Onset keluhan" digabung ke gejala klasik; komplikasi kronik dipisah jadi makro- dan mikrovaskular.
 - ⚠ Id komponen k01 berubah arti; kartu Hafalan komponen k01 yang sudah pernah dinilai mulai dari jadwal yang tidak sesuai isi baru.
-- **anamnesis**: Onset dan gejala klasik · Gejala tambahan · Komplikasi akut hiperglikemia · Komplikasi makrovaskular · Komplikasi mikrovaskular · Gejala hipoglikemia · Riwayat penyakit dahulu · Riwayat obstetri · Riwayat keluarga · Gaya hidup dan sosial ekonomi · Riwayat pengobatan
+- **anamnesis**: Onset dan gejala klasik · Gejala tambahan · Tanda komplikasi akut · Komplikasi makrovaskular · Komplikasi mikrovaskular · Keluhan autonomik dan neurologis · Riwayat penyakit dahulu · Riwayat obstetri · Riwayat keluarga · Gaya hidup dan sosial ekonomi · Riwayat pengobatan
 - **pf**: Keadaan umum dan tanda vital · Mata · Leher · Paru dan jantung · Abdomen · Ekstremitas
 - **pp**: Pemeriksaan darah · Urin · Pemeriksaan mata · Jantung dan radiologi · Vaskular dan saraf tepi
 - **diagnosis**: Alur dengan gejala klasik · Alur tanpa gejala klasik · Rumusan diagnosis lengkap · Sindrom metabolik · Kriteria diagnosis · Klasifikasi nilai glukosa
@@ -184,9 +184,9 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **anamnesis**: Karakteristik nyeri menelan · Keluhan penyerta dan riwayat maag · Gejala sistemik · Gejala konstitusional kronik · Kelainan kulit · Infeksi berulang · Gejala neurologis · Faktor risiko perilaku · Diare (+temuan) · Demam · Penyakit penyerta · Riwayat penyakit dahulu · Riwayat keluarga dan pernikahan (+temuan) · Riwayat pengobatan · Riwayat sosial dan perilaku (+temuan)
   - Hasil anamnesis (3 baris) dipindah ke temuan: diare kronik → Diare; pekerjaan dan riwayat narkoba suntik → Riwayat sosial; ayah dan tempat tinggal → Riwayat keluarga.
   - ⚠ Baris hasil "Gejala yang sudah sangat spesifik ke TB. Diare kronik 2 bulan…" mencampur TB dan diare; ditempel ke segmen Diare.
-- **pf**: Keadaan umum, tanda vital, antropometri · Kulit · Mata dan mulut · Leher · Dada, paru, jantung · Abdomen · Ekstremitas · Anogenital dan colok dubur · Stadium klinis awal (1–2) · Stadium klinis lanjut (3–4)
+- **pf**: Keadaan umum, tanda vital, antropometri · Kulit · Mata dan mulut · Leher · Dada, paru, jantung · Abdomen · Ekstremitas · Anogenital dan colok dubur · Penanda klinis derajat awal · Penanda klinis derajat lanjut
   - ⚠ "Paru: normal di kasus" dan "nyeri tekan/lepas … (di kasus tidak)" memuat hasil pasien di dalam baris kunci; tidak bisa dipisah tanpa mengubah teks, jadi tetap kunci.
-- **pp**: Pemeriksaan laboratorium · Radiologi dada · Strategi tes tiga reagen · Interpretasi hasil tes · Pemeriksaan dahak
+- **pp**: Pemeriksaan laboratorium · Radiologi dada · Strategi tiga tahap · Interpretasi hasil tes · Pemeriksaan dahak
 - **diagnosis**: Masalah utama · Mulut · Diare dan hidrasi · Masalah paru · Masalah kulit dan darah · Diagnosis banding
 - **tata-awal**: Prinsip tes dan konseling · Jenis pendekatan tes · Infeksi mulut ringan · Infeksi mulut sedang–berat dan alternatif
 - **tata-ppk**: Jenis profilaksis · Indikasi dan penghentian · Dosis dewasa dan bayi · Efek samping · Profilaksis sekunder dan waktu mulai
@@ -251,7 +251,7 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **pf**: Keadaan umum dan tanda vital · Inspeksi–perkusi dan generalis · Auskultasi dan tanda komplikasi mekanik · Klasifikasi kongesti dan syok
 - **tata-mona**: Prinsip terapi awal · Monitor, oksigen, akses IV · Nitrat · Antiplatelet · Analgetik opioid
 - **resep**: Resep antiplatelet · Resep nitrat · Resep opioid, alat, dan identitas pasien
-- **pp**: Pembacaan EKG pasien · Kesimpulan EKG · Laboratorium dan pencitraan lanjutan (+temuan) · Kriteria elevasi ST · Lokasi infark menurut lead
+- **pp**: Pembacaan EKG pasien · Kesimpulan EKG · Laboratorium dan pencitraan lanjutan (+temuan) · Kriteria perubahan segmen ST · Lokasi kelainan menurut lead
   - Hasil lab pasien (Hb, leukosit, hs-troponin T 143, ureum, kreatinin, GDS) dipindah ke temuan segmen lab.
   - ⚠ Pembacaan EKG pasien (irama, ST elevasi, kesimpulan) tetap kunci karena pertanyaannya "laporkan interpretasinya"; gambar EKG-nya adalah temuan dari penguji.
 - **diagnosis**: Diagnosis, onset, dan kelas · Pembeda menurut EKG dan marker
@@ -378,10 +378,10 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **anamnesis**: Demam · Karakteristik nyeri telinga · Faktor risiko dan sumber nyeri alih · Keluhan saat tidur · temuanBagian 1 baris
   - Baris "Hasil" (jawaban pasien: demam, batuk pilek, VAS 7, mengorok, bersin pagi, kakak batuk pilek, ibu lupa pil KB) → temuanBagian karena mencakup banyak segmen.
 - **ddnyeri**: Telinga luar · Telinga tengah · Nyeri alih
-- **pf**: Keadaan umum, tanda vital, antropometri (+temuan) · Wajah (+temuan) · KGB sekitar telinga (+temuan) · Telinga (+temuan) · Tes penala (+temuan) · Hidung (+temuan) · Tenggorok (+temuan) · Rinoskopi posterior (+temuan) · Skor gejala hidung dan kantuk (+temuan) · Klasifikasi Friedman
+- **pf**: Keadaan umum, tanda vital, antropometri (+temuan) · Wajah (+temuan) · KGB sekitar telinga (+temuan) · Telinga (+temuan) · Tes penala (+temuan) · Hidung (+temuan) · Tenggorok (+temuan) · Rinoskopi posterior (+temuan) · Skor gejala hidung dan kantuk (+temuan) · Klasifikasi tampakan orofaring
   - Semua hasil PF pasien (baris 0–7 dan skor TNSS/ESS) dipindah ke temuan; kuncinya label (daerah yang diperiksa).
   - ⚠ Pertanyaan sumber berbunyi "Apa temuannya?", tetapi mengikuti aturan, hasil PF tetap temuan, bukan kunci.
-- **pp**: Pemeriksaan darah · Uji alergi · Radiologi sinus
+- **pp**: Pemeriksaan darah · Uji etiologi keluhan hidung · Radiologi sinus
 - **diagnosis**: Masalah telinga · Masalah hidung · Masalah nasofaring · Masalah tidur · Klasifikasi rinitis alergi
 - **stadium**: Stadium 1–2 · Stadium 3 · Stadium 4–5 · Bila sekret menetap
   - Label memakai nomor stadium supaya nama stadium tidak bocor.
@@ -441,7 +441,7 @@ Aturan tambahan yang diputuskan saat menyusun:
 - Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 - **anamnesis**: Gejala respiratorik dan konstitusional (+temuan) · Faktor risiko lingkungan dan kontak · Penyingkir diagnosis banding · Komorbid · Riwayat penyakit dahulu dan keluarga · Riwayat sosial · Kategori hasil pengobatan sebelumnya
   - "Cerita kasus" (jawaban pasien) → temuan segmen gejala.
-- **skoringanak**: Kontak dan uji tuberkulin · Gizi, demam, batuk · Kelenjar, tulang, foto dada · Batas skor dan pengecualian · Alur diagnosis
+- **skoringanak**: Riwayat kontak dan uji kulit · Gizi, demam, batuk · Kelenjar, tulang, foto dada · Batas skor dan pengecualian · Alur diagnosis
 - **pf**: Keadaan umum dan tanda vital · Paru · Kelenjar getah bening leher
 - **pp**: Pemeriksaan darah · Pemeriksaan dahak · Radiologi dada · Cairan pleura · Kultur · Ekstraparu
 - **diagnosis**: Diagnosis lengkap · Diagnosis banding · Klasifikasi lokasi, riwayat, HIV · Klasifikasi kepekaan obat
@@ -464,7 +464,7 @@ Aturan tambahan yang diputuskan saat menyusun:
 - **anamnesis**: Karakteristik keluhan (+temuan) · Kebiasaan di toilet · Perdarahan dari anus · Keluhan benjolan dan iritasi · Gejala akibat perdarahan · Faktor risiko
   - "BAB perih sejak 2 minggu … gatal, VAS 5" = jawaban pasien → temuan Karakteristik keluhan.
   - ⚠ Baris faktor risiko memuat jawaban pasien ("minum 2 gelas/hari"); tetap kunci.
-- **pf**: Keadaan umum, tanda vital, antropometri (+temuan) · Mata dan abdomen (+temuan) · Inspeksi anus menurut derajat · Palpasi anus menurut derajat
+- **pf**: Keadaan umum, tanda vital, antropometri (+temuan) · Mata dan abdomen (+temuan) · Inspeksi anus · Palpasi anus
   - KU, TTV, BB/TB, konjungtiva, dan abdomen pasien → temuan.
 - **dd**: Penyebab kolon tanpa nyeri · Keganasan dan pascatindakan · Penyebab anorektal · Kolitis dan inflamasi usus · Asal saluran cerna atas
 - **pp**: Pemeriksaan darah · Pemeriksaan kanal anus · Pemeriksaan kolon
@@ -504,7 +504,7 @@ Aturan tambahan yang diputuskan saat menyusun:
 - Pemeriksaan darah/laboratorium yang terpecah digabung jadi satu segmen (2026-12-05) agar label tidak membocorkan jenis tes.
 - **anamnesis**: Karakteristik keluhan utama (+temuan) · Keluhan berkemih fase penyimpanan · Keluhan berkemih fase pengosongan · Keluhan penyerta · Faktor risiko · Penyingkir diagnosis banding · Obat yang memperberat · Riwayat penyakit dahulu dan keluarga · Riwayat sosial · Skor gejala berkemih
   - "Catatan slide: keluhan utama sulit berkemih sejak 1 bulan SMRS" = data pasien → temuan Karakteristik keluhan utama.
-- **dd**: Lokasi ginjal dan ureter · Lokasi kandung kemih dan uretra · Jenis batu dan penyebabnya
+- **dd**: Lokasi ginjal dan ureter · Lokasi kandung kemih dan uretra · Jenis penyebab utama dan faktornya
 - **pf**: Tanda vital dan status generalis · Ginjal · Kandung kemih · Genitalia eksterna · Colok dubur
 - **pp**: Pemeriksaan darah · Urin · Radiologi konvensional · Pencitraan potong lintang dan USG
 - **diagnosis**: Keluhan berkemih dan penyebabnya · Fungsi ginjal
@@ -634,10 +634,10 @@ Aturan tambahan yang diputuskan saat menyusun:
 - Segmen yang isinya hanya mengulang label digabung ke segmen terkait (2026-12-05); id komponen yang tersisa tidak berubah.
 - **anamnesis**: Faktor risiko kontak dan lingkungan · Riwayat dahulu dan obat · Riwayat keluarga · Riwayat kehamilan, imunisasi, tumbuh kembang
   - ⚠ Baris RPK memuat jawaban keluarga "(ayah TB +, ibu dan kakak tidak diketahui)"; tetap kunci.
-- **skoring**: Kontak dan uji tuberkulin · Gizi, demam, batuk · Kelenjar, tulang, foto dada · Batas skor dan pengecualian
+- **skoring**: Riwayat kontak dan uji kulit · Gizi, demam, batuk · Kelenjar, tulang, foto dada · Batas skor dan pengecualian
 - **pf**: Keadaan umum, antropometri, tanda vital (+temuan) · Konjungtiva, KGB leher, paru (+temuan) · Plot kurva pertumbuhan
   - Hasil PF pasien (KU, BB 6,5 kg, TB 70 cm, TTV, konjungtiva anemis, KGB leher, ronki) → temuan.
-- **pp**: Pemeriksaan darah · Tes cepat molekuler (+temuan) · Uji tuberkulin (+temuan) · Pemeriksaan toraks dan dahak · Alur diagnosis
+- **pp**: Pemeriksaan darah · Pemeriksaan dahak molekuler (+temuan) · Uji kulit (+temuan) · Pemeriksaan toraks dan dahak · Alur diagnosis
   - Hasil TCM (negatif) dan tuberkulin (> 10 mm) → temuan.
 - **diagnosis**: Diagnosis utama · Status imunisasi · Status gizi · Masalah darah
 - **tatalaksana**: Langkah pertama di layanan primer · Regimen menurut kategori · Dosis dan efek samping · Dosis kombinasi tetap
@@ -743,7 +743,7 @@ Aturan tambahan yang diputuskan saat menyusun:
   - Jawaban pasien (awal di tungkai, digaruk lalu menebal; pil hijau 1 x 5 mg selama 2 tahun) → temuan; segmennya tanpa teks kunci.
 - **pf**: Keadaan umum dan tanda vital (+temuan) · Antropometri (+temuan) · Status generalis dan kulit · Tanda sistemik yang dicari
   - KU/TTV dan BB 45 kg/TB 110 cm → temuan. Status generalis dan kulit menjadi kunci karena foto klinis tampil sebagai stimulus (2026-12-03).
-- **pp**: Skrining · Mencari penyebab · Alur menurut kadar ACTH
+- **pp**: Skrining · Mencari penyebab · Alur lanjutan menurut hasil hormon
 - **diagnosis**: Diagnosis utama · Diagnosis banding
 - **patof**: Aksis hormon · Efek kelebihan kortisol
 - **tatalaksana**: Prinsip · Cara penghentian · Yang diwaspadai · Ekivalensi dosis · Alur pemantauan kortisol

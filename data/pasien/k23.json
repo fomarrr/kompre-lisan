@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Poli MTBS/gizi puskesmas; timbangan, length board, kurva WHO, KPSP/PrimaKu, dan DPL tersedia.",
+ "keterangan": "Poli MTBS puskesmas.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Anak laki-laki, usia 9 bulan, datang dengan keluhan berat badan sulit naik. BB 6,8 kg; TB 70 cm."

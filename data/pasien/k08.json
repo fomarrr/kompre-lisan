@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Poli KIA puskesmas; Hb, DPL, urin dipstick, dan GDS tersedia; profil besi dan transfusi harus di RS.",
+ "keterangan": "Poli KIA puskesmas.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Wanita, 16 tahun dengan lemas dan sering pusing disertai pandangan kunang-kunang. Pasien mengaku hamil 7–8 bulan."

@@ -723,7 +723,10 @@ Field `tanyaSimulasi` (bagian) dan `vignetteSimulasi` (kasus) dipakai mode Simul
 - k13/diagnosis: “Apa diagnosisnya? Bagaimana klasifikasi rinitis alergi?” → “Apa diagnosisnya? Bagaimana klasifikasinya?”
 - k16/skoringanak: “Bagaimana menegakkan TB pada anak? Jelaskan sistem skoringnya.” → “Bagaimana menegakkan diagnosis penyakit ini bila pasiennya anak? Jelaskan sistem skoringnya.”
 - k16/diagnosis: “Apa diagnosisnya? Jelaskan klasifikasi TB.” → “Apa diagnosisnya? Jelaskan klasifikasinya.”
-- k19/dd: “Apa diagnosis bandingnya? Jelaskan jenis batu.” → “Apa diagnosis bandingnya? Jelaskan jenis-jenis penyebab utamanya.”
+- k19/dd: “Apa diagnosis bandingnya? Jelaskan jenis batu.” → “Apa diagnosis bandingnya? Kelompokkan penyebabnya.”
+- k17/pf: “Pemeriksaan fisik apa yang dilakukan? Apa temuan tiap derajat?” → “Pemeriksaan fisik apa yang dilakukan?”
+- Audit anti-spoiler 2026-12-05: label segmen yang menyebut penyakit/skor khas sebelum bagian diagnosis dinetralkan (k01, k04, k07, k13, k16, k17, k19, k25, k30).
+- ⚠ Urutan bagian mengikuti sumber: k16 dan k25 (sistem skoring) serta k07 (terapi awal, resep) ditanyakan sebelum diagnosis, sehingga bagiannya sendiri tetap memberi petunjuk. k03 "Kriteria mayor dan minor" dibiarkan.
 - k21/diagnosis: “Apa diagnosisnya? Bagaimana menentukan derajat dehidrasi?” → “Apa diagnosisnya? Bagaimana menentukan derajatnya?”
 - k25/skoring: “Jelaskan sistem skoring TB anak.” → “Jelaskan sistem skoring yang dipakai untuk menegakkan diagnosis pada anak ini.”
 - k27/css: “Bedakan hasil CSS dan klinis pada infeksi SSP.” → “Bedakan hasil CSS dan klinis pada kemungkinan penyebabnya.”

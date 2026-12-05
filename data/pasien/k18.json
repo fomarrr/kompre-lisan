@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "igd",
  "akut": true,
- "keterangan": "IGD puskesmas rawat inap; DPL, tes kehamilan, dan USG sederhana tersedia; operasi harus di RS.",
+ "keterangan": "IGD puskesmas rawat inap.",
  "laporanAwal": {
   "sumber": "Triase IGD",
   "teks": "Wanita X, 32 tahun, datang dengan keluhan nyeri perut kanan bawah yang hilang timbul dan semakin memberat."

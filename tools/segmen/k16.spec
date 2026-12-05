@@ -11,7 +11,7 @@ Riwayat sosial | 6 | p10
 Kategori hasil pengobatan sebelumnya | 8 | p11
 % "Cerita kasus" (jawaban pasien) → temuan segmen gejala.
 #skoringanak
-Kontak dan uji tuberkulin | 0-2 | p2
+Riwayat kontak dan uji kulit | 0-2 | p2
 Gizi, demam, batuk | 3-5 | p3
 Kelenjar, tulang, foto dada | 6-8 |
 Batas skor dan pengecualian | 10 | p1,p4,p5

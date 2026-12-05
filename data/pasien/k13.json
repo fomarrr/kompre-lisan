@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Poli umum puskesmas; otoskop, garpu tala, dan DPL tersedia; miringotomi, uji alergi, dan foto sinus di RS.",
+ "keterangan": "Poli umum puskesmas.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Anak, usia 6 tahun, datang dengan keluhan demam tinggi dan nyeri pada kedua telinga sejak 2 hari yang lalu."

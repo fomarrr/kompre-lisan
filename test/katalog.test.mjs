@@ -244,6 +244,7 @@ function main(ses, p, kat, opt = {}) {
   aksiKatalog(ses, p, kat, "konsul", "sp-kardio", { cito: opt.cito !== false });
   for (const id of ["stemi", "diseksi-aorta", "hipertensi"]) aksiKatalog(ses, p, kat, "dd", id);
   aksiKatalog(ses, p, kat, "final", opt.final || "stemi");
+  aksiKatalog(ses, p, kat, "kunci", "");
   aksiKatalog(ses, p, kat, "klas", "", { i: 0, teks: "Killip II" });
   aksiKatalog(ses, p, kat, "disposisi", opt.disposisi || "rujuk");
   for (const id of ["peny-diagnosis", "gh-rokok"]) aksiKatalog(ses, p, kat, "edukasi", id);
@@ -325,6 +326,7 @@ test("skor: DD wajib, penyerta, pengecoh, final dan klasifikasi; konsul elektif 
   const { p, kat, ses } = run();
   aksiKatalog(ses, p, kat, "dd", "nstemi");
   aksiKatalog(ses, p, kat, "final", "nstemi");
+  aksiKatalog(ses, p, kat, "kunci", "");
   aksiKatalog(ses, p, kat, "klas", "", { i: 0, teks: "Killip I" });
   aksiKatalog(ses, p, kat, "konsul", "sp-kardio", { cito: false });
   aksiKatalog(ses, p, kat, "disposisi", "rawat-inap");
@@ -352,7 +354,7 @@ test("ringkasan: sudah baik ≥ 80%; perlu diperbaiki maks 3, urut berbahaya →
   assert.equal(r.perbaiki[1].teks, "Tanyakan sejak kapan keluhan muncul terlewat: Onset menentukan reperfusi.");
   const { p: p2, kat: k2, ses: s2 } = run();
   main(s2, p2, k2);
-  aksiKatalog(s2, p2, k2, "dd", "hipertensi");
+  s2.dd.splice(s2.dd.indexOf("hipertensi"), 1);
   const r2 = ringkasPasien(skorKatalog(s2, p2, k2));
   assert.deepEqual(r2.perbaiki.map((x) => [x.jenis, x.id]), [["dd", "hipertensi"]]);
   assert.match(r2.perbaiki[0].teks, /^Hipertensi belum masuk differential: Riwayat HT\.$/);
@@ -643,11 +645,51 @@ test("prasyarat: IV line yang dipakai untuk obat IV tidak dihitung tidak perlu",
 
 test("wajib isi sebelum selesai: diagnosis final, tiap klasifikasi, disposisi", () => {
   const p = PAS(), kat = KAT(), ses = mulaiPasien2(p, 0);
-  assert.deepEqual(KL.kurangSelesai(ses, p), ["Diagnosis final", "Kelas Killip?", "Disposisi"]);
+  const generik = "Klasifikasi (setelah diagnosis dikunci)";
+  assert.deepEqual(KL.kurangSelesai(ses, p), ["Diagnosis final", generik, "Disposisi"]);
   aksiKatalog(ses, p, kat, "dd", "stemi");
   aksiKatalog(ses, p, kat, "final", "stemi");
   aksiKatalog(ses, p, kat, "disposisi", "rujuk");
+  assert.deepEqual(KL.kurangSelesai(ses, p), [generik]);
+  aksiKatalog(ses, p, kat, "kunci", "");
   assert.deepEqual(KL.kurangSelesai(ses, p), ["Kelas Killip?"]);
   aksiKatalog(ses, p, kat, "klas", "", { i: 0, teks: "Killip I" });
   assert.deepEqual(KL.kurangSelesai(ses, p), []);
+});
+
+test("anti-spoiler: klasifikasi tertutup sebelum dikunci; kunci membekukan differential dan final", () => {
+  const p = PAS(), kat = KAT(), ses = mulaiPasien2(p, 0);
+  aksiKatalog(ses, p, kat, "kunci", "");
+  assert.equal(KL.diagnosisTerkunci(ses), false, "tanpa diagnosis final tidak bisa dikunci");
+  aksiKatalog(ses, p, kat, "dd", "stemi");
+  aksiKatalog(ses, p, kat, "dd", "nstemi");
+  aksiKatalog(ses, p, kat, "final", "stemi");
+  aksiKatalog(ses, p, kat, "klas", "", { i: 0, teks: "Killip I" });
+  assert.deepEqual(ses.klas, []);
+  assert.ok(!KL.kurangSelesai(ses, p).some((x) => /Killip/.test(x)));
+  aksiKatalog(ses, p, kat, "kunci", "");
+  aksiKatalog(ses, p, kat, "final", "nstemi");
+  aksiKatalog(ses, p, kat, "dd", "stemi");
+  aksiKatalog(ses, p, kat, "dd", "diseksi-aorta");
+  assert.equal(ses.final, "stemi");
+  assert.deepEqual(ses.dd, ["stemi", "nstemi"]);
+});
+
+test("anti-spoiler: sesi lama dengan klasifikasi terisi dianggap terkunci, yang kosong tidak", () => {
+  assert.equal(KL.diagnosisTerkunci({ final: "stemi", klas: ["Killip II"] }), true);
+  assert.equal(KL.diagnosisTerkunci({ final: "stemi", klas: [] }), false);
+  assert.equal(KL.diagnosisTerkunci({ final: "", klas: ["Killip II"] }), false);
+});
+
+
+test("anti-spoiler: teks sebelum diagnosis tidak menyebut diagnosis atau petunjuknya; kata dari vignette boleh", () => {
+  const p = PAS(), kat = KAT(), k = KASUS();
+  k.vignette = "Laki-laki dengan nyeri dada dan riwayat hipertensi.";
+  assert.deepEqual(KL.cekBocor(k, p, kat, []), []);
+  p.keterangan = "IGD; terapi STEMI tersedia.";
+  k.bagian[0].komponen[0].label = "Kontak dan uji tuberkulin";
+  const x = KL.cekBocor(k, p, kat, ["tuberkul", "tb"]);
+  assert.equal(x.length, 2, x.join(" | "));
+  assert.match(x[0], /keterangan/);
+  assert.match(x[1], /a\/c1/);
 });

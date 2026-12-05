@@ -423,7 +423,7 @@
     },
     {
      "id": "c9",
-     "label": "Stadium klinis awal (1–2)",
+     "label": "Penanda klinis derajat awal",
      "isi": `- 1: tanpa gejala atau limfadenopati generalisata persisten
 - 2: BB turun < 10%, keilitis angularis, ruam gatal, herpes zoster 5 tahun terakhir, ISPA berulang, ulkus mulut berulang`,
      "poin": [
@@ -432,7 +432,7 @@
     },
     {
      "id": "c10",
-     "label": "Stadium klinis lanjut (3–4)",
+     "label": "Penanda klinis derajat lanjut",
      "isi": `- 3: BB turun > 10%, kandidiasis oral, oral hairy leukoplakia, diare/demam > 1 bulan tanpa sebab jelas, infeksi bakterial berat, TB paru dalam 1 tahun, gingivitis/periodontitis, anemia < 8, netropenia < 0,5, trombositopenia kronik < 50
 - 4: wasting syndrome, kandidiasis esofageal, herpes simpleks ulseratif > 1 bulan, limfoma, sarkoma Kaposi, kanker serviks invasif, retinitis CMV, PCP, TB ekstraparu, toksoplasmosis otak, meningitis kriptokokus, ensefalopati HIV`,
      "poin": [
@@ -571,7 +571,7 @@
     },
     {
      "id": "c7",
-     "label": "Strategi tes tiga reagen",
+     "label": "Strategi tiga tahap",
      "isi": `- A1: pemeriksaan pertama, sensitivitas tinggi (> 99%)
 - A2 dan A3: spesifisitas tinggi (≥ 99%)
 - Antibodi muncul 2 minggu – 3 bulan; kalau negatif perlu diulang terutama bila ada perilaku berisiko`,

@@ -129,6 +129,7 @@
    "id": "pf",
    "jenis": "pf",
    "tanya": "Pemeriksaan fisik apa yang dilakukan? Apa temuan tiap derajat?",
+   "tanyaSimulasi": "Pemeriksaan fisik apa yang dilakukan?",
    "isi": `- Semua organ diperiksa; KU tampak sakit sedang; TTV normal; BB 50 kg, TB 155 cm
 - Konjungtiva tidak anemis; abdomen tanpa nyeri tekan dan benjolan
 **Status lokalis anus**
@@ -184,7 +185,7 @@
     },
     {
      "id": "c3",
-     "label": "Inspeksi anus menurut derajat",
+     "label": "Inspeksi anus",
      "isi": `- Inspeksi: derajat 1–2 tidak tampak benjolan (2 bisa tampak/tidak); derajat 3 benjolan dapat dimasukkan manual; derajat 4 tidak dapat dimasukkan`,
      "poin": [
       "p4"
@@ -192,7 +193,7 @@
     },
     {
      "id": "c4",
-     "label": "Palpasi anus menurut derajat",
+     "label": "Palpasi anus",
      "isi": `- Palpasi: derajat 1 tidak teraba pembengkakan; derajat 2 teraba`,
      "poin": [
       "p5"

@@ -163,7 +163,7 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Kontak dan uji tuberkulin",
+     "label": "Riwayat kontak dan uji kulit",
      "isi": `| Parameter | 0 | 1 | 2 | 3 |
 | Kontak TB | tidak jelas | | laporan keluarga/BTA − atau tidak jelas | BTA + |
 | Tuberkulin | negatif | | | ≥ 10 mm (≥ 5 mm imunosupresi) |`,
@@ -359,7 +359,7 @@
     },
     {
      "id": "c2",
-     "label": "Tes cepat molekuler",
+     "label": "Pemeriksaan dahak molekuler",
      "isi": ``,
      "poin": [
       "p2"
@@ -368,7 +368,7 @@
     },
     {
      "id": "c3",
-     "label": "Uji tuberkulin",
+     "label": "Uji kulit",
      "isi": ``,
      "poin": [
       "p2"

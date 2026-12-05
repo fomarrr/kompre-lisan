@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "igd",
  "akut": true,
- "keterangan": "Klinik dokter umum di kabupaten; tes kehamilan, Hb, dan USG sederhana tersedia; kuret, AVM, dan transfusi harus di RS.",
+ "keterangan": "Klinik dokter umum di kabupaten.",
  "laporanAwal": {
   "sumber": "Triase IGD",
   "teks": "Perempuan, 35 tahun, G2P0A1, perdarahan banyak pada kehamilan muda, diantar suami ke dokter di sebuah klinik di suatu kabupaten."

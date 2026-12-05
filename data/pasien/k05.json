@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "poli",
  "akut": false,
- "keterangan": "Poli penyakit dalam RS tipe C; laboratorium dan rontgen tersedia; MRI harus dirujuk.",
+ "keterangan": "Poli penyakit dalam RS tipe C.",
  "laporanAwal": {
   "sumber": "Pendaftaran poli",
   "teks": "Perempuan, 67 tahun datang dengan keluhan nyeri lutut sejak 5 bulan SMRS."

@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": true,
- "keterangan": "Puskesmas rawat inap; laboratorium dasar tersedia, elektrolit dan kultur harus dirujuk.",
+ "keterangan": "Puskesmas rawat inap.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "An. T, 1,5 tahun, dibawa ibunya karena muntah dan BAB encer sejak 2 hari SMRS."

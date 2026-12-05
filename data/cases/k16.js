@@ -240,7 +240,7 @@
    "komponen": [
     {
      "id": "c1",
-     "label": "Kontak dan uji tuberkulin",
+     "label": "Riwayat kontak dan uji kulit",
      "isi": `| Parameter | 0 | 1 | 2 | 3 |
 | Kontak TB | tidak jelas | | laporan keluarga/BTA − atau tidak jelas | BTA + |
 | Tuberkulin | negatif | | | positif (≥ 10 mm; ≥ 5 mm imunosupresi) |`,

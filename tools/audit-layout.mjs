@@ -76,6 +76,7 @@ async function debriefPasien(p) {
   await klik(p, "[data-dd]");
   await klik(p, '[data-tab="disposisi"]');
   await klik(p, "[data-final]");
+  if (await p.$("#pKunci")) { await klik(p, "#pKunci"); await klik(p, ".modal #okBtn"); }
   const n = await p.evaluate(() => new Set([...document.querySelectorAll("[data-klas]")].map((b) => b.dataset.klas)).size);
   for (let i = 0; i < n; i++) await klik(p, `[data-klas="${i}"]`);
   await klik(p, "[data-disp]");
@@ -122,6 +123,8 @@ const GRUP = {
     "pasien-konsul": async (p) => { await mulaiPasien(p); await klik(p, '[data-tab="konsul"]'); await klik(p, "details.pkat summary"); },
     "pasien-dd": async (p) => { await mulaiPasien(p); await klik(p, '[data-tab="dd"]'); await klik(p, "details.pkat summary"); await klik(p, "[data-dd]"); },
     "pasien-disposisi": async (p) => { await mulaiPasien(p); await klik(p, '[data-tab="disposisi"]'); await klik(p, "#pSelesai2"); },
+    "pasien-final": async (p) => { await mulaiPasien(p); await klik(p, '[data-tab="dd"]'); await klik(p, "details.pkat summary"); await klik(p, "[data-dd]"); await klik(p, '[data-tab="disposisi"]'); await klik(p, "[data-final]"); },
+    "pasien-terkunci": async (p) => { await mulaiPasien(p); await klik(p, '[data-tab="dd"]'); await klik(p, "details.pkat summary"); await klik(p, "[data-dd]"); await klik(p, '[data-tab="disposisi"]'); await klik(p, "[data-final]"); await klik(p, "#pKunci"); await klik(p, ".modal #okBtn"); },
     "pasien-log": async (p) => { await isiPasien(p); await klik(p, "#pLogT"); },
     "pasien-debrief": async (p) => debriefPasien(p),
     "pasien-debrief-kategori": async (p) => { await debriefPasien(p); await klik(p, ".dkat a"); },

@@ -16,7 +16,7 @@ Skor gejala berkemih | 10 | p11
 #dd
 Lokasi ginjal dan ureter | 1-2 | p1,p2
 Lokasi kandung kemih dan uretra | 3-4 | p3,p4
-Jenis batu dan penyebabnya | 7-11 | p5,p6,p7
+Jenis penyebab utama dan faktornya | 7-11 | p5,p6,p7
 #pf
 Tanda vital dan status generalis | 0 | p1
 Ginjal | 1 | p2

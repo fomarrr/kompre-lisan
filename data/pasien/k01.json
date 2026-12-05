@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "poli",
  "akut": false,
- "keterangan": "Poli penyakit dalam RS tipe C; laboratorium dan konsul mata tersedia.",
+ "keterangan": "Poli penyakit dalam RS tipe C.",
  "laporanAwal": {
   "sumber": "Pendaftaran poli penyakit dalam",
   "teks": "Perempuan 55 tahun datang sendiri ke poli penyakit dalam dengan keluhan lemas sejak 3 bulan. Belum pernah berobat untuk keluhan ini."

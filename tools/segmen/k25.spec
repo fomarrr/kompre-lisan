@@ -7,7 +7,7 @@ Riwayat keluarga | 2 | p1 |  | c3
 Riwayat kehamilan, imunisasi, tumbuh kembang | 4 | p6 |  | c5
 % ⚠ Baris RPK memuat jawaban keluarga "(ayah TB +, ibu dan kakak tidak diketahui)"; tetap kunci.
 #skoring
-Kontak dan uji tuberkulin | 0-2 | p3
+Riwayat kontak dan uji kulit | 0-2 | p3
 Gizi, demam, batuk | 3-5 | p2,p4
 Kelenjar, tulang, foto dada | 6-8 |
 Batas skor dan pengecualian | 10 | p1,p5
@@ -18,8 +18,8 @@ Plot kurva pertumbuhan | 2 | p2
 % Hasil PF pasien (KU, BB 6,5 kg, TB 70 cm, TTV, konjungtiva anemis, KGB leher, ronki) → temuan.
 #pp
 Pemeriksaan darah | 0 | p1 |  | c1
-Tes cepat molekuler |  | p2 | 1 | c2
-Uji tuberkulin |  | p2 | 2 | c3
+Pemeriksaan dahak molekuler |  | p2 | 1 | c2
+Uji kulit |  | p2 | 2 | c3
 Pemeriksaan toraks dan dahak | 3+4 | p3,p4,p5 |  | c5
 Alur diagnosis | 5 | p6 |  | c6
 % Hasil TCM (negatif) dan tuberkulin (> 10 mm) → temuan.
