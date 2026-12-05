@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "igd",
  "akut": true,
- "keterangan": "IGD RS tipe C.",
+ "keterangan": "IGD RS tipe C tanpa layanan intervensi dan pencitraan lanjutan; pasien yang membutuhkannya dirujuk.",
  "laporanAwal": {
   "sumber": "Triase IGD",
   "teks": "Tn. Tanah, 75 tahun, keluhan utama sesak napas mendadak sejak sekitar 2 hari yang lalu."

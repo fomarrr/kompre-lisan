@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Puskesmas kecamatan.",
+ "keterangan": "Puskesmas kecamatan; spesialis dan tindakan lanjutan hanya ada di RS rujukan.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Anak laki-laki 8 bulan, batuk."

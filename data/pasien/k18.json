@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "igd",
  "akut": true,
- "keterangan": "IGD puskesmas rawat inap.",
+ "keterangan": "IGD puskesmas rawat inap tanpa kamar operasi.",
  "laporanAwal": {
   "sumber": "Triase IGD",
   "teks": "Wanita X, 32 tahun, datang dengan keluhan nyeri perut kanan bawah yang hilang timbul dan semakin memberat."

@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "igd",
  "akut": true,
- "keterangan": "Puskesmas PONED.",
+ "keterangan": "Puskesmas PONED; spesialis dan tindakan lanjutan hanya ada di RS rujukan.",
  "laporanAwal": {
   "sumber": "Triase IGD",
   "teks": "Pasien Ny. Y, usia 44 tahun, hamil 8 bulan, G1, datang dengan keluhan sakit kepala."

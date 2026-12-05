@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Poli KIA puskesmas.",
+ "keterangan": "Poli KIA puskesmas; spesialis dan tindakan lanjutan hanya ada di RS rujukan.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Pasien By. Ny. Z, usia 2 hari, bibir sumbing, tampak tenang, diantar oleh tante dan neneknya."

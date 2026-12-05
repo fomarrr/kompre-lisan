@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Poli umum puskesmas.",
+ "keterangan": "Poli umum puskesmas; spesialis dan tindakan lanjutan hanya ada di RS rujukan.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Laki-laki 42 tahun, mimisan hidung kanan sejak 2 jam."

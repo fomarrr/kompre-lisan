@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Poli umum puskesmas.",
+ "keterangan": "Poli umum puskesmas; spesialis dan tindakan lanjutan hanya ada di RS rujukan.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Anak, usia 6 tahun, datang dengan keluhan demam tinggi dan nyeri pada kedua telinga sejak 2 hari yang lalu."

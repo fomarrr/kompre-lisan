@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": false,
- "keterangan": "Puskesmas.",
+ "keterangan": "Puskesmas; spesialis dan tindakan lanjutan hanya ada di RS rujukan.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Pasien An. X, 8 tahun, datang dengan keluhan gatal-gatal sejak 2 tahun SMRS."

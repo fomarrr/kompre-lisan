@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "igd",
  "akut": true,
- "keterangan": "Klinik dokter umum di kabupaten.",
+ "keterangan": "Klinik dokter umum di kabupaten; spesialis dan tindakan lanjutan hanya ada di RS rujukan.",
  "laporanAwal": {
   "sumber": "Triase IGD",
   "teks": "Perempuan, 35 tahun, G2P0A1, perdarahan banyak pada kehamilan muda, diantar suami ke dokter di sebuah klinik di suatu kabupaten."

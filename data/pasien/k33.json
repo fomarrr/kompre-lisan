@@ -3,7 +3,7 @@
  "format": 2,
  "setting": "puskesmas",
  "akut": true,
- "keterangan": "Puskesmas rawat inap.",
+ "keterangan": "Puskesmas rawat inap; spesialis dan tindakan lanjutan hanya ada di RS rujukan.",
  "laporanAwal": {
   "sumber": "Pendaftaran puskesmas",
   "teks": "Seorang pasien datang setelah cedera saat atraksi menyemburkan api. Kulit tampak kemerahan dengan lepuh. Lakukan pendekatan dan tata laksana."
